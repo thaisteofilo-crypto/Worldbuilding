@@ -1,12 +1,14 @@
 /*
- * STUB P0 → dono na onda 1: P1 (home).
- * Assinatura final congelada: `Hero({ primeira })`.
- * Provisório: título em caixa alta, 1 frase e 1 botão primário "Ler".
+ * Primeira dobra da home (HOME-01), no modelo da biblioteca do switch-lit:
+ * título em caixa alta, a ilustração "Início", uma frase e exatamente uma
+ * ação primária ("Ler" ou "Continuar: [título]", ver continuar.tsx).
+ * Sem vídeo, sem altura de tela cheia, sem modal: tudo cabe em 320×568.
  */
 
-import Link from "next/link"
-
 import type { Obra } from "@/lib/contracts"
+import { Ilustracao } from "@/components/koru/ilustracao"
+
+import { Continuar } from "./continuar"
 
 export interface HeroProps {
   /** Obra de entrada ("Ler" leva até ela; com progresso a P1 troca por "Continuar"). */
@@ -15,19 +17,28 @@ export interface HeroProps {
   frase?: string
 }
 
-export function Hero({ primeira, frase = "Um mundo cuja física é baseada em memória." }: HeroProps) {
+export function Hero({ primeira, frase = "A biblioteca de um mundo onde a memória é matéria." }: HeroProps) {
   return (
-    <section aria-labelledby="hero-titulo" className="site-container flex flex-col items-center gap-6 py-16 text-center">
-      <h1 id="hero-titulo" className="font-serif text-caps font-medium uppercase tracking-[0.06em] md:text-caps-lg">
+    <section
+      aria-labelledby="hero-titulo"
+      className="site-container flex flex-col items-center pt-8 pb-14 text-center sm:pt-12 md:pt-[72px] md:pb-24"
+    >
+      <h1
+        id="hero-titulo"
+        className="font-serif text-caps font-medium uppercase tracking-[0.04em] md:text-caps-lg"
+      >
         Korú
       </h1>
-      <p className="max-w-[36ch] font-serif text-obra">{frase}</p>
-      <Link
-        href={primeira.href}
-        className="inline-flex h-12 items-center justify-center rounded-full bg-ink px-[19px] text-ui font-medium text-paper"
-      >
-        Ler
-      </Link>
+      <Ilustracao
+        nome="inicio"
+        alt="Duas criaturas de chifres encostam as testas sob a luz que desce do teto."
+        prioridade
+        className="mt-5 max-w-[640px] md:mt-8"
+      />
+      <p className="mt-5 max-w-[30ch] font-serif text-obra md:mt-8 md:max-w-none md:text-read-lg">{frase}</p>
+      <div className="mt-6 md:mt-8">
+        <Continuar padrao={primeira} />
+      </div>
     </section>
   )
 }

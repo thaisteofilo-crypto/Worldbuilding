@@ -1,0 +1,127 @@
+"use client"
+
+/*
+ * Trilho do carrossel "Comece por aqui" (05 §9.7, HOME-02).
+ * Scroll-snap nativo: sem biblioteca, sem clones, sem loop, sem autoplay.
+ * - mobile: 1 card e a espiada do próximo; sem setas (o dedo rola);
+ * - ≥ 992px: os 4 cards cabem lado a lado; as setas ← → só aparecem se o
+ *   trilho de fato rolar (mais obras do que colunas), desabilitadas nas pontas.
+ * As setas são atalho de mouse: quem usa teclado percorre os cards com Tab
+ * (cada foco traz o card para a vista) ou usa ← → com o foco no carrossel.
+ * Por isso elas ficam fora da ordem de tabulação (HOME-02: ≤ 25 focáveis).
+ */
+
+import * as React from "react"
+
+import { SectionHeader } from "@/components/koru/section-header"
+import { cn } from "@/lib/utils"
+
+export interface CarrosselProps {
+  titulo: string
+  idTitulo: string
+  children: React.ReactNode
+}
+
+function reduzMovimento(): boolean {
+  return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+}
+
+export function Carrossel({ titulo, idTitulo, children }: CarrosselProps) {
+  const trilho = React.useRef<HTMLUListElement>(null)
+  const [pontas, setPontas] = React.useState({ inicio: true, fim: false })
+
+  const medir = React.useCallback(() => {
+    const el = trilho.current
+    if (!el) return
+    const inicio = el.scrollLeft <= 1
+    const fim = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1
+    setPontas((p) => (p.inicio === inicio && p.fim === fim ? p : { inicio, fim }))
+  }, [])
+
+  React.useEffect(() => {
+    const el = trilho.current
+    if (!el) return
+    medir()
+    el.addEventListener("scroll", medir, { passive: true })
+    const ro = new ResizeObserver(medir)
+    ro.observe(el)
+    return () => {
+      el.removeEventListener("scroll", medir)
+      ro.disconnect()
+    }
+  }, [medir])
+
+  const passo = React.useCallback((direcao: 1 | -1) => {
+    const el = trilho.current
+    if (!el) return
+    const card = el.querySelector("li")
+    const largura = card ? card.getBoundingClientRect().width + 10 : el.clientWidth * 0.8
+    el.scrollBy({ left: direcao * largura, behavior: reduzMovimento() ? "auto" : "smooth" })
+  }, [])
+
+  // ← → só agem com o foco dentro do carrossel (A11Y-04), nunca na página.
+  function teclas(e: React.KeyboardEvent<HTMLUListElement>) {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return
+    const links = Array.from(e.currentTarget.querySelectorAll<HTMLAnchorElement>("a[href]"))
+    const i = links.indexOf(document.activeElement as HTMLAnchorElement)
+    if (i < 0) return
+    const alvo = links[i + (e.key === "ArrowRight" ? 1 : -1)]
+    if (alvo) {
+      e.preventDefault()
+      alvo.focus()
+    }
+  }
+
+  const rolavel = !(pontas.inicio && pontas.fim)
+
+  return (
+    <section aria-labelledby={idTitulo} className="overflow-x-clip">
+      <div className="site-container">
+        <SectionHeader
+          id={idTitulo}
+          titulo={titulo}
+          acoes={
+            rolavel ? (
+              <div className="hidden gap-2.5 lg:flex" aria-hidden="true">
+                <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
+                <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
+              </div>
+            ) : undefined
+          }
+        />
+      </div>
+      <ul
+        ref={trilho}
+        onKeyDown={teclas}
+        className={cn(
+          "scrollbar-hide flex snap-x snap-mandatory gap-2.5 overflow-x-auto overscroll-x-contain pt-1 pb-2",
+          // Alinha o 1º card ao contêiner e deixa o trilho sangrar à direita.
+          "ps-[var(--gutter)] pe-[62px] scroll-ps-[var(--gutter)] sm:ps-5 sm:scroll-ps-5",
+          "2xl:ps-[calc((100%-var(--grid-max))/2+20px)] 2xl:pe-[calc((100%-var(--grid-max))/2+20px)] 2xl:scroll-ps-[calc((100%-var(--grid-max))/2+20px)]",
+          "lg:pe-5"
+        )}
+      >
+        {children}
+      </ul>
+    </section>
+  )
+}
+
+function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitada: boolean; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      tabIndex={-1}
+      onClick={onClick}
+      disabled={desabilitada}
+      className={cn(
+        "inline-flex h-11 w-11 items-center justify-center rounded-sm border border-ink bg-mist-100 font-serif text-obra font-bold",
+        "transition-colors duration-150 ease-[ease] hover:bg-mist-200",
+        "disabled:cursor-default disabled:border-dashed disabled:bg-paper disabled:hover:bg-paper"
+      )}
+    >
+      <span aria-hidden="true">{direcao === 1 ? "→" : "←"}</span>
+      <span className="sr-only">{direcao === 1 ? "Próximos" : "Anteriores"}</span>
+    </button>
+  )
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
+<title>O teto apaga a luz e uma criatura descansa deitada até o Akwu voltar</title>
+<style>*{vector-effect:non-scaling-stroke}.t{stroke:#000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.s{fill:#000;stroke:#000;stroke-width:2;stroke-linejoin:round}</style>
+<path class="t" d="M180 16 L620 16 L620 34 L180 34 Z" fill="#4A4458"/><path class="t" d="M180 34 L620 34 L606 44 L194 44 Z" fill="#FFFFFF"/>
+<path class="t" d="M287 44 L313 44 L340 240 L260 240 Z" fill="#D6D6D6"/>
+<path class="t" d="M487 44 L513 44 L540 240 L460 240 Z" fill="#D6D6D6"/>
+<ellipse class="t" cx="400" cy="262" rx="230" ry="14" fill="#C9B8F2"/>
+<path class="s" d="M260 266 L560 266 L572 272 L272 272 Z"/>
+<g transform="translate(270 102.5) scale(0.95)"><path class="t" d="M30 132 C16 124 6 136 10 150 C16 144 24 142 32 146 Z" fill="#4A4458"/>
+<path class="t" d="M30 140 C30 112 52 100 88 100 L150 100 C182 100 196 116 194 140 C192 160 176 168 150 168 L62 168 C42 168 30 158 30 140 Z" fill="#4A4458"/>
+<path class="t" d="M42 118 C52 106 72 102 94 102 L150 102 C168 102 182 108 188 120 C176 114 162 112 148 112 L94 112 C74 112 54 114 42 118 Z" fill="#FFFFFF"/>
+<path class="t" d="M60 160 C60 152 70 150 90 152 L104 154 C110 156 110 166 104 168 L66 168 C62 168 60 164 60 160 Z" fill="#000000"/>
+<path class="t" d="M150 158 C150 150 162 148 182 150 L204 154 C210 156 210 166 204 168 L156 168 C152 168 150 164 150 158 Z" fill="#000000"/>
+<g transform="translate(14 60) rotate(14 176 70)"><path class="t" d="M164 64 L190 24 L216 36 L190 98 Z" fill="#4A4458"/><path class="t" d="M206 18 C206 2 214 -10 228 -14 C222 -4 220 6 222 18 Z" fill="#FFFFFF"/><path class="t" d="M186 22 C196 8 220 8 232 20 L250 42 C256 52 248 62 236 60 L210 56 C194 52 180 38 186 22 Z" fill="#4A4458"/><path class="t" d="M192 16 C186 0 192 -16 208 -24 C202 -12 200 0 204 14 Z" fill="#FFFFFF"/><path class="t" d="M236 34 L250 42 C256 52 248 62 236 60 L228 58 C232 50 234 42 236 34 Z" fill="#000000"/><path class="t" d="M209 30 Q216 34 223 30" fill="none"/><path class="t" d="M200 18 L208 14" fill="none"/></g></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
+<title>Sete pedras-memória em fila, uma na cor de cada personagem</title>
+<style>*{vector-effect:non-scaling-stroke}.t{stroke:#000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.s{fill:#000;stroke:#000;stroke-width:2;stroke-linejoin:round}</style>
+<path class="t" d="M100 12 L700 12 L700 28 L100 28 Z" fill="#4A4458"/><path class="t" d="M100 28 L700 28 L686 38 L114 38 Z" fill="#FFFFFF"/>
+<path class="t" d="M380 38 L420 38 L510 250 L290 250 Z" fill="#B7A6E0"/>
+<ellipse class="t" cx="400" cy="262" rx="330" ry="15" fill="#C9B8F2"/>
+<path class="s" d="M110 264 L700 264 L714 271 L124 271 Z"/>
+<path class="t" d="M116 262 C116 144 190 144 190 262 Z" fill="#8FC3E6"/><path class="t" d="M135.24 203 C141.16 184.12 154.48000000000002 181.76 161.88 195.92 C153 191.2 144.12 193.56 135.24 203 Z" fill="#FFFFFF"/>
+<path class="t" d="M198 262 C198 168 272 168 272 262 Z" fill="#5491C9"/><path class="t" d="M217.24 215 C223.16 199.95999999999998 236.48000000000002 198.07999999999998 243.88 209.35999999999999 C235 205.6 226.12 207.48000000000002 217.24 215 Z" fill="#FFFFFF"/>
+<path class="t" d="M280 262 C280 144 354 144 354 262 Z" fill="#E8B64C"/><path class="t" d="M299.24 203 C305.16 184.12 318.48 181.76 325.88 195.92 C317 191.2 308.12 193.56 299.24 203 Z" fill="#FFFFFF"/>
+<path class="t" d="M362 262 C362 168 436 168 436 262 Z" fill="#4A4458"/><path class="t" d="M381.24 215 C387.16 199.95999999999998 400.48 198.07999999999998 407.88 209.35999999999999 C399 205.6 390.12 207.48000000000002 381.24 215 Z" fill="#FFFFFF"/>
+<path class="t" d="M444 262 C444 144 518 144 518 262 Z" fill="#B7A6E0"/><path class="t" d="M463.24 203 C469.16 184.12 482.48 181.76 489.88 195.92 C481 191.2 472.12 193.56 463.24 203 Z" fill="#FFFFFF"/>
+<path class="t" d="M526 262 C526 168 600 168 600 262 Z" fill="#578E80"/><path class="t" d="M545.24 215 C551.16 199.95999999999998 564.48 198.07999999999998 571.88 209.35999999999999 C563 205.6 554.12 207.48000000000002 545.24 215 Z" fill="#FFFFFF"/>
+<path class="t" d="M608 262 C608 144 682 144 682 262 Z" fill="#C9B8F2"/><path class="t" d="M627.24 203 C633.16 184.12 646.48 181.76 653.88 195.92 C645 191.2 636.12 193.56 627.24 203 Z" fill="#FFFFFF"/>
+</svg>

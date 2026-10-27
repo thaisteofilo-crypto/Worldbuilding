@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
+<title>Duas criaturas de chifres encostam as testas sob a luz que desce do teto</title>
+<style>*{vector-effect:non-scaling-stroke}.t{stroke:#000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.s{fill:#000;stroke:#000;stroke-width:2;stroke-linejoin:round}</style>
+<path class="t" d="M150 18 L650 18 L650 40 L150 40 Z" fill="#4A4458"/><path class="t" d="M150 40 L650 40 L636 50 L164 50 Z" fill="#FFFFFF"/>
+<path class="t" d="M235 50 L265 50 L295 250 L205 250 Z" fill="#E8B64C"/>
+<path class="t" d="M380 50 L420 50 L460 250 L340 250 Z" fill="#B7A6E0"/>
+<path class="t" d="M535 50 L565 50 L595 250 L505 250 Z" fill="#E8B64C"/>
+<ellipse class="t" cx="400" cy="262" rx="300" ry="16" fill="#C9B8F2"/>
+<path class="s" d="M206 266 L590 266 L602 272 L218 272 Z"/>
+<g transform="translate(160 107.6) scale(0.92)"><path class="t" d="M62 112 L62 160 Q62 166 68 166 L76 166 Q82 166 82 160 L82 112 Z" fill="#4A4458"/>
+<path class="t" d="M160 112 L160 160 Q160 166 166 166 L174 166 Q180 166 180 160 L180 112 Z" fill="#4A4458"/>
+<path class="t" d="M34 78 C20 70 8 80 10 96 C16 90 24 88 34 92 Z" fill="#8FC3E6"/>
+<path class="t" d="M30 92 C30 64 52 52 86 52 L150 52 C180 52 194 68 192 92 C190 114 174 124 150 124 L64 124 C42 124 30 112 30 92 Z" fill="#8FC3E6"/>
+<path class="t" d="M42 70 C52 58 70 54 92 54 L150 54 C168 54 182 60 188 72 C176 66 162 64 148 64 L92 64 C72 64 54 66 42 70 Z" fill="#FFFFFF"/>
+<path class="t" d="M44 112 L44 160 Q44 168 52 168 L60 168 Q68 168 68 160 L68 112 Z" fill="#8FC3E6"/>
+<path class="t" d="M142 112 L142 160 Q142 168 150 168 L158 168 Q166 168 166 160 L166 112 Z" fill="#8FC3E6"/>
+<path class="t" d="M44 156 L68 156 L68 162 Q68 168 60 168 L52 168 Q44 168 44 162 Z" fill="#4A4458"/>
+<path class="t" d="M142 156 L166 156 L166 162 Q166 168 158 168 L150 168 Q142 168 142 162 Z" fill="#4A4458"/>
+<g transform="rotate(28 176 70)"><path class="t" d="M164 64 L190 24 L216 36 L190 98 Z" fill="#8FC3E6"/><path class="t" d="M206 18 C206 2 214 -10 228 -14 C222 -4 220 6 222 18 Z" fill="#FFFFFF"/><path class="t" d="M186 22 C196 8 220 8 232 20 L250 42 C256 52 248 62 236 60 L210 56 C194 52 180 38 186 22 Z" fill="#8FC3E6"/><path class="t" d="M192 16 C186 0 192 -16 208 -24 C202 -12 200 0 204 14 Z" fill="#FFFFFF"/><path class="t" d="M236 34 L250 42 C256 52 248 62 236 60 L228 58 C232 50 234 42 236 34 Z" fill="#4A4458"/><circle class="t" cx="216" cy="28" r="3.5" fill="#000"/><path class="t" d="M200 18 L208 14" fill="none"/><path class="t" d="M222 24 L227 21" fill="none"/></g></g>
+<g transform="translate(410 107.6) scale(-0.92 0.92) translate(-250 0)"><path class="t" d="M62 112 L62 160 Q62 166 68 166 L76 166 Q82 166 82 160 L82 112 Z" fill="#4A4458"/>
+<path class="t" d="M160 112 L160 160 Q160 166 166 166 L174 166 Q180 166 180 160 L180 112 Z" fill="#4A4458"/>
+<path class="t" d="M34 78 C20 70 8 80 10 96 C16 90 24 88 34 92 Z" fill="#B7A6E0"/>
+<path class="t" d="M30 92 C30 64 52 52 86 52 L150 52 C180 52 194 68 192 92 C190 114 174 124 150 124 L64 124 C42 124 30 112 30 92 Z" fill="#B7A6E0"/>
+<path class="t" d="M42 70 C52 58 70 54 92 54 L150 54 C168 54 182 60 188 72 C176 66 162 64 148 64 L92 64 C72 64 54 66 42 70 Z" fill="#FFFFFF"/>
+<path class="t" d="M44 112 L44 160 Q44 168 52 168 L60 168 Q68 168 68 160 L68 112 Z" fill="#B7A6E0"/>
+<path class="t" d="M142 112 L142 160 Q142 168 150 168 L158 168 Q166 168 166 160 L166 112 Z" fill="#B7A6E0"/>
+<path class="t" d="M44 156 L68 156 L68 162 Q68 168 60 168 L52 168 Q44 168 44 162 Z" fill="#4A4458"/>
+<path class="t" d="M142 156 L166 156 L166 162 Q166 168 158 168 L150 168 Q142 168 142 162 Z" fill="#4A4458"/>
+<g transform="rotate(28 176 70)"><path class="t" d="M164 64 L190 24 L216 36 L190 98 Z" fill="#B7A6E0"/><path class="t" d="M206 18 C206 2 214 -10 228 -14 C222 -4 220 6 222 18 Z" fill="#FFFFFF"/><path class="t" d="M186 22 C196 8 220 8 232 20 L250 42 C256 52 248 62 236 60 L210 56 C194 52 180 38 186 22 Z" fill="#B7A6E0"/><path class="t" d="M192 16 C186 0 192 -16 208 -24 C202 -12 200 0 204 14 Z" fill="#FFFFFF"/><path class="t" d="M236 34 L250 42 C256 52 248 62 236 60 L228 58 C232 50 234 42 236 34 Z" fill="#4A4458"/><circle class="t" cx="216" cy="28" r="3.5" fill="#000"/><path class="t" d="M200 18 L208 14" fill="none"/><path class="t" d="M222 24 L227 21" fill="none"/></g></g>
+</svg>
