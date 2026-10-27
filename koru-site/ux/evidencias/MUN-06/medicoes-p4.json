@@ -1,0 +1,55 @@
+{
+  "menu390": {
+    "itens": [
+      "Livro",
+      "Contos",
+      "Personagens",
+      "Bíblia",
+      "Galeria",
+      "Perguntar",
+      "Entrar"
+    ],
+    "grupos": 3,
+    "fundo": "rgb(28, 28, 28)",
+    "raio": "24px",
+    "atual": "Galeria",
+    "focoDentro": true
+  },
+  "tarefa12_390": {
+    "toques": 3,
+    "url": "http://localhost:3104/biblia/glossario-de-koru",
+    "campoTopo": 59
+  },
+  "overflow390": {
+    "/@320": 0,
+    "/@390": 0,
+    "/galeria@320": 0,
+    "/galeria@390": 0,
+    "/livro/01@320": 0,
+    "/livro/01@390": 0,
+    "/entrar@320": 0,
+    "/entrar@390": 0,
+    "/manutencao@320": 0,
+    "/manutencao@390": 0,
+    "/nao-existe@320": 0,
+    "/nao-existe@390": 0
+  },
+  "header1440": {
+    "altura": 56,
+    "portas": [
+      "Livro",
+      "Contos",
+      "Mundo*"
+    ],
+    "italico": false
+  },
+  "tarefa12_1440": {
+    "toques": 2,
+    "url": "http://localhost:3104/biblia/glossario-de-koru"
+  },
+  "latencia": {
+    "p50": 20,
+    "p95": 33,
+    "max": 313
+  }
+}
