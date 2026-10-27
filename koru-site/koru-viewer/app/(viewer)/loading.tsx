@@ -1,44 +1,27 @@
-import { ScrollArea } from "@/components/ui/scroll-area"
+import { Skeleton, SkeletonContainer } from "@/components/ui/skeleton"
 
+/*
+ * Carregando do leitor (P4, HEU-02): skeleton #EDF0E9 nas proporções da
+ * página de leitura (capa ≤ 55svh, título centrado, coluna de texto).
+ * Sem spinner. Rotas com loading próprio (P2, P3) usam o delas.
+ */
 export default function Loading() {
   return (
-    <ScrollArea className="h-[calc(100vh-3rem)]">
-      <div
-        className="max-w-3xl mx-auto px-6 md:px-10 py-10 pb-20"
-        role="status"
-        aria-live="polite"
-        aria-label="Carregando documento"
-      >
-        <div className="mb-8">
-          <div
-            className="h-3 w-24 rounded mb-3 animate-pulse"
-            style={{ backgroundColor: "hsl(var(--muted))" }}
-          />
-          <div
-            className="h-px w-16"
-            style={{ backgroundColor: "hsl(var(--border-shadcn))" }}
-          />
-        </div>
-        <div className="mb-10">
-          <div
-            className="h-10 w-3/4 rounded mb-3 animate-pulse"
-            style={{ backgroundColor: "hsl(var(--muted))" }}
-          />
-        </div>
-        <div className="space-y-3">
-          {[85, 70, 92, 60, 78, 88, 55, 75, 82, 65, 90, 72].map((w, i) => (
-            <div
-              key={i}
-              className="h-4 rounded animate-pulse"
-              style={{
-                width: `${w}%`,
-                backgroundColor: "hsl(var(--muted))",
-                animationDelay: `${i * 40}ms`,
-              }}
-            />
-          ))}
-        </div>
+    <SkeletonContainer aria-label="Carregando o texto" className="pb-24">
+      <Skeleton className="h-[min(55svh,420px)] w-full rounded-none md:mx-auto md:mt-10 md:h-[min(55svh,520px)] md:max-w-[1000px] md:rounded-md" />
+      <div className="site-container mt-10 flex flex-col items-center gap-3 md:mt-14">
+        <Skeleton className="h-9 w-3/4 max-w-[560px] md:h-14" />
+        <Skeleton className="h-4 w-28" />
       </div>
-    </ScrollArea>
+      <div className="site-container mt-12 flex max-w-[760px] flex-col gap-3.5 md:mt-20">
+        {[96, 88, 92, 70, 0, 94, 90, 84, 60, 0, 92, 86].map((w, i) =>
+          w === 0 ? (
+            <div key={i} className="h-4" />
+          ) : (
+            <Skeleton key={i} className="h-[18px] md:h-6" style={{ width: `${w}%` }} />
+          )
+        )}
+      </div>
+    </SkeletonContainer>
   )
 }
