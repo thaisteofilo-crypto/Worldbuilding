@@ -1,0 +1,85 @@
+import "server-only"
+
+import { isOffline } from "@/lib/offline"
+import { createAdminClient } from "@/lib/supabase/admin"
+import { memoria } from "./memoria"
+
+/*
+ * Perguntas ao mundo (MUN-05, ADM-01): toda conversa nasce oculta e só
+ * aparece no site depois que a autora aprova. Em KORU_OFFLINE=1 há 3
+ * conversas de exemplo para conferir a tela.
+ */
+
+export interface Conversa {
+  id: string
+  pergunta: string
+  resposta: string
+  em: string
+  oculta: boolean
+}
+
+interface Mensagem {
+  role: "user" | "assistant"
+  content: string
+}
+
+const EXEMPLOS: Omit<Conversa, "oculta">[] = [
+  {
+    id: "exemplo-1",
+    pergunta: "De onde vem a luz no Akwu?",
+    resposta: "Do teto interno do Akwu. Os Ariku filtram e espalham a luz para os lados.",
+    em: "2026-10-26T21:14:00.000Z",
+  },
+  {
+    id: "exemplo-2",
+    pergunta: "Como os Azuri se tocam?",
+    resposta: "Pela testa ou pelo focinho. São quadrúpedes com chifres, sem mãos.",
+    em: "2026-10-25T14:02:00.000Z",
+  },
+  {
+    id: "exemplo-3",
+    pergunta: "O que é o Bomi Veh azul-frio?",
+    resposta: "O único caso documentado é a dissolução de Amara.",
+    em: "2026-10-24T09:40:00.000Z",
+  },
+]
+
+export async function listarConversas(): Promise<Conversa[]> {
+  if (isOffline()) {
+    const visiveis = memoria().conversasVisiveis
+    return EXEMPLOS.map((c) => ({ ...c, oculta: !visiveis.has(c.id) }))
+  }
+  try {
+    const { data } = await createAdminClient()
+      .from("koru_chat_conversations")
+      .select("id, messages, created_at, is_hidden")
+      .order("created_at", { ascending: false })
+      .limit(100)
+    return (data ?? []).map((row) => {
+      const msgs = (row.messages ?? []) as Mensagem[]
+      return {
+        id: String(row.id),
+        pergunta: msgs.find((m) => m.role === "user")?.content ?? "(sem pergunta)",
+        resposta: msgs.find((m) => m.role === "assistant")?.content ?? "",
+        em: String(row.created_at),
+        oculta: row.is_hidden !== false,
+      }
+    })
+  } catch {
+    return []
+  }
+}
+
+export async function definirOculta(id: string, oculta: boolean): Promise<boolean> {
+  if (isOffline()) {
+    const visiveis = memoria().conversasVisiveis
+    if (oculta) visiveis.delete(id)
+    else visiveis.add(id)
+    return true
+  }
+  const { error } = await createAdminClient()
+    .from("koru_chat_conversations")
+    .update({ is_hidden: oculta, hidden_at: oculta ? new Date().toISOString() : null })
+    .eq("id", id)
+  return !error
+}

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server"
 import { createAdminClient } from "@/lib/supabase/admin"
-import { revalidatePublicSite } from "@/lib/revalidate"
+// Escrita saiu desta rota: a troca de imagens é feita só por /api/admin/imagens (P5, ADM-03).
 
 const META_FILE = ".prompts.json"
 const BUCKET = "gallery"
@@ -29,14 +29,6 @@ async function readMeta(supabase: ReturnType<typeof createAdminClient>): Promise
   }
 }
 
-async function writeMeta(supabase: ReturnType<typeof createAdminClient>, meta: MetaMap) {
-  const blob = new Blob([JSON.stringify(meta, null, 2)], { type: "application/json" })
-  await supabase.storage.from(BUCKET).upload(META_FILE, blob, {
-    contentType: "application/json",
-    upsert: true,
-  })
-}
-
 // GET - fetch all metadata or one by name
 export async function GET(req: NextRequest) {
   const supabase = createAdminClient()
@@ -55,47 +47,4 @@ export async function GET(req: NextRequest) {
     metadata[key] = { prompt: val.prompt ?? "", tags: val.tags ?? [] }
   }
   return NextResponse.json({ metadata })
-}
-
-// POST - save prompt and/or tags for an image (merges, does not replace)
-export async function POST(req: NextRequest) {
-  const supabase = createAdminClient()
-  const body = await req.json()
-  const { name, prompt, tags } = body
-
-  if (!name) {
-    return NextResponse.json({ error: "name is required" }, { status: 400 })
-  }
-
-  const meta = await readMeta(supabase)
-  if (!meta[name]) meta[name] = {}
-  if (prompt !== undefined) meta[name].prompt = prompt
-  if (tags !== undefined) meta[name].tags = tags
-
-  // Clean up empty entries
-  const entry = meta[name]
-  if (!entry.prompt && !entry.tags?.length) {
-    delete meta[name]
-  }
-
-  await writeMeta(supabase, meta)
-  revalidatePublicSite()
-  return NextResponse.json({ ok: true })
-}
-
-// DELETE - remove metadata when image is deleted
-export async function DELETE(req: NextRequest) {
-  const supabase = createAdminClient()
-  const { name } = await req.json()
-
-  if (!name) {
-    return NextResponse.json({ error: "name is required" }, { status: 400 })
-  }
-
-  const meta = await readMeta(supabase)
-  delete meta[name]
-  await writeMeta(supabase, meta)
-
-  revalidatePublicSite()
-  return NextResponse.json({ ok: true })
 }

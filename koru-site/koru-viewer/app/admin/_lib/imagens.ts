@@ -1,0 +1,110 @@
+import "server-only"
+
+import type { UsoImagem } from "@/lib/contracts"
+import { CORES_OBRA, characters, characterOrder, coresDoPersonagem } from "@/lib/characters"
+import { CATALOGO } from "@/lib/navigation"
+import { isOffline } from "@/lib/offline"
+import { createAdminClient } from "@/lib/supabase/admin"
+import { chaveImagem, memoria } from "./memoria"
+
+/*
+ * Imagens do site num lugar só (ADM-03): capas, personagens, home e galeria.
+ * Cada uso tem um bucket (os mesmos do leitor). Trocar ou tirar uma imagem
+ * nunca apaga: a anterior vai para `.arquivo/` no mesmo bucket e o toast
+ * oferece "Desfazer" (HEU-03). Sem imagem, o leitor usa a capa gerada.
+ */
+
+export const BUCKET: Record<UsoImagem, string> = {
+  capa: "card-images",
+  personagem: "characters",
+  home: "banners",
+  galeria: "gallery",
+}
+
+export const PASTA_ARQUIVO = ".arquivo"
+
+export const TITULO_USO: Record<UsoImagem, string> = {
+  capa: "Capas dos textos",
+  personagem: "Personagens",
+  home: "Home do site",
+  galeria: "Galeria",
+}
+
+export interface ItemImagem {
+  chave: string
+  titulo: string
+  /** Cores da capa gerada (fallback). */
+  cores: readonly [string, string]
+  url: string | null
+}
+
+const HOME = [
+  { chave: "home-livro", titulo: "Cartão do Livro", cores: CORES_OBRA.livro },
+  { chave: "home-contos", titulo: "Cartão dos Contos", cores: CORES_OBRA.mundo },
+  { chave: "home-mundo", titulo: "Cartão do Mundo", cores: CORES_OBRA.biblia },
+] as const
+
+/** Nome do arquivo no bucket para a chave (sem extensão). */
+export function baseArquivo(uso: UsoImagem, chave: string) {
+  return uso === "personagem" ? `${chave}-retrato` : chave
+}
+
+async function arquivosNoBucket(uso: UsoImagem): Promise<Map<string, string>> {
+  const mapa = new Map<string, string>()
+  if (isOffline()) return mapa
+  try {
+    const admin = createAdminClient()
+    const { data } = await admin.storage.from(BUCKET[uso]).list("", { limit: 1000 })
+    const base = process.env.NEXT_PUBLIC_SUPABASE_URL
+    for (const f of data ?? []) {
+      if (!f.id || f.name.startsWith(".")) continue
+      const semExt = f.name.replace(/\.[^.]+$/, "")
+      const v = f.updated_at ? `?v=${Date.parse(f.updated_at)}` : ""
+      mapa.set(semExt, `${base}/storage/v1/object/public/${BUCKET[uso]}/${encodeURIComponent(f.name)}${v}`)
+    }
+  } catch {
+    /* sem banco: todas caem na capa gerada */
+  }
+  return mapa
+}
+
+export async function itensDe(uso: UsoImagem): Promise<ItemImagem[]> {
+  const arquivos = await arquivosNoBucket(uso)
+  const url = (chave: string) => arquivos.get(baseArquivo(uso, chave)) ?? null
+
+  if (uso === "capa") {
+    return [...CATALOGO.livro, ...CATALOGO.contos, ...CATALOGO.biblia].map((o) => {
+      const chave = o.slug.replace("/", "-")
+      return { chave, titulo: o.titulo, cores: o.cores, url: url(chave) }
+    })
+  }
+  if (uso === "personagem") {
+    return characterOrder.map((slug) => ({
+      chave: slug,
+      titulo: characters[slug]?.name ?? slug,
+      cores: coresDoPersonagem(slug)?.capa ?? CORES_OBRA.mundo,
+      url: url(slug),
+    }))
+  }
+  if (uso === "home") return HOME.map((h) => ({ ...h, url: url(h.chave) }))
+
+  // Galeria: o que estiver no bucket (e, offline, o que foi enviado nesta sessão).
+  const chaves = new Set(arquivos.keys())
+  if (isOffline()) {
+    for (const [k, v] of memoria().imagens) {
+      if (k.startsWith("galeria:") && !v.arquivada) chaves.add(k.slice(8))
+    }
+  }
+  return [...chaves].map((chave) => ({ chave, titulo: chave.replace(/-/g, " "), cores: CORES_OBRA.mundo, url: url(chave) }))
+}
+
+/** Offline: a chave tem imagem enviada nesta sessão? */
+export function temImagemTeste(uso: UsoImagem, chave: string) {
+  if (!isOffline()) return false
+  const m = memoria().imagens.get(chaveImagem(uso, chave))
+  return Boolean(m && !m.arquivada)
+}
+
+export function ehUso(v: string): v is UsoImagem {
+  return v === "capa" || v === "personagem" || v === "home" || v === "galeria"
+}

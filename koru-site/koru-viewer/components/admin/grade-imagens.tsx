@@ -1,0 +1,166 @@
+"use client"
+
+import * as React from "react"
+import Image from "next/image"
+import { useRouter } from "next/navigation"
+
+import type { UsoImagem } from "@/lib/contracts"
+import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { Button } from "@/components/ui/button"
+import { toast } from "@/components/ui/toast"
+import { cn } from "@/lib/utils"
+
+/*
+ * Grade de imagens (ADM-03). Tocar num item abre a escolha do arquivo e,
+ * escolhido, a troca acontece sozinha: porta → tipo → item → arquivo = 4
+ * toques. Sem imagem, aparece a capa gerada (é ela que o leitor mostra).
+ */
+
+export interface ItemGrade {
+  chave: string
+  titulo: string
+  cores: readonly [string, string]
+  url: string | null
+}
+
+const ACEITA = "image/jpeg,image/png,image/webp,image/avif"
+
+async function chamar(metodo: "POST" | "DELETE" | "PATCH", corpo: FormData | object) {
+  const res = await fetch("/api/admin/imagens", {
+    method: metodo,
+    body: corpo instanceof FormData ? corpo : JSON.stringify(corpo),
+    headers: corpo instanceof FormData ? undefined : { "Content-Type": "application/json" },
+  })
+  const dados = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(dados.error ?? "Não deu para concluir. Tente de novo.")
+  return dados as { arquivada?: string | null }
+}
+
+export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoImagem; itens: ItemGrade[]; permitirNova?: boolean }) {
+  const router = useRouter()
+  const [previas, setPrevias] = React.useState<Record<string, string | null>>({})
+  const [ocupado, setOcupado] = React.useState<string | null>(null)
+
+  async function trocar(chave: string, arquivo: File | undefined) {
+    if (!arquivo || ocupado) return
+    setOcupado(chave)
+    const form = new FormData()
+    form.set("uso", uso)
+    form.set("chave", chave)
+    form.set("arquivo", arquivo)
+    const local = URL.createObjectURL(arquivo)
+    try {
+      const { arquivada } = await chamar("POST", form)
+      setPrevias((p) => ({ ...p, [chave]: local }))
+      router.refresh()
+      toast.sucesso("Imagem trocada.", {
+        desfazer: () => void desfazer(chave, arquivada ?? null),
+      })
+    } catch (e) {
+      URL.revokeObjectURL(local)
+      toast.erro((e as Error).message)
+    } finally {
+      setOcupado(null)
+    }
+  }
+
+  async function tirar(chave: string) {
+    setOcupado(chave)
+    try {
+      const { arquivada } = await chamar("DELETE", { uso, chave })
+      setPrevias((p) => ({ ...p, [chave]: null }))
+      router.refresh()
+      toast.sucesso("Imagem tirada. Volta a capa gerada.", { desfazer: () => void desfazer(chave, arquivada ?? null) })
+    } catch (e) {
+      toast.erro((e as Error).message)
+    } finally {
+      setOcupado(null)
+    }
+  }
+
+  async function desfazer(chave: string, arquivada: string | null) {
+    try {
+      await chamar("PATCH", { uso, chave, arquivada })
+      setPrevias((p) => {
+        const resto = { ...p }
+        delete resto[chave]
+        return resto
+      })
+      router.refresh()
+      toast.aviso("Desfeito.")
+    } catch (e) {
+      toast.erro((e as Error).message)
+    }
+  }
+
+  function novaChave() {
+    return `cena-${Date.now().toString(36)}`
+  }
+
+  return (
+    <ul className="grid grid-cols-2 gap-x-2.5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
+      {permitirNova && (
+        <li>
+          <label className="group flex cursor-pointer flex-col gap-1.5">
+            <span className="flex aspect-[2/3] items-center justify-center rounded-sm border border-dashed border-ink bg-mist-50 text-ui font-bold group-hover:bg-mist-100 group-has-[:focus-visible]:outline-2 group-has-[:focus-visible]:outline-offset-2 group-has-[:focus-visible]:outline-ink">
+              + Adicionar
+            </span>
+            <span className="text-ui">Nova imagem</span>
+            <input
+              type="file"
+              accept={ACEITA}
+              className="sr-only"
+              onChange={(e) => {
+                void trocar(novaChave(), e.target.files?.[0])
+                e.target.value = ""
+              }}
+            />
+          </label>
+        </li>
+      )}
+      {itens.map((item) => {
+        const previa = item.chave in previas ? previas[item.chave] : item.url
+        const id = `img-${item.chave}`
+        return (
+          <li key={item.chave} className="flex flex-col gap-1.5">
+            <label htmlFor={id} className="group flex cursor-pointer flex-col gap-1.5" aria-busy={ocupado === item.chave || undefined}>
+              <span
+                className={cn(
+                  "relative block aspect-[2/3] overflow-hidden rounded-sm border border-ink",
+                  "group-has-[:focus-visible]:outline-2 group-has-[:focus-visible]:outline-offset-2 group-has-[:focus-visible]:outline-ink"
+                )}
+              >
+                {previa ? (
+                  <Image src={previa} alt="" fill unoptimized sizes="(min-width: 992px) 25vw, 50vw" className="object-cover" />
+                ) : (
+                  <CapaGranulada slug={item.chave} a={item.cores[0]} b={item.cores[1]} className="size-full" />
+                )}
+                {ocupado === item.chave && (
+                  <span className="absolute inset-x-0 bottom-0 bg-ink-soft px-2 py-1 text-caption text-paper">Enviando…</span>
+                )}
+              </span>
+              <span className="font-serif text-obra font-bold md:font-normal md:wght-hover">{item.titulo}</span>
+              <span className="sr-only">{previa ? ": trocar imagem" : ": enviar imagem (agora com a capa gerada)"}</span>
+              <input
+                id={id}
+                type="file"
+                accept={ACEITA}
+                className="sr-only"
+                disabled={ocupado !== null}
+                onChange={(e) => {
+                  void trocar(item.chave, e.target.files?.[0])
+                  e.target.value = ""
+                }}
+              />
+            </label>
+            {previa && (
+              <Button variant="secundaria" size="compacto" className="self-start" onClick={() => tirar(item.chave)}>
+                Tirar imagem
+              </Button>
+            )}
+          </li>
+        )
+      })}
+    </ul>
+  )
+}

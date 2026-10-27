@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server"
 import { createAdminClient } from "@/lib/supabase/admin"
 import { readLocalState, writeLocalState } from "@/lib/local-state"
 import { revalidatePublicSite } from "@/lib/revalidate"
+import { erroHumano, exigirAdmin } from "@/lib/production-guard"
 
 export const revalidate = 30
 
@@ -34,31 +35,30 @@ export async function GET() {
 }
 
 export async function PATCH(req: NextRequest) {
-  const { key, value } = await req.json()
-  if (!key) return NextResponse.json({ error: "key is required" }, { status: 400 })
+  const negado = await exigirAdmin()
+  if (negado) return negado
+  const { key, value } = await req.json().catch(() => ({}))
+  if (typeof key !== "string" || !key || typeof value !== "string") {
+    return erroHumano("Não reconheci este texto. Recarregue a página e tente de novo.")
+  }
 
   // Try local file first (no-op in production, where FS is read-only)
   const localOk = writeLocalState(key, value)
 
   // Try Supabase
   let supabaseOk = false
-  let supabaseError: string | null = null
   try {
     const admin = createAdminClient()
     const { error } = await admin.from("site_content").upsert({ key, value }, { onConflict: "key" })
-    if (error) supabaseError = error.message
-    else supabaseOk = true
-  } catch (e) {
-    supabaseError = e instanceof Error ? e.message : String(e)
+    supabaseOk = !error
+  } catch {
+    /* sem banco: vale o arquivo local (só em desenvolvimento) */
   }
 
   if (!localOk && !supabaseOk) {
-    return NextResponse.json(
-      { error: "Falha ao persistir", supabaseError, hint: "Local FS bloqueado (prod) e Supabase falhou. Verifique tabela site_content e SUPABASE_SERVICE_ROLE_KEY." },
-      { status: 500 }
-    )
+    return erroHumano("Não deu para salvar agora. Tente de novo em instantes.", 500)
   }
 
   revalidatePublicSite()
-  return NextResponse.json({ ok: true, localOk, supabaseOk, supabaseError })
+  return NextResponse.json({ ok: true })
 }

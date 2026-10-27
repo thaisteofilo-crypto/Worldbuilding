@@ -1,0 +1,85 @@
+"use client"
+
+import * as React from "react"
+
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
+import { Label } from "@/components/ui/label"
+import { toast } from "@/components/ui/toast"
+
+/*
+ * Configurações: só a chave da IA das perguntas ao mundo. Testar é 1 toque.
+ * Trocar a chave pela tela só existe no computador de edição; no site no ar
+ * ela fica nas variáveis da hospedagem.
+ */
+
+const validarChave = (v: string) =>
+  !v.trim() ? "Cole a chave." : v.trim().startsWith("sk-ant-") ? null : "A chave começa com sk-ant-. Confira e cole de novo."
+
+export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolean }) {
+  const [chave, setChave] = React.useState("")
+  const [erro, setErro] = React.useState<string | null>(null)
+
+  async function testar() {
+    const res = await fetch("/api/settings/test", { method: "POST" })
+    const dados = await res.json().catch(() => ({}))
+    if (res.ok && dados.ok) toast.sucesso("A IA respondeu. Está tudo certo.")
+    else toast.erro(dados.error ?? "A IA não respondeu. Confira a chave e teste de novo.")
+  }
+
+  async function salvar(e: React.FormEvent) {
+    e.preventDefault()
+    const problema = validarChave(chave)
+    setErro(problema)
+    if (problema) return
+    const res = await fetch("/api/settings", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ apiKey: chave.trim() }),
+    })
+    const dados = await res.json().catch(() => ({}))
+    if (!res.ok) {
+      toast.erro(dados.error ?? "Não deu para salvar. Tente de novo.")
+      return
+    }
+    setChave("")
+    toast.sucesso("Chave salva. Reinicie o servidor para usar a nova.")
+  }
+
+  return (
+    <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-3 border-b border-ink pb-6 sm:flex-row sm:items-center">
+        <p className="flex flex-1 items-center gap-2 text-ui">
+          <span
+            aria-hidden="true"
+            className={ligada ? "size-3 rounded-full border border-ink bg-pinho" : "size-3 rounded-full border border-ink bg-coral"}
+          />
+          <span>
+            IA das perguntas ao mundo: <span className="font-bold">{ligada ? "ligada" : "desligada"}</span>
+          </span>
+        </p>
+        <Button variant="secundaria" onClick={testar}>
+          Testar agora
+        </Button>
+      </div>
+
+      {podeTrocar && (
+        <form onSubmit={salvar} className="flex flex-col gap-3" noValidate>
+          <Label htmlFor="chave-ia">Nova chave da IA</Label>
+          <Input
+            id="chave-ia"
+            type="password"
+            autoComplete="off"
+            value={chave}
+            onChange={(e) => setChave(e.target.value)}
+            validar={validarChave}
+            erro={erro}
+          />
+          <Button type="submit" variant="secundaria" className="self-start">
+            Salvar chave
+          </Button>
+        </form>
+      )}
+    </div>
+  )
+}

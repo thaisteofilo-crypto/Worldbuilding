@@ -1,26 +1,33 @@
-import { cookies } from 'next/headers'
-import { redirect } from 'next/navigation'
-import { AdminShell } from './_shell'
-import { isOffline } from '@/lib/offline'
+import type { Metadata } from "next"
+import { redirect } from "next/navigation"
 
-export default async function AdminLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
-  // KORU_OFFLINE=1 (só em dev): admin aberto para verificação local.
-  if (isOffline()) return <AdminShell>{children}</AdminShell>
+import { AdminNav } from "@/components/admin/admin-nav"
+import { isAdmin } from "@/lib/auth/require-admin"
 
-  const cookieStore = await cookies()
-  const token = process.env.ADMIN_TOKEN
-  if (!token) {
-    redirect('/admin/login')
-  }
-  const adminCookie = cookieStore.get('koru-admin')
+export const metadata: Metadata = {
+  title: { default: "Admin", template: "%s · Admin Korú" },
+  robots: { index: false, follow: false },
+}
 
-  if (adminCookie?.value !== token) {
-    redirect('/admin/login')
-  }
+/*
+ * Admin: um login só (o da autora, com papel admin, contrato P6) e 3 portas.
+ * Sem papel de admin, volta para /entrar e depois retorna para cá.
+ */
+export default async function AdminLayout({ children }: { children: React.ReactNode }) {
+  if (!(await isAdmin())) redirect("/entrar?next=/admin")
 
-  return <AdminShell>{children}</AdminShell>
+  return (
+    <div className="min-h-svh bg-paper text-ink">
+      <a
+        href="#admin-conteudo"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-sm focus:bg-paper focus:px-3 focus:py-2"
+      >
+        Pular para o conteúdo
+      </a>
+      <AdminNav />
+      <main id="admin-conteudo" className="mx-auto w-full max-w-[960px] px-[var(--gutter)] pb-24 pt-6 sm:px-5 sm:pt-10">
+        {children}
+      </main>
+    </div>
+  )
 }
