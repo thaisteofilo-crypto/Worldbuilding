@@ -1,42 +1,26 @@
-import { NextRequest, NextResponse } from 'next/server'
-import { createServerClient } from '@supabase/ssr'
+import { NextRequest, NextResponse } from "next/server"
+import { createRouteClient } from "@/lib/supabase/route"
 
+/** Login único (leitora ou autora). O papel de admin vem do banco. */
 export async function POST(req: NextRequest) {
   try {
-    const { email, password } = await req.json()
+    const body = (await req.json().catch(() => null)) as { email?: unknown; password?: unknown } | null
+    const email = typeof body?.email === "string" ? body.email.trim() : ""
+    const password = typeof body?.password === "string" ? body.password : ""
 
     if (!email || !password) {
-      return NextResponse.json({ error: 'Email e senha são obrigatórios' }, { status: 400 })
+      return NextResponse.json({ error: "Preencha e-mail e senha." }, { status: 400 })
     }
 
-    // Cria a resposta primeiro; o Supabase escreve os cookies de sessão nela
     const response = NextResponse.json({ ok: true })
-
-    const supabase = createServerClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-      {
-        cookies: {
-          getAll() {
-            return req.cookies.getAll()
-          },
-          setAll(cookiesToSet) {
-            cookiesToSet.forEach(({ name, value, options }) => {
-              response.cookies.set(name, value, options)
-            })
-          },
-        },
-      }
-    )
-
+    const supabase = createRouteClient(req, response)
     const { error } = await supabase.auth.signInWithPassword({ email, password })
 
     if (error) {
-      return NextResponse.json({ error: 'Email ou senha incorretos' }, { status: 401 })
+      return NextResponse.json({ error: "E-mail ou senha não conferem." }, { status: 401 })
     }
-
     return response
   } catch {
-    return NextResponse.json({ error: 'Serviço indisponível.' }, { status: 503 })
+    return NextResponse.json({ error: "O serviço de contas está fora do ar. Tente daqui a pouco." }, { status: 503 })
   }
 }

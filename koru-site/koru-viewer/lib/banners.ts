@@ -1,4 +1,6 @@
-import { createAdminClient } from "./supabase/admin"
+import "server-only"
+
+import { createAdminDb as createAdminClient } from "./supabase/admin"
 
 const HOME_SLOTS = ["hero", "hero-video", "personagens", "personagens-video", "biblia", "biblia-video", "livro", "livro-video", "contos", "contos-video", "footer", "footer-video"]
 const BIBLIA_PAGE_SLUGS = ["manifesto", "parte-00", "parte-01", "parte-02", "parte-03", "parte-04", "parte-05", "parte-06", "parte-07", "parte-08", "glossario-de-koru", "glossario-de-lugares"]

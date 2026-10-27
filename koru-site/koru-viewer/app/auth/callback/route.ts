@@ -1,42 +1,21 @@
-import { NextRequest, NextResponse } from 'next/server'
-import { createServerClient } from '@supabase/ssr'
+import { NextRequest, NextResponse } from "next/server"
+import { caminhoSeguro, createRouteClient } from "@/lib/supabase/route"
 
 /**
- * Callback do OAuth (Google) e do magic-link do Supabase.
- * Troca o code por uma sessão e redireciona para `next`.
+ * Callback do OAuth (Google) e da confirmação de e-mail do Supabase.
+ * Troca o code por uma sessão e volta para `next` (só caminho interno).
  */
 export async function GET(req: NextRequest) {
   const { searchParams, origin } = new URL(req.url)
-  const code = searchParams.get('code')
-  const next = searchParams.get('next') ?? '/'
+  const code = searchParams.get("code")
+  const next = caminhoSeguro(searchParams.get("next"))
 
   if (code) {
     const response = NextResponse.redirect(`${origin}${next}`)
-
-    const supabase = createServerClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-      {
-        cookies: {
-          getAll() {
-            return req.cookies.getAll()
-          },
-          setAll(cookiesToSet) {
-            cookiesToSet.forEach(({ name, value, options }) => {
-              response.cookies.set(name, value, options)
-            })
-          },
-        },
-      }
-    )
-
+    const supabase = createRouteClient(req, response)
     const { error } = await supabase.auth.exchangeCodeForSession(code)
-
-    if (!error) {
-      return response
-    }
+    if (!error) return response
   }
 
-  // Falha no callback — volta para /entrar com aviso
   return NextResponse.redirect(`${origin}/entrar?error=callback`)
 }

@@ -2,19 +2,58 @@ import path from "path"
 import { fileURLToPath } from "url"
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const isProd = process.env.NODE_ENV === "production"
+
+/*
+ * Host do Supabase sempre derivado de NEXT_PUBLIC_SUPABASE_URL (SEG-03):
+ * nada de hostname fixo. Sem a variável (dev offline), a CSP fica só em 'self'.
+ */
+function hostSupabase() {
+  try {
+    return new URL(process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").host || null
+  } catch {
+    return null
+  }
+}
+const SUPABASE_HOST = hostSupabase()
+const supabaseOrigin = SUPABASE_HOST ? `https://${SUPABASE_HOST}` : ""
+// Uploads TUS de áudio vão direto ao host de storage do projeto.
+const storageOrigin = SUPABASE_HOST ? `https://${SUPABASE_HOST.replace(".supabase.co", ".storage.supabase.co")}` : ""
+const supabaseWs = SUPABASE_HOST ? `wss://${SUPABASE_HOST}` : ""
+
+const csp = [
+  "default-src 'self'",
+  // Next injeta scripts inline de hidratação; 'unsafe-eval' só em dev (HMR).
+  `script-src 'self' 'unsafe-inline'${isProd ? "" : " 'unsafe-eval'"}`,
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self' data:",
+  `img-src 'self' data: blob: ${supabaseOrigin}`.trim(),
+  `media-src 'self' blob: ${supabaseOrigin}`.trim(),
+  `connect-src 'self' ${supabaseOrigin} ${storageOrigin} ${supabaseWs}`.trim(),
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
+  "frame-src 'none'",
+  "frame-ancestors 'none'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self' https://accounts.google.com " + supabaseOrigin,
+  isProd ? "upgrade-insecure-requests" : "",
+  "report-uri /api/e?csp=1",
+  "report-to csp",
+]
+  .filter(Boolean)
+  .join("; ")
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   compress: true,
+  poweredByHeader: false,
   productionBrowserSourceMaps: false,
   images: {
     formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "aaegowtthdgvbidmggct.supabase.co",
-      },
-    ],
+    remotePatterns: SUPABASE_HOST
+      ? [{ protocol: "https", hostname: SUPABASE_HOST, pathname: "/storage/v1/object/public/**" }]
+      : [],
   },
   experimental: {
     optimizePackageImports: [
@@ -40,44 +79,41 @@ const nextConfig = {
       {
         source: "/:path*",
         headers: [
-          { key: "X-Frame-Options", value: "DENY" },
+          { key: "Content-Security-Policy", value: csp },
+          { key: "Reporting-Endpoints", value: 'csp="/api/e?csp=1"' },
           { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "X-XSS-Protection", value: "1; mode=block" },
+          { key: "X-Frame-Options", value: "DENY" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           {
-            key: "Content-Security-Policy",
-            value: [
-              "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
-              "style-src 'self' 'unsafe-inline'",
-              "font-src 'self' data: https://fonts.gstatic.com",
-              "img-src 'self' data: https://*.supabase.co",
-              "connect-src 'self' https://*.supabase.co",
-            ].join("; "),
+            key: "Permissions-Policy",
+            value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()",
           },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+          ...(isProd
+            ? [{ key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" }]
+            : []),
         ],
+      },
+      {
+        // Ingestão e revalidação nunca ficam em cache.
+        source: "/api/:path(e|revalidate)",
+        headers: [{ key: "Cache-Control", value: "no-store" }],
       },
     ]
 
     // Aggressive immutable caching só em produção. Em dev quebra o HMR
     // e faz o browser servir chunks JS antigos (stale).
-    if (process.env.NODE_ENV !== "production") {
-      return securityHeaders
-    }
+    if (!isProd) return securityHeaders
 
     return [
       ...securityHeaders,
       {
         source: "/_next/static/:path*",
-        headers: [
-          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
-        ],
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
         source: "/:all*(svg|jpg|jpeg|png|gif|webp|avif|ico|woff|woff2|ttf|otf)",
-        headers: [
-          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
-        ],
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
     ]
   },

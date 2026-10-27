@@ -1,29 +1,45 @@
 name: Supabase Keep-Alive
 
 # Projetos Supabase no plano gratuito pausam após ~7 dias sem atividade no banco.
-# Esta rotina faz uma query real (que toca o Postgres) todo dia, reiniciando o timer.
-# Também pode ser disparada manualmente na aba Actions do GitHub.
+# Esta rotina chama a função public.registrar_keepalive() do projeto novo
+# (supabase/migrations): toca o Postgres, reinicia o timer e deixa o carimbo
+# que a linha de saúde do admin mostra. Também roda manualmente na aba Actions.
+#
+# Segredos do repositório (Settings → Secrets and variables → Actions):
+#   SUPABASE_URL       https://<ref>.supabase.co   (o projeto NOVO)
+#   SUPABASE_ANON_KEY  chave anon (pública) do projeto novo
 
 on:
   schedule:
     - cron: "17 8 * * *" # todo dia às 08:17 UTC (~05:17 no horário de Brasília)
   workflow_dispatch: {}
 
+permissions:
+  contents: read
+
 jobs:
   ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Query no banco (mantém o projeto ativo)
+      - name: Registrar visita no banco (mantém o projeto ativo)
         run: |
-          code=$(curl -s -o /tmp/resp -w "%{http_code}" --max-time 30 \
-            "${SUPABASE_URL}/rest/v1/characters?select=id&limit=1" \
+          if [ -z "${SUPABASE_URL}" ] || [ -z "${SUPABASE_ANON_KEY}" ]; then
+            echo "::error::Faltam os segredos SUPABASE_URL e SUPABASE_ANON_KEY do projeto novo."
+            exit 1
+          fi
+          echo "Projeto: ${SUPABASE_URL#https://}"
+          code=$(curl -s -o /tmp/resp -w "%{http_code}" --max-time 30 -X POST \
+            "${SUPABASE_URL}/rest/v1/rpc/registrar_keepalive" \
             -H "apikey: ${SUPABASE_ANON_KEY}" \
-            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
+            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
+            -H "Content-Type: application/json" \
+            -d '{}')
           echo "HTTP $code"
           cat /tmp/resp
           echo ""
           if [ "$code" != "200" ]; then
-            echo "::error::Keep-alive falhou (HTTP $code). O projeto pode estar pausado ou com problema."
+            echo "::error::Keep-alive falhou (HTTP $code). O projeto pode estar pausado ou sem as migrations."
             exit 1
           fi
           echo "Keep-alive OK — banco respondeu."

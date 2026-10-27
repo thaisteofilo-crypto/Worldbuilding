@@ -1,32 +1,58 @@
 import "server-only"
 
 /*
- * STUB P0 → dono na onda 1: P6 (segurança).
- * Assinatura final congelada: `requireAdmin()` e `isAdmin()`.
- * A P6 implementa com getClaims() + profiles.role = 'admin'.
- * Retorno neutro: nega tudo. Exceção: KORU_OFFLINE=1 em desenvolvimento
- * (nunca em produção) libera, para o admin abrir sem Supabase.
+ * Autorização da autora (SEG-02). Um único login: a conta Supabase com
+ * profiles.role = 'admin'. Sem cookie estático, sem segunda senha.
+ * Decide com getClaims() (assinatura do JWT validada), nunca getSession().
+ * KORU_OFFLINE=1 em desenvolvimento (nunca em produção) libera, para o
+ * admin abrir sem Supabase.
  */
 
+import { cache } from "react"
 import { isOffline } from "@/lib/offline"
+import { createClient } from "@/lib/supabase/server"
 
 export interface SessaoAdmin {
   userId: string
   email: string | null
 }
 
-/** Erro lançado quando quem chama não é admin. Handlers devolvem 403. */
+/** Erro lançado quando quem chama não é admin. Handlers devolvem `status`. */
 export class AcessoNegado extends Error {
-  constructor(mensagem = "Você não tem acesso a esta área.") {
+  /** 401 sem login; 403 logada sem papel de admin. */
+  readonly status: 401 | 403
+
+  constructor(mensagem = "Você não tem acesso a esta área.", status: 401 | 403 = 403) {
     super(mensagem)
     this.name = "AcessoNegado"
+    this.status = status
   }
 }
 
+const verificar = cache(async (): Promise<SessaoAdmin> => {
+  if (isOffline()) return { userId: "offline", email: null }
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    throw new AcessoNegado()
+  }
+
+  const supabase = await createClient()
+  const { data, error } = await supabase.auth.getClaims()
+  const sub = data?.claims?.sub
+  if (error || typeof sub !== "string") {
+    throw new AcessoNegado("Entre com a sua conta para continuar.", 401)
+  }
+
+  // A própria leitora lê o próprio perfil (RLS); só o banco muda o papel.
+  const { data: perfil } = await supabase.from("profiles").select("role").eq("id", sub).maybeSingle()
+  if (perfil?.role !== "admin") throw new AcessoNegado()
+
+  const email = data?.claims?.email
+  return { userId: sub, email: typeof email === "string" ? email : null }
+})
+
 /** Garante que a requisição é de uma admin; senão lança AcessoNegado. */
 export async function requireAdmin(): Promise<SessaoAdmin> {
-  if (isOffline()) return { userId: "offline", email: null }
-  throw new AcessoNegado()
+  return verificar()
 }
 
 /** Versão sem exceção, para decidir o que mostrar. */
@@ -37,4 +63,15 @@ export async function isAdmin(): Promise<boolean> {
   } catch {
     return false
   }
+}
+
+/**
+ * Para Route Handlers: transforma AcessoNegado em resposta JSON com mensagem
+ * humana (sem código na frase). Devolve null para outros erros.
+ *
+ *   try { await requireAdmin() } catch (e) { return respostaAcessoNegado(e) ?? erro500 }
+ */
+export function respostaAcessoNegado(erro: unknown): Response | null {
+  if (!(erro instanceof AcessoNegado)) return null
+  return Response.json({ error: erro.message }, { status: erro.status })
 }

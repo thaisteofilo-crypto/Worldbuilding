@@ -1,18 +1,93 @@
 import "server-only"
 
 /*
- * STUB P0 → dono na onda 1: P6.
- * Assinaturas finais congeladas. A P6 lê `audio_tracks` (uma publicada por
- * documento) e gera signed URL com cacheLife de 5 h (AUD-03).
- * Retorno neutro: nenhuma faixa (o botão "Ouvir" da P2 não aparece).
+ * Áudio (AUD-03). Bucket `audio` privado; caminho versionado
+ * <secao>/<doc>/<versão>.m4a, nunca sobrescrito (cacheControl de 1 ano).
+ * A leitora recebe uma signed URL de 6 h gerada no servidor e reutilizada
+ * por 5 h (cache por obra), para o CDN do Storage servir do cache.
+ * Upload: TUS direto do navegador da autora para o Storage (só admin pela
+ * policy), depois finalizarUploadAudio() confere o arquivo e marca "pronto".
  */
 
-import type { FaixaAudio } from "@/lib/contracts"
+import { unstable_cache } from "next/cache"
+import { requireAdmin } from "@/lib/auth/require-admin"
+import { getObra } from "./catalog"
+import type { FaixaAudio, MapaParagrafos } from "@/lib/contracts"
+import { isOffline } from "@/lib/offline"
+import { revalidarAudio } from "@/lib/revalidate"
+import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
+import type { Json } from "@/lib/supabase/database.types"
+
+const BUCKET = "audio"
+const VALIDADE_URL_S = 6 * 60 * 60
+const CACHE_S = 5 * 60 * 60
+const SLUG = /^(livro|contos|biblia)\/[a-z0-9-]+$/
+/** Acima disso o envio precisa ser TUS (resumable). */
+export const LIMITE_UPLOAD_SIMPLES = 6 * 1024 * 1024
+/** Tamanho máximo aceito para um arquivo de narração. */
+export const LIMITE_AUDIO_BYTES = 200 * 1024 * 1024
+/** Cabeçalho de cache dos arquivos de áudio (caminho imutável). */
+export const CACHE_CONTROL_AUDIO = "31536000"
+
+function mapaValido(mapa: Json | null): MapaParagrafos | null {
+  if (!Array.isArray(mapa)) return null
+  const ok = mapa.every(
+    (t) =>
+      t !== null &&
+      typeof t === "object" &&
+      !Array.isArray(t) &&
+      typeof t.paragrafo === "string" &&
+      /^p-\d+$/.test(t.paragrafo) &&
+      typeof t.inicio === "number" &&
+      typeof t.fim === "number"
+  )
+  return ok ? (mapa as unknown as MapaParagrafos) : null
+}
+
+function mimeDoContrato(mime: string): FaixaAudio["mime"] {
+  return mime === "audio/mpeg" || mime === "audio/aac" ? mime : "audio/mp4"
+}
+
+const faixaEmCache = unstable_cache(
+  async (slug: string): Promise<FaixaAudio | null> => {
+    const db = createAdminDb()
+    const { data: faixa } = await db
+      .from("audio_tracks")
+      .select("id, slug, caminho, mime, duracao, versao, mapa")
+      .eq("slug", slug)
+      .eq("estado", "publicada")
+      .maybeSingle()
+    if (!faixa || !faixa.duracao) return null
+
+    const { data: assinada } = await db.storage.from(BUCKET).createSignedUrl(faixa.caminho, VALIDADE_URL_S)
+    if (!assinada?.signedUrl) return null
+
+    return {
+      id: faixa.id,
+      slug: faixa.slug,
+      url: assinada.signedUrl,
+      mime: mimeDoContrato(faixa.mime),
+      duracao: Number(faixa.duracao),
+      versao: faixa.versao,
+      publicada: true,
+      mapa: mapaValido(faixa.mapa),
+    }
+  },
+  ["audio:faixa:v1"],
+  { revalidate: CACHE_S, tags: ["audio"] }
+)
 
 /** Faixa publicada da obra, com signed URL; null quando não há áudio. */
 export async function getFaixa(slug: string): Promise<FaixaAudio | null> {
-  void slug
-  return null
+  if (!SLUG.test(slug) || isOffline() || !supabaseConfigurado()) return null
+  try {
+    // A obra precisa estar no ar para a leitora ouvir.
+    const obra = await getObra(slug)
+    if (!obra || obra.estado !== "no_ar") return null
+    return await faixaEmCache(slug)
+  } catch {
+    return null
+  }
 }
 
 export interface UploadAudio {
@@ -23,8 +98,145 @@ export interface UploadAudio {
   versao: number
 }
 
-/** Prepara um upload TUS (só admin). null quando indisponível. */
+/**
+ * Prepara um upload TUS (só admin). Cria a linha da nova versão em
+ * "enviando" e devolve o endpoint resumable do Storage. O navegador da
+ * autora envia com o próprio token (a policy só deixa admin gravar) e
+ * `x-upsert: false` (nunca sobrescreve). null quando indisponível.
+ */
 export async function prepararUploadAudio(slug: string): Promise<UploadAudio | null> {
-  void slug
-  return null
+  const sessao = await requireAdmin()
+  if (!SLUG.test(slug) || isOffline() || !supabaseConfigurado()) return null
+
+  const db = createAdminDb()
+  const { data: ultima } = await db
+    .from("audio_tracks")
+    .select("versao")
+    .eq("slug", slug)
+    .order("versao", { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  const versao = (ultima?.versao ?? 0) + 1
+  const caminho = `${slug}/${versao}.m4a`
+
+  const { error } = await db.from("audio_tracks").insert({
+    slug,
+    versao,
+    caminho,
+    mime: "audio/mp4",
+    estado: "enviando",
+    criado_por: sessao.userId === "offline" ? null : sessao.userId,
+  })
+  if (error) return null
+
+  const host = new URL(process.env.NEXT_PUBLIC_SUPABASE_URL!).host.replace(".supabase.co", ".storage.supabase.co")
+  return { url: `https://${host}/storage/v1/upload/resumable`, caminho, versao }
+}
+
+export type ResultadoAudio =
+  | { ok: true; id: string; duracao: number }
+  | { ok: false; mensagem: string }
+
+/** Lê duração e canais de um M4A com o índice (moov) no começo. */
+function lerCabecalhoMp4(buf: Uint8Array): { ftyp: boolean; duracao: number | null; moovNoInicio: boolean } {
+  const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength)
+  const tipo = (o: number) => String.fromCharCode(buf[o], buf[o + 1], buf[o + 2], buf[o + 3])
+  const ftyp = buf.length > 12 && tipo(4) === "ftyp"
+  let duracao: number | null = null
+  let moovNoInicio = false
+
+  const varrer = (inicio: number, fim: number) => {
+    let o = inicio
+    while (o + 8 <= fim) {
+      const tam = dv.getUint32(o)
+      const t = tipo(o + 4)
+      if (tam < 8) break
+      if (t === "moov") {
+        moovNoInicio = true
+        varrer(o + 8, Math.min(o + tam, buf.length))
+      } else if (t === "mvhd" && o + 32 <= buf.length) {
+        const versao = buf[o + 8]
+        if (versao === 0) {
+          const escala = dv.getUint32(o + 20)
+          const dur = dv.getUint32(o + 24)
+          duracao = escala ? dur / escala : null
+        } else if (o + 44 <= buf.length) {
+          const escala = dv.getUint32(o + 28)
+          const dur = Number(dv.getBigUint64(o + 32))
+          duracao = escala ? dur / escala : null
+        }
+      }
+      if (t === "mdat" && !moovNoInicio) break
+      o += tam
+    }
+  }
+  if (ftyp) varrer(0, buf.length)
+  return { ftyp, duracao, moovNoInicio }
+}
+
+/**
+ * Confere o arquivo enviado (só admin) e marca a versão como "pronto".
+ * Aceita AAC em .m4a com o índice no começo (faststart), até 200 MB.
+ * Mensagens em português, sem código, com uma ação de correção.
+ */
+export async function finalizarUploadAudio(slug: string, versao: number): Promise<ResultadoAudio> {
+  await requireAdmin()
+  if (!SLUG.test(slug) || !Number.isInteger(versao) || versao < 1) {
+    return { ok: false, mensagem: "Não encontramos este áudio. Envie o arquivo de novo." }
+  }
+  if (isOffline() || !supabaseConfigurado()) {
+    return { ok: false, mensagem: "O envio de áudio precisa do banco ligado. Tente no site publicado." }
+  }
+
+  const db = createAdminDb()
+  const { data: faixa } = await db
+    .from("audio_tracks")
+    .select("id, caminho")
+    .eq("slug", slug)
+    .eq("versao", versao)
+    .maybeSingle()
+  if (!faixa) return { ok: false, mensagem: "Não encontramos este áudio. Envie o arquivo de novo." }
+
+  const falhar = async (mensagem: string): Promise<ResultadoAudio> => {
+    await db.from("audio_tracks").update({ estado: "falhou", erro: mensagem }).eq("id", faixa.id)
+    return { ok: false, mensagem }
+  }
+
+  await db.from("audio_tracks").update({ estado: "preparando" }).eq("id", faixa.id)
+
+  const { data: assinada } = await db.storage.from(BUCKET).createSignedUrl(faixa.caminho, 120)
+  if (!assinada?.signedUrl) return falhar("O arquivo não chegou inteiro. Envie de novo.")
+
+  const resp = await fetch(assinada.signedUrl, { headers: { Range: "bytes=0-524287" } })
+  if (!resp.ok) return falhar("O arquivo não chegou inteiro. Envie de novo.")
+  const total = Number(resp.headers.get("content-range")?.split("/")[1] ?? resp.headers.get("content-length") ?? 0)
+  const cabeca = new Uint8Array(await resp.arrayBuffer())
+
+  if (total > LIMITE_AUDIO_BYTES) return falhar("O arquivo passa de 200 MB. Exporte em M4A (AAC, 64 kbps, mono) e envie de novo.")
+  const mp4 = lerCabecalhoMp4(cabeca)
+  if (!mp4.ftyp) return falhar("Este arquivo não é um áudio M4A. Exporte em M4A (AAC, 64 kbps, mono) e envie de novo.")
+  if (!mp4.moovNoInicio || !mp4.duracao) {
+    return falhar("O áudio precisa ser exportado com a opção de streaming (faststart). Exporte de novo e envie.")
+  }
+  const kbps = total && mp4.duracao ? (total * 8) / mp4.duracao / 1000 : 0
+  if (kbps > 320) return falhar("O áudio está pesado demais para ouvir no celular. Exporte em 64 kbps e envie de novo.")
+
+  await db
+    .from("audio_tracks")
+    .update({ estado: "pronto", duracao: Math.round(mp4.duracao * 100) / 100, bytes: total || null, erro: null })
+    .eq("id", faixa.id)
+  return { ok: true, id: faixa.id, duracao: mp4.duracao }
+}
+
+/** Publica a versão (arquiva a anterior sem cortar quem está ouvindo). Só admin. */
+export async function publicarAudio(id: string, mapa: MapaParagrafos | null = null): Promise<boolean> {
+  await requireAdmin()
+  if (isOffline() || !supabaseConfigurado()) return false
+  const db = createAdminDb()
+  if (mapa) await db.from("audio_tracks").update({ mapa: mapa as unknown as Json }).eq("id", id)
+  const { data: faixa } = await db.from("audio_tracks").select("slug").eq("id", id).maybeSingle()
+  const { error } = await db.rpc("publicar_audio", { p_id: id })
+  if (error || !faixa) return false
+  revalidarAudio(faixa.slug)
+  return true
 }

@@ -1,7 +1,9 @@
+import "server-only"
 import fs from "fs"
 import path from "path"
 import { randomUUID } from "crypto"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { chaveDeQuemChama, dentroDoLimite } from "@/lib/auth/limite"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 /**
  * Endpoint público do chatbot do mundo de Korú.
@@ -22,7 +24,8 @@ import { createAdminClient } from "@/lib/supabase/admin"
  *
  * Persistência: cada sessão tem um cookie httpOnly (koru-chat-session, UUID,
  * 90 dias). As conversas são gravadas em public.koru_chat_conversations.
- * Anônimo: salva session_id + user_agent (200 chars), nada de IP.
+ * Anônimo: salva só session_id (nada de IP nem user agent).
+ * Limite: 20 perguntas a cada 10 min por leitora ou visitante (429 na 21ª).
  *
  * Não confundir com /api/chat (assistente Anthropic do admin).
  */
@@ -171,7 +174,8 @@ interface GeminiContent {
   parts: { text: string }[]
 }
 
-interface SavedMessage {
+// type (não interface): precisa caber em Json para a coluna jsonb messages.
+type SavedMessage = {
   role: "user" | "assistant"
   content: string
   ts: string
@@ -228,19 +232,16 @@ async function persistInteraction(
   sessionId: string,
   conversationId: string,
   isNew: boolean,
-  newMessages: SavedMessage[],
-  userAgent: string | null
+  newMessages: SavedMessage[]
 ) {
   try {
-    const supabase = createAdminClient()
-    const ua = (userAgent ?? "").slice(0, 200)
+    const supabase = createAdminDb()
 
     if (isNew) {
       await supabase.from("koru_chat_conversations").insert({
         id: conversationId,
         session_id: sessionId,
         messages: newMessages,
-        user_agent: ua,
       })
       return
     }
@@ -258,7 +259,6 @@ async function persistInteraction(
         id: conversationId,
         session_id: sessionId,
         messages: newMessages,
-        user_agent: ua,
       })
       return
     }
@@ -289,12 +289,10 @@ async function persistInteraction(
 async function persistConversation(
   sessionId: string,
   conversationId: string | null,
-  newMessages: SavedMessage[],
-  userAgent: string | null
+  newMessages: SavedMessage[]
 ): Promise<string | null> {
   try {
-    const supabase = createAdminClient()
-    const ua = (userAgent ?? "").slice(0, 200)
+    const supabase = createAdminDb()
 
     // Caso 1: temos um conversationId — tenta UPDATE na row específica
     if (conversationId) {
@@ -326,7 +324,6 @@ async function persistConversation(
       .insert({
         session_id: sessionId,
         messages: newMessages,
-        user_agent: ua,
       })
       .select("id")
       .single()
@@ -340,12 +337,37 @@ async function persistConversation(
 
 /* ─── Handler ─── */
 
+const LIMITE_CHAMADAS = 20
+const LIMITE_JANELA_S = 10 * 60
+const MAX_MENSAGENS = 30
+const MAX_CARACTERES = 4000
+
 export async function POST(req: Request) {
   try {
-    const body = await req.json()
-    const messages = body?.messages as InMessage[] | undefined
+    // Limite por leitora ou visitante: a 21ª chamada em 10 min recebe 429.
+    const chave = await chaveDeQuemChama(req, "koru-chat")
+    if (!(await dentroDoLimite(chave, LIMITE_CHAMADAS, LIMITE_JANELA_S))) {
+      return new Response(
+        JSON.stringify({ error: "Muitas perguntas seguidas. Espere alguns minutos e pergunte de novo." }),
+        { status: 429, headers: { "Content-Type": "application/json", "Retry-After": String(LIMITE_JANELA_S) } }
+      )
+    }
 
-    if (!messages || !Array.isArray(messages) || messages.length === 0) {
+    const body = await req.json()
+    const recebidas = body?.messages as InMessage[] | undefined
+
+    if (!recebidas || !Array.isArray(recebidas) || recebidas.length === 0) {
+      return new Response(
+        JSON.stringify({ error: "Mensagens não fornecidas." }),
+        { status: 400, headers: { "Content-Type": "application/json" } }
+      )
+    }
+    // Teto de custo: só as últimas mensagens, cada uma com tamanho limitado.
+    const messages: InMessage[] = recebidas
+      .filter((m) => m && typeof m.content === "string" && (m.role === "user" || m.role === "assistant"))
+      .slice(-MAX_MENSAGENS)
+      .map((m) => ({ ...m, content: m.content.slice(0, MAX_CARACTERES) }))
+    if (messages.length === 0) {
       return new Response(
         JSON.stringify({ error: "Mensagens não fornecidas." }),
         { status: 400, headers: { "Content-Type": "application/json" } }
@@ -355,8 +377,8 @@ export async function POST(req: Request) {
     const apiKey = process.env.GOOGLE_API_KEY
     if (!apiKey) {
       return new Response(
-        JSON.stringify({ error: "Chave de API não configurada." }),
-        { status: 500, headers: { "Content-Type": "application/json" } }
+        JSON.stringify({ error: "O chat está desligado no momento." }),
+        { status: 503, headers: { "Content-Type": "application/json" } }
       )
     }
 
@@ -370,7 +392,6 @@ export async function POST(req: Request) {
     }
     // Conversa atual (cookie httpOnly). Se ausente, INSERT cria nova e seta cookie.
     const currentConversationId = cookies[CURRENT_COOKIE] || null
-    const userAgent = req.headers.get("user-agent")
 
     const lastUser = [...messages].reverse().find((m) => m.role === "user")
     const userText = lastUser?.content ?? ""
@@ -387,8 +408,7 @@ export async function POST(req: Request) {
         [
           { role: "user", content: userText, ts: now },
           { role: "assistant", content: reply, ts: now },
-        ],
-        userAgent
+        ]
       ).catch(() => null)
 
       // Set-Cookie pode ter múltiplos valores; usamos array com Headers().
@@ -465,7 +485,7 @@ export async function POST(req: Request) {
     let isNewConversation = false
     try {
       if (effectiveConversationId) {
-        const supabase = createAdminClient()
+        const supabase = createAdminDb()
         const { data } = await supabase
           .from("koru_chat_conversations")
           .select("id, session_id")
@@ -557,8 +577,7 @@ export async function POST(req: Request) {
               [
                 { role: "user", content: userText, ts: now },
                 { role: "assistant", content: trimmedReply, ts: now },
-              ],
-              userAgent
+              ]
             ).catch(() => {})
           }
 

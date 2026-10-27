@@ -1,6 +1,52 @@
-import { createServerClient } from '@supabase/ssr'
-import { NextRequest, NextResponse } from 'next/server'
-import { isOffline } from '@/lib/offline'
+import { createServerClient } from "@supabase/ssr"
+import { NextResponse, type NextRequest } from "next/server"
+import { isOffline } from "@/lib/offline"
+import type { Database } from "@/lib/supabase/database.types"
+
+/*
+ * Proxy (SEG-02):
+ * - Leitoras não passam por portão: todo texto publicado abre sem conta.
+ * - /admin exige conta com profiles.role = 'admin' (decisão por getClaims(),
+ *   nunca getSession()). A autora entra uma vez só, em /entrar.
+ * - Quem tem sessão tem o token renovado aqui; a resposta que leva
+ *   Set-Cookie nunca é cacheada em CDN.
+ * - KORU_MANUTENCAO=1 manda as leitoras para /manutencao.
+ * As rotas de API decidem acesso no próprio handler (requireAdmin()).
+ */
+
+const ROTA_MANUTENCAO = "/manutencao"
+
+/*
+ * Defesa em profundidade para a API: além do requireAdmin() de cada handler,
+ * o proxy já barra quem não é admin em toda rota que muda dados ou chama IA
+ * e nas leituras de dados do admin. Exceções públicas (justificadas em
+ * scripts/test-authz.ts): chat público com limite e revalidação por segredo.
+ * /api/e e /api/auth/* nem passam pelo proxy (matcher).
+ */
+const METODOS_MUTANTES = new Set(["POST", "PUT", "PATCH", "DELETE"])
+const API_PUBLICA_MUTANTE = /^\/api\/(koru-chat|koru-chat\/new-conversation|revalidate)\/?$/
+const API_LEITURA_ADMIN = /^\/api\/(admin|analytics|documents|editor|projects|settings|tasks)(\/|$)/
+
+function apiExigeAdmin(request: NextRequest): boolean {
+  const { pathname } = request.nextUrl
+  if (!pathname.startsWith("/api/")) return false
+  if (METODOS_MUTANTES.has(request.method)) return !API_PUBLICA_MUTANTE.test(pathname)
+  return API_LEITURA_ADMIN.test(pathname)
+}
+
+function negarApi(status: 401 | 403): NextResponse {
+  const mensagem = status === 401 ? "Entre com a sua conta para continuar." : "Você não tem acesso a esta área."
+  return semCache(NextResponse.json({ error: mensagem }, { status }))
+}
+
+function temCookieDeSessao(request: NextRequest): boolean {
+  return request.cookies.getAll().some((c) => c.name.startsWith("sb-") && c.name.includes("-auth-token"))
+}
+
+function semCache(response: NextResponse): NextResponse {
+  response.headers.set("Cache-Control", "private, no-store")
+  return response
+}
 
 export async function proxy(request: NextRequest) {
   // KORU_OFFLINE=1 (só em dev, nunca em produção): sem Supabase, libera
@@ -8,58 +54,78 @@ export async function proxy(request: NextRequest) {
   if (isOffline()) return NextResponse.next()
 
   const { pathname } = request.nextUrl
+  const ehAdmin = pathname === "/admin" || pathname.startsWith("/admin/")
+  const ehApi = pathname.startsWith("/api/")
+  const apiAdmin = apiExigeAdmin(request)
 
-  // Cria um response mutável para o Supabase atualizar os cookies de sessão
-  let supabaseResponse = NextResponse.next({ request })
+  if (process.env.KORU_MANUTENCAO === "1" && !ehAdmin && !ehApi && pathname !== ROTA_MANUTENCAO) {
+    return NextResponse.redirect(new URL(ROTA_MANUTENCAO, request.url))
+  }
 
-  const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    {
-      cookies: {
-        getAll() {
-          return request.cookies.getAll()
-        },
-        setAll(cookiesToSet) {
-          // Propaga para o request (evita erro de leitura seguinte)
-          cookiesToSet.forEach(({ name, value }) =>
-            request.cookies.set(name, value)
-          )
-          // Recria o response com os cookies atualizados
-          supabaseResponse = NextResponse.next({ request })
-          cookiesToSet.forEach(({ name, value, options }) =>
-            supabaseResponse.cookies.set(name, value, options)
-          )
-        },
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL
+  const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  if (!url || !anon) {
+    // Sem Supabase configurado: leitura segue; admin e escrita ficam fechados.
+    if (apiAdmin) return negarApi(401)
+    return ehAdmin ? NextResponse.redirect(new URL("/entrar", request.url)) : NextResponse.next()
+  }
+
+  // Sem sessão: leitora segue; quem tenta área de admin para aqui.
+  if (!temCookieDeSessao(request)) {
+    if (apiAdmin) return negarApi(401)
+    if (!ehAdmin) return NextResponse.next()
+  }
+
+  let response = NextResponse.next({ request })
+  let cookiesMudaram = false
+
+  const supabase = createServerClient<Database>(url, anon, {
+    cookies: {
+      getAll() {
+        return request.cookies.getAll()
       },
-    }
-  )
+      setAll(cookiesToSet) {
+        cookiesMudaram = true
+        cookiesToSet.forEach(({ name, value }) => request.cookies.set(name, value))
+        response = NextResponse.next({ request })
+        cookiesToSet.forEach(({ name, value, options }) => response.cookies.set(name, value, options))
+      },
+    },
+  })
 
-  // Valida sessão do usuário (refresca token se necessário)
-  const {
-    data: { user },
-  } = await supabase.auth.getUser()
+  const { data, error } = await supabase.auth.getClaims()
+  const sub = data?.claims?.sub
 
-  if (!user) {
-    const gateUrl = new URL('/entrar', request.url)
-    if (pathname !== '/') gateUrl.searchParams.set('next', pathname)
-    return NextResponse.redirect(gateUrl)
+  if (apiAdmin) {
+    if (error || typeof sub !== "string") return negarApi(401)
+    const { data: perfil } = await supabase.from("profiles").select("role").eq("id", sub).maybeSingle()
+    if (perfil?.role !== "admin") return negarApi(403)
+    return cookiesMudaram ? semCache(response) : response
   }
 
-  // Proteção extra do admin: exige token estático além da sessão
-  if (pathname.startsWith('/admin') && !pathname.startsWith('/admin/login')) {
-    const adminToken = request.cookies.get('koru-admin')?.value
-    const adminExpected = process.env.ADMIN_TOKEN
-    if (!adminExpected || adminToken !== adminExpected) {
-      return NextResponse.redirect(new URL('/admin/login', request.url))
+  if (ehAdmin) {
+    if (error || typeof sub !== "string") {
+      const entrar = new URL("/entrar", request.url)
+      entrar.searchParams.set("next", pathname)
+      return semCache(NextResponse.redirect(entrar))
     }
+    const { data: perfil, error: erroBanco } = await supabase
+      .from("profiles")
+      .select("role")
+      .eq("id", sub)
+      .maybeSingle()
+    if (erroBanco) return semCache(NextResponse.redirect(new URL(ROTA_MANUTENCAO, request.url)))
+    if (perfil?.role !== "admin") return semCache(NextResponse.redirect(new URL("/", request.url)))
+    return semCache(response)
   }
 
-  return supabaseResponse
+  return cookiesMudaram ? semCache(response) : response
 }
 
 export const config = {
   matcher: [
-    '/((?!entrar|auth/callback|api/auth/|api/banners|api/media-images|api/debug|_next/static|_next/image|favicon.ico|.*\\.(?:png|jpg|jpeg|gif|svg|webp|mp4|webm|mp3|ogg|wav|ico|woff|woff2|ttf|otf)$).*)',
+    // Fora do proxy: ingestão de eventos (lê o cookie sozinha), callback e
+    // rotas de login, estáticos, áudio, mídia e arquivos do PWA.
+    "/((?!api/e$|api/auth/|auth/callback|_next/static|_next/image|favicon.ico|robots.txt|sitemap.xml|sw.js|manifest.webmanifest|.*\\.(?:png|jpg|jpeg|gif|svg|webp|avif|ico|mp4|webm|mp3|m4a|aac|ogg|opus|wav|vtt|json|txt|xml|woff|woff2|ttf|otf)$).*)",
   ],
 }

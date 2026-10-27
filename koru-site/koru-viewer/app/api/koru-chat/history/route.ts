@@ -1,4 +1,4 @@
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 /**
  * GET /api/koru-chat/history
@@ -58,7 +58,7 @@ export async function GET(req: Request) {
   }
 
   try {
-    const supabase = createAdminClient()
+    const supabase = createAdminDb()
     const { data, error } = await supabase
       .from("koru_chat_conversations")
       .select("id, messages, updated_at, message_count")

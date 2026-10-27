@@ -1,0 +1,36 @@
+{
+  "_fonte": "supabase/seed-teste.sql (só banco local). Conferido por supabase/tests/05_painel.test.sql. Use em ANL-03 (P5).",
+  "hoje": { "entraram": 3, "leram": 0, "terminaram": 0, "voltaram": 3 },
+  "7d": {
+    "entraram": 20,
+    "leram": 15,
+    "terminaram": 6,
+    "voltaram": 20,
+    "obras": {
+      "contos/amara": { "abriram": 20, "comecaram": 15, "metade": 10, "terminaram": 6, "ouviram": 4 },
+      "contos/oruku": { "abriram": 12, "comecaram": 8, "metade": 5, "terminaram": 3, "ouviram": 0 }
+    },
+    "origens": [
+      { "origem": "direto", "visitas": 15 },
+      { "origem": "google.com", "visitas": 10 },
+      { "origem": "instagram", "visitas": 10 }
+    ],
+    "abandono": { "contos/amara": { "p-10": 2, "p-20": 2, "p-30": 2 }, "contos/oruku": { "p-15": 2 } }
+  },
+  "30d": {
+    "entraram": 20,
+    "leram": 18,
+    "terminaram": 8,
+    "voltaram": 20,
+    "obras": {
+      "contos/amara": { "abriram": 20, "comecaram": 15, "metade": 10, "terminaram": 6, "ouviram": 4 },
+      "contos/oruku": { "abriram": 12, "comecaram": 8, "metade": 5, "terminaram": 3, "ouviram": 0 },
+      "livro/01": { "abriram": 8, "comecaram": 6, "metade": 4, "terminaram": 2, "ouviram": 2 }
+    },
+    "origens": [
+      { "origem": "instagram", "visitas": 18 },
+      { "origem": "direto", "visitas": 15 },
+      { "origem": "google.com", "visitas": 10 }
+    ]
+  }
+}

@@ -1,4 +1,6 @@
-import { createAdminClient } from "@/lib/supabase/admin"
+import "server-only"
+
+import { createAdminDb as createAdminClient } from "@/lib/supabase/admin"
 import { characters as hardcoded, characterOrder } from "@/lib/characters"
 
 export interface ViewerCharacter {

@@ -1,3 +1,5 @@
+import "server-only"
+
 /**
  * Grava arquivos de conteúdo via GitHub Contents API.
  *
