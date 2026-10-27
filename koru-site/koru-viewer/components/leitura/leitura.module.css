@@ -1,0 +1,102 @@
+/*
+ * Leitura (P2). Estilos que não cabem em utilitário: a escala do A−/A+,
+ * o marcador da voz no modo imersivo e a interface que some ao rolar.
+ * Só tokens (var(--…)); nenhuma cor literal (IDV-01).
+ */
+
+/* ─── Coluna de leitura (IDV-02, LEI-04) ─────────────────────────────
+   Serifa 18/27 no mobile e 25/34 a partir de 992px. --escala vem do
+   ajuste de texto (5 passos). A largura em `em` acompanha a escala, então
+   a linha fica entre 45 e 75 caracteres em qualquer tamanho. */
+.corpo {
+  --escala: 1;
+  max-width: 31em;
+  margin-inline: auto;
+  font-family: var(--font-serif);
+  font-size: calc(var(--text-read) * var(--escala));
+  line-height: 1.5;
+  /* Sem tracking extra: no celular cada caractere conta para os 45 por linha. */
+  letter-spacing: 0;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+@media (min-width: 48rem) {
+  .corpo {
+    max-width: 28em;
+  }
+}
+@media (min-width: 62rem) {
+  .corpo {
+    max-width: 30em;
+    font-size: calc(var(--text-read-lg) * var(--escala));
+    line-height: 1.36;
+    letter-spacing: 0.004em;
+  }
+}
+
+/* Marcador da voz (AUD-05): fio preto de 2px na margem, sem tocar na
+   opacidade dos outros parágrafos e sem mexer no layout. */
+.corpo :global(p[data-voz]) {
+  position: relative;
+}
+.corpo :global(p[data-voz])::before {
+  content: "";
+  position: absolute;
+  top: 0.25em;
+  bottom: 0.25em;
+  left: -11px;
+  width: 2px;
+  background: var(--color-ink);
+}
+@media (min-width: 62rem) {
+  .corpo :global(p[data-voz])::before {
+    left: -24px;
+  }
+}
+
+/* ─── Interface que some ao rolar (LEI-06) ───────────────────────────
+   A classe .cromo vai no <html> enquanto uma página de leitura está aberta.
+   O cabeçalho (P4) é localizado pelo data-slot do contrato. Com foco de
+   teclado dentro dele, ele volta (nunca há controle escondido com foco);
+   o foco devolvido a um botão depois de um toque não prende a interface. */
+.cromo :global([data-slot="site-header"]) {
+  transition:
+    transform var(--duration-base) ease,
+    opacity var(--duration-fast) ease;
+}
+.cromo[data-cromo-oculto] :global([data-slot="site-header"]:not(:has(:focus-visible))) {
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+.flutuantes {
+  transition:
+    transform var(--duration-base) ease,
+    opacity var(--duration-fast) ease;
+}
+.flutuantes[data-oculto]:not(:has(:focus-visible)),
+.cromo[data-cromo-oculto] .flutuantes:not(:has(:focus-visible)) {
+  transform: translateY(calc(100% + 36px + env(safe-area-inset-bottom)));
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Movimento reduzido: nada desliza; só some (opacidade, ≤150ms). */
+@media (prefers-reduced-motion: reduce) {
+  .cromo[data-cromo-oculto] :global([data-slot="site-header"]:not(:has(:focus-visible))) {
+    transform: none;
+    opacity: 0;
+  }
+  .flutuantes[data-oculto]:not(:has(:focus-visible)),
+  .cromo[data-cromo-oculto] .flutuantes:not(:has(:focus-visible)) {
+    transform: none;
+  }
+}
+
+/* "Você parou aqui": some sozinho em 3 s, só por opacidade. */
+.aviso {
+  transition: opacity var(--duration-fast) ease;
+}
+.aviso[data-saindo] {
+  opacity: 0;
+}

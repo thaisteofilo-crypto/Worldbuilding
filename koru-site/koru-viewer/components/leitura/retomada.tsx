@@ -1,0 +1,170 @@
+"use client"
+
+/*
+ * Retomada (LEI-02).
+ * Ao abrir: o registro mais recente entre o aparelho (localStorage) e a
+ * conta (getProgresso, contrato P6). Entre 3% e 95%, o texto abre no
+ * parágrafo salvo e mostra "Você parou aqui" por 3 s, sem modal nem
+ * pergunta. A posição do áudio salva vira o ponto de partida do "Ouvir".
+ * Ao ler: grava { parágrafo, fração, áudio } a cada ~5 s de rolagem
+ * parada, ao pausar o áudio e ao sair da página; na conta, no máximo a
+ * cada 15 s.
+ */
+
+import * as React from "react"
+
+import { cn } from "@/lib/utils"
+import { getProgresso, salvarProgresso } from "@/lib/data/progress"
+import {
+  deveRetomar,
+  gravarProgressoLocal,
+  lerProgressoLocal,
+  maisRecente,
+  novoProgresso,
+} from "@/lib/reading/progresso-local"
+import {
+  assinarLeitura,
+  lerEstadoLeitura,
+  paragrafosDoTexto,
+  rolarAteParagrafo,
+} from "@/lib/reading/observador-paragrafos"
+import type { IdParagrafo, ProgressoLeitura } from "@/lib/contracts"
+import { assinarAudio, definirRetomadaAudio, lerAudio, tempoDaObra } from "@/components/audio/audio-store"
+import { aplicarEscalaSalva } from "@/components/leitura/ajuste-texto"
+import styles from "@/components/leitura/leitura.module.css"
+
+const PARADO_MS = 5000
+const SERVIDOR_MS = 15000
+const AVISO_MS = 3000
+
+export function Retomada({ slug }: { slug: string }) {
+  const [aviso, setAviso] = React.useState<"visivel" | "saindo" | null>(null)
+
+  // Abrir no ponto salvo.
+  React.useEffect(() => {
+    let vivo = true
+    let rolouSozinha = false
+    const marcarRolagem = () => {
+      rolouSozinha = true
+    }
+    const gestos = ["wheel", "touchmove", "keydown", "pointerdown"] as const
+    gestos.forEach((g) => window.addEventListener(g, marcarRolagem, { passive: true, once: true }))
+
+    const timers: number[] = []
+    const mostrarAviso = () => {
+      setAviso("visivel")
+      timers.push(window.setTimeout(() => setAviso("saindo"), AVISO_MS - 150))
+      timers.push(window.setTimeout(() => setAviso(null), AVISO_MS))
+    }
+    const irPara = (p: ProgressoLeitura) => {
+      if (!rolarAteParagrafo(p.paragrafo)) return false
+      // Fontes trocam de métrica ao carregar: realinha se a leitora não mexeu.
+      document.fonts?.ready.then(() => {
+        if (vivo && !rolouSozinha) rolarAteParagrafo(p.paragrafo)
+      })
+      return true
+    }
+
+    aplicarEscalaSalva()
+    const local = lerProgressoLocal(slug)
+    definirRetomadaAudio(slug, local?.audioT ?? null)
+    const comAncora = Boolean(window.location.hash)
+    let retomou = false
+    if (!comAncora && deveRetomar(local)) retomou = irPara(local)
+    if (retomou) mostrarAviso()
+
+    getProgresso(slug)
+      .catch(() => null)
+      .then((remoto) => {
+        if (!vivo || !remoto) return
+        const p = maisRecente(local, remoto)
+        if (p !== remoto) return
+        definirRetomadaAudio(slug, remoto.audioT)
+        gravarProgressoLocal(remoto)
+        if (comAncora || rolouSozinha || !deveRetomar(remoto)) return
+        if (remoto.paragrafo === local?.paragrafo) return
+        if (irPara(remoto) && !retomou) mostrarAviso()
+      })
+
+    return () => {
+      vivo = false
+      timers.forEach(clearTimeout)
+      gestos.forEach((g) => window.removeEventListener(g, marcarRolagem))
+    }
+  }, [slug])
+
+  // Gravar enquanto lê.
+  React.useEffect(() => {
+    let ultimoServidor = 0
+    let pendenteServidor: number | undefined
+    let parado: number | undefined
+
+    // Última posição conhecida desta página (sobrevive à limpeza do observador).
+    let posicao: { paragrafo: IdParagrafo; pct: number } | null = null
+    const tirarLeitura = assinarLeitura(() => {
+      const e = lerEstadoLeitura()
+      if (e.slug !== slug || e.total === 0 || e.atual < 0) return
+      const el = paragrafosDoTexto()[e.atual]
+      if (el) posicao = { paragrafo: el.id as IdParagrafo, pct: e.noFim ? 1 : (e.atual + 1) / e.total }
+    })
+
+    const salvar = (forcarServidor = false) => {
+      if (!posicao) return
+      const p = novoProgresso(slug, posicao.paragrafo, posicao.pct, tempoDaObra(slug))
+      gravarProgressoLocal(p)
+      const agora = Date.now()
+      window.clearTimeout(pendenteServidor)
+      const enviar = () => {
+        ultimoServidor = Date.now()
+        salvarProgresso(p).catch(() => undefined)
+      }
+      if (forcarServidor || agora - ultimoServidor >= SERVIDOR_MS) enviar()
+      else pendenteServidor = window.setTimeout(enviar, SERVIDOR_MS - (agora - ultimoServidor))
+    }
+
+    const aoRolar = () => {
+      window.clearTimeout(parado)
+      parado = window.setTimeout(() => salvar(), PARADO_MS)
+    }
+    const aoEsconder = () => {
+      if (document.visibilityState === "hidden") salvar(true)
+    }
+    const aoSair = () => salvar(true)
+
+    let estadoAnterior = lerAudio().estado
+    const tirarAudio = assinarAudio(() => {
+      const { estado, atual } = lerAudio()
+      if (estado !== estadoAnterior && estado === "pausado" && atual?.faixa.slug === slug) salvar()
+      estadoAnterior = estado
+    })
+
+    window.addEventListener("scroll", aoRolar, { passive: true })
+    document.addEventListener("visibilitychange", aoEsconder)
+    window.addEventListener("pagehide", aoSair)
+    return () => {
+      salvar(true)
+      tirarLeitura()
+      window.clearTimeout(parado)
+      window.clearTimeout(pendenteServidor)
+      tirarAudio()
+      window.removeEventListener("scroll", aoRolar)
+      document.removeEventListener("visibilitychange", aoEsconder)
+      window.removeEventListener("pagehide", aoSair)
+    }
+  }, [slug])
+
+  if (!aviso) return null
+  return (
+    <div
+      role="status"
+      data-slot="aviso-retomada"
+      data-saindo={aviso === "saindo" ? "" : undefined}
+      className={cn(
+        styles.aviso,
+        "pointer-events-none fixed left-1/2 top-[calc(var(--header-h)+env(safe-area-inset-top)+12px)] z-30 -translate-x-1/2 rounded-full bg-ink-soft px-4 py-2 font-sans text-ui text-paper shadow-pill"
+      )}
+    >
+      Você parou aqui
+    </div>
+  )
+}

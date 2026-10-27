@@ -1,0 +1,234 @@
+"use client"
+
+/*
+ * Player completo (AUD-01, AUD-02, AUD-05).
+ * - variante "painel": topo do painel do sumário (desktop) e do sheet do
+ *   sumário (mobile). Antes do primeiro toque mostra só "Ouvir" e
+ *   "Ouvir daqui"; depois, trilho, ±15 s, play/pausa e velocidade.
+ * - variante "sheet": o player expandido do mini-player, com relógio.
+ * O relógio nunca tem aria-live; o trilho é um range nativo com
+ * aria-valuetext por extenso e passo de 5 s nas setas.
+ * Espaço alterna play/pausa só com o foco dentro do player.
+ */
+
+import * as React from "react"
+import Link from "next/link"
+import { Headphones, LoaderCircle, Pause, Play, RotateCcw, RotateCw } from "lucide-react"
+
+import { cn } from "@/lib/utils"
+import { Button } from "@/components/ui/button"
+import { paragrafoVisivel } from "@/lib/reading/observador-paragrafos"
+import { tempoCurto, tempoPorExtenso } from "@/lib/audio/sincronia"
+import {
+  alternar,
+  buscar,
+  definirImersivo,
+  fechar,
+  ouvirDaqui,
+  pular,
+  tocar,
+  useAudio,
+  voltarAVoz,
+} from "@/components/audio/audio-store"
+import { Velocidade } from "@/components/audio/velocidade"
+import styles from "@/components/audio/audio.module.css"
+
+const SALTO = 15
+
+const iconeRedondo =
+  "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 disabled:border-dashed"
+
+export function BotaoPlay({ grande = false, className }: { grande?: boolean; className?: string }) {
+  const { estado, atual, pagina } = useAudio()
+  const titulo = (atual ?? pagina)?.obra.titulo ?? ""
+  const tocando = estado === "tocando"
+  const carregando = estado === "carregando"
+  const rotulo = carregando ? "Carregando o áudio" : tocando ? "Pausar" : `Ouvir ${titulo}`
+  return (
+    <button
+      type="button"
+      onClick={alternar}
+      aria-label={rotulo}
+      aria-busy={carregando || undefined}
+      data-slot="play-pausa"
+      className={cn(
+        "inline-flex shrink-0 items-center justify-center rounded-full bg-ink text-paper",
+        grande ? "size-12" : "size-11",
+        className
+      )}
+    >
+      {carregando ? (
+        <LoaderCircle aria-hidden="true" className={cn("size-5", styles.girando)} />
+      ) : tocando ? (
+        <Pause aria-hidden="true" className="size-5" fill="currentColor" />
+      ) : (
+        <Play aria-hidden="true" className="ml-0.5 size-5" fill="currentColor" />
+      )}
+    </button>
+  )
+}
+
+export function BotoesSalto() {
+  return (
+    <>
+      <button type="button" onClick={() => pular(-SALTO)} aria-label="Voltar 15 segundos" className={iconeRedondo}>
+        <RotateCcw aria-hidden="true" className="size-5" />
+      </button>
+      <button type="button" onClick={() => pular(SALTO)} aria-label="Avançar 15 segundos" className={iconeRedondo}>
+        <RotateCw aria-hidden="true" className="size-5" />
+      </button>
+    </>
+  )
+}
+
+function Trilho() {
+  const { t, duracao } = useAudio()
+  const d = Math.max(duracao, 1)
+  const pct = `${Math.min(100, (t / d) * 100)}%`
+  return (
+    <input
+      type="range"
+      min={0}
+      max={Math.round(d)}
+      step={5}
+      value={Math.min(Math.round(t), Math.round(d))}
+      onChange={(e) => buscar(Number(e.currentTarget.value))}
+      aria-label="Posição no áudio"
+      aria-valuetext={`${tempoPorExtenso(t)} de ${tempoPorExtenso(d)}`}
+      className={styles.trilho}
+      style={{ "--pct": pct } as React.CSSProperties}
+    />
+  )
+}
+
+export interface PlayerSumarioProps {
+  variante?: "painel" | "sheet"
+  /** Chamado depois de uma ação que leva ao texto (fecha o sheet). */
+  aoIrAoTexto?: () => void
+}
+
+export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumarioProps) {
+  const audio = useAudio()
+  const { atual, pagina, estado, t, duracao, imersivo, seguindo, paragrafo } = audio
+  const naPagina = Boolean(pagina && atual?.faixa.id === pagina.faixa.id)
+  const carregada = variante === "sheet" ? Boolean(atual) : naPagina && estado !== "parado"
+  const temMapa = Boolean(pagina?.faixa.mapa?.length)
+
+  const aoTeclar = (e: React.KeyboardEvent) => {
+    if (e.key === " " && (e.target as HTMLElement).tagName === "INPUT") {
+      e.preventDefault()
+      alternar()
+    }
+  }
+
+  if (!carregada) {
+    if (!pagina) return null
+    return (
+      <div data-slot="player" className="flex flex-wrap items-center gap-2.5">
+        <Button
+          variant="secundaria"
+          size="compacto"
+          onClick={() => tocar(pagina)}
+          aria-label={`Ouvir ${pagina.obra.titulo}`}
+        >
+          <Headphones aria-hidden="true" />
+          Ouvir
+        </Button>
+        {temMapa && (
+          <Button
+            variant="secundaria"
+            size="compacto"
+            onClick={() => {
+              const p = paragrafoVisivel()
+              if (p) ouvirDaqui(p)
+              else tocar(pagina)
+            }}
+          >
+            Ouvir daqui
+          </Button>
+        )}
+      </div>
+    )
+  }
+
+  if (!atual) return null
+
+  return (
+    <div data-slot="player" role="group" aria-label={`Player: ${atual.obra.titulo}`} onKeyDown={aoTeclar} className="flex flex-col gap-1">
+      {estado === "erro" ? (
+        <p role="alert" className="text-ui">
+          Não foi possível tocar o áudio agora.
+        </p>
+      ) : (
+        <>
+          <Trilho />
+          {variante === "sheet" && (
+            <p aria-hidden="true" className="-mt-2 flex justify-between font-sans text-caption tabular-nums">
+              <span>{tempoCurto(t)}</span>
+              <span>{tempoCurto(duracao)}</span>
+            </p>
+          )}
+        </>
+      )}
+      <div className="flex items-center gap-2">
+        <BotaoPlay grande={variante === "sheet"} />
+        <BotoesSalto />
+        <Velocidade className="ml-auto" />
+      </div>
+      {naPagina && temMapa && (
+        <div className="mt-2 flex flex-wrap items-center gap-2.5">
+          <Button
+            variant="secundaria"
+            size="compacto"
+            onClick={() => {
+              const p = paragrafoVisivel()
+              if (p) ouvirDaqui(p)
+              aoIrAoTexto?.()
+            }}
+          >
+            Ouvir daqui
+          </Button>
+          <Button
+            variant="segmentado"
+            size="compacto"
+            aria-pressed={imersivo}
+            onClick={() => {
+              definirImersivo(!imersivo)
+              aoIrAoTexto?.()
+            }}
+          >
+            Modo imersivo
+          </Button>
+          {imersivo && !seguindo && (
+            <Button variant="secundaria" size="compacto" onClick={() => { voltarAVoz(); aoIrAoTexto?.() }}>
+              Voltar à voz
+            </Button>
+          )}
+        </div>
+      )}
+      {variante === "sheet" && (
+        <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1">
+          {!naPagina && (
+            <Link
+              href={paragrafo ? `${atual.obra.href}#${paragrafo}` : atual.obra.href}
+              onClick={aoIrAoTexto}
+              className="inline-flex min-h-11 items-center text-ui underline underline-offset-4"
+            >
+              Ir ao texto
+            </Link>
+          )}
+          <button
+            type="button"
+            onClick={() => {
+              fechar()
+              aoIrAoTexto?.()
+            }}
+            className="inline-flex min-h-11 items-center text-ui underline underline-offset-4"
+          >
+            Fechar o player
+          </button>
+        </div>
+      )}
+    </div>
+  )
+}

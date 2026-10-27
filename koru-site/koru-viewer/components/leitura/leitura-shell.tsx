@@ -1,14 +1,33 @@
 /*
- * STUB P0 → dono na onda 1: P2. Também usado pela P3 na bíblia.
- * Assinatura final congelada: `LeituraShell(props: LeituraShellProps)`.
- * Provisório: capa granulada, título e coluna de leitura em serifa.
+ * Página de leitura switch-lit (LEI-04, LEI-06, LEI-07, AUD-01). Contrato P0:
+ * `LeituraShell(props: LeituraShellProps)`. Também usada pela P3 na bíblia.
+ *
+ * Capa → rótulo, título e epígrafe → texto, em sequência, sem botão "Ler":
+ * a primeira linha do corpo aparece na primeira tela (390×844 e 320×568).
+ * A página rola pelo documento (nada de ScrollArea nem altura de tela fixa).
+ * Desktop (≥ 992px): coluna de 60–75 caracteres e, ao lado, o painel sage
+ * fixo com o player (se houver áudio), o sumário com a linha de progresso,
+ * A−/A+ e os extras. Mobile: o mesmo painel num sheet, atrás de 2
+ * flutuantes ("Sumário" e "Ouvir").
+ *
+ * Server Component assíncrono: busca a faixa publicada da obra (contrato
+ * P6) e a das vizinhas, para "Ouvir" e para próxima/anterior na tela de
+ * bloqueio. Texto sem áudio não mostra nada de áudio.
  */
 
 import * as React from "react"
 
 import type { Obra } from "@/lib/contracts"
+import { CATALOGO, proximoDe } from "@/lib/navigation"
 import { coresDoPersonagem } from "@/lib/characters"
-import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { getPublicados } from "@/lib/data/catalog"
+import { obterFaixa } from "@/lib/audio/faixa"
+import type { ObraAudio, OfertaAudio, VizinhaAudio } from "@/components/audio/audio-store"
+import { CapaLeitura } from "@/components/leitura/capa-leitura"
+import { RotuloObra, personagemDaObra } from "@/components/leitura/rotulo-capitulo"
+import { PainelLeitura } from "@/components/leitura/painel-leitura"
+import { CromoLeitura } from "@/components/leitura/cromo-leitura"
+import styles from "@/components/leitura/leitura.module.css"
 
 export interface ItemSumario {
   /** id do h2 no texto (âncora). */
@@ -20,7 +39,7 @@ export interface LeituraShellProps {
   obra: Obra
   /** Título exibido no h1. */
   titulo: string
-  /** Linha curta junto do título (ex.: "Conto de Amara"). */
+  /** Linha curta junto do título (ex.: a epígrafe do conto). */
   subtitulo?: string
   /** Itens do sumário, na ordem do texto. */
   sumario: readonly ItemSumario[]
@@ -33,29 +52,76 @@ export interface LeituraShellProps {
   children: React.ReactNode
 }
 
-export function LeituraShell({ obra, titulo, subtitulo, capa = true, extras, fim, children }: LeituraShellProps) {
-  const dissolucao = obra.personagem ? Boolean(coresDoPersonagem(obra.personagem)?.dissolucao) : false
+function paraAudio(obra: Obra): ObraAudio {
+  return { slug: obra.slug, titulo: obra.titulo, href: obra.href }
+}
+
+async function vizinha(obra: Obra | null): Promise<VizinhaAudio | null> {
+  if (!obra || obra.tipo === "mundo") return null
+  return { obra: paraAudio(obra), faixa: await obterFaixa(obra) }
+}
+
+function anteriorDe(obra: Obra, publicados: ReadonlySet<string>): Obra | null {
+  const todas = [...CATALOGO.livro, ...CATALOGO.contos, ...CATALOGO.biblia]
+  return todas.find((o) => o.slug !== obra.slug && proximoDe(o.slug, publicados)?.slug === obra.slug) ?? null
+}
+
+export async function LeituraShell({
+  obra,
+  titulo,
+  subtitulo,
+  sumario,
+  capa = true,
+  extras,
+  fim,
+  children,
+}: LeituraShellProps) {
+  const publicados = await getPublicados()
+  const faixa = await obterFaixa(obra)
+  let oferta: OfertaAudio | null = null
+  if (faixa) {
+    const [proxima, anterior] = await Promise.all([
+      vizinha(proximoDe(obra.slug, publicados)),
+      vizinha(anteriorDe(obra, publicados)),
+    ])
+    oferta = { faixa, obra: paraAudio(obra), proxima, anterior }
+  }
+
+  const personagem = personagemDaObra(obra)
+  const cor = personagem ? coresDoPersonagem(personagem)?.dot : undefined
+
   return (
-    <article data-slot="leitura-shell" data-obra={obra.slug}>
-      {capa && (
-        <div className="relative -mx-0 h-[38svh] max-h-[55svh] overflow-hidden">
-          <CapaGranulada
-            slug={obra.slug}
-            a={obra.cores[0]}
-            b={obra.cores[1]}
-            variante={dissolucao ? "dissolucao" : "padrao"}
-          />
-        </div>
-      )}
-      <header className="site-container py-10 text-center">
-        <h1 className="font-serif text-title font-medium md:text-title-lg">{titulo}</h1>
-        {subtitulo && <p className="mt-3 text-ui font-bold uppercase tracking-[0.14em]">{subtitulo}</p>}
+    <article
+      data-slot="leitura-shell"
+      data-obra={obra.slug}
+      style={cor ? ({ "--cor-obra": cor } as React.CSSProperties) : undefined}
+    >
+      {capa && <CapaLeitura obra={obra} />}
+
+      <header className="site-container pb-9 pt-7 text-center lg:pb-16 lg:pt-14">
+        <RotuloObra obra={obra} />
+        <h1 className="mx-auto mt-3 max-w-[18ch] text-balance font-serif text-title font-medium lg:mt-5 lg:text-title-lg">
+          {titulo}
+        </h1>
+        {subtitulo && (
+          <p className="mx-auto mt-4 max-w-[32ch] text-balance font-serif text-obra lg:mt-6">{subtitulo}</p>
+        )}
       </header>
-      <div className="site-container">
-        <div className="mx-auto max-w-[70ch] font-serif text-read lg:text-read-lg">{children}</div>
-        {extras}
+
+      <div className="site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-12">
+        <div data-slot="leitura-corpo" className={styles.corpo}>
+          {children}
+        </div>
+        <aside aria-label="Sumário e áudio" className="hidden lg:block">
+          <div data-slot="painel-leitura" className="sticky top-[calc(var(--header-h)+21px)] max-h-[calc(100svh-var(--header-h)-var(--player-h)-42px)] overflow-y-auto rounded-md border border-mist-200 bg-mist-100 px-5 pb-3 pt-4">
+            <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" />
+          </div>
+        </aside>
       </div>
+
       {fim}
+
+      <CromoLeitura obra={obra} itens={sumario} oferta={oferta} extras={extras} />
     </article>
   )
 }

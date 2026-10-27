@@ -1,116 +1,77 @@
-import { readMarkdownFresh, contoSlugs, getContosItems } from "@/lib/content"
-import { getSiteContent } from "@/lib/site-content"
-import { getPublishConfig, isPublic } from "@/lib/document-publish"
-
-export const dynamic = "force-dynamic"
-import { MDXRemote } from "next-mdx-remote/rsc"
-import { mdxComponents } from "@/components/koru/mdx-components"
-import { mdxOptions } from "@/lib/mdx-options"
-import { sanitizeForMdx, stripLeadingHeadings } from "@/lib/sanitize-md"
-import { ScrollArea } from "@/components/ui/scroll-area"
-import { getCharactersForViewer } from "@/lib/characters-db"
-import { DocNav } from "@/components/koru/doc-nav"
-import { HeroBanner } from "@/components/koru/hero-banner"
-import { ReadingPosition } from "@/components/koru/reading-position"
-import { ReadingProgress } from "@/components/koru/reading-progress"
-import { BackToTop } from "@/components/koru/back-to-top"
-import { KeyboardNav } from "@/components/koru/keyboard-nav"
-import { estimateReadingMinutes } from "@/components/koru/content-utils"
-import { notFound } from "next/navigation"
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
+import { MDXRemote } from "next-mdx-remote/rsc"
+
+import { contoSlugs, readMarkdownFresh } from "@/lib/content"
+import { getObra, getPublicados } from "@/lib/data/catalog"
+import { mdxOptions } from "@/lib/mdx-options"
+import { sanitizeForMdx } from "@/lib/sanitize-md"
+import { CORES_PERSONAGEM, type CharacterSlug } from "@/lib/characters"
+import { itensDoSumario, personagensCitados, prepararTexto } from "@/components/koru/content-utils"
+import { FimDeTexto, LeituraShell, mdxComponents } from "@/components/leitura"
+import { NesteConto } from "@/components/lore/neste-conto"
+
+/*
+ * Conto (P2): página de leitura switch-lit. O texto começa na primeira
+ * tela, o sumário traz as seções, o fim leva ao próximo conto da ordem
+ * amara → oruku → beku → obaru → kemdi → temi → orike → demais → livro.
+ * Todo conto publicado abre sem conta (LEI-01).
+ */
 
 interface Props {
   params: Promise<{ personagem: string }>
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { personagem } = await params
-  const item = getContosItems().find((i) => i.slug === personagem)
-  if (!item) return {}
-  return {
-    title: item.title,
-    description: `${item.title} — vozes do Akwu, contos do mundo de Korú.`,
-  }
+const NOMES = Object.fromEntries(
+  Object.entries(CORES_PERSONAGEM).map(([slug, c]) => [slug, c.rotulo])
+) as Record<CharacterSlug, string>
+
+async function carregar(personagem: string) {
+  const obra = await getObra(`contos/${personagem}`)
+  if (!obra || obra.tipo !== "conto" || obra.estado !== "no_ar" || !obra.caminho) return null
+  return obra
 }
 
-const literaryComponents = {
-  ...mdxComponents,
-  p: ({ children }: { children?: React.ReactNode }) => (
-    <p
-      className="font-sans text-base leading-[1.85] mb-5"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </p>
-  ),
-  h3: ({ children }: { children?: React.ReactNode }) => (
-    <h3
-      className="font-sans font-semibold text-xl leading-tight mt-10 mb-3"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </h3>
-  ),
-  h4: ({ children }: { children?: React.ReactNode }) => (
-    <h4
-      className="font-sans font-medium text-lg leading-tight mt-8 mb-2 opacity-75"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </h4>
-  ),
+function nomeDoConto(titulo: string): string {
+  return titulo.split(" · ")[0] ?? titulo
 }
 
 export async function generateStaticParams() {
   return contoSlugs()
 }
 
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { personagem } = await params
+  const obra = await carregar(personagem)
+  if (!obra) return {}
+  return {
+    title: obra.titulo,
+    description: `${obra.titulo}. Um conto do mundo de Korú.`,
+  }
+}
+
 export default async function ContoPage({ params }: Props) {
   const { personagem } = await params
+  const obra = await carregar(personagem)
+  if (!obra || !obra.caminho) notFound()
 
-  const validSlugs = contoSlugs().map((s) => s.personagem)
-  if (!validSlugs.includes(personagem)) notFound()
+  const doc = await readMarkdownFresh(obra.caminho)
+  if (doc.title === "Documento não encontrado" || doc.title === "Acesso negado") notFound()
 
-  const docPath = `contos/conto-${personagem}.md`
-  const siteContent = await getSiteContent()
-  if (!isPublic(getPublishConfig(siteContent, docPath))) notFound()
-
-  const doc = await readMarkdownFresh(docPath)
-  if (doc.title === "Documento não encontrado") notFound()
-  const safeContent = sanitizeForMdx(stripLeadingHeadings(doc.content))
-  const { chars } = await getCharactersForViewer()
-  const char = chars[personagem]
-
-  const contosItems = getContosItems()
-  const item = contosItems.find((i) => i.slug === personagem)
-
-  const title = item?.title ?? char?.name ?? personagem
-  const readingMinutes = estimateReadingMinutes(doc.content)
-
-  const idx = contosItems.findIndex((i) => i.slug === personagem)
-  const prevItem = idx > 0 ? contosItems[idx - 1] : null
-  const nextItem = idx >= 0 && idx < contosItems.length - 1 ? contosItems[idx + 1] : null
+  const { corpo, epigrafe } = prepararTexto(doc.content)
+  const publicados = await getPublicados()
+  const citados = personagensCitados(corpo, NOMES)
 
   return (
-    <ScrollArea className="h-[calc(100vh-3rem)]">
-      <HeroBanner
-        title={title}
-        subtitle="Conto"
-        meta={`~${readingMinutes} min de leitura`}
-        accentColor="var(--color-jala)"
-        fallbackHue={220}
-      />
-      <article className="max-w-3xl mx-auto px-6 md:px-10 py-10 pb-20">
-        <MDXRemote source={safeContent} components={literaryComponents} options={mdxOptions} />
-        <DocNav items={contosItems} current={personagem} basePath="/contos" />
-      </article>
-      <ReadingPosition title={title} section="Conto" />
-      <ReadingProgress />
-      <BackToTop />
-      <KeyboardNav
-        prevHref={prevItem ? `/contos/${prevItem.slug}` : null}
-        nextHref={nextItem ? `/contos/${nextItem.slug}` : null}
-      />
-    </ScrollArea>
+    <LeituraShell
+      obra={obra}
+      titulo={nomeDoConto(obra.titulo)}
+      subtitulo={epigrafe ?? undefined}
+      sumario={itensDoSumario(corpo)}
+      extras={citados.length > 0 ? <NesteConto personagens={citados} /> : undefined}
+      fim={<FimDeTexto obra={obra} publicados={publicados} />}
+    >
+      <MDXRemote source={sanitizeForMdx(corpo)} components={mdxComponents} options={mdxOptions} />
+    </LeituraShell>
   )
 }

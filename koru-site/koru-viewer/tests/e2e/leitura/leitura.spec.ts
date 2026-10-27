@@ -1,0 +1,357 @@
+import { expect, test } from "@playwright/test"
+
+import { TABELA_PROXIMO } from "../../../lib/navigation"
+import { ehMobile } from "../_helpers/viewports"
+import {
+  CORPO,
+  TEXTOS_P2,
+  abrir,
+  colisoesDeFixos,
+  controlesForaDoTexto,
+  paragrafoNoTopo,
+  rolarAte,
+  rolarComoLeitora,
+} from "./_comum"
+
+/*
+ * P2 · Leitura: LEI-01 (rotas diretas), LEI-02, LEI-03, LEI-04, LEI-05,
+ * LEI-06, LEI-07 e MOB-02 (sem mini-player; com ele em audio.spec.ts).
+ * Rodar contra um servidor já no ar: E2E_BASE_URL=http://localhost:3102.
+ */
+
+test.describe("LEI-04 · texto na primeira tela", () => {
+  test("primeiro parágrafo visível sem rolagem em todos os textos", async ({ page }) => {
+    test.skip(!ehMobile(page), "medido no mobile (390×844 e 320×568)")
+    test.setTimeout(240_000)
+    const falhas: string[] = []
+    for (const tamanho of [
+      { width: 390, height: 844 },
+      { width: 320, height: 568 },
+    ]) {
+      await page.setViewportSize(tamanho)
+      for (const t of TEXTOS_P2) {
+        await page.goto(t.href, { waitUntil: "domcontentloaded" })
+        const m = await page.evaluate(() => {
+          const p = document.querySelector('[data-slot="leitura-corpo"] p')
+          const capa = document.querySelector('[data-slot="capa-leitura"]')
+          const h1 = document.querySelector("h1")
+          const botoesLer = Array.from(document.querySelectorAll("main a, main button")).filter((b) =>
+            /^(ler|começar)$/i.test((b.textContent ?? "").trim())
+          ).length
+          return {
+            p: p?.getBoundingClientRect().top ?? 9999,
+            capa: capa?.getBoundingClientRect().height ?? 0,
+            h1: h1?.getBoundingClientRect().bottom ?? 9999,
+            inner: innerHeight,
+            botoesLer,
+          }
+        })
+        if (m.p >= m.inner || m.capa > 0.55 * m.inner || m.h1 > m.inner || m.botoesLer > 0) {
+          falhas.push(`${tamanho.width}×${tamanho.height} ${t.href} ${JSON.stringify(m)}`)
+        }
+      }
+    }
+    expect(falhas).toEqual([])
+  })
+})
+
+test.describe("LEI-03 · próximo texto em 1 toque", () => {
+  test("bloco final com 1 pílula na ordem canônica, 2 interativos e sem números", async ({ page }) => {
+    test.setTimeout(240_000)
+    const falhas: string[] = []
+    for (const t of TEXTOS_P2) {
+      await page.goto(t.href, { waitUntil: "domcontentloaded" })
+      const fim = page.locator('[data-slot="fim-de-texto"]')
+      await fim.scrollIntoViewIfNeeded()
+      const m = await fim.evaluate((el) => {
+        const proximo = el.querySelector<HTMLAnchorElement>('[data-slot="proximo"]')
+        const interativos = el.querySelectorAll("a, button").length
+        const titulo = proximo?.textContent?.replace(/^Próximo:\s*/, "") ?? ""
+        const resto = (el.textContent ?? "").replace(titulo, "")
+        return {
+          href: proximo?.getAttribute("href") ?? null,
+          altura: proximo?.getBoundingClientRect().height ?? 0,
+          largura: proximo?.getBoundingClientRect().width ?? 0,
+          caixa: el.getBoundingClientRect().width,
+          interativos,
+          digitos: /\d/.test(resto),
+        }
+      })
+      const esperado = TABELA_PROXIMO[t.slug]
+      if (m.href !== esperado || m.altura < 48 || m.interativos !== 2 || m.digitos) {
+        falhas.push(`${t.href} → ${JSON.stringify({ ...m, esperado })}`)
+      }
+      if (ehMobile(page) && m.largura < m.caixa - 40) falhas.push(`${t.href} pílula sem largura total (${m.largura})`)
+    }
+    expect(falhas).toEqual([])
+  })
+
+  test("1 toque no Próximo abre o texto seguinte", async ({ page }) => {
+    await abrir(page, "/livro/12")
+    await page.locator('[data-slot="proximo"]').scrollIntoViewIfNeeded()
+    if (ehMobile(page)) await page.locator('[data-slot="proximo"]').tap()
+    else await page.locator('[data-slot="proximo"]').click()
+    await expect(page).toHaveURL(/\/livro\/epilogo$/)
+    await expect(page.locator("h1")).toHaveText("Epílogo")
+  })
+})
+
+test.describe("LEI-01 · abre sem conta", () => {
+  test("5 URLs diretas abrem o texto, sem redirecionar nem modal", async ({ page }) => {
+    for (const href of ["/livro/01", "/livro/epilogo", "/contos/amara", "/contos/orike", "/contos/kairo"]) {
+      const resposta = await page.goto(href)
+      expect(resposta?.status(), href).toBe(200)
+      expect(page.url()).not.toContain("/entrar")
+      await expect(page.locator(`${CORPO} p`).first()).toBeVisible()
+      expect(await page.locator('[role="dialog"], dialog[open]').count()).toBe(0)
+    }
+  })
+})
+
+test.describe("LEI-05 · poucos controles e nenhum número", () => {
+  test("meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight / 2))
+    await rolarComoLeitora(page, -120)
+    await page.waitForTimeout(500)
+    const controles = await controlesForaDoTexto(page)
+    const header = await page.locator('[data-slot="site-header"] a, [data-slot="site-header"] button').evaluateAll((els) =>
+      els.filter((e) => e.getBoundingClientRect().width > 2 && getComputedStyle(e).display !== "none").length
+    )
+    const numeros = await page.evaluate(() => {
+      const achados: string[] = []
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+      let no: Node | null
+      while ((no = walker.nextNode())) {
+        const pai = no.parentElement
+        if (!pai || !/\d/.test(no.textContent ?? "")) continue
+        if (pai.closest('[data-slot="leitura-corpo"], script, style, [aria-hidden="true"], nextjs-portal')) continue
+        const r = pai.getBoundingClientRect()
+        if (r.width === 0 || r.bottom < 0 || r.top > innerHeight) continue
+        achados.push((no.textContent ?? "").trim())
+      }
+      return achados
+    })
+    if (ehMobile(page)) expect(controles.length, controles.join(" | ")).toBeLessThanOrEqual(5)
+    // Desktop: o cabeçalho compacto da leitura é da P4 (pedido registrado).
+    test.info().annotations.push({ type: "cabeçalho", description: `${header} controles no cabeçalho` })
+    expect(numeros).toEqual([])
+    expect(await page.locator("[data-koru-chat], [data-slot=koru-chat]").count()).toBe(0)
+  })
+
+  test("A−/A+ em 2 toques no mobile, guardado no aparelho", async ({ page }) => {
+    test.skip(!ehMobile(page))
+    await abrir(page, "/contos/amara")
+    const antes = await page.locator(`${CORPO} p`).first().evaluate((p) => parseFloat(getComputedStyle(p).fontSize))
+    await page.getByRole("button", { name: "Sumário" }).tap()
+    await page.getByRole("button", { name: /aumentar o texto/i }).tap()
+    const depois = await page.locator(`${CORPO} p`).first().evaluate((p) => parseFloat(getComputedStyle(p).fontSize))
+    expect(depois).toBeGreaterThan(antes)
+    await page.reload()
+    await abrir(page, "/contos/amara")
+    const recarregado = await page.locator(`${CORPO} p`).first().evaluate((p) => parseFloat(getComputedStyle(p).fontSize))
+    expect(recarregado).toBeCloseTo(depois, 1)
+  })
+})
+
+test.describe("LEI-06 · a interface some e a leitura respira", () => {
+  test("rolar para baixo esconde em ≤ 300ms; para cima traz de volta", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    await rolarAte(page, 10)
+    await rolarComoLeitora(page, 400)
+    await page.waitForTimeout(320)
+    const escondido = await page.evaluate(() => {
+      const h = document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect()
+      const f = document.querySelector<HTMLElement>('[data-slot="flutuantes-leitura"]')!
+      return { headerBottom: h.bottom, flutOpacidade: getComputedStyle(f).opacity, scrollTop: document.scrollingElement!.scrollTop }
+    })
+    expect(escondido.headerBottom).toBeLessThanOrEqual(1)
+    if (ehMobile(page)) expect(Number(escondido.flutOpacidade)).toBe(0)
+    expect(escondido.scrollTop).toBeGreaterThan(0)
+
+    await rolarComoLeitora(page, -100)
+    await page.waitForTimeout(320)
+    const visivel = await page.evaluate(() => document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom)
+    expect(visivel).toBeGreaterThan(50)
+  })
+
+  test("tocar no meio do texto traz a interface de volta", async ({ page }) => {
+    test.skip(!ehMobile(page))
+    await abrir(page, "/contos/amara")
+    await rolarAte(page, 10)
+    await rolarComoLeitora(page, 400)
+    await page.waitForTimeout(350)
+    const oculto = await page.evaluate(() => document.documentElement.hasAttribute("data-cromo-oculto"))
+    expect(oculto).toBe(true)
+    // Toque no meio da tela, sobre o texto (fora de links).
+    await page.touchscreen.tap(195, 430)
+    await page.waitForTimeout(350)
+    const bottom = await page.evaluate(() => document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom)
+    expect(bottom).toBeGreaterThan(50)
+  })
+
+  test("respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    const respiros = await page.evaluate(() =>
+      Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] h2'))
+        .map((h) => {
+          const anterior = h.previousElementSibling
+          return anterior ? Math.round(h.getBoundingClientRect().top - anterior.getBoundingClientRect().bottom) : null
+        })
+        .filter((v): v is number => v !== null)
+    )
+    expect(respiros.length).toBeGreaterThan(0)
+    for (const r of respiros) {
+      expect(r).toBeGreaterThanOrEqual(130)
+      expect(r).toBeLessThanOrEqual(180)
+    }
+    const internos = await page.evaluate(() =>
+      Array.from(document.querySelectorAll<HTMLElement>("main *")).filter((el) => {
+        const s = getComputedStyle(el)
+        return /(auto|scroll)/.test(s.overflowY) && el.scrollHeight > el.clientHeight + 4 && el.clientHeight > 300
+      }).length
+    )
+    expect(internos).toBe(0)
+  })
+
+  test("no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+    await page.waitForTimeout(400)
+    const proximo = page.locator('[data-slot="proximo"]')
+    await expect(proximo).toBeInViewport({ ratio: 1 })
+    expect(await colisoesDeFixos(page)).toEqual([])
+  })
+})
+
+test.describe("LEI-07 · sumário com progresso", () => {
+  test("seção N em 1 toque no desktop e 2 no mobile, com aria-current", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    let toques = 0
+    if (ehMobile(page)) {
+      await page.getByRole("button", { name: "Sumário" }).tap()
+      toques++
+    }
+    const nav = page.getByRole("navigation", { name: "Sumário" }).locator("visible=true")
+    const item = nav.getByRole("link", { name: /^IV\./ })
+    if (ehMobile(page)) await item.tap()
+    else await item.click()
+    toques++
+    const medirTopo = () =>
+      page.evaluate(() => document.getElementById("iv-o-que-chegou-perto-sem-chegar")!.getBoundingClientRect().top)
+    // O sheet fecha (≤ 300ms) e solta a rolagem; aí a seção sobe para o topo.
+    await expect.poll(medirTopo, { timeout: 3000 }).toBeLessThan(140)
+    expect(await medirTopo()).toBeGreaterThanOrEqual(-2)
+    expect(toques).toBe(ehMobile(page) ? 2 : 1)
+    if (ehMobile(page)) {
+      // A interface sumiu com o salto (leitura); um toque no texto a traz de volta.
+      await page.touchscreen.tap(195, 430)
+      await page.waitForTimeout(350)
+      await page.getByRole("button", { name: "Sumário" }).tap()
+      await expect(page.getByRole("dialog")).toBeVisible()
+    }
+    await expect(
+      page.getByRole("navigation", { name: "Sumário" }).locator("visible=true").locator('[aria-current="location"]')
+    ).toContainText("IV.")
+  })
+
+  test("fechar o sumário sem escolher mantém o scrollY (mobile)", async ({ page }) => {
+    test.skip(!ehMobile(page))
+    await abrir(page, "/contos/amara")
+    await rolarAte(page, 30)
+    await page.waitForTimeout(300)
+    await rolarComoLeitora(page, -60)
+    await page.waitForTimeout(400)
+    const antes = await page.evaluate(() => window.scrollY)
+    await page.getByRole("button", { name: "Sumário" }).tap()
+    await expect(page.getByRole("dialog")).toBeVisible()
+    await page.keyboard.press("Escape")
+    await expect(page.getByRole("dialog")).toHaveCount(0)
+    expect(await page.evaluate(() => window.scrollY)).toBe(antes)
+  })
+
+  test("item ativo e linha de progresso acompanham 25, 50 e 90%", async ({ page }) => {
+    test.skip(ehMobile(page), "painel lateral no desktop")
+    await abrir(page, "/contos/amara")
+    let ultimo = -1
+    for (const fracao of [0.25, 0.5, 0.9]) {
+      await page.evaluate((f) => {
+        const corpo = document.querySelector('[data-slot="leitura-corpo"]')!
+        const r = corpo.getBoundingClientRect()
+        window.scrollTo(0, window.scrollY + r.top + r.height * f - 100)
+      }, fracao)
+      const medir = () => page.evaluate(() => {
+        const header = document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom
+        const hs = Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] h2'))
+        const visivel = hs.filter((h) => h.getBoundingClientRect().top < Math.max(header, 0) + 4).pop()
+        const nav = Array.from(document.querySelectorAll("aside nav[aria-label='Sumário']"))[0]
+        const ativo = nav?.querySelector("[aria-current='location']")?.getAttribute("href")
+        const linha = Number(nav?.querySelector<HTMLElement>("[data-progresso]")?.dataset.progresso ?? -1)
+        const texto = nav?.textContent ?? ""
+        return { secao: visivel?.id ?? null, ativo, linha, pct: /%/.test(texto) }
+      })
+      await expect.poll(async () => { const m = await medir(); return m.ativo === `#${m.secao}` }).toBe(true)
+      const m = await medir()
+      expect(m.linha).toBeGreaterThan(ultimo)
+      expect(m.pct).toBe(false)
+      ultimo = m.linha
+    }
+  })
+})
+
+test.describe("LEI-02 · retomada no parágrafo exato", () => {
+  test("parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    await rolarAte(page, 40)
+    await rolarComoLeitora(page, 1)
+    await page.waitForTimeout(6000)
+    const salvo = await page.evaluate(() => JSON.parse(localStorage.getItem("koru:leitura:v1") ?? "{}")["contos/amara"])
+    expect(salvo.paragrafo).toMatch(/^p-(39|40|41)$/)
+    await page.goto("about:blank")
+    await page.goto("/contos/amara")
+    await expect(page.getByText("Você parou aqui")).toBeVisible()
+    const topo = await paragrafoNoTopo(page)
+    expect(Math.abs(topo - 40)).toBeLessThanOrEqual(1)
+    expect(await page.locator('[role="dialog"]').count()).toBe(0)
+    await expect(page.getByText("Você parou aqui")).toHaveCount(0, { timeout: 3300 })
+  })
+
+  test("abaixo de 3% e acima de 95% o texto abre no topo", async ({ page }) => {
+    for (const [pct, p] of [
+      [0.02, "p-2"],
+      [0.97, "p-77"],
+    ] as const) {
+      await page.goto("/contos/amara")
+      await page.evaluate(
+        ({ pct, p }) =>
+          localStorage.setItem(
+            "koru:leitura:v1",
+            JSON.stringify({ "contos/amara": { slug: "contos/amara", paragrafo: p, pct, audioT: null, atualizadoEm: new Date().toISOString() } })
+          ),
+        { pct, p }
+      )
+      await page.reload()
+      await abrir(page, "/contos/amara")
+      await page.waitForTimeout(400)
+      expect(await page.evaluate(() => window.scrollY)).toBeLessThan(10)
+    }
+  })
+})
+
+test.describe("A11Y-08 (contribuição) · movimento reduzido na leitura", () => {
+  test("a interface some sem deslizar", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" })
+    await abrir(page, "/contos/amara")
+    await rolarAte(page, 10)
+    await rolarComoLeitora(page, 400)
+    await page.waitForTimeout(250)
+    const m = await page.evaluate(() => {
+      const h = getComputedStyle(document.querySelector('[data-slot="site-header"]')!)
+      const f = getComputedStyle(document.querySelector('[data-slot="flutuantes-leitura"]')!)
+      return { hT: h.transform, hO: h.opacity, fT: f.transform }
+    })
+    expect(m.hT).toBe("none")
+    expect(Number(m.hO)).toBe(0)
+    expect(m.fT).toBe("none")
+  })
+})

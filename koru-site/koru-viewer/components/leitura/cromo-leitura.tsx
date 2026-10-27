@@ -1,0 +1,151 @@
+"use client"
+
+/*
+ * Moldura viva da leitura (LEI-05, LEI-06, MOB-02).
+ * - Liga o observador de parágrafos ao texto e oferece a faixa da página
+ *   ao áudio global.
+ * - Interface que some: rolar para baixo esconde o cabeçalho e os
+ *   flutuantes (≤ 300ms); rolar para cima ou tocar no meio do texto traz
+ *   de volta. Sob movimento reduzido, nada desliza: só some.
+ * - Mobile: no máximo 2 flutuantes ("Sumário" e "Ouvir"), com safe-area,
+ *   acima do mini-player. "Voltar à voz" só aparece quando o modo imersivo
+ *   perdeu a voz por rolagem manual (e aí o "Ouvir" já virou mini-player).
+ *   No fim do texto os flutuantes saem do caminho do "Próximo".
+ */
+
+import * as React from "react"
+
+import type { Obra } from "@/lib/contracts"
+import { cn } from "@/lib/utils"
+import { FloatingStack } from "@/components/ui/floating-button"
+import { observarParagrafos, useEstadoLeitura } from "@/lib/reading/observador-paragrafos"
+import { useMedicaoLeitura } from "@/lib/reading/medicao"
+import { definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
+import { OuvirBotao } from "@/components/audio/ouvir-botao"
+import { SumarioSheet } from "@/components/leitura/sumario-sheet"
+import { Retomada } from "@/components/leitura/retomada"
+import { Imersivo, rolagemProgramada } from "@/components/leitura/imersivo"
+import type { ItemSumario } from "@/components/leitura/leitura-shell"
+import styles from "@/components/leitura/leitura.module.css"
+
+const LIMIAR_PX = 8
+const TOPO_PX = 120
+const INTERATIVO =
+  'a, button, input, select, textarea, summary, label, [role=button], [tabindex]:not([tabindex="-1"]), [data-slot=glossario-termo]'
+
+export interface CromoLeituraProps {
+  obra: Obra
+  itens: readonly ItemSumario[]
+  oferta: OfertaAudio | null
+  extras?: React.ReactNode
+}
+
+const ouvindo = () => lerAudio().estado === "tocando"
+
+export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps) {
+  const [oculto, setOculto] = React.useState(false)
+  const { noFim } = useEstadoLeitura()
+  const audio = useAudio()
+  const seguindoVoz = audio.imersivo && audio.seguindo && audio.estado === "tocando"
+  const perdeuVoz = Boolean(
+    audio.imersivo && !audio.seguindo && audio.atual && audio.atual.faixa.slug === obra.slug && audio.estado !== "parado"
+  )
+
+  useMedicaoLeitura(obra.slug, ouvindo)
+
+  // Observador de parágrafos + classe da moldura no <html>.
+  React.useEffect(() => {
+    const raiz = document.documentElement
+    raiz.classList.add(styles.cromo)
+    const corpo = document.querySelector<HTMLElement>('[data-slot="leitura-corpo"]')
+    const parar = corpo ? observarParagrafos(corpo, obra.slug) : () => {}
+    return () => {
+      parar()
+      raiz.classList.remove(styles.cromo)
+      raiz.removeAttribute("data-cromo-oculto")
+      raiz.removeAttribute("data-seguindo-voz")
+    }
+  }, [obra.slug])
+
+  // A página oferece a faixa dela ao áudio global.
+  React.useEffect(() => {
+    definirPagina(oferta)
+    return () => definirPagina(null)
+  }, [oferta])
+
+  // Some ao rolar para baixo, volta ao rolar para cima.
+  React.useEffect(() => {
+    let ultimoY = window.scrollY
+    let quadro = 0
+    const aoRolar = () => {
+      cancelAnimationFrame(quadro)
+      quadro = requestAnimationFrame(() => {
+        const y = window.scrollY
+        const delta = y - ultimoY
+        if (Math.abs(delta) < LIMIAR_PX) return
+        ultimoY = y
+        let proximo: boolean | null = null
+        if (y < TOPO_PX) proximo = false
+        else if (delta > 0) proximo = true
+        else if (!rolagemProgramada()) proximo = false
+        if (proximo === null) return
+        // Direto no <html>, no mesmo quadro: o cabeçalho começa a sair sem
+        // esperar a renderização do React (≤ 300ms do gesto até sumir).
+        const imersivo = document.documentElement.hasAttribute("data-seguindo-voz")
+        if (proximo || imersivo) document.documentElement.setAttribute("data-cromo-oculto", "")
+        else document.documentElement.removeAttribute("data-cromo-oculto")
+        setOculto(proximo)
+      })
+    }
+    // Tocar no meio do texto (fora de links e botões) traz a interface de volta.
+    const corpo = document.querySelector<HTMLElement>('[data-slot="leitura-corpo"]')
+    const aoTocar = (e: MouseEvent) => {
+      const alvo = e.target as HTMLElement | null
+      if (alvo?.closest(INTERATIVO)) return
+      if (window.getSelection()?.toString()) return
+      setOculto(false)
+    }
+    window.addEventListener("scroll", aoRolar, { passive: true })
+    corpo?.addEventListener("click", aoTocar)
+    return () => {
+      cancelAnimationFrame(quadro)
+      window.removeEventListener("scroll", aoRolar)
+      corpo?.removeEventListener("click", aoTocar)
+    }
+  }, [])
+
+  const esconder = oculto || seguindoVoz
+  React.useEffect(() => {
+    const raiz = document.documentElement
+    if (esconder) raiz.setAttribute("data-cromo-oculto", "")
+    else raiz.removeAttribute("data-cromo-oculto")
+    if (seguindoVoz) raiz.setAttribute("data-seguindo-voz", "")
+    else raiz.removeAttribute("data-seguindo-voz")
+  }, [esconder, seguindoVoz])
+
+  return (
+    <>
+      <Retomada slug={obra.slug} />
+      {oferta && <Imersivo slug={obra.slug} />}
+      <FloatingStack
+        data-slot="flutuantes-leitura"
+        data-oculto={esconder || noFim ? "" : undefined}
+        className={cn(styles.flutuantes, "lg:hidden")}
+      >
+        <SumarioSheet obra={obra} itens={itens} extras={extras} />
+        <OuvirBotao />
+      </FloatingStack>
+      {perdeuVoz && (
+        <FloatingStack data-slot="voltar-a-voz" className="left-1/2 right-auto -translate-x-1/2 lg:hidden">
+          <button
+            type="button"
+            onClick={voltarAVoz}
+            className="inline-flex h-12 items-center rounded-full border border-ink bg-mist-100 px-5 font-sans text-ui font-medium shadow-float hover:bg-mist-200"
+          >
+            Voltar à voz
+          </button>
+        </FloatingStack>
+      )}
+    </>
+  )
+}

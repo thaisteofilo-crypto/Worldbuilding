@@ -1,345 +1,160 @@
 import type { MDXComponents } from "mdx/types"
 import type { ReactNode } from "react"
 import React from "react"
-import { GLOSSARY, getGlossaryEntry } from "@/lib/glossary"
-import { GlossaryTerm } from "@/components/koru/glossary-term"
+
+import { GlossarioTermo } from "@/components/lore/glossario-termo"
+import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
 import { extractText, slugify } from "@/components/koru/content-utils"
 
-// Gera id estável a partir do texto do heading (para âncoras/sumário).
-// Retorna undefined quando o slug fica vazio, para não emitir id="".
+/*
+ * Componentes MDX da leitura (P2), na identidade switch-lit.
+ * - O tamanho da letra vem da coluna (LeituraShell): aqui só ritmo e forma.
+ * - <p> recebe o id estável p-N de lib/mdx-options.ts (retomada, áudio).
+ * - h1 do conteúdo vira rótulo de seção (um único h1 por página, o do
+ *   layout); h2 é o rótulo de capítulo/seção em caixa alta sublinhada.
+ * - Tabelas rolam dentro de um contêiner rotulado (role=region, tabindex=0),
+ *   nunca a página; cabeçalhos com scope.
+ * - <audio> cru é proibido no texto (o áudio é o player do site).
+ * - Sem itálico e sem opacidade em lugar algum.
+ */
+
 function headingId(children: ReactNode): string | undefined {
   const slug = slugify(extractText(children))
   return slug || undefined
 }
 
-// Build a single regex that matches any glossary term or alias as whole words.
-// Terms with spaces (e.g. "Bomi Veh") are included literally; the \b anchor
-// handles word boundaries around them.
-function buildGlossaryRegex(): RegExp {
-  const patterns = GLOSSARY.flatMap((e) => [
-    e.term,
-    ...(e.aliases ?? []),
-  ])
-  // Sort longest first so multi-word terms are matched before shorter substrings.
-  patterns.sort((a, b) => b.length - a.length)
-  const escaped = patterns.map((p) =>
-    p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-  )
-  return new RegExp(`\\b(${escaped.join("|")})\\b`, "gi")
-}
-
-const GLOSSARY_REGEX = buildGlossaryRegex()
-
-/**
- * Processes a single string node and returns an array of plain strings
- * interspersed with <GlossaryTerm> elements wherever a glossary term appears.
- * Case of the original text is preserved; lookup is case-insensitive.
- */
-function highlightGlossaryTerms(text: string): ReactNode[] {
-  const result: ReactNode[] = []
-  // Reset lastIndex in case the regex is reused across calls.
-  GLOSSARY_REGEX.lastIndex = 0
-  let last = 0
-  let match: RegExpExecArray | null
-
-  while ((match = GLOSSARY_REGEX.exec(text)) !== null) {
-    const [matched] = match
-    const start = match.index
-
-    // Push the plain text before the match.
-    if (start > last) {
-      result.push(text.slice(last, start))
-    }
-
-    // Look up the entry (case-insensitive via getGlossaryEntry).
-    const entry = getGlossaryEntry(matched)
-    if (entry) {
-      result.push(
-        <GlossaryTerm
-          key={start}
-          term={entry.term}
-          definition={entry.definition}
-          category={entry.category ?? ""}
-        >
-          {matched}
-        </GlossaryTerm>
-      )
-    } else {
-      // Fallback: entry not found (shouldn't happen), render plain text.
-      result.push(matched)
-    }
-
-    last = start + matched.length
+function textoDoCabecalho(children: ReactNode): string {
+  const nomes: string[] = []
+  const visitar = (no: ReactNode) => {
+    React.Children.forEach(no, (filho) => {
+      if (!React.isValidElement<{ children?: ReactNode }>(filho)) return
+      const tipo = typeof filho.type === "string" ? filho.type : ""
+      if (tipo === "th") {
+        const t = extractText(filho.props.children).trim()
+        if (t) nomes.push(t)
+        return
+      }
+      visitar(filho.props.children)
+    })
   }
-
-  // Push any remaining plain text after the last match.
-  if (last < text.length) {
-    result.push(text.slice(last))
-  }
-
-  return result
-}
-
-/**
- * Processes the children of a <p> element. Only string children are
- * passed through highlightGlossaryTerms; React element children
- * (e.g. <strong>, <em>, <a>) are left untouched to avoid re-wrapping.
- */
-function processParagraphChildren(children: ReactNode): ReactNode {
-  return React.Children.map(children, (child) => {
-    if (typeof child === "string") {
-      const parts = highlightGlossaryTerms(child)
-      // If nothing was highlighted, return the original string unchanged.
-      return parts.length === 1 && typeof parts[0] === "string" ? parts[0] : parts
-    }
-    // React elements (strong, em, a, etc.) pass through unmodified.
-    return child
-  })
+  visitar(children)
+  return nomes.slice(0, 3).join(", ")
 }
 
 function MDXWrapper({ children }: { children: ReactNode }) {
-  return (
-    <div className="mdx-article">
-      {children}
-    </div>
-  )
+  return <div className="mdx-article">{children}</div>
+}
+
+function resolverHref(href: string | undefined): string {
+  let destino = href ?? ""
+  if (destino.endsWith(".md") && !destino.startsWith("http")) {
+    const arquivo = destino.replace(/\.md$/, "").split("/").pop() ?? ""
+    const parte = arquivo.match(/^(parte-\d+)/)
+    if (parte) destino = `/biblia/${parte[1]}`
+    else if (arquivo === "glossario-de-lugares" || arquivo === "glossario-de-koru") destino = `/biblia/${arquivo}`
+  }
+  return destino
 }
 
 export const mdxComponents: MDXComponents = {
   wrapper: MDXWrapper,
-  h1: ({ children }) => (
-    <h1
-      className="font-sans text-4xl md:text-6xl leading-tight mt-10 mb-6 break-words"
-      style={{
-        fontFamily: "var(--font-sans), 'Inter', sans-serif",
-        color: "hsl(var(--foreground))",
-      }}
-    >
-      {children}
-    </h1>
-  ),
-  h2: ({ children }) => (
-    <h2
-      id={headingId(children)}
-      className="font-sans text-2xl md:text-4xl leading-tight mt-12 mb-5 pb-3 scroll-mt-6 break-words"
-      style={{
-        fontFamily: "var(--font-sans), 'Inter', sans-serif",
-        color: "hsl(var(--foreground))",
-        borderBottom: "1px solid hsl(var(--border-shadcn) / 0.4)",
-      }}
-    >
-      {children}
-    </h2>
-  ),
+  GlossarioTermo,
+  h1: ({ children }) => <RotuloCapitulo>{children}</RotuloCapitulo>,
+  h2: ({ children }) => <RotuloCapitulo>{children}</RotuloCapitulo>,
   h3: ({ children }) => (
     <h3
       id={headingId(children)}
-      className="font-sans font-semibold text-xl mt-10 mb-3 scroll-mt-6"
-      style={{ color: "hsl(var(--foreground))" }}
+      className="mb-6 mt-20 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
     >
       {children}
     </h3>
   ),
   h4: ({ children }) => (
-    <h4
-      className="font-sans font-medium text-sm uppercase tracking-[0.15em] mt-8 mb-2"
-      style={{ color: "hsl(var(--muted-foreground))" }}
-    >
+    <h4 id={headingId(children)} className="mb-3 mt-12 font-sans text-ui font-bold">
       {children}
     </h4>
   ),
-  p: ({ children }) => {
-    // Check if this is a reference/citation paragraph
-    const childArray = React.Children.toArray(children)
-    const firstChild = childArray[0]
-    const firstChildProps = React.isValidElement<{ children?: unknown }>(firstChild) ? firstChild.props : null
-    const isRef = (typeof firstChild === "string" && firstChild.trimStart().startsWith("→")) ||
-      (firstChildProps && typeof firstChildProps.children === "string" &&
-       (firstChildProps.children.startsWith("Fonte canônica") || firstChildProps.children.startsWith("Regra de acesso")))
-
-    if (isRef) {
+  p: ({ children, id }: { children?: ReactNode; id?: string }) => {
+    const primeiro = React.Children.toArray(children)[0]
+    const textoInicial =
+      typeof primeiro === "string"
+        ? primeiro
+        : React.isValidElement<{ children?: unknown }>(primeiro) && typeof primeiro.props.children === "string"
+          ? primeiro.props.children
+          : ""
+    const referencia =
+      textoInicial.trimStart().startsWith("→") ||
+      textoInicial.startsWith("Fonte canônica") ||
+      textoInicial.startsWith("Regra de acesso")
+    if (referencia) {
       return (
-        <p className="text-xs font-sans tracking-wide mt-1 mb-6" style={{ color: "hsl(var(--muted-foreground) / 0.7)" }}>
+        <p id={id} className="mb-[1lh] font-sans text-caption tracking-[0.04em]">
           {children}
         </p>
       )
     }
-
     return (
-      <p
-        className="font-sans text-base leading-[1.8] mb-4"
-        style={{ color: "hsl(var(--foreground))" }}
-      >
-        {processParagraphChildren(children)}
+      <p id={id} className="mb-[1lh]">
+        {children}
       </p>
     )
   },
-  strong: ({ children }) => (
-    <strong style={{ color: "hsl(var(--foreground))", fontWeight: 600 }}>
-      {children}
-    </strong>
-  ),
-  em: ({ children }) => (
-    <em style={{ color: "hsl(var(--foreground))", fontStyle: "italic" }}>{children}</em>
-  ),
-  code: ({ children }) => (
-    <code
-      className="font-mono text-sm px-1.5 py-0.5 rounded-sm"
-      style={{
-        backgroundColor: "hsl(var(--muted))",
-        color: "hsl(var(--foreground))",
-      }}
-    >
-      {children}
-    </code>
-  ),
+  strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
+  em: ({ children }) => <em>{children}</em>,
+  blockquote: ({ children }) => <blockquote className="my-[2lh] border-l border-ink pl-5">{children}</blockquote>,
+  ul: ({ children }) => <ul className="mb-[1lh] list-disc space-y-1 pl-6">{children}</ul>,
+  ol: ({ children }) => <ol className="mb-[1lh] list-decimal space-y-1 pl-6">{children}</ol>,
+  li: ({ children }) => <li className="pl-1">{children}</li>,
+  hr: () => <hr aria-hidden="true" className="mx-auto my-[2lh] w-12 border-0 border-t border-ink" />,
+  code: ({ children }) => <code className="rounded-sm bg-mist-100 px-1.5 py-0.5 font-mono text-[0.85em]">{children}</code>,
   pre: ({ children }) => (
     <pre
-      className="font-mono text-sm p-4 rounded-sm overflow-x-auto my-6"
-      style={{
-        backgroundColor: "hsl(var(--muted))",
-        color: "hsl(var(--foreground))",
-      }}
+      tabIndex={0}
+      className="my-[1lh] overflow-x-auto rounded-sm border border-mist-200 bg-mist-100 p-4 font-mono text-[0.85em]"
     >
       {children}
     </pre>
   ),
-  blockquote: ({ children }) => (
-    <blockquote
-      className="my-8 pl-6 py-1 font-sans text-base leading-[1.9]"
-      style={{
-        borderLeft: "2px solid hsl(var(--border-shadcn))",
-        fontStyle: "italic",
-        color: "hsl(var(--foreground) / 0.72)",
-      }}
-    >
-      {children}
-    </blockquote>
-  ),
-  ul: ({ children }) => (
-    <ul
-      className="font-sans text-base leading-[1.8] mb-4 pl-6 list-disc space-y-1"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </ul>
-  ),
-  ol: ({ children }) => (
-    <ol
-      className="font-sans text-base leading-[1.8] mb-4 pl-6 list-decimal space-y-1"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </ol>
-  ),
-  li: ({ children }) => (
-    <li
-      className="relative pl-1"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </li>
-  ),
-  hr: () => null,
   table: ({ children }) => {
-    // Count columns in the first <thead><tr> to add a col-count class.
-    let cols = 0
-    React.Children.forEach(children, (child) => {
-      if (cols > 0) return
-      if (!React.isValidElement<{ children?: ReactNode }>(child)) return
-      if (child.type !== "thead" && (child as unknown as { props?: { originalType?: string } }).props?.originalType !== "thead") {
-        // Tolerate both "thead" strings and MDX-transformed variants.
-        if (typeof child.type === "string" && child.type !== "thead") return
-      }
-      const theadChildren = child.props?.children
-      React.Children.forEach(theadChildren, (row) => {
-        if (cols > 0) return
-        if (!React.isValidElement<{ children?: ReactNode }>(row)) return
-        const cells = React.Children.toArray(row.props?.children).filter(Boolean)
-        cols = cells.length
-      })
-    })
-
-    const colClass = cols >= 5 ? `koru-table-cols-${Math.min(cols, 7)}` : ""
-
-    // Negative margins cancel exatamente o padding do <article> (px-6 md:px-10),
-    // para a tabela ocupar a largura total da coluna sem nunca estourar o
-    // container em larguras intermediárias. Tabelas largas rolam no eixo X.
+    const cabecalho = textoDoCabecalho(children)
     return (
-      <div className={`my-6 -mx-6 md:-mx-10 glass-card rounded-2xl overflow-x-auto koru-table-scroll ${colClass}`}>
-        <table className="text-sm font-sans border-collapse" style={{ width: "100%" }}>
-          {children}
-        </table>
+      <div
+        role="region"
+        aria-label={cabecalho ? `Tabela: ${cabecalho}` : "Tabela"}
+        tabIndex={0}
+        className="my-[1.5lh] overflow-x-auto"
+      >
+        <table className="w-full border-collapse font-sans text-ui">{children}</table>
       </div>
     )
   },
-  thead: ({ children }) => (
-    <thead style={{ backgroundColor: "hsl(var(--muted) / 0.5)" }}>{children}</thead>
-  ),
+  thead: ({ children }) => <thead>{children}</thead>,
   th: ({ children }) => (
-    <th
-      className="px-4 py-3 text-left text-xs uppercase tracking-[0.1em] font-medium"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
+    <th scope="col" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
       {children}
     </th>
   ),
-  td: ({ children }) => (
-    <td
-      className="px-4 py-3"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
+  td: ({ children }) => <td className="border-b border-ink px-3 py-3 align-top leading-[1.45]">{children}</td>,
+  tr: ({ children }) => <tr className="transition-colors duration-150 ease-[ease] hover:bg-mist-50">{children}</tr>,
+  a: ({ href, children }) => (
+    <a href={resolverHref(href)} className="underline decoration-1 underline-offset-[3px]">
       {children}
-    </td>
+    </a>
   ),
-  tr: ({ children }) => (
-    <tr className="transition-colors" style={{ borderBottom: "1px solid hsl(var(--border-shadcn) / 0.3)" }}>
-      {children}
-    </tr>
-  ),
-  a: ({ href, children }) => {
-    // Convert relative .md links to site routes (e.g. "parte-01-fisica-cosmologia.md" → "/biblia/parte-01")
-    let resolvedHref = href ?? ""
-    if (resolvedHref.endsWith(".md") && !resolvedHref.startsWith("http")) {
-      const filename = resolvedHref.replace(/\.md$/, "").split("/").pop() ?? ""
-      const parteMatch = filename.match(/^(parte-\d+)/)
-      if (parteMatch) {
-        resolvedHref = `/biblia/${parteMatch[1]}`
-      } else if (filename === "glossario-de-lugares" || filename === "glossario-de-koru") {
-        resolvedHref = `/biblia/${filename}`
-      }
-    }
-    return (
-      <a
-        href={resolvedHref}
-        className="underline underline-offset-2 transition-colors hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
-        style={{ color: "hsl(var(--foreground))", outlineColor: "hsl(var(--foreground))" }}
-      >
-        {children}
-      </a>
-    )
-  },
   img: ({ src, alt }) => (
-    <img
-      src={src}
-      alt={alt || ""}
-      className="w-full h-auto rounded-xl my-6"
-      style={{ maxWidth: "100%" }}
-    />
+    // Imagens do texto: largura da coluna, carregamento sob demanda.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={typeof src === "string" ? src : undefined} alt={alt || ""} loading="lazy" className="my-[1lh] h-auto w-full rounded-sm" />
   ),
   video: (props: React.ComponentProps<"video">) => (
     <video
-      {...props}
+      src={props.src}
+      poster={props.poster}
       controls
-      className="w-full h-auto rounded-xl my-6"
-      style={{ maxWidth: "100%" }}
+      preload="none"
+      playsInline
+      className="my-[1lh] h-auto w-full rounded-sm"
     />
   ),
-  audio: (props: React.ComponentProps<"audio">) => (
-    <audio
-      {...props}
-      controls
-      className="w-full my-6"
-    />
-  ),
+  audio: () => null,
 }

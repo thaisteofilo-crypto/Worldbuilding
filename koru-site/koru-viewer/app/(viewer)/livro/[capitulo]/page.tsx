@@ -1,121 +1,68 @@
-import { readMarkdownFresh, livroChapters, getLivroItems } from "@/lib/content"
-import { getSiteContent } from "@/lib/site-content"
-import { getPublishConfig, isPublic } from "@/lib/document-publish"
-
-export const dynamic = "force-dynamic"
-import { MDXRemote } from "next-mdx-remote/rsc"
-import { mdxComponents } from "@/components/koru/mdx-components"
-import { mdxOptions } from "@/lib/mdx-options"
-import { sanitizeForMdx, stripLeadingHeadings } from "@/lib/sanitize-md"
-import { ScrollArea } from "@/components/ui/scroll-area"
-import { DocNav } from "@/components/koru/doc-nav"
-import { HeroBanner } from "@/components/koru/hero-banner"
-import { ReadingPosition } from "@/components/koru/reading-position"
-import { ReadingProgress } from "@/components/koru/reading-progress"
-import { BackToTop } from "@/components/koru/back-to-top"
-import { KeyboardNav } from "@/components/koru/keyboard-nav"
-import { estimateReadingMinutes } from "@/components/koru/content-utils"
-import { notFound } from "next/navigation"
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
+import { MDXRemote } from "next-mdx-remote/rsc"
+
+import { livroChapters, readMarkdownFresh } from "@/lib/content"
+import { getObra, getPublicados } from "@/lib/data/catalog"
+import { mdxOptions } from "@/lib/mdx-options"
+import { sanitizeForMdx } from "@/lib/sanitize-md"
+import { itensDoSumario, prepararTexto } from "@/components/koru/content-utils"
+import { rotuloDaObra } from "@/components/leitura/rotulo-capitulo"
+import { FimDeTexto, LeituraShell, mdxComponents } from "@/components/leitura"
+
+/*
+ * Capítulo do livro (P2): página de leitura switch-lit. O sumário lista os
+ * capítulos (1 toque até o capítulo N) e o fim leva ao seguinte; o epílogo
+ * leva aos contos. O arquivo do epílogo não é tocado: o bloco "Próximo"
+ * vem do layout.
+ */
 
 interface Props {
   params: Promise<{ capitulo: string }>
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { capitulo } = await params
-  const item = getLivroItems().find((i) => i.slug === capitulo)
-  if (!item) return {}
-  return {
-    title: item.title,
-    description: `${item.title} — O Peso da Luz, a história de Temiku.`,
-  }
-}
-
-const literaryComponents = {
-  ...mdxComponents,
-  p: ({ children }: { children?: React.ReactNode }) => (
-    <p
-      className="font-sans text-base leading-[1.85] mb-5"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </p>
-  ),
-  h3: ({ children }: { children?: React.ReactNode }) => (
-    <h3
-      className="font-sans font-semibold text-xl leading-tight mt-10 mb-3"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </h3>
-  ),
-  h4: ({ children }: { children?: React.ReactNode }) => (
-    <h4
-      className="font-sans font-medium text-lg leading-tight mt-8 mb-2 opacity-75"
-      style={{ color: "hsl(var(--foreground))" }}
-    >
-      {children}
-    </h4>
-  ),
+async function carregar(capitulo: string) {
+  const obra = await getObra(`livro/${capitulo}`)
+  if (!obra || (obra.tipo !== "capitulo" && obra.tipo !== "epilogo")) return null
+  if (obra.estado !== "no_ar" || !obra.caminho) return null
+  return obra
 }
 
 export async function generateStaticParams() {
   return livroChapters()
 }
 
-export default async function LivroPage({ params }: Props) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { capitulo } = await params
+  const obra = await carregar(capitulo)
+  if (!obra) return {}
+  const titulo = obra.tipo === "epilogo" ? "Epílogo" : `${obra.titulo}, ${rotuloDaObra(obra).toLowerCase()}`
+  return {
+    title: titulo,
+    description: `${obra.titulo}. A história de Temiku, no mundo de Korú.`,
+  }
+}
 
-  const validSlugs = livroChapters().map((c) => c.capitulo)
-  if (!validSlugs.includes(capitulo)) notFound()
+export default async function CapituloPage({ params }: Props) {
+  const { capitulo } = await params
+  const obra = await carregar(capitulo)
+  if (!obra || !obra.caminho) notFound()
 
-  const filePath =
-    capitulo === "epilogo"
-      ? "livro/epilogo.md"
-      : `livro/capitulo-${capitulo}.md`
+  const doc = await readMarkdownFresh(obra.caminho)
+  if (doc.title === "Documento não encontrado" || doc.title === "Acesso negado") notFound()
 
-  const siteContent = await getSiteContent()
-  if (!isPublic(getPublishConfig(siteContent, filePath))) notFound()
-
-  const doc = await readMarkdownFresh(filePath)
-  if (doc.title === "Documento não encontrado") notFound()
-  const safeContent = sanitizeForMdx(stripLeadingHeadings(doc.content))
-
-  const livroItems = getLivroItems()
-  const item = livroItems.find((i) => i.slug === capitulo)
-
-  const title = item?.title ?? doc.title
-  const readingMinutes = estimateReadingMinutes(doc.content)
-
-  const idx = livroItems.findIndex((i) => i.slug === capitulo)
-  const prevItem = idx > 0 ? livroItems[idx - 1] : null
-  const nextItem = idx >= 0 && idx < livroItems.length - 1 ? livroItems[idx + 1] : null
+  const { corpo, epigrafe } = prepararTexto(doc.content)
+  const publicados = await getPublicados()
 
   return (
-    <ScrollArea className="h-[calc(100vh-3rem)]">
-      <HeroBanner
-        title={title}
-        subtitle="Livro"
-        meta={`~${readingMinutes} min de leitura`}
-        accentColor="hsl(var(--primary))"
-        fallbackHue={290}
-      />
-      <article className="max-w-3xl mx-auto px-6 md:px-10 py-10 pb-20">
-        <MDXRemote source={safeContent} components={literaryComponents} options={mdxOptions} />
-        {capitulo !== "epilogo" && (
-          <DocNav items={livroItems} current={capitulo} basePath="/livro" />
-        )}
-      </article>
-      <ReadingPosition title={title} section="Livro" />
-      <ReadingProgress />
-      <BackToTop />
-      {capitulo !== "epilogo" && (
-        <KeyboardNav
-          prevHref={prevItem ? `/livro/${prevItem.slug}` : null}
-          nextHref={nextItem ? `/livro/${nextItem.slug}` : null}
-        />
-      )}
-    </ScrollArea>
+    <LeituraShell
+      obra={obra}
+      titulo={obra.titulo}
+      subtitulo={epigrafe ?? undefined}
+      sumario={itensDoSumario(corpo)}
+      fim={<FimDeTexto obra={obra} publicados={publicados} />}
+    >
+      <MDXRemote source={sanitizeForMdx(corpo)} components={mdxComponents} options={mdxOptions} />
+    </LeituraShell>
   )
 }
