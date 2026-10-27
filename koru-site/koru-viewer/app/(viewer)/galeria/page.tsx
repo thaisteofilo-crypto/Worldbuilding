@@ -9,6 +9,10 @@ import { Galeria } from "@/components/galeria/galeria"
  * Sem contagem de imagens. Vazio: ilustração e 1 frase.
  */
 
+// Lê o Storage a cada pedido: sem isso o build pré-renderiza /galeria e falha
+// quando o Supabase não responde (integração da onda 1).
+export const dynamic = "force-dynamic"
+
 export const metadata: Metadata = {
   title: "Galeria",
   description: "Cenas do Akwu.",

@@ -1,0 +1,147 @@
+
+Running 108 tests using 2 workers
+
+  ✓    1 [chromium-390] › tests\e2e\leitura\audio.spec.ts:99:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (3.5s)
+  ✓    3 [chromium-390] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português (2.7s)
+  ✓    4 [chromium-390] › tests\e2e\leitura\audio.spec.ts:113:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento (7.4s)
+  ✓    5 [chromium-390] › tests\e2e\leitura\audio.spec.ts:125:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho (6.2s)
+  ✘    2 [chromium-390] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (22.3s)
+  ✓    6 [chromium-390] › tests\e2e\leitura\audio.spec.ts:142:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (4.4s)
+  ✓    8 [chromium-390] › tests\e2e\leitura\audio.spec.ts:201:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (4.7s)
+  ✓    7 [chromium-390] › tests\e2e\leitura\audio.spec.ts:190:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (10.9s)
+  ✓   10 [chromium-390] › tests\e2e\leitura\audio.spec.ts:259:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (8.2s)
+  ✓    9 [chromium-390] › tests\e2e\leitura\audio.spec.ts:224:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (15.3s)
+  ✓   11 [chromium-390] › tests\e2e\leitura\audio.spec.ts:292:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável (4.5s)
+  ✓   13 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:59:7 › LEI-03 · próximo texto em 1 toque › bloco final com 1 pílula na ordem canônica, 2 interativos e sem números (18.6s)
+  ✓   14 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:89:7 › LEI-03 · próximo texto em 1 toque › 1 toque no Próximo abre o texto seguinte (4.2s)
+  ✓   12 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:23:7 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem em todos os textos (27.4s)
+  ✓   16 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:112:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (3.2s)
+  ✓   15 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:100:7 › LEI-01 · abre sem conta › 5 URLs diretas abrem o texto, sem redirecionar nem modal (15.5s)
+  ✓   17 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:142:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho (11.2s)
+  ✓   18 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:158:7 › LEI-06 · a interface some e a leitura respira › rolar para baixo esconde em ≤ 300ms; para cima traz de volta (3.3s)
+  ✓   19 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta (3.3s)
+  ✓   20 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:193:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (3.4s)
+  ✓   21 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:217:7 › LEI-06 · a interface some e a leitura respira › no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição (3.4s)
+  ✓   23 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:258:7 › LEI-07 · sumário com progresso › fechar o sumário sem escolher mantém o scrollY (mobile) (3.6s)
+  -   24 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:273:7 › LEI-07 · sumário com progresso › item ativo e linha de progresso acompanham 25, 50 e 90%
+  ✓   22 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:228:7 › LEI-07 · sumário com progresso › seção N em 1 toque no desktop e 2 no mobile, com aria-current (4.3s)
+  ✓   26 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:319:7 › LEI-02 · retomada no parágrafo exato › abaixo de 3% e acima de 95% o texto abre no topo (12.0s)
+  ✓   25 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:303:7 › LEI-02 · retomada no parágrafo exato › parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s (13.5s)
+  ✓   27 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:342:7 › A11Y-08 (contribuição) · movimento reduzido na leitura › a interface some sem deslizar (2.5s)
+  ✓   29 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:99:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (2.4s)
+  ✓   30 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português (3.0s)
+  ✓   31 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:113:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento (2.8s)
+  -   32 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:125:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho
+  ✓   33 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:142:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (4.3s)
+  ✓   28 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (13.8s)
+  ✓   35 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:201:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (3.5s)
+  ✓   34 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:190:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (11.0s)
+  ✓   36 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:224:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (14.4s)
+  -   38 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:292:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável
+  -   39 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:23:7 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem em todos os textos
+  ✓   37 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:259:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (8.0s)
+  ✓   41 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:89:7 › LEI-03 · próximo texto em 1 toque › 1 toque no Próximo abre o texto seguinte (3.9s)
+  ✓   42 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:100:7 › LEI-01 · abre sem conta › 5 URLs diretas abrem o texto, sem redirecionar nem modal (13.1s)
+  ✓   40 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:59:7 › LEI-03 · próximo texto em 1 toque › bloco final com 1 pílula na ordem canônica, 2 interativos e sem números (20.3s)
+  -   44 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:142:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho
+  ✓   43 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:112:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (3.5s)
+  -   46 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta
+  ✓   45 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:158:7 › LEI-06 · a interface some e a leitura respira › rolar para baixo esconde em ≤ 300ms; para cima traz de volta (3.1s)
+  ✓   47 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:193:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (2.4s)
+  ✓   49 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:228:7 › LEI-07 · sumário com progresso › seção N em 1 toque no desktop e 2 no mobile, com aria-current (2.5s)
+  ✓   48 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:217:7 › LEI-06 · a interface some e a leitura respira › no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição (2.9s)
+  -   50 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:258:7 › LEI-07 · sumário com progresso › fechar o sumário sem escolher mantém o scrollY (mobile)
+  ✓   51 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:273:7 › LEI-07 · sumário com progresso › item ativo e linha de progresso acompanham 25, 50 e 90% (2.8s)
+  ✓   52 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:303:7 › LEI-02 · retomada no parágrafo exato › parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s (13.8s)
+  ✓   53 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:319:7 › LEI-02 · retomada no parágrafo exato › abaixo de 3% e acima de 95% o texto abre no topo (11.9s)
+  ✓   54 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:342:7 › A11Y-08 (contribuição) · movimento reduzido na leitura › a interface some sem deslizar (2.5s)
+  ✓   56 [webkit-390] › tests\e2e\leitura\audio.spec.ts:99:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (4.4s)
+  -   57 [webkit-390] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português
+  -   58 [webkit-390] › tests\e2e\leitura\audio.spec.ts:113:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento
+  ✓   59 [webkit-390] › tests\e2e\leitura\audio.spec.ts:125:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho (5.2s)
+  ✓   55 [webkit-390] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (16.5s)
+  ✓   60 [webkit-390] › tests\e2e\leitura\audio.spec.ts:142:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (7.3s)
+  ✓   62 [webkit-390] › tests\e2e\leitura\audio.spec.ts:201:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (5.0s)
+  ✓   61 [webkit-390] › tests\e2e\leitura\audio.spec.ts:190:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (12.8s)
+  ✓   64 [webkit-390] › tests\e2e\leitura\audio.spec.ts:259:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (10.6s)
+  ✓   63 [webkit-390] › tests\e2e\leitura\audio.spec.ts:224:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (17.2s)
+  ✓   65 [webkit-390] › tests\e2e\leitura\audio.spec.ts:292:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável (5.0s)
+  ✓   66 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:23:7 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem em todos os textos (22.7s)
+  ✓   68 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:89:7 › LEI-03 · próximo texto em 1 toque › 1 toque no Próximo abre o texto seguinte (5.5s)
+  ✓   69 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:100:7 › LEI-01 · abre sem conta › 5 URLs diretas abrem o texto, sem redirecionar nem modal (10.4s)
+  ✓   70 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:112:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (4.6s)
+  ✓   71 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:142:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho (9.8s)
+  ✓   72 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:158:7 › LEI-06 · a interface some e a leitura respira › rolar para baixo esconde em ≤ 300ms; para cima traz de volta (3.8s)
+  ✓   73 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta (3.9s)
+  ✓   74 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:193:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (3.7s)
+  ✓   67 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:59:7 › LEI-03 · próximo texto em 1 toque › bloco final com 1 pílula na ordem canônica, 2 interativos e sem números (1.1m)
+  ✓   75 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:217:7 › LEI-06 · a interface some e a leitura respira › no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição (3.5s)
+  ✓   77 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:258:7 › LEI-07 · sumário com progresso › fechar o sumário sem escolher mantém o scrollY (mobile) (5.1s)
+  -   78 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:273:7 › LEI-07 · sumário com progresso › item ativo e linha de progresso acompanham 25, 50 e 90%
+  ✓   76 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:228:7 › LEI-07 · sumário com progresso › seção N em 1 toque no desktop e 2 no mobile, com aria-current (6.1s)
+  ✓   80 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:319:7 › LEI-02 · retomada no parágrafo exato › abaixo de 3% e acima de 95% o texto abre no topo (12.5s)
+  ✓   79 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:303:7 › LEI-02 · retomada no parágrafo exato › parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s (14.5s)
+  ✓   81 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:342:7 › A11Y-08 (contribuição) · movimento reduzido na leitura › a interface some sem deslizar (3.3s)
+  ✓   83 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:99:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (4.4s)
+  -   84 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português
+  -   85 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:113:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento
+  -   86 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:125:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho
+  ✓   87 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:142:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (6.0s)
+  ✓   82 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (15.8s)
+  ✓   89 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:201:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (3.5s)
+  ✓   88 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:190:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (13.5s)
+  ✓   90 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:224:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (14.8s)
+  -   92 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:292:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável
+  -   93 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:23:7 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem em todos os textos
+  ✓   91 [webkit-1440] › tests\e2e\leitura\audio.spec.ts:259:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (9.2s)
+  ✓   95 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:89:7 › LEI-03 · próximo texto em 1 toque › 1 toque no Próximo abre o texto seguinte (5.9s)
+  ✓   96 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:100:7 › LEI-01 · abre sem conta › 5 URLs diretas abrem o texto, sem redirecionar nem modal (10.5s)
+  ✓   97 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:112:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (4.5s)
+  -   98 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:142:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho
+  ✓   99 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:158:7 › LEI-06 · a interface some e a leitura respira › rolar para baixo esconde em ≤ 300ms; para cima traz de volta (4.5s)
+  -  100 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta
+  ✓  101 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:193:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (5.0s)
+  ✓  102 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:217:7 › LEI-06 · a interface some e a leitura respira › no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição (3.9s)
+  ✓  103 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:228:7 › LEI-07 · sumário com progresso › seção N em 1 toque no desktop e 2 no mobile, com aria-current (3.8s)
+  -  104 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:258:7 › LEI-07 · sumário com progresso › fechar o sumário sem escolher mantém o scrollY (mobile)
+  ✓  105 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:273:7 › LEI-07 · sumário com progresso › item ativo e linha de progresso acompanham 25, 50 e 90% (4.1s)
+  ✓  106 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:303:7 › LEI-02 · retomada no parágrafo exato › parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s (14.3s)
+  ✓   94 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:59:7 › LEI-03 · próximo texto em 1 toque › bloco final com 1 pílula na ordem canônica, 2 interativos e sem números (1.1m)
+  ✓  108 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:342:7 › A11Y-08 (contribuição) · movimento reduzido na leitura › a interface some sem deslizar (3.9s)
+  ✓  107 [webkit-1440] › tests\e2e\leitura\leitura.spec.ts:319:7 › LEI-02 · retomada no parágrafo exato › abaixo de 3% e acima de 95% o texto abre no topo (13.7s)
+
+
+  1) [chromium-390] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      78 |     const t1 = await tempoDoAudio(page)
+      79 |     await page.waitForTimeout(3000)
+    > 80 |     expect(await audioTocando(page)).toBe(true)
+         |                                      ^
+      81 |     expect(await tempoDoAudio(page)).toBeGreaterThan(t1 + 1.5)
+      82 |     // Em Oruku, o "Ouvir" é da faixa de Oruku: o de Amara segue no mini-player.
+      83 |     if (meta !== "sem-suporte") {
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\.claude\worktrees\wf_19dac1db-ff7-3\koru-site\koru-viewer\tests\e2e\leitura\audio.spec.ts:80:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\leitura-audio-AUD-01-·-ouv-38878-segue-no-Próximo-e-na-ficha-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\leitura-audio-AUD-01-·-ouv-38878-segue-no-Próximo-e-na-ficha-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\leitura-audio-AUD-01-·-ouv-38878-segue-no-Próximo-e-na-ficha-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\leitura-audio-AUD-01-·-ouv-38878-segue-no-Próximo-e-na-ficha-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium-390] › tests\e2e\leitura\audio.spec.ts:35:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha 
+  18 skipped
+  89 passed (7.1m)

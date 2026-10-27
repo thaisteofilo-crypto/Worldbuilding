@@ -1,0 +1,19 @@
+P2 · Leitura + áudio — evidências
+Data: 2026-10-27 · Commit medido: d0336b9 (branch worktree-wf_19dac1db-ff7-3, a partir de stage f96c010)
+Ambiente: next dev --webpack (KORU_OFFLINE=1) na porta 3102; faixa de demonstração gerada no servidor
+(tom por parágrafo, 5 s cada) em contos/amara, contos/oruku, livro/01 e livro/02. next build --webpack passou
+(livro/[capitulo] e contos/[personagem] pré-renderizados como SSG).
+
+Testes: tests/e2e/leitura/{leitura,audio}.spec.ts, nos 4 projetos (chromium-390, chromium-1440, webkit-390, webkit-1440).
+Rodar: E2E_BASE_URL=http://localhost:3102 npx playwright test tests/e2e/leitura
+Última rodada completa (e2e-leitura-2026-10-27.txt): 89 passaram, 18 pulados (casos de um só viewport ou sem
+suporte no WebKit do Playwright no Windows), 1 instável sob o dev server em paralelo (AUD-01 continuidade em
+chromium-390; passa isolado e na rodada só do audio.spec: o next dev recompila e recarrega a página).
+Medir de novo em build de produção (P8).
+
+Caracteres por linha (medir-caracteres-por-linha.js, primeira linha de 10 parágrafos longos):
+ 320: 28–41 · 390: 37–50 · 768: 60–72 · 1024: 60–72 · 1440: 60–72 (25/34px a partir de 992px; 18/27 abaixo).
+ Abaixo de 45 só no celular estreito: com 18px e gutter de 18px (exigências da matriz) não cabe mais.
+
+Capturas por critério em LEI-02, LEI-03, LEI-04, LEI-05, LEI-06, LEI-07, AUD-01, AUD-02, AUD-05, MOB-02
+(390×844 e 1440×900). O botão "N" no canto é o indicador do next dev, não faz parte do site.
