@@ -1,0 +1,21 @@
+ANL-01 · parte da P6 (cliente de medição + ingestão) · 2026-10-27
+
+Tamanho do cliente (esbuild --minify, gzip -9):
+  lib/analytics/track.ts                954 B
+  lib/analytics/root.tsx (+ track)     1516 B   (limite: 2048 B)
+
+tests/e2e/dados/analytics.spec.ts (chromium-390, next dev KORU_OFFLINE=1, porta 3106): 5/5 verdes
+  ✓ page_viewed único por rota, sem nenhum host de terceiros
+  ✓ reenviar o mesmo lote 3 vezes não duplica
+  ✓ sem conexão, os eventos vão para a fila (IndexedDB) e chegam quando a rede volta
+  ✓ opt-out: nada sai do aparelho
+  ✓ lote inválido é recusado (400) e lote grande (413) sem derrubar a rota
+
+Banco (supabase/tests/03_lgpd_eventos.test.sql, 24/24 verdes no PGlite):
+  deduplicação por event_id (dentro do lote e entre reenvios), validação da
+  taxonomia, slug desconhecido vira null, visitante por hash diário.
+
+Pendente de outros pacotes: reading_started/progressed/completed, audio_* e
+next_clicked são chamados pela P2 (contrato track()); page_viewed na home "/"
+precisa do AnalyticsRoot no app/layout.tsx (P8), porque a home não usa o
+layout (viewer).

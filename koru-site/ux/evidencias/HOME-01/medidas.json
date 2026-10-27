@@ -1,0 +1,13 @@
+{
+  "data": "2026-10-27",
+  "commit_base": "f96c010 (stage com P0) + P1",
+  "ambiente": "next dev (webpack) KORU_OFFLINE=1, porta 3101; Chromium e WebKit",
+  "observacao": "Medido em dev. A regra 4 da matriz pede build de producao; repetir com E2E_BASE_URL apontando para next start/preview na P8.",
+  "ler-320x568": { "focaveis": 21, "primarios_no_main": [{ "texto": "Ler", "bottom": 391 }], "innerHeight": 568, "dialogos": 0, "videos": 0, "excessoHorizontal": 0 },
+  "ler-390x844": { "focaveis": 21, "primarios_no_main": [{ "texto": "Ler", "bottom": 417 }], "innerHeight": 844, "dialogos": 0, "videos": 0, "excessoHorizontal": 0 },
+  "ler-1440x900": { "focaveis": 23, "primarios_no_main": [{ "texto": "Ler", "bottom": 597 }], "innerHeight": 900, "dialogos": 0, "videos": 0, "excessoHorizontal": 0 },
+  "continuar-320x568": { "primarios_no_main": [{ "texto": "Continuar: Amara", "bottom": 391 }], "href": "/contos/amara#p-40" },
+  "continuar-390x844": { "primarios_no_main": [{ "texto": "Continuar: Amara", "bottom": 417 }], "href": "/contos/amara#p-40" },
+  "regras_3_95": { "pct_0.02": "/contos/amara (topo)", "pct_0.97": "Continuar: Oruku -> /contos/oruku, selo 'lido' em Amara" },
+  "pendente_fora_da_P1": "O cabecalho (P4) ainda tem 'Entrar' como pilula preta: contando o header ha 2 pilulas pretas na dobra (IDV-04)."
+}

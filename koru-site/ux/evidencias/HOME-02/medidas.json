@@ -1,0 +1,8 @@
+{
+  "data": "2026-10-27",
+  "focaveis": { "320": 21, "390": 21, "1440": 23, "limite": 25 },
+  "carrossel": { "cards": 4, "clones": 0, "aria_hidden_com_link": 0, "autoplay_em_10s": "scrollLeft inalterado", "setas": "so >= 992px e so quando o trilho rola (com 4 cards, de 992 a 1920px nao rola: 0 setas)", "espiada_390": "card 78% + 62px de espiada" },
+  "indice": { "linhas": 11, "ordem": "O Livro, amara, oruku, beku, obaru, kemdi, temi, orike, temiku, kairo, Mundo", "links_por_linha": 1, "diferenca_largura_link_linha_px": 0, "coluna_forma_390": "display:none", "digitos": 0 },
+  "overflow_horizontal_px": { "320": 0, "360": 0, "390": 0, "768": 0, "1024": 0, "1440": 0, "1920": 0 },
+  "e2e": "e2e-home.txt: 54 passaram, 6 pulados (tarefa 10 aguarda /mundo da P3; Tab no WebKit)"
+}

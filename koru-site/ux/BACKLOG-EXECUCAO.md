@@ -1,5 +1,7 @@
 # Backlog de execução · Korú no padrão switch-lit
 
+> **Emenda 2026-10-27 (autora):** sem ilustrações vetoriais. `Ilustracao` vira slot de imagem (next/image, proporção fixa, placeholder neutro, imagem editável no admin via Storage). Não criar SVGs em `public/ilustracoes`. No Figma e nos templates sociais, frames de imagem no lugar das ilustrações.
+
 Data: 2026-10-27 · Base: `CRITERIOS-DE-SUCESSO.md` (68 critérios) e benchmarks `01` a `06` desta pasta.
 Projeto: `koru-site/koru-viewer` (Next.js 16, App Router, Tailwind 4, Supabase novo). Caminhos abaixo são relativos a `koru-viewer/`, salvo quando começam com `<repo>/` (raiz do repositório).
 

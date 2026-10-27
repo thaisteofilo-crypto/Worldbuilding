@@ -1,0 +1,8 @@
+Critério ADM-01 · pacote P5 · 2026-10-27 · branch worktree-wf_19dac1db-ff7-6 (base stage f96c010)
+Suíte: koru-site/koru-viewer/tests/e2e/admin/admin.spec.ts
+Execução: E2E_BASE_URL=http://localhost:3105 (next dev --webpack, KORU_OFFLINE=1), projetos chromium-390 e chromium-1440, workers=1
+Resultado: 41 passed, 3 skipped (teste de autorização em produção, só com E2E_PRODUCAO=1; teste mobile pulado no 1440), 0 failed, 7.8 min
+Medidas: publicar 3 toques; agendar 4 toques; desfazer 1 toque; áudio 3 ações com estados Enviando → Preparando → Pronto para ouvir → Publicado;
+imagem (capa, personagem, home, galeria) 4 toques; Leitoras 1 toque, 4 números na primeira dobra; "terminaram"/"onde param" em 2 toques;
+aprovar conversa 3 toques; 5 falhas de saúde simuladas com 1 ação e 0 números; 0px de rolagem horizontal em 15 rotas do admin a 320/390/1440; axe sem violações sérias/críticas.
+Limite: medido em next dev offline (Supabase novo sem chaves). Produção depende dos contratos da P6.

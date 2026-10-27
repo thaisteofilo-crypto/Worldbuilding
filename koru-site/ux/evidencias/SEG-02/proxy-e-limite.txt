@@ -1,0 +1,10 @@
+# SEG-02 · proxy (servidor sem KORU_OFFLINE, projeto Supabase fictício, sem sessão) — 2026-10-27T19:35:45-03:00
+leitura sem login /contos/amara: 200
+/admin sem login: 307 -> http://localhost:3106/entrar?next=%2Fadmin
+PUT /api/editor: 401
+POST /api/banners: 401
+DELETE /api/gallery: 401
+POST /api/analyze-universe: 401
+POST /api/suggest-tasks: 401
+21 chamadas ao chat público (visitante novo): 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 503 429 
+(503 = chat sem GOOGLE_API_KEY neste teste; a 21ª recebe 429)

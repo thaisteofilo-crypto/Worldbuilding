@@ -1,0 +1,120 @@
+(node:40152) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/THAIS%20TEOFILO/Desktop/Worldbuilding%20-%20Kor%C3%BA/.claude/worktrees/wf_19dac1db-ff7-7/koru-site/koru-viewer/scripts/test-authz.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\.claude\worktrees\wf_19dac1db-ff7-7\koru-site\koru-viewer\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Inventário: 68 métodos em 39 rotas
+
+POST   /api/admin/conversas/[id]/toggle-hidden   admin    moderação
+GET    /api/admin/leads                          admin    dados de contas
+GET    /api/analytics                            admin    painel do admin
+POST   /api/analyze-emotion                      admin    IA (custo)
+POST   /api/analyze-universe                     admin    IA (custo)
+GET    /api/auth/google                          publica  login
+POST   /api/auth/logout                          publica  sair da própria conta
+GET    /api/auth/preferencias                    publica  opt-out da própria conta (RLS)
+PATCH  /api/auth/preferencias                    publica  opt-out da própria conta (RLS)
+POST   /api/auth/register                        publica  cadastro sem poder de escrita
+POST   /api/auth/sign-out                        publica  sair da própria conta
+POST   /api/auth/user-login                      publica  login
+GET    /api/banners                              publica  imagens da home
+POST   /api/banners                              admin    imagens da home
+DELETE /api/banners                              admin    imagens da home
+GET    /api/card-images                          publica  capas
+POST   /api/card-images                          admin    capas
+DELETE /api/card-images                          admin    capas
+POST   /api/characters/image                     admin    retratos
+DELETE /api/characters/image                     admin    retratos
+GET    /api/characters/image                     publica  retratos
+GET    /api/characters                           publica  fichas
+POST   /api/characters                           admin    fichas
+PATCH  /api/characters                           admin    fichas
+DELETE /api/characters                           admin    fichas
+POST   /api/chat                                 admin    IA do admin (custo)
+GET    /api/docs                                 publica  lista de textos
+GET    /api/documents                            admin    legado do admin
+PATCH  /api/documents                            admin    legado do admin
+DELETE /api/documents                            admin    legado do admin
+POST   /api/documents/upload                     admin    legado do admin
+GET    /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+DELETE /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+POST   /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+GET    /api/editor                               admin    edição de texto
+PUT    /api/editor                               admin    edição de texto
+POST   /api/editor/upload                        admin    mídia do editor
+GET    /api/gallery/metadata                     publica  galeria
+POST   /api/gallery/metadata                     admin    galeria
+DELETE /api/gallery/metadata                     admin    galeria
+GET    /api/gallery                              publica  galeria
+POST   /api/gallery                              admin    galeria
+DELETE /api/gallery                              admin    galeria
+GET    /api/image-positions                      publica  enquadramento
+POST   /api/image-positions                      admin    enquadramento
+GET    /api/koru-chat/history                    publica  conversas da própria sessão (cookie)
+GET    /api/koru-chat/history/[id]               publica  conversa da própria sessão (cookie)
+POST   /api/koru-chat/new-conversation           publica  só limpa um cookie
+POST   /api/koru-chat                            publica  chat público com limite (429 na 21ª em 10 min)
+GET    /api/media-images                         publica  imagens públicas
+GET    /api/projects                             admin    admin
+POST   /api/projects                             admin    admin
+PATCH  /api/projects                             admin    admin
+DELETE /api/projects                             admin    admin
+POST   /api/revalidate                           segredo  pg_cron (Bearer) ou admin
+GET    /api/search                               publica  busca
+GET    /api/settings                             admin    chaves do admin
+POST   /api/settings                             admin    chaves do admin
+POST   /api/settings/test                        admin    IA (custo)
+POST   /api/setup-buckets                        admin    a apagar (P5)
+GET    /api/site-content                         publica  textos da home
+PATCH  /api/site-content                         admin    textos da home
+POST   /api/suggest-tasks                        admin    IA (custo)
+GET    /api/tasks                                admin    admin
+POST   /api/tasks                                admin    admin
+PATCH  /api/tasks                                admin    admin
+PUT    /api/tasks                                admin    admin
+DELETE /api/tasks                                admin    admin
+
+HTTP contra http://localhost:3106 (anônima)
+
+✗ 42 problema(s):
+  - sem requireAdmin(): POST /api/admin/conversas/[id]/toggle-hidden
+  - sem requireAdmin(): GET /api/admin/leads
+  - sem requireAdmin(): GET /api/analytics
+  - sem requireAdmin(): POST /api/analyze-emotion
+  - sem requireAdmin(): POST /api/analyze-universe
+  - sem requireAdmin(): POST /api/banners
+  - sem requireAdmin(): DELETE /api/banners
+  - sem requireAdmin(): POST /api/card-images
+  - sem requireAdmin(): DELETE /api/card-images
+  - sem requireAdmin(): POST /api/characters/image
+  - sem requireAdmin(): DELETE /api/characters/image
+  - sem requireAdmin(): POST /api/characters
+  - sem requireAdmin(): PATCH /api/characters
+  - sem requireAdmin(): DELETE /api/characters
+  - sem requireAdmin(): POST /api/chat
+  - sem requireAdmin(): GET /api/documents
+  - sem requireAdmin(): PATCH /api/documents
+  - sem requireAdmin(): DELETE /api/documents
+  - sem requireAdmin(): POST /api/documents/upload
+  - sem requireAdmin(): GET /api/editor
+  - sem requireAdmin(): PUT /api/editor
+  - sem requireAdmin(): POST /api/editor/upload
+  - sem requireAdmin(): POST /api/gallery/metadata
+  - sem requireAdmin(): DELETE /api/gallery/metadata
+  - sem requireAdmin(): POST /api/gallery
+  - sem requireAdmin(): DELETE /api/gallery
+  - sem requireAdmin(): POST /api/image-positions
+  - sem requireAdmin(): GET /api/projects
+  - sem requireAdmin(): POST /api/projects
+  - sem requireAdmin(): PATCH /api/projects
+  - sem requireAdmin(): DELETE /api/projects
+  - sem requireAdmin(): GET /api/settings
+  - sem requireAdmin(): POST /api/settings
+  - sem requireAdmin(): POST /api/settings/test
+  - sem requireAdmin(): POST /api/setup-buckets
+  - sem requireAdmin(): PATCH /api/site-content
+  - sem requireAdmin(): POST /api/suggest-tasks
+  - sem requireAdmin(): GET /api/tasks
+  - sem requireAdmin(): POST /api/tasks
+  - sem requireAdmin(): PATCH /api/tasks
+  - sem requireAdmin(): PUT /api/tasks
+  - sem requireAdmin(): DELETE /api/tasks
