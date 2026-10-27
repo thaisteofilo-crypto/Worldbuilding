@@ -1,0 +1,19 @@
+{
+  "data": "2026-10-27",
+  "ambiente": "next dev (webpack) KORU_OFFLINE=1, porta 3103, 390x844, worktree P3",
+  "capturas": "koru-site/ux/evidencias/MUN-02/*.png no checkout principal",
+  "regex_proibidos": "/\\b(m[ãa]os?|palmas?|antebra[çc]os?)\\b/i sobre o texto de [data-slot=ficha]",
+  "resultado": {
+    "temiku": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "amara": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "oruku": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "beku": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "obaru": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "kemdi": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "temi": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "orike": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true},
+    "kairo": {"proibidos": 0, "imgs": 0, "details_abertos": 0, "rotulo_sem_acento": false, "botao_ler_conto": true}
+  },
+  "primeira_dobra_390": "capa, nome com bolinha, frase, botão (4 blocos); primeiro <details> em top=853 > innerHeight=844",
+  "observacao": "Offline não há imagens enviadas: as fichas usam a capa gerada; Oruku nunca busca imagem (semImagem) e mostra só o campo azul-frio."
+}

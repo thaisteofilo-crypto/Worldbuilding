@@ -1,0 +1,205 @@
+import { expect, test, type Page } from "@playwright/test"
+
+import { countTaps } from "../_helpers/count-taps"
+import { contarFocaveis, excessoHorizontal } from "../_helpers/measure"
+import { esperarSemViolacoes } from "../_helpers/axe"
+import { ehMobile } from "../_helpers/viewports"
+
+/*
+ * P3 · Mundo: MUN-01 a MUN-05 e LEI-08 (tarefas 8, 10, 11, 13 e 14 da §4).
+ * Roda contra `next dev` com KORU_OFFLINE=1 (amostras da galeria e exemplos
+ * de perguntas) ou contra E2E_BASE_URL.
+ */
+
+const PERSONAGENS = ["temiku", "amara", "oruku", "beku", "obaru", "kemdi", "temi", "orike", "kairo"]
+const PARTES = [
+  "manifesto",
+  "parte-00",
+  "parte-01",
+  "parte-02",
+  "parte-03",
+  "parte-04",
+  "parte-05",
+  "parte-06",
+  "parte-07",
+  "parte-08",
+  "glossario-de-koru",
+  "glossario-de-lugares",
+]
+
+/** Verificações de diálogo de A11Y-05 com o foco no gatilho. */
+async function conferirDialogo(page: Page, gatilho: ReturnType<Page["locator"]>) {
+  await expect(gatilho).toHaveAttribute("aria-expanded", "true")
+  await expect(gatilho).toHaveAttribute("aria-controls", /.+/)
+  const dialogo = page.getByRole("dialog")
+  await expect(dialogo).toBeVisible()
+  await expect(dialogo).toHaveAttribute("aria-modal", "true")
+  await expect(dialogo).toHaveAttribute("aria-labelledby", /.+/)
+  expect(await dialogo.evaluate((d) => d.contains(document.activeElement))).toBe(true)
+  for (let i = 0; i < 20; i++) await page.keyboard.press("Tab")
+  expect(await dialogo.evaluate((d) => d.contains(document.activeElement))).toBe(true)
+  await page.keyboard.press("Escape")
+  await expect(dialogo).toBeHidden()
+  await expect(gatilho).toBeFocused()
+}
+
+test.describe("MUN-03 · /mundo", () => {
+  test("índice único, ≤ 32 focáveis, sem rolagem lateral", async ({ page }) => {
+    await page.goto("/mundo")
+    await expect(page.getByRole("heading", { level: 1, name: "Mundo" })).toBeVisible()
+    for (const nome of ["Personagens", "Bíblia", "Galeria e perguntas"]) {
+      await expect(page.getByRole("heading", { name: nome, exact: true })).toBeVisible()
+    }
+    expect(await contarFocaveis(page)).toBeLessThanOrEqual(32)
+    expect(await excessoHorizontal(page)).toBe(0)
+    await esperarSemViolacoes(page, { excluir: ["[data-slot=ilustracao]"] })
+  })
+
+  test("tarefa 10: ficha a partir de /mundo em 1 toque", async ({ page }) => {
+    for (const slug of ["amara", "orike", "kairo"]) {
+      await page.goto("/mundo")
+      const { toques } = await countTaps(page, async (t) => {
+        await t.tocar(page.locator(`a[href="/personagens/${slug}"]`).first())
+      })
+      await expect(page).toHaveURL(new RegExp(`/personagens/${slug}$`))
+      expect(toques).toBe(1)
+    }
+  })
+})
+
+test.describe("MUN-03 · bíblia no esqueleto de leitura", () => {
+  for (const parte of PARTES) {
+    test(`tabelas rotuladas e página sem rolagem lateral: ${parte}`, async ({ page }) => {
+      await page.goto(`/biblia/${parte}`)
+      expect(await excessoHorizontal(page)).toBe(0)
+      const tabelas = await page.locator("article table").evaluateAll((ts) =>
+        ts.map((t) => {
+          const r = t.parentElement
+          return Boolean(r?.matches('[role="region"][aria-label][tabindex="0"]'))
+        })
+      )
+      expect(tabelas.every(Boolean)).toBe(true)
+      expect(await page.locator("article th:not([scope])").count()).toBe(0)
+      // LEI-08: no máximo uma marcação por termo
+      const marcas = await page.locator("[data-glossario-termo]").evaluateAll((ms) =>
+        ms.map((m) => (m as HTMLElement).dataset.glossarioTermo)
+      )
+      expect(marcas.length).toBe(new Set(marcas).size)
+      // LEI-03: Próximo de N para N+1, a última para Mundo
+      const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      const i = PARTES.indexOf(parte)
+      await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+    })
+  }
+})
+
+test.describe("MUN-02 · fichas", () => {
+  test("primeira dobra enxuta, details fechados, vocabulário quadrúpede", async ({ page }) => {
+    for (const slug of PERSONAGENS) {
+      await page.goto(`/personagens/${slug}`)
+      const ficha = page.locator("[data-slot=ficha]")
+      await expect(ficha.getByRole("heading", { level: 1 })).toBeVisible()
+      expect(await ficha.locator("details[open]").count()).toBe(0)
+      const texto = (await ficha.textContent()) ?? ""
+      expect(texto).not.toMatch(/(^|[^\p{L}])(m[ãa]os?|palmas?|antebra[çc]os?)(?![\p{L}])/iu)
+      expect(texto).not.toMatch(/Especie|Conexoes/)
+      if (slug === "oruku") expect(await ficha.locator("img").count()).toBe(0)
+      if (ehMobile(page)) {
+        const topoDetalhes = await ficha.locator("details").first().evaluate((d) => d.getBoundingClientRect().top)
+        expect(topoDetalhes).toBeGreaterThanOrEqual(await page.evaluate(() => innerHeight))
+      }
+    }
+  })
+
+  test("tarefa 11: conto a partir da ficha em 1 toque", async ({ page }) => {
+    await page.goto("/personagens/amara")
+    const { toques } = await countTaps(page, async (t) => {
+      await t.tocar(page.getByRole("link", { name: "Ler o conto de Amara" }))
+    })
+    await expect(page).toHaveURL(/\/contos\/amara$/, { timeout: 60_000 })
+    expect(toques).toBe(1)
+  })
+})
+
+test.describe("LEI-08 · glossário", () => {
+  test("tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco", async ({ page }) => {
+    await page.goto("/biblia/parte-05")
+    const url = page.url()
+    const termos = page.locator("[data-glossario-termo]")
+    expect(await termos.count()).toBeGreaterThanOrEqual(5)
+    for (let i = 0; i < 5; i++) {
+      const termo = termos.nth(i)
+      await termo.scrollIntoViewIfNeeded()
+      await termo.focus()
+      await page.keyboard.press("Enter")
+      const dialogo = page.getByRole("dialog")
+      await expect(dialogo).toBeVisible()
+      await expect(dialogo.getByRole("link", { name: "Ver no Mundo" })).toBeVisible()
+      if (ehMobile(page)) {
+        const altura = await dialogo.evaluate((d) => d.getBoundingClientRect().height / innerHeight)
+        expect(altura).toBeLessThanOrEqual(0.4)
+      }
+      expect(page.url()).toBe(url)
+      await conferirDialogo(page, termo)
+    }
+  })
+})
+
+test.describe("MUN-04 · galeria", () => {
+  test("next/image, 1 filtro no mobile, abrir e fechar em 1 toque cada", async ({ page }) => {
+    await page.goto("/galeria")
+    const miniaturas = page.locator("ul button[aria-haspopup=dialog]")
+    await expect(miniaturas.first()).toBeVisible()
+    const imgs = await page.locator("ul img").evaluateAll((is) =>
+      is.map((i) => ({ alt: i.getAttribute("alt") ?? "", next: (i.getAttribute("src") ?? "").includes("/_next/image") }))
+    )
+    expect(imgs.every((i) => i.alt.trim().length > 0 && i.next)).toBe(true)
+    if (ehMobile(page)) {
+      await expect(page.getByRole("button", { name: /^Filtrar/ })).toHaveCount(1)
+      await expect(page.getByRole("radiogroup")).toBeHidden()
+    }
+
+    const abrir = await countTaps(page, async (t) => {
+      await t.tocar(miniaturas.first())
+    })
+    expect(abrir.toques).toBe(1)
+    const dialogo = page.getByRole("dialog")
+    await expect(dialogo).toBeVisible()
+    const titulo1 = await dialogo.getByRole("heading").textContent()
+    await page.keyboard.press("ArrowRight")
+    await expect(dialogo.getByRole("heading")).not.toHaveText(titulo1 ?? "")
+    const fechar = await countTaps(page, async (t) => {
+      await t.tocar(dialogo.getByRole("button", { name: "Fechar" }))
+    })
+    expect(fechar.toques).toBe(1)
+    await expect(dialogo).toBeHidden()
+
+    await miniaturas.first().focus()
+    await page.keyboard.press("Enter")
+    await conferirDialogo(page, miniaturas.first())
+  })
+})
+
+test.describe("MUN-05 · perguntas ao mundo", () => {
+  test("/conversar responde 308", async ({ request }) => {
+    const r = await request.get("/conversar", { maxRedirects: 0 })
+    expect(r.status()).toBe(308)
+    expect(r.headers()["location"]).toMatch(/\/perguntas-ao-mundo$/)
+  })
+
+  test("campo no topo, acordeão sem contadores e sem chat flutuante", async ({ page }) => {
+    await page.goto("/perguntas-ao-mundo")
+    const campo = page.getByLabel("Pergunte ao mundo")
+    await expect(campo).toBeVisible()
+    await expect(page.getByRole("button", { name: "Enviar" })).toBeVisible()
+    const lista = page.locator("[data-slot=accordion]")
+    const texto = (await lista.textContent()) ?? ""
+    expect(texto).not.toMatch(/\d+\s*(mensage|pergunta|resposta)/i)
+    expect(await page.locator("[data-slot=koru-chat], [aria-label*='chat' i]").count()).toBe(0)
+    const gatilho = page.locator("[data-slot=accordion-trigger]").first()
+    await gatilho.focus()
+    await page.keyboard.press("Enter")
+    await expect(gatilho).toHaveAttribute("aria-expanded", "true")
+    await esperarSemViolacoes(page)
+  })
+})

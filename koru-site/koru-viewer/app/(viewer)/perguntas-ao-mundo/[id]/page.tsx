@@ -1,221 +1,52 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { createAdminClient } from "@/lib/supabase/admin"
 
-/**
- * /perguntas-ao-mundo/[id] — leitura PÚBLICA de uma conversa específica.
- *
- * - 404 se a conversa não existe ou está escondida (is_hidden = true).
- * - Anonimato total: não mostra session_id, user_agent, nada identificável.
- *   Apenas "Visitante anônimo" + data.
- * - Formato timeline: pergunta à direita, resposta à esquerda.
+import { getConversaPublica } from "@/components/perguntas/dados"
+
+/*
+ * Uma conversa aprovada, inteira (P3, MUN-05). 404 se não existe ou não foi
+ * aprovada. Anônima: sem datas, horários nem nada identificável.
  */
 
-export const dynamic = "force-dynamic"
-export const revalidate = 0
-
-interface SavedMessage {
-  role: "user" | "assistant"
-  content: string
-  /** ISO timestamp gravado pela API a cada mensagem (pode faltar em conversas antigas). */
-  ts?: string
+export const metadata: Metadata = {
+  title: "Uma pergunta ao mundo",
 }
 
-interface Row {
-  id: string
-  messages: SavedMessage[] | null
-  updated_at: string
-  is_hidden: boolean | null
-}
-
-function formatLongDate(iso: string): string {
-  const d = new Date(iso)
-  if (isNaN(d.getTime())) return ""
-  const datePart = d.toLocaleDateString("pt-BR", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  })
-  const timePart = d
-    .toLocaleTimeString("pt-BR", {
-      hour: "2-digit",
-      minute: "2-digit",
-    })
-    .replace(":", "h")
-  return `${datePart}, ${timePart}`
-}
-
-function sameDay(a: Date, b: Date): boolean {
-  return (
-    a.getFullYear() === b.getFullYear() &&
-    a.getMonth() === b.getMonth() &&
-    a.getDate() === b.getDate()
-  )
-}
-
-/**
- * Hora discreta de cada mensagem ("14h32"). Inclui a data curta
- * ("3 de jun., 14h32") apenas quando o dia muda em relação à mensagem
- * anterior. Retorna null se o timestamp faltar ou for inválido
- * (conversas antigas) — nunca inventa horário.
- */
-function formatMessageTime(iso?: string, prevIso?: string): string | null {
-  if (!iso) return null
-  const d = new Date(iso)
-  if (isNaN(d.getTime())) return null
-
-  const time = d
-    .toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })
-    .replace(":", "h")
-
-  let showDate = false
-  if (prevIso) {
-    const prev = new Date(prevIso)
-    if (!isNaN(prev.getTime()) && !sameDay(prev, d)) showDate = true
-  }
-
-  if (showDate) {
-    const date = d.toLocaleDateString("pt-BR", { day: "numeric", month: "short" })
-    return `${date}, ${time}`
-  }
-  return time
-}
-
-interface PageProps {
+interface Props {
   params: Promise<{ id: string }>
 }
 
-export default async function PerguntaDetalhe({ params }: PageProps) {
+export default async function ConversaPage({ params }: Props) {
   const { id } = await params
-
-  let row: Row | null = null
-  let loadError = false
-
-  try {
-    const supabase = createAdminClient()
-    const { data, error } = await supabase
-      .from("koru_chat_conversations")
-      .select("id, messages, updated_at, is_hidden")
-      .eq("id", id)
-      .maybeSingle()
-
-    if (error) {
-      loadError = true
-    } else {
-      row = (data as Row | null) ?? null
-    }
-  } catch {
-    loadError = true
-  }
-
-  // Conversa inexistente ou escondida pela admin → 404 (não vaza nada).
-  if (!loadError && (!row || row.is_hidden === true)) {
-    notFound()
-  }
-
-  const messages = row?.messages ?? []
+  const trocas = await getConversaPublica(id)
+  if (!trocas || trocas.length === 0) notFound()
 
   return (
-    <div className="min-h-[calc(100dvh-2.5rem)] bg-background px-4 sm:px-6 md:px-10 py-8 md:py-12">
-      <div className="mx-auto max-w-3xl">
-        {/* Voltar */}
+    <div className="site-container pb-24 pt-10 md:pt-[66px]">
+      <article className="mx-auto flex max-w-[760px] flex-col">
+        <h1 className="sr-only">Uma pergunta ao mundo</h1>
+        <ol className="flex flex-col">
+          {trocas.map((t, i) => (
+            <li key={i} className="border-b border-mist-200 py-6 first:pt-0">
+              <p className="mb-2 font-sans text-ui font-bold uppercase tracking-[0.14em]">
+                {t.quem === "visitante" ? "Pergunta" : "O mundo"}
+              </p>
+              <div className={t.quem === "visitante" ? "font-serif text-obra font-medium" : "flex flex-col gap-3 font-serif text-read"}>
+                {t.paragrafos.map((p, j) => (
+                  <p key={j}>{p}</p>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ol>
         <Link
           href="/perguntas-ao-mundo"
-          className="inline-flex items-center gap-2 font-sans text-xs uppercase tracking-[0.2em] mb-6 md:mb-8 transition-opacity hover:opacity-70 text-muted-foreground"
+          className="mt-8 inline-flex min-h-11 items-center self-start text-ui underline underline-offset-4"
         >
-          <svg
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <polyline points="15 18 9 12 15 6" />
-          </svg>
-          Voltar pra todas
+          Todas as perguntas
         </Link>
-
-        {/* Header */}
-        <header className="mb-8">
-          <p className="text-xs tracking-[0.2em] uppercase font-sans mb-3 text-muted-foreground">
-            uma pergunta ao mundo
-          </p>
-          <h1 className="font-serif text-2xl md:text-3xl leading-tight text-foreground">
-            Visitante anônimo
-          </h1>
-          {row?.updated_at && (
-            <p className="mt-2 font-sans text-sm text-muted-foreground">
-              {formatLongDate(row.updated_at)}
-            </p>
-          )}
-        </header>
-
-        {loadError && (
-          <div
-            role="alert"
-            className="rounded-xl px-4 py-3 font-sans text-sm mb-6 bg-destructive/10 border border-destructive/40 text-foreground"
-          >
-            Não foi possível carregar a conversa agora.
-          </div>
-        )}
-
-        {/* Timeline */}
-        {!loadError && messages.length === 0 && (
-          <p className="font-sans text-sm py-12 text-center text-muted-foreground">
-            (conversa sem mensagens)
-          </p>
-        )}
-
-        {!loadError && messages.length > 0 && (
-          <ol className="flex flex-col gap-4 list-none">
-            {messages.map((m, i) => {
-              const isUser = m.role === "user"
-              const timeLabel = formatMessageTime(m.ts, i > 0 ? messages[i - 1]?.ts : undefined)
-              return (
-                <li
-                  key={i}
-                  className={isUser ? "flex justify-end" : "flex justify-start"}
-                >
-                  <div
-                    className={`max-w-[90%] sm:max-w-[85%] rounded-2xl px-4 py-3 font-sans text-sm sm:text-[15px] leading-relaxed whitespace-pre-wrap ${
-                      isUser
-                        ? "rounded-br-md bg-primary text-primary-foreground"
-                        : "rounded-bl-md bg-foreground/5 text-foreground"
-                    }`}
-                  >
-                    <div
-                      className="mb-1.5 flex items-baseline gap-2 font-sans text-[10px] uppercase tracking-[0.18em] opacity-70"
-                      style={{ color: "inherit" }}
-                    >
-                      <span>{isUser ? "visitante" : "mundo"}</span>
-                      {timeLabel && (
-                        <time
-                          dateTime={m.ts}
-                          className="normal-case tracking-normal tabular-nums opacity-80"
-                        >
-                          {timeLabel}
-                        </time>
-                      )}
-                    </div>
-                    {m.content}
-                  </div>
-                </li>
-              )
-            })}
-          </ol>
-        )}
-
-        {/* Rodapé com nota sobre continuar */}
-        {!loadError && messages.length > 0 && (
-          <p className="mt-12 pt-6 text-center font-sans text-xs text-muted-foreground border-t border-border">
-            Quer perguntar ao mundo também? Abra a conversa no canto da tela.
-          </p>
-        )}
-      </div>
+      </article>
     </div>
   )
 }
