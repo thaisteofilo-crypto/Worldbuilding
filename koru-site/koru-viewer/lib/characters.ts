@@ -21,13 +21,52 @@ export interface Character {
   relations: CharacterRelation[]
 }
 
+/*
+ * Fonte única de cor por personagem (IDV-08). A mesma cor aparece na bolinha,
+ * na capa granulada, no rótulo de capítulo, nos templates sociais e no admin.
+ * Valores são sempre tokens de app/globals.css, nunca hex.
+ * capa[0] é a cor mais clara: fica na faixa de cima (a luz vem do teto do Akwu).
+ */
+export interface CoresPersonagem {
+  /** Cor da bolinha de 12px. */
+  dot: string
+  /** Cores A (clara, topo) e B da capa granulada. */
+  capa: readonly [string, string]
+  /** Nome legível usado como rótulo acessível da cor. */
+  rotulo: string
+  /** Variante "dissolução" da capa (só Amara, azul-frio). */
+  dissolucao?: boolean
+}
+
+const cor = (token: string) => `var(--color-${token})`
+
+export const CORES_PERSONAGEM = {
+  temiku: { dot: cor("petroleo"), capa: [cor("azulfrio"), cor("bomi")], rotulo: "Temiku" },
+  amara: { dot: cor("azulfrio"), capa: [cor("azulfrio"), cor("solido")], rotulo: "Amara", dissolucao: true },
+  oruku: { dot: cor("azul"), capa: [cor("paper"), cor("azulfrio")], rotulo: "Oruku" },
+  beku: { dot: cor("oru"), capa: [cor("amarelo"), cor("coral")], rotulo: "Beku" },
+  obaru: { dot: cor("solido"), capa: [cor("temu"), cor("solido")], rotulo: "Obaru" },
+  kemdi: { dot: cor("temu"), capa: [cor("bomi"), cor("pinho")], rotulo: "Kemdi" },
+  temi: { dot: cor("pinho"), capa: [cor("oru"), cor("pinho")], rotulo: "Temi" },
+  orike: { dot: cor("bomi"), capa: [cor("bomi"), cor("oru")], rotulo: "Orike" },
+  kairo: { dot: cor("coral"), capa: [cor("rosa-palido"), cor("coral")], rotulo: "Kairo" },
+} as const satisfies Record<string, CoresPersonagem>
+
+/** Cores das obras que não são de um personagem (livro, bíblia, Mundo). */
+export const CORES_OBRA = {
+  livro: [cor("oru"), cor("temu")],
+  epilogo: [cor("paper"), cor("temu")],
+  biblia: [cor("mist-200"), cor("solido")],
+  mundo: [cor("bomi"), cor("azulfrio")],
+} as const satisfies Record<string, readonly [string, string]>
+
 export const characters: Record<string, Character> = {
   temiku: {
     name: "Temiku",
     role: "Ser de limiar, origem de evento",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.25 0.08 220) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-azulfrio) 0%, var(--color-bomi) 100%)",
+    accentColor: CORES_PERSONAGEM.temiku.dot,
     morphology:
       "Quadrúpede com chifres. Partes sólidas (herança Onkweri) coexistindo com partes translúcidas (herança Azuri).",
     ability:
@@ -50,8 +89,8 @@ export const characters: Record<string, Character> = {
     name: "Amara",
     role: "Azuri, dissolvida",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.28 0.10 290) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-azulfrio) 0%, var(--color-solido) 100%)",
+    accentColor: CORES_PERSONAGEM.amara.dot,
     morphology:
       "Azuri, quadrúpede com chifres, sem mãos. Toque pela testa ou focinho.",
     ability:
@@ -73,8 +112,8 @@ export const characters: Record<string, Character> = {
     name: "Oruku",
     role: "Onkweri, passagem presa",
     gradient:
-      "linear-gradient(160deg, oklch(0.10 0.01 280) 0%, oklch(0.22 0.08 220) 40%, oklch(0.12 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-paper) 0%, var(--color-azulfrio) 100%)",
+    accentColor: CORES_PERSONAGEM.oruku.dot,
     morphology:
       "Onkweri, quadrúpede sólido. Bomi Veh solidificado. Chifres.",
     ability:
@@ -96,8 +135,8 @@ export const characters: Record<string, Character> = {
     name: "Beku",
     role: "Azuri",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.25 0.09 270) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-amarelo) 0%, var(--color-coral) 100%)",
+    accentColor: CORES_PERSONAGEM.beku.dot,
     morphology: "Azuri, quadrúpede com chifres.",
     ability: "A definir.",
     status: "A definir",
@@ -116,8 +155,8 @@ export const characters: Record<string, Character> = {
     name: "Obaru",
     role: "Onkweri",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.26 0.09 75) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-temu) 0%, var(--color-solido) 100%)",
+    accentColor: CORES_PERSONAGEM.obaru.dot,
     morphology: "Onkweri, quadrúpede sólido. Bomi Veh solidificado.",
     ability: "A definir.",
     status: "A definir",
@@ -137,8 +176,8 @@ export const characters: Record<string, Character> = {
     name: "Kemdi",
     role: "Onkweri",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.25 0.07 300) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-bomi) 0%, var(--color-pinho) 100%)",
+    accentColor: CORES_PERSONAGEM.kemdi.dot,
     morphology: "Onkweri, quadrúpede sólido.",
     ability: "A definir.",
     status: "A definir",
@@ -157,8 +196,8 @@ export const characters: Record<string, Character> = {
     name: "Temi",
     role: "Onkweri — nômade, figura de apoio",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.24 0.06 65) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-oru) 0%, var(--color-pinho) 100%)",
+    accentColor: CORES_PERSONAGEM.temi.dot,
     morphology:
       "Onkweri, quadrúpede com chifres menores e mais flexíveis que a média. Substância levemente dispersa: camadas de lugares diferentes sobrepostas em ângulos irregulares.",
     ability:
@@ -179,8 +218,8 @@ export const characters: Record<string, Character> = {
     name: "Orike",
     role: "Perspectiva do Bomi Veh",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.25 0.07 290) 30%, oklch(0.22 0.10 75) 70%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-bomi) 0%, var(--color-oru) 100%)",
+    accentColor: CORES_PERSONAGEM.orike.dot,
     morphology:
       "Bomi Veh, campo de memória fosforescente. Não tem forma física definida.",
     ability: "Percepção total do campo de memória do Akwu.",
@@ -198,8 +237,8 @@ export const characters: Record<string, Character> = {
     name: "Kairo",
     role: "",
     gradient:
-      "linear-gradient(160deg, oklch(0.12 0.01 280) 0%, oklch(0.24 0.06 60) 50%, oklch(0.14 0.01 280) 100%)",
-    accentColor: "var(--foreground)",
+      "linear-gradient(180deg, var(--color-rosa-palido) 0%, var(--color-coral) 100%)",
+    accentColor: CORES_PERSONAGEM.kairo.dot,
     morphology: "",
     ability: "",
     status: "",
@@ -226,3 +265,14 @@ export const characterOrder = [
 ] as const
 
 export type CharacterKey = (typeof characterOrder)[number]
+
+export type CharacterSlug = CharacterKey
+
+export function isCharacterSlug(value: string): value is CharacterSlug {
+  return (characterOrder as readonly string[]).includes(value)
+}
+
+/** Cores do personagem, ou null se o slug não for de personagem. */
+export function coresDoPersonagem(slug: string): CoresPersonagem | null {
+  return isCharacterSlug(slug) ? CORES_PERSONAGEM[slug] : null
+}

@@ -1,5 +1,7 @@
 import { createAdminClient } from "./supabase/admin"
 import { readLocalState } from "./local-state"
+import { isOffline } from "./offline"
+import { PUBLISH_PREFIX } from "./document-publish"
 
 // Default values — usados como fallback se a tabela não existir ainda
 const DEFAULTS: Record<string, string> = {
@@ -75,6 +77,14 @@ export async function getSiteContent(): Promise<Record<string, string>> {
   const localState = readLocalState()
   for (const [key, value] of Object.entries(localState)) {
     result[key] = value
+  }
+
+  // 3. KORU_OFFLINE=1 (só em dev): todo texto de content/ conta como
+  // publicado. Sem chave publish.*, getPublishConfig() devolve "published".
+  if (isOffline()) {
+    for (const key of Object.keys(result)) {
+      if (key.startsWith(PUBLISH_PREFIX)) delete result[key]
+    }
   }
 
   return result

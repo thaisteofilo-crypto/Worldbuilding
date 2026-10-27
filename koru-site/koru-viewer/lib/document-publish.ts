@@ -19,7 +19,9 @@ export interface PublishConfig {
   at?: string | null
 }
 
-const PREFIX = "publish."
+/** Prefixo das chaves de publicação em site_content. */
+export const PUBLISH_PREFIX = "publish."
+const PREFIX = PUBLISH_PREFIX
 const LEGACY_STATE_SUFFIX = ".state"
 const LEGACY_AT_SUFFIX = ".at"
 

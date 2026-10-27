@@ -1,16 +1,36 @@
-﻿import * as React from "react"
-import { cn } from "@/lib/utils"
+﻿"use client"
 
-function Textarea({ className, ...props }: React.ComponentProps<"textarea">) {
+import * as React from "react"
+
+import { cn } from "@/lib/utils"
+import { FieldErrorMessage, useFieldError } from "@/components/ui/field-error"
+
+/* Área de texto: fonte 16px, fio preto, raio 6px, erro por aria-describedby. */
+export interface TextareaProps extends React.ComponentProps<"textarea"> {
+  erro?: string | null
+  validar?: (valor: string) => string | null | undefined
+}
+
+function Textarea({ className, id, erro, validar, onBlur, "aria-describedby": describedBy, ...props }: TextareaProps) {
+  const campo = useFieldError<HTMLTextAreaElement>({ id, erro, validar, onBlur, describedBy })
   return (
-    <textarea
-      data-slot="textarea"
-      className={cn(
-        "flex min-h-[60px] w-full rounded-lg border border-border bg-background px-3 py-2 text-base font-sans text-foreground transition-colors outline-none placeholder:text-muted-foreground focus-visible:border-[var(--foreground)] disabled:cursor-not-allowed disabled:opacity-50 resize-none md:text-sm",
-        className
-      )}
-      {...props}
-    />
+    <>
+      <textarea
+        id={campo.campoId}
+        data-slot="textarea"
+        aria-invalid={campo.mensagem ? true : props["aria-invalid"]}
+        aria-describedby={campo.ariaDescribedBy}
+        onBlur={campo.handleBlur}
+        className={cn(
+          "flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 font-sans text-base text-ink",
+          "placeholder:text-ink aria-invalid:border-2",
+          "disabled:cursor-not-allowed disabled:border-dashed disabled:bg-mist-100",
+          className
+        )}
+        {...props}
+      />
+      {campo.mensagem && <FieldErrorMessage id={campo.erroId}>{campo.mensagem}</FieldErrorMessage>}
+    </>
   )
 }
 

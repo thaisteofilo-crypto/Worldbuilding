@@ -1,75 +1,180 @@
+"use client"
+
 import * as React from "react"
-import { Button as ButtonPrimitive } from "@base-ui/react/button"
 import { Slot } from "radix-ui"
 import { cva, type VariantProps } from "class-variance-authority"
 
 import { cn } from "@/lib/utils"
 
+/*
+ * Três tipos de botão e nenhum outro (IDV-04):
+ * - primaria: pílula preta sólida, uma por viewport (h-12).
+ * - secundaria: pílula sage #EDF0E9 com fio preto; hover → #D2DDD2.
+ * - segmentado: opção de um seletor (ver components/ui/segmented.tsx).
+ * O botão flutuante (só ícone) mora em components/ui/floating-button.tsx.
+ *
+ * Alvo de toque ≥ 44px em todas as variantes e tamanhos (A11Y-01).
+ * Carregamento (HEU-01): `carregando` ou um onClick que devolve Promise
+ * deixa o botão em aria-busy na hora e ignora cliques repetidos.
+ */
 const buttonVariants = cva(
-  "group/button inline-flex shrink-0 items-center justify-center leading-none rounded-lg border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+  [
+    "relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap",
+    "font-sans text-ui font-medium leading-none",
+    "transition-[transform,background-color,box-shadow] duration-150 ease-[ease]",
+    "disabled:cursor-not-allowed aria-disabled:cursor-not-allowed aria-busy:cursor-progress",
+    "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+  ].join(" "),
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground [a]:hover:bg-primary/80",
-        outline:
-          "border-[#0B6377] bg-[#F2F2F2] text-[#090E17] hover:bg-[#DEF7F9] aria-expanded:bg-[#DEF7F9] aria-expanded:text-[#090E17] dark:border-[#35BDC8] dark:bg-transparent dark:text-[#DEF7F9] dark:hover:bg-[#1A6872]/30 dark:aria-expanded:bg-[#1A6872]/30 dark:aria-expanded:text-[#DEF7F9]",
-        secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
-        ghost:
-          "text-[#090E17] hover:bg-[#DEF7F9] hover:text-[#090E17] aria-expanded:bg-[#DEF7F9] aria-expanded:text-[#090E17] dark:text-[#F2F2F2] dark:hover:bg-[#1A6872]/30 dark:hover:text-[#F2F2F2] dark:aria-expanded:bg-[#1A6872]/30 dark:aria-expanded:text-[#F2F2F2]",
-        destructive:
-          "bg-[#C72211] text-[#F2F2F2] hover:bg-[#A01D0E] focus-visible:border-[#C72211]/60 focus-visible:ring-[#C72211]/30 dark:bg-[#C72211] dark:text-[#F2F2F2] dark:hover:bg-[#A01D0E] dark:focus-visible:ring-[#C72211]/40",
-        link: "text-primary underline-offset-4 hover:underline",
+        primaria: [
+          "rounded-full bg-ink text-paper",
+          "hover:-translate-y-[5px]",
+          "disabled:border disabled:border-dashed disabled:border-ink disabled:bg-mist-100 disabled:text-ink disabled:hover:translate-y-0",
+        ].join(" "),
+        secundaria: [
+          "rounded-full border border-ink bg-mist-100 text-ink",
+          "hover:bg-mist-200 aria-expanded:bg-mist-200",
+          "disabled:border-dashed disabled:hover:bg-mist-100",
+        ].join(" "),
+        segmentado: [
+          "rounded-sm border border-ink bg-paper text-ink",
+          "hover:bg-mist-50",
+          "aria-checked:bg-mist-200 aria-checked:font-bold aria-pressed:bg-mist-200 aria-pressed:font-bold",
+          "disabled:border-dashed",
+        ].join(" "),
       },
       size: {
-        default:
-          "h-11 gap-1.5 px-5 has-data-[icon=inline-end]:pr-2 has-data-[icon=inline-start]:pl-2",
-        xs: "h-6 gap-1 rounded-[min(var(--radius-md),10px)] px-2 text-xs in-data-[slot=button-group]:rounded-lg has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 [&_svg:not([class*='size-'])]:size-3",
-        sm: "h-9 gap-1 rounded-[min(var(--radius-md),12px)] px-2.5 text-[0.8rem] in-data-[slot=button-group]:rounded-lg has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 [&_svg:not([class*='size-'])]:size-3.5",
-        lg: "h-12 gap-1.5 px-2.5 has-data-[icon=inline-end]:pr-2 has-data-[icon=inline-start]:pl-2",
-        icon: "size-11",
-        "icon-xs":
-          "size-6 rounded-[min(var(--radius-md),10px)] in-data-[slot=button-group]:rounded-lg [&_svg:not([class*='size-'])]:size-3",
-        "icon-sm":
-          "size-7 rounded-[min(var(--radius-md),12px)] in-data-[slot=button-group]:rounded-lg",
-        "icon-lg": "size-9",
+        padrao: "h-12 px-[19px]",
+        compacto: "h-11 px-4",
+        icone: "size-11 p-0",
       },
     },
     defaultVariants: {
-      variant: "default",
-      size: "default",
+      variant: "primaria",
+      size: "padrao",
     },
   }
 )
 
+type VarianteBotao = "primaria" | "secundaria" | "segmentado"
+type TamanhoBotao = "padrao" | "compacto" | "icone"
+
+/**
+ * Nomes antigos do shadcn ainda usados por telas da onda 1 (admin).
+ * Viram uma das 3 variantes; a P8 remove os aliases.
+ * @deprecated use "primaria" | "secundaria" | "segmentado".
+ */
+type VarianteLegada = "default" | "destructive" | "outline" | "secondary" | "ghost" | "link"
+/** @deprecated use "padrao" | "compacto" | "icone". */
+type TamanhoLegado = "default" | "xs" | "sm" | "lg" | "icon" | "icon-xs" | "icon-sm" | "icon-lg"
+
+const VARIANTE_LEGADA: Record<VarianteLegada, VarianteBotao> = {
+  default: "primaria",
+  destructive: "primaria",
+  outline: "secundaria",
+  secondary: "secundaria",
+  ghost: "secundaria",
+  link: "secundaria",
+}
+const TAMANHO_LEGADO: Record<TamanhoLegado, TamanhoBotao> = {
+  default: "padrao",
+  lg: "padrao",
+  xs: "compacto",
+  sm: "compacto",
+  icon: "icone",
+  "icon-xs": "icone",
+  "icon-sm": "icone",
+  "icon-lg": "icone",
+}
+
+function resolverVariante(v: VarianteBotao | VarianteLegada | null | undefined): VarianteBotao {
+  if (!v) return "primaria"
+  return (VARIANTE_LEGADA as Record<string, VarianteBotao>)[v] ?? (v as VarianteBotao)
+}
+function resolverTamanho(s: TamanhoBotao | TamanhoLegado | null | undefined): TamanhoBotao {
+  if (!s) return "padrao"
+  return (TAMANHO_LEGADO as Record<string, TamanhoBotao>)[s] ?? (s as TamanhoBotao)
+}
+
+export interface ButtonProps
+  extends Omit<React.ComponentProps<"button">, "onClick">,
+    Omit<VariantProps<typeof buttonVariants>, "variant" | "size"> {
+  variant?: VarianteBotao | VarianteLegada
+  size?: TamanhoBotao | TamanhoLegado
+  /** Renderiza o filho (ex.: <Link>) com a aparência do botão. */
+  asChild?: boolean
+  /** Estado de carregamento controlado por fora. */
+  carregando?: boolean
+  /** Se devolver uma Promise, o botão fica ocupado até ela terminar. */
+  onClick?: (event: React.MouseEvent<HTMLButtonElement>) => unknown
+}
+
 function Button({
   className,
-  variant = "default",
-  size = "default",
+  variant,
+  size,
   asChild = false,
+  carregando,
+  disabled,
+  onClick,
   children,
+  type,
   ...props
-}: ButtonPrimitive.Props &
-  VariantProps<typeof buttonVariants> & { asChild?: boolean }) {
+}: ButtonProps) {
+  const [pendente, setPendente] = React.useState(false)
+  const ocupado = Boolean(carregando || pendente)
+  const classes = cn(
+    buttonVariants({ variant: resolverVariante(variant), size: resolverTamanho(size) }),
+    className
+  )
+
   if (asChild) {
     return (
-      <Slot.Root
-        data-slot="button"
-        className={cn(buttonVariants({ variant, size, className }))}
-        {...(props as React.ComponentProps<"span">)}
-      >
+      <Slot.Root data-slot="button" className={classes} {...(props as React.ComponentProps<"span">)}>
         {children}
       </Slot.Root>
     )
   }
+
+  function handleClick(event: React.MouseEvent<HTMLButtonElement>) {
+    if (ocupado) {
+      event.preventDefault()
+      return
+    }
+    const resultado = onClick?.(event)
+    if (resultado && typeof (resultado as Promise<unknown>).then === "function") {
+      setPendente(true)
+      ;(resultado as Promise<unknown>).finally(() => setPendente(false))
+    }
+  }
+
   return (
-    <ButtonPrimitive
+    <button
       data-slot="button"
-      className={cn(buttonVariants({ variant, size, className }))}
+      type={type ?? "button"}
+      className={classes}
+      disabled={disabled}
+      aria-busy={ocupado || undefined}
+      aria-disabled={ocupado || undefined}
+      onClick={handleClick}
       {...props}
     >
+      {ocupado && <Ocupado />}
       {children}
-    </ButtonPrimitive>
+    </button>
+  )
+}
+
+/** Indicador de ocupado: 3 pontos que piscam por opacidade (sem deslocamento). */
+function Ocupado() {
+  return (
+    <span aria-hidden="true" className="inline-flex items-center gap-1">
+      <span className="size-1.5 animate-pulse rounded-full bg-current" />
+      <span className="size-1.5 animate-pulse rounded-full bg-current [animation-delay:150ms]" />
+      <span className="size-1.5 animate-pulse rounded-full bg-current [animation-delay:300ms]" />
+    </span>
   )
 }
 

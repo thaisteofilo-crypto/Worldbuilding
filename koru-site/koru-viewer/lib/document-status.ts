@@ -9,48 +9,48 @@ export interface StatusDef {
   dotColor: string
 }
 
-// Colors: tokens do design system Korú (cores da marca + semânticas).
-// rascunho/arquivar = cinza/muted; aprimorar = Mel; revisar = Jambo; completo = Mata.
+// Cores: tokens switch-lit de app/globals.css. Texto sempre em tinta (IDV-03);
+// a cor fica só na bolinha, sempre acompanhada do rótulo (A11Y-07).
 export const DOCUMENT_STATUSES: StatusDef[] = [
   {
     id: "rascunho",
     label: "Rascunho",
     short: "Rasc",
     description: "Primeira forma, ainda procurando estrutura.",
-    color: "hsl(var(--muted-foreground))",
-    dotColor: "hsl(var(--muted-foreground) / 0.8)",
+    color: "var(--color-ink)",
+    dotColor: "var(--color-paper)",
   },
   {
     id: "aprimorar",
     label: "Aprimorar",
     short: "Aprim",
     description: "Tem forma, mas precisa de camada ou polimento.",
-    color: "var(--color-mel)",
-    dotColor: "var(--color-mel)",
+    color: "var(--color-ink)",
+    dotColor: "var(--color-oru)",
   },
   {
     id: "revisar",
     label: "Revisar",
     short: "Rev",
     description: "Precisa de leitura crítica ou correção pontual.",
-    color: "var(--color-jambo)",
-    dotColor: "var(--color-jambo)",
+    color: "var(--color-ink)",
+    dotColor: "var(--color-coral)",
   },
   {
     id: "completo",
     label: "Completo",
     short: "OK",
     description: "Fechado, consistente, pode publicar.",
-    color: "var(--color-mata)",
-    dotColor: "var(--color-mata)",
+    color: "var(--color-ink)",
+    dotColor: "var(--color-pinho)",
   },
   {
     id: "arquivar",
     label: "Arquivar",
     short: "Arq",
     description: "Fora do fluxo ativo, guardado por referência.",
-    color: "hsl(var(--muted-foreground) / 0.7)",
-    dotColor: "hsl(var(--muted-foreground) / 0.55)",
+    color: "var(--color-ink)",
+    dotColor: "var(--color-cinza)",
   },
 ]
 

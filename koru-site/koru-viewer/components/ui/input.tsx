@@ -1,17 +1,43 @@
-import * as React from "react"
-import { cn } from "@/lib/utils"
+"use client"
 
-function Input({ className, type, ...props }: React.ComponentProps<"input">) {
+import * as React from "react"
+
+import { cn } from "@/lib/utils"
+import { FieldErrorMessage, useFieldError } from "@/components/ui/field-error"
+
+/*
+ * Campo de texto: 48px de altura, fonte 16px (sem zoom no iOS), fio preto,
+ * raio 6px. Erro em texto ligado por aria-describedby, validado no blur
+ * (`validar`) ou controlado por fora (`erro`).
+ */
+export interface InputProps extends React.ComponentProps<"input"> {
+  erro?: string | null
+  validar?: (valor: string) => string | null | undefined
+}
+
+function Input({ className, type, id, erro, validar, onBlur, "aria-describedby": describedBy, ...props }: InputProps) {
+  const campo = useFieldError<HTMLInputElement>({ id, erro, validar, onBlur, describedBy })
   return (
-    <input
-      type={type}
-      data-slot="input"
-      className={cn(
-        "h-11 w-full min-w-0 rounded-lg border border-[#0B6377] bg-[#F2F2F2] text-[#090E17] px-2.5 py-1 text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-[#090E17] placeholder:text-[#5E5E5E] dark:border-[#35BDC8] dark:bg-[#0B363C] dark:text-[#F2F2F2] dark:file:text-[#F2F2F2] dark:placeholder:text-[#92DCE2] focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-[#C72211] aria-invalid:ring-3 aria-invalid:ring-[#C72211]/25 md:text-sm",
-        className
-      )}
-      {...props}
-    />
+    <>
+      <input
+        id={campo.campoId}
+        type={type}
+        data-slot="input"
+        aria-invalid={campo.mensagem ? true : props["aria-invalid"]}
+        aria-describedby={campo.ariaDescribedBy}
+        onBlur={campo.handleBlur}
+        className={cn(
+          "h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink",
+          "placeholder:text-ink",
+          "file:mr-3 file:h-9 file:rounded-full file:border file:border-ink file:bg-mist-100 file:px-3 file:font-sans file:text-ui file:text-ink",
+          "aria-invalid:border-2",
+          "disabled:cursor-not-allowed disabled:border-dashed disabled:bg-mist-100",
+          className
+        )}
+        {...props}
+      />
+      {campo.mensagem && <FieldErrorMessage id={campo.erroId}>{campo.mensagem}</FieldErrorMessage>}
+    </>
   )
 }
 

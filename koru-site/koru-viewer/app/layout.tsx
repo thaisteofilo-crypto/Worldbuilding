@@ -1,29 +1,19 @@
-import type { Metadata } from "next"
-import { Instrument_Sans, Instrument_Serif } from "next/font/google"
+import type { Metadata, Viewport } from "next"
 
 import "./globals.css"
+import { fontVariables } from "@/lib/fonts"
 import { cn } from "@/lib/utils"
-import { ThemeProvider } from "@/components/koru/theme-provider"
 import { TooltipProvider } from "@/components/ui/tooltip"
-import { KoruChatLoader } from "@/components/koru/koru-chat-loader"
+import { Toaster } from "@/components/ui/toast"
 
-const instrumentSans = Instrument_Sans({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  preload: true,
-})
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-serif",
-  display: "swap",
-  preload: true,
-})
+function siteUrl(): URL {
+  if (process.env.NEXT_PUBLIC_SITE_URL) return new URL(process.env.NEXT_PUBLIC_SITE_URL)
+  if (process.env.VERCEL_PROJECT_PRODUCTION_URL) return new URL(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`)
+  return new URL("http://localhost:3000")
+}
 
 export const metadata: Metadata = {
+  metadataBase: siteUrl(),
   title: { default: "Korú", template: "%s · Korú" },
   description: "Um mundo cuja física é baseada em memória.",
   openGraph: {
@@ -40,22 +30,22 @@ export const metadata: Metadata = {
   },
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  // Exceção comentada de IDV-01: a meta theme-color não aceita var(); é o
+  // mesmo valor de --color-paper em app/globals.css.
+  themeColor: "#f9f9f7",
+  colorScheme: "light",
+}
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="pt-BR"
-      className={cn("antialiased", instrumentSans.variable, instrumentSerif.variable)}
-      suppressHydrationWarning
-    >
-      <body className="bg-background text-foreground min-h-screen">
-        <ThemeProvider>
-          <TooltipProvider>{children}</TooltipProvider>
-          <KoruChatLoader />
-        </ThemeProvider>
+    <html lang="pt-BR" className={cn(fontVariables)}>
+      <body className="bg-paper font-sans text-ink">
+        <TooltipProvider>{children}</TooltipProvider>
+        <Toaster />
       </body>
     </html>
   )

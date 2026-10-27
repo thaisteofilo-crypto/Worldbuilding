@@ -1,332 +1,497 @@
 @import "tailwindcss";
 
+/*
+ * Korú · identidade switch-lit
+ * Fonte: koru-site/ux/05-identidade-switch-lit.md §8 e CRITERIOS-DE-SUCESSO (IDV-01..08).
+ *
+ * Este arquivo é o ÚNICO lugar com cor literal no app (IDV-01). Componentes
+ * usam só as classes geradas daqui (bg-paper, text-ink, border-mist-200...)
+ * ou var(--color-*). Sem tema escuro: o leitor é papel claro com tinta preta;
+ * as superfícies escuras (#1C1C1C) são o menu, o rodapé e o toast.
+ */
+
+/* Sem modo escuro: a variante `dark:` só existiria sob uma classe .dark que
+   nenhum layout aplica. Mantida para que classes legadas `dark:*` não passem
+   a reagir ao tema do sistema operacional. */
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
-  --font-sans:  'Instrument Sans', system-ui, sans-serif;
-  --font-serif: 'Instrument Serif', Georgia, serif;
-  --font-mono:  'Space Mono', ui-monospace, Consolas, monospace;
-
-  /* Semantic tokens → CSS vars HSL */
-  --color-background:         hsl(var(--background));
-  --color-foreground:         hsl(var(--foreground));
-  --color-card:               hsl(var(--card));
-  --color-card-foreground:    hsl(var(--card-foreground));
-  --color-popover:            hsl(var(--popover));
-  --color-popover-foreground: hsl(var(--popover-foreground));
-  --color-primary:            hsl(var(--primary));
-  --color-primary-foreground: hsl(var(--primary-foreground));
-  --color-secondary:          hsl(var(--secondary));
-  --color-secondary-foreground: hsl(var(--secondary-foreground));
-  --color-muted:              hsl(var(--muted));
-  --color-muted-foreground:   hsl(var(--muted-foreground));
-  --color-accent:             hsl(var(--accent-shadcn));
-  --color-accent-foreground:  hsl(var(--accent-foreground-shadcn));
-  --color-destructive:        hsl(var(--destructive));
-  --color-border:             hsl(var(--border-shadcn));
-  --color-input:              hsl(var(--input));
-  --color-ring:               hsl(var(--ring));
-
-  /* Brand colors */
-  --color-iara:    #0B6377;
-  --color-una:     #090E17;
-  --color-alva:    #77C5D5;
-  --color-orvalho: #DEF7F9;
-  --color-mare:    #92DCE2;
-  --color-jala:    #35BDC8;
-  --color-mara:    #2CA0AB;
-  --color-omi:     #1A6872;
-  --color-pego:    #114F56;
-  --color-ibu:     #0B363C;
-  --color-barro:   #8B3D17;
-  --color-mel:     #9B6C22;
-  --color-mata:    #707C36;
-  --color-jambo:   #BF505C;
-  --color-brasa:   #DD560D;
-  --color-urucum:  #C72211;
-
-  /* Gray scale */
-  --color-gray-0:   #000000;
-  --color-gray-950: #101010;
-  --color-gray-900: #202020;
-  --color-gray-800: #303030;
-  --color-gray-700: #484848;
-  --color-gray-600: #5E5E5E;
-  --color-gray-400: #A4A4A4;
-  --color-gray-300: #BCBCBC;
-  --color-gray-200: #D4D4D4;
-  --color-gray-100: #E7E7E7;
-  --color-gray-50:  #F2F2F2;
-  --color-white:    #ffffff;
-
-  /* Radius */
-  --radius-sm: 3px;
-  --radius-md: 6px;
-  --radius-lg: 8px;
-  --radius-xl: 12px;
-  --radius-2xl: 16px;
-
-  /* Sombras (brand system parity) */
-  --shadow-soft: 0 6px 20px -8px rgba(11, 99, 119, 0.25);
-  --shadow-card: 0 10px 30px -12px rgba(11, 54, 60, 0.25);
-}
-
-@keyframes koru-fade-up {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-@layer utilities {
-  .animate-fade-up {
-    animation: koru-fade-up 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-  .shadow-card {
-    box-shadow: var(--shadow-card);
+/* Hover só com mouse de verdade (IDV-07): no toque não existe hover grudado.
+   Redefine a variante `hover:` do Tailwind para o site inteiro. */
+@custom-variant hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @slot;
+    }
   }
 }
 
+/* Fontes vêm de lib/fonts.ts (next/font). `inline` faz a utilidade apontar
+   direto para a variável do next/font, resolvida no <html>. */
+@theme inline {
+  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-display: var(--font-bricolage), var(--font-instrument-sans), sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
+}
+
+/* `static`: emite todas as variáveis mesmo sem classe que as use, porque
+   cores de personagem chegam por style={{ background: "var(--color-*)" }}. */
+@theme static {
+  /* Zera as escalas padrão do Tailwind: só existe o que está aqui. */
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --breakpoint-*: initial;
+
+  /* ─── Núcleo (idêntico ao switch-lit) ─── */
+  --color-paper: #f9f9f7;
+  --color-ink: #000000;
+  --color-ink-soft: #1c1c1c;
+  --color-mist-50: #f0f3ee;   /* hover de linha, FAQ aberto */
+  --color-mist-100: #edf0e9;  /* botão secundário, sumário, skeleton */
+  --color-mist-200: #d2ddd2;  /* fio suave, hover do secundário */
+  --color-chip: #d0d3ce;
+  --color-overlay: rgb(210 221 210 / 0.8); /* véu atrás de sheets */
+  --color-tint: rgb(210 221 210 / 0.2);    /* item ativo, faixa de créditos */
+  --color-white: #ffffff;
+
+  /* ─── Ilustração (extraídas do original) ─── */
+  --color-coral: #e06861;
+  --color-pinho: #578e80;
+  --color-azul: #5491c9;
+  --color-amarelo: #f7eb8b;
+  --color-rosa: #da6580;
+  --color-laranja: #e48365;
+  --color-petroleo: #67acb8;
+  --color-rosa-palido: #edd3e0;
+  --color-cinza-claro: #d6d6d6;
+
+  /* ─── Korú (luzes e estados do Bomi Veh) ─── */
+  --color-oru: #e8b64c;       /* luz Oru, teto dourado */
+  --color-temu: #b7a6e0;      /* luz Temu, lilás-frio */
+  --color-bomi: #c9b8f2;      /* Bomi Veh vivo */
+  --color-solido: #4a4458;    /* Bomi Veh solidificado / Onkweri */
+  --color-cinza: #a7a6a9;     /* cinza permanente */
+  --color-azulfrio: #8fc3e6;  /* azul-frio (Amara, Temiku, rastro de Oruku) */
+
+  /* ─── Aliases semânticos (legado shadcn) ───
+     Mantidos só para que telas da onda 1 ainda não reescritas (admin, home
+     antiga) herdem a paleta nova. A P8 remove quando não houver uso. */
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-paper);
+  --color-card-foreground: var(--color-ink);
+  --color-popover: var(--color-paper);
+  --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-ink);
+  --color-primary-foreground: var(--color-paper);
+  --color-secondary: var(--color-mist-100);
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted: var(--color-mist-100);
+  --color-muted-foreground: var(--color-ink);
+  --color-accent: var(--color-mist-50);
+  --color-accent-foreground: var(--color-ink);
+  --color-destructive: var(--color-ink);
+  --color-border: var(--color-ink);
+  --color-input: var(--color-ink);
+  --color-ring: var(--color-ink);
+
+  /* ─── Raios: 6 (botão, capa), 12 (painel), 24 (sheet) e pílula (rounded-full) ─── */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+
+  /* ─── Sombras ─── */
+  --shadow-pill: 0 2px 6px 0 rgb(0 0 0 / 0.2);
+  --shadow-pill-hover: 0 2px 6px 0 rgb(0 0 0 / 0.4);
+  --shadow-float: 0 1px 3px 0 rgb(0 0 0 / 0.3);
+  --shadow-sheet: 0 0 6px 0 rgb(0 0 0 / 0.4);
+
+  /* ─── Movimento ─── */
+  --ease-site: ease;
+
+  /* ─── Breakpoints (iguais ao original) ─── */
+  --breakpoint-sm: 36rem;   /* 576 */
+  --breakpoint-md: 48rem;   /* 768 */
+  --breakpoint-lg: 62rem;   /* 992 */
+  --breakpoint-xl: 75rem;   /* 1200 */
+  --breakpoint-2xl: 90rem;  /* 1440 */
+
+  /* ─── Escala tipográfica (rem; 1rem = 16px). Nada abaixo de 12px. ─── */
+  --text-caption: 0.75rem;            /* 12 */
+  --text-caption--line-height: 1rem;
+  --text-caption--letter-spacing: 0.04em;
+  --text-ui: 0.9375rem;               /* 15 */
+  --text-ui--line-height: 1.1875rem;  /* 19 */
+  --text-ui--letter-spacing: 0.04em;  /* .6px */
+  --text-nav: 1.125rem;               /* 18 */
+  --text-nav--line-height: 1.25rem;
+  --text-nav--letter-spacing: 0.02em;
+  --text-nav-sheet: 1.375rem;         /* 22 */
+  --text-nav-sheet--line-height: 1.6875rem;
+  /* Título de obra em card, linha de índice e FAQ. Não se chama "card"
+     porque --color-card (legado) faria `text-card` virar cor. */
+  --text-obra: 1.25rem;               /* 20 */
+  --text-obra--line-height: 1.4375rem;
+  --text-obra--letter-spacing: 0.025em;
+  --text-read: 1.125rem;              /* 18 / 27 = 1.5 */
+  --text-read--line-height: 1.6875rem;
+  --text-read--letter-spacing: 0.02em;
+  --text-read-lg: 1.5625rem;          /* 25 / 34 */
+  --text-read-lg--line-height: 2.125rem;
+  --text-read-lg--letter-spacing: 0.016em;
+  --text-title: 2.375rem;             /* 38 / 36 */
+  --text-title--line-height: 2.25rem;
+  --text-title-lg: 3.9375rem;         /* 63 / 60 */
+  --text-title-lg--line-height: 3.75rem;
+  --text-caps: 3.5rem;                /* 56 / 44 */
+  --text-caps--line-height: 2.75rem;
+  --text-caps-lg: 4rem;               /* 64 / 50 */
+  --text-caps-lg--line-height: 3.125rem;
+  --text-section: 3rem;               /* 48 / 40 */
+  --text-section--line-height: 2.5rem;
+  --text-section-lg: 4.25rem;         /* 68 / 50 */
+  --text-section-lg--line-height: 3.125rem;
+}
+
+:root {
+  /* Alturas fixas: header 56px (faixa 53–60), mini-player 64px. */
+  --header-h: 56px;
+  --player-h: 0px; /* a P2 passa a 64px quando o mini-player estiver aberto */
+  --gutter: 18px;
+  --grid-max: 1440px;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --line: 1px solid var(--color-ink);
+  --line-soft: 1px solid var(--color-mist-200);
+
+  /* Legado: triplets HSL usados em `hsl(var(--x))` inline pelas telas antigas.
+     Mapeados para o núcleo switch-lit. A P8 apaga junto com o legado. */
+  --background: 60 14% 97%;
+  --foreground: 0 0% 0%;
+  --card: 60 14% 97%;
+  --card-foreground: 0 0% 0%;
+  --popover: 60 14% 97%;
+  --popover-foreground: 0 0% 0%;
+  --primary: 0 0% 0%;
+  --primary-foreground: 60 14% 97%;
+  --secondary: 86 19% 93%;
+  --secondary-foreground: 0 0% 0%;
+  --muted: 86 19% 93%;
+  --muted-foreground: 0 0% 0%;
+  --accent-shadcn: 96 17% 94%;
+  --accent-foreground-shadcn: 0 0% 0%;
+  --destructive: 0 0% 0%;
+  --border-shadcn: 0 0% 0%;
+  --input: 0 0% 0%;
+  --ring: 0 0% 0%;
+  --admin-hover: var(--color-mist-50);
+  --admin-active: var(--color-mist-100);
+}
+
+/* ─── Base ─── */
 @layer base {
-  :root {
-    /* background: #F7F2E6 (cream DS) */
-    --background: 42 52% 94%;
-    /* foreground: Una #090E17 */
-    --foreground: 219 44% 6%;
-    /* card: #FFFFFF */
-    --card: 0 0% 100%;
-    --card-foreground: 219 44% 6%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 219 44% 6%;
-    /* primary: Iara #0B6377 */
-    --primary: 191 83% 25%;
-    --primary-foreground: 0 0% 95%;
-    /* secondary: #E7E7E7 */
-    --secondary: 0 0% 91%;
-    --secondary-foreground: 219 44% 6%;
-    /* muted: #ECECEC */
-    --muted: 0 0% 93%;
-    /* muted-foreground: Omi #1A6872 */
-    --muted-foreground: 187 63% 27%;
-    --accent-shadcn: 191 83% 25%;
-    --accent-foreground-shadcn: 0 0% 95%;
-    /* destructive: Urucum #C72211 */
-    --destructive: 6 84% 42%;
-    /* border: teal ~#21818C (entre Mara e Omi) — Mara puro (185 59% 42%) rendia
-       2,83:1 sobre o creme, abaixo do mínimo 3:1 de WCAG 1.4.11. Este valor
-       rende ~4,1:1 sobre o creme e ~4,6:1 sobre cards brancos, preservando
-       a vivacidade teal melhor que Omi (que escureceria toda a UI). */
-    --border-shadcn: 186 61% 34%;
-    --input: 186 61% 34%;
-    --ring: 191 83% 25%;
-    --radius: 0.5rem;
-  }
-
-  .dark {
-    /* background: Una #090E17 */
-    --background: 219 44% 6%;
-    --foreground: 0 0% 95%;
-    /* card: slightly lighter than Una */
-    --card: 219 44% 10%;
-    --card-foreground: 0 0% 95%;
-    --popover: 219 44% 10%;
-    --popover-foreground: 0 0% 95%;
-    /* primary: Jala #35BDC8 */
-    --primary: 185 58% 50%;
-    --primary-foreground: 219 44% 6%;
-    /* secondary: Ibu #0B363C */
-    --secondary: 187 69% 14%;
-    --secondary-foreground: 184 69% 92%;
-    --muted: 187 69% 14%;
-    /* muted-foreground: Maré #92DCE2 */
-    --muted-foreground: 184 55% 73%;
-    --accent-shadcn: 185 58% 50%;
-    --accent-foreground-shadcn: 219 44% 6%;
-    /* destructive: ~#E45444 — o valor anterior (6 84% 35%) rendia 2,56:1
-       sobre Una; este rende ~5,2:1 (WCAG AA texto normal). */
-    --destructive: 6 75% 58%;
-    --border-shadcn: 191 70% 34%;
-    --input: 191 70% 34%;
-    --ring: 185 58% 50%;
-  }
-
-  * {
-    border-color: hsl(var(--border-shadcn));
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top));
+    scroll-padding-bottom: calc(var(--player-h) + env(safe-area-inset-bottom));
   }
 
   body {
-    background-color: hsl(var(--background));
-    color: hsl(var(--foreground));
+    min-height: 100svh;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
     font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
   }
 
-  h1, h2 {
-    font-family: var(--font-serif);
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-ink);
+  }
+
+  /* Foco: só por teclado, contorno sólido de 2px com folga de 2px (A11Y-03). */
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+  /* Sobre superfícies escuras (menu, rodapé, toast) o contorno vira papel. */
+  [data-surface="dark"] :focus-visible,
+  [data-surface="dark"]:focus-visible {
+    outline-color: var(--color-paper);
+  }
+
+  ::selection {
+    background-color: var(--color-mist-200);
+    color: var(--color-ink);
+  }
+
+  /* Sem itálico em lugar algum (decisão da autora). */
+  em,
+  i,
+  cite,
+  address,
+  dfn,
+  var {
+    font-style: normal;
+  }
+  em,
+  i {
+    font-weight: 600;
   }
 }
 
-/* ─── Escala de leitura (controle A− / A+) ───
-   `--reading-scale` é setada no <html> por components/koru/font-scale-control.tsx
-   (0.9 / 1 / 1.15). Regra fora de @layer: estilos sem camada vencem as camadas
-   do Tailwind no cascade, então sobrescreve `text-base` sem !important.
-   Escopo restrito ao corpo de leitura (.mdx-article) para não afetar admin/UI. */
-article .mdx-article :is(p, li, blockquote) {
-  font-size: calc(1rem * var(--reading-scale, 1));
+/* ─── Grid de 24 colunas ─── */
+@layer components {
+  .main-grid {
+    padding-inline: var(--gutter);
+  }
+  @media (min-width: 36rem) {
+    .main-grid {
+      display: grid;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      column-gap: 10px;
+      max-width: var(--grid-max);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+  }
+
+  /* Contêiner simples alinhado ao grid (sem colunas). */
+  .site-container {
+    width: 100%;
+    max-width: var(--grid-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+  @media (min-width: 36rem) {
+    .site-container {
+      padding-inline: 20px;
+    }
+  }
 }
 
-/* ─── Sidebar tokens (reutiliza background/card/border) ─── */
-:root {
-  --sidebar:                  hsl(var(--card));
-  --sidebar-foreground:       hsl(var(--foreground));
-  --sidebar-primary:          hsl(var(--primary));
-  --sidebar-primary-foreground: hsl(var(--primary-foreground));
-  --sidebar-accent:           hsl(var(--muted));
-  --sidebar-accent-foreground: hsl(var(--foreground));
-  --sidebar-border:           hsl(var(--border-shadcn));
-  --sidebar-ring:             hsl(var(--ring));
+/* ─── Microinteração-assinatura: o peso acende (IDV-07) ───
+   `.wght-hover` passa o eixo wght de 400 para 700 no hover (.3s ease).
+   Para não deslocar vizinhos, envolva o texto em `.wght-reserve` com
+   `data-text="mesmo texto"`: um pseudo invisível em 700 reserva a largura. */
+@layer utilities {
+  .wght-hover {
+    font-variation-settings: "wght" 400;
+    transition: font-variation-settings var(--duration-slow) ease;
+  }
+  .wght-reserve {
+    display: inline-grid;
+  }
+  .wght-reserve::after {
+    content: attr(data-text);
+    grid-area: 1 / 1;
+    font-variation-settings: "wght" 700;
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .wght-reserve > * {
+    grid-area: 1 / 1;
+  }
+
+  .scrollbar-hide {
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  /* Fade de opacidade permitido mesmo sob reduced-motion (≤150ms). */
+  .fade-safe {
+    transition-property: opacity;
+    transition-duration: var(--duration-fast);
+    transition-timing-function: ease;
+  }
 }
 
-/* ─── Admin nav hover tokens ─── */
-:root {
-  --admin-hover:  color-mix(in srgb, #0B6377 8%, transparent);
-  --admin-active: color-mix(in srgb, #0B6377 12%, transparent);
-}
-.dark {
-  --admin-hover:  color-mix(in srgb, #35BDC8 8%, transparent);
-  --admin-active: color-mix(in srgb, #35BDC8 12%, transparent);
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .wght-hover,
+  .wght-hover:hover {
+    font-variation-settings: "wght" 700;
+  }
 }
 
-/* ─── Auth page background ─── */
-.auth-bg {
-  background: linear-gradient(135deg, #0B363C 0%, #090E17 55%, #0B6377 100%);
+/* ─── Transição de página: fade ≤ 200ms, só opacidade ─── */
+@keyframes koru-page-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.page-fade {
+  animation: koru-page-in var(--duration-base) ease both;
 }
 
-/* ─── Table scroll ─── */
+/* ─── Sheet e diálogo: entram de baixo / aparecem (componentes em components/ui) ─── */
+@keyframes koru-sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes koru-sheet-down {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes koru-sheet-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes koru-sheet-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes koru-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes koru-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+[data-koru-overlay][data-state="open"],
+[data-koru-dialog][data-state="open"] {
+  animation: koru-fade-in var(--duration-fast) ease both;
+}
+[data-koru-overlay][data-state="closed"],
+[data-koru-dialog][data-state="closed"] {
+  animation: koru-fade-out var(--duration-fast) ease both;
+}
+[data-koru-sheet][data-side="bottom"][data-state="open"] {
+  animation: koru-sheet-up var(--duration-slow) ease both;
+}
+[data-koru-sheet][data-side="bottom"][data-state="closed"] {
+  animation: koru-sheet-down var(--duration-base) ease both;
+}
+[data-koru-sheet][data-side="right"][data-state="open"] {
+  animation: koru-sheet-in-right var(--duration-slow) ease both;
+}
+[data-koru-sheet][data-side="left"][data-state="open"] {
+  animation: koru-sheet-in-left var(--duration-slow) ease both;
+}
+[data-koru-sheet][data-state="closed"] {
+  animation: koru-fade-out var(--duration-fast) ease both;
+}
+
+/* ─── Movimento reduzido: nada se desloca; só opacidade até 150ms (A11Y-08) ─── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .fade-safe,
+  [data-koru-overlay],
+  [data-koru-dialog],
+  [data-koru-sheet] {
+    transition-property: opacity !important;
+    transition-duration: var(--duration-fast) !important;
+  }
+  [data-koru-overlay][data-state],
+  [data-koru-dialog][data-state],
+  [data-koru-sheet][data-state] {
+    animation-name: koru-fade-in !important;
+    animation-duration: var(--duration-fast) !important;
+  }
+  [data-koru-overlay][data-state="closed"],
+  [data-koru-dialog][data-state="closed"],
+  [data-koru-sheet][data-state="closed"] {
+    animation-name: koru-fade-out !important;
+  }
+}
+
+/* ─── Legado em uso pelas telas da onda 1 (a P8 remove o que sobrar) ─── */
 .koru-table-scroll {
   overflow-x: auto;
   scrollbar-width: thin;
-  scrollbar-color: hsl(var(--border-shadcn)) transparent;
+  scrollbar-color: var(--color-ink) transparent;
 }
-.koru-table-scroll table { min-width: 720px; }
-
-/* ─── Drop cap ─── */
-.drop-cap::first-letter {
-  float: left;
-  font-size: 3.2em;
-  line-height: 0.8;
-  padding-right: 0.12em;
-  font-family: var(--font-serif, Georgia, serif);
-  color: hsl(var(--primary));
+.koru-table-scroll table {
+  min-width: 720px;
 }
 
-/* ─── Card hover ─── */
-.koru-card {
-  transition: transform 280ms cubic-bezier(0.33, 1, 0.68, 1),
-              box-shadow 280ms cubic-bezier(0.33, 1, 0.68, 1);
-}
-.koru-card:hover { transform: scale(1.012); }
-
-/* ─── Card image zoom ─── */
-.koru-card-img {
-  transition: transform 300ms ease;
-  will-change: transform;
-}
-.koru-card:hover .koru-card-img { transform: scale(1.04); }
-
-/* ─── Nav item transition ─── */
-.koru-nav-item {
-  transition: background-color 200ms ease, color 200ms ease;
-}
-
-/* ─── Carrosséis da home ─── */
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
-}
-
-/* A largura do card vem do conteúdo: o div interno define
-   width: clamp(140px, 20vw, 260px) inline (design da stage).
-   Não fixar largura aqui — uma segunda largura na caixa externa
-   descola o arredondamento/clip do card visível e cria vão interno. */
 .carousel-card {
   scroll-snap-align: start;
   flex-shrink: 0;
 }
 
-/* ─── Hero entrance ─── */
-@keyframes koru-hero-enter {
-  from { opacity: 0; letter-spacing: 0.3em; }
-  to   { opacity: 1; letter-spacing: inherit; }
-}
-@keyframes koru-content-enter {
-  from { opacity: 0; transform: translateY(10px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-.koru-hero-text {
-  animation: koru-hero-enter 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-.koru-content-enter {
-  animation: koru-content-enter 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: 0.12s;
-  opacity: 0;
+.auth-bg {
+  background: var(--color-ink-soft);
 }
 
-/* ─── Page fade ─── */
-@keyframes koru-fade-in {
-  from { opacity: 0; transform: translateY(4px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-@keyframes koru-fade-out {
-  from { opacity: 1; }
-  to   { opacity: 0; }
-}
-
-/* ─── Accordion ─── */
-@keyframes accordion-down {
-  from { height: 0; }
-  to   { height: var(--accordion-panel-height); }
-}
-@keyframes accordion-up {
-  from { height: var(--accordion-panel-height); }
-  to   { height: 0; }
-}
-
-/* ─── Editor tables ─── */
+/* Tabelas do editor do admin (Tiptap) na identidade. */
 .koru-editor table,
 .ProseMirror table {
-  border-collapse: separate;
-  border-spacing: 0;
+  border-collapse: collapse;
   margin: 1rem 0;
   width: auto;
   min-width: 60%;
-  border-radius: 0.5rem;
-  overflow: hidden;
-  font-size: 0.95em;
 }
 .koru-editor table th,
 .ProseMirror table th {
-  background: color-mix(in srgb, hsl(var(--foreground)) 6%, transparent);
-  color: hsl(var(--muted-foreground));
+  border-bottom: 2px solid var(--color-ink);
   font-family: var(--font-sans);
-  font-weight: 600;
-  font-size: 0.7rem;
+  font-weight: 700;
+  font-size: var(--text-ui);
   letter-spacing: 0.04em;
-  text-transform: uppercase;
   text-align: left;
   padding: 0.55rem 0.7rem;
 }
 .koru-editor table td,
 .ProseMirror table td {
+  border-bottom: 1px solid var(--color-ink);
   padding: 0.55rem 0.7rem;
   line-height: 1.45;
-}
-.koru-editor table tbody tr:nth-child(even) td,
-.ProseMirror table tbody tr:nth-child(even) td {
-  background: color-mix(in srgb, hsl(var(--foreground)) 3%, transparent);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .koru-card, .koru-nav-item { animation: none !important; transition: none !important; }
-  .koru-card:hover { transform: none; }
-  .koru-card-img { transition: none; }
-  .koru-hero-text, .koru-content-enter { animation: none !important; opacity: 1 !important; }
 }

@@ -1,7 +1,12 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextRequest, NextResponse } from 'next/server'
+import { isOffline } from '@/lib/offline'
 
 export async function proxy(request: NextRequest) {
+  // KORU_OFFLINE=1 (só em dev, nunca em produção): sem Supabase, libera
+  // leitor e admin para verificar o conteúdo local. Ver lib/offline.ts.
+  if (isOffline()) return NextResponse.next()
+
   const { pathname } = request.nextUrl
 
   // Cria um response mutável para o Supabase atualizar os cookies de sessão

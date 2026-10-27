@@ -6,43 +6,26 @@ interface GlassCardProps extends React.ComponentProps<"div"> {
   blur?: "sm" | "md" | "lg" | "xl"
 }
 
+/*
+ * Legado (admin): mantém a API antiga, mas desenha o painel switch-lit
+ * (raio 12, fio preto, sem vidro nem sombra). "dark"/"black" viram a
+ * superfície escura #1C1C1C. A P5 troca por Card; a P8 apaga.
+ */
 function GlassCard({
   variant = "frosted",
-  blur = "md",
+  blur,
   className,
   ...props
 }: GlassCardProps) {
+  void blur
+  const escura = variant === "dark" || variant === "black"
   return (
     <div
       data-slot="glass-card"
+      data-surface={escura ? "dark" : undefined}
       className={cn(
-        "rounded-2xl border",
-        blur === "sm" && "backdrop-blur-sm",
-        blur === "md" && "backdrop-blur-md",
-        blur === "lg" && "backdrop-blur-lg",
-        blur === "xl" && "backdrop-blur-xl",
-        variant === "frosted" && [
-          "bg-black/[0.04] border-black/[0.09]",
-          "dark:bg-white/10 dark:border-white/25",
-          "shadow-[0_4px_24px_rgba(0,0,0,0.06),inset_0_1px_0_rgba(255,255,255,0.3)]",
-          "dark:shadow-[0_4px_24px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.3)]",
-          "text-foreground",
-        ],
-        variant === "teal" && [
-          "bg-[#0B717F]/15 border-[#35BDC8]/30",
-          "shadow-[0_4px_24px_rgba(11,113,127,0.18),inset_0_1px_0_rgba(53,189,200,0.25)]",
-          "text-foreground",
-        ],
-        variant === "dark" && [
-          "bg-black/40 border-white/10",
-          "shadow-[0_8px_32px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]",
-          "text-[#F2F2F2]",
-        ],
-        variant === "black" && [
-          "bg-black/80 border-white/[0.06]",
-          "shadow-[0_8px_32px_rgba(0,0,0,0.6),inset_0_1px_0_rgba(255,255,255,0.05)]",
-          "text-[#F2F2F2]",
-        ],
+        "rounded-md border",
+        escura ? "border-ink-soft bg-ink-soft text-paper" : "border-ink bg-paper text-ink",
         className
       )}
       {...props}
@@ -64,7 +47,7 @@ function GlassCardTitle({ className, ...props }: React.ComponentProps<"p">) {
 
 function GlassCardDescription({ className, ...props }: React.ComponentProps<"p">) {
   return (
-    <p data-slot="glass-card-description" className={cn("text-sm opacity-75", className)} {...props} />
+    <p data-slot="glass-card-description" className={cn("text-ui", className)} {...props} />
   )
 }
 
