@@ -1,0 +1,62 @@
+{
+  "data": "2026-10-28T05:53:06.823Z",
+  "servidor": "next dev :3200 KORU_OFFLINE=1 (não é build de produção)",
+  "lighthouse": "12.6.1",
+  "resumo": [
+    {
+      "rota": "/",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/contos/amara",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/livro/01",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/biblia/parte-01",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/personagens/temiku",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/mundo",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/galeria",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/perguntas-ao-mundo",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/entrar",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/admin",
+      "nota": 100,
+      "falhas": []
+    },
+    {
+      "rota": "/admin/leitoras",
+      "nota": 100,
+      "falhas": []
+    }
+  ]
+}
