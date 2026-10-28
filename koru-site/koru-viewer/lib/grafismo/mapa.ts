@@ -1,6 +1,6 @@
 import { CORES_OBRA, CORES_PERSONAGEM } from "../characters"
 import type { HEX } from "../social/cores"
-import type { CorDoppler, ModeloDoppler } from "./doppler"
+import type { CorDoppler, ModeloDoppler } from "./base"
 
 /*
  * EMENDA 2026-10-28 (07): do Doppler fica só a forma (modelo + variação).

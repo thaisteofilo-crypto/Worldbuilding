@@ -1,4 +1,4 @@
-import { normalizaProporcao } from "@/lib/grafismo/doppler"
+import { normalizaProporcao } from "@/lib/grafismo/base"
 import { gerarGrafismo } from "@/lib/grafismo/faixas"
 import { CHAVES_GRAFISMO } from "@/lib/grafismo/mapa"
 

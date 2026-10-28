@@ -21,15 +21,16 @@
 import * as React from "react"
 
 import { coresDoPersonagem } from "@/lib/characters"
-import { dataUri } from "@/lib/grafismo/doppler"
+import { dataUri } from "@/lib/grafismo/base"
 import { gerarGrafismo } from "@/lib/grafismo/faixas"
+import { estiloGrao } from "@/lib/grafismo/grao"
 import { grafismoDe } from "@/lib/grafismo/mapa"
 
 import { HEX } from "./cores"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "6"
+export const VERSAO_LAYOUT = "8"
 
 const PAPEL = HEX.paper
 const TINTA = HEX.ink
@@ -170,17 +171,21 @@ function nomeObra(peca: Peca): string {
   return peca.credito ?? nomePersonagem(peca.personagem) ?? peca.rotulo.split(" · ")[0]
 }
 
-function Grafismo({ peca, lado, x, y, poeira = true }: { peca: Peca; lado: number; x: number; y: number; poeira?: boolean }) {
-  // cobre a área inteira (emenda 07: de ponta a ponta)
-  const { svg } = gerarGrafismo({ slug: peca.chave, poeira })
+function Grafismo({ peca, area }: { peca: Peca; area: Area }) {
+  // cobre a área inteira, de ponta a ponta, sem moldura (emenda 07); sem grão
+  // no SVG (resvg não o aplica): o grão entra como tile PNG por cima.
+  const { svg } = gerarGrafismo({ slug: peca.chave, proporcao: area.w / area.h, grao: false, poeira: false })
   return (
-    <img
-      src={dataUri(svg)}
-      alt=""
-      width={lado}
-      height={lado}
-      style={{ position: "absolute", left: x, top: y, width: lado, height: lado }}
-    />
+    <>
+      <img
+        src={dataUri(svg)}
+        alt=""
+        width={area.w}
+        height={area.h}
+        style={{ position: "absolute", left: area.x, top: area.y, width: area.w, height: area.h, objectFit: "cover" }}
+      />
+      <div style={estiloGrao(area.x, area.y, area.w, area.h)} />
+    </>
   )
 }
 
@@ -268,8 +273,8 @@ function Cartaz({
   formato: FormatoPeca
   peca: Peca
   frase: string | null
-  /** Lado e posição do grafismo. */
-  grafismo: { lado: number; x: number; y: number }
+  /** Retângulo do grafismo (cobre a área toda). */
+  grafismo: Area
   /** Caixa do texto (título, subtítulo e rodapé). */
   texto: { x: number; y: number; largura: number; altura: number }
 }) {
@@ -290,7 +295,7 @@ function Cartaz({
   const fr = sub ? { corpo: corpoFrase } : null
   return (
     <div style={{ display: "flex", position: "relative", width: W, height: H, background: PAPEL, color: cor }}>
-      <Grafismo peca={peca} {...grafismo} poeira={formato !== "feed"} />
+      <Grafismo peca={peca} area={grafismo} />
       <div
         style={{
           display: "flex",
@@ -321,8 +326,15 @@ function Cartaz({
   )
 }
 
+interface Area {
+  x: number
+  y: number
+  w: number
+  h: number
+}
+
 interface Caixas {
-  grafismo: { lado: number; x: number; y: number }
+  grafismo: Area
   texto: { x: number; y: number; largura: number; altura: number }
 }
 
@@ -332,31 +344,29 @@ interface Caixas {
  */
 export function caixasDoCartaz(formato: FormatoPeca): Caixas {
   const { largura: W, altura: H } = FORMATOS[formato]
-  const sangra = Math.round(W * -0.008)
   if (formato === "og") {
-    // OG: grafismo à esquerda na altura toda, texto à direita.
-    const lado = H - sangra * 2
-    const x0 = lado + sangra + 48
-    return { grafismo: { lado, x: sangra, y: sangra }, texto: { x: x0, y: 48, largura: W - x0 - 48, altura: H - 96 } }
+    // OG: grafismo à esquerda, altura toda e sangrando as bordas; texto à direita.
+    const w = Math.round(W * 0.44)
+    const x0 = w + 48
+    return { grafismo: { x: 0, y: 0, w, h: H }, texto: { x: x0, y: 48, largura: W - x0 - 48, altura: H - 96 } }
   }
   if (formato === "story") {
-    // story: o grafismo fica dentro da zona segura (as interfaces cobrem as bordas)
-    const { topo, base, lateral } = ZONA_STORY
-    const lado = W - lateral * 2
-    const y0 = topo + lado + 56
+    // story: o grafismo é um bloco de largura total no alto; o texto fica na zona segura
+    const { base, lateral } = ZONA_STORY
+    const h = 1100
+    const y0 = h + 56
     return {
-      grafismo: { lado, x: lateral, y: topo },
+      grafismo: { x: 0, y: 0, w: W, h },
       // 16px de respiro: o contorno dos círculos não encosta na borda da zona
       texto: { x: lateral, y: y0, largura: W - lateral * 2, altura: H - base - y0 - 16 },
     }
   }
-  // feed 1080×1350 (padrão do cartaz): grafismo centrado, com a mesma
-  // margem de 68px do texto no topo (SOC-01), sem poeira (ver <Grafismo/>).
-  const lado = Math.round(W * 0.65)
+  // feed 1080×1350: grafismo de largura total no alto, texto embaixo com margem de 68px (SOC-01)
+  const h = 700
   const pad = 68
-  const y0 = pad + lado + 48
+  const y0 = h + 48
   return {
-    grafismo: { lado, x: Math.round((W - lado) / 2), y: pad },
+    grafismo: { x: 0, y: 0, w: W, h },
     texto: { x: pad, y: y0, largura: W - pad * 2, altura: H - y0 - pad },
   }
 }

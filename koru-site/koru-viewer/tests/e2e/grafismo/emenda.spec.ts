@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs"
 import { expect, test } from "@playwright/test"
 
 import { CORES_OBRA, CORES_PERSONAGEM } from "@/lib/characters"
-import { contraste, FUNDO, paradasDe } from "@/lib/grafismo/doppler"
+import { contraste, FUNDO, paradasDe } from "@/lib/grafismo/base"
 import { CHAVES_GRAFISMO, coresDe, PARES_MARCA } from "@/lib/grafismo/mapa"
 
 /*

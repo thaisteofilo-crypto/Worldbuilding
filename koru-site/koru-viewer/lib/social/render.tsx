@@ -2,7 +2,7 @@ import "server-only"
 
 import { ImageResponse } from "next/og"
 
-import { hashTexto as hashSlug } from "@/lib/grafismo/doppler"
+import { hashTexto as hashSlug } from "@/lib/grafismo/base"
 
 import { altSugerido } from "./alt-sugerido"
 import { resolverPeca } from "./conteudo"

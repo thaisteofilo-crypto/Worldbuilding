@@ -1,5 +1,7 @@
 # Grafismo · Série Doppler no Korú
 
+> **ATUALIZAÇÃO 2026-10-28 (série Faixas, prevalece sobre a emenda abaixo no que toca à estrutura):** a estrutura **não é mais o Doppler**. O grafismo é a série **Faixas** (`lib/grafismo/faixas.ts`, `gerarGrafismo`), com seis estilos tirados das referências da autora: **tijolos, colunas, cortina, barras, faixas e escada**. O estilo e a variação saem do hash da chave. Continuam valendo cor só do par A→B (`coresDe`, mais o papel como terceira parada), fundo claro, grão por cima e cobertura da área inteira. Nos PNG do `next/og` o grão entra como tile `public/grafismos/grao.png` (`scripts/gerar-grao.mjs`), porque Satori/resvg não aplicam `feTurbulence`. Helpers comuns em `lib/grafismo/base.ts`; `doppler.ts` foi removido. As menções a "listras", "modelos 1–8" e SVGs Doppler abaixo são histórico.
+>
 > **EMENDA 2026-10-28 (decisão da autora, prevalece sobre tudo abaixo):** do Doppler fica **só a estrutura** (as formas de listras dos 8 modelos). As **cores voltam a ser as da marca**, as de "Fundações" no Figma (página `20:2`, frame `20:86`), e o grafismo agora tem **degradê**.
 >
 > - **Preenchimento:** um degradê linear nas listras, da cor A (a mais clara, no topo, porque a luz vem do teto) até a cor B do par `capa` da obra em `lib/characters.ts` (`CORES_PERSONAGEM[slug].capa`). As obras que não são personagem usam pares da paleta Korú/Ilustração de Fundações.
