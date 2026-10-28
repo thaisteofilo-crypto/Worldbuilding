@@ -113,12 +113,12 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
       onKeyDown={teclas}
       className="mt-5 w-full md:mt-7"
     >
-      <ul
+      <div
         ref={trilho}
         className="scrollbar-hide flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain"
       >
         {slides.map((slide, i) => (
-          <li
+          <div
             key={slide.chave}
             data-slide
             role="group"
@@ -128,9 +128,9 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
             className="flex w-full shrink-0 grow-0 basis-full snap-start snap-always flex-col items-start text-left"
           >
             <Slide slide={slide} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
 
       <div className="mt-6 flex items-center justify-start gap-1.5 md:mt-8 md:gap-2">
         <Seta direcao={-1} desabilitada={ativo === 0} onClick={() => ir(ativo - 1)} />
@@ -142,7 +142,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
                 onClick={() => ir(i)}
                 aria-label={`${slide.titulo} (${i + 1} de ${total})`}
                 aria-current={i === ativo ? "true" : undefined}
-                className="group inline-flex h-6 w-[22px] items-center justify-center rounded-full md:w-6"
+                className="group inline-flex h-6 w-6 items-center justify-center rounded-full"
               >
                 <span
                   aria-hidden="true"
