@@ -185,6 +185,8 @@ export type ProblemaSaude =
   | "falha_audio"
   | "falha_ingestao"
   | "violacao_csp"
+  | "falha_ia"
+  | "agendamento_atrasado"
 
 export interface EstadoSaude {
   ok: boolean

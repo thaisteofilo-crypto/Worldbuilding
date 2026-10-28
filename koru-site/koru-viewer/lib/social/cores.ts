@@ -4,7 +4,6 @@
  * `next/og` (Satori + resvg) não resolve `var(--color-*)`, então as peças
  * precisam do hex. Os valores abaixo são cópia exata de app/globals.css
  * (@theme); tests/e2e/social/cores.spec.ts falha se divergirem.
- * Também guarda o nome legível de cada cor, usado no texto alternativo.
  */
 
 export const HEX = {
@@ -32,44 +31,3 @@ export const HEX = {
   cinza: "#a7a6a9",
   azulfrio: "#8fc3e6",
 } as const
-
-type TokenCor = keyof typeof HEX
-
-const NOME: Record<TokenCor, string> = {
-  paper: "papel",
-  ink: "preto",
-  "ink-soft": "grafite",
-  "mist-50": "verde-cinza claro",
-  "mist-100": "verde-cinza claro",
-  "mist-200": "verde-cinza",
-  chip: "cinza",
-  white: "branco",
-  coral: "coral",
-  pinho: "verde-pinho",
-  azul: "azul",
-  amarelo: "amarelo-claro",
-  rosa: "rosa",
-  laranja: "laranja",
-  petroleo: "azul-petróleo",
-  "rosa-palido": "rosa-pálido",
-  "cinza-claro": "cinza-claro",
-  oru: "dourado",
-  temu: "lilás-frio",
-  bomi: "lilás",
-  solido: "ameixa-escuro",
-  cinza: "cinza",
-  azulfrio: "azul-frio",
-}
-
-/** "var(--color-azulfrio)" → "azulfrio" (ou null se não for token conhecido). */
-function tokenDe(valor: string): TokenCor | null {
-  const m = /^var\(--color-([a-z0-9-]+)\)$/.exec(valor.trim())
-  const t = m?.[1]
-  return t && t in HEX ? (t as TokenCor) : null
-}
-
-/** Nome legível da cor para o texto alternativo. */
-export function nomeDaCor(valor: string): string {
-  const t = tokenDe(valor)
-  return t ? NOME[t] : "neutra"
-}

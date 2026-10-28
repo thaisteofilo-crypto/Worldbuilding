@@ -317,13 +317,43 @@ test.describe("Leitora", () => {
 
 /* ─── Admin ───────────────────────────────────────────────────────── */
 
+/** Rascunhos criados pelos testes: apagados no fim para não vazarem na lista do admin (ADM-01). */
+const criados: { url: string; titulo: string }[] = []
+
 async function criarRascunho(page: Page, titulo: string) {
   await page.goto("/admin/texto/novo")
   await page.getByLabel("Título").fill(titulo)
   await page.getByRole("button", { name: "Criar rascunho" }).click()
   await page.waitForURL(/\/admin\/texto\/contos\//)
+  criados.push({ url: page.url(), titulo })
   return page.url()
 }
+
+/** Arquiva e exclui para sempre (o modo offline grava na memória do processo, nunca em content/). */
+async function apagarCriados(page: Page) {
+  while (criados.length) {
+    const { url, titulo } = criados.pop()!
+    try {
+      await page.goto(url)
+      const b = barra(page)
+      if (!(await b.getByText("Arquivado").count())) {
+        await b.getByRole("button", { name: "Publicar" }).click({ timeout: 5000 })
+        await page.getByRole("dialog").getByRole("button", { name: "Arquivar" }).click({ timeout: 5000 })
+        await expect(b).toContainText("Arquivado")
+      }
+      await b.getByRole("button", { name: "Opções" }).click({ timeout: 5000 })
+      await page.getByRole("dialog").getByRole("button", { name: "Excluir para sempre" }).click({ timeout: 5000 })
+      await page.getByRole("alertdialog").getByRole("button", { name: `Excluir “${titulo}”` }).click({ timeout: 5000 })
+      await page.waitForURL(/\/admin$/, { timeout: 10_000 })
+    } catch {
+      /* limpeza é melhor esforço: não derruba o teste que já passou */
+    }
+  }
+}
+
+test.afterEach(async ({ page }) => {
+  await apagarCriados(page)
+})
 
 const barra = (page: Page) => page.locator("[data-slot=barra-publicar]")
 const navAdmin = (page: Page) => page.getByRole("navigation", { name: "Admin" })

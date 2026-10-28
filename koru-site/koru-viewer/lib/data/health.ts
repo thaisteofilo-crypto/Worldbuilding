@@ -33,6 +33,14 @@ const FRASES: Record<ProblemaSaude, { mensagem: string; acao: { rotulo: string; 
     mensagem: "O navegador bloqueou algo no site nas últimas 24 horas.",
     acao: { rotulo: "Ver leitoras", href: "/admin/leitoras" },
   },
+  falha_ia: {
+    mensagem: "A IA das perguntas não está respondendo às leitoras.",
+    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes" },
+  },
+  agendamento_atrasado: {
+    mensagem: "Um texto agendado passou da hora e ainda não entrou no ar.",
+    acao: { rotulo: "Ver textos", href: "/admin" },
+  },
 }
 
 interface SaudeBruta {
@@ -41,6 +49,8 @@ interface SaudeBruta {
   falhas_ingestao?: number
   falhas_audio?: number
   violacoes_csp?: number
+  falhas_ia?: number
+  agendados_atrasados?: number
 }
 
 function montar(problemas: ProblemaSaude[], bruta: SaudeBruta | null): EstadoSaude {
@@ -74,6 +84,8 @@ export async function getSaude(): Promise<EstadoSaude> {
     const problemas: ProblemaSaude[] = []
     const keepalive = s.ultimo_keepalive ? Date.parse(s.ultimo_keepalive) : NaN
     if (Number.isNaN(keepalive) || Date.now() - keepalive > KEEPALIVE_MAX_H * 3600_000) problemas.push("keepalive_atrasado")
+    if (Number(s.agendados_atrasados) > 0) problemas.push("agendamento_atrasado")
+    if (!process.env.GOOGLE_API_KEY || Number(s.falhas_ia) > 0) problemas.push("falha_ia")
     if (Number(s.falhas_audio) > 0) problemas.push("falha_audio")
     if (Number(s.falhas_ingestao) > 0) problemas.push("falha_ingestao")
     if (Number(s.violacoes_csp) > 0) problemas.push("violacao_csp")

@@ -53,7 +53,7 @@ function cleanInlineMarkdown(text: string): string {
  * ignorando blocos de código. Os ids gerados batem com os ids que
  * mdx-components atribui aos headings renderizados.
  */
-export function extractHeadings(markdown: string): TocHeading[] {
+function extractHeadings(markdown: string): TocHeading[] {
   const headings: TocHeading[] = []
   let inCode = false
 

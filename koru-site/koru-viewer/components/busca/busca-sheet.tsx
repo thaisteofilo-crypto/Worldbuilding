@@ -17,10 +17,10 @@ interface BuscaSheetProps {
   aberto: boolean
   aoMudar: (aberto: boolean) => void
   /** Elemento com foco quando a busca abriu (para devolver ao fechar). */
-  origem?: React.RefObject<HTMLElement | null>
+  origemRef?: React.RefObject<HTMLElement | null>
 }
 
-function BuscaSheet({ aberto, aoMudar, origem }: BuscaSheetProps) {
+function BuscaSheet({ aberto, aoMudar, origemRef }: BuscaSheetProps) {
   return (
     <Dialog open={aberto} onOpenChange={aoMudar}>
       <DialogContent
@@ -28,8 +28,8 @@ function BuscaSheet({ aberto, aoMudar, origem }: BuscaSheetProps) {
         // Aberta por atalho, sem gatilho: o foco volta para onde estava (A11Y-05).
         // Se a busca navegou, o elemento sumiu e o Next cuida do foco.
         onCloseAutoFocus={(e) => {
-          const alvo = origem?.current ?? null
-          if (origem) origem.current = null
+          const alvo = origemRef?.current ?? null
+          if (origemRef) origemRef.current = null
           if (alvo && alvo.isConnected && alvo !== document.body) {
             e.preventDefault()
             alvo.focus()
@@ -91,5 +91,5 @@ export function BuscaGlobal() {
     setAberto(true)
   }, [])
   useAtalhoBusca(abrir)
-  return <BuscaSheet aberto={aberto} aoMudar={setAberto} origem={origem} />
+  return <BuscaSheet aberto={aberto} aoMudar={setAberto} origemRef={origem} />
 }

@@ -1,49 +1,51 @@
-import { Bricolage_Grotesque, DM_Mono, Instrument_Sans, Newsreader } from "next/font/google"
+import localFont from "next/font/local"
 
 /*
  * Quatro famílias, nenhuma itálica (IDV-02):
- * - Instrument Sans: interface (variável, eixo wght)
- * - Newsreader: leitura e títulos de obra (variável, eixo opsz; só estilo normal)
+ * - Instrument Sans: interface (variável, eixo wght 400–700)
+ * - Newsreader: leitura e títulos de obra (variável, eixos wght e opsz; só estilo normal)
  * - Bricolage Grotesque 800: marca e títulos de seção
  * - DM Mono 400: créditos
  * As variáveis CSS são consumidas por app/globals.css (@theme inline).
- * Só o subconjunto latin (P8, PERF-02): o português inteiro cabe nele e o
- * latin-ext não cobre nenhum caractere a mais do conteúdo (as setas e os
- * fios de caixa dos documentos não estão em nenhum dos dois).
+ *
+ * Hospedadas no repositório (app/fonts, licença OFL; PERF-02/PERF-04): o
+ * build não depende de rede e o navegador não abre conexão com outro
+ * domínio. Só o subconjunto latin: o português inteiro cabe nele.
  */
 
-const instrumentSans = Instrument_Sans({
-  subsets: ["latin"],
-  style: ["normal"],
+const instrumentSans = localFont({
+  src: "../app/fonts/instrument-sans-latin-wght.woff2",
+  weight: "400 700",
+  style: "normal",
   display: "swap",
-  adjustFontFallback: true,
+  adjustFontFallback: "Arial",
   variable: "--font-instrument-sans",
 })
 
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  axes: ["opsz"],
-  style: ["normal"],
+const newsreader = localFont({
+  src: "../app/fonts/newsreader-latin-opsz-wght.woff2",
+  weight: "200 800",
+  style: "normal",
   display: "swap",
-  adjustFontFallback: true,
+  adjustFontFallback: "Times New Roman",
   variable: "--font-newsreader",
 })
 
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
+const bricolage = localFont({
+  src: "../app/fonts/bricolage-grotesque-latin-800.woff2",
   weight: "800",
-  style: ["normal"],
+  style: "normal",
   display: "swap",
-  adjustFontFallback: true,
+  adjustFontFallback: "Arial",
   variable: "--font-bricolage",
 })
 
-const dmMono = DM_Mono({
-  subsets: ["latin"],
+const dmMono = localFont({
+  src: "../app/fonts/dm-mono-latin-400.woff2",
   weight: "400",
-  style: ["normal"],
+  style: "normal",
   display: "swap",
-  adjustFontFallback: true,
+  adjustFontFallback: false,
   preload: false,
   variable: "--font-dm-mono",
 })

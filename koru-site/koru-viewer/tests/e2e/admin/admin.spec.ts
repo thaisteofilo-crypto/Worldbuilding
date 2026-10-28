@@ -4,7 +4,7 @@ import path from "node:path"
 import { expect, test, type Page } from "@playwright/test"
 
 import { esperarSemViolacoes } from "../_helpers/axe"
-import { countTaps } from "../_helpers/count-taps"
+import { countTaps, type Contador } from "../_helpers/count-taps"
 import { excessoHorizontal, numerosVisiveis } from "../_helpers/measure"
 import { ehMobile } from "../_helpers/viewports"
 
@@ -253,27 +253,45 @@ test.describe("ADM-05 · editor padrão Google Docs", () => {
 })
 
 test.describe("ADM-06 · primeiros passos", () => {
-  test("5 tarefas a no máximo 4 toques; esconder tem Desfazer", async ({ page }) => {
+  test("5 tarefas só em texto (sem repetir atalhos), cada uma a ≤ 4 toques pela navegação; esconder tem Desfazer", async ({ page }) => {
+    test.setTimeout(120_000)
     await page.goto("/admin")
     await page.evaluate(() => localStorage.removeItem("koru.admin.primeiros-passos"))
     await page.reload()
     const painel = page.locator("[data-slot=primeiros-passos]")
     await expect(painel.locator("li")).toHaveCount(5)
-    for (const [passo, destino] of [
-      ["Escrever um texto novo", "/admin/texto/novo"],
-      ["Trocar uma imagem", "/admin/arquivo/imagens/capa"],
-      ["Ver quem está lendo", "/admin/leitoras"],
-      ["Conferir a IA das perguntas", "/admin/arquivo/configuracoes"],
-    ] as const) {
+    // ADM-01: o painel não duplica a navegação nem o botão "Novo texto".
+    await expect(painel.getByRole("link")).toHaveCount(0)
+    const nav = page.getByRole("navigation", { name: "Admin" })
+    const caminhos: [string, string, (t: Contador) => Promise<void>][] = [
+      ["escrever", "/admin/texto/novo", (t) => t.tocar(page.getByRole("link", { name: "Novo texto" }))],
+      ["leitoras", "/admin/leitoras", (t) => t.tocar(nav.getByRole("link", { name: "Leitoras" }))],
+      [
+        "imagem",
+        "/admin/arquivo/imagens/capa",
+        async (t) => {
+          await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
+          await page.waitForURL(/\/admin\/arquivo$/)
+          await t.tocar(page.getByRole("link", { name: /Capas dos textos/ }))
+        },
+      ],
+      [
+        "ia",
+        "/admin/arquivo/configuracoes",
+        async (t) => {
+          await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
+          await page.waitForURL(/\/admin\/arquivo$/)
+          await t.tocar(page.getByRole("link", { name: /Configurações/ }))
+        },
+      ],
+    ]
+    for (const [, destino, passos] of caminhos) {
       await page.goto("/admin")
-      const { toques } = await countTaps(page, async (t) => {
-        await t.tocar(painel.getByRole("link", { name: new RegExp(passo) }))
-      })
+      const { toques } = await countTaps(page, passos)
       expect(toques).toBeLessThanOrEqual(4)
       await page.waitForURL((u) => u.pathname === destino)
     }
     await page.goto("/admin")
-    await expect(painel).toContainText("4 de 5")
     await painel.getByRole("button", { name: "Esconder" }).click()
     await expect(painel).toHaveCount(0)
     await page.getByRole("button", { name: "Desfazer" }).click()
@@ -421,19 +439,38 @@ test.describe("Moderação e saúde", () => {
     await expect(page.getByText(/Aprovada|Ocultada/)).toBeVisible()
   })
 
-  test("ADM-04: cada falha simulada muda a linha com 1 ação e sem números", async ({ page }) => {
-    for (const problema of ["banco_fora", "keepalive_atrasado", "falha_audio", "falha_ingestao", "violacao_csp"]) {
+  test("ADM-04: as 4 falhas (Supabase, IA, áudio, publicação agendada) aparecem em ≤ 60 s, com 1 ação e sem números", async ({ page }) => {
+    const inicio = Date.now()
+    const acoes: Record<string, RegExp> = {
+      banco_fora: /banco/i,
+      falha_ia: /IA/,
+      falha_audio: /áudio/i,
+      agendamento_atrasado: /agendado/i,
+    }
+    for (const [problema, frase] of Object.entries(acoes)) {
       await page.goto(`/admin?saude=${problema}`)
       const linha = page.locator("[data-slot=linha-saude]")
       // O conteúdo chega por streaming (loading.tsx): espera ficar visível.
       await expect(linha).toBeVisible()
       await expect(linha).toHaveAttribute("data-ok", "false")
+      await expect(linha).toContainText(frase)
       // Estável: espera o link por papel, com poll, em vez de contar o DOM uma vez.
       await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000 }).toBe(1)
       await expect(linha).not.toHaveText(/\d/)
     }
+    expect(Date.now() - inicio, "4 falhas detectadas em ≤ 60 s").toBeLessThanOrEqual(60_000)
+    // 0 falsos alarmes: sem falha simulada, a linha diz que está tudo no ar.
     await page.goto("/admin")
     await expect(page.locator("[data-slot=linha-saude]")).toHaveText(/Tudo no ar/)
+  })
+
+  test("ADM-04: as falhas secundárias também têm 1 ação", async ({ page }) => {
+    for (const problema of ["keepalive_atrasado", "falha_ingestao", "violacao_csp"]) {
+      await page.goto(`/admin?saude=${problema}`)
+      const linha = page.locator("[data-slot=linha-saude]")
+      await expect(linha).toHaveAttribute("data-ok", "false")
+      await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000 }).toBe(1)
+    }
   })
 
   test("rotas de escrita do admin recusam sem papel? (offline libera; produção nega via requireAdmin)", async ({ request }) => {

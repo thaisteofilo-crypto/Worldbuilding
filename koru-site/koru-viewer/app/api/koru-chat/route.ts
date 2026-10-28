@@ -31,6 +31,18 @@ import { createAdminDb } from "@/lib/supabase/admin"
  */
 
 const MODEL = "gemini-2.5-flash"
+/** ADM-04: a linha de saúde do admin conta as falhas da IA das últimas 24 h. */
+function registrarFalhaIa(detalhe: string) {
+  try {
+    void createAdminDb()
+      .rpc("registrar_falha", { p_tipo: "ia", p_detalhe: detalhe })
+      .then(
+        () => {},
+        () => {}
+      )
+  } catch {}
+}
+
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:streamGenerateContent?alt=sse`
 
 const CONTENT_ROOT = path.resolve(path.join(/*turbopackIgnore: true*/ process.cwd(), "content"))
@@ -463,6 +475,7 @@ export async function POST(req: Request) {
       console.error(`Gemini API erro (tentativa ${attempt + 1})`, r.status, lastDetail.slice(0, 200))
       // Só faz retry em 500/502/503/504 — 4xx é erro do cliente.
       if (r.status < 500 || attempt === 2) {
+        registrarFalhaIa(`HTTP ${r.status}`)
         return new Response(
           JSON.stringify({ error: `Falha na API do modelo (${r.status}).` }),
           { status: 500, headers: { "Content-Type": "application/json" } }
@@ -472,6 +485,7 @@ export async function POST(req: Request) {
     }
 
     if (!upstream || !upstream.body) {
+      registrarFalhaIa("sem resposta")
       return new Response(
         JSON.stringify({ error: "Falha na API do modelo (sem resposta)." }),
         { status: 500, headers: { "Content-Type": "application/json" } }

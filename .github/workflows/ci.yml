@@ -125,8 +125,9 @@ jobs:
         run: npx supabase start -x studio,imgproxy,inbucket,edge-runtime,logflare,vector,supavisor
       - name: Diff de tipos (lib/supabase/database.types.ts igual ao banco)
         run: |
-          npx supabase gen types typescript --local > /tmp/tipos.ts
-          diff -u lib/supabase/database.types.ts /tmp/tipos.ts
+          # SUP-03: regenera por cima do arquivo versionado; qualquer diferença reprova.
+          npx supabase gen types typescript --local > lib/supabase/database.types.ts
+          git diff --exit-code -- lib/supabase/database.types.ts
       - name: pgTAP (supabase test db)
         run: npx supabase test db
       - name: Banco em memória (PGlite, idempotência dos seeds)

@@ -27,6 +27,14 @@ const SIMULACOES: Record<ProblemaSaude, Pick<EstadoSaude, "mensagem" | "acao">> 
     mensagem: "Algumas visitas não foram contadas desde ontem.",
     acao: { rotulo: "Abrir Leitoras", href: "/admin/leitoras" },
   },
+  falha_ia: {
+    mensagem: "A IA das perguntas não está respondendo às leitoras.",
+    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes" },
+  },
+  agendamento_atrasado: {
+    mensagem: "Um texto agendado passou da hora e ainda não entrou no ar.",
+    acao: { rotulo: "Ver textos", href: "/admin" },
+  },
   violacao_csp: {
     mensagem: "O navegador bloqueou um recurso do site hoje.",
     acao: { rotulo: "Ver o que foi bloqueado", href: "https://vercel.com/dashboard" },
