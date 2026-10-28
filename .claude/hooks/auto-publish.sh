@@ -104,6 +104,12 @@ fi
 COMMIT_HASH="$(git rev-parse --short HEAD)"
 log "commit criado: $COMMIT_HASH"
 
+# Fora da main (ex.: stage), só commita: rebase em origin/main reescreveria a branch inteira.
+if [ "$(git branch --show-current)" != "main" ]; then
+  log "branch $(git branch --show-current): commit local, sem pull/push"
+  exit 0
+fi
+
 # Fetch + rebase
 log "git fetch + pull --rebase"
 if ! git fetch origin main >/dev/null 2>&1; then
