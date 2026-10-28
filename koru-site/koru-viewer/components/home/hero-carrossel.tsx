@@ -125,14 +125,14 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
             aria-roledescription="slide"
             aria-label={`${i + 1} de ${total}: ${slide.titulo}`}
             inert={i !== ativo}
-            className="flex w-full shrink-0 grow-0 basis-full snap-start snap-always flex-col items-center"
+            className="flex w-full shrink-0 grow-0 basis-full snap-start snap-always flex-col items-start text-left"
           >
             <Slide slide={slide} prioridade={i === 0} />
           </li>
         ))}
       </ul>
 
-      <div className="mt-6 flex items-center justify-center gap-1.5 md:mt-8 md:gap-2">
+      <div className="mt-6 flex items-center justify-start gap-1.5 md:mt-8 md:gap-2">
         <Seta direcao={-1} desabilitada={ativo === 0} onClick={() => ir(ativo - 1)} />
         <ol className="flex items-center justify-center" aria-label="Escolher obra">
           {slides.map((slide, i) => (
@@ -168,7 +168,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
 function Slide({ slide, prioridade }: { slide: SlideHero; prioridade: boolean }) {
   return (
     <>
-      <p className="flex items-center justify-center gap-1.5 text-caption uppercase">
+      <p className="flex items-center justify-start gap-1.5 text-caption uppercase">
         <CharacterDot label={slide.forma} cor={slide.cor} decorativa />
         <span>{slide.forma}</span>
       </p>
@@ -178,7 +178,7 @@ function Slide({ slide, prioridade }: { slide: SlideHero; prioridade: boolean })
       {slide.linha && (
         <p className="mt-3 max-w-[40ch] text-balance font-serif text-obra">{slide.linha}</p>
       )}
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-4 md:mt-7">
+      <div className="mt-6 flex flex-wrap items-center justify-start gap-4 md:mt-7">
         {/* Figma (Botão Primário 21:16): bloco ink, raio 6, h48. */}
         {slide.continuar ? (
           <Continuar padrao={slide.continuar} className="rounded-sm" />
@@ -194,7 +194,7 @@ function Slide({ slide, prioridade }: { slide: SlideHero; prioridade: boolean })
       </div>
       <div
         data-slot="ilustracao"
-        className="relative mx-auto mt-12 w-full max-w-[1200px] overflow-hidden rounded-md bg-mist-100 md:mt-16"
+        className="relative mt-12 w-full max-w-[1200px] overflow-hidden rounded-md bg-mist-100 md:mt-16"
         style={{ aspectRatio: String(PROPORCAO) }}
         aria-hidden={slide.imagem?.alt ? undefined : true}
       >

@@ -3,7 +3,7 @@
  * "Capa · Identidade switch-lit" (NIqrlNgrPYfFQeNfPvuDJO, node 21:153):
  * - "Korú" em display/marca (Bricolage Grotesque 800, caixa normal, 160/140);
  * - abaixo, um carrossel com um slide por obra (pedido da autora,
- *   2026-10-28): o Livro, cada conto e o Mundo. Cada slide repete a
+ *   2026-10-28): o Mundo (sempre primeiro), o Livro e cada conto. Cada slide repete a
  *   composição do frame: título da obra em Newsreader Medium
  *   (titulo/obra-mobile, 38/36), uma linha curta, "Ler"/"Começar a ler"
  *   (pílula preta, a única ação primária do slide) e "Ouvir" (contorno),
@@ -123,12 +123,12 @@ export async function Hero({ primeira, contos, mundo, frase = "Um mundo cuja fí
       ]
     : []
 
-  const slides = await Promise.all([livro, ...doContos, ...doMundo])
+  const slides = await Promise.all([...doMundo, livro, ...doContos])
 
   return (
     <section
       aria-labelledby="hero-titulo"
-      className="site-container flex flex-col items-center pt-12 pb-12 text-center md:pt-24 md:pb-16"
+      className="site-container flex flex-col items-start pt-12 pb-12 text-left md:pt-24 md:pb-16"
     >
       <h1 id="hero-titulo" className="font-display text-hero font-extrabold">
         Korú
