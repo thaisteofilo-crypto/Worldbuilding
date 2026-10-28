@@ -28,16 +28,21 @@ export function NovoTexto() {
   const [tipo, setTipo] = React.useState<Tipo>("conto")
   const [erro, setErro] = React.useState<string | null>(null)
   const [enviando, setEnviando] = React.useState(false)
+  // Trava síncrona: o estado só chega no próximo render, e um duplo clique
+  // dispara os dois submits antes dele (HEU-01: 1 requisição por ação).
+  const travado = React.useRef(false)
 
   async function criar(e: React.FormEvent) {
     e.preventDefault()
-    if (enviando) return
+    if (travado.current) return
     const problema = validarTitulo(titulo)
     setErro(problema)
     if (problema) return
+    travado.current = true
     setEnviando(true)
     const r = await acaoCriar(tipo, titulo)
     if (!r.ok) {
+      travado.current = false
       setEnviando(false)
       toast.erro(r.erro)
       return

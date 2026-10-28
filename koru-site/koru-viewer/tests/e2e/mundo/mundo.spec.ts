@@ -75,10 +75,13 @@ test.describe("MUN-03 · bíblia no esqueleto de leitura", () => {
       const tabelas = await page.locator("article table").evaluateAll((ts) =>
         ts.map((t) => {
           const r = t.parentElement
-          return Boolean(r?.matches('[role="group"][aria-label][tabindex="0"]'))
+          return Boolean(r?.matches('[role="region"][aria-label][tabindex="0"]'))
         })
       )
       expect(tabelas.every(Boolean)).toBe(true)
+      // landmark-unique: cada região de tabela com rótulo próprio.
+      const rotulos = await page.locator('article [role="region"]').evaluateAll((rs) => rs.map((r) => r.getAttribute("aria-label")))
+      expect(rotulos.length).toBe(new Set(rotulos).size)
       expect(await page.locator("article th:not([scope])").count()).toBe(0)
       // LEI-08: no máximo uma marcação por termo
       const marcas = await page.locator("[data-glossario-termo]").evaluateAll((ms) =>
@@ -204,6 +207,30 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     await gatilho.focus()
     await page.keyboard.press("Enter")
     await expect(gatilho).toHaveAttribute("aria-expanded", "true")
+    await esperarSemViolacoes(page)
+  })
+
+  test("conversa nova não aparece em público antes da aprovação", async ({ page, request }) => {
+    // Pergunta única: se a moderação falhasse, ela apareceria no acordeão.
+    const pergunta = `Pergunta de moderação ${Date.now()}: o que guarda o Bomi Veh?`
+    const r = await request.post("/api/koru-chat", {
+      data: { messages: [{ role: "user", content: pergunta }] },
+      failOnStatusCode: false,
+    })
+    // Sem chave da IA o envio pode falhar; a prova é a mesma: nada público.
+    expect([200, 400, 429, 500, 502, 503]).toContain(r.status())
+    await page.goto("/perguntas-ao-mundo")
+    await expect(page.getByLabel("Pergunte ao mundo")).toBeVisible()
+    await expect(page.getByText(pergunta)).toHaveCount(0)
+  })
+
+  test("acordeão aberto sem violações axe (A11Y-04/05)", async ({ page }) => {
+    await page.goto("/perguntas-ao-mundo")
+    const gatilho = page.locator("[data-slot=accordion-trigger]").first()
+    test.skip((await gatilho.count()) === 0, "nenhuma pergunta aprovada neste servidor (sem banco)")
+    await gatilho.click()
+    await expect(gatilho).toHaveAttribute("aria-expanded", "true")
+    await expect(page.locator("[data-slot=accordion-content]").first()).toBeVisible()
     await esperarSemViolacoes(page)
   })
 })

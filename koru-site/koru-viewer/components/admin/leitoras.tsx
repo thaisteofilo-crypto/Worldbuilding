@@ -171,7 +171,7 @@ export function TabelaEquivalente({ rotulo, children }: { rotulo: string; childr
 export function SemLeitoras({ periodo }: { periodo: PeriodoLeitoras }) {
   return (
     <div className="flex flex-col items-center gap-4 py-10 text-center">
-      <Ilustracao nome="vazio" alt="" className="w-56" />
+      <Ilustracao nome="vazio" alt="" admin className="w-56" />
       <p className="max-w-[32ch] font-serif text-obra">
         {periodo === "hoje" ? "Ninguém passou por aqui hoje ainda." : "Ainda não há leituras neste período."}
       </p>

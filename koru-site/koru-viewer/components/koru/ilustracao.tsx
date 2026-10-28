@@ -3,6 +3,7 @@ import { ImageSquareIcon } from "@phosphor-icons/react/dist/ssr/ImageSquare"
 
 import type { ImagemObra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 
 /*
  * Espaço de imagem (IDV-06, emenda da autora de 2026-10-27): nada de
@@ -11,8 +12,12 @@ import { cn } from "@/lib/utils"
  * tem um slot com proporção fixa (sem CLS):
  * - com imagem enviada pela autora (Arquivo · Home do site, chave
  *   `slot-<nome>`): next/image com `sizes` e o `alt` do slot;
- * - sem imagem: placeholder neutro mist-100 com fio preto, decorativo, com
- *   marcador discreto de slot (ícone Phosphor + proporção) no canto.
+ * - sem imagem, na interface pública: o grafismo Doppler do slot
+ *   (07-identidade-doppler, chave `slot-<nome>`), decorativo, sem texto
+ *   (HEU-05: 0 placeholders visíveis; MUN-03);
+ * - sem imagem, no admin (`admin`): placeholder neutro mist-100 com o
+ *   marcador de slot (só o ícone Phosphor, sem texto), para a autora saber
+ *   qual espaço falta preencher.
  * Sem hooks: funciona em Server e Client Components. No servidor, use
  * <IlustracaoSlot/> (ilustracao-slot.tsx), que busca a imagem do slot.
  * No máximo um slot de destaque por tela.
@@ -38,29 +43,40 @@ interface IlustracaoProps {
   prioridade?: boolean
   /** Imagem enviada pela autora; null/ausente mostra o placeholder. */
   imagem?: ImagemObra | null
+  /** Só no admin: sem imagem, mostra o marcador de slot (ícone). */
+  admin?: boolean
   className?: string
 }
 
-export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, imagem, className }: IlustracaoProps) {
+export function Ilustracao({
+  nome,
+  alt,
+  proporcao = 2.66,
+  prioridade = false,
+  imagem,
+  admin = false,
+  className,
+}: IlustracaoProps) {
   return (
     <div
       data-slot="ilustracao"
       data-nome={nome}
       data-vazio={imagem ? undefined : "true"}
       className={cn(
-        "relative mx-auto w-full max-w-[868px] overflow-hidden rounded-md border border-ink bg-mist-100",
+        "relative mx-auto w-full max-w-[868px] overflow-hidden rounded-md border border-ink",
+        imagem || admin ? "bg-mist-100" : "bg-dp-fundo",
         className
       )}
       style={{ aspectRatio: String(proporcao) }}
       aria-hidden={imagem && alt ? undefined : true}
     >
-      {!imagem && (
+      {!imagem && !admin && <GrafismoDoppler chave={`slot-${nome}`} prioridade={prioridade} />}
+      {!imagem && admin && (
         <span
           data-slot-marcador
-          className="absolute bottom-2 left-2 inline-flex items-center gap-1 font-sans text-caption text-ink-soft"
+          className="absolute inset-0 flex items-center justify-center text-ink"
         >
-          <ImageSquareIcon size={14} aria-hidden />
-          {formatarProporcao(proporcao)}
+          <ImageSquareIcon size={24} aria-hidden />
         </span>
       )}
       {imagem && (
@@ -75,9 +91,4 @@ export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, im
       )}
     </div>
   )
-}
-
-/** 2.66 → "2,66:1"; 2 → "2:1". */
-function formatarProporcao(p: number): string {
-  return `${Number(p.toFixed(2)).toLocaleString("pt-BR")}:1`
 }

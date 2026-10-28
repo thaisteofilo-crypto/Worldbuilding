@@ -1,6 +1,6 @@
 /*
  * Peças do MDX da bíblia (P3, MUN-03). Somadas ao mapa da leitura (P2):
- * - tabelas dentro de um contêiner rolável rotulado (role=region, aria-label,
+ * - tabelas dentro de um contêiner rolável rotulado (role=region, aria-label único,
  *   tabindex=0): quem rola é a tabela, nunca a página;
  * - cabeçalho com <th scope="col">, fio de 2px; linhas com fio de 1px e
  *   hover #F0F3EE (05 §9.5);
@@ -36,27 +36,40 @@ function cabecalhos(children: React.ReactNode): string[] {
   return nomes
 }
 
-function Tabela({ children }: { children?: React.ReactNode }) {
-  const nomes = cabecalhos(children)
-  const rotulo = nomes.length ? `Tabela: ${nomes.join(", ")}` : "Tabela"
-  const larga = nomes.length >= 3
-  return (
-    // role=group (não landmark): tabelas com o mesmo cabeçalho repetem o
-    // rótulo sem violar landmark-unique (MUN-03).
-    <div
-      role="group"
-      aria-label={rotulo}
-      tabIndex={0}
-      data-tabela-biblia=""
-      className="my-8 max-w-full overflow-x-auto overscroll-x-contain"
-    >
-      <table className={larga ? "w-full min-w-[40rem] border-collapse" : "w-full border-collapse"}>{children}</table>
-    </div>
-  )
+/**
+ * Tabela rolável como landmark region (MUN-03). O rótulo vem dos
+ * cabeçalhos; quando duas tabelas da mesma página repetem os cabeçalhos,
+ * a segunda ganha " (2)", a terceira " (3)"... (landmark-unique).
+ */
+function criarTabela() {
+  const usados = new Map<string, number>()
+  return function Tabela({ children }: { children?: React.ReactNode }) {
+    const nomes = cabecalhos(children)
+    const base = nomes.length ? `Tabela: ${nomes.join(", ")}` : "Tabela"
+    const n = (usados.get(base) ?? 0) + 1
+    usados.set(base, n)
+    const rotulo = n > 1 ? `${base} (${n})` : base
+    const larga = nomes.length >= 3
+    return (
+      <div
+        role="region"
+        aria-label={rotulo}
+        tabIndex={0}
+        data-tabela-biblia=""
+        className="my-8 max-w-full overflow-x-auto overscroll-x-contain"
+      >
+        <table className={larga ? "w-full min-w-[40rem] border-collapse" : "w-full border-collapse"}>{children}</table>
+      </div>
+    )
+  }
 }
 
-export const bibliaMdx: MDXComponents = {
-  table: Tabela,
+/** Componentes da bíblia; crie um por página renderizada (contador de rótulos). */
+export function criarBibliaMdx(): MDXComponents {
+  return { ...bibliaBase, table: criarTabela() }
+}
+
+const bibliaBase: MDXComponents = {
   thead: ({ children }) => <thead className="border-b-2 border-ink">{children}</thead>,
   tbody: ({ children }) => <tbody>{children}</tbody>,
   tr: ({ children }) => <tr className="border-b border-ink transition-colors duration-150 hover:bg-mist-50">{children}</tr>,

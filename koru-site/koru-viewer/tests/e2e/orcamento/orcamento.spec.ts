@@ -123,6 +123,10 @@ async function paragrafoNoTopo(page: Page): Promise<number> {
 }
 
 test.describe("Leitora", () => {
+  // Uma tarefa por vez: o orçamento mede toques, e o dev server compartilhado
+  // entre workers deixava 2 e 12 instáveis (HEU-04).
+  test.describe.configure({ mode: "default" })
+
   test("1 · primeira leitura até o 1º parágrafo do cap. 1", async ({ page }) => {
     await page.goto("/")
     await page.waitForLoadState("networkidle")
@@ -148,7 +152,9 @@ test.describe("Leitora", () => {
       await t.tocar(page.getByRole("link", { name: /^Continuar: / }))
     })
     await page.waitForURL(/\/livro\/03#p-12/)
-    await expect(page.locator("#p-12")).toBeInViewport()
+    // A restauração espera o texto e a fonte; com o servidor de dev ocupado
+    // isso passa de 10s, então o prazo aqui é maior (HEU-04).
+    await expect(page.locator("#p-12")).toBeInViewport({ timeout: 25_000 })
   })
 
   test("3 · ir ao próximo texto a partir do fim", async ({ page }) => {
@@ -386,6 +392,19 @@ function wav(segundos: number): Buffer {
   return b
 }
 
+/**
+ * MP3 de silêncio (MPEG-1 Layer III, 128 kbps, 44,1 kHz): quadros de 417
+ * bytes com cabeçalho e o resto zerado. O teste 19 usa MP3 porque o
+ * Chromium do Playwright não tem codificador AAC: um WAV ali cai, de
+ * propósito, no aviso "Este navegador não consegue converter WAV".
+ */
+function mp3(segundos: number): Buffer {
+  const quadros = Math.ceil((segundos * 44100) / 1152)
+  const quadro = Buffer.alloc(417)
+  quadro.set([0xff, 0xfb, 0x90, 0x64])
+  return Buffer.concat(Array.from({ length: quadros }, () => quadro))
+}
+
 const PNG = Buffer.from(
   "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
   "base64"
@@ -445,7 +464,13 @@ test.describe("Admin", () => {
       const escolha = page.waitForEvent("filechooser")
       await t.tocar(page.getByRole("button", { name: "Escolher áudio" }))
       const chooser = await escolha
-      await chooser.setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wav(4) })
+      // WebKit converte WAV (tem AAC); o Chromium do Playwright recebe MP3.
+      const comAac = info.project.name.startsWith("webkit")
+      await chooser.setFiles(
+        comAac
+          ? { name: "memo.wav", mimeType: "audio/wav", buffer: wav(4) }
+          : { name: "memo.mp3", mimeType: "audio/mpeg", buffer: mp3(4) }
+      )
       await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Pronto para ouvir", {
         timeout: 15000,
       })

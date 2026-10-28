@@ -8,7 +8,8 @@ import type { ItemBusca, RespostaBusca } from "@/components/busca/tipos"
 
 /*
  * Lista de resultados da busca (P4): listbox com grupos Livro · Contos ·
- * Mundo, cada item com a bolinha de cor, o título e 1 linha de trecho.
+ * Mundo na ordem que a API manda (Mundo primeiro quando o título de um
+ * termo, personagem ou parte da bíblia coincide com a busca), cada item com a bolinha de cor, o título e 1 linha de trecho.
  * O foco fica no campo (combobox); o item ativo vem por
  * aria-activedescendant. Cada opção é um <a> (role=option) para que clique,
  * toque e "abrir em nova aba" funcionem sem JavaScript extra.

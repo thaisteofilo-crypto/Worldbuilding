@@ -24,6 +24,9 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 1 : 0,
+  // No CI, 1 worker: o orçamento (HEU-04) mede tempo e toques contra um só
+  // servidor, e workers paralelos o deixavam instável. Local: E2E_WORKERS.
+  workers: process.env.CI ? 1 : process.env.E2E_WORKERS ? Number(process.env.E2E_WORKERS) : undefined,
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
   timeout: 60_000,
   expect: { timeout: 10_000 },

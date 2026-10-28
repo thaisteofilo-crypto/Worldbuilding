@@ -38,6 +38,10 @@ interface DocIndexado {
 
 const ROTULOS: Record<IdGrupoBusca, string> = { livro: "Livro", contos: "Contos", mundo: "Mundo" }
 const POR_GRUPO = 5
+/** Livro e Contos mostram no máximo 3 itens cada (MUN-06, HEU-04). */
+const LIMITE_GRUPO: Record<IdGrupoBusca, number> = { livro: 3, contos: 3, mundo: POR_GRUPO }
+/** Pontos a partir dos quais o título coincide com a busca (ver pontuar). */
+const TITULO_COINCIDE = 400
 const VALIDADE_MS = process.env.NODE_ENV === "production" ? 10 * 60_000 : 30_000
 
 /* ─── Normalização ─────────────────────────────────────────────────────
@@ -255,14 +259,18 @@ export function buscar(consulta: string, publicados: ReadonlySet<string>): Respo
   achados.sort((a, b) => b.p - a.p)
   for (const { d, p } of achados) {
     const g = grupos.get(d.grupo) ?? { itens: [], melhor: p }
-    if (g.itens.length >= POR_GRUPO) continue
+    if (g.itens.length >= LIMITE_GRUPO[d.grupo]) continue
     const href = d.tipo === "Termo" && d.slugCatalogo && !publicados.has(d.slugCatalogo) ? "/mundo" : d.href
     g.itens.push({ href, titulo: d.titulo, tipo: d.tipo, cor: d.cor, trecho: trecho(d, q, termos) })
     grupos.set(d.grupo, g)
   }
 
-  // Grupos na ordem fixa da especificação (MUN-06): Livro, Contos, Mundo.
-  const ORDEM: IdGrupoBusca[] = ["livro", "contos", "mundo"]
+  // Ordem da especificação (MUN-06): Livro, Contos, Mundo. Exceção: quando
+  // o título de um item do Mundo coincide com a busca (termo, personagem,
+  // parte da bíblia), Mundo vem primeiro, para a definição não ficar
+  // enterrada abaixo das menções no livro e nos contos.
+  const mundoPrimeiro = (grupos.get("mundo")?.melhor ?? 0) >= TITULO_COINCIDE
+  const ORDEM: IdGrupoBusca[] = mundoPrimeiro ? ["mundo", "livro", "contos"] : ["livro", "contos", "mundo"]
   const lista: GrupoBusca[] = [...grupos.entries()]
     .sort((a, b) => ORDEM.indexOf(a[0]) - ORDEM.indexOf(b[0]))
     .map(([id, g]) => ({ id, rotulo: ROTULOS[id], itens: g.itens }))

@@ -11,7 +11,7 @@ import { sanitizeForMdx, stripLeadingHeadings } from "@/lib/sanitize-md"
 import { itensDoSumario } from "@/components/koru/content-utils"
 import { FimDeTexto, LeituraShell, mdxComponents, type ItemSumario } from "@/components/leitura"
 import { niveisSubidos, precisaSubirNiveis, subtitulosSemNivel } from "@/components/koru/mdx-components"
-import { bibliaMdx } from "@/components/lore/biblia-mdx"
+import { criarBibliaMdx } from "@/components/lore/biblia-mdx"
 
 /*
  * Parte da bíblia (P3, MUN-03). Mesmo esqueleto da leitura (P2): sumário com
@@ -42,7 +42,6 @@ const opcoesBiblia = {
   },
 } as typeof mdxOptions
 
-const componentes = { ...mdxComponents, ...bibliaMdx }
 
 export default async function BibliaPage({ params }: Props) {
   const { parte } = await params
@@ -57,6 +56,7 @@ export default async function BibliaPage({ params }: Props) {
   const conteudo = subtitulosSemNivel(sanitizeForMdx(stripLeadingHeadings(doc.content)))
 
   const sumario: ItemSumario[] = itensDoSumario(conteudo)
+  const componentes = { ...mdxComponents, ...criarBibliaMdx() }
 
   return (
     <LeituraShell
