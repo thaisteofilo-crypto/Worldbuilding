@@ -34,3 +34,4 @@ npm-debug.log*
 # Binary / large files
 *.docx
 koru-completo-extracted.txt
+.claude/worktrees/

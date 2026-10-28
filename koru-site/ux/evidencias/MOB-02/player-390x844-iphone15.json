@@ -1,0 +1,64 @@
+{
+  "insetsAplicados": true,
+  "insets": {
+    "top": 59,
+    "bottom": 34,
+    "left": 0,
+    "right": 0
+  },
+  "rotas": [
+    {
+      "rota": "/",
+      "player": true,
+      "colisoesTopo": [],
+      "colisoesFim": [],
+      "fixos": [
+        "site-header",
+        "mini-player"
+      ],
+      "ultimo": {
+        "ok": true,
+        "texto": "Korú"
+      }
+    },
+    {
+      "rota": "/contos/amara",
+      "player": true,
+      "colisoesTopo": [],
+      "colisoesFim": [],
+      "fixos": [
+        "mini-player"
+      ],
+      "ultimo": {
+        "ok": true,
+        "texto": "Korú"
+      }
+    },
+    {
+      "rota": "/livro/01",
+      "player": true,
+      "colisoesTopo": [],
+      "colisoesFim": [],
+      "fixos": [
+        "mini-player"
+      ],
+      "ultimo": {
+        "ok": true,
+        "texto": "Korú"
+      }
+    },
+    {
+      "rota": "/mundo",
+      "player": false,
+      "colisoesTopo": [],
+      "colisoesFim": [],
+      "fixos": [
+        "site-header"
+      ],
+      "ultimo": {
+        "ok": true,
+        "texto": "Korú"
+      }
+    }
+  ]
+}
