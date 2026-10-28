@@ -7,7 +7,7 @@ import "server-only"
  *   personagem characters/<nome>-frente.<ext>         ex.: characters/amara-frente.webp
  *   home       banners/<slot>.<ext>                   ex.: banners/hero.webp
  *   galeria    gallery/<nome do arquivo>
- * Sem imagem enviada → null e a tela usa a CapaGranulada (IDV-05).
+ * Sem imagem enviada → null e a tela usa o GrafismoDoppler da chave (IDV-05).
  * Dimensões lidas uma vez por arquivo e guardadas em cache (1 dia).
  */
 

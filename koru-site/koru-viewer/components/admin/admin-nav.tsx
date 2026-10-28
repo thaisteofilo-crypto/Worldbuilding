@@ -3,11 +3,12 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 
-import { cn } from "@/lib/utils"
+import { ItemMenu } from "@/components/nav/item-menu"
 
 /*
  * As 3 portas do admin (ADM-01): Escrever · Leitoras · Arquivo.
  * Cabem numa linha a 320px, então não há menu escondido no celular.
+ * Mesmo item de menu do header do leitor (IDV-08), sem estilo próprio.
  */
 const PORTAS = [
   { href: "/admin", rotulo: "Escrever", ativa: (p: string) => p === "/admin" || p.startsWith("/admin/texto") },
@@ -28,21 +29,14 @@ export function AdminNav() {
           Korú
         </Link>
         <nav aria-label="Admin" className="ml-auto">
-          <ul className="flex items-center min-[360px]:gap-1 sm:gap-2">
+          <ul className="flex items-center gap-2.5 min-[360px]:gap-4 sm:gap-[23px]">
             {PORTAS.map((porta) => {
               const ativa = porta.ativa(pathname)
               return (
                 <li key={porta.href}>
-                  <Link
-                    href={porta.href}
-                    aria-current={ativa ? "page" : undefined}
-                    className={cn(
-                      "inline-flex h-11 items-center rounded-sm border px-1.5 text-ui min-[360px]:px-2.5 sm:px-3.5",
-                      ativa ? "border-mist-200 bg-tint font-bold" : "border-transparent hover:bg-mist-50"
-                    )}
-                  >
+                  <ItemMenu href={porta.href} ativo={ativa} className="max-sm:text-ui">
                     {porta.rotulo}
-                  </Link>
+                  </ItemMenu>
                 </li>
               )
             })}

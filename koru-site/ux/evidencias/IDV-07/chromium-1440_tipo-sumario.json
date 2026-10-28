@@ -1,0 +1,47 @@
+{
+  "url": "/contos/amara",
+  "medidas": [
+    {
+      "nome": "II. O que se acumula",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "III. A presença que não tinha ",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "IV. O que chegou perto sem che",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "V. O dia em que o canal não se",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "VI",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "Amara",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    }
+  ]
+}

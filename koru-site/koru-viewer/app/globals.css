@@ -82,53 +82,27 @@
      texto. O gerador (lib/grafismo/doppler.ts) espelha estes hex. */
   --color-dp-fundo: #000000;
   --color-dp-salmao: #dc625e;
-  --color-dp-marrom: #872526;
   --color-dp-ocre: #d6a461;
   --color-dp-amarelo: #fbdd7a;
   --color-dp-coral: #f87c56;
   --color-dp-ceu: #bfe3ed;
   --color-dp-salvia: #79876d;
-  --color-dp-floresta: #3e695c;
   --color-dp-rosa: #f4c3cc;
   --color-dp-ameixa: #8b355f;
-  /* Texto em cor da série sobre preto (contraste ≥7:1 contra #000).
-     Ocre, amarelo, coral, céu e rosa já passam e são reaproveitados. */
-  --color-dp-salmao-sobre-preto: #e17875;
-  --color-dp-marrom-sobre-preto: #be898a;
-  --color-dp-salvia-sobre-preto: #8e9a84;
-  --color-dp-floresta-sobre-preto: #809c93;
-  --color-dp-ameixa-sobre-preto: #bc8aa2;
-  /* Texto em cor da série sobre papel #f9f9f7 (≥7:1). Amarelo, céu e rosa
-     não têm versão: sobre papel, o texto delas é preto (regra 3). */
-  --color-dp-salmao-sobre-papel: #883d3a;
-  --color-dp-marrom-sobre-papel: #872526;
-  --color-dp-ocre-sobre-papel: #674f2f;
-  --color-dp-coral-sobre-papel: #81402d;
-  --color-dp-salvia-sobre-papel: #4d5646;
-  --color-dp-floresta-sobre-papel: #375c51;
-  --color-dp-ameixa-sobre-papel: #8b355f;
+  /* Marrom (#872526) e floresta (#3e695c) só existem nas paradas do gerador
+     (lib/grafismo/doppler.ts); as variantes de texto "sobre preto/papel"
+     saíram por não terem uso (IDV-01: 0 tokens sem uso). */
 
   /* ─── Aliases semânticos (legado shadcn) ───
-     Mantidos só para que telas da onda 1 ainda não reescritas (admin, home
-     antiga) herdem a paleta nova. A P8 remove quando não houver uso. */
+     Só os que algum componente ainda lê (IDV-01); os sem uso saíram. */
   --color-background: var(--color-paper);
-  --color-foreground: var(--color-ink);
   --color-card: var(--color-paper);
-  --color-card-foreground: var(--color-ink);
   --color-popover: var(--color-paper);
-  --color-popover-foreground: var(--color-ink);
-  --color-primary: var(--color-ink);
-  --color-primary-foreground: var(--color-paper);
   --color-secondary: var(--color-mist-100);
-  --color-secondary-foreground: var(--color-ink);
-  --color-muted: var(--color-mist-100);
-  --color-muted-foreground: var(--color-ink);
   --color-accent: var(--color-mist-50);
-  --color-accent-foreground: var(--color-ink);
   --color-destructive: var(--color-ink);
   --color-border: var(--color-ink);
   --color-input: var(--color-ink);
-  --color-ring: var(--color-ink);
 
   /* ─── Raios: 6 (botão, capa), 12 (painel), 24 (sheet) e pílula (rounded-full) ─── */
   --radius-sm: 6px;
@@ -337,6 +311,12 @@
   }
   .wght-reserve > * {
     grid-area: 1 / 1;
+  }
+  /* Abaixo de 768px (sem hover) o título de linha já nasce em 700. */
+  @media (max-width: 47.99rem) {
+    .wght-hover.wght-movel {
+      font-variation-settings: "wght" 700;
+    }
   }
 
   .scrollbar-hide {

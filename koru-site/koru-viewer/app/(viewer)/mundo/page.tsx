@@ -26,7 +26,15 @@ export const metadata: Metadata = {
 }
 
 const LINHA = "group flex min-h-[52px] items-center gap-3 border-b border-ink py-3.5 transition-colors duration-150 hover:bg-mist-50"
-const TITULO = "font-serif text-obra font-bold md:font-normal md:group-hover:font-bold"
+/* Título de linha (IDV-07): o eixo wght acende de 400 a 700 em .3s no hover,
+   com a largura em 700 reservada (wght-reserve), então nada ao lado se mexe. */
+function Titulo({ children }: { children: string }) {
+  return (
+    <span className="wght-reserve font-serif text-obra" data-text={children}>
+      <span className="wght-hover wght-movel">{children}</span>
+    </span>
+  )
+}
 
 function Linha({ href, children, extra }: { href: string; children: ReactNode; extra?: ReactNode }) {
   return (
@@ -72,7 +80,7 @@ export default async function MundoPage() {
               return (
                 <Linha key={slug} href={`/personagens/${slug}`} extra={f.especie.split(".")[0]}>
                   <CharacterDot personagem={slug} label={f.nome} decorativa />
-                  <span className={TITULO}>{f.nome}</span>
+                  <Titulo>{f.nome}</Titulo>
                 </Linha>
               )
             })}
@@ -83,7 +91,7 @@ export default async function MundoPage() {
           <Bloco id="biblia" titulo="Bíblia" className="lg:col-start-2 lg:row-span-2 lg:row-start-1">
             {biblia.map((o) => (
               <Linha key={o.slug} href={o.href}>
-                <span className={TITULO}>{o.titulo}</span>
+                <Titulo>{o.titulo}</Titulo>
               </Linha>
             ))}
           </Bloco>
@@ -91,10 +99,10 @@ export default async function MundoPage() {
 
         <Bloco id="mais" titulo="Galeria e perguntas" className="lg:col-start-1 lg:row-start-2">
           <Linha href="/galeria" extra="Cenas do Akwu">
-            <span className={TITULO}>Galeria</span>
+            <Titulo>Galeria</Titulo>
           </Linha>
           <Linha href="/perguntas-ao-mundo" extra="O que já perguntaram">
-            <span className={TITULO}>Perguntas ao mundo</span>
+            <Titulo>Perguntas ao mundo</Titulo>
           </Linha>
         </Bloco>
       </div>

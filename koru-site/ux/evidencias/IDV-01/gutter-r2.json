@@ -1,0 +1,42 @@
+[
+ {
+  "largura": 320,
+  "paddingContainer": [
+   "18px"
+  ],
+  "paddingTrilho": "18px",
+  "xCabecalho": 18,
+  "xPrimeiroCard": 18,
+  "xIndice": 18
+ },
+ {
+  "largura": 390,
+  "paddingContainer": [
+   "18px"
+  ],
+  "paddingTrilho": "18px",
+  "xCabecalho": 18,
+  "xPrimeiroCard": 18,
+  "xIndice": 18
+ },
+ {
+  "largura": 768,
+  "paddingContainer": [
+   "20px"
+  ],
+  "paddingTrilho": "20px",
+  "xCabecalho": 20,
+  "xPrimeiroCard": 20,
+  "xIndice": 20
+ },
+ {
+  "largura": 1440,
+  "paddingContainer": [
+   "20px"
+  ],
+  "paddingTrilho": "20px",
+  "xCabecalho": 20,
+  "xPrimeiroCard": 20,
+  "xIndice": 20
+ }
+]

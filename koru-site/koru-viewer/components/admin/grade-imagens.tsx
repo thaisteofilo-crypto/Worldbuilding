@@ -5,7 +5,7 @@ import Image from "next/image"
 import { useRouter } from "next/navigation"
 
 import type { UsoImagem } from "@/lib/contracts"
-import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { Button } from "@/components/ui/button"
 import { toast } from "@/components/ui/toast"
 import { cn } from "@/lib/utils"
@@ -133,7 +133,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
                 {previa ? (
                   <Image src={previa} alt="" fill unoptimized sizes="(min-width: 992px) 25vw, 50vw" className="object-cover" />
                 ) : (
-                  <CapaGranulada slug={item.chave} a={item.cores[0]} b={item.cores[1]} className="size-full" />
+                  <GrafismoDoppler chave={item.chave} className="size-full" />
                 )}
                 {ocupado === item.chave && (
                   <span className="absolute inset-x-0 bottom-0 bg-ink-soft px-2 py-1 text-caption text-paper">Enviando…</span>

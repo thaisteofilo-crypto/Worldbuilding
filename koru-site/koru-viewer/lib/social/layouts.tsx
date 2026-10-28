@@ -153,9 +153,9 @@ function nomeObra(peca: Peca): string {
   return peca.credito ?? nomePersonagem(peca.personagem) ?? peca.rotulo.split(" · ")[0]
 }
 
-function Grafismo({ peca, lado, x, y }: { peca: Peca; lado: number; x: number; y: number }) {
+function Grafismo({ peca, lado, x, y, poeira = true }: { peca: Peca; lado: number; x: number; y: number; poeira?: boolean }) {
   const g = grafismoDe(peca.chave)
-  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, cor: g.cor })
+  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, cor: g.cor, poeira })
   return (
     // eslint-disable-next-line @next/next/no-img-element -- Satori: só <img>
     <img
@@ -269,7 +269,7 @@ function Cartaz({
   const fr = sub ? { corpo: corpoFrase } : null
   return (
     <div style={{ display: "flex", position: "relative", width: W, height: H, background: PRETO, color: cor }}>
-      <Grafismo peca={peca} {...grafismo} />
+      <Grafismo peca={peca} {...grafismo} poeira={formato !== "feed"} />
       <div
         style={{
           display: "flex",
@@ -329,12 +329,13 @@ export function caixasDoCartaz(formato: FormatoPeca): Caixas {
       texto: { x: lateral, y: y0, largura: W - lateral * 2, altura: H - base - y0 - 16 },
     }
   }
-  // feed 1080×1350 (padrão do cartaz)
+  // feed 1080×1350 (padrão do cartaz): grafismo centrado, com a mesma
+  // margem de 68px do texto no topo (SOC-01), sem poeira (ver <Grafismo/>).
   const lado = Math.round(W * 0.65)
-  const pad = Math.round(W * 0.06)
-  const y0 = lado + sangra + 48
+  const pad = 68
+  const y0 = pad + lado + 48
   return {
-    grafismo: { lado, x: sangra, y: sangra },
+    grafismo: { lado, x: Math.round((W - lado) / 2), y: pad },
     texto: { x: pad, y: y0, largura: W - pad * 2, altura: H - y0 - pad },
   }
 }

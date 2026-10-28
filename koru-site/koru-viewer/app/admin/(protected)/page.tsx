@@ -16,7 +16,8 @@ interface Props {
 }
 
 /*
- * Entrada do admin = "Escrever" (ADM-01): 1 botão primário ("Novo texto"),
+ * Entrada do admin = "Escrever" (ADM-01): "Novo texto" em pílula sage (a
+ * única pílula preta da tela fica nos primeiros passos, IDV-04),
  * a linha de saúde logo abaixo (ADM-04), os primeiros passos (ADM-06) e a
  * lista com busca e rascunhos primeiro.
  */
@@ -29,7 +30,7 @@ export default async function EscreverPage({ searchParams }: Props) {
       <div className="flex flex-col gap-5">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h1 className="font-serif text-title font-medium md:text-title-lg">Escrever</h1>
-          <Button asChild>
+          <Button asChild variant="secundaria">
             <Link href="/admin/texto/novo">Novo texto</Link>
           </Button>
         </div>

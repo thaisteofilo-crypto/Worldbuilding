@@ -22,6 +22,7 @@ import { usePathname } from "next/navigation"
 import { ListIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
+import { ItemMenu } from "@/components/nav/item-menu"
 import { MenuSheet } from "@/components/nav/menu-sheet"
 import { useConta } from "@/components/nav/use-conta"
 import { BuscaGlobal } from "@/components/busca/busca-sheet"
@@ -144,19 +145,9 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
                 const ativo = portaAtual(pathname, p.prefixo)
                 return (
                   <li key={p.href}>
-                    <Link
-                      href={p.href}
-                      aria-current={ativo ? "page" : undefined}
-                      className={cn(
-                        "group relative isolate inline-flex min-h-11 items-center px-1 text-nav",
-                        ativo &&
-                          "underline decoration-1 underline-offset-[6px] before:absolute before:inset-x-[-10px] before:inset-y-[7px] before:-z-10 before:rounded-sm before:border before:border-mist-200 before:bg-tint"
-                      )}
-                    >
-                      <span className="inline-block transition-transform duration-300 ease-[ease] group-hover:[transform:skewX(-8deg)]">
-                        {p.rotulo}
-                      </span>
-                    </Link>
+                    <ItemMenu href={p.href} ativo={ativo}>
+                      {p.rotulo}
+                    </ItemMenu>
                   </li>
                 )
               })}

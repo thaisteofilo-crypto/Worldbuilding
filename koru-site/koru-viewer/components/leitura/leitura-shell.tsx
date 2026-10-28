@@ -25,6 +25,7 @@ import { getPublicados } from "@/lib/data/catalog"
 import { obterFaixa } from "@/lib/audio/faixa"
 import type { ObraAudio, OfertaAudio, VizinhaAudio } from "@/components/audio/audio-store"
 import { CapaLeitura } from "@/components/leitura/capa-leitura"
+import { getImagem } from "@/lib/data/images"
 import { RotuloObra, personagemDaObra } from "@/components/leitura/rotulo-capitulo"
 import { PainelLeitura } from "@/components/leitura/painel-leitura"
 import { CromoLeitura } from "@/components/leitura/cromo-leitura"
@@ -88,6 +89,10 @@ export async function LeituraShell({
     oferta = { faixa, obra: paraAudio(obra), proxima, anterior }
   }
 
+  // Abertura do Livro e dos Contos (mesmos destinos do header): slot de imagem (IDV-06).
+  const slot = obra.href === "/livro/01" ? "livro" : obra.href === "/contos/amara" ? "contos" : undefined
+  const imagemSlot = capa && slot ? await getImagem(`slot-${slot}`, "home") : null
+
   const personagem = personagemDaObra(obra)
   const cor = personagem ? coresDoPersonagem(personagem)?.dot : undefined
 
@@ -97,7 +102,7 @@ export async function LeituraShell({
       data-obra={obra.slug}
       style={cor ? ({ "--cor-obra": cor } as React.CSSProperties) : undefined}
     >
-      {capa && <CapaLeitura obra={obra} />}
+      {capa && <CapaLeitura obra={obra} slot={slot} imagem={imagemSlot} />}
 
       <header className="site-container pb-9 pt-7 text-center lg:pb-16 lg:pt-14">
         <RotuloObra obra={obra} />

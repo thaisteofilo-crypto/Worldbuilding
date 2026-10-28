@@ -488,6 +488,10 @@ interface OpcoesDoppler {
   base?: boolean
   /** Grão switch-lit por cima (padrão: true). */
   grao?: boolean
+  /** Poeira clara sobre o preto (padrão: true). false quando o grafismo
+   *  flutua sobre um fundo preto liso maior (cartaz de feed, SOC-01), para
+   *  a borda do quadrado não aparecer como uma moldura de ruído. */
+  poeira?: boolean
 }
 
 interface GrafismoGerado {
@@ -514,7 +518,8 @@ const cache = new Map<string, GrafismoGerado>()
 
 export function gerarDoppler(op: OpcoesDoppler): GrafismoGerado {
   const grao = op.grao !== false
-  const chave = `${op.slug}|${op.modelo}|${op.cor}|${op.semente ?? 0}|${op.base ? 1 : 0}|${grao ? 1 : 0}`
+  const poeira = op.poeira !== false
+  const chave = `${op.slug}|${op.modelo}|${op.cor}|${op.semente ?? 0}|${op.base ? 1 : 0}|${grao ? 1 : 0}${poeira ? "" : "|sp"}`
   const pronto = cache.get(chave)
   if (pronto) return pronto
 
@@ -537,7 +542,7 @@ export function gerarDoppler(op: OpcoesDoppler): GrafismoGerado {
     : ""
 
   const camadaGrao = grao
-    ? `<rect width="${LADO}" height="${LADO}" filter="url(#${id}q)" opacity=".08"/>` +
+    ? (poeira ? `<rect width="${LADO}" height="${LADO}" filter="url(#${id}q)" opacity=".08"/>` : "") +
       `<g clip-path="url(#${id}c)"><rect width="${LADO}" height="${LADO}" filter="url(#${id}g)" opacity=".22" style="mix-blend-mode:soft-light"/></g>`
     : ""
 

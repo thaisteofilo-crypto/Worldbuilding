@@ -4,10 +4,10 @@
   "pequenos": [],
   "italicos": [],
   "familias": [
-    "Instrument Sans",
-    "Newsreader",
-    "Bricolage Grotesque",
-    "DM Mono"
+    "instrumentSans",
+    "newsreader",
+    "bricolage",
+    "dmMono"
   ],
   "cortes": []
 }

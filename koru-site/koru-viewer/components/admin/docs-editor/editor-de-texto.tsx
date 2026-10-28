@@ -129,21 +129,20 @@ function Botao({
 }: {
   rotulo: string; atalho?: string; ativo?: boolean; onClick: () => void; children: React.ReactNode; desativado?: boolean
 }) {
+  // Mesmo seletor segmentado do leitor (IDV-04/IDV-08): sem estilo próprio do admin.
   return (
-    <button
-      type="button"
+    <Button
+      variant="segmentado"
+      size="icone"
       onMouseDown={(e) => e.preventDefault()}
       onClick={onClick}
       disabled={desativado}
       aria-label={rotulo}
       aria-pressed={ativo ?? undefined}
       title={atalho ? `${rotulo} (${atalho})` : rotulo}
-      className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md transition-colors disabled:opacity-40 ${
-        ativo ? 'bg-mist-200 text-ink' : 'text-ink-soft hover:bg-mist-100 hover:text-ink'
-      }`}
     >
       {children}
-    </button>
+    </Button>
   )
 }
 
@@ -637,7 +636,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           href="/admin"
           hidden={embutido}
           aria-label="Voltar para Textos"
-          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-ink bg-paper text-ink hover:bg-mist-50"
         >
           <ArrowLeft size={18} />
         </Link>
@@ -662,15 +661,15 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           </p>
         </div>
         <div className="relative">
-          <button
-            type="button"
+          <Button
+            variant="segmentado"
+            size="icone"
             aria-label="Mais opções"
             aria-expanded={painel === 'menu'}
             onClick={() => setPainel((p) => (p === 'menu' ? null : 'menu'))}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
           >
             <DotsThreeVertical size={20} />
-          </button>
+          </Button>
           {painel === 'menu' && (
             <div role="menu" className="absolute right-0 top-full z-50 mt-1 w-64 rounded-md border border-ink bg-paper p-1 shadow-float">
               <button role="menuitem" type="button" onClick={() => { setMostrarEstrutura((v) => !v); setPainel(null) }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
@@ -685,15 +684,16 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
             </div>
           )}
         </div>
-        <button
-          type="button"
+        <Button
+          variant="segmentado"
+          size="icone"
           aria-label="Histórico de versões"
           title="Histórico de versões"
           onClick={() => { setVersoes(listarVersoes(caminho)); setPainel((p) => (p === 'historico' ? null : 'historico')) }}
-          className="hidden md:inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
+          className="hidden md:inline-flex"
         >
           <ClockCounterClockwise size={18} />
-        </button>
+        </Button>
         <Button
           type="button"
           size="compacto"
@@ -721,9 +721,9 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           <Button type="button" size="compacto" onClick={() => { if (ed) { aplicarArquivo(ed, recuperar.raw, true) } setRecuperar(null) }}>
             Recuperar
           </Button>
-          <button type="button" className="text-ink-soft underline" onClick={() => { apagarRascunhoLocal(caminho); setRecuperar(null) }}>
+          <Button variant="secundaria" size="compacto" onClick={() => { apagarRascunhoLocal(caminho); setRecuperar(null) }}>
             Descartar
-          </button>
+          </Button>
         </div>
       )}
 
@@ -733,9 +733,9 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           <nav aria-label="Estrutura do texto" className="absolute inset-y-0 left-0 z-30 w-72 max-w-[85vw] overflow-y-auto border-r border-ink bg-paper p-3 lg:static lg:z-auto">
             <div className="mb-2 flex items-center justify-between">
               <h2 className="text-sm font-medium text-ink">Estrutura</h2>
-              <button type="button" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
+              <Button variant="segmentado" size="icone" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)}>
                 <X size={16} />
-              </button>
+              </Button>
             </div>
             {estrutura.length === 0 ? (
               <p className="text-sm text-ink-soft">Os títulos do texto aparecem aqui. Use “Título 1, 2 ou 3” para criar um.</p>
@@ -777,9 +777,9 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           <aside aria-label="Histórico de versões" className="absolute inset-y-0 right-0 z-30 flex w-80 max-w-[90vw] flex-col border-l border-ink bg-paper">
             <div className="flex items-center justify-between border-b border-ink p-3">
               <h2 className="text-sm font-medium text-ink">Histórico de versões</h2>
-              <button type="button" aria-label="Fechar histórico" onClick={() => setPainel(null)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
+              <Button variant="segmentado" size="icone" aria-label="Fechar histórico" onClick={() => setPainel(null)}>
                 <X size={16} />
-              </button>
+              </Button>
             </div>
             <p className="px-3 pt-3 text-xs text-ink-soft">
               Versões guardadas neste aparelho. Restaurar guarda antes a versão atual, então dá para voltar.
@@ -832,7 +832,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
             <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-10 rounded-md border border-ink bg-paper px-3 text-sm text-ink" onKeyDown={(e) => { if (e.key === 'Escape') setPainel(null) }} />
             <div className="flex justify-end gap-2">
               {ed?.isActive('link') && (
-                <button type="button" onClick={() => { ed.chain().focus().extendMarkRange('link').unsetLink().run(); setPainel(null) }} className="rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist-100">Tirar link</button>
+                <Button variant="secundaria" size="compacto" onClick={() => { ed.chain().focus().extendMarkRange('link').unsetLink().run(); setPainel(null) }}>Tirar link</Button>
               )}
               <Button type="button" variant="secundaria" size="compacto" onClick={() => setPainel(null)}>Cancelar</Button>
               <Button type="submit" size="compacto">Aplicar</Button>
@@ -846,7 +846,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         <div role="dialog" aria-label="Contagem de palavras" className="fixed left-1/2 top-28 z-50 w-[min(92vw,360px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-4 shadow-sheet">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-sm font-medium text-ink">Contagem de palavras</h2>
-            <button type="button" aria-label="Fechar contagem" onClick={() => setPainel(null)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100"><X size={16} /></button>
+            <Button variant="segmentado" size="icone" aria-label="Fechar contagem" onClick={() => setPainel(null)}><X size={16} /></Button>
           </div>
           <dl className="grid grid-cols-2 gap-y-2 text-sm">
             <dt className="text-ink-soft">Palavras</dt><dd className="text-right text-ink">{palavras.toLocaleString('pt-BR')}</dd>

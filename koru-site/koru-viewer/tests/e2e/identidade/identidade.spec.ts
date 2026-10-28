@@ -174,3 +174,89 @@ test.describe("IDV-07 microinterações", () => {
     })
   }
 })
+
+/*
+ * IDV-07 por tipo: hover em até 10 títulos de card, 10 linhas de índice e 10
+ * itens de sumário; mede o boundingBox dos vizinhos antes/depois, a transição
+ * declarada no próprio título (font-variation-settings .3s) e o CLS.
+ */
+const TIPOS = [
+  { tipo: "card", url: "/", sel: "#comece-titulo ~ * .wght-hover, section[aria-labelledby=comece-titulo] .wght-hover" },
+  { tipo: "linha-indice", url: "/mundo", sel: "main a.group .wght-hover" },
+  { tipo: "sumario", url: "/contos/amara", sel: "aside .wght-hover" },
+]
+test.describe("IDV-07 por tipo de elemento", () => {
+  for (const { tipo, url, sel } of TIPOS) {
+    test(`peso acende sem salto: ${tipo}`, async ({ page }, info) => {
+      test.skip(info.project.name.endsWith("390"), "hover só existe com ponteiro fino")
+      expect((await page.goto(url))?.ok()).toBe(true)
+      await page.evaluate(() => {
+        const w = window as unknown as { __cls: number }
+        w.__cls = 0
+        new PerformanceObserver((l) => {
+          for (const e of l.getEntries() as unknown as { value: number; hadRecentInput: boolean }[]) if (!e.hadRecentInput) w.__cls += e.value
+        }).observe({ type: "layout-shift", buffered: false })
+      })
+      const titulos = (await page.locator(sel).elementHandles()).slice(0, 10) as ElementHandle<HTMLElement>[]
+      expect(titulos.length, `nenhum ${tipo}`).toBeGreaterThan(0)
+      const medidas: { nome: string; transicao: string; wght: string; deslocamento: number; cls: number }[] = []
+      for (const t of titulos) {
+        if (!(await t.isVisible())) continue
+        await t.scrollIntoViewIfNeeded().catch(() => null)
+        await page.mouse.move(0, 0)
+        await page.waitForTimeout(350)
+        const caixas = () =>
+          t.evaluate((el) => {
+            const alvo = (el.closest("a, li, button") ?? el) as HTMLElement
+            const viz = [alvo.previousElementSibling, alvo.nextElementSibling, el.parentElement?.nextElementSibling, alvo.parentElement?.nextElementSibling].filter(Boolean) as Element[]
+            return viz.map((v) => { const r = v.getBoundingClientRect(); return [r.x, r.y, r.width, r.height] })
+          })
+        const antes = await caixas()
+        const c0 = await page.evaluate(() => (window as unknown as { __cls: number }).__cls)
+        await t.hover({ timeout: 2000 }).catch(() => null)
+        await page.waitForTimeout(400)
+        const depois = await caixas()
+        const info2 = await t.evaluate((el) => {
+          const s = getComputedStyle(el)
+          return { nome: (el.textContent ?? "").trim().slice(0, 30), transicao: `${s.transitionProperty} ${s.transitionDuration} ${s.transitionTimingFunction}`, wght: s.fontVariationSettings }
+        })
+        const deslocamento = Math.max(0, ...antes.flatMap((r, k) => r.map((v, j) => Math.abs(v - (depois[k]?.[j] ?? v)))))
+        const cls = (await page.evaluate(() => (window as unknown as { __cls: number }).__cls)) - c0
+        medidas.push({ ...info2, deslocamento: Number(deslocamento.toFixed(2)), cls: Number(cls.toFixed(4)) })
+      }
+      gravar("IDV-07", `${info.project.name}_tipo-${tipo}.json`, { url, medidas })
+      for (const m of medidas) {
+        expect(m.transicao, m.nome).toContain("font-variation-settings 0.3s ease")
+        expect(m.wght, m.nome).toContain("700")
+        expect(m.deslocamento, m.nome).toBeLessThanOrEqual(0.5)
+        expect(m.cls, m.nome).toBe(0)
+      }
+    })
+  }
+})
+
+/*
+ * IDV-08: o mesmo componente, recortado, em 3 telas diferentes tem de ser
+ * idêntico (< 0,1% de pixels). A primeira tela grava a referência e as
+ * outras duas são comparadas contra ela (mesmo nome de snapshot).
+ */
+const TELAS = ["/", "/mundo", "/personagens"]
+test.describe("IDV-08 componente único entre telas", () => {
+  for (const tela of TELAS) {
+    test(`header e rodapé iguais em ${tela}`, async ({ page }, info) => {
+      test.skip(info.project.name.startsWith("webkit"), "referência só no chromium")
+      expect((await page.goto(tela))?.ok()).toBe(true)
+      await page.mouse.move(0, 0)
+      await page.evaluate(() => document.fonts.ready)
+      const opcoes = { maxDiffPixelRatio: 0.001, animations: "disabled" as const }
+      // O header marca a porta atual; na home (nenhuma porta ativa) e nas outras
+      // o recorte compara só a marca e o lado direito, que não mudam por tela.
+      await expect(page.locator("header").first().locator("a").first()).toHaveScreenshot(`marca-${info.project.name}.png`, opcoes)
+      const rodape = page.locator("footer").last()
+      if (await rodape.isVisible()) {
+        await rodape.scrollIntoViewIfNeeded()
+        await expect(rodape).toHaveScreenshot(`rodape-${info.project.name}.png`, opcoes)
+      }
+    })
+  }
+})

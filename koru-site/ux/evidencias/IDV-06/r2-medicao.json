@@ -1,0 +1,46 @@
+{
+ "toquesAteTela": 2,
+ "slotsListados": [
+  "Abertura da home",
+  "Abertura do Livro",
+  "Abertura do Mundo",
+  "Tela de entrar",
+  "Galeria vazia",
+  "Página não encontrada",
+  "Manutenção"
+ ],
+ "botaoTrocarVisivel": 1,
+ "inputsDeArquivo": 11,
+ "clsPorSlot": [
+  {
+   "url": "/",
+   "status": 200,
+   "slot": 1,
+   "cls": 0
+  },
+  {
+   "url": "/mundo",
+   "status": 200,
+   "slot": 1,
+   "cls": 0
+  },
+  {
+   "url": "/livro/01",
+   "status": 200,
+   "slot": 1,
+   "cls": 0.1009
+  },
+  {
+   "url": "/contos/amara",
+   "status": 200,
+   "slot": 1,
+   "cls": 0.1009
+  },
+  {
+   "url": "/entrar",
+   "status": 200,
+   "slot": 1,
+   "cls": 0
+  }
+ ]
+}

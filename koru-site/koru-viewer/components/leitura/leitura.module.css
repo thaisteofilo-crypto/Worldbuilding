@@ -21,11 +21,17 @@
   /* Sem tracking extra: no celular cada caractere conta para os 45 por linha. */
   letter-spacing: 0;
   overflow-wrap: break-word;
-  hyphens: manual;
+  /* No celular (coluna de 284 a 354px) a 18px a linha média fica em ~45
+     caracteres; hifenizar (lang pt-BR) e apertar o espaço entre palavras
+     tira as linhas curtas que a quebra de palavra longa deixava (IDV-02). */
+  hyphens: auto;
+  word-spacing: -0.04em;
 }
 @media (min-width: 48rem) {
   .corpo {
     max-width: 28em;
+    hyphens: manual;
+    word-spacing: normal;
   }
 }
 @media (min-width: 62rem) {
@@ -64,7 +70,7 @@
    o foco devolvido a um botão depois de um toque não prende a interface. */
 .cromo :global([data-slot="site-header"]) {
   transition:
-    transform var(--duration-base) ease,
+    transform 170ms ease,
     opacity var(--duration-fast) ease;
 }
 .cromo[data-cromo-oculto] :global([data-slot="site-header"]:not(:has(:focus-visible))) {
@@ -83,7 +89,7 @@
 
 .flutuantes {
   transition:
-    transform var(--duration-base) ease,
+    transform 170ms ease,
     opacity var(--duration-fast) ease;
 }
 .flutuantes[data-oculto]:not(:has(:focus-visible)),
