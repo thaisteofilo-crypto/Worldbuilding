@@ -1,0 +1,11 @@
+{
+  "url": "/mundo",
+  "cenario": "volta",
+  "base": "http://localhost:3207",
+  "cls": 0.008944444444444444,
+  "fontes": [
+    "DIV",
+    "#text"
+  ],
+  "dicaVisivel": false
+}

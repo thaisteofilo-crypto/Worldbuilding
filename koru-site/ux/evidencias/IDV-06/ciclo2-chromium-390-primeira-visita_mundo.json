@@ -1,0 +1,10 @@
+{
+  "url": "/mundo",
+  "cenario": "primeira-visita",
+  "base": "http://localhost:3207",
+  "cls": 0.017564744727207385,
+  "fontes": [
+    "DIV"
+  ],
+  "dicaVisivel": false
+}
