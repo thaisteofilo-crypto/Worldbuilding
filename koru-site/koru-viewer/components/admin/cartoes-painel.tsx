@@ -4,16 +4,16 @@ import {
   GearIcon,
   ImageSquareIcon,
   ImagesIcon,
-  MicrophoneIcon,
   PenNibIcon,
   TextAaIcon,
-  UsersIcon,
 } from "@phosphor-icons/react/dist/ssr"
 
 /*
  * Grade de seções do painel (o desenho do admin original): um cartão por
  * área, com ícone, nome, uma linha dizendo o que dá para fazer e, quando
  * faz sentido, um número. O cartão inteiro é o link (alvo ≥ 44px).
+ * ADM-01: nenhum cartão repete a navegação (Leitoras está lá) nem outro
+ * cartão (o áudio se envia dentro de cada texto, então mora em Textos).
  */
 
 export interface DadosPainel {
@@ -28,12 +28,12 @@ export function CartoesPainel({ dados }: { dados: DadosPainel }) {
       href: "#textos",
       Icone: PenNibIcon,
       titulo: "Textos",
-      legenda: "Escrever, publicar e tirar do ar",
+      legenda: "Escrever, publicar, tirar do ar e enviar o áudio",
       numero: dados.textos,
       nota: dados.rascunhos > 0 ? `${dados.rascunhos} em rascunho` : "nenhum rascunho",
     },
     {
-      href: "/admin/banners",
+      href: "/admin/arquivo/banners",
       Icone: ImageSquareIcon,
       titulo: "Banners",
       legenda: "Trocar a imagem de cada área do site",
@@ -45,24 +45,12 @@ export function CartoesPainel({ dados }: { dados: DadosPainel }) {
       legenda: "Capas dos textos e retratos dos personagens",
     },
     {
-      href: "#textos",
-      Icone: MicrophoneIcon,
-      titulo: "Áudio",
-      legenda: "Abra um texto para enviar a leitura em voz alta",
-    },
-    {
       href: "/admin/arquivo/conversas",
       Icone: ChatsIcon,
       titulo: "Conversas",
       legenda: "Aprovar perguntas ao mundo e ver cadastros",
       numero: dados.perguntasPendentes || undefined,
       nota: dados.perguntasPendentes ? "esperando você" : undefined,
-    },
-    {
-      href: "/admin/leitoras",
-      Icone: UsersIcon,
-      titulo: "Leitoras",
-      legenda: "Quem abriu, quem terminou e onde parou",
     },
     {
       href: "/admin/arquivo/home",
@@ -74,12 +62,12 @@ export function CartoesPainel({ dados }: { dados: DadosPainel }) {
       href: "/admin/arquivo/configuracoes",
       Icone: GearIcon,
       titulo: "Configurações",
-      legenda: "Chave da IA das perguntas",
+      legenda: "Conexão da IA das perguntas",
     },
   ]
 
   return (
-    <ul className="grid grid-cols-1 gap-3 min-[480px]:grid-cols-2 lg:grid-cols-4" aria-label="Seções do admin">
+    <ul className="grid grid-cols-1 gap-3 min-[480px]:grid-cols-2 lg:grid-cols-3" aria-label="Seções do admin">
       {cartoes.map(({ href, Icone, titulo, legenda, numero, nota }) => (
         <li key={titulo}>
           <Link

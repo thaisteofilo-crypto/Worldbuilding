@@ -7,7 +7,7 @@ export async function POST() {
   const negado = await exigirAdmin()
   if (negado) return negado
   const key = chaveIa()
-  if (!key) return NextResponse.json({ ok: false, error: 'A chave da IA não está configurada. Peça para configurar e teste de novo.' })
+  if (!key) return NextResponse.json({ ok: false, error: 'A senha da IA não está configurada. Cole a senha em Configurações e teste de novo.' })
 
   try {
     const client = new Anthropic({ apiKey: key })
@@ -18,6 +18,6 @@ export async function POST() {
     })
     return NextResponse.json({ ok: true })
   } catch {
-    return NextResponse.json({ ok: false, error: 'A IA não respondeu. Confira a chave e teste de novo.' })
+    return NextResponse.json({ ok: false, error: 'A IA não respondeu. Confira a senha e teste de novo.' })
   }
 }

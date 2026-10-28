@@ -1,0 +1,36 @@
+{
+  "nav": [
+    "/admin",
+    "/admin/leitoras",
+    "/admin/arquivo"
+  ],
+  "grade": [
+    {
+      "texto": "34 nenhum rascunho",
+      "href": "#textos"
+    },
+    {
+      "texto": "Banners",
+      "href": "/admin/arquivo/banners"
+    },
+    {
+      "texto": "Imagens",
+      "href": "/admin/arquivo/imagens"
+    },
+    {
+      "texto": "3 esperando você",
+      "href": "/admin/arquivo/conversas"
+    },
+    {
+      "texto": "Textos da home",
+      "href": "/admin/arquivo/home"
+    },
+    {
+      "texto": "Configurações",
+      "href": "/admin/arquivo/configuracoes"
+    }
+  ],
+  "repetidos": [],
+  "naNav": [],
+  "foraDeArquivo": []
+}

@@ -15,7 +15,7 @@ import { toast } from "@/components/ui/toast"
  */
 
 const validarChave = (v: string) =>
-  !v.trim() ? "Cole a chave." : v.trim().startsWith("sk-ant-") ? null : "A chave começa com sk-ant-. Confira e cole de novo."
+  !v.trim() ? "Cole a senha." : v.trim().startsWith("sk-ant-") ? null : "A senha começa com sk-ant-. Confira e cole de novo."
 
 export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolean }) {
   const [chave, setChave] = React.useState("")
@@ -27,7 +27,7 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
     const res = await fetch("/api/settings/test", { method: "POST" })
     const dados = await res.json().catch(() => ({}))
     if (res.ok && dados.ok) toast.sucesso("A IA respondeu. Está tudo certo.")
-    else toast.erro(dados.error ?? "A IA não respondeu. Confira a chave e teste de novo.")
+    else toast.erro(dados.error ?? "A IA não respondeu. Confira a senha e teste de novo.")
   }
 
   async function salvar(e: React.FormEvent) {
@@ -55,7 +55,7 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
       return
     }
     setChave("")
-    toast.sucesso("Chave salva. Reinicie o servidor para usar a nova.", { desfazer: desfazerChave })
+    toast.sucesso("Senha salva. Reinicie o site para usar a nova.", { desfazer: desfazerChave })
   }
 
   async function desfazerChave() {
@@ -65,7 +65,7 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
       body: JSON.stringify({ desfazer: true }),
     })
     const dados = await res.json().catch(() => ({}))
-    if (res.ok) toast.aviso("A chave anterior voltou.")
+    if (res.ok) toast.aviso("A senha anterior voltou.")
     else toast.erro(dados.error ?? "Não deu para desfazer. Tente de novo.")
   }
 
@@ -91,9 +91,9 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
 
       {podeTrocar && (
         <form onSubmit={salvar} className="flex flex-col gap-3" noValidate>
-          <Label htmlFor="chave-ia">Nova chave da IA</Label>
+          <Label htmlFor="chave-ia">Nova senha da IA</Label>
           <p id="ajuda-chave" className="text-caption">
-            Cole a chave que começa com sk-ant-. Ao salvar, o aviso traz Desfazer, que devolve a chave anterior.
+            Cole a senha da IA, que começa com sk-ant-. Ao salvar, o aviso traz Desfazer, que devolve a senha anterior.
           </p>
           <Input
             id="chave-ia"
@@ -106,7 +106,7 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
             erro={erro}
           />
           <Button type="submit" variant="secundaria" className="self-start" carregando={salvando}>
-            Salvar chave
+            Salvar senha
           </Button>
         </form>
       )}

@@ -1,0 +1,6 @@
+  ✓  1 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › capa (tarefa 21) (22.9s)
+  ✓  2 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) (11.6s)
+  ✓  3 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › home (tarefa 21) (5.8s)
+  ✓  4 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › galeria (tarefa 21) (6.9s)
+  ✓  5 [chromium-390] › tests\e2e\admin\admin.spec.ts:597:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-03: Banners mora dentro de Arquivo → Imagens e troca a imagem com Desfazer (24.4s)
+  5 passed (1.2m)

@@ -86,14 +86,14 @@ test.describe("HEU-05 · erros forçados (rede, validação, permissão)", () =>
   test("rede: 500 ao salvar a chave da IA", async ({ page }) => {
     await page.goto("/admin/arquivo/configuracoes")
     test.skip(new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
-    const campo = page.getByLabel("Nova chave da IA")
+    const campo = page.getByLabel("Nova senha da IA")
     test.skip(!(await campo.isVisible().catch(() => false)), "troca de chave desligada neste servidor")
     await page.waitForLoadState("networkidle")
     await page.route("**/api/settings", (r) =>
       r.request().method() === "POST" ? r.fulfill({ status: 500, body: "Internal Server Error" }) : r.fallback()
     )
     await campo.fill("sk-ant-teste")
-    await page.getByRole("button", { name: "Salvar chave" }).click()
+    await page.getByRole("button", { name: "Salvar senha" }).click()
     conferirErro(await mensagensDeErro(page), "rede · configurações")
   })
 

@@ -1,0 +1,2 @@
+Ciclo 1 (2026-10-28), chromium-390 contra :3200
+ADM-01: ver ../ADM-06/ciclo1-e2e-390.txt (Ciclo 1 + ADM-01 + ADM-06: 16 passed) e grade-chromium-390.json (repetidos=[], naNav=[], foraDeArquivo=[]).

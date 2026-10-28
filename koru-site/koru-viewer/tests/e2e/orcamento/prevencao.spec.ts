@@ -45,9 +45,9 @@ test.describe("HEU-03 · validação no blur", () => {
   test("configurações", async ({ page }) => {
     await exigirAdmin(page)
     await page.goto("/admin/arquivo/configuracoes")
-    const campo = page.getByLabel("Nova chave da IA")
+    const campo = page.getByLabel("Nova senha da IA")
     test.skip(!(await campo.isVisible().catch(() => false)), "trocar a chave só existe no computador de edição")
-    await erroNoBlur(page, "Nova chave da IA", "chave-errada")
+    await erroNoBlur(page, "Nova senha da IA", "chave-errada")
   })
 })
 

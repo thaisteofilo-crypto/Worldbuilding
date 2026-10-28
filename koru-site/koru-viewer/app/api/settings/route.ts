@@ -64,11 +64,11 @@ export async function POST(request: Request) {
     }
 
     if (!apiKey || typeof apiKey !== 'string') {
-      return erroHumano('Cole a chave da IA.')
+      return erroHumano('Cole a senha da IA.')
     }
 
     if (!apiKey.startsWith('sk-ant-')) {
-      return erroHumano('A chave começa com sk-ant-. Confira e cole de novo.')
+      return erroHumano('A senha começa com sk-ant-. Confira e cole de novo.')
     }
 
     let existingContent = ''
@@ -91,6 +91,6 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ success: true, message: 'Chave salva. Reinicie o servidor para usar a nova.' })
   } catch {
-    return erroHumano('Não deu para salvar a chave. Tente de novo.', 500)
+    return erroHumano('Não deu para salvar a senha. Tente de novo.', 500)
   }
 }

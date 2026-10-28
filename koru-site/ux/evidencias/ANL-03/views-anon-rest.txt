@@ -1,0 +1,10 @@
+# ANL-03: views materializadas chamadas como anon pela API REST (2026-10-28T17:53:26.529Z)
+# esperado: nenhuma linha devolvida (401/403/404/406)
+public.mv_resumo -> falha de rede: fetch failed
+private.mv_resumo -> falha de rede: fetch failed
+public.mv_funil -> falha de rede: fetch failed
+private.mv_funil -> falha de rede: fetch failed
+public.mv_abandono -> falha de rede: fetch failed
+private.mv_abandono -> falha de rede: fetch failed
+public.mv_origens -> falha de rede: fetch failed
+private.mv_origens -> falha de rede: fetch failed

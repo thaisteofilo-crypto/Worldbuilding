@@ -1,0 +1,16 @@
+  ✘  2 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › capa (tarefa 21) (1.2m)
+  ✘  1 [chromium-390] › tests\e2e\admin\admin.spec.ts:597:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-03: Banners mora dentro de Arquivo → Imagens e troca a imagem com Desfazer (1.2m)
+  ✓  3 [chromium-390] › tests\e2e\admin\admin.spec.ts:635:7 › ANL-03 · Leitoras › 1 toque até a tela, ≤ 4 números na primeira dobra (tarefa 22) (28.2s)
+  ✓  4 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) (30.2s)
+  ✓  5 [chromium-390] › tests\e2e\admin\admin.spec.ts:648:7 › ANL-03 · Leitoras › quantas terminaram X e onde abandonam X em ≤ 2 toques (tarefas 23 e 24) (28.0s)
+  ✓  6 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › home (tarefa 21) (29.2s)
+  ✓  7 [chromium-390] › tests\e2e\admin\admin.spec.ts:662:7 › ANL-03 · Leitoras › todo gráfico tem tabela equivalente; Hoje vazio tem estado desenhado (9.8s)
+  ✓  8 [chromium-390] › tests\e2e\admin\admin.spec.ts:544:9 › ADM-03 · trocar imagem em até 4 toques › galeria (tarefa 21) (17.2s)
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw3\e2e-admin-admin-ADM-03-·-t-b72d3-té-4-toques-capa-tarefa-21--chromium-390\error-context.md
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw3\e2e-admin-admin-ADM-03-·-t-b72d3-té-4-toques-capa-tarefa-21--chromium-390\error-context.md
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw3\e2e-admin-admin-Ciclo-1-·--85176-troca-a-imagem-com-Desfazer-chromium-390\error-context.md
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw3\e2e-admin-admin-Ciclo-1-·--85176-troca-a-imagem-com-Desfazer-chromium-390\error-context.md
+  2 failed
+  6 passed (2.6m)

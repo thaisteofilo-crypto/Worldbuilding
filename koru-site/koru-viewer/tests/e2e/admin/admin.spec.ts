@@ -28,6 +28,7 @@ const ROTAS_ADMIN = [
   "/admin/arquivo/imagens/personagem",
   "/admin/arquivo/imagens/home",
   "/admin/arquivo/imagens/galeria",
+  "/admin/arquivo/banners",
   "/admin/arquivo/home",
   "/admin/arquivo/conversas",
   "/admin/arquivo/cadastros",
@@ -560,6 +561,74 @@ test.describe("ADM-03 · trocar imagem em até 4 toques", () => {
       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
     })
   }
+})
+
+test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () => {
+  const EVID = path.resolve(process.cwd(), "../ux/evidencias")
+  const gravar = (id: string, nome: string, dados: unknown) => {
+    fs.mkdirSync(path.join(EVID, id), { recursive: true })
+    fs.writeFileSync(path.join(EVID, id, nome), JSON.stringify(dados, null, 2))
+  }
+
+  test("ADM-01: a grade da entrada não repete a navegação nem outro cartão; tudo raro vive em Arquivo", async ({ page }, info) => {
+    await page.goto("/admin")
+    const nav = await page
+      .getByRole("navigation", { name: "Admin" })
+      .getByRole("link")
+      .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname))
+    const grade = await page
+      .getByRole("list", { name: "Seções do admin" })
+      .getByRole("link")
+      .evaluateAll((as) => as.map((a) => ({ texto: (a as HTMLElement).innerText.split(String.fromCharCode(10))[0], href: (a as HTMLAnchorElement).getAttribute("href")! })))
+    const hrefs = grade.map((c) => c.href)
+    const repetidos = hrefs.filter((h, i) => hrefs.indexOf(h) !== i)
+    const naNav = hrefs.filter((h) => h !== "/admin" && nav.includes(h))
+    const foraDeArquivo = hrefs.filter((h) => h.startsWith("/admin") && !h.startsWith("/admin/arquivo"))
+    gravar("ADM-01", `grade-${info.project.name}.json`, { nav, grade, repetidos, naNav, foraDeArquivo })
+    expect(repetidos).toEqual([])
+    expect(naNav).toEqual([])
+    expect(foraDeArquivo).toEqual([])
+    // O endereço antigo leva para dentro de Arquivo.
+    await page.goto("/admin/banners")
+    await page.waitForURL(/\/admin\/arquivo\/banners$/)
+    await expect(page.getByRole("heading", { name: "Banners", level: 1 })).toBeVisible()
+  })
+
+  test("ADM-03: Banners mora dentro de Arquivo → Imagens e troca a imagem com Desfazer", async ({ page }, info) => {
+    await page.goto("/admin")
+    const nav = page.getByRole("navigation", { name: "Admin" })
+    const { toques } = await countTaps(page, async (t) => {
+      await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
+      await page.waitForURL(/\/admin\/arquivo$/)
+      await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
+      await page.waitForURL(/\/admin\/arquivo\/imagens$/)
+      await t.tocar(page.getByRole("navigation", { name: "Tipos de imagem" }).getByRole("link", { name: "Banners" }))
+      await page.waitForURL(/\/admin\/arquivo\/banners$/)
+    })
+    expect(toques).toBeLessThanOrEqual(3)
+    // A aba "Ativa" de Arquivo continua acesa: é a mesma porta.
+    await expect(nav.getByRole("link", { name: "Arquivo" })).toHaveAttribute("aria-current", "page")
+    await page.getByLabel("Escolher imagem: Cartão do Livro").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+    await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 30_000 })
+    fs.mkdirSync(path.join(EVID, "ADM-03"), { recursive: true })
+    await page.screenshot({ path: path.join(EVID, "ADM-03", `banners-em-arquivo-${info.project.name}.png`) })
+    gravar("ADM-03", `banners-em-arquivo-${info.project.name}.json`, { caminho: "Arquivo → Imagens → Banners", toques })
+  })
+
+  test("ADM-06: varredura de jargão técnico no texto visível de todas as telas do admin", async ({ page }, info) => {
+    test.setTimeout(300_000)
+    const PROIBIDO = /\b(slug|bucket|RLS|revalidate|token|site_content|supabase|cron|SQL|JSON|webhook|endpoint|deploy|cache|API|chave da IA|dashboard|draft|published|upload|settings)\b\b/i
+    const achados: Record<string, string[]> = {}
+    for (const rota of ROTAS_ADMIN) {
+      await page.goto(rota)
+      await page.waitForLoadState("networkidle").catch(() => {})
+      const texto = await page.locator("main").innerText()
+      const hits = [...texto.matchAll(new RegExp(PROIBIDO, "gi"))].map((m) => m[0])
+      achados[rota] = hits
+    }
+    gravar("ADM-06", `varredura-jargao-${info.project.name}.json`, { termos: String(PROIBIDO), achados })
+    expect(Object.values(achados).flat()).toEqual([])
+  })
 })
 
 test.describe("ANL-03 · Leitoras", () => {
