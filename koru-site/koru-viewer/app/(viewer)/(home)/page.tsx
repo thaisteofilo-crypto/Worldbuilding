@@ -1,7 +1,7 @@
 /*
  * Home do Korú no modelo da biblioteca do switch-lit (P1: HOME-01, HOME-02).
- * Primeira dobra: título, ilustração, uma frase e uma ação ("Ler" ou
- * "Continuar"). Abaixo: "Comece por aqui" e o índice com uma linha por obra.
+ * Primeira dobra: "Korú" e o carrossel de obras (Livro, cada conto, Mundo),
+ * cada slide com título, linha curta, "Ler" e "Ouvir" (components/home/hero). Abaixo: "Comece por aqui" e o índice com uma linha por obra.
  * A cor de cada obra vem de lib/characters.ts (via o catálogo); o estado
  * editorial, de getCatalogo() (contrato da P6): só entra o que está no ar.
  *
@@ -39,7 +39,11 @@ export default async function HomePage() {
 
   return (
     <div className="pb-24 md:pb-40">
-      <Hero primeira={primeira} />
+      <Hero
+        primeira={primeira}
+        contos={CATALOGO.contos.filter(publicada)}
+        mundo={publicada(MUNDO) ? MUNDO : null}
+      />
       <ComecePorAqui obras={comece} />
       <div className="mt-20 md:mt-32">
         <Indice obras={indice} />
