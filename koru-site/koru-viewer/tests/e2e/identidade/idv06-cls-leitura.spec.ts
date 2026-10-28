@@ -19,6 +19,8 @@ function gravar(nome: string, dados: unknown) {
 const CENARIOS = {
   "primeira-visita": null,
   volta: { "koru:mundo:visto": "1" },
+  // ciclo 3: quem já baixou a Newsreader pinta com ela desde o início (face "optional").
+  "fonte-em-cache": { "koru:mundo:visto": "1", "koru:fonte-leitura": "1" },
 } as const
 
 for (const [cenario, armazenamento] of Object.entries(CENARIOS)) {
@@ -47,13 +49,13 @@ for (const [cenario, armazenamento] of Object.entries(CENARIOS)) {
         }, armazenamento)
         expect((await page.goto(url, { waitUntil: "load" }))?.ok()).toBe(true)
         await page.waitForLoadState("networkidle").catch(() => {})
-        await page.evaluate(() => new Promise((r) => setTimeout(r, 1000)))
+        await page.evaluate(() => new Promise((r) => setTimeout(r, 3500)))
         const m = await page.evaluate(() => {
           const w = window as unknown as { __cls: number; __fontes: string[] }
           const dica = document.querySelector<HTMLElement>('[data-slot="dica-mundo"]')
           return { cls: w.__cls, fontes: w.__fontes, dicaVisivel: !!dica && dica.offsetHeight > 0 }
         })
-        gravar(`ciclo2-${info.project.name}-${cenario}${url.replace(/\//g, "_")}.json`, {
+        gravar(`ciclo3-${info.project.name}-${cenario}${url.replace(/\//g, "_")}.json`, {
           url,
           cenario,
           base: info.project.use.baseURL,
@@ -65,3 +67,33 @@ for (const [cenario, armazenamento] of Object.entries(CENARIOS)) {
     }
   })
 }
+
+test("IDV-06: a Newsreader entra só na navegação seguinte, sem deslocar", async ({ page }, info) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { __cls: number }
+    w.__cls = 0
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries() as (PerformanceEntry & { value: number; hadRecentInput: boolean })[])
+        if (!e.hadRecentInput) w.__cls += e.value
+    }).observe({ type: "layout-shift", buffered: true })
+  })
+  await page.goto("/mundo", { waitUntil: "load" })
+  await page.waitForFunction(() => window.localStorage.getItem("koru:fonte-leitura") === "1", null, { timeout: 15000 })
+  const antes = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--font-newsreader"))
+  // Clique de verdade (entrada do usuário): a troca de modo do cabeçalho entre
+  // /mundo e a leitura é resposta ao clique, e a regra do CLS a exclui.
+  await page.locator('main a[href^="/contos/"], main a[href^="/livro/"]').first().click()
+  await page.waitForURL((u) => u.pathname !== "/mundo")
+  await page.evaluate(() => new Promise((r) => setTimeout(r, 1500)))
+  const depois = await page.evaluate(() => ({
+    var: getComputedStyle(document.documentElement).getPropertyValue("--font-newsreader"),
+    carregada: document.fonts.check('16px "Newsreader Tardia"'),
+    cls: (window as unknown as { __cls: number }).__cls,
+    url: location.pathname,
+  }))
+  gravar(`ciclo3-${info.project.name}-navegacao.json`, { antes, ...depois })
+  expect(antes).not.toContain("Tardia")
+  expect(depois.var).toContain("Newsreader Tardia")
+  expect(depois.carregada).toBe(true)
+  expect(depois.cls).toBe(0)
+})

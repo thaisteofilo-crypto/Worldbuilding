@@ -1,0 +1,8 @@
+{
+  "url": "/livro/01",
+  "cenario": "fonte-em-cache",
+  "base": "http://localhost:3207",
+  "cls": 0,
+  "fontes": [],
+  "dicaVisivel": false
+}
