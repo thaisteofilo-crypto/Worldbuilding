@@ -80,7 +80,11 @@ test.describe("LEI-01 · da home ao 1º parágrafo sem conta", () => {
     await context.clearCookies()
     for (const href of URLS_DIRETAS) {
       const r = await page.goto(href, { waitUntil: "domcontentloaded" })
-      const paragrafo = await page.locator(`${CORPO} p`).first().isVisible({ timeout: 15_000 }).catch(() => false)
+      // isVisible() não espera: o corpo chega num boundary próprio (PERF-02) e é
+      // revelado depois do domcontentloaded. toBeVisible espera de verdade.
+      const paragrafo = await expect(page.locator(`${CORPO} p`).first())
+        .toBeVisible({ timeout: 15_000 })
+        .then(() => true, () => false)
       const b = await barreiras(page)
       diretas.push({ href, status: r?.status(), url: new URL(page.url()).pathname, paragrafo, dialogos: b.dialogos })
     }

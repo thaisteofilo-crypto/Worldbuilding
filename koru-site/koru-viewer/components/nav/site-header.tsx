@@ -47,7 +47,7 @@ function ehLeitura(pathname: string): boolean {
 /** Porta atual: Bíblia (entrada em /mundo) também cobre personagens e as partes da bíblia. */
 function portaAtual(pathname: string, prefixo: string): boolean {
   if (prefixo === "/mundo") {
-    return /^\/(mundo|personagens|biblia)(\/|$)/.test(pathname)
+    return /^\/(mundo|personagens|biblia|perguntas-ao-mundo)(\/|$)/.test(pathname)
   }
   return pathname === prefixo || pathname.startsWith(`${prefixo}/`)
 }
@@ -201,15 +201,14 @@ function PortaCompacta({ pathname }: { pathname: string }) {
   const porta = PORTAS.find((p) => portaAtual(pathname, p.prefixo))
   if (!porta) return null
   return (
-    <nav aria-label="Principal">
-      <Link
-        href={porta.href}
-        aria-current="page"
-        className="inline-flex min-h-11 items-center px-1 text-ui font-bold underline decoration-1 underline-offset-[6px]"
-      >
-        {porta.rotulo}
-      </Link>
-    </nav>
+    // LEI-05: na leitura a porta atual é só sinal de onde se está (texto, sem
+    // foco); os controles do cabeçalho ficam em marca, menu e conta.
+    <span
+      aria-current="page"
+      className="inline-flex min-h-11 items-center px-1 text-ui font-bold underline decoration-1 underline-offset-[6px]"
+    >
+      {porta.rotulo}
+    </span>
   )
 }
 

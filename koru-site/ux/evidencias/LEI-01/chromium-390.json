@@ -1,7 +1,7 @@
 {
   "projeto": "chromium-390",
-  "baseURL": "http://localhost:3310",
-  "data": "2026-10-28T22:18:34.383Z",
+  "baseURL": "http://localhost:3410",
+  "data": "2026-10-28T22:43:41.445Z",
   "destino": "/livro/01",
   "naPrimeiraDobra": true,
   "toques": 1,

@@ -1,13 +1,12 @@
 {
-  "data": "2026-10-28T22:18:46.343Z",
-  "baseURL": "http://localhost:3310",
+  "data": "2026-10-28T22:43:40.629Z",
+  "baseURL": "http://localhost:3410",
   "controles": [
     "Menu",
-    "Contos",
     "Korú · início",
     "Entrar",
     "Sumário"
   ],
-  "cabecalho": 4,
+  "cabecalho": 3,
   "numeros": []
 }

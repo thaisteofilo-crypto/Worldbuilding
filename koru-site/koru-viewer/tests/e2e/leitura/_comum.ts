@@ -22,6 +22,8 @@ export async function abrir(page: Page, href: string) {
   await expect(page.locator(CORPO)).toBeVisible()
   // Espera a hidratação: o observador marca a moldura no <html>.
   await expect.poll(() => page.evaluate(() => document.documentElement.className)).toMatch(/cromo/)
+  // Medidas em lh/em: espera as fontes (a de leitura pode chegar tarde).
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
 }
 
 /** Índice (1-based) do parágrafo no topo da tela, logo abaixo do cabeçalho. */

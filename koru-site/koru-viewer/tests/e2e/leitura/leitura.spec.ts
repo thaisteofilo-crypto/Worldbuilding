@@ -153,6 +153,7 @@ test.describe("LEI-05 · poucos controles e nenhum número", () => {
     if (ehMobile(page)) expect(controles.length, controles.join(" | ")).toBeLessThanOrEqual(5)
     // Desktop: o cabeçalho compacto da leitura é da P4 (pedido registrado).
     test.info().annotations.push({ type: "cabeçalho", description: `${header} controles no cabeçalho` })
+    expect(header, "cabeçalho compacto: marca, menu e conta").toBeLessThanOrEqual(3)
     expect(numeros).toEqual([])
     expect(await page.locator("[data-koru-chat], [data-slot=koru-chat], [data-slot=flutuante-chat]").count()).toBe(0)
     // "Conversar sobre este texto" mora no painel do Sumário, não flutua.
