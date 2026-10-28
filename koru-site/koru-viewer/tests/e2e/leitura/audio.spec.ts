@@ -124,7 +124,7 @@ test.describe("AUD-01 · ouvir em 1 toque, áudio que segue entre páginas", () 
     })
     await abrir(page, "/contos/amara")
     await ouvir(page)
-    await expect(page.getByRole("button", { name: "Carregando o áudio" }).first()).toBeVisible()
+    await expect(page.getByRole("button", { name: /carregando o áudio/i }).first()).toBeVisible()
     await expect.poll(() => audioTocando(page), { timeout: 15_000 }).toBe(true)
   })
 

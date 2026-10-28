@@ -49,8 +49,8 @@ export async function converterParaM4a(
   arquivo: File,
   aoProgredir?: (pct: number) => void
 ): Promise<ResultadoConversao | null> {
-  if (!(await aacDisponivel())) return null
-
+  // O decode vem antes da checagem do codificador: arquivo que não é áudio
+  // recebe a mensagem de formato em qualquer navegador (AUD-04).
   const bruto = await arquivo.arrayBuffer()
   const ctx = new OfflineAudioContext(1, TAXA, TAXA)
   let decodificado: AudioBuffer
@@ -60,6 +60,7 @@ export async function converterParaM4a(
     throw new ErroFormato()
   }
   if (!(decodificado.duration > 0)) throw new ErroFormato()
+  if (!(await aacDisponivel())) return null
   const quadros = Math.ceil(decodificado.duration * TAXA)
 
   // Mono em 44,1 kHz (o contexto offline mistura os canais e reamostra).
@@ -271,64 +272,4 @@ function montarM4a(quadros: Uint8Array[], asc: Uint8Array, totalAmostras: number
     o += q.length
   }
   return out
-}
-
-/* ─── Faststart sem recodificar (memo do celular com moov no fim) ──────── */
-
-const CONTEINERES = new Set(["moov", "trak", "mdia", "minf", "stbl"])
-
-/**
- * Move o índice (moov) para logo depois do ftyp e corrige os deslocamentos
- * (stco/co64). Devolve o próprio arquivo se já está em faststart, ou null se
- * não for MP4/M4A. Funciona em qualquer navegador (só reorganiza bytes).
- */
-export async function garantirFaststart(arquivo: File): Promise<File | null> {
-  const buf = new Uint8Array(await arquivo.arrayBuffer())
-  const dv = new DataView(buf.buffer)
-  const nome = (o: number) => String.fromCharCode(buf[o + 4], buf[o + 5], buf[o + 6], buf[o + 7])
-  const caixas: { tipo: string; ini: number; tam: number }[] = []
-  for (let o = 0; o + 8 <= buf.length; ) {
-    let tam = dv.getUint32(o)
-    if (tam === 1) tam = Number(dv.getBigUint64(o + 8))
-    else if (tam === 0) tam = buf.length - o
-    if (tam < 8) return null
-    caixas.push({ tipo: nome(o), ini: o, tam })
-    o += tam
-  }
-  if (caixas[0]?.tipo !== "ftyp") return null
-  const iMoov = caixas.findIndex((c) => c.tipo === "moov")
-  const iMdat = caixas.findIndex((c) => c.tipo === "mdat")
-  if (iMoov < 0 || iMdat < 0) return null
-  if (iMoov < iMdat) return arquivo
-
-  const moov = caixas[iMoov]
-  const novoMoov = buf.slice(moov.ini, moov.ini + moov.tam)
-  const dm = new DataView(novoMoov.buffer)
-  const corrigir = (ini: number, fim: number) => {
-    for (let o = ini; o + 8 <= fim; ) {
-      const tam = dm.getUint32(o)
-      if (tam < 8) return
-      const t = String.fromCharCode(novoMoov[o + 4], novoMoov[o + 5], novoMoov[o + 6], novoMoov[o + 7])
-      if (CONTEINERES.has(t)) corrigir(o + 8, o + tam)
-      else if (t === "stco") {
-        const n = dm.getUint32(o + 12)
-        for (let k = 0; k < n; k++) dm.setUint32(o + 16 + 4 * k, dm.getUint32(o + 16 + 4 * k) + moov.tam)
-      } else if (t === "co64") {
-        const n = dm.getUint32(o + 12)
-        for (let k = 0; k < n; k++) {
-          const p = o + 16 + 8 * k
-          dm.setBigUint64(p, dm.getBigUint64(p) + BigInt(moov.tam))
-        }
-      }
-      o += tam
-    }
-  }
-  corrigir(8, moov.tam)
-
-  const ftyp = caixas[0]
-  const partes: BlobPart[] = [buf.slice(0, ftyp.tam), novoMoov]
-  caixas.forEach((c, i) => {
-    if (i !== 0 && i !== iMoov) partes.push(buf.slice(c.ini, c.ini + c.tam))
-  })
-  return new File(partes, arquivo.name.replace(/\.[^.]+$/, "") + ".m4a", { type: "audio/mp4" })
 }

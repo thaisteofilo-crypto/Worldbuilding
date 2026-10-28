@@ -22,7 +22,7 @@ interface Mensagem {
 const FALHOU = "O mundo não respondeu agora. Tente de novo em instantes."
 const DEMOROU = "O mundo demorou demais para responder. Tente de novo."
 /** Sem resposta completa em 20 s, a espera vira erro com "Tentar de novo". */
-export const TEMPO_LIMITE_MS = 20_000
+const TEMPO_LIMITE_MS = 20_000
 
 /** Lê o corpo SSE (`data: {"delta": "…"}`) e chama `aoReceber` a cada pedaço. */
 async function lerStream(res: Response, aoReceber: (texto: string) => void): Promise<boolean> {

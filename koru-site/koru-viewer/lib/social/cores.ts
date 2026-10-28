@@ -13,7 +13,6 @@ export const HEX = {
   "mist-50": "#f0f3ee",
   "mist-100": "#edf0e9",
   "mist-200": "#d2ddd2",
-  white: "#ffffff",
   coral: "#e06861",
   pinho: "#578e80",
   amarelo: "#f7eb8b",

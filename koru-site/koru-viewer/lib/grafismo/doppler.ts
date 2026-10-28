@@ -88,7 +88,7 @@ function mistura(a: string, b: string, t: number): string {
 }
 
 /** Contraste mínimo do topo das listras sobre o fundo claro (forma legível). */
-export const CONTRASTE_MIN_LISTRA = 1.25
+const CONTRASTE_MIN_LISTRA = 1.25
 
 /**
  * Par de hex do degradê [topo, base]. Quando a cor A é clara demais sobre o

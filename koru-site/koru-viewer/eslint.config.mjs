@@ -75,6 +75,19 @@ const eslintConfig = defineConfig([
       "no-restricted-syntax": "off",
     },
   },
+  {
+    // <img> é a escolha certa aqui (PERF-04): o Satori (ImageResponse) só
+    // aceita <img>, e o grafismo SVG usa <picture>/<source> por breakpoint,
+    // que next/image não cobre (e SVG não passa pelo otimizador).
+    files: [
+      "components/koru/grafismo-doppler.tsx",
+      "lib/audio/capa-som.tsx",
+      "lib/social/layouts.tsx",
+    ],
+    rules: {
+      "@next/next/no-img-element": "off",
+    },
+  },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:

@@ -174,7 +174,6 @@ function Grafismo({ peca, lado, x, y, poeira = true }: { peca: Peca; lado: numbe
   // margem: false = o desenho cobre a área inteira (emenda 07: de ponta a ponta)
   const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, poeira, margem: false })
   return (
-    // eslint-disable-next-line @next/next/no-img-element -- Satori: só <img>
     <img
       src={dataUri(svg)}
       alt=""

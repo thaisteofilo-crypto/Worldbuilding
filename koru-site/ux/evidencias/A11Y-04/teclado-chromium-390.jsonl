@@ -71,3 +71,5 @@
 {"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
 {"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
 {"tarefa":"6. fazer login","ok":true,"url":"/entrar","anuncio":"E-mail ou senha não conferem. Confira e tente de novo.","focoEm":"input:","so":"keyboard.type/press"}
+{"tarefa":"1. abrir uma história pelo índice","passos":5,"destino":"/livro/01"}
+{"tarefa":"3. tocar, pausar e avançar o áudio","ok":false,"motivo":"sem botão Ouvir nesta rota"}

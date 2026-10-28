@@ -27,7 +27,7 @@ const VERSAO_GRAFISMO = "3"
 
 const fmt = (r: number) => String(Math.round(Math.min(4, Math.max(0.5, r)) * 20) / 20)
 
-export function urlGrafismo(chave: string, proporcao = 1): string {
+function urlGrafismo(chave: string, proporcao = 1): string {
   const r = fmt(proporcao)
   return `/grafismo/${chave}${r === "1" ? "" : `.r${r}`}.m0.svg?v=${VERSAO_GRAFISMO}`
 }
@@ -48,7 +48,6 @@ export function GrafismoDoppler({
   const base = typeof proporcao === "number" ? proporcao : proporcao.base
   const lg = typeof proporcao === "number" ? null : proporcao.lg
   const img = (
-    // eslint-disable-next-line @next/next/no-img-element -- SVG estático; next/image não otimiza SVG
     <img
       src={urlGrafismo(chave, base)}
       alt=""

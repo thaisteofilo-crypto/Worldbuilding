@@ -44,7 +44,8 @@ export function BotaoPlay({ grande = false, className }: { grande?: boolean; cla
   const titulo = (atual ?? pagina)?.obra.titulo ?? ""
   const tocando = estado === "tocando"
   const carregando = estado === "carregando"
-  const rotulo = carregando ? "Carregando o áudio" : tocando ? "Pausar" : `Ouvir ${titulo}`
+  // Carregando já é "tocando" para quem aperta: o rótulo diz a ação (pausar), o estado vai junto (AUD-02).
+  const rotulo = carregando ? "Pausar (carregando o áudio)" : tocando ? "Pausar" : `Ouvir ${titulo}`
   return (
     <button
       type="button"

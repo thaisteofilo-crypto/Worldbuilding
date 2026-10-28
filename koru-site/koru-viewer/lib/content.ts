@@ -128,20 +128,6 @@ export async function readMarkdownFresh(relativePath: string): Promise<DocConten
   return readMarkdown(relativePath)
 }
 
-export function livroChapters(): { capitulo: string }[] {
-  const livroDir = path.join(REPO_ROOT, "livro")
-  if (!fs.existsSync(livroDir)) return []
-  const files = fs.readdirSync(livroDir)
-  const chapters = files
-    .filter((f) => /^capitulo-\d+/.test(f) && f.endsWith(".md"))
-    .map((f) => f.match(/^capitulo-(\d+)/)?.[1])
-    .filter((c): c is string => c !== undefined)
-    .sort((a, b) => parseInt(a) - parseInt(b))
-  const hasEpilogo = files.includes("epilogo.md")
-  const slugs = hasEpilogo ? [...chapters, "epilogo"] : chapters
-  return slugs.map((s) => ({ capitulo: s }))
-}
-
 export function contoSlugs(): { personagem: string }[] {
   const contosDir = path.join(REPO_ROOT, "contos")
   if (!fs.existsSync(contosDir)) return []

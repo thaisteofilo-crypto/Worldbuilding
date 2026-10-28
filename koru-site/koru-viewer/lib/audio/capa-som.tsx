@@ -23,7 +23,6 @@ export async function responderCapaSom(request: Request, slug: string): Promise<
   return new ImageResponse(
     (
       <div style={{ display: "flex", width: lado, height: lado, background: FUNDO }}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- Satori: só <img> */}
         <img src={dataUri(svg)} alt="" width={lado} height={lado} />
       </div>
     ),
