@@ -5,7 +5,7 @@
  * fundo claro. Só obras publicadas entram.
  */
 
-import Image from "next/image"
+import { Imagem as Image } from "@/components/ui/imagem"
 import Link from "next/link"
 
 import type { Obra } from "@/lib/contracts"

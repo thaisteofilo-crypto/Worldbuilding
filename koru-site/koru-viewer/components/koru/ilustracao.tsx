@@ -1,4 +1,4 @@
-import Image from "next/image"
+import { Imagem as Image } from "@/components/ui/imagem"
 import { ImageSquareIcon } from "@phosphor-icons/react/dist/ssr/ImageSquare"
 
 import type { ImagemObra } from "@/lib/contracts"

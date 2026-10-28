@@ -1,5 +1,5 @@
 import type { MDXComponents } from "mdx/types"
-import Image from "next/image"
+import { Imagem as Image } from "@/components/ui/imagem"
 import type { ReactNode } from "react"
 import React from "react"
 

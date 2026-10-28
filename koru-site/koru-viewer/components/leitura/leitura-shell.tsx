@@ -30,6 +30,7 @@ import { RotuloObra, personagemDaObra } from "@/components/leitura/rotulo-capitu
 import { PainelLeitura } from "@/components/leitura/painel-leitura"
 import { DicaMundo } from "@/components/mundo/dica-mundo"
 import { CromoLeitura } from "@/components/leitura/cromo-leitura"
+import { CorpoAdiado } from "@/components/ui/corpo-adiado"
 import styles from "@/components/leitura/leitura.module.css"
 
 export interface ItemSumario {
@@ -116,20 +117,23 @@ export async function LeituraShell({
         )}
       </header>
 
-      <div className="site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-12">
-        <div data-slot="leitura-corpo" className={styles.corpo}>
-          {children}
+      {/* PERF-02: corpo e flutuantes num boundary próprio; capa e título vão no HTML inicial. */}
+      <CorpoAdiado>
+        <div className="site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-12">
+          <div data-slot="leitura-corpo" className={styles.corpo}>
+            {children}
+          </div>
+          <aside aria-label="Sumário e áudio" className="hidden lg:block">
+            <PainelFixo>
+              <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" oferta={oferta} />
+            </PainelFixo>
+          </aside>
         </div>
-        <aside aria-label="Sumário e áudio" className="hidden lg:block">
-          <PainelFixo>
-            <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" oferta={oferta} />
-          </PainelFixo>
-        </aside>
-      </div>
 
-      {fim}
+        {fim}
 
-      <CromoLeitura obra={obra} itens={sumario} oferta={oferta} extras={extras} />
+        <CromoLeitura obra={obra} itens={sumario} oferta={oferta} extras={extras} />
+      </CorpoAdiado>
     </article>
   )
 }

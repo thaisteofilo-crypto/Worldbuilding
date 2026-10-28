@@ -1,0 +1,40 @@
+/*
+ * Parágrafo do esqueleto de leitura (HEU-02) num elemento só: as 4 linhas
+ * (20px, espaço de 10px, larguras 100/100/91,67/60%) são 4 fundos mist-100.
+ * Mesmo desenho das 4 <Skeleton> de antes, com ~1/4 dos bytes: o fallback do
+ * loading.tsx conta no tamanho do shell, e o React só manda a capa e o título
+ * no HTML inicial se o shell couber em ~12,8 KB (PERF-02).
+ */
+.paragrafo {
+  height: 110px;
+  background-image:
+    linear-gradient(var(--color-mist-100), var(--color-mist-100)),
+    linear-gradient(var(--color-mist-100), var(--color-mist-100)),
+    linear-gradient(var(--color-mist-100), var(--color-mist-100)),
+    linear-gradient(var(--color-mist-100), var(--color-mist-100));
+  background-repeat: no-repeat;
+  background-size:
+    100% 20px,
+    100% 20px,
+    91.6667% 20px,
+    60% 20px;
+  background-position:
+    0 0,
+    0 30px,
+    0 60px,
+    0 90px;
+  animation: pulsar 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Mesmo pulso de animate-pulse (Tailwind). */
+@keyframes pulsar {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paragrafo {
+    animation: none;
+  }
+}

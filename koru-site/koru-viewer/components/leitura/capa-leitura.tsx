@@ -5,7 +5,7 @@
  * texto caberem na primeira tela (390×844 e 320×568). Decorativa.
  */
 
-import Image from "next/image"
+import { Imagem as Image } from "@/components/ui/imagem"
 
 import type { ImagemObra, Obra } from "@/lib/contracts"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"

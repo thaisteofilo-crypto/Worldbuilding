@@ -9,12 +9,13 @@
  */
 
 import type { ReactNode } from "react"
-import Image from "next/image"
+import { Imagem as Image } from "@/components/ui/imagem"
 import Link from "next/link"
 import { CaretDownIcon } from "@phosphor-icons/react/ssr"
 
 import type { ImagemObra } from "@/lib/contracts"
 import { Button } from "@/components/ui/button"
+import { CorpoAdiado } from "@/components/ui/corpo-adiado"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { FICHAS, type Ficha as DadosFicha } from "@/components/lore/fichas"
@@ -105,7 +106,8 @@ export function Ficha({ ficha, imagem, temConto, de }: FichaProps) {
         </div>
       </div>
 
-      {/* O resto, recolhido */}
+      {/* O resto, recolhido. PERF-02: num boundary próprio, para a capa e o nome irem no HTML inicial. */}
+      <CorpoAdiado fallback={null}>
       <section
         aria-label={`Sobre ${ficha.nome}`}
         className="px-[18px] pb-24 pt-2 md:col-span-6 md:col-start-7 md:px-0 md:pb-0"
@@ -141,6 +143,7 @@ export function Ficha({ ficha, imagem, temConto, de }: FichaProps) {
           Todos os personagens
         </Link>
       </section>
+      </CorpoAdiado>
     </article>
   )
 }

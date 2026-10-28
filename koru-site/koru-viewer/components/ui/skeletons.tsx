@@ -1,4 +1,5 @@
 import { Skeleton, SkeletonContainer } from "@/components/ui/skeleton"
+import styles from "@/components/ui/skeletons.module.css"
 
 /*
  * Esqueletos de página (HEU-02): #EDF0E9 (bg-mist-100), nas proporções reais
@@ -17,12 +18,7 @@ export function SkeletonLeitura({ rotulo = "Carregando o texto" }: { rotulo?: st
       <div className="site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-12">
         <div className="mx-auto flex w-full max-w-[31em] flex-col gap-7">
           {Array.from({ length: 4 }, (_, i) => (
-            <div key={i} className="flex flex-col gap-2.5">
-              <Skeleton className="h-5 w-full" />
-              <Skeleton className="h-5 w-full" />
-              <Skeleton className="h-5 w-11/12" />
-              <Skeleton className="h-5 w-3/5" />
-            </div>
+            <div key={i} aria-hidden="true" className={styles.paragrafo} />
           ))}
         </div>
         <div className="hidden flex-col gap-3 lg:flex">

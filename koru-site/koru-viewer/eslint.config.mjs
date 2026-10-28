@@ -83,6 +83,8 @@ const eslintConfig = defineConfig([
       "components/koru/grafismo-doppler.tsx",
       "lib/audio/capa-som.tsx",
       "lib/social/layouts.tsx",
+      // PERF-03: substituto de next/image renderizado no servidor.
+      "components/ui/imagem.tsx",
     ],
     rules: {
       "@next/next/no-img-element": "off",

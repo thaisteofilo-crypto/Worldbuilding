@@ -45,6 +45,18 @@ const csp = [
   .filter(Boolean)
   .join("; ")
 
+// Módulos pequenos usados por quase toda entrada do cliente (ver webpack() abaixo).
+// O caminho é normalizado para "/" antes do teste (Windows usa "\").
+const BASE_COMPARTILHADA = new RegExp(
+  [
+    "/components/ui/button\\.tsx$",
+    "/koru-viewer/lib/utils\\.ts$",
+    "/node_modules/(@radix-ui/react-(slot|compose-refs)|class-variance-authority|tailwind-merge|clsx)/",
+    "/node_modules/@phosphor-icons/react/dist/lib/",
+    "/node_modules/next/dist/(shared/lib/(lazy-dynamic|app-dynamic|router/utils|utils\\.js)|api/app-dynamic|client/(app-dir/link|use-merged-ref)|server/app-render/(async-local-storage|work-async-storage))",
+  ].join("|")
+)
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Build isolado para medição (PERF-01): NEXT_DIST_DIR=.next/perf não colide
@@ -80,6 +92,27 @@ const nextConfig = {
   },
   turbopack: {
     root: __dirname,
+  },
+  /*
+   * PERF-03: o splitChunks do Next só separa módulos compartilhados acima de
+   * 20 KB; abaixo disso eles são copiados em cada entrada. Button + Slot +
+   * cva + cn, o next/link e o carregador de next/dynamic apareciam 3 ou 4
+   * vezes no JS inicial do leitor (um por error.tsx/not-found.tsx/layout).
+   * Aqui vão para um chunk só, baixado uma vez. Só no cliente de produção.
+   */
+  webpack(config, { isServer, dev }) {
+    const grupos = config.optimization?.splitChunks?.cacheGroups
+    if (!isServer && !dev && grupos) {
+      grupos.koruBase = {
+        name: "koru-base",
+        chunks: "all",
+        priority: 35,
+        enforce: true,
+        reuseExistingChunk: true,
+        test: (m) => BASE_COMPARTILHADA.test((m.nameForCondition?.() || "").replace(/\\/g, "/")),
+      }
+    }
+    return config
   },
   // Índices sem página própria levam à seção do Mundo (MUN-03).
   async redirects() {

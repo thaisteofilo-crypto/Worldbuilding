@@ -74,7 +74,7 @@ export function GrafismoDoppler({
         height={Math.round(400 / base)}
         loading={prioridade ? "eager" : "lazy"}
         fetchPriority={prioridade && primeira ? "high" : undefined}
-        decoding="async"
+        decoding={prioridade && primeira ? undefined : "async"}
         className={cn("block size-full object-cover", extra)}
       />
     )

@@ -18,6 +18,7 @@ import { getCatalogo } from "@/lib/data/catalog"
 import { ComecePorAqui, Hero } from "@/components/home"
 import { SecoesDaHome } from "@/components/home/secoes"
 import { getSiteContent } from "@/lib/site-content"
+import { CorpoAdiado } from "@/components/ui/corpo-adiado"
 
 export const metadata: Metadata = {
   title: { absolute: "Korú" },
@@ -39,13 +40,16 @@ export default async function HomePage() {
         contos={CATALOGO.contos.filter(publicada)}
         mundo={publicada(MUNDO) ? MUNDO : null}
       />
-      <ComecePorAqui />
-      <SecoesDaHome
-        biblia={CATALOGO.biblia.filter(publicada)}
-        contos={CATALOGO.contos.filter(publicada)}
-        livro={CATALOGO.livro.filter(publicada)}
-        conteudo={conteudo}
-      />
+      {/* PERF-02: seções abaixo da dobra num boundary próprio; o hero vai no HTML inicial. */}
+      <CorpoAdiado fallback={null}>
+        <ComecePorAqui />
+        <SecoesDaHome
+          biblia={CATALOGO.biblia.filter(publicada)}
+          contos={CATALOGO.contos.filter(publicada)}
+          livro={CATALOGO.livro.filter(publicada)}
+          conteudo={conteudo}
+        />
+      </CorpoAdiado>
     </div>
   )
 }
