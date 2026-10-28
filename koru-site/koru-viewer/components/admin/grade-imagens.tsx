@@ -70,7 +70,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
       const { arquivada } = await chamar("DELETE", { uso, chave })
       setPrevias((p) => ({ ...p, [chave]: null }))
       router.refresh()
-      toast.sucesso("Imagem tirada. Volta a capa gerada.", { desfazer: () => void desfazer(chave, arquivada ?? null) })
+      toast.sucesso("Imagem arquivada. Volta a capa gerada.", { desfazer: () => void desfazer(chave, arquivada ?? null) })
     } catch (e) {
       toast.erro((e as Error).message)
     } finally {
@@ -155,7 +155,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
             </label>
             {previa && (
               <Button variant="secundaria" size="compacto" className="self-start" onClick={() => tirar(item.chave)}>
-                Tirar imagem
+                Arquivar imagem
               </Button>
             )}
           </li>

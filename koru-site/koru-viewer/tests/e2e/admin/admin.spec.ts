@@ -349,8 +349,8 @@ function desfazerDoAviso(page: Page, texto: string | RegExp) {
 const PROJETOS = ["chromium-390", "chromium-1440", "webkit-390", "webkit-1440"]
 
 test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
-  for (const uso of ["capa", "personagem"] as const) {
-    test(`imagem (${uso}): tirar arquiva e Desfazer devolve`, async ({ page }, info) => {
+  for (const uso of ["capa", "personagem", "home"] as const) {
+    test(`imagem (${uso}): Arquivar e Desfazer devolve`, async ({ page }, info) => {
       test.setTimeout(90_000)
       await page.goto(`/admin/arquivo/imagens/${uso}`)
       await page.waitForLoadState("networkidle")
@@ -358,10 +358,10 @@ test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
       const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
       await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
-      await item.getByRole("button", { name: "Tirar imagem" }).click()
-      await expect(page.getByText("Imagem tirada. Volta a capa gerada.")).toBeVisible()
-      await expect(item.getByRole("button", { name: "Tirar imagem" })).toHaveCount(0)
-      await desfazerDoAviso(page, "Imagem tirada").click()
+      await item.getByRole("button", { name: "Arquivar imagem" }).click()
+      await expect(page.getByText("Imagem arquivada. Volta a capa gerada.")).toBeVisible()
+      await expect(item.getByRole("button", { name: "Arquivar imagem" })).toHaveCount(0)
+      await desfazerDoAviso(page, "Imagem arquivada").click()
       // Offline não há URL pública: a grade volta ao que o servidor diz.
       await expect(page.getByText("Desfeito.")).toBeVisible()
     })
@@ -396,7 +396,7 @@ test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
     await expect(estado).toContainText("Publicado")
     const area = page.locator('section[aria-labelledby="audio-titulo"]')
     await area.getByRole("button", { name: "Tirar do ar" }).click()
-    await expect(page.getByText("Áudio saiu do ar.")).toBeVisible()
+    await expect(page.getByText("Áudio saiu do ar. A versão fica arquivada.")).toBeVisible()
     await expect(estado).not.toContainText("Publicado")
     await desfazerDoAviso(page, "Áudio saiu do ar.").click()
     await expect(page.getByText("Desfeito.")).toBeVisible()
@@ -420,7 +420,10 @@ test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
       }
     }
     for (const p of pastas) varrer(path.join(raiz, p))
-    expect(achados).toEqual([])
+    // Única exceção: exclusão definitiva, só de Arquivados e atrás do diálogo nominal.
+    expect(achados.map((a) => a.split(path.sep).join("/"))).toEqual(["app/admin/_lib/excluir-definitivo.ts"])
+    const chamadores = fs.readFileSync(path.join(raiz, "app/admin/_lib/textos.ts"), "utf8")
+    expect(chamadores).toMatch(/estado !== "arquivado"[\s\S]*excluirDefinitivo\(/)
   })
 })
 

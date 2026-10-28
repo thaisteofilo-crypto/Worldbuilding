@@ -261,7 +261,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     const r = await seguro(acaoPublicarAudio(slug, null, null))
     if (!r.ok) return toast.erro(r.erro)
     setFase(versao ? { tipo: "pronto", versao } : { tipo: "vazio" })
-    toast.sucesso("Áudio saiu do ar.", {
+    toast.sucesso("Áudio saiu do ar. A versão fica arquivada.", {
       desfazer: async () => {
         const volta = await seguro(acaoPublicarAudio(slug, versao, null))
         if (!volta.ok) return toast.erro(volta.erro)

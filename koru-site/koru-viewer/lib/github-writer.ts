@@ -161,3 +161,21 @@ export async function readContentFile(
   const decoded = Buffer.from(data.content, "base64").toString("utf-8")
   return { content: decoded, path: data.path }
 }
+
+/** Apaga um arquivo de content/ no repo (exclusão definitiva do admin, HEU-03). */
+export async function deleteContentFile(args: {
+  relPath: string
+  message: string
+}): Promise<{ ok: true } | { ok: false; error: string }> {
+  const cfg = getGitHubConfig()
+  if (!cfg) return { ok: false, error: "GITHUB_* envs not configured" }
+  const resolved = await resolveFile(args.relPath)
+  if (!resolved) return { ok: true } // já não existe: nada a apagar
+  const res = await fetch(`${API}/repos/${cfg.owner}/${cfg.repo}/contents/${encodeURI(resolved.path)}`, {
+    method: "DELETE",
+    headers: { ...headers(cfg), "Content-Type": "application/json" },
+    body: JSON.stringify({ message: args.message, sha: resolved.sha, branch: cfg.branch }),
+  })
+  if (!res.ok) return { ok: false, error: `GitHub API ${res.status}: ${(await res.text()).slice(0, 300)}` }
+  return { ok: true }
+}

@@ -9,6 +9,7 @@ import type { EstadoEditorial, Obra, TipoObra } from "@/lib/contracts"
 import { readMarkdownFresh } from "@/lib/content"
 import { definirEstado, getCatalogo, getObra } from "@/lib/data/catalog"
 import { isGitHubConfigured, writeContentFile } from "@/lib/github-writer"
+import { excluirDefinitivo } from "./excluir-definitivo"
 import { CORES_OBRA } from "@/lib/characters"
 import { isOffline } from "@/lib/offline"
 import { revalidatePublicSite } from "@/lib/revalidate"
@@ -238,5 +239,8 @@ export async function excluirTexto(slug: string): Promise<Resultado> {
     memoria().excluidos.add(slug)
     return { ok: true, valor: undefined }
   }
-  return { ok: false, erro: "A exclusão definitiva ainda não está ligada no servidor." }
+  // Caminho real (só para arquivados, já checado acima): arquivo + linha do catálogo.
+  const r = await excluirDefinitivo(slug, texto.caminho, resolverLocal)
+  if (r.ok) revalidatePublicSite()
+  return r
 }
