@@ -7,7 +7,7 @@ import "server-only"
  */
 
 import { isOffline } from "@/lib/offline"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 export interface ImagemGaleria {
   nome: string
@@ -27,7 +27,7 @@ const BUCKET = "gallery"
 const META = ".prompts.json"
 
 /** "cena-rimba-ngozi.jpg" → "Cena rimba ngozi"; nomes gerados viram "Cena do Akwu". */
-export function altDoNome(nome: string): string {
+function altDoNome(nome: string): string {
   const base = nome.replace(/\.[^.]+$/, "").replace(/[-_]+/g, " ").trim()
   if (!base || /^cena \d+$/i.test(base) || /^\d+$/.test(base)) return "Cena do Akwu"
   return base.charAt(0).toUpperCase() + base.slice(1)
@@ -65,7 +65,7 @@ function amostras(): Galeria {
 export async function getGaleria(): Promise<Galeria> {
   if (isOffline()) return amostras()
 
-  const admin = createAdminClient()
+  const admin = createAdminDb()
   const [lista, meta] = await Promise.all([
     admin.storage.from(BUCKET).list("", { sortBy: { column: "created_at", order: "desc" } }),
     admin.storage.from(BUCKET).download(META),

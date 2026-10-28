@@ -22,12 +22,8 @@ const BUCKET = "audio"
 const VALIDADE_URL_S = 6 * 60 * 60
 const CACHE_S = 5 * 60 * 60
 const SLUG = /^(livro|contos|biblia)\/[a-z0-9-]+$/
-/** Acima disso o envio precisa ser TUS (resumable). */
-export const LIMITE_UPLOAD_SIMPLES = 6 * 1024 * 1024
 /** Tamanho máximo aceito para um arquivo de narração. */
-export const LIMITE_AUDIO_BYTES = 200 * 1024 * 1024
-/** Cabeçalho de cache dos arquivos de áudio (caminho imutável). */
-export const CACHE_CONTROL_AUDIO = "31536000"
+const LIMITE_AUDIO_BYTES = 200 * 1024 * 1024
 
 function mapaValido(mapa: Json | null): MapaParagrafos | null {
   if (!Array.isArray(mapa)) return null
@@ -90,7 +86,7 @@ export async function getFaixa(slug: string): Promise<FaixaAudio | null> {
   }
 }
 
-export interface UploadAudio {
+interface UploadAudio {
   /** Endpoint TUS assinado. */
   url: string
   /** Caminho versionado de destino: audio/<doc>/<versão>.m4a */
@@ -133,7 +129,7 @@ export async function prepararUploadAudio(slug: string): Promise<UploadAudio | n
   return { url: `https://${host}/storage/v1/upload/resumable`, caminho, versao }
 }
 
-export type ResultadoAudio =
+type ResultadoAudio =
   | { ok: true; id: string; duracao: number }
   | { ok: false; mensagem: string }
 
@@ -229,7 +225,7 @@ export async function finalizarUploadAudio(slug: string, versao: number): Promis
 }
 
 /** Publica a versão (arquiva a anterior sem cortar quem está ouvindo). Só admin. */
-export async function publicarAudio(id: string, mapa: MapaParagrafos | null = null): Promise<boolean> {
+async function publicarAudio(id: string, mapa: MapaParagrafos | null = null): Promise<boolean> {
   await requireAdmin()
   if (isOffline() || !supabaseConfigurado()) return false
   const db = createAdminDb()
@@ -239,4 +235,46 @@ export async function publicarAudio(id: string, mapa: MapaParagrafos | null = nu
   if (error || !faixa) return false
   revalidarAudio(faixa.slug)
   return true
+}
+
+/**
+ * Publica a versão `versao` do áudio da obra, ou tira o áudio do ar com
+ * `null` (P8, contrato pedido pela P5 para "Publicar áudio" e "Tirar do ar").
+ * Devolve a versão que estava no ar antes, para o "Desfazer". Só admin.
+ */
+export async function publicarFaixa(
+  slug: string,
+  versao: number | null,
+  mapa: MapaParagrafos | null = null
+): Promise<{ ok: true; anterior: number | null } | { ok: false }> {
+  await requireAdmin()
+  if (!SLUG.test(slug) || isOffline() || !supabaseConfigurado()) return { ok: false }
+  const db = createAdminDb()
+  const { data: noAr } = await db
+    .from("audio_tracks")
+    .select("versao")
+    .eq("slug", slug)
+    .eq("estado", "publicada")
+    .maybeSingle()
+  const anterior = noAr?.versao ?? null
+
+  if (versao === null) {
+    const { error } = await db
+      .from("audio_tracks")
+      .update({ estado: "arquivada" })
+      .eq("slug", slug)
+      .eq("estado", "publicada")
+    if (error) return { ok: false }
+    revalidarAudio(slug)
+    return { ok: true, anterior }
+  }
+
+  const { data: faixa } = await db
+    .from("audio_tracks")
+    .select("id")
+    .eq("slug", slug)
+    .eq("versao", versao)
+    .maybeSingle()
+  if (!faixa || !(await publicarAudio(faixa.id, mapa))) return { ok: false }
+  return { ok: true, anterior }
 }

@@ -19,7 +19,7 @@ interface NoHast {
   children?: NoHast[]
 }
 
-export function rehypeParagrafos() {
+function rehypeParagrafos() {
   return (arvore: NoHast) => {
     let n = 0
     const visitar = (no: NoHast) => {

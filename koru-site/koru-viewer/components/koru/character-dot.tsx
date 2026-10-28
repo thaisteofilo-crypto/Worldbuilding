@@ -9,7 +9,7 @@ import { coresDoPersonagem } from "@/lib/characters"
  * obrigatória no tipo. Por padrão o nome entra só para leitor de tela; use
  * `mostrarNome` quando o nome também deve aparecer ao lado.
  */
-export interface CharacterDotProps extends Omit<React.ComponentProps<"span">, "children"> {
+interface CharacterDotProps extends Omit<React.ComponentProps<"span">, "children"> {
   /** Nome acessível (ex.: "Amara"). Obrigatório. */
   label: string
   /** Slug do personagem; a cor vem de lib/characters.ts. */

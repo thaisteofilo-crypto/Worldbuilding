@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 
-export interface EntrarFormProps {
+interface EntrarFormProps {
   criar: boolean
   destino: string
   erroInicial: string | null

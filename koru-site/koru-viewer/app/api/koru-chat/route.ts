@@ -33,7 +33,7 @@ import { createAdminDb } from "@/lib/supabase/admin"
 const MODEL = "gemini-2.5-flash"
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:streamGenerateContent?alt=sse`
 
-const CONTENT_ROOT = path.resolve(path.join(process.cwd(), "content"))
+const CONTENT_ROOT = path.resolve(path.join(/*turbopackIgnore: true*/ process.cwd(), "content"))
 const SESSION_COOKIE = "koru-chat-session"
 const SESSION_MAX_AGE = 60 * 60 * 24 * 90 // 90 dias
 const CURRENT_COOKIE = "koru-chat-current"

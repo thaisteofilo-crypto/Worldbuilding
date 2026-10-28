@@ -10,6 +10,8 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 
 **Emenda 2 (2026-10-27, autora):** editor no padrão Google Docs e admin mais fácil de entender e configurar. Ver ADM-05 e ADM-06 (a matriz passa a ter 70 critérios; aprovação exige ≥69 com nota ≥9).
 
+**Emenda 4 (2026-10-27, autora):** todos os ícones vêm da biblioteca Phosphor (https://phosphoricons.com/, pacote `@phosphor-icons/react`, imports por ícone e uso no servidor via `@phosphor-icons/react/dist/ssr`). Peso padrão `regular`; `bold` só em estado ativo. `lucide-react` e `@hugeicons/*` saem do projeto. Para IDV ≥9, o grep por `lucide-react|@hugeicons` precisa dar 0 resultados, e todo ícone sozinho precisa ter `aria-label` ou texto visível.
+
 **Emenda 3 (2026-10-27, autora):** o grafismo oficial passa a ser a **Série Doppler**, com a mesma estrutura e as mesmas cores (Figma node 25:60), e cada card tem uma variação única gerada. Ela SUBSTITUI a capa granulada em IDV-05 e onde mais a capa granulada aparecer (cards, aberturas, player, OG, templates sociais). A especificação completa, a paleta com os contrastes ≥7:1 e o mapa obra→modelo estão em `ux/07-identidade-doppler.md`. Para nota ≥9 em IDV-05: (a) 0 ocorrências de capa granulada; (b) todo card com Doppler único, testado por hash; (c) fidelidade dos 8 modelos-base aos SVGs oficiais com diff <10%; (d) texto sobre preto e sobre papel ≥7:1; (e) SVG ≤60 KB e sem JS no cliente; (f) templates sociais e OG na estrutura do cartaz Doppler; (g) grão/ruído switch-lit presente sobre 100% dos grafismos (ver §Ruído do 07).
 
 ---

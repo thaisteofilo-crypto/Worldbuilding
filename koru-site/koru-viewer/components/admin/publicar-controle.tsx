@@ -28,7 +28,7 @@ import { dataCurta, localSaoPauloParaIso, rotuloEstado, sugestaoAgendamento } fr
  * com diálogo que nomeia o texto.
  */
 
-export interface PublicarControleProps {
+interface PublicarControleProps {
   slug: string
   titulo: string
   href: string

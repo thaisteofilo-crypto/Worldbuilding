@@ -8,7 +8,7 @@ import { Ilustracao, type NomeIlustracao } from "@/components/koru/ilustracao"
  * Uma ilustração em traço, uma frase e no máximo uma ação. Nada mais.
  */
 
-export interface EstadoTelaProps {
+interface EstadoTelaProps {
   ilustracao: NomeIlustracao
   /** A frase da tela (vira o h1). */
   frase: string

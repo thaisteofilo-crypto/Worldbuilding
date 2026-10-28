@@ -34,7 +34,7 @@ const MiniPlayer = dynamic(() => import("@/components/audio/mini-player").then((
   ssr: false,
 })
 
-export const ALTURA_PLAYER = 64
+const ALTURA_PLAYER = 64
 
 export function AudioRoot() {
   const ref = React.useRef<HTMLAudioElement>(null)

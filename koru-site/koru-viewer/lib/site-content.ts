@@ -4,7 +4,6 @@ import { getCatalogo } from "./data/catalog"
 import { readLocalState } from "./local-state"
 import { isOffline } from "./offline"
 import { publishKey, serializePublishConfig, type PublishConfig } from "./document-publish"
-import { statusKey } from "./document-status"
 import { createAdminDb, supabaseConfigurado } from "./supabase/admin"
 
 /*
@@ -48,7 +47,7 @@ const DEFAULTS: Record<string, string> = {
 }
 
 /** Prefixos aceitos no banco (espelha o check de site_content). */
-export const CHAVES_HOME = /^(hero|section|footer|home)\.[a-z0-9_.-]+$/
+const CHAVES_HOME = /^(hero|section|footer|home)\.[a-z0-9_.-]+$/
 
 function comoPublishConfig(estado: string, publicarEm: string | null): PublishConfig {
   if (estado === "no_ar") return { state: "published", at: null }
@@ -117,15 +116,4 @@ export async function getSiteContent(): Promise<Record<string, string>> {
 
 export function get(content: Record<string, string>, key: string): string {
   return content[key] ?? DEFAULTS[key] ?? ""
-}
-
-/** Etapa de escrita (antigo status.*) derivada do catálogo, para o admin antigo. */
-export async function getEtapas(): Promise<Record<string, string>> {
-  if (isOffline() || !supabaseConfigurado()) return {}
-  const saida: Record<string, string> = {}
-  try {
-    const { data } = await createAdminDb().from("documents_catalog").select("caminho, etapa")
-    for (const l of data ?? []) if (l.etapa) saida[statusKey(l.caminho)] = l.etapa
-  } catch {}
-  return saida
 }

@@ -8,7 +8,8 @@ import "server-only"
  * Só lê content/ (somente leitura).
  */
 
-import { characters, isCharacterSlug } from "@/lib/characters"
+import { isCharacterSlug } from "@/lib/characters"
+import { FICHAS } from "@/components/lore/fichas"
 import { readMarkdown } from "@/lib/content"
 import { obraPorSlug } from "@/lib/navigation"
 
@@ -24,7 +25,7 @@ function semMarcacao(s: string): string {
 }
 
 /** Primeira frase em prosa do markdown, até MAX_FRASE caracteres. */
-export function primeiraFrase(markdown: string): string | null {
+function primeiraFrase(markdown: string): string | null {
   const paragrafos = markdown.replace(/^﻿/, "").split(/\n\s*\n/)
   for (const bruto of paragrafos) {
     const p = bruto.trim()
@@ -71,7 +72,7 @@ export function resolverPeca(chave: string): Peca | null {
       peca.frase = "Korú nasceu de uma pergunta: e se a memória tivesse peso físico?"
     } else if (base.chave.startsWith("personagens/")) {
       const nome = base.chave.split("/")[1]
-      if (isCharacterSlug(nome)) peca.frase = characters[nome].quote || null
+      if (isCharacterSlug(nome)) peca.frase = FICHAS[nome].frase
     } else {
       const caminho = obraPorSlug(base.chave)?.caminho
       if (caminho) {

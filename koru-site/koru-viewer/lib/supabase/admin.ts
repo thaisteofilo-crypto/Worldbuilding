@@ -5,7 +5,7 @@ import { isOffline } from "@/lib/offline"
 import type { Database } from "./database.types"
 import { createOfflineClient } from "./offline"
 
-export type AdminClient = SupabaseClient<Database>
+type AdminClient = SupabaseClient<Database>
 
 /**
  * Cliente tipado com service role (ignora a RLS). Só no servidor (SEG-01) e
@@ -22,15 +22,6 @@ export function createAdminDb(): AdminClient {
   return createClient<Database>(url, chave, {
     auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
   })
-}
-
-/**
- * @deprecated Transição da onda 1: o admin antigo (P5) ainda usa tabelas e
- * colunas que o banco novo não tem (documents, exec_sql, user_agent). Código
- * novo usa createAdminDb(). A P8 apaga este export quando não houver import.
- */
-export function createAdminClient(): SupabaseClient {
-  return createAdminDb() as unknown as SupabaseClient
 }
 
 /** true quando o servidor tem as chaves do Supabase (ou está offline em dev). */

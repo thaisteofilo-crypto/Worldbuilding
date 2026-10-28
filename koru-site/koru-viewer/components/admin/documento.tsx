@@ -29,7 +29,7 @@ const ESPERA_MS = 2000
 
 type Salvamento = "salvo" | "pendente" | "salvando" | "erro"
 
-export interface DocumentoProps {
+interface DocumentoProps {
   slug: string
   titulo: string
   corpo: string

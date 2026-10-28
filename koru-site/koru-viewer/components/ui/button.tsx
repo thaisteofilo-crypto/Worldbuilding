@@ -98,7 +98,7 @@ function resolverTamanho(s: TamanhoBotao | TamanhoLegado | null | undefined): Ta
   return (TAMANHO_LEGADO as Record<string, TamanhoBotao>)[s] ?? (s as TamanhoBotao)
 }
 
-export interface ButtonProps
+interface ButtonProps
   extends Omit<React.ComponentProps<"button">, "onClick">,
     Omit<VariantProps<typeof buttonVariants>, "variant" | "size"> {
   variant?: VarianteBotao | VarianteLegada

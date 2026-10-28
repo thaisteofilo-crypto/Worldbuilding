@@ -27,50 +27,24 @@ const MUTANTES: readonly Metodo[] = ["POST", "PUT", "PATCH", "DELETE"]
 
 /* Inventário em código. Toda rota de app/api precisa estar aqui. */
 const ROTAS: Record<string, Regra> = {
-  "admin/conversas/[id]/toggle-hidden": { acesso: { POST: "admin" }, motivo: "moderação" },
-  "admin/leads": { acesso: { GET: "admin" }, motivo: "dados de contas" },
-  analytics: { acesso: { GET: "admin" }, motivo: "painel do admin" },
-  "analyze-emotion": { acesso: { POST: "admin" }, motivo: "IA (custo)" },
-  "analyze-universe": { acesso: { POST: "admin" }, motivo: "IA (custo)" },
+  "admin/conversas/[id]": { acesso: { PATCH: "admin" }, motivo: "moderação de conversas" },
+  "admin/imagens": { acesso: { POST: "admin", DELETE: "admin", PATCH: "admin" }, motivo: "trocar, tirar e restaurar imagens" },
   "auth/google": { acesso: { GET: "publica" }, motivo: "login" },
-  "auth/logout": { acesso: { POST: "publica" }, motivo: "sair da própria conta" },
   "auth/preferencias": { acesso: { GET: "publica", PATCH: "publica" }, motivo: "opt-out da própria conta (RLS)" },
   "auth/register": { acesso: { POST: "publica" }, motivo: "cadastro sem poder de escrita" },
   "auth/sign-out": { acesso: { POST: "publica" }, motivo: "sair da própria conta" },
   "auth/user-login": { acesso: { POST: "publica" }, motivo: "login" },
-  banners: { acesso: { GET: "publica", POST: "admin", DELETE: "admin" }, motivo: "imagens da home" },
-  "card-images": { acesso: { GET: "publica", POST: "admin", DELETE: "admin" }, motivo: "capas" },
-  "characters/image": { acesso: { GET: "publica", POST: "admin", DELETE: "admin" }, motivo: "retratos" },
-  characters: { acesso: { GET: "publica", POST: "admin", PATCH: "admin", DELETE: "admin" }, motivo: "fichas" },
-  chat: { acesso: { POST: "admin" }, motivo: "IA do admin (custo)" },
-  docs: { acesso: { GET: "publica" }, motivo: "lista de textos" },
-  documents: { acesso: { GET: "admin", PATCH: "admin", DELETE: "admin" }, motivo: "legado do admin" },
-  "documents/upload": { acesso: { POST: "admin" }, motivo: "legado do admin" },
   e: { acesso: { POST: "publica", GET: "publica", DELETE: "publica" }, motivo: "ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)" },
-  editor: { acesso: { GET: "admin", PUT: "admin" }, motivo: "edição de texto" },
-  "editor/upload": { acesso: { POST: "admin" }, motivo: "mídia do editor" },
-  "gallery/metadata": { acesso: { GET: "publica", POST: "admin", DELETE: "admin" }, motivo: "galeria" },
-  gallery: { acesso: { GET: "publica", POST: "admin", DELETE: "admin" }, motivo: "galeria" },
-  "image-positions": { acesso: { GET: "publica", POST: "admin" }, motivo: "enquadramento" },
-  "koru-chat/history/[id]": { acesso: { GET: "publica" }, motivo: "conversa da própria sessão (cookie)" },
-  "koru-chat/history": { acesso: { GET: "publica" }, motivo: "conversas da própria sessão (cookie)" },
-  "koru-chat/new-conversation": { acesso: { POST: "publica" }, motivo: "só limpa um cookie" },
   "koru-chat": { acesso: { POST: "publica" }, motivo: "chat público com limite (429 na 21ª em 10 min)" },
-  "media-images": { acesso: { GET: "publica" }, motivo: "imagens públicas" },
-  projects: { acesso: { GET: "admin", POST: "admin", PATCH: "admin", DELETE: "admin" }, motivo: "admin" },
   revalidate: { acesso: { POST: "segredo" }, motivo: "pg_cron (Bearer) ou admin" },
   search: { acesso: { GET: "publica" }, motivo: "busca" },
   settings: { acesso: { GET: "admin", POST: "admin" }, motivo: "chaves do admin" },
   "settings/test": { acesso: { POST: "admin" }, motivo: "IA (custo)" },
-  "setup-buckets": { acesso: { POST: "admin" }, motivo: "a apagar (P5)" },
   "site-content": { acesso: { GET: "publica", PATCH: "admin" }, motivo: "textos da home" },
-  "suggest-tasks": { acesso: { POST: "admin" }, motivo: "IA (custo)" },
-  tasks: { acesso: { GET: "admin", POST: "admin", PATCH: "admin", PUT: "admin", DELETE: "admin" }, motivo: "admin" },
 }
 
 /* Rotas públicas que mudam algo: justificadas uma a uma acima. */
 const PUBLICAS_MUTANTES = new Set([
-  "auth/logout:POST",
   "auth/preferencias:PATCH",
   "auth/register:POST",
   "auth/sign-out:POST",
@@ -78,7 +52,6 @@ const PUBLICAS_MUTANTES = new Set([
   "e:POST",
   "e:DELETE",
   "koru-chat:POST",
-  "koru-chat/new-conversation:POST",
 ])
 
 const RAIZ_API = path.join(process.cwd(), "app", "api")
@@ -124,7 +97,8 @@ for (const arquivo of arquivos) {
     if (acesso === "publica" && MUTANTES.includes(m) && !PUBLICAS_MUTANTES.has(`${chave}:${m}`)) {
       falhas.push(`rota mutante pública sem justificativa: ${m} /api/${chave}`)
     }
-    if (acesso === "admin" && !/requireAdmin\(/.test(fonte)) {
+    // exigirAdmin() (lib/production-guard.ts) é o requireAdmin() com a resposta pronta.
+    if (acesso === "admin" && !/(requireAdmin|exigirAdmin)\(/.test(fonte)) {
       falhas.push(`sem requireAdmin(): ${m} /api/${chave}`)
     }
     if (acesso === "segredo" && !/segredoDeRevalidacaoConfere\(/.test(fonte)) {

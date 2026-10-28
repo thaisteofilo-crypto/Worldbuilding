@@ -113,8 +113,3 @@ export function definirOptOut(optOut: boolean): void {
     headers: { "content-type": "application/json" },
   }).catch(() => {})
 }
-
-/** Estado atual do opt-out neste aparelho. */
-export function medicaoDesligada(): boolean {
-  return typeof window !== "undefined" && desligado()
-}

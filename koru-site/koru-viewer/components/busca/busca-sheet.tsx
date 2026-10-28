@@ -13,12 +13,12 @@ import * as React from "react"
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { BuscaCampo } from "@/components/busca/busca-campo"
 
-export interface BuscaSheetProps {
+interface BuscaSheetProps {
   aberto: boolean
   aoMudar: (aberto: boolean) => void
 }
 
-export function BuscaSheet({ aberto, aoMudar }: BuscaSheetProps) {
+function BuscaSheet({ aberto, aoMudar }: BuscaSheetProps) {
   return (
     <Dialog open={aberto} onOpenChange={aoMudar}>
       <DialogContent
@@ -50,7 +50,7 @@ function estaDigitando(alvo: EventTarget | null): boolean {
 }
 
 /** Atalhos "/" e Ctrl+K (⌘K) para abrir a busca. */
-export function useAtalhoBusca(abrir: () => void) {
+function useAtalhoBusca(abrir: () => void) {
   React.useEffect(() => {
     function aoTeclar(e: KeyboardEvent) {
       if (e.defaultPrevented) return

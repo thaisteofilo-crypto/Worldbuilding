@@ -35,7 +35,7 @@ export interface ItemSumario {
   titulo: string
 }
 
-export interface LeituraShellProps {
+interface LeituraShellProps {
   obra: Obra
   /** Título exibido no h1. */
   titulo: string

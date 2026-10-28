@@ -12,14 +12,14 @@ import { isOffline } from "@/lib/offline"
  * content/ nem no banco. Reiniciar o servidor zera tudo.
  */
 
-export interface TextoCriado {
+interface TextoCriado {
   slug: string
   tipo: TipoObra
   titulo: string
   criadoEm: string
 }
 
-export interface AudioMemoria {
+interface AudioMemoria {
   versao: number
   nome: string
   duracao: number
@@ -28,7 +28,7 @@ export interface AudioMemoria {
   enviadoEm: string
 }
 
-export interface ImagemMemoria {
+interface ImagemMemoria {
   nome: string
   arquivada: boolean
   em: string

@@ -10,7 +10,7 @@ import type { IdParagrafo, MapaParagrafos } from "@/lib/contracts"
  * Atraso de exibição: a leitora percebe mais o destaque atrasado do que o
  * adiantado (04 §a.5), então o parágrafo novo acende ~100ms antes.
  */
-export const ADIANTAMENTO_S = 0.1
+const ADIANTAMENTO_S = 0.1
 
 /** Parágrafo sendo narrado no instante `t` (segundos), ou null. */
 export function paragrafoNoTempo(mapa: MapaParagrafos | null, t: number): IdParagrafo | null {

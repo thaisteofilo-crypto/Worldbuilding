@@ -11,7 +11,7 @@ import * as React from "react"
 import { cn } from "@/lib/utils"
 import { VELOCIDADES, ciclarVelocidade, useAudio } from "@/components/audio/audio-store"
 
-export function rotuloVelocidade(v: number): string {
+function rotuloVelocidade(v: number): string {
   return `${String(v).replace(".", ",")}×`
 }
 

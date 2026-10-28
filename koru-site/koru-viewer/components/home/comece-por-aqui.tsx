@@ -14,7 +14,7 @@ import { CharacterDot } from "@/components/koru/character-dot"
 import { Carrossel } from "./carrossel"
 import { corDaBolinha, formaDe, tituloCurto, varianteDaCapa } from "./rotulos"
 
-export interface ComecePorAquiProps {
+interface ComecePorAquiProps {
   /** 4 a 5 obras em ordem de leitura. */
   obras: readonly Obra[]
 }

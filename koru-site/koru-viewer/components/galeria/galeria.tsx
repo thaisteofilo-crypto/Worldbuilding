@@ -9,7 +9,7 @@
 
 import * as React from "react"
 import Image from "next/image"
-import { ChevronLeft, ChevronRight } from "lucide-react"
+import { CaretLeftIcon, CaretRightIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { Segmented } from "@/components/ui/segmented"
@@ -137,10 +137,10 @@ function Lightbox({
             {total > 1 && (
               <>
                 <Button variant="secundaria" size="icone" aria-label="Imagem anterior" onClick={() => ir(-1)}>
-                  <ChevronLeft aria-hidden="true" className="size-5" />
+                  <CaretLeftIcon aria-hidden="true" className="size-5" />
                 </Button>
                 <Button variant="secundaria" size="icone" aria-label="Próxima imagem" onClick={() => ir(1)}>
-                  <ChevronRight aria-hidden="true" className="size-5" />
+                  <CaretRightIcon aria-hidden="true" className="size-5" />
                 </Button>
               </>
             )}

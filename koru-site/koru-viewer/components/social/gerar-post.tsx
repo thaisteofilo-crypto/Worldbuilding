@@ -12,7 +12,7 @@
  */
 
 import * as React from "react"
-import { Download, Link2, Share } from "lucide-react"
+import { DownloadSimpleIcon, ExportIcon, LinkSimpleIcon } from "@phosphor-icons/react"
 
 import type { Obra } from "@/lib/contracts"
 import { Button } from "@/components/ui/button"
@@ -33,7 +33,7 @@ import {
 import { linkComUtm } from "@/lib/social/utm"
 import { cn } from "@/lib/utils"
 
-export interface GerarPostProps {
+interface GerarPostProps {
   obra: Obra
 }
 
@@ -186,7 +186,7 @@ export function GerarPost({ obra }: GerarPostProps) {
     <Sheet open={aberto} onOpenChange={setAberto}>
       <SheetTrigger asChild>
         <Button variant="secundaria" size="compacto">
-          <Share aria-hidden="true" />
+          <ExportIcon aria-hidden="true" />
           Gerar post
         </Button>
       </SheetTrigger>
@@ -232,17 +232,17 @@ export function GerarPost({ obra }: GerarPostProps) {
         <div className="flex flex-col gap-2.5 px-[18px] sm:flex-row">
           {compartilhar ? (
             <Button className="sm:flex-1" onClick={compartilharTres}>
-              <Share aria-hidden="true" />
+              <ExportIcon aria-hidden="true" />
               Compartilhar
             </Button>
           ) : (
             <Button className="sm:flex-1" onClick={() => baixar(ORDEM_FORMATOS)}>
-              <Download aria-hidden="true" />
+              <DownloadSimpleIcon aria-hidden="true" />
               Baixar os três
             </Button>
           )}
           <Button variant="secundaria" className="sm:flex-1" onClick={copiarLink}>
-            <Link2 aria-hidden="true" />
+            <LinkSimpleIcon aria-hidden="true" />
             Copiar link
           </Button>
         </div>
@@ -302,7 +302,7 @@ function Previa({ formato, src, onBaixar }: { formato: FormatoPeca; src: string;
         <figcaption className="text-ui font-semibold uppercase tracking-[0.1em]">{nome}</figcaption>
       </figure>
       <Button variant="secundaria" size="compacto" onClick={onBaixar} aria-label={`Baixar ${nome}`}>
-        <Download aria-hidden="true" />
+        <DownloadSimpleIcon aria-hidden="true" />
         Baixar
       </Button>
     </li>

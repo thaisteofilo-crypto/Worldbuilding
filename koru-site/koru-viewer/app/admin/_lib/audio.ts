@@ -11,7 +11,7 @@ import { memoria } from "./memoria"
  * memória do processo guarda os envios de teste.
  */
 
-export interface AudioDoTexto {
+interface AudioDoTexto {
   /** Faixa no ar, se houver. `url` só existe quando a P6 assina a leitura. */
   publicada: { versao: number; duracao: number; url: string | null } | null
 }

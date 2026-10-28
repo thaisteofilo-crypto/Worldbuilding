@@ -4,9 +4,6 @@
  * Só para Server Components (a LeituraShell busca a faixa no servidor).
  */
 export { LeituraShell } from "./leitura-shell"
-export type { LeituraShellProps, ItemSumario } from "./leitura-shell"
-export { Sumario } from "./sumario"
-export type { SumarioProps } from "./sumario"
+export type { ItemSumario } from "./leitura-shell"
 export { FimDeTexto } from "./fim-de-texto"
-export type { FimDeTextoProps } from "./fim-de-texto"
 export { mdxComponents } from "@/components/koru/mdx-components"

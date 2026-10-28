@@ -6,7 +6,7 @@
  * já está carregada, o mini-player ocupa o lugar dele.
  */
 
-import { Headphones } from "lucide-react"
+import { HeadphonesIcon } from "@phosphor-icons/react"
 
 import { FloatingButton } from "@/components/ui/floating-button"
 import { tocar, useAudio } from "@/components/audio/audio-store"
@@ -17,7 +17,7 @@ export function OuvirBotao() {
   if (atual?.faixa.id === pagina.faixa.id && estado !== "parado") return null
   return (
     <FloatingButton label={`Ouvir ${pagina.obra.titulo}`} data-slot="ouvir" onClick={() => tocar(pagina)}>
-      <Headphones aria-hidden="true" />
+      <HeadphonesIcon aria-hidden="true" />
     </FloatingButton>
   )
 }

@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { BookOpen, Headphones } from "lucide-react"
+import { BookOpenIcon, HeadphonesIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { Segmented } from "@/components/ui/segmented"
@@ -67,10 +67,10 @@ export function Primitivos() {
         />
         <div className="flex gap-2.5">
           <FloatingButton label="Sumário">
-            <BookOpen aria-hidden="true" />
+            <BookOpenIcon aria-hidden="true" />
           </FloatingButton>
           <FloatingButton label="Ouvir">
-            <Headphones aria-hidden="true" />
+            <HeadphonesIcon aria-hidden="true" />
           </FloatingButton>
         </div>
       </section>

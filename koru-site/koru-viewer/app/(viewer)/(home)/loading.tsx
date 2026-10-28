@@ -1,14 +1,13 @@
 import { Skeleton, SkeletonContainer } from "@/components/ui/skeleton"
 
 /*
- * Carregando a home (P1): skeleton nas proporções reais da página —
- * cabeçalho com fio, título, ilustração 2.66:1, frase, botão, carrossel de
+ * Carregando a home (P1): skeleton nas proporções reais da página
+ * (o cabeçalho vem do layout do leitor): título, ilustração 2.66:1, frase, botão, carrossel de
  * capas 2:3 e linhas do índice. Sem spinner (HEU-02).
  */
 export default function CarregandoHome() {
   return (
     <SkeletonContainer aria-label="Carregando a biblioteca">
-      <div className="h-[var(--header-h)] border-b border-ink" />
       <div className="site-container flex flex-col items-center pt-8 pb-14 sm:pt-12 md:pt-[72px] md:pb-24">
         <Skeleton className="h-11 w-40 md:h-[50px] md:w-56" />
         <Skeleton className="mt-5 aspect-[2.66] w-full max-w-[640px] md:mt-8" />

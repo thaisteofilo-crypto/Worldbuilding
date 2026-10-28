@@ -19,26 +19,26 @@
 import * as React from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Menu } from "lucide-react"
+import { ListIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { MenuSheet } from "@/components/nav/menu-sheet"
 import { useConta } from "@/components/nav/use-conta"
 import { BuscaGlobal } from "@/components/busca/busca-sheet"
 
-export interface SiteHeaderProps {
+interface SiteHeaderProps {
   /** "padrao": 3 portas + conta. "compacto" (leituras): marca, menu e conta. */
   modo?: "padrao" | "compacto"
 }
 
-export const PORTAS = [
+const PORTAS = [
   { href: "/livro/01", rotulo: "Livro", prefixo: "/livro" },
   { href: "/contos/amara", rotulo: "Contos", prefixo: "/contos" },
   { href: "/mundo", rotulo: "Mundo", prefixo: "/mundo" },
 ] as const
 
 /** Rotas de leitura, que usam o cabeçalho compacto. */
-export function ehLeitura(pathname: string): boolean {
+function ehLeitura(pathname: string): boolean {
   return /^\/(livro|contos|biblia)\/[^/]+/.test(pathname)
 }
 
@@ -119,7 +119,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
                   !compacto && "md:hidden"
                 )}
               >
-                <Menu aria-hidden="true" className="size-5" />
+                <ListIcon aria-hidden="true" className="size-5" />
                 <span className={compacto ? "max-md:sr-only" : "sr-only"}>Menu</span>
               </button>
             }

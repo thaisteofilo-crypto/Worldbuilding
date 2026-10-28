@@ -2,7 +2,7 @@
 
 import type { MapaParagrafos } from "@/lib/contracts"
 import { requireAdmin } from "@/lib/auth/require-admin"
-import { prepararUploadAudio } from "@/lib/data/audio"
+import { finalizarUploadAudio, prepararUploadAudio, publicarFaixa } from "@/lib/data/audio"
 import { isOffline } from "@/lib/offline"
 import { revalidatePublicSite } from "@/lib/revalidate"
 import type { Resultado } from "./textos"
@@ -16,7 +16,7 @@ import { proximaVersaoTeste, publicarTeste, registrarEnvioTeste } from "./audio"
 
 const SEM_ACESSO = "Só a autora pode fazer isso. Entre com a sua conta e tente de novo."
 
-export type PreparoEnvio =
+type PreparoEnvio =
   | { modo: "tus"; url: string; caminho: string; versao: number }
   | { modo: "teste"; versao: number }
 
@@ -40,9 +40,13 @@ export async function acaoAudioEnviado(slug: string, versao: number, nome: strin
   } catch {
     return { ok: false, erro: SEM_ACESSO }
   }
-  if (isOffline()) registrarEnvioTeste(slug, versao, nome, duracao)
-  // Em produção a P6 registra a faixa ao fim do upload e prepara o arquivo.
-  return { ok: true, valor: undefined }
+  if (isOffline()) {
+    registrarEnvioTeste(slug, versao, nome, duracao)
+    return { ok: true, valor: undefined }
+  }
+  // Confere o arquivo no Storage (M4A faststart, ≤ 200 MB) e marca "pronto".
+  const conferido = await finalizarUploadAudio(slug, versao)
+  return conferido.ok ? { ok: true, valor: undefined } : { ok: false, erro: conferido.mensagem }
 }
 
 /** Publica `versao` (null tira o áudio do ar). Devolve a versão que estava no ar. */
@@ -60,7 +64,10 @@ export async function acaoPublicarAudio(
     const anterior = publicarTeste(slug, versao, mapa)
     return { ok: true, valor: { anterior } }
   }
-  // Pedido registrado para a P6/P8: função de contrato `publicarFaixa(slug, versao, mapa)`.
+  const feito = await publicarFaixa(slug, versao, mapa)
+  if (!feito.ok) {
+    return { ok: false, erro: "Não deu para mudar o áudio agora. Tente de novo em instantes." }
+  }
   revalidatePublicSite()
-  return { ok: false, erro: "A publicação de áudio ainda não está ligada no servidor. Tente de novo mais tarde." }
+  return { ok: true, valor: { anterior: feito.anterior } }
 }

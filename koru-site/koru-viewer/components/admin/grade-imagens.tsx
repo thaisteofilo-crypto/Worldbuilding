@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils"
  * toques. Sem imagem, aparece a capa gerada (é ela que o leitor mostra).
  */
 
-export interface ItemGrade {
+interface ItemGrade {
   chave: string
   titulo: string
   cores: readonly [string, string]

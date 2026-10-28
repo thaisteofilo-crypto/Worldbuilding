@@ -2,7 +2,7 @@
 
 import * as React from "react"
 import { Dialog as SheetPrimitive } from "radix-ui"
-import { X } from "lucide-react"
+import { XIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { useInertBackground } from "@/components/ui/use-inert-background"
@@ -22,10 +22,6 @@ function Sheet(props: React.ComponentProps<typeof SheetPrimitive.Root>) {
 
 function SheetTrigger(props: React.ComponentProps<typeof SheetPrimitive.Trigger>) {
   return <SheetPrimitive.Trigger data-slot="sheet-trigger" {...props} />
-}
-
-function SheetClose(props: React.ComponentProps<typeof SheetPrimitive.Close>) {
-  return <SheetPrimitive.Close data-slot="sheet-close" {...props} />
 }
 
 function SheetPortal(props: React.ComponentProps<typeof SheetPrimitive.Portal>) {
@@ -52,7 +48,7 @@ const LADOS: Record<LadoSheet, string> = {
   left: "inset-y-0 left-0 h-dvh w-[min(85vw,24rem)] pl-[env(safe-area-inset-left)]",
 }
 
-export interface SheetContentProps extends React.ComponentProps<typeof SheetPrimitive.Content> {
+interface SheetContentProps extends React.ComponentProps<typeof SheetPrimitive.Content> {
   side?: LadoSheet
   /** "clara" (papel, padrão) ou "escura" (#1C1C1C: menu). */
   superficie?: "clara" | "escura"
@@ -99,7 +95,7 @@ function SheetContent({
               escura ? "text-paper hover:bg-ink" : "text-ink hover:bg-mist-100"
             )}
           >
-            <X aria-hidden="true" className="size-5" />
+            <XIcon aria-hidden="true" className="size-5" />
             <span className="sr-only">{rotuloFechar}</span>
           </SheetPrimitive.Close>
         )}
@@ -110,10 +106,6 @@ function SheetContent({
 
 function SheetHeader({ className, ...props }: React.ComponentProps<"div">) {
   return <div data-slot="sheet-header" className={cn("flex flex-col gap-1 px-[18px] pt-5 pr-16", className)} {...props} />
-}
-
-function SheetFooter({ className, ...props }: React.ComponentProps<"div">) {
-  return <div data-slot="sheet-footer" className={cn("mt-auto flex flex-col gap-2 px-[18px] pb-2", className)} {...props} />
 }
 
 function SheetTitle({ className, ...props }: React.ComponentProps<typeof SheetPrimitive.Title>) {
@@ -130,4 +122,4 @@ function SheetDescription({ className, ...props }: React.ComponentProps<typeof S
   return <SheetPrimitive.Description data-slot="sheet-description" className={cn("text-ui", className)} {...props} />
 }
 
-export { Sheet, SheetTrigger, SheetClose, SheetPortal, SheetOverlay, SheetContent, SheetHeader, SheetFooter, SheetTitle, SheetDescription }
+export { Sheet, SheetTrigger,    SheetContent, SheetHeader,  SheetTitle, SheetDescription }

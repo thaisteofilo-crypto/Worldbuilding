@@ -1,11 +1,12 @@
 import "server-only"
 
 import type { UsoImagem } from "@/lib/contracts"
-import { CORES_OBRA, characters, characterOrder, coresDoPersonagem } from "@/lib/characters"
+import { CORES_OBRA, characterOrder, coresDoPersonagem } from "@/lib/characters"
+import { FICHAS } from "@/components/lore/fichas"
 import { CATALOGO } from "@/lib/navigation"
 import { isOffline } from "@/lib/offline"
-import { createAdminClient } from "@/lib/supabase/admin"
-import { chaveImagem, memoria } from "./memoria"
+import { createAdminDb } from "@/lib/supabase/admin"
+import { memoria } from "./memoria"
 
 /*
  * Imagens do site num lugar só (ADM-03): capas, personagens, home e galeria.
@@ -30,7 +31,7 @@ export const TITULO_USO: Record<UsoImagem, string> = {
   galeria: "Galeria",
 }
 
-export interface ItemImagem {
+interface ItemImagem {
   chave: string
   titulo: string
   /** Cores da capa gerada (fallback). */
@@ -53,7 +54,7 @@ async function arquivosNoBucket(uso: UsoImagem): Promise<Map<string, string>> {
   const mapa = new Map<string, string>()
   if (isOffline()) return mapa
   try {
-    const admin = createAdminClient()
+    const admin = createAdminDb()
     const { data } = await admin.storage.from(BUCKET[uso]).list("", { limit: 1000 })
     const base = process.env.NEXT_PUBLIC_SUPABASE_URL
     for (const f of data ?? []) {
@@ -81,7 +82,7 @@ export async function itensDe(uso: UsoImagem): Promise<ItemImagem[]> {
   if (uso === "personagem") {
     return characterOrder.map((slug) => ({
       chave: slug,
-      titulo: characters[slug]?.name ?? slug,
+      titulo: FICHAS[slug].nome,
       cores: coresDoPersonagem(slug)?.capa ?? CORES_OBRA.mundo,
       url: url(slug),
     }))
@@ -96,13 +97,6 @@ export async function itensDe(uso: UsoImagem): Promise<ItemImagem[]> {
     }
   }
   return [...chaves].map((chave) => ({ chave, titulo: chave.replace(/-/g, " "), cores: CORES_OBRA.mundo, url: url(chave) }))
-}
-
-/** Offline: a chave tem imagem enviada nesta sessão? */
-export function temImagemTeste(uso: UsoImagem, chave: string) {
-  if (!isOffline()) return false
-  const m = memoria().imagens.get(chaveImagem(uso, chave))
-  return Boolean(m && !m.arquivada)
 }
 
 export function ehUso(v: string): v is UsoImagem {

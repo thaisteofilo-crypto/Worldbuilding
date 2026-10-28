@@ -13,7 +13,7 @@
 
 import * as React from "react"
 import Link from "next/link"
-import { Headphones, LoaderCircle, Pause, Play, RotateCcw, RotateCw } from "lucide-react"
+import { ArrowClockwiseIcon, ArrowCounterClockwiseIcon, CircleNotchIcon, HeadphonesIcon, PauseIcon, PlayIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -58,11 +58,11 @@ export function BotaoPlay({ grande = false, className }: { grande?: boolean; cla
       )}
     >
       {carregando ? (
-        <LoaderCircle aria-hidden="true" className={cn("size-5", styles.girando)} />
+        <CircleNotchIcon aria-hidden="true" className={cn("size-5", styles.girando)} />
       ) : tocando ? (
-        <Pause aria-hidden="true" className="size-5" fill="currentColor" />
+        <PauseIcon aria-hidden="true" className="size-5" />
       ) : (
-        <Play aria-hidden="true" className="ml-0.5 size-5" fill="currentColor" />
+        <PlayIcon aria-hidden="true" className="ml-0.5 size-5" />
       )}
     </button>
   )
@@ -72,10 +72,10 @@ export function BotoesSalto() {
   return (
     <>
       <button type="button" onClick={() => pular(-SALTO)} aria-label="Voltar 15 segundos" className={iconeRedondo}>
-        <RotateCcw aria-hidden="true" className="size-5" />
+        <ArrowCounterClockwiseIcon aria-hidden="true" className="size-5" />
       </button>
       <button type="button" onClick={() => pular(SALTO)} aria-label="Avançar 15 segundos" className={iconeRedondo}>
-        <RotateCw aria-hidden="true" className="size-5" />
+        <ArrowClockwiseIcon aria-hidden="true" className="size-5" />
       </button>
     </>
   )
@@ -101,7 +101,7 @@ function Trilho() {
   )
 }
 
-export interface PlayerSumarioProps {
+interface PlayerSumarioProps {
   variante?: "painel" | "sheet"
   /** Chamado depois de uma ação que leva ao texto (fecha o sheet). */
   aoIrAoTexto?: () => void
@@ -131,7 +131,7 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
           onClick={() => tocar(pagina)}
           aria-label={`Ouvir ${pagina.obra.titulo}`}
         >
-          <Headphones aria-hidden="true" />
+          <HeadphonesIcon aria-hidden="true" />
           Ouvir
         </Button>
         {temMapa && (

@@ -24,7 +24,7 @@ export type NomeIlustracao =
   | "manutencao"
   | "entrar"
 
-export interface IlustracaoProps {
+interface IlustracaoProps {
   nome: NomeIlustracao
   /** Texto alternativo; vazio ("") quando a ilustração é decorativa. */
   alt: string

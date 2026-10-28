@@ -51,7 +51,7 @@ export function geometriaCapa(slug: string, variante: "padrao" | "dissolucao" = 
   return { W, H, n, cx, cy, rx, ry, blur }
 }
 
-export interface CapaGranuladaProps {
+interface CapaGranuladaProps {
   slug: string
   /** Cor A (clara, topo): token `var(--color-*)`. */
   a: string

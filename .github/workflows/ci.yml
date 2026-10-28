@@ -1,0 +1,188 @@
+name: CI
+
+# Portão de merge do site (PERF-04). Roda em todo push e PR para `stage` e
+# `main`, inclusive nos commits do hook de auto-publish (eles sobem para
+# `stage` e passam por aqui como qualquer outro push).
+#
+# Ordem: npm ci → tipos → lint (0 avisos) → build → autorização (SEG-02) →
+# E2E (smoke + orçamento de toques + a11y) → Lighthouse CI. Em paralelo, o
+# job "banco" sobe o Supabase local: diff de tipos + pgTAP (supabase test db).
+# Meta: ≤ 12 min no total (os jobs correm em paralelo).
+#
+# Checks obrigatórios (Settings → Branches → proteção de `main` e `stage`):
+#   "CI / site", "CI / banco", "CI / e2e", "CI / lighthouse"
+# A proteção é configurada pela autora no GitHub; este arquivo não a altera.
+# Comando de referência (exige gh autenticado com permissão de admin):
+#   gh api -X PUT repos/thaisteofilo-crypto/Worldbuilding/branches/stage/protection \
+#     -F required_status_checks[strict]=true \
+#     -F "required_status_checks[contexts][]=CI / site" \
+#     -F "required_status_checks[contexts][]=CI / banco" \
+#     -F "required_status_checks[contexts][]=CI / e2e" \
+#     -F "required_status_checks[contexts][]=CI / lighthouse" \
+#     -F enforce_admins=false -F required_pull_request_reviews= -F restrictions=
+#   (repetir trocando `stage` por `main`)
+
+on:
+  push:
+    branches: [stage, main]
+    paths:
+      - "koru-site/koru-viewer/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    branches: [stage, main]
+    paths:
+      - "koru-site/koru-viewer/**"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: koru-site/koru-viewer
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+  # Sem segredos do Supabase no CI: o leitor usa o catálogo estático de
+  # content/ e o admin fica fechado (é o comportamento de produção sem banco).
+  NEXT_PUBLIC_SITE_URL: http://localhost:3100
+
+jobs:
+  site:
+    name: site
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: koru-site/koru-viewer/package-lock.json
+      - run: npm ci
+      - name: Tipos (strict)
+        run: npm run typecheck
+      - name: Lint (0 erros e 0 avisos)
+        run: npx eslint . --max-warnings=0
+      - name: Código morto (knip)
+        run: npx knip
+      - name: Sem supressões novas desde 73876f2
+        working-directory: .
+        run: |
+          base=$(git cat-file -e 73876f2 2>/dev/null && echo 73876f2 || git rev-list --max-parents=0 HEAD | tail -1)
+          n=$(git diff "$base"..HEAD -- koru-site/koru-viewer | grep -cE '^\+.*(@ts-ignore|@ts-expect-error|eslint-disable)' || true)
+          echo "supressões novas: $n"
+          test "$n" -eq 0
+      - name: Build de produção
+        run: npx next build
+      - name: Sem service_role no bundle do navegador
+        run: |
+          if grep -rIl "service_role\|SUPABASE_SERVICE_ROLE_KEY" .next/static; then
+            echo "::error::service_role apareceu em .next/static"; exit 1
+          fi
+      - name: Autorização das rotas de API (SEG-02, estático)
+        run: node --experimental-strip-types scripts/test-authz.ts
+      - name: Autorização por HTTP (anônima recebe 401/403)
+        run: |
+          npx next start -p 3100 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3100/ && break; sleep 1; done
+          curl -sf -o /dev/null http://localhost:3100/ || (cat /tmp/next.log; exit 1)
+          E2E_BASE_URL=http://localhost:3100 node --experimental-strip-types scripts/test-authz.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: next-build
+          path: |
+            koru-site/koru-viewer/.next
+            !koru-site/koru-viewer/.next/cache
+          retention-days: 1
+          include-hidden-files: true
+
+  banco:
+    name: banco
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: koru-site/koru-viewer/package-lock.json
+      - run: npm ci
+      - name: Subir Supabase local (só o necessário)
+        run: npx supabase start -x studio,imgproxy,inbucket,edge-runtime,logflare,vector,supavisor
+      - name: Diff de tipos (lib/supabase/database.types.ts igual ao banco)
+        run: |
+          npx supabase gen types typescript --local > /tmp/tipos.ts
+          diff -u lib/supabase/database.types.ts /tmp/tipos.ts
+      - name: pgTAP (supabase test db)
+        run: npx supabase test db
+      - name: Banco em memória (PGlite, idempotência dos seeds)
+        run: node scripts/testar-banco-pglite.mjs
+      - if: always()
+        run: npx supabase stop --no-backup
+
+  e2e:
+    name: e2e
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: koru-site/koru-viewer/package-lock.json
+      - run: npm ci
+      - name: Navegador do Playwright
+        run: npx playwright install --with-deps chromium
+      # KORU_OFFLINE só existe em `next dev` (guarda dura contra produção):
+      # é o modo que dá conteúdo completo e admin sem banco. O webServer do
+      # playwright.config.ts sobe o servidor sozinho na porta 3100.
+      - name: Smoke + orçamento de toques + acessibilidade
+        run: npx playwright test --project=chromium-390 --project=chromium-1440 tests/e2e/orcamento tests/a11y tests/e2e/leitura/leitura.spec.ts
+        env:
+          CI: "1"
+          KORU_OFFLINE: "1"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright
+          path: |
+            koru-site/koru-viewer/playwright-report
+            koru-site/koru-viewer/test-results
+          retention-days: 7
+
+  lighthouse:
+    name: lighthouse
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    needs: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: koru-site/koru-viewer/package-lock.json
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: next-build
+          path: koru-site/koru-viewer/.next
+      - name: Lighthouse CI (mediana de 3, assertions de PERF-01)
+        run: npx lhci autorun
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse
+          path: koru-site/koru-viewer/.lighthouseci
+          retention-days: 7

@@ -33,7 +33,7 @@ const TOPO_PX = 120
 const INTERATIVO =
   'a, button, input, select, textarea, summary, label, [role=button], [tabindex]:not([tabindex="-1"]), [data-slot=glossario-termo]'
 
-export interface CromoLeituraProps {
+interface CromoLeituraProps {
   obra: Obra
   itens: readonly ItemSumario[]
   oferta: OfertaAudio | null

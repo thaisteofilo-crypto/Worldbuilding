@@ -14,7 +14,7 @@ import type { ItemBusca, RespostaBusca } from "@/components/busca/tipos"
  * toque e "abrir em nova aba" funcionem sem JavaScript extra.
  */
 
-export interface ResultadosProps {
+interface ResultadosProps {
   idLista: string
   resposta: RespostaBusca
   /** Índice ativo na lista achatada (-1 = nenhum). */

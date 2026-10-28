@@ -3,7 +3,7 @@ import type { SupabaseClient } from "@supabase/supabase-js"
 import type { Database } from "./database.types"
 import { createOfflineClient } from "./offline"
 
-export type BrowserClient = SupabaseClient<Database>
+type BrowserClient = SupabaseClient<Database>
 
 /** Cliente do navegador (chave anon; a RLS decide o que aparece). */
 export function createClient(): BrowserClient {

@@ -3,13 +3,13 @@ import "server-only"
 import fs from "fs"
 import path from "path"
 import matter from "gray-matter"
-import { CONTOS_ITEMS } from "./navigation"
 import { isGitHubConfigured, readContentFile } from "./github-writer"
 
 // Content root: koru-site/koru-viewer/content/ — mantém os MDs dentro do
 // pacote do app, simplifica o deploy na Vercel (sem path tracing) e o admin
 // continua editando os mesmos arquivos via GitHub API.
-const REPO_ROOT = path.join(process.cwd(), "content")
+// turbopackIgnore: o conteúdo entra no bundle por outputFileTracingIncludes (next.config.mjs).
+const REPO_ROOT = path.join(/*turbopackIgnore: true*/ process.cwd(), "content")
 
 const ALLOWED_PREFIXES = [
   "biblia/",
@@ -19,7 +19,7 @@ const ALLOWED_PREFIXES = [
   "koru-workflow.md",
 ]
 
-export interface DocContent {
+interface DocContent {
   title: string
   content: string
   frontmatter: Record<string, unknown>
@@ -128,31 +128,6 @@ export async function readMarkdownFresh(relativePath: string): Promise<DocConten
   return readMarkdown(relativePath)
 }
 
-// Known biblia titles for display (manual curation for existing parts)
-const KNOWN_BIBLIA_TITLES: Record<string, string> = {
-  "parte-00": "Introdução · A Língua de Korú",
-  "parte-01": "Física · A Natureza do Akwu",
-  "parte-02": "Geografia · Ikwe e seus Lugares",
-  "parte-03": "Ecossistema · O Ciclo da Memória",
-  "parte-04": "Criaturas · Os Seres de Korú",
-  "parte-05": "Personagens · Quem Habita",
-  "parte-06": "Regras · Os 13 Acordos",
-  "parte-07": "Cultura · Como se Vive",
-  "parte-08": "Linha do Tempo · As Seis Eras",
-}
-
-export function bibliaParts(): { parte: string }[] {
-  const bibliaDir = path.join(REPO_ROOT, "biblia")
-  if (!fs.existsSync(bibliaDir)) return []
-  const files = fs.readdirSync(bibliaDir)
-  const parts = files
-    .filter((f) => /^parte-\d+/.test(f) && f.endsWith(".md"))
-    .map((f) => { const m = f.match(/^parte-(\d+)/); return m ? m[1] : null })
-    .filter((p): p is string => p !== null)
-    .sort((a, b) => parseInt(a) - parseInt(b))
-  return parts.map((n) => ({ parte: n }))
-}
-
 export function livroChapters(): { capitulo: string }[] {
   const livroDir = path.join(REPO_ROOT, "livro")
   if (!fs.existsSync(livroDir)) return []
@@ -176,72 +151,4 @@ export function contoSlugs(): { personagem: string }[] {
     .map((f) => f.replace(/^conto-/, "").replace(/\.md$/, ""))
     .sort()
     .map((s) => ({ personagem: s }))
-}
-
-// Nav item helpers — used by server components (sidebar, doc nav, home page)
-export function getBibliaItems(): { slug: string; title: string }[] {
-  const bibliaDir = path.join(REPO_ROOT, "biblia")
-  const files = fs.existsSync(bibliaDir) ? fs.readdirSync(bibliaDir) : []
-  // Manifesto comes first (standalone doc, not a parte-XX)
-  const items: { slug: string; title: string }[] = []
-  if (files.includes("manifesto.md")) {
-    items.push({ slug: "manifesto", title: "Propósito · Manifesto" })
-  }
-
-  const parts = bibliaParts().map(({ parte }) => {
-    const slug = `parte-${parte}`
-    if (KNOWN_BIBLIA_TITLES[slug]) return { slug, title: KNOWN_BIBLIA_TITLES[slug] }
-    // Extract title from filename suffix: "parte-09-nova-parte.md" → "Nova Parte"
-    const file = files.find((f) => f.startsWith(slug) && f.endsWith(".md"))
-    if (file) {
-      const suffix = file.slice(slug.length).replace(/^[-_]/, "").replace(".md", "")
-      if (suffix) {
-        const title = suffix.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ")
-        return { slug, title }
-      }
-    }
-    return { slug, title: `Parte ${parseInt(parte)}` }
-  })
-
-  // Combine: manifesto first, then parts, then reference docs
-  items.push(...parts)
-  if (files.includes("glossario-de-koru.md")) {
-    items.push({ slug: "glossario-de-koru", title: "Glossário de Korú" })
-  }
-  if (files.includes("glossario-de-lugares.md")) {
-    items.push({ slug: "glossario-de-lugares", title: "Glossário de Lugares" })
-  }
-
-  return items
-}
-
-export function getLivroItems(): { slug: string; title: string }[] {
-  return livroChapters().map(({ capitulo }) => {
-    if (capitulo === "epilogo") return { slug: capitulo, title: "Epílogo" }
-    const filename = `capitulo-${capitulo}.md`
-    const filePath = path.join(REPO_ROOT, "livro", filename)
-    try {
-      const raw = fs.readFileSync(filePath, "utf-8")
-      // Frontmatter title takes priority
-      const { data, content } = matter(raw)
-      if (typeof data.title === "string" && data.title.trim()) {
-        return { slug: capitulo, title: data.title.trim() }
-      }
-      // Match "# TITLE" or bare first line like "I, O QUE ELA É"
-      const titleMatch = content.match(/^#\s+(.+)$/m) || content.match(/^([IVX]+,.+)$/m)
-      if (titleMatch) {
-        const rawTitle = titleMatch[1].trim()
-        const title = rawTitle.replace(/^([IVX]+,?\s*)(.+)$/, (_, prefix, rest) =>
-          prefix + rest.charAt(0).toUpperCase() + rest.slice(1).toLowerCase()
-        )
-        return { slug: capitulo, title }
-      }
-    } catch {}
-    return { slug: capitulo, title: `Capítulo ${parseInt(capitulo)}` }
-  })
-}
-
-export function getContosItems(): { slug: string; title: string }[] {
-  const available = contoSlugs().map(s => s.personagem)
-  return CONTOS_ITEMS.filter(item => available.includes(item.slug))
 }

@@ -6,7 +6,7 @@ import type { UsoImagem } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
 import { erroHumano, exigirAdmin } from "@/lib/production-guard"
 import { revalidatePublicSite } from "@/lib/revalidate"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 /*
  * Trocar, tirar e restaurar imagens (ADM-03, HEU-03). Só admin (SEG-02).
@@ -23,14 +23,14 @@ function chaveSegura(chave: unknown): chave is string {
 }
 
 async function atual(uso: UsoImagem, chave: string) {
-  const admin = createAdminClient()
+  const admin = createAdminDb()
   const { data } = await admin.storage.from(BUCKET[uso]).list("", { limit: 1000 })
   const base = baseArquivo(uso, chave)
   return data?.find((f) => f.id && f.name.replace(/\.[^.]+$/, "") === base)?.name ?? null
 }
 
 async function arquivar(uso: UsoImagem, nome: string) {
-  const admin = createAdminClient()
+  const admin = createAdminDb()
   const destino = `${PASTA_ARQUIVO}/${Date.now()}-${nome}`
   const { error } = await admin.storage.from(BUCKET[uso]).move(nome, destino)
   return error ? null : destino
@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
     const arquivada = anterior ? await arquivar(uso, anterior) : null
     const ext = (arquivo.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "")
     const nome = `${baseArquivo(uso, chave)}.${ext}`
-    const admin = createAdminClient()
+    const admin = createAdminDb()
     const { error } = await admin.storage
       .from(BUCKET[uso])
       .upload(nome, new Uint8Array(await arquivo.arrayBuffer()), { contentType: arquivo.type, upsert: true })
@@ -126,7 +126,7 @@ export async function PATCH(req: NextRequest) {
     if (agora) await arquivar(uso, agora)
     if (typeof arquivada === "string" && arquivada.startsWith(`${PASTA_ARQUIVO}/`)) {
       const original = arquivada.slice(PASTA_ARQUIVO.length + 1).replace(/^\d+-/, "")
-      const { error } = await createAdminClient().storage.from(BUCKET[uso as UsoImagem]).move(arquivada, original)
+      const { error } = await createAdminDb().storage.from(BUCKET[uso as UsoImagem]).move(arquivada, original)
       if (error) return erroHumano("Não deu para desfazer. Tente de novo.", 502)
     }
     revalidatePublicSite()

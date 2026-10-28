@@ -19,7 +19,7 @@ import { CapaGranulada } from "@/components/koru/capa-granulada"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { FICHAS, type Ficha as DadosFicha } from "@/components/lore/fichas"
 
-export interface FichaProps {
+interface FichaProps {
   ficha: DadosFicha
   /** Imagem enviada pela autora (contrato P6); null usa a capa gerada. */
   imagem: ImagemObra | null

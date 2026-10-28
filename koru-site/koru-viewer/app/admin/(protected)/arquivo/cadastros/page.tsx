@@ -5,7 +5,7 @@ import { dataCurta } from "@/components/admin/estado"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { requireAdmin } from "@/lib/auth/require-admin"
 import { isOffline } from "@/lib/offline"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 export const metadata: Metadata = { title: "Cadastros" }
 
@@ -20,7 +20,7 @@ async function listarCadastros(): Promise<Cadastro[] | null> {
   await requireAdmin()
   if (isOffline()) return []
   try {
-    const { data, error } = await createAdminClient().auth.admin.listUsers({ perPage: 500 })
+    const { data, error } = await createAdminDb().auth.admin.listUsers({ perPage: 500 })
     if (error) return null
     return (data?.users ?? [])
       .map((u) => ({

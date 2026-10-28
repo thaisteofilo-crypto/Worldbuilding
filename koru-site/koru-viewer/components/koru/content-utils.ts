@@ -1,7 +1,7 @@
 // Utilitários puros compartilhados entre server (páginas, mdx-components)
 // e client. Sem dependências externas.
 
-export interface TocHeading {
+interface TocHeading {
   id: string
   text: string
   level: number
@@ -78,15 +78,9 @@ export function extractHeadings(markdown: string): TocHeading[] {
   return headings
 }
 
-/** Tempo estimado de leitura: palavras ÷ 200, arredondado para cima, mínimo 1. */
-export function estimateReadingMinutes(content: string): number {
-  const words = content.split(/\s+/).filter(Boolean).length
-  return Math.max(1, Math.ceil(words / 200))
-}
-
 /* ─── Leitura (P2) ─────────────────────────────────────────────────── */
 
-export interface TextoPreparado {
+interface TextoPreparado {
   /** Markdown do corpo, sem o título e sem resíduos acima dele. */
   corpo: string
   /** Linha curta em itálico logo abaixo do título ("A graça de receber..."). */
@@ -167,7 +161,7 @@ export function itensDoSumario(corpo: string): { id: string; titulo: string }[] 
     .map((h) => ({ id: h.id, titulo: h.text }))
 }
 
-export interface RotuloSecao {
+interface RotuloSecao {
   /** Numeral do rótulo ("I", "12"); null quando não há. */
   numeral: string | null
   /** Texto do rótulo sem o numeral (pode ser vazio: "VI."). */

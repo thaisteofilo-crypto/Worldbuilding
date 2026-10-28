@@ -14,7 +14,7 @@ import type { Obra } from "@/lib/contracts"
 import { proximoDe } from "@/lib/navigation"
 import { ProximoLink } from "@/components/leitura/proximo-link"
 
-export interface FimDeTextoProps {
+interface FimDeTextoProps {
   obra: Obra
   /** Slugs do catálogo no ar; obras fora dele são puladas. */
   publicados?: ReadonlySet<string>

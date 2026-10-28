@@ -18,7 +18,7 @@ import "server-only"
 
 const API = "https://api.github.com"
 
-export interface GitHubConfig {
+interface GitHubConfig {
   token: string
   owner: string
   repo: string
@@ -26,7 +26,7 @@ export interface GitHubConfig {
   contentPrefix: string
 }
 
-export function getGitHubConfig(): GitHubConfig | null {
+function getGitHubConfig(): GitHubConfig | null {
   const token = process.env.GITHUB_TOKEN
   const owner = process.env.GITHUB_OWNER
   const repo = process.env.GITHUB_REPO
@@ -67,7 +67,7 @@ interface GhFileInfo {
  * Retorna o caminho real do arquivo no repo (tentando match por prefixo se o
  * exato não existir) e o sha do blob atual. Retorna null se nada bater.
  */
-export async function resolveFile(
+async function resolveFile(
   relPath: string,
 ): Promise<GhFileInfo | null> {
   const cfg = getGitHubConfig()

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 import { readLocalState, writeLocalState } from "@/lib/local-state"
 import { revalidatePublicSite } from "@/lib/revalidate"
 import { erroHumano, exigirAdmin } from "@/lib/production-guard"
@@ -11,7 +11,7 @@ const CACHE_HEADERS = { "Cache-Control": "s-maxage=30, stale-while-revalidate=60
 export async function GET() {
   // Try Supabase first; fall back to local file if table doesn't exist
   try {
-    const admin = createAdminClient()
+    const admin = createAdminDb()
     const { data, error } = await admin
       .from("site_content")
       .select("key, value, updated_at")
@@ -48,7 +48,7 @@ export async function PATCH(req: NextRequest) {
   // Try Supabase
   let supabaseOk = false
   try {
-    const admin = createAdminClient()
+    const admin = createAdminDb()
     const { error } = await admin.from("site_content").upsert({ key, value }, { onConflict: "key" })
     supabaseOk = !error
   } catch {

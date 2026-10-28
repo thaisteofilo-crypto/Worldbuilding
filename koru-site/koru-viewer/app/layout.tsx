@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next"
 import "./globals.css"
 import { fontVariables } from "@/lib/fonts"
 import { cn } from "@/lib/utils"
-import { TooltipProvider } from "@/components/ui/tooltip"
 import { Toaster } from "@/components/ui/toast"
 
 function siteUrl(): URL {
@@ -44,7 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR" className={cn(fontVariables)}>
       <body className="bg-paper font-sans text-ink">
-        <TooltipProvider>{children}</TooltipProvider>
+        {children}
         <Toaster />
       </body>
     </html>

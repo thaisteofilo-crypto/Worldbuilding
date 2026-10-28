@@ -10,7 +10,7 @@ import * as React from "react"
 
 import { createClient } from "@/lib/supabase/client"
 
-export interface Conta {
+interface Conta {
   inicial: string
   nome: string
 }

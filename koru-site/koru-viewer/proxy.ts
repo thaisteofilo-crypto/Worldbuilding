@@ -24,7 +24,7 @@ const ROTA_MANUTENCAO = "/manutencao"
  * /api/e e /api/auth/* nem passam pelo proxy (matcher).
  */
 const METODOS_MUTANTES = new Set(["POST", "PUT", "PATCH", "DELETE"])
-const API_PUBLICA_MUTANTE = /^\/api\/(koru-chat|koru-chat\/new-conversation|revalidate)\/?$/
+const API_PUBLICA_MUTANTE = /^\/api\/(koru-chat|revalidate)\/?$/
 const API_LEITURA_ADMIN = /^\/api\/(admin|analytics|documents|editor|projects|settings|tasks)(\/|$)/
 
 function apiExigeAdmin(request: NextRequest): boolean {

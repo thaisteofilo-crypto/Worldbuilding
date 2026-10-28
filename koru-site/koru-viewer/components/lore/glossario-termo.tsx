@@ -14,7 +14,7 @@ import * as React from "react"
 import { getGlossaryEntry } from "@/lib/glossary"
 import { CLASSE_TERMO, GlossarioPainel } from "@/components/lore/glossario-sheet"
 
-export interface GlossarioTermoProps {
+interface GlossarioTermoProps {
   /** Termo canônico em lib/glossary.ts (ex.: "Bomi Veh"). */
   termo: string
   children: React.ReactNode

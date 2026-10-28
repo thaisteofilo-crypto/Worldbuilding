@@ -12,7 +12,7 @@ import { cache } from "react"
 import { isOffline } from "@/lib/offline"
 import { createClient } from "@/lib/supabase/server"
 
-export interface SessaoAdmin {
+interface SessaoAdmin {
   userId: string
   email: string | null
 }
@@ -63,15 +63,4 @@ export async function isAdmin(): Promise<boolean> {
   } catch {
     return false
   }
-}
-
-/**
- * Para Route Handlers: transforma AcessoNegado em resposta JSON com mensagem
- * humana (sem código na frase). Devolve null para outros erros.
- *
- *   try { await requireAdmin() } catch (e) { return respostaAcessoNegado(e) ?? erro500 }
- */
-export function respostaAcessoNegado(erro: unknown): Response | null {
-  if (!(erro instanceof AcessoNegado)) return null
-  return Response.json({ error: erro.message }, { status: erro.status })
 }

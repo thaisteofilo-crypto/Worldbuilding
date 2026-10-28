@@ -16,7 +16,7 @@ import { useId } from "react"
 import { CORES_PERSONAGEM, type CharacterSlug } from "@/lib/characters"
 import { CharacterDot } from "@/components/koru/character-dot"
 
-export interface NesteContoProps {
+interface NesteContoProps {
   /** Personagens citados no texto, na ordem de aparição. */
   personagens: readonly CharacterSlug[]
 }

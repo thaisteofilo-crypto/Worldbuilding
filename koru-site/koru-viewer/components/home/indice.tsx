@@ -19,7 +19,7 @@ import { CharacterDot } from "@/components/koru/character-dot"
 import { corDaBolinha, formaDe, rotuloDaBolinha, tituloCurto } from "./rotulos"
 import { SeloLido } from "./selo-lido"
 
-export interface IndiceProps {
+interface IndiceProps {
   obras: readonly Obra[]
   /** Slugs do catálogo já lidos (selo "lido"). */
   lidos?: readonly string[]

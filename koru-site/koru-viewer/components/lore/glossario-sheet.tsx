@@ -28,7 +28,7 @@ function assinar(aviso: () => void) {
 }
 
 /** true a partir de 768px. No servidor e antes de hidratar, mobile. */
-export function useDesktop(): boolean {
+function useDesktop(): boolean {
   return React.useSyncExternalStore(
     assinar,
     () => window.matchMedia(DESKTOP).matches,
@@ -122,7 +122,7 @@ function SheetGlossario({ entrada, gatilho }: { entrada: GlossaryEntry; gatilho:
   )
 }
 
-export interface GlossarioPainelProps {
+interface GlossarioPainelProps {
   entrada: GlossaryEntry
   /** O termo no texto (um <button>); recebe aria-expanded e aria-controls. */
   gatilho: React.ReactElement

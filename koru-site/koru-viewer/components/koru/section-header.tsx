@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils"
  * - "grande": Bricolage 800, 48 → 68px (seções da home).
  * `acoes` fica à direita (ex.: setas do carrossel, só ≥ 768px).
  */
-export interface SectionHeaderProps extends Omit<React.ComponentProps<"header">, "title"> {
+interface SectionHeaderProps extends Omit<React.ComponentProps<"header">, "title"> {
   titulo: React.ReactNode
   /** Nível do título (padrão h2). */
   nivel?: 1 | 2 | 3

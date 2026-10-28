@@ -2,7 +2,7 @@
 
 import * as React from "react"
 import { Dialog as DialogPrimitive } from "radix-ui"
-import { X } from "lucide-react"
+import { XIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { useInertBackground } from "@/components/ui/use-inert-background"
@@ -41,7 +41,7 @@ function DialogOverlay({ className, ...props }: React.ComponentProps<typeof Dial
   )
 }
 
-export interface DialogContentProps extends React.ComponentProps<typeof DialogPrimitive.Content> {
+interface DialogContentProps extends React.ComponentProps<typeof DialogPrimitive.Content> {
   showCloseButton?: boolean
   rotuloFechar?: string
 }
@@ -75,7 +75,7 @@ function DialogContent({
             data-slot="dialog-close"
             className="absolute right-2 top-2 inline-flex size-11 items-center justify-center rounded-full hover:bg-mist-100"
           >
-            <X aria-hidden="true" className="size-5" />
+            <XIcon aria-hidden="true" className="size-5" />
             <span className="sr-only">{rotuloFechar}</span>
           </DialogPrimitive.Close>
         )}
@@ -119,8 +119,8 @@ export {
   DialogDescription,
   DialogFooter,
   DialogHeader,
-  DialogOverlay,
-  DialogPortal,
+  
+  
   DialogTitle,
   DialogTrigger,
 }

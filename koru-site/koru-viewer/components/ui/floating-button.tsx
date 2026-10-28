@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils"
  * No máximo 2 por tela de leitura ("Sumário" e "Ouvir").
  */
 
-export interface FloatingButtonProps extends React.ComponentProps<"button"> {
+interface FloatingButtonProps extends React.ComponentProps<"button"> {
   /** Nome acessível (obrigatório: o botão só tem ícone). */
   label: string
   asChild?: boolean

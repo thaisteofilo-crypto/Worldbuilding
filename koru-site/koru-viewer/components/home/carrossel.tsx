@@ -16,7 +16,7 @@ import * as React from "react"
 import { SectionHeader } from "@/components/koru/section-header"
 import { cn } from "@/lib/utils"
 
-export interface CarrosselProps {
+interface CarrosselProps {
   titulo: string
   idTitulo: string
   children: React.ReactNode

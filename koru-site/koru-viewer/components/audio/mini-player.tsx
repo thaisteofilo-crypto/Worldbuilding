@@ -10,7 +10,7 @@
 
 import * as React from "react"
 import Link from "next/link"
-import { Ellipsis, X } from "lucide-react"
+import { DotsThreeIcon, XIcon } from "@phosphor-icons/react"
 
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { fechar, tocar, useAudio } from "@/components/audio/audio-store"
@@ -51,7 +51,7 @@ export function MiniPlayer() {
               Tentar de novo
             </button>
             <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
-              <X aria-hidden="true" className="size-5" />
+              <XIcon aria-hidden="true" className="size-5" />
             </button>
           </>
         ) : estado === "fim" ? (
@@ -68,7 +68,7 @@ export function MiniPlayer() {
               <p className="min-w-0 flex-1 truncate text-ui font-medium">Fim do áudio</p>
             )}
             <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
-              <X aria-hidden="true" className="size-5" />
+              <XIcon aria-hidden="true" className="size-5" />
             </button>
           </>
         ) : (
@@ -79,7 +79,7 @@ export function MiniPlayer() {
             <Sheet open={aberto} onOpenChange={setAberto}>
               <SheetTrigger asChild>
                 <button type="button" aria-label="Mais opções do áudio" className={redondo}>
-                  <Ellipsis aria-hidden="true" className="size-5" />
+                  <DotsThreeIcon aria-hidden="true" className="size-5" />
                 </button>
               </SheetTrigger>
               <SheetContent side="bottom" rotuloFechar="Fechar">

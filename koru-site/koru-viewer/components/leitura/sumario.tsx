@@ -26,7 +26,7 @@ import { romano } from "@/components/koru/content-utils"
 import { ProgressoLinha } from "@/components/leitura/progresso-linha"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
 
-export interface SumarioProps {
+interface SumarioProps {
   itens: readonly ItemSumario[]
   obra: Obra
   /** Título do painel (padrão "Sumário"; "" esconde). */

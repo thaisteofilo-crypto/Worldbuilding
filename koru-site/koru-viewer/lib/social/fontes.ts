@@ -12,7 +12,7 @@ import { join } from "node:path"
 
 type Peso = 400 | 500 | 600 | 800
 
-export interface FonteOg {
+interface FonteOg {
   name: string
   data: Buffer
   weight: Peso

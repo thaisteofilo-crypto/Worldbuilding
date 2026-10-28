@@ -7,7 +7,7 @@ import { isOffline } from "@/lib/offline"
 import type { Database } from "./database.types"
 import { createOfflineClient } from "./offline"
 
-export type ServerClient = SupabaseClient<Database>
+type ServerClient = SupabaseClient<Database>
 
 /**
  * Cliente da leitora logada (chave anon + cookies de sessão), criado por

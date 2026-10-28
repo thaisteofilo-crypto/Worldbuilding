@@ -24,7 +24,7 @@ const PlayerSumario = dynamic(
   { ssr: false, loading: () => <div className="h-11" /> }
 )
 
-export interface PainelLeituraProps {
+interface PainelLeituraProps {
   obra: Obra
   itens: readonly ItemSumario[]
   extras?: React.ReactNode

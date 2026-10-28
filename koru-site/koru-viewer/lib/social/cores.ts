@@ -33,7 +33,7 @@ export const HEX = {
   azulfrio: "#8fc3e6",
 } as const
 
-export type TokenCor = keyof typeof HEX
+type TokenCor = keyof typeof HEX
 
 const NOME: Record<TokenCor, string> = {
   paper: "papel",
@@ -62,7 +62,7 @@ const NOME: Record<TokenCor, string> = {
 }
 
 /** "var(--color-azulfrio)" → "azulfrio" (ou null se não for token conhecido). */
-export function tokenDe(valor: string): TokenCor | null {
+function tokenDe(valor: string): TokenCor | null {
   const m = /^var\(--color-([a-z0-9-]+)\)$/.exec(valor.trim())
   const t = m?.[1]
   return t && t in HEX ? (t as TokenCor) : null

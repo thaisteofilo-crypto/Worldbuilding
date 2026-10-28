@@ -12,7 +12,7 @@
 
 import { getGlossaryEntry, regexDosTermos } from "./glossary"
 
-export interface GlossaryRemarkOptions {
+interface GlossaryRemarkOptions {
   /** Marca só a primeira ocorrência de cada termo (padrão true). */
   primeiraOcorrencia?: boolean
 }
@@ -45,7 +45,7 @@ const PULAR = new Set([
   "definition",
 ])
 
-export const NOME_COMPONENTE = "GlossarioTermo"
+const NOME_COMPONENTE = "GlossarioTermo"
 
 function termoMarcado(no: No): string | null {
   if (no.type !== "mdxJsxTextElement" || no.name !== NOME_COMPONENTE) return null

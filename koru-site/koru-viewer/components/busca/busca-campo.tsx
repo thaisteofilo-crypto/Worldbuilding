@@ -15,7 +15,7 @@
 
 import * as React from "react"
 import { useRouter } from "next/navigation"
-import { Search, X } from "lucide-react"
+import { MagnifyingGlassIcon, XIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { Input } from "@/components/ui/input"
@@ -23,7 +23,7 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { Resultados, achatar } from "@/components/busca/resultados"
 import type { ItemBusca, RespostaBusca } from "@/components/busca/tipos"
 
-export interface BuscaCampoProps {
+interface BuscaCampoProps {
   /** Rótulo visível do campo (padrão "Buscar no Korú"). */
   rotulo?: string
   autoFocus?: boolean
@@ -158,7 +158,7 @@ export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEs
         {rotulo}
       </label>
       <div className="relative">
-        <Search aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-ink" />
+        <MagnifyingGlassIcon aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-ink" />
         <Input
           ref={campoRef}
           id={idCampo}
@@ -193,7 +193,7 @@ export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEs
             onClick={limpar}
             className="absolute right-0.5 top-1/2 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-ink hover:bg-mist-100"
           >
-            <X aria-hidden="true" className="size-5" />
+            <XIcon aria-hidden="true" className="size-5" />
             <span className="sr-only">Limpar busca</span>
           </button>
         )}

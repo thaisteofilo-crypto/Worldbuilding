@@ -16,7 +16,8 @@ import "server-only"
 
 import { readMarkdown } from "@/lib/content"
 import { CATALOGO, PERSONAGENS_ITEMS } from "@/lib/navigation"
-import { CORES_OBRA, characters, coresDoPersonagem } from "@/lib/characters"
+import { CORES_OBRA, coresDoPersonagem, isCharacterSlug } from "@/lib/characters"
+import { FICHAS } from "@/components/lore/fichas"
 import { GLOSSARY } from "@/lib/glossary"
 import type { GrupoBusca, IdGrupoBusca, ItemBusca, RespostaBusca, SegmentoBusca } from "@/components/busca/tipos"
 
@@ -48,7 +49,7 @@ function normalizarChar(c: string): string {
   return n.length === 1 ? n : c.toLowerCase().length === 1 ? c.toLowerCase() : c
 }
 
-export function normalizar(s: string): string {
+function normalizar(s: string): string {
   let out = ""
   for (let i = 0; i < s.length; i++) out += normalizarChar(s[i])
   return out
@@ -105,11 +106,11 @@ function montarIndice(): DocIndexado[] {
   }
 
   for (const p of PERSONAGENS_ITEMS) {
-    const c = characters[p.slug]
-    if (!c) continue
-    const texto = [c.role, c.description, c.morphology, c.ability, c.location].filter(Boolean).join(" ")
+    if (!isCharacterSlug(p.slug)) continue
+    const c = FICHAS[p.slug]
+    const texto = [c.frase, c.especie, c.corpo, c.marcas, c.estado].filter(Boolean).join(" ")
     const cor = coresDoPersonagem(p.slug)?.dot ?? CORES_OBRA.mundo[0]
-    docs.push(doc({ slugCatalogo: null, grupo: "mundo", href: `/personagens/${p.slug}`, titulo: c.name, tipo: "Personagem", cor, bonus: 120, texto }))
+    docs.push(doc({ slugCatalogo: null, grupo: "mundo", href: `/personagens/${p.slug}`, titulo: c.nome, tipo: "Personagem", cor, bonus: 120, texto }))
   }
 
   // Termos do glossário (os de personagem já têm ficha própria).

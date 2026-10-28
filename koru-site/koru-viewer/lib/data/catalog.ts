@@ -89,7 +89,7 @@ export async function getObra(slug: string): Promise<ObraPublicavel | null> {
   return obras.find((o) => o.slug === chave || o.href === slug) ?? null
 }
 
-export interface ResultadoEstado {
+interface ResultadoEstado {
   ok: boolean
   /** Estado anterior, para o "Desfazer" do toast. */
   anterior: EstadoEditorial | null

@@ -23,7 +23,7 @@ import { FORMATOS, MAX_FRASE, nomeArquivo, type FormatoPeca, type Peca } from ".
 export const TAMANHO_OG = { width: FORMATOS.og.largura, height: FORMATOS.og.altura }
 
 /** Frase final: `undefined` = padrão da obra; "" = sem frase; senão, limpa e limitada. */
-export function fraseFinal(peca: Peca, param: string | null | undefined): string | null {
+function fraseFinal(peca: Peca, param: string | null | undefined): string | null {
   if (param === undefined || param === null) return peca.frase
   const limpa = param.replace(/\s+/g, " ").trim().slice(0, MAX_FRASE)
   return limpa || null
@@ -47,7 +47,7 @@ function guardar(chave: string, png: ArrayBuffer) {
   cache.set(chave, png)
 }
 
-export async function pngDaPeca(
+async function pngDaPeca(
   formato: FormatoPeca,
   peca: Peca,
   frase: string | null,

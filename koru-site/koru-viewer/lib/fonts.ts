@@ -9,7 +9,7 @@ import { Bricolage_Grotesque, DM_Mono, Instrument_Sans, Newsreader } from "next/
  * As variáveis CSS são consumidas por app/globals.css (@theme inline).
  */
 
-export const instrumentSans = Instrument_Sans({
+const instrumentSans = Instrument_Sans({
   subsets: ["latin", "latin-ext"],
   axes: ["wdth"],
   style: ["normal"],
@@ -18,7 +18,7 @@ export const instrumentSans = Instrument_Sans({
   variable: "--font-instrument-sans",
 })
 
-export const newsreader = Newsreader({
+const newsreader = Newsreader({
   subsets: ["latin", "latin-ext"],
   axes: ["opsz"],
   style: ["normal"],
@@ -27,7 +27,7 @@ export const newsreader = Newsreader({
   variable: "--font-newsreader",
 })
 
-export const bricolage = Bricolage_Grotesque({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin", "latin-ext"],
   weight: "800",
   style: ["normal"],
@@ -36,7 +36,7 @@ export const bricolage = Bricolage_Grotesque({
   variable: "--font-bricolage",
 })
 
-export const dmMono = DM_Mono({
+const dmMono = DM_Mono({
   subsets: ["latin", "latin-ext"],
   weight: "400",
   style: ["normal"],

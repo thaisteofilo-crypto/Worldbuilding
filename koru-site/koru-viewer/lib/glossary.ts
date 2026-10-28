@@ -132,29 +132,3 @@ export function regexDosTermos(): RegExp {
 }
 
 /* ─── Personagens citados (painel "Neste conto") ───────────────────── */
-
-const PERSONAGENS = GLOSSARY.filter((e): e is GlossaryEntry & { personagem: CharacterSlug } => Boolean(e.personagem))
-
-/**
- * Personagens citados num texto markdown, na ordem da primeira aparição.
- * Usado pelas páginas de leitura para alimentar <NesteConto personagens=…/>.
- * @param excluir slug a deixar de fora (ex.: o dono do conto).
- */
-export function personagensCitados(markdown: string, excluir?: CharacterSlug): CharacterSlug[] {
-  const achados: { slug: CharacterSlug; pos: number }[] = []
-  for (const e of PERSONAGENS) {
-    if (e.personagem === excluir) continue
-    const m = new RegExp(`(?<![${LETRA}-])${escapar(e.term)}(?![${LETRA}-])`, "u").exec(markdown)
-    if (m) achados.push({ slug: e.personagem, pos: m.index })
-  }
-  return achados.sort((a, b) => a.pos - b.pos).map((a) => a.slug)
-}
-
-// Helpers antigos mantidos para o admin e o leitor antigo (a P8 poda).
-export function getTermsByCategory(category: GlossaryEntry["category"]): GlossaryEntry[] {
-  return GLOSSARY.filter((t) => t.category === category)
-}
-
-export function findTerm(term: string): GlossaryEntry | undefined {
-  return getGlossaryEntry(term)
-}

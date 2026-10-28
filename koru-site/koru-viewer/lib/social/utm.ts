@@ -8,23 +8,17 @@
  * `obraDaCampanha()` faz o caminho de volta para o painel "De onde vieram".
  */
 
-export type OrigemSocial = "instagram" | "facebook" | "linkedin" | "x" | "whatsapp" | "threads"
+type OrigemSocial = "instagram" | "facebook" | "linkedin" | "x" | "whatsapp" | "threads"
 
-export const UTM_MEDIUM = "social"
+const UTM_MEDIUM = "social"
 
 /** "contos/amara" → "contos-amara". */
-export function campanhaDe(chave: string): string {
+function campanhaDe(chave: string): string {
   return chave.replace(/\//g, "-")
 }
 
-/** "contos-amara" → "contos/amara" (inverso de campanhaDe para as seções conhecidas). */
-export function obraDaCampanha(campanha: string): string {
-  const m = /^(livro|contos|biblia|personagens)-(.+)$/.exec(campanha)
-  return m ? `${m[1]}/${m[2]}` : campanha
-}
-
 /** URL absoluta do site (NEXT_PUBLIC_SITE_URL, ou a origem atual no navegador). */
-export function origemDoSite(): string {
+function origemDoSite(): string {
   const env = process.env.NEXT_PUBLIC_SITE_URL
   if (env) return env.replace(/\/+$/, "")
   if (typeof window !== "undefined") return window.location.origin

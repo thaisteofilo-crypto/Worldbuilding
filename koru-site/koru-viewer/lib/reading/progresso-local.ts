@@ -15,9 +15,9 @@ import type { IdParagrafo, ProgressoLeitura } from "@/lib/contracts"
  * - abaixo de 3%: abre no topo e não vira "Continuar".
  */
 
-export const CHAVE_PROGRESSO = "koru:leitura:v1"
-export const LIMITE_INICIO = 0.03
-export const LIMITE_LIDO = 0.95
+const CHAVE_PROGRESSO = "koru:leitura:v1"
+const LIMITE_INICIO = 0.03
+const LIMITE_LIDO = 0.95
 
 type Mapa = Record<string, ProgressoLeitura>
 
@@ -74,33 +74,6 @@ export function maisRecente(
 /** O texto deve abrir no parágrafo salvo? (entre 3% e 95%) */
 export function deveRetomar(p: ProgressoLeitura | null): p is ProgressoLeitura {
   return Boolean(p && p.pct >= LIMITE_INICIO && p.pct <= LIMITE_LIDO)
-}
-
-/** O texto já foi lido até o fim (acima de 95%)? */
-export function foiLido(p: ProgressoLeitura | null): boolean {
-  return Boolean(p && p.pct > LIMITE_LIDO)
-}
-
-/**
- * O "Continuar" da home: a leitura em andamento mais recente deste aparelho
- * (entre 3% e 95%), ou null. Nunca mais de uma.
- */
-export function ultimoProgresso(): ProgressoLeitura | null {
-  let melhor: ProgressoLeitura | null = null
-  for (const p of Object.values(lerMapa())) {
-    if (!valido(p) || !deveRetomar(p)) continue
-    melhor = maisRecente(melhor, p)
-  }
-  return melhor
-}
-
-/** Todos os slugs lidos até o fim neste aparelho (selo "lido" do índice). */
-export function slugsLidos(): Set<string> {
-  return new Set(
-    Object.values(lerMapa())
-      .filter((p) => valido(p) && foiLido(p))
-      .map((p) => p.slug)
-  )
 }
 
 /** Monta um registro novo. */

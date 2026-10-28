@@ -10,7 +10,7 @@ import { FieldErrorMessage, useFieldError } from "@/components/ui/field-error"
  * raio 6px. Erro em texto ligado por aria-describedby, validado no blur
  * (`validar`) ou controlado por fora (`erro`).
  */
-export interface InputProps extends React.ComponentProps<"input"> {
+interface InputProps extends React.ComponentProps<"input"> {
   erro?: string | null
   validar?: (valor: string) => string | null | undefined
 }

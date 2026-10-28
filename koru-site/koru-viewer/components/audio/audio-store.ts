@@ -21,7 +21,7 @@ import { track } from "@/lib/analytics/track"
  * bloqueio). Nada toca sozinho, nem a faixa seguinte no fim.
  */
 
-export type EstadoAudio = "parado" | "carregando" | "tocando" | "pausado" | "erro" | "fim"
+type EstadoAudio = "parado" | "carregando" | "tocando" | "pausado" | "erro" | "fim"
 
 export interface ObraAudio {
   slug: string
@@ -42,7 +42,7 @@ export interface OfertaAudio {
   anterior: VizinhaAudio | null
 }
 
-export interface SnapshotAudio {
+interface SnapshotAudio {
   atual: OfertaAudio | null
   estado: EstadoAudio
   /** Posição em segundos. */

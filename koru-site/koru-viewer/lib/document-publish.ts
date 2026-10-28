@@ -20,7 +20,7 @@ export interface PublishConfig {
 }
 
 /** Prefixo das chaves de publicação em site_content. */
-export const PUBLISH_PREFIX = "publish."
+const PUBLISH_PREFIX = "publish."
 const PREFIX = PUBLISH_PREFIX
 const LEGACY_STATE_SUFFIX = ".state"
 const LEGACY_AT_SUFFIX = ".at"
@@ -29,25 +29,7 @@ export function publishKey(docPath: string): string {
   return PREFIX + docPath
 }
 
-export function parsePublishKey(key: string): string | null {
-  if (!key.startsWith(PREFIX)) return null
-  // Skip legacy keys here — collectPublishConfigs handles those separately.
-  if (key.endsWith(LEGACY_STATE_SUFFIX) || key.endsWith(LEGACY_AT_SUFFIX)) return null
-  return key.slice(PREFIX.length)
-}
-
-// Legacy parsers — still used for reading existing data.
-export function parsePublishStateKey(key: string): string | null {
-  if (!key.startsWith(PREFIX) || !key.endsWith(LEGACY_STATE_SUFFIX)) return null
-  return key.slice(PREFIX.length, -LEGACY_STATE_SUFFIX.length)
-}
-
-export function parsePublishAtKey(key: string): string | null {
-  if (!key.startsWith(PREFIX) || !key.endsWith(LEGACY_AT_SUFFIX)) return null
-  return key.slice(PREFIX.length, -LEGACY_AT_SUFFIX.length)
-}
-
-export function isValidPublishState(value: unknown): value is PublishState {
+function isValidPublishState(value: unknown): value is PublishState {
   return value === "published" || value === "draft" || value === "scheduled"
 }
 
@@ -55,7 +37,7 @@ export function serializePublishConfig(cfg: PublishConfig): string {
   return JSON.stringify({ state: cfg.state, at: cfg.at ?? null })
 }
 
-export function parsePublishValue(raw: string): PublishConfig | null {
+function parsePublishValue(raw: string): PublishConfig | null {
   try {
     const parsed = JSON.parse(raw)
     if (!parsed || typeof parsed !== "object") return null
@@ -96,37 +78,4 @@ export function isPublic(cfg: PublishConfig, now: Date = new Date()): boolean {
     return now.getTime() >= target.getTime()
   }
   return true
-}
-
-// Convenience: build a Map of path → PublishConfig from a flat siteContent object.
-// Includes only paths that have an explicit publish.* key set. The new
-// single-key format (publish.<path> = JSON) wins when both formats exist.
-export function collectPublishConfigs(
-  siteContent: Record<string, string>,
-): Map<string, PublishConfig> {
-  const map = new Map<string, PublishConfig>()
-  // Pass 1: legacy split keys.
-  for (const [key, value] of Object.entries(siteContent)) {
-    const statePath = parsePublishStateKey(key)
-    if (statePath) {
-      const existing = map.get(statePath) ?? { state: "published" as PublishState, at: null }
-      if (isValidPublishState(value)) existing.state = value
-      map.set(statePath, existing)
-      continue
-    }
-    const atPath = parsePublishAtKey(key)
-    if (atPath) {
-      const existing = map.get(atPath) ?? { state: "published" as PublishState, at: null }
-      existing.at = value || null
-      map.set(atPath, existing)
-    }
-  }
-  // Pass 2: new single-key format overrides legacy.
-  for (const [key, value] of Object.entries(siteContent)) {
-    const path = parsePublishKey(key)
-    if (!path) continue
-    const parsed = parsePublishValue(value)
-    if (parsed) map.set(path, parsed)
-  }
-  return map
 }

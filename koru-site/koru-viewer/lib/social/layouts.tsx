@@ -29,7 +29,7 @@ import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 export const VERSAO_LAYOUT = "3"
 
 /** Zonas seguras do story (SOC-01). */
-export const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
+const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
 
 /* ─── Medida de texto ────────────────────────────────────────────── */
 
@@ -74,7 +74,7 @@ function quebrar(
   return linhas
 }
 
-export interface Ajuste {
+interface Ajuste {
   corpo: number
   linhas: number
 }
@@ -84,7 +84,7 @@ export interface Ajuste {
  * em `largura` × `altura` com até `maxLinhas`. Abaixo do mínimo, usa o mínimo
  * e deixa crescer as linhas (nunca corta).
  */
-export function ajustar(
+function ajustar(
   texto: string,
   {
     largura,

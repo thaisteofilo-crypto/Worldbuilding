@@ -5,8 +5,7 @@ import * as React from "react"
 import { cn } from "@/lib/utils"
 import { FieldErrorMessage, useFieldError } from "@/components/ui/field-error"
 
-/* Área de texto: fonte 16px, fio preto, raio 6px, erro por aria-describedby. */
-export interface TextareaProps extends React.ComponentProps<"textarea"> {
+/* Área de texto: fonte 16px, fio preto, raio 6px, erro por aria-describedby. */ interface TextareaProps extends React.ComponentProps<"textarea"> {
   erro?: string | null
   validar?: (valor: string) => string | null | undefined
 }

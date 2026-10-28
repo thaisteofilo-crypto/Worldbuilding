@@ -5,13 +5,13 @@
  * um controle morto na tela de bloqueio.
  */
 
-export interface MetaSessao {
+interface MetaSessao {
   titulo: string
   /** Rota da obra; a capa quadrada mora em `${href}/capa-som`. */
   href: string
 }
 
-export interface AcoesSessao {
+interface AcoesSessao {
   tocar: () => void
   pausar: () => void
   /** Desloca a posição em segundos (negativo volta). */

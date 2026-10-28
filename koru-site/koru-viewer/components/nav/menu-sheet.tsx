@@ -20,7 +20,7 @@ import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/s
 import { BuscaCampo } from "@/components/busca/busca-campo"
 import { useConta } from "@/components/nav/use-conta"
 
-export interface MenuSheetProps {
+interface MenuSheetProps {
   /** Botão que abre o menu (recebe aria-expanded/aria-controls do Radix). */
   trigger: React.ReactElement
 }
@@ -32,7 +32,7 @@ interface ItemMenu {
   prefixos: readonly string[]
 }
 
-export const GRUPOS_MENU: readonly { titulo: string; itens: readonly ItemMenu[] }[] = [
+const GRUPOS_MENU: readonly { titulo: string; itens: readonly ItemMenu[] }[] = [
   {
     titulo: "Ler",
     itens: [
@@ -55,7 +55,7 @@ export const GRUPOS_MENU: readonly { titulo: string; itens: readonly ItemMenu[] 
   },
 ]
 
-export function itemAtual(pathname: string, prefixos: readonly string[]): boolean {
+function itemAtual(pathname: string, prefixos: readonly string[]): boolean {
   return prefixos.some((p) => pathname === p || pathname.startsWith(`${p}/`))
 }
 

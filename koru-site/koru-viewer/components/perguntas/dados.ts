@@ -8,14 +8,14 @@ import "server-only"
  */
 
 import { isOffline } from "@/lib/offline"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 
 interface Mensagem {
   role: "user" | "assistant"
   content: string
 }
 
-export interface PerguntaPublica {
+interface PerguntaPublica {
   id: string
   pergunta: string
   /** Parágrafos da primeira resposta, sem marcação markdown. */
@@ -24,15 +24,15 @@ export interface PerguntaPublica {
   continua: boolean
 }
 
-export interface TrocaPublica {
+interface TrocaPublica {
   quem: "visitante" | "mundo"
   paragrafos: string[]
 }
 
-export const POR_PAGINA = 20
+const POR_PAGINA = 20
 
 /** Tira a marcação markdown simples que o modelo devolve e quebra em parágrafos. */
-export function paragrafos(texto: string): string[] {
+function paragrafos(texto: string): string[] {
   return texto
     .replace(/\r/g, "")
     .split(/\n{2,}/)
@@ -106,7 +106,7 @@ export async function getPerguntasPublicas(pagina: number): Promise<{ itens: Per
     return { itens, temMais: false }
   }
   const de = (pagina - 1) * POR_PAGINA
-  const supabase = createAdminClient()
+  const supabase = createAdminDb()
   const { data, error } = await supabase
     .from("koru_chat_conversations")
     .select("id, messages")
@@ -128,7 +128,7 @@ export async function getConversaPublica(id: string): Promise<TrocaPublica[] | n
     msgs = EXEMPLOS.find((e) => e.id === id)?.msgs ?? null
   } else {
     if (!/^[0-9a-f-]{36}$/i.test(id)) return null
-    const supabase = createAdminClient()
+    const supabase = createAdminDb()
     const { data, error } = await supabase
       .from("koru_chat_conversations")
       .select("messages, is_hidden")

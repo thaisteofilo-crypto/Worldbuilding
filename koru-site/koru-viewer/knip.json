@@ -1,0 +1,17 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": [
+    "scripts/**/*.{ts,mjs}",
+    "tests/**/*.{ts,mjs}"
+  ],
+  "project": [
+    "**/*.{ts,tsx,mjs}"
+  ],
+  "ignoreDependencies": [
+    "tailwindcss",
+    "shadcn"
+  ],
+  "ignore": [
+    "lib/supabase/database.types.ts"
+  ]
+}

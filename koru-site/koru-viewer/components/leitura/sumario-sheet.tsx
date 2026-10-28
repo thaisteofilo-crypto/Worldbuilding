@@ -8,7 +8,7 @@
  */
 
 import * as React from "react"
-import { TableOfContents } from "lucide-react"
+import { ListBulletsIcon } from "@phosphor-icons/react"
 
 import type { Obra } from "@/lib/contracts"
 import { FloatingButton } from "@/components/ui/floating-button"
@@ -17,7 +17,7 @@ import { EVENTO_ESCOLHA } from "@/components/leitura/sumario"
 import { PainelLeitura } from "@/components/leitura/painel-leitura"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
 
-export interface SumarioSheetProps {
+interface SumarioSheetProps {
   obra: Obra
   itens: readonly ItemSumario[]
   extras?: React.ReactNode
@@ -36,7 +36,7 @@ export function SumarioSheet({ obra, itens, extras }: SumarioSheetProps) {
     <Sheet open={aberto} onOpenChange={setAberto}>
       <SheetTrigger asChild>
         <FloatingButton label="Sumário" data-slot="abrir-sumario">
-          <TableOfContents aria-hidden="true" />
+          <ListBulletsIcon aria-hidden="true" />
         </FloatingButton>
       </SheetTrigger>
       <SheetContent side="bottom" rotuloFechar="Fechar o sumário">

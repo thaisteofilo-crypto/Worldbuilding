@@ -39,6 +39,36 @@ export async function getProgresso(slug: string): Promise<ProgressoLeitura | nul
   }
 }
 
+/**
+ * A leitura mais recente da leitora logada, de qualquer obra (P8). Serve ao
+ * "Continuar" da home quando o aparelho não tem progresso (LEI-02 entre
+ * aparelhos). null sem conta ou sem registro.
+ */
+export async function getUltimoProgresso(): Promise<ProgressoLeitura | null> {
+  const userId = await getUserId()
+  if (!userId) return null
+  try {
+    const supabase = await createClient()
+    const { data } = await supabase
+      .from("reading_progress")
+      .select("slug, paragrafo, pct, audio_t, atualizado_em")
+      .eq("user_id", userId)
+      .order("atualizado_em", { ascending: false })
+      .limit(1)
+      .maybeSingle()
+    if (!data || !SLUG.test(data.slug)) return null
+    return {
+      slug: data.slug,
+      paragrafo: data.paragrafo as IdParagrafo,
+      pct: data.pct,
+      audioT: data.audio_t,
+      atualizadoEm: data.atualizado_em,
+    }
+  } catch {
+    return null
+  }
+}
+
 /** Grava o progresso da leitora logada (sem conta: não faz nada). */
 export async function salvarProgresso(progresso: ProgressoLeitura): Promise<void> {
   if (!progresso || !SLUG.test(progresso.slug) || !PARAGRAFO.test(progresso.paragrafo)) return

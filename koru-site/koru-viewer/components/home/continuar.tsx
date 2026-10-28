@@ -9,7 +9,8 @@
  * - a partir de 95%: a obra está lida e a retomada passa para a próxima
  *   obra do catálogo, no topo.
  * O registro vale o mais recente entre o aparelho (localStorage) e a conta
- * (getProgresso(), contrato da P6). Nunca há mais de um "Continuar".
+ * (getUltimoProgresso(), contrato da P6/P8): a leitora logada que chega por
+ * outro aparelho também recebe o "Continuar". Nunca há mais de um.
  */
 
 import * as React from "react"
@@ -17,13 +18,13 @@ import Link from "next/link"
 
 import type { Obra, ProgressoLeitura } from "@/lib/contracts"
 import { obraPorSlug, proximoDe } from "@/lib/navigation"
-import { getProgresso } from "@/lib/data/progress"
+import { getUltimoProgresso } from "@/lib/data/progress"
 import { Button } from "@/components/ui/button"
 
 import { tituloCurto } from "./rotulos"
 import { LIMIAR_INICIO, LIMIAR_LIDO, useProgressos, type ProgressoSalvo } from "./progresso"
 
-export interface ContinuarProps {
+interface ContinuarProps {
   /** Obra mostrada quando não há progresso salvo. */
   padrao: Obra
 }
@@ -51,6 +52,15 @@ function destinoDe(registro: ProgressoSalvo | null, padrao: Obra): Destino {
   }
 }
 
+/** Há sessão do Supabase neste navegador? (cookie sb-<projeto>-auth-token) */
+function temSessao(): boolean {
+  try {
+    return /(?:^|;\s*)sb-[^=]+-auth-token/.test(document.cookie)
+  } catch {
+    return false
+  }
+}
+
 function deRemoto(p: ProgressoLeitura): ProgressoSalvo {
   return { slug: p.slug, paragrafo: p.paragrafo, pct: p.pct, em: Date.parse(p.atualizadoEm) || 0 }
 }
@@ -61,10 +71,11 @@ export function Continuar({ padrao }: ContinuarProps) {
   const [remoto, setRemoto] = React.useState<ProgressoSalvo | null>(null)
 
   // Conta logada: o registro do banco vence se for mais recente (outro aparelho).
+  // Sem cookie de sessão não há conta: nenhuma chamada ao servidor.
   React.useEffect(() => {
-    if (!local) return
+    if (!temSessao()) return
     let ativo = true
-    getProgresso(local.slug)
+    getUltimoProgresso()
       .then((p) => {
         if (ativo && p) setRemoto(deRemoto(p))
       })
@@ -72,9 +83,9 @@ export function Continuar({ padrao }: ContinuarProps) {
     return () => {
       ativo = false
     }
-  }, [local])
+  }, [])
 
-  const registro = remoto && local && remoto.slug === local.slug && remoto.em > local.em ? remoto : local
+  const registro = remoto && (!local || remoto.em > local.em) ? remoto : local
   const destino = destinoDe(registro, padrao)
 
   return (

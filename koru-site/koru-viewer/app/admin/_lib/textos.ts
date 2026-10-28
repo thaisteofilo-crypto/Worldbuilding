@@ -118,7 +118,7 @@ export async function lerTexto(slug: string): Promise<(TextoAdmin & { corpo: str
 
 /* ─── Escrita ─────────────────────────────────────────────────────── */
 
-const RAIZ = path.join(process.cwd(), "content")
+const RAIZ = path.join(/*turbopackIgnore: true*/ process.cwd(), "content")
 const PREFIXOS = ["livro/", "contos/", "biblia/"]
 
 function resolverLocal(caminho: string): string | null {

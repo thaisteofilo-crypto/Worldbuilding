@@ -1,5 +1,6 @@
 import path from "path"
 import { fileURLToPath } from "url"
+import bundleAnalyzer from "@next/bundle-analyzer"
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const isProd = process.env.NODE_ENV === "production"
@@ -48,6 +49,11 @@ const csp = [
 const nextConfig = {
   compress: true,
   poweredByHeader: false,
+  // Os textos são lidos do disco em tempo de execução (lib/content.ts); o
+  // rastreio automático fica desligado ali e o conteúdo entra por aqui.
+  outputFileTracingIncludes: {
+    "/**": ["./content/**/*.md", "./public/og-fonts/**/*"],
+  },
   productionBrowserSourceMaps: false,
   images: {
     formats: ["image/avif", "image/webp"],
@@ -57,8 +63,7 @@ const nextConfig = {
   },
   experimental: {
     optimizePackageImports: [
-      "@hugeicons/react",
-      "@hugeicons/core-free-icons",
+      "@phosphor-icons/react",
       "radix-ui",
       "@tiptap/react",
       "@tiptap/starter-kit",
@@ -68,7 +73,6 @@ const nextConfig = {
       "@tiptap/extension-table-cell",
       "@tiptap/extension-table-header",
       "@tiptap/extension-table-row",
-      "@uiw/react-md-editor",
     ],
   },
   turbopack: {
@@ -119,4 +123,7 @@ const nextConfig = {
   },
 }
 
-export default nextConfig
+// `npm run analyze` (PERF-03): relatório dos chunks em .next/analyze.
+const withBundleAnalyzer = bundleAnalyzer({ enabled: process.env.ANALYZE === "true", openAnalyzer: false })
+
+export default withBundleAnalyzer(nextConfig)

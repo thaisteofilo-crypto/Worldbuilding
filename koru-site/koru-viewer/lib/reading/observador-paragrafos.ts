@@ -14,7 +14,7 @@ import type { IdParagrafo } from "@/lib/contracts"
  * "Ouvir daqui" e eventos leem daqui; ninguém mede rolagem por conta própria.
  */
 
-export interface EstadoLeitura {
+interface EstadoLeitura {
   /** Obra.slug da página de leitura montada; null fora da leitura. */
   slug: string | null
   /** Quantidade de parágrafos p-N no texto. */

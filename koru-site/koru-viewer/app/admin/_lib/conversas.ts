@@ -1,7 +1,7 @@
 import "server-only"
 
 import { isOffline } from "@/lib/offline"
-import { createAdminClient } from "@/lib/supabase/admin"
+import { createAdminDb } from "@/lib/supabase/admin"
 import { memoria } from "./memoria"
 
 /*
@@ -50,13 +50,13 @@ export async function listarConversas(): Promise<Conversa[]> {
     return EXEMPLOS.map((c) => ({ ...c, oculta: !visiveis.has(c.id) }))
   }
   try {
-    const { data } = await createAdminClient()
+    const { data } = await createAdminDb()
       .from("koru_chat_conversations")
       .select("id, messages, created_at, is_hidden")
       .order("created_at", { ascending: false })
       .limit(100)
     return (data ?? []).map((row) => {
-      const msgs = (row.messages ?? []) as Mensagem[]
+      const msgs = (Array.isArray(row.messages) ? row.messages : []) as unknown as Mensagem[]
       return {
         id: String(row.id),
         pergunta: msgs.find((m) => m.role === "user")?.content ?? "(sem pergunta)",
@@ -77,7 +77,7 @@ export async function definirOculta(id: string, oculta: boolean): Promise<boolea
     else visiveis.add(id)
     return true
   }
-  const { error } = await createAdminClient()
+  const { error } = await createAdminDb()
     .from("koru_chat_conversations")
     .update({ is_hidden: oculta, hidden_at: oculta ? new Date().toISOString() : null })
     .eq("id", id)

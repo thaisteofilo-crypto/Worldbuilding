@@ -2,9 +2,9 @@ import type { EstadoEditorial, TipoObra } from "@/lib/contracts"
 
 /* Rótulos e datas do admin, sempre em português e no fuso de São Paulo (HEU-05). */
 
-export const FUSO = "America/Sao_Paulo"
+const FUSO = "America/Sao_Paulo"
 
-export const ROTULO_ESTADO: Record<EstadoEditorial, string> = {
+const ROTULO_ESTADO: Record<EstadoEditorial, string> = {
   rascunho: "Rascunho",
   agendado: "Agendado",
   no_ar: "No ar",

@@ -7,9 +7,9 @@
  * nas bordas dos olhos. Oruku nunca aparece: a ficha dele não tem imagem.
  * A cor de cada personagem continua vindo de lib/characters.ts.
  *
- * Por que aqui e não em lib/characters.ts: aquele arquivo (P0, congelado na
- * onda 1) ainda traz espécies trocadas (Amara, Oruku, Beku, Orike). A P8
- * unifica as duas fontes; até lá a ficha pública lê esta.
+ * Fonte única do texto dos personagens (P8): a ficha pública, a busca, o
+ * admin e os templates sociais leem daqui. lib/characters.ts guarda só
+ * slugs, ordem e cores.
  */
 
 import type { CharacterSlug } from "@/lib/characters"
@@ -162,4 +162,9 @@ export const FICHAS: Record<CharacterSlug, Ficha> = {
       "Viva, vagueia pelo Rimba Ngozi. O sistema não a lê: o Bomi Veh não guarda as pegadas dela, e ela esquece.",
     conexoes: [{ slug: "temiku", tipo: "Contraponto: ausência e excesso de memória" }],
   },
+}
+
+/** Espécie em poucas palavras, para créditos e rótulos ("Onkweri", "Azuri, fora do ciclo"). */
+export function especieCurta(slug: CharacterSlug): string {
+  return FICHAS[slug].especie.split(".")[0]
 }

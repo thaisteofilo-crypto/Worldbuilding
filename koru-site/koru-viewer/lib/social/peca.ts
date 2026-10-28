@@ -8,7 +8,8 @@
  *   "personagens/amara", "inicio" (home).
  */
 
-import { type CharacterSlug, CORES_OBRA, CORES_PERSONAGEM, characters, isCharacterSlug } from "@/lib/characters"
+import { type CharacterSlug, CORES_OBRA, CORES_PERSONAGEM, isCharacterSlug } from "@/lib/characters"
+import { FICHAS, especieCurta } from "@/components/lore/fichas"
 import { MUNDO, obraPorSlug } from "@/lib/navigation"
 
 export type FormatoPeca = "feed" | "story" | "og"
@@ -81,8 +82,8 @@ export function pecaBase(chave: string): PecaBase | null {
       chave: limpa,
       href: `/personagens/${nome}`,
       rotulo: "Personagem",
-      titulo: characters[nome].name,
-      credito: characters[nome].role || undefined,
+      titulo: FICHAS[nome].nome,
+      credito: especieCurta(nome),
       personagem: nome,
       cores: c.capa,
       dissolucao: "dissolucao" in c && Boolean(c.dissolucao),

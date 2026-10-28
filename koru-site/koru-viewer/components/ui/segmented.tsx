@@ -11,12 +11,12 @@ import { buttonVariants } from "@/components/ui/button"
  * dentro (A11Y-04). Usado em "Hoje / 7 dias / 30 dias", filtros e afins.
  */
 
-export interface OpcaoSegmentada<V extends string = string> {
+interface OpcaoSegmentada<V extends string = string> {
   value: V
   label: string
 }
 
-export interface SegmentedProps<V extends string = string> {
+interface SegmentedProps<V extends string = string> {
   /** Nome acessível do grupo (obrigatório). */
   label: string
   options: readonly OpcaoSegmentada<V>[]

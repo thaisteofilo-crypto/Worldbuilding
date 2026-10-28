@@ -2,7 +2,7 @@
  * Capturas de evidência da P4 (NAV-01, MUN-06, HEU-02) em 390×844 e 1440×900.
  * Uso: BASE=http://localhost:3104 OUT=<pasta evidencias> node tests/e2e/navegacao/evidencias.mjs
  */
-import { chromium } from "playwright"
+import { chromium } from "@playwright/test"
 import fs from "node:fs"
 import path from "node:path"
 
