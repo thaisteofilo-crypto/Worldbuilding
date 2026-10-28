@@ -119,10 +119,15 @@ test.describe("MUN-06 · busca em até 3 toques", () => {
     await page.locator("header button[aria-haspopup=dialog]").click()
     const campo = page.getByRole("dialog", { name: "Menu" }).getByRole("combobox")
     await campo.focus()
-    const caixa = await campo.boundingBox()
     const altura = await page.evaluate(() => innerHeight)
-    // O teclado ocupa até ~45% inferiores; o campo fica na metade de cima.
-    expect(caixa && caixa.y + caixa.height).toBeLessThan(altura * 0.5)
+    // O teclado ocupa até ~45% inferiores; o campo fica na metade de cima
+    // depois que o sheet termina de virar a tela de busca (transição).
+    await expect
+      .poll(async () => {
+        const caixa = await campo.boundingBox()
+        return caixa ? caixa.y + caixa.height : Infinity
+      })
+      .toBeLessThan(altura * 0.5)
   })
 
   test("estado vazio tem 1 frase com sugestão", async ({ page }) => {

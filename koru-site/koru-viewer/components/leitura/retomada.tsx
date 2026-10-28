@@ -155,7 +155,13 @@ export function Retomada({ slug }: { slug: string }) {
     const caminho = window.location.pathname
     let quadro = 0
     let espera: number | undefined
-    const gravar = () => gravarVolta(caminho, pontoAtual())
+    // Depois do clique num link, a rolagem que a troca de página provoca não
+    // pode sobrescrever o ponto gravado (MUN-01).
+    let congeladoAte = 0
+    const gravar = () => {
+      if (Date.now() < congeladoAte) return
+      gravarVolta(caminho, pontoAtual())
+    }
     const aoRolar = () => {
       window.clearTimeout(espera)
       espera = window.setTimeout(() => {
@@ -164,7 +170,10 @@ export function Retomada({ slug }: { slug: string }) {
     }
     // Clique em link: grava antes de a navegação trocar a página.
     const aoClicar = (e: MouseEvent) => {
-      if ((e.target as Element | null)?.closest?.("a[href]")) gravar()
+      if (!(e.target as Element | null)?.closest?.("a[href]")) return
+      congeladoAte = 0
+      gravar()
+      congeladoAte = Date.now() + 2000
     }
     window.addEventListener("scroll", aoRolar, { passive: true })
     document.addEventListener("click", aoClicar, true)

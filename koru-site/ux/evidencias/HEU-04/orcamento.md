@@ -1,14 +1,11 @@
-# HEU-04 · Orçamento de toques
+# HEU-04 · orçamento de toques (ciclo 1, 2026-10-28)
 
-Data: 2026-10-28 · Suíte: `koru-viewer/tests/e2e/orcamento/orcamento.spec.ts` · Tabela: `node tests/e2e/orcamento/relatorio.mjs`
+Suíte tests/e2e/orcamento/orcamento.spec.ts, helper countTaps/criarContador, 1 medida por tarefa e viewport em chromium-390.jsonl e chromium-1440.jsonl. Tabela gerada por tests/e2e/orcamento/relatorio.mjs.
 
-Como foi medido:
-- Tarefas da leitora (1 a 14): build de produção (`next build && next start -p 3100`, sem Supabase, catálogo estático de `content/`), Chromium 390×844 e 1440×900.
-- Tarefas de áudio (6, 7) e do admin (16 a 26): `next dev` com `KORU_OFFLINE=1` (faixa de demonstração e admin sem login, gravando na memória do processo). Em produção sem banco não há faixa publicada nem sessão de admin.
-- A tarefa 15 (login no admin) só roda com `E2E_PRODUCAO=1` e uma conta de teste no Supabase novo. Ainda não foi medida.
-- Escolher o arquivo no seletor do sistema conta como 1 toque nas tarefas 19 e 21.
-
-Arquivos brutos: `chromium-*.jsonl` (produção) e `dev-offline-chromium-*.jsonl`.
+- Tarefas da leitora (1-5, 8-14): next start de produção (.next/mundo-heuristicas, KORU_OFFLINE=1, porta 3460).
+- Tarefas 6-7 (áudio) e 15-26 (admin): next dev próprio (KORU_OFFLINE=1, porta 3461). Em produção não há narração ("Áudio em breve") e o admin exige login; o modo offline usa a faixa de demonstração e libera o admin.
+- Tarefa 15 (entrar no admin) medida: 1 toque + 2 campos.
+- Galeria fora: tarefa 14 = N/A (/galeria → 404). As linhas "galeria: abrir/fechar" saíram. "trocar imagem: galeria" é o uso de imagem do admin, não a galeria da leitora.
 
 | # | Tarefa | chromium-1440 (medido / limite) | chromium-390 (medido / limite) |
 |---|---|---|---|
@@ -21,12 +18,12 @@ Arquivos brutos: `chromium-*.jsonl` (produção) e `dev-offline-chromium-*.jsonl
 | 7 | ouvir daqui | 1 / 2 | 2 / 2 |
 | 8 | termo do glossário | 1 / 1 | 1 / 1 |
 | 9 | personagem citado | 1 / 2 | 2 / 2 |
-| 10 | ficha a partir de / | 2 / 2 | 2 / 2 |
+| 10 | ficha a partir de / | 1 / 2 | 1 / 2 |
 | 11 | conto a partir da ficha | 1 / 1 | 1 / 1 |
 | 12 | busca | 2 / 2 (+1 campo) | 3 / 3 (+1 campo) |
 | 13 | perguntar ao mundo | 2 / 2 | 2 / 2 |
-| 14 | galeria: abrir | 1 / 1 | 1 / 1 |
-| 14 | galeria: fechar | 1 / 1 | 1 / 1 |
+| 14 | galeria removida (N/A) | 0 / 0 | 0 / 0 |
+| 15 | entrar no admin | 1 / 1 (+2 campo) | 1 / 1 (+2 campo) |
 | 16 | publicar | 3 / 3 | 3 / 3 |
 | 17 | agendar | 4 / 5 | 4 / 5 |
 | 18 | desfazer | 1 / 1 | 1 / 1 |
@@ -35,7 +32,6 @@ Arquivos brutos: `chromium-*.jsonl` (produção) e `dev-offline-chromium-*.jsonl
 | 20 | gerar post: prévia | 1 / 2 | 1 / 2 |
 | 21 | trocar imagem: capa | 4 / 4 | 4 / 4 |
 | 21 | trocar imagem: galeria | 4 / 4 | 4 / 4 |
-| 21 | trocar imagem: home | 4 / 4 | 4 / 4 |
 | 21 | trocar imagem: personagem | 4 / 4 | 4 / 4 |
 | 22 | leitoras | 1 / 1 | 1 / 1 |
 | 23 | terminaram X | 2 / 2 | 2 / 2 |
@@ -44,3 +40,5 @@ Arquivos brutos: `chromium-*.jsonl` (produção) e `dev-offline-chromium-*.jsonl
 | 26 | saúde do site | 0 / 0 | 0 / 0 |
 
 Tarefas fora do limite: 0.
+
+CI: job em .github/workflows/ci.yml:160 roda `--project=chromium-390 --project=chromium-1440 tests/e2e/orcamento`. Histórico de execuções verdes na branch não verificável daqui (sem push nesta rodada): ver BLOQUEIO.md.

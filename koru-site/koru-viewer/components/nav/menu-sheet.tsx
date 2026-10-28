@@ -38,7 +38,7 @@ const GRUPOS_MENU: readonly { titulo: string; itens: readonly ItemMenu[] }[] = [
   {
     titulo: "Ler",
     itens: [
-      { href: "/mundo", rotulo: "Bíblia", prefixos: ["/mundo", "/biblia", "/personagens"] },
+      { href: "/mundo", rotulo: "Bíblia", prefixos: ["/mundo", "/biblia", "/personagens", "/perguntas-ao-mundo"] },
       { href: "/contos/amara", rotulo: "Contos", prefixos: ["/contos"] },
       { href: "/livro/01", rotulo: "Livro", prefixos: ["/livro"] },
     ],

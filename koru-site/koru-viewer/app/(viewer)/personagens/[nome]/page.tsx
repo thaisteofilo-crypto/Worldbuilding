@@ -15,15 +15,8 @@ import { Ficha } from "@/components/lore/ficha"
  * <details>. Texto da ficha em components/lore/fichas.ts (fiel à bíblia).
  */
 
-/** Só caminhos de leitura internos: /contos/x, /livro/x, /biblia/x. */
-function caminhoDeLeitura(de: string | string[] | undefined): string | null {
-  const v = Array.isArray(de) ? de[0] : de
-  return v && /^\/(contos|livro|biblia)\/[a-z0-9-]+$/.test(v) ? v : null
-}
-
 interface Props {
   params: Promise<{ nome: string }>
-  searchParams?: Promise<Record<string, string | string[] | undefined>>
 }
 
 /*
@@ -43,9 +36,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: ficha.nome, description: ficha.frase }
 }
 
-export default async function PersonagemPage({ params, searchParams }: Props) {
+export default async function PersonagemPage({ params }: Props) {
   const { nome } = await params
-  const de = caminhoDeLeitura((await searchParams)?.de)
+  // O ?de= ("Voltar ao texto") é lido no cliente: a ficha fica estática.
   if (!isCharacterSlug(nome)) notFound()
 
   const siteContent = await getSiteContent()
@@ -58,5 +51,5 @@ export default async function PersonagemPage({ params, searchParams }: Props) {
   ])
   const temConto = publicados.has(`contos/${nome}`) && contoSlugs().some((c) => c.personagem === nome)
 
-  return <Ficha ficha={ficha} imagem={imagem} temConto={temConto} de={de} />
+  return <Ficha ficha={ficha} imagem={imagem} temConto={temConto} />
 }

@@ -115,9 +115,15 @@ export interface PontoVolta {
 
 let ultimoHistorico = 0
 if (typeof window !== "undefined") {
-  window.addEventListener("popstate", () => {
-    ultimoHistorico = Date.now()
-  })
+  // Captura: roda antes do popstate do roteador do Next, que já monta a página
+  // de volta (e o efeito da Retomada) dentro do mesmo evento (MUN-01).
+  window.addEventListener(
+    "popstate",
+    () => {
+      ultimoHistorico = Date.now()
+    },
+    { capture: true }
+  )
   try {
     const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined
     if (nav?.type === "back_forward") ultimoHistorico = Date.now()
@@ -128,7 +134,10 @@ if (typeof window !== "undefined") {
 
 /** A página atual foi aberta por voltar/avançar do navegador (há pouco)? */
 export function chegouPeloHistorico(): boolean {
-  return Date.now() - ultimoHistorico < HISTORICO_MS
+  if (Date.now() - ultimoHistorico < HISTORICO_MS) return true
+  // O roteador do Next registra o popstate antes deste módulo e monta a página
+  // de volta dentro do próprio evento: aqui o evento ainda está em curso.
+  return typeof window !== "undefined" && window.event?.type === "popstate"
 }
 
 function lerVoltas(): Record<string, PontoVolta> {

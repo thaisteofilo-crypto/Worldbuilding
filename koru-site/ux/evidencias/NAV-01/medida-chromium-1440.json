@@ -1,0 +1,137 @@
+{
+  "id": "NAV-01",
+  "projeto": "chromium-1440",
+  "base": "http://localhost:3460",
+  "em": "2026-10-28T22:55:27.462Z",
+  "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
+  "proibidas": [
+    {
+      "rota": "/workflow",
+      "status": 404,
+      "location": null
+    },
+    {
+      "rota": "/briefing",
+      "status": 404,
+      "location": null
+    },
+    {
+      "rota": "/conversar",
+      "status": 308,
+      "location": "http://localhost:3460/perguntas-ao-mundo"
+    },
+    {
+      "rota": "/site-login",
+      "status": 404,
+      "location": null
+    }
+  ],
+  "ariaCurrent": {
+    "rotas": 10,
+    "comCurrent": 10,
+    "italicos": 0,
+    "detalhes": [
+      {
+        "rota": "/",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Korú · início",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/mundo",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Bíblia",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/livro/01",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Livro",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/livro/epilogo",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Livro",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/contos/amara",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Contos",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/contos/temi",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Contos",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/biblia/parte-01",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Bíblia",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/personagens/temiku",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Bíblia",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/perguntas-ao-mundo",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Bíblia",
+            "italico": false
+          }
+        ]
+      },
+      {
+        "rota": "/entrar",
+        "onde": "header",
+        "atual": [
+          {
+            "texto": "Entrar",
+            "italico": false
+          }
+        ]
+      }
+    ]
+  },
+  "aprovado": true
+}

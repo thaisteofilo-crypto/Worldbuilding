@@ -1,6 +1,6 @@
 {
-  "base": "http://localhost:3200",
-  "em": "2026-10-28T07:34:38.949Z",
+  "base": "http://localhost:3461",
+  "em": "2026-10-28T23:10:15.818Z",
   "rota404Global": 404,
   "linhas": [
     {
@@ -19,7 +19,7 @@
       "carregando": "(viewer)\\livro\\[capitulo]",
       "erro": "(viewer)\\livro\\[capitulo]",
       "naoEncontrado": "/livro/99 → 404",
-      "cls": 0.001
+      "cls": 0
     },
     {
       "viewport": "390",
@@ -54,16 +54,7 @@
       "rota": "/mundo",
       "carregando": "(viewer)\\mundo",
       "erro": "(viewer)",
-      "naoEncontrado": "n/a (rota fixa; 404 global)",
-      "cls": 0
-    },
-    {
-      "viewport": "390",
-      "tela": "Galeria",
-      "rota": "/galeria",
-      "carregando": "(viewer)\\galeria",
-      "erro": "(viewer)\\galeria",
-      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "naoEncontrado": "/mundo/xyz → 404",
       "cls": 0
     },
     {
@@ -118,7 +109,7 @@
       "carregando": "(viewer)\\(home)",
       "erro": "(viewer)",
       "naoEncontrado": "n/a (rota fixa; 404 global)",
-      "cls": 0.003
+      "cls": 0
     },
     {
       "viewport": "1440",
@@ -127,7 +118,7 @@
       "carregando": "(viewer)\\livro\\[capitulo]",
       "erro": "(viewer)\\livro\\[capitulo]",
       "naoEncontrado": "/livro/99 → 404",
-      "cls": 0
+      "cls": 0.014
     },
     {
       "viewport": "1440",
@@ -162,16 +153,7 @@
       "rota": "/mundo",
       "carregando": "(viewer)\\mundo",
       "erro": "(viewer)",
-      "naoEncontrado": "n/a (rota fixa; 404 global)",
-      "cls": 0
-    },
-    {
-      "viewport": "1440",
-      "tela": "Galeria",
-      "rota": "/galeria",
-      "carregando": "(viewer)\\galeria",
-      "erro": "(viewer)\\galeria",
-      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "naoEncontrado": "/mundo/xyz → 404",
       "cls": 0
     },
     {

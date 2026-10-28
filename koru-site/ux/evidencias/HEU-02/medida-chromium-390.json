@@ -1,0 +1,16 @@
+{
+  "id": "HEU-02",
+  "projeto": "chromium-390",
+  "base": "http://localhost:3460",
+  "em": "2026-10-28T23:15:08.802Z",
+  "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
+  "tela": "/mundo",
+  "estado": "carregando",
+  "rscSegurado": "3000 ms",
+  "spinners": 0,
+  "skeletonMundoVisivel": false,
+  "conteudoJaVisivel": false,
+  "clsNaTroca": 0,
+  "captura": "mundo-carregando-chromium-390.png",
+  "aprovado": true
+}

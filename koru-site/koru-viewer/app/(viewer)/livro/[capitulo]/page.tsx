@@ -7,9 +7,16 @@ import { CATALOGO } from "@/lib/navigation"
 import { getObra, getPublicados } from "@/lib/data/catalog"
 import { mdxOptions } from "@/lib/mdx-options"
 import { sanitizeForMdx } from "@/lib/sanitize-md"
-import { itensDoSumario, prepararTexto } from "@/components/koru/content-utils"
+import { CORES_PERSONAGEM, type CharacterSlug } from "@/lib/characters"
+import { itensDoSumario, personagensCitados, prepararTexto } from "@/components/koru/content-utils"
 import { rotuloDaObra } from "@/components/leitura/rotulo-capitulo"
 import { FimDeTexto, LeituraShell, mdxComponents } from "@/components/leitura"
+import { NesteConto } from "@/components/lore/neste-conto"
+
+/** MUN-01: personagens citados no capítulo, a 1 toque da ficha no painel. */
+const NOMES = Object.fromEntries(
+  Object.entries(CORES_PERSONAGEM).map(([slug, c]) => [slug, c.rotulo])
+) as Record<CharacterSlug, string>
 
 /*
  * Capítulo do livro (P2): página de leitura switch-lit. O sumário lista os
@@ -59,6 +66,7 @@ export default async function CapituloPage({ params }: Props) {
 
   const { corpo, epigrafe } = prepararTexto(doc.content)
   const publicados = await getPublicados()
+  const citados = personagensCitados(corpo, NOMES)
 
   return (
     <LeituraShell
@@ -66,6 +74,7 @@ export default async function CapituloPage({ params }: Props) {
       titulo={obra.titulo}
       subtitulo={epigrafe ?? undefined}
       sumario={itensDoSumario(corpo)}
+      extras={citados.length > 0 ? <NesteConto personagens={citados} titulo="Neste capítulo" /> : undefined}
       fim={<FimDeTexto obra={obra} publicados={publicados} />}
     >
       <MDXRemote source={sanitizeForMdx(corpo)} components={mdxComponents} options={mdxOptions} />

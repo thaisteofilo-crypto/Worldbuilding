@@ -1,0 +1,111 @@
+{
+  "id": "MUN-03",
+  "projeto": "chromium-390",
+  "base": "http://localhost:3460",
+  "em": "2026-10-28T22:54:27.601Z",
+  "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
+  "limite": "≤ 32 focáveis, 100% tabelas rotuladas, th[scope], 0px rolagem lateral",
+  "aprovado": true,
+  "mundo": {
+    "focaveis": 21,
+    "excessoHorizontalPx": 0
+  },
+  "partes": [
+    {
+      "parte": "manifesto",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-00",
+      "excessoHorizontalPx": 0,
+      "tabelas": 2,
+      "rotuladas": 2,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-01",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-02",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-03",
+      "excessoHorizontalPx": 0,
+      "tabelas": 5,
+      "rotuladas": 5,
+      "largas": 3,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-04",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-05",
+      "excessoHorizontalPx": 0,
+      "tabelas": 10,
+      "rotuladas": 10,
+      "largas": 1,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-06",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-07",
+      "excessoHorizontalPx": 0,
+      "tabelas": 2,
+      "rotuladas": 2,
+      "largas": 1,
+      "thSemScope": 0
+    },
+    {
+      "parte": "parte-08",
+      "excessoHorizontalPx": 0,
+      "tabelas": 0,
+      "rotuladas": 0,
+      "largas": 0,
+      "thSemScope": 0
+    },
+    {
+      "parte": "glossario-de-koru",
+      "excessoHorizontalPx": 0,
+      "tabelas": 4,
+      "rotuladas": 4,
+      "largas": 4,
+      "thSemScope": 0
+    },
+    {
+      "parte": "glossario-de-lugares",
+      "excessoHorizontalPx": 0,
+      "tabelas": 18,
+      "rotuladas": 18,
+      "largas": 2,
+      "thSemScope": 0
+    }
+  ]
+}

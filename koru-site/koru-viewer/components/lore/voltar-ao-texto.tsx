@@ -7,12 +7,35 @@
  * altura. Sem histórico (link aberto em nova aba), é um link comum.
  */
 
+import { Suspense } from "react"
 import Link from "next/link"
+import { useSearchParams } from "next/navigation"
 import { ArrowLeftIcon } from "@phosphor-icons/react"
 
 import { lerVolta } from "@/lib/reading/progresso-local"
 
-export function VoltarAoTexto({ de }: { de: string }) {
+/** Só caminhos de leitura internos: /contos/x, /livro/x, /biblia/x. */
+export function caminhoDeLeitura(de: string | string[] | null | undefined): string | null {
+  const v = Array.isArray(de) ? de[0] : de
+  return v && /^\/(contos|livro|biblia)\/[a-z0-9-]+$/.test(v) ? v : null
+}
+
+/*
+ * HEU-02: o ?de= é lido no cliente para a ficha continuar estática
+ * (dynamicParams = false responde 404 de verdade a um nome fora do catálogo).
+ */
+export function VoltarAoTexto({ de }: { de?: string | null }) {
+  return (
+    <Suspense fallback={null}>
+      <VoltarDaUrl de={de ?? null} />
+    </Suspense>
+  )
+}
+
+function VoltarDaUrl({ de: deFixo }: { de: string | null }) {
+  const busca = useSearchParams()
+  const de = deFixo ?? caminhoDeLeitura(busca.get("de"))
+  if (!de) return null
   return (
     <Link
       href={de}

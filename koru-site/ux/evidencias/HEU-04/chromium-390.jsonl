@@ -1,11 +1,29 @@
-{"projeto":"chromium-390","tarefa":3,"nome":"próximo texto","limite":1,"medido":1,"campos":0,"em":"2026-10-28T03:35:57.234Z"}
-{"projeto":"chromium-390","tarefa":1,"nome":"primeira leitura","limite":1,"medido":1,"campos":0,"em":"2026-10-28T03:35:57.468Z"}
-{"projeto":"chromium-390","tarefa":2,"nome":"retomar","limite":1,"medido":1,"campos":0,"em":"2026-10-28T03:35:57.673Z"}
-{"projeto":"chromium-390","tarefa":4,"nome":"seção N","limite":2,"medido":2,"campos":0,"em":"2026-10-28T03:35:59.489Z"}
-{"projeto":"chromium-390","tarefa":5,"nome":"tamanho do texto","limite":2,"medido":2,"campos":0,"em":"2026-10-28T03:35:59.877Z"}
-{"projeto":"chromium-390","tarefa":11,"nome":"conto a partir da ficha","limite":1,"medido":1,"campos":0,"em":"2026-10-28T03:36:01.233Z"}
-{"projeto":"chromium-390","tarefa":8,"nome":"termo do glossário","limite":1,"medido":1,"campos":0,"em":"2026-10-28T03:36:01.755Z"}
-{"projeto":"chromium-390","tarefa":10,"nome":"ficha a partir de /","limite":2,"medido":2,"campos":0,"em":"2026-10-28T03:36:01.768Z"}
-{"projeto":"chromium-390","tarefa":9,"nome":"personagem citado","limite":2,"medido":2,"campos":0,"em":"2026-10-28T03:36:02.186Z"}
-{"projeto":"chromium-390","tarefa":13,"nome":"perguntar ao mundo","limite":2,"medido":2,"campos":0,"em":"2026-10-28T03:36:03.043Z"}
-{"projeto":"chromium-390","tarefa":12,"nome":"busca","limite":3,"medido":3,"campos":1,"em":"2026-10-28T03:36:04.043Z"}
+{"projeto":"chromium-390","tarefa":1,"nome":"primeira leitura","limite":1,"medido":1,"campos":0,"em":"2026-10-28T22:56:07.144Z"}
+{"projeto":"chromium-390","tarefa":2,"nome":"retomar","limite":1,"medido":1,"campos":0,"em":"2026-10-28T22:56:09.367Z"}
+{"projeto":"chromium-390","tarefa":3,"nome":"próximo texto","limite":1,"medido":1,"campos":0,"em":"2026-10-28T22:56:12.094Z"}
+{"projeto":"chromium-390","tarefa":4,"nome":"seção N","limite":2,"medido":2,"campos":0,"em":"2026-10-28T22:56:15.566Z"}
+{"projeto":"chromium-390","tarefa":5,"nome":"tamanho do texto","limite":2,"medido":2,"campos":0,"em":"2026-10-28T22:56:18.202Z"}
+{"projeto":"chromium-390","tarefa":8,"nome":"termo do glossário","limite":1,"medido":1,"campos":0,"em":"2026-10-28T22:56:38.219Z"}
+{"projeto":"chromium-390","tarefa":9,"nome":"personagem citado","limite":2,"medido":2,"campos":0,"em":"2026-10-28T22:56:41.180Z"}
+{"projeto":"chromium-390","tarefa":10,"nome":"ficha a partir de /","limite":2,"medido":1,"campos":0,"em":"2026-10-28T22:56:43.869Z"}
+{"projeto":"chromium-390","tarefa":11,"nome":"conto a partir da ficha","limite":1,"medido":1,"campos":0,"em":"2026-10-28T22:56:44.672Z"}
+{"projeto":"chromium-390","tarefa":12,"nome":"busca","limite":3,"medido":3,"campos":1,"em":"2026-10-28T22:56:46.953Z"}
+{"projeto":"chromium-390","tarefa":13,"nome":"perguntar ao mundo","limite":2,"medido":2,"campos":0,"em":"2026-10-28T22:56:54.651Z"}
+{"projeto":"chromium-390","tarefa":14,"nome":"galeria removida (N/A)","limite":0,"medido":0,"campos":0,"em":"2026-10-28T22:56:54.994Z"}
+{"projeto":"chromium-390","tarefa":6,"nome":"ouvir","limite":1,"medido":1,"campos":0,"em":"2026-10-28T23:03:09.496Z"}
+{"projeto":"chromium-390","tarefa":7,"nome":"ouvir daqui","limite":2,"medido":2,"campos":0,"em":"2026-10-28T23:03:13.210Z"}
+{"projeto":"chromium-390","tarefa":15,"nome":"entrar no admin","limite":1,"medido":1,"campos":2,"em":"2026-10-28T23:03:15.462Z"}
+{"projeto":"chromium-390","tarefa":16,"nome":"publicar","limite":3,"medido":3,"campos":0,"em":"2026-10-28T23:03:18.529Z"}
+{"projeto":"chromium-390","tarefa":18,"nome":"desfazer","limite":1,"medido":1,"campos":0,"em":"2026-10-28T23:03:19.566Z"}
+{"projeto":"chromium-390","tarefa":17,"nome":"agendar","limite":5,"medido":4,"campos":0,"em":"2026-10-28T23:03:24.130Z"}
+{"projeto":"chromium-390","tarefa":19,"nome":"áudio","limite":3,"medido":3,"campos":0,"em":"2026-10-28T23:03:28.148Z"}
+{"projeto":"chromium-390","tarefa":20,"nome":"gerar post: prévia","limite":2,"medido":1,"campos":0,"em":"2026-10-28T23:03:31.474Z"}
+{"projeto":"chromium-390","tarefa":20,"nome":"gerar post: download","limite":1,"medido":1,"campos":0,"em":"2026-10-28T23:03:31.514Z"}
+{"projeto":"chromium-390","tarefa":21,"nome":"trocar imagem: capa","limite":4,"medido":4,"campos":0,"em":"2026-10-28T23:03:37.538Z"}
+{"projeto":"chromium-390","tarefa":21,"nome":"trocar imagem: personagem","limite":4,"medido":4,"campos":0,"em":"2026-10-28T23:03:39.892Z"}
+{"projeto":"chromium-390","tarefa":21,"nome":"trocar imagem: galeria","limite":4,"medido":4,"campos":0,"em":"2026-10-28T23:03:42.193Z"}
+{"projeto":"chromium-390","tarefa":22,"nome":"leitoras","limite":1,"medido":1,"campos":0,"em":"2026-10-28T23:03:43.639Z"}
+{"projeto":"chromium-390","tarefa":23,"nome":"terminaram X","limite":2,"medido":2,"campos":0,"em":"2026-10-28T23:03:45.829Z"}
+{"projeto":"chromium-390","tarefa":24,"nome":"onde abandonam X","limite":2,"medido":2,"campos":0,"em":"2026-10-28T23:03:47.198Z"}
+{"projeto":"chromium-390","tarefa":25,"nome":"moderar conversa","limite":3,"medido":3,"campos":0,"em":"2026-10-28T23:03:48.711Z"}
+{"projeto":"chromium-390","tarefa":26,"nome":"saúde do site","limite":0,"medido":0,"campos":0,"em":"2026-10-28T23:03:49.827Z"}

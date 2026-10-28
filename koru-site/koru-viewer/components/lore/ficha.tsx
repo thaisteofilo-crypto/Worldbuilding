@@ -91,7 +91,7 @@ export function Ficha({ ficha, imagem, temConto, de }: FichaProps) {
         </div>
 
         <div className="flex flex-col gap-4 px-[18px] pb-8 pt-6 md:col-span-6 md:col-start-7 md:px-0 md:pb-10 md:pt-6">
-          {de && <VoltarAoTexto de={de} />}
+          <VoltarAoTexto de={de} />
           <h1 id={idNome} className="flex items-center gap-3 font-serif text-title font-medium md:text-title-lg">
             <CharacterDot personagem={ficha.slug} label={ficha.nome} decorativa />
             {ficha.nome}

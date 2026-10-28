@@ -20,9 +20,11 @@ import { CharacterDot } from "@/components/koru/character-dot"
 interface NesteContoProps {
   /** Personagens citados no texto, na ordem de aparição. */
   personagens: readonly CharacterSlug[]
+  /** Título do bloco: "Neste conto" (padrão) ou "Neste capítulo" no livro. */
+  titulo?: string
 }
 
-export function NesteConto({ personagens }: NesteContoProps) {
+export function NesteConto({ personagens, titulo = "Neste conto" }: NesteContoProps) {
   const id = useId()
   const pathname = usePathname()
   // A ficha recebe a leitura de origem e mostra "Voltar ao texto" (MUN-01).
@@ -31,7 +33,7 @@ export function NesteConto({ personagens }: NesteContoProps) {
   return (
     <section aria-labelledby={id} data-slot="neste-conto" className="mt-6">
       <h2 id={id} className="border-b border-ink pb-2 font-sans text-ui font-bold uppercase tracking-[0.14em]">
-        Neste conto
+        {titulo}
       </h2>
       <ul>
         {personagens.map((slug) => {

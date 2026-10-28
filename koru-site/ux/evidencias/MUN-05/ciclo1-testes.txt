@@ -1,0 +1,10 @@
+✓  16 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:172:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 (155ms)
+✓  17 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:178:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante (3.2s)
+✓  18 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:195:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovad
+✓  19 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:245:7 › MUN-05 · perguntas ao mundo › sem resposta em 20 s, a espera vira erro com Tentar de novo (1.7s)
+✓  20 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:261:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) (1.8s)
+✓  46 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:172:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 (78ms)
+✓  47 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:178:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante (2.1s)
+✓  48 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:195:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprova
+✓  49 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:245:7 › MUN-05 · perguntas ao mundo › sem resposta em 20 s, a espera vira erro com Tentar de novo (1.4s)
+✓  50 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:261:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) (1.5s)

@@ -1,0 +1,16 @@
+✓   2 [chromium-390] › tests\e2e\admin\admin.spec.ts:177:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer em
+✓   8 [chromium-390] › tests\e2e\admin\admin.spec.ts:566:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arqu
+✓   9 [chromium-390] › tests\e2e\admin\admin.spec.ts:585:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo (1.4s
+✓  10 [chromium-390] › tests\e2e\admin\admin.spec.ts:607:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve (
+✓  11 [chromium-390] › tests\e2e\admin\admin.spec.ts:607:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer dev
+✓  12 [chromium-390] › tests\e2e\admin\admin.spec.ts:624:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao site
+✓  13 [chromium-390] › tests\e2e\admin\admin.spec.ts:638:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publi
+✓  14 [chromium-390] › tests\e2e\admin\admin.spec.ts:660:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela inte
+✓  32 [chromium-1440] › tests\e2e\admin\admin.spec.ts:177:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer e
+✓  38 [chromium-1440] › tests\e2e\admin\admin.spec.ts:566:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arq
+✓  39 [chromium-1440] › tests\e2e\admin\admin.spec.ts:585:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo (1.3
+✓  40 [chromium-1440] › tests\e2e\admin\admin.spec.ts:607:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve 
+✓  41 [chromium-1440] › tests\e2e\admin\admin.spec.ts:607:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer de
+✓  42 [chromium-1440] › tests\e2e\admin\admin.spec.ts:624:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao sit
+✓  43 [chromium-1440] › tests\e2e\admin\admin.spec.ts:638:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publ
+✓  44 [chromium-1440] › tests\e2e\admin\admin.spec.ts:660:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela int
