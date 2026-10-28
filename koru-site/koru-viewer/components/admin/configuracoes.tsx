@@ -3,7 +3,17 @@
 import * as React from "react"
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+import { Banners, type BannerItem } from "@/components/admin/banners"
 import { Button } from "@/components/ui/button"
+import {
+  Dialog,
+  DialogClose,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
@@ -15,7 +25,8 @@ import { toast } from "@/components/ui/toast"
  * linha de ajuda, salva sozinho (ao sair do campo ou ao tocar no
  * interruptor) e o aviso traz Desfazer. Pausar as perguntas não apaga nada
  * e volta com 1 toque (Desfazer), então não pede confirmação; a senha da IA,
- * que é perigosa, só troca com Salvar e também tem Desfazer. Os textos da home moram aqui: a home é editada numa
+ * que é perigosa, só troca com Salvar, pede confirmação e também tem Desfazer.
+ * A imagem do topo da home sobe aqui mesmo (upload com prévia e Desfazer). Os textos da home moram aqui: a home é editada numa
  * tela só (ADM-01).
  */
 
@@ -183,6 +194,7 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
   const [chave, setChave] = React.useState("")
   const [erro, setErro] = React.useState<string | null>(null)
   const [salvando, setSalvando] = React.useState(false)
+  const [confirmar, setConfirmar] = React.useState(false)
 
   async function testar() {
     const res = await fetch("/api/settings/test", { method: "POST" }).catch(() => null)
@@ -202,11 +214,18 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
     else toast.erro(dados.error ?? "Não deu para desfazer. Tente de novo.")
   }
 
-  async function salvar(e: React.FormEvent) {
+  // Valor perigoso: Salvar só abre a confirmação; a troca acontece no diálogo.
+  function pedirConfirmacao(e: React.FormEvent) {
     e.preventDefault()
     const problema = validarChave(chave)
     setErro(problema)
     if (problema || salvando) return
+    setConfirmar(true)
+  }
+
+  async function salvar() {
+    setConfirmar(false)
+    if (salvando) return
     setSalvando(true)
     let res: Response | null = null
     let dados: { error?: string } = {}
@@ -250,7 +269,7 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
         Testar faz uma pergunta curta à IA e diz se ela respondeu. As leitoras não veem o teste.
       </p>
       {podeTrocar && (
-        <form onSubmit={salvar} className="flex flex-col gap-2" noValidate>
+        <form onSubmit={pedirConfirmacao} className="flex flex-col gap-2" noValidate>
           <Label htmlFor="chave-ia">Nova senha da IA</Label>
           <p id="ajuda-chave" className="text-caption">
             Cole a senha da IA, que começa com sk-ant-. Ao salvar, o aviso traz Desfazer, que devolve a senha anterior.
@@ -270,6 +289,25 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
           </Button>
         </form>
       )}
+      <Dialog open={confirmar} onOpenChange={setConfirmar}>
+        <DialogContent role="alertdialog" data-slot="confirmar-senha">
+          <DialogHeader>
+            <DialogTitle>Trocar a senha da IA?</DialogTitle>
+            <DialogDescription>
+              Com uma senha errada, as perguntas ao mundo param de responder. Se isso acontecer, Desfazer devolve a senha anterior.
+            </DialogDescription>
+          </DialogHeader>
+          <DialogFooter>
+            <DialogClose asChild>
+              {/* Foco inicial no botão seguro (HEU-03). */}
+              <Button variant="secundaria" autoFocus>
+                Manter a atual
+              </Button>
+            </DialogClose>
+            <Button onClick={() => void salvar()}>Trocar senha</Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
     </div>
   )
 }
@@ -277,6 +315,8 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
 interface Props {
   titulo: CampoConfig
   abertura: CampoConfig
+  /** Imagem do topo da página inicial (upload com Desfazer). */
+  imagemInicio?: BannerItem
   chamadas: CampoConfig[]
   perguntasLigadas: boolean
   iaLigada: boolean
@@ -286,15 +326,20 @@ interface Props {
 
 const SECOES: { id: SecaoConfig; titulo: string; legenda: string }[] = [
   { id: "site", titulo: "Site", legenda: "O nome que aparece na aba do navegador e quando alguém compartilha um link." },
-  { id: "abertura", titulo: "Abertura", legenda: "A frase embaixo do nome Korú, no topo da página inicial." },
+  { id: "abertura", titulo: "Abertura", legenda: "A frase embaixo do nome Korú e a imagem grande do topo da página inicial." },
   { id: "chamadas", titulo: "Chamadas da página inicial", legenda: "As frases de cada obra e a linha do rodapé." },
   { id: "perguntas", titulo: "Perguntas ao mundo", legenda: "Ligar ou pausar as perguntas das leitoras e conferir a IA." },
 ]
 
-export function Configuracoes({ titulo, abertura, chamadas, perguntasLigadas, iaLigada, podeTrocarSenha, abrir }: Props) {
+export function Configuracoes({ titulo, abertura, imagemInicio, chamadas, perguntasLigadas, iaLigada, podeTrocarSenha, abrir }: Props) {
   const conteudo: Record<SecaoConfig, React.ReactNode> = {
     site: <Campo campo={titulo} />,
-    abertura: <Campo campo={abertura} />,
+    abertura: (
+      <div className="flex flex-col gap-6">
+        <Campo campo={abertura} />
+        {imagemInicio && <Banners itens={[imagemInicio]} />}
+      </div>
+    ),
     chamadas: (
       <div className="flex flex-col gap-6">
         {chamadas.map((c) => (

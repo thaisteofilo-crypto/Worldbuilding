@@ -173,12 +173,25 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
 export function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: string; inicial: string }) {
   const [valor, setValor] = React.useState(inicial)
   const salvo = React.useRef(inicial)
+  const ajuda = `alt-${uso}-${chave}-ajuda`
   async function salvar() {
     if (valor.trim() === salvo.current) return
+    const anterior = salvo.current
     try {
       await chamar("PUT", { uso, chave, alt: valor })
       salvo.current = valor.trim()
-      toast.sucesso("Descrição salva.")
+      toast.sucesso("Descrição salva.", {
+        desfazer: async () => {
+          try {
+            await chamar("PUT", { uso, chave, alt: anterior })
+            salvo.current = anterior
+            setValor(anterior)
+            toast.aviso("Desfeito.")
+          } catch (e) {
+            toast.erro((e as Error).message)
+          }
+        },
+      })
     } catch (e) {
       toast.erro((e as Error).message)
     }
@@ -186,7 +199,9 @@ export function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: strin
   return (
     <label className="flex flex-col gap-1 text-caption text-ink-soft">
       Descrição da imagem
+      <span id={ajuda}>Uma frase sobre o que a imagem mostra, para quem não vê. Salva sozinha ao sair do campo.</span>
       <Input
+        aria-describedby={ajuda}
         data-slot="alt-slot"
         value={valor}
         maxLength={200}

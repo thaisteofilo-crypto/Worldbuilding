@@ -5,6 +5,7 @@ import { Configuracoes, type CampoConfig, type SecaoConfig } from "@/components/
 import { CHAVE_TITULO, lerConfigSite } from "@/lib/config-site"
 import { iaLigada } from "@/lib/ia/chave"
 import { get, getSiteContent } from "@/lib/site-content"
+import { itensDe } from "../../../_lib/imagens"
 
 export const metadata: Metadata = { title: "Configurações" }
 
@@ -26,7 +27,13 @@ interface Props {
  * que grava os textos da home (ADM-01); /admin/arquivo/home redireciona aqui.
  */
 export default async function ConfiguracoesPage({ searchParams }: Props) {
-  const [{ abrir }, conteudo, config] = await Promise.all([searchParams, getSiteContent(), lerConfigSite()])
+  const [{ abrir }, conteudo, config, imagensHome] = await Promise.all([
+    searchParams,
+    getSiteContent(),
+    lerConfigSite(),
+    itensDe("home"),
+  ])
+  const inicio = imagensHome.find((i) => i.chave === "slot-inicio")
   const secao = SECOES.find((s) => s === abrir)
 
   return (
@@ -54,6 +61,15 @@ export default async function ConfiguracoesPage({ searchParams }: Props) {
           ajuda: "Aparece embaixo do nome Korú, no topo da página inicial.",
           valor: get(conteudo, "hero.tagline"),
         }}
+        imagemInicio={
+          inicio && {
+            chave: inicio.chave,
+            titulo: "Imagem do topo",
+            onde: "A imagem grande no topo da página inicial. A antiga fica guardada e volta com Desfazer.",
+            url: inicio.url,
+            alt: inicio.alt,
+          }
+        }
         chamadas={CHAMADAS.map((c) => ({ ...c, valor: get(conteudo, c.chave) }))}
         perguntasLigadas={config.perguntasLigadas}
         iaLigada={iaLigada()}

@@ -396,6 +396,76 @@ test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
     await page.screenshot({ path: path.join(EVID6, `configuracoes-${info.project.name}.png`), fullPage: true })
   })
 
+  test("controles: interruptor com ajuda liga/desliga com Desfazer, upload da imagem do topo com Desfazer, senha da IA pede confirmação", async ({ page }, info) => {
+    test.setTimeout(120_000)
+    const prova: Record<string, unknown> = {}
+    await page.goto("/admin/arquivo/configuracoes?abrir=perguntas")
+    await page.waitForLoadState("networkidle")
+
+    // Interruptor: role=switch visível, com linha de ajuda própria.
+    const interruptor = page.getByRole("switch", { name: "Leitoras podem perguntar ao mundo" })
+    await expect(interruptor).toBeVisible()
+    const ajudaId = await interruptor.getAttribute("aria-describedby")
+    const ajuda = (await page.locator(`[id="${ajudaId}"]`).innerText()).trim()
+    expect(ajuda.length).toBeGreaterThan(20)
+    prova.interruptor = { role: "switch", visivel: true, ajuda, inicial: await interruptor.getAttribute("aria-checked") }
+    fs.mkdirSync(EVID6, { recursive: true })
+    await page.locator("#cfg-perguntas").screenshot({ path: path.join(EVID6, `interruptor-perguntas-${info.project.name}.png`) })
+
+    // Desligar → aviso com Desfazer → Desfazer religa (salvo no servidor).
+    await expect(interruptor).toHaveAttribute("aria-checked", "true")
+    await interruptor.click()
+    await expect(interruptor).toHaveAttribute("aria-checked", "false")
+    await expect(page.getByText("Perguntas ao mundo pausadas.")).toBeVisible()
+    await page.getByRole("button", { name: "Desfazer" }).last().click()
+    await expect(interruptor).toHaveAttribute("aria-checked", "true")
+    await page.reload()
+    await expect(page.getByRole("switch", { name: "Leitoras podem perguntar ao mundo" })).toHaveAttribute("aria-checked", "true")
+    // Desligar e ligar de novo pelo próprio interruptor.
+    await page.getByRole("switch").click()
+    await expect(page.getByRole("switch")).toHaveAttribute("aria-checked", "false")
+    await page.getByRole("switch").click()
+    await expect(page.getByRole("switch")).toHaveAttribute("aria-checked", "true")
+    prova.interruptor_ligar_desligar_desfazer = "ok"
+
+    // Valor perigoso: a senha da IA só troca depois de confirmar; Manter não envia nada.
+    const senha = page.getByLabel("Nova senha da IA")
+    if (await senha.count()) {
+      const envios: string[] = []
+      page.on("request", (r) => {
+        if (r.method() === "POST" && new URL(r.url()).pathname === "/api/settings") envios.push(r.url())
+      })
+      await senha.fill("sk-ant-teste-confirmacao")
+      await page.getByRole("button", { name: "Salvar senha" }).click()
+      const dialogo = page.getByRole("alertdialog")
+      await expect(dialogo).toContainText("Trocar a senha da IA?")
+      await expect(dialogo.getByRole("button", { name: "Manter a atual" })).toBeFocused()
+      await page.screenshot({ path: path.join(EVID6, `confirmar-senha-${info.project.name}.png`) })
+      await dialogo.getByRole("button", { name: "Manter a atual" }).click()
+      await expect(dialogo).toBeHidden()
+      expect(envios).toEqual([])
+      prova.senha_confirmacao = { dialogo: "alertdialog", foco_inicial: "Manter a atual", envios_ao_manter: envios.length }
+    }
+
+    // Upload dentro das configurações: imagem do topo (seção Abertura) com prévia e Desfazer.
+    await page.goto("/admin/arquivo/configuracoes?abrir=abertura")
+    const cartao = page.locator("#cfg-abertura li[data-banner=slot-inicio]")
+    await expect(cartao).toBeVisible()
+    const arquivo = cartao.locator("input[type=file]")
+    const ajudaUpload = await page.locator(`[id="${await arquivo.getAttribute("aria-describedby")}"]`).innerText()
+    expect(ajudaUpload.trim().length).toBeGreaterThan(20)
+    const escolha = page.waitForEvent("filechooser")
+    await cartao.getByRole("button", { name: /Trocar imagem|Enviar imagem/ }).click()
+    await (await escolha).setFiles({ name: "topo.png", mimeType: "image/png", buffer: PNG })
+    await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 30_000 })
+    await page.getByRole("button", { name: "Desfazer" }).last().click()
+    await expect(page.getByText("Desfeito.")).toBeVisible()
+    prova.upload = { secao: "Abertura", ajuda: ajudaUpload.trim(), trocar: "ok", desfazer: "ok" }
+    await page.locator("#cfg-abertura").screenshot({ path: path.join(EVID6, `upload-abertura-${info.project.name}.png`) })
+
+    fs.writeFileSync(path.join(EVID6, `controles-${info.project.name}.json`), JSON.stringify(prova, null, 2))
+  })
+
   test("5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio)", async ({ page, request }, info) => {
     test.setTimeout(600_000)
     const nav = page.getByRole("navigation", { name: "Admin" })

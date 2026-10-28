@@ -1,0 +1,8 @@
+ADM-06 · ciclo 2 (admin) · 2026-10-28 · chromium-390 contra http://localhost:3200 (KORU_OFFLINE=1)
+Comando: E2E_BASE_URL=http://localhost:3200 npx playwright test tests/e2e/admin/admin.spec.ts --project=chromium-390 -g "ADM-06"
+Resultado: 5 passed (1.1m)
+- controles: role=switch visível com linha de ajuda; desligar -> aviso com Desfazer -> religa (persistido após reload); ligar/desligar direto.
+- valor perigoso (senha da IA): Salvar abre alertdialog "Trocar a senha da IA?", foco inicial em "Manter a atual"; Manter = 0 envios; trocar mantém Desfazer.
+- upload dentro de Configurações (seção Abertura, imagem do topo da home): trocar com prévia + Desfazer; input de arquivo com ajuda (aria-describedby).
+- descrição da imagem (alt) ganhou linha de ajuda e Desfazer.
+Arquivos: controles-chromium-390.json, interruptor-perguntas-chromium-390.png, confirmar-senha-chromium-390.png, upload-abertura-chromium-390.png

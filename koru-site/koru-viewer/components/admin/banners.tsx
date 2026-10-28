@@ -103,7 +103,9 @@ function BannerCard({ item }: { item: BannerItem }) {
       </div>
       <div>
         <h3 className="font-serif text-obra font-bold">{item.titulo}</h3>
-        <p className="text-caption text-ink-soft">{item.onde}</p>
+        <p id={`banner-${item.chave}-onde`} className="text-caption text-ink-soft">
+          {item.onde}
+        </p>
       </div>
       <div className="flex flex-wrap gap-2">
         <Button variant="secundaria" size="compacto" onClick={() => entrada.current?.click()} disabled={ocupado}>
@@ -123,6 +125,7 @@ function BannerCard({ item }: { item: BannerItem }) {
           className="sr-only"
           tabIndex={-1}
           aria-label={`Escolher imagem: ${item.titulo}`}
+          aria-describedby={`banner-${item.chave}-onde`}
           onChange={(e) => {
             void trocar(e.target.files?.[0])
             e.target.value = ""

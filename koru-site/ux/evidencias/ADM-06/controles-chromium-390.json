@@ -1,0 +1,20 @@
+{
+  "interruptor": {
+    "role": "switch",
+    "visivel": true,
+    "ajuda": "Ligadas, quem lê pode fazer perguntas sobre Korú e a IA responde com base na bíblia. Pausadas, o campo de perguntas avisa que está pausado.",
+    "inicial": "true"
+  },
+  "interruptor_ligar_desligar_desfazer": "ok",
+  "senha_confirmacao": {
+    "dialogo": "alertdialog",
+    "foco_inicial": "Manter a atual",
+    "envios_ao_manter": 0
+  },
+  "upload": {
+    "secao": "Abertura",
+    "ajuda": "A imagem grande no topo da página inicial. A antiga fica guardada e volta com Desfazer.",
+    "trocar": "ok",
+    "desfazer": "ok"
+  }
+}
