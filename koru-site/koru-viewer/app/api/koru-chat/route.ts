@@ -388,6 +388,25 @@ export async function POST(req: Request) {
       )
     }
 
+    // Contexto de leitura (opcional): obra aberta e trecho visível/selecionado.
+    const ctx = body?.contexto as { slug?: unknown; titulo?: unknown; secao?: unknown; trecho?: unknown } | undefined
+    const contexto =
+      ctx && typeof ctx.titulo === "string"
+        ? {
+            titulo: ctx.titulo.slice(0, 200),
+            secao: typeof ctx.secao === "string" ? ctx.secao.slice(0, 40) : "",
+            trecho: typeof ctx.trecho === "string" ? ctx.trecho.slice(0, 3000) : "",
+          }
+        : null
+
+    // Conversa na leitura sem IA ligada: aviso amigável (503), sem texto de teste.
+    if (contexto && (isOffline() || !process.env.GOOGLE_API_KEY)) {
+      return new Response(JSON.stringify({ error: "A conversa volta em instantes." }), {
+        status: 503,
+        headers: { "Content-Type": "application/json" },
+      })
+    }
+
     // KORU_OFFLINE=1 (só dev): resposta de teste, guardada OCULTA na memória
     // do processo. Só vira pública depois de aprovada no admin (MUN-05).
     if (isOffline()) {
@@ -421,7 +440,7 @@ export async function POST(req: Request) {
     const userText = lastUser?.content ?? ""
 
     // Guarda de conteúdo do livro: resposta canned, sem streaming.
-    if (lastUser && isAboutBook(lastUser.content)) {
+    if (lastUser && !contexto && isAboutBook(lastUser.content)) {
       const reply = bookGuardReply()
       // Persistir mesmo a resposta canned. Aguardado para garantir gravação
       // em ambiente serverless.
@@ -451,7 +470,11 @@ export async function POST(req: Request) {
     }
 
     const bible = loadBibleCore()
-    const systemPrompt = buildSystemPrompt(bible)
+    const systemPrompt =
+      buildSystemPrompt(bible) +
+      (contexto
+        ? `\n\nCONTEXTO DE LEITURA: a leitora está lendo "${contexto.titulo}" (${contexto.secao}). Responda sobre este texto, apoiando-se no trecho abaixo e na bíblia; esta regra substitui a de não comentar o livro, mas não antecipe o que vem depois do trecho.${contexto.trecho ? `\n\nTRECHO:\n${contexto.trecho}` : ""}`
+        : "")
 
     // Gemini 2.5 suporta systemInstruction separado + multi-turn alternado.
     const contents: GeminiContent[] = messages.map((m) => ({
