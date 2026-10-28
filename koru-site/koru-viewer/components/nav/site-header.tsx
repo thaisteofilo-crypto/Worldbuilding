@@ -23,7 +23,7 @@ import { ListIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { ItemMenu } from "@/components/nav/item-menu"
-import { MenuSheet } from "@/components/nav/menu-sheet"
+import { MenuTardio } from "@/components/nav/menu-tardio"
 import { useConta } from "@/components/nav/use-conta"
 import { BuscaGlobal } from "@/components/busca/busca-sheet"
 
@@ -111,7 +111,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
       >
         {/* Esquerda: menu (celular, ou sempre no compacto) + porta atual no compacto */}
         <div className="col-start-1 row-start-1 flex items-center gap-3">
-          <MenuSheet
+          <MenuTardio
             trigger={
               <button
                 type="button"

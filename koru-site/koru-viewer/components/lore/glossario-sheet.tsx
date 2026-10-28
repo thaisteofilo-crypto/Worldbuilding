@@ -5,7 +5,6 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Popover } from "radix-ui"
 
-import { cn } from "@/lib/utils"
 import { hrefNoMundo, type GlossaryEntry } from "@/lib/glossary"
 import { useInertBackground } from "@/components/ui/use-inert-background"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
@@ -61,10 +60,16 @@ function Nome({ entrada }: { entrada: GlossaryEntry }) {
   )
 }
 
-function PopoverGlossario({ entrada, gatilho }: { entrada: GlossaryEntry; gatilho: React.ReactElement }) {
+interface PainelProps {
+  entrada: GlossaryEntry
+  gatilho: React.ReactElement
+  abertoInicial?: boolean
+}
+
+function PopoverGlossario({ entrada, gatilho, abertoInicial }: PainelProps) {
   const id = React.useId()
   return (
-    <Popover.Root modal>
+    <Popover.Root modal defaultOpen={abertoInicial}>
       <Popover.Trigger asChild>{gatilho}</Popover.Trigger>
       <Popover.Portal>
         <ConteudoPopover id={id} entrada={entrada} />
@@ -99,9 +104,9 @@ function ConteudoPopover({ id, entrada }: { id: string; entrada: GlossaryEntry }
   )
 }
 
-function SheetGlossario({ entrada, gatilho }: { entrada: GlossaryEntry; gatilho: React.ReactElement }) {
+function SheetGlossario({ entrada, gatilho, abertoInicial }: PainelProps) {
   return (
-    <Sheet>
+    <Sheet defaultOpen={abertoInicial}>
       <SheetTrigger asChild>{gatilho}</SheetTrigger>
       <SheetContent side="bottom" aria-modal="true" className="max-h-[40dvh] gap-2" data-glossario="">
         <SheetHeader>
@@ -122,27 +127,16 @@ interface GlossarioPainelProps {
   entrada: GlossaryEntry
   /** O termo no texto (um <button>); recebe aria-expanded e aria-controls. */
   gatilho: React.ReactElement
+  /** Abre já montado (PERF-03: o painel é baixado no primeiro toque, ver glossario-termo). */
+  abertoInicial?: boolean
 }
 
-export function GlossarioPainel({ entrada, gatilho }: GlossarioPainelProps) {
+export function GlossarioPainel({ entrada, gatilho, abertoInicial }: GlossarioPainelProps) {
   const desktop = useDesktop()
   return desktop ? (
-    <PopoverGlossario entrada={entrada} gatilho={gatilho} />
+    <PopoverGlossario entrada={entrada} gatilho={gatilho} abertoInicial={abertoInicial} />
   ) : (
-    <SheetGlossario entrada={entrada} gatilho={gatilho} />
+    <SheetGlossario entrada={entrada} gatilho={gatilho} abertoInicial={abertoInicial} />
   )
 }
 
-/**
- * Classe do termo marcado: só o sublinhado tracejado preto, sem mudar a cor.
- * Alvo de toque ≥ 44px (IDV-04, A11Y-01): o próprio botão ganha 9px de padding
- * vertical compensado por -9px de margem (inline-block), então a caixa medida
- * tem ≥ 44px e a altura da linha não muda. O fundo de hover fica só no
- * conteúdo (bg-clip-content) para não invadir as linhas vizinhas.
- */
-export const CLASSE_TERMO = cn(
-  "relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-0 py-[9px] -my-[9px] text-left align-baseline",
-  " font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
-  "underline decoration-ink decoration-dashed decoration-1 underline-offset-[5px]",
-  "hover:bg-mist-50 aria-expanded:bg-mist-100"
-)

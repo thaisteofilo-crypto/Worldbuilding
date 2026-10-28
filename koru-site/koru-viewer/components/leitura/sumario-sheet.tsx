@@ -21,10 +21,12 @@ interface SumarioSheetProps {
   obra: Obra
   itens: readonly ItemSumario[]
   extras?: React.ReactNode
+  /** Abre já montado (PERF-03: o sheet é baixado no primeiro toque, ver sumario-tardio). */
+  abertoInicial?: boolean
 }
 
-export function SumarioSheet({ obra, itens, extras }: SumarioSheetProps) {
-  const [aberto, setAberto] = React.useState(false)
+export function SumarioSheet({ obra, itens, extras, abertoInicial = false }: SumarioSheetProps) {
+  const [aberto, setAberto] = React.useState(abertoInicial)
 
   React.useEffect(() => {
     const fechar = () => setAberto(false)

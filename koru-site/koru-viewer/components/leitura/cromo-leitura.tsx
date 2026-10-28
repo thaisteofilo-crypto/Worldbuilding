@@ -23,7 +23,7 @@ import { observarParagrafos, useEstadoLeitura } from "@/lib/reading/observador-p
 import { useMedicaoLeitura } from "@/lib/reading/medicao"
 import { definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
 import { OuvirBotao } from "@/components/audio/ouvir-botao"
-import { SumarioSheet } from "@/components/leitura/sumario-sheet"
+import { SumarioTardio } from "@/components/leitura/sumario-tardio"
 import { Retomada } from "@/components/leitura/retomada"
 import { Imersivo, rolagemProgramada } from "@/components/leitura/imersivo"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
@@ -142,7 +142,7 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
         data-oculto={noFim ? "" : undefined}
         className={cn(styles.flutuantes, "lg:hidden")}
       >
-        <SumarioSheet obra={obra} itens={itens} extras={extras} />
+        <SumarioTardio obra={obra} itens={itens} extras={extras} />
         <OuvirBotao />
       </FloatingStack>
       {perdeuVoz && (

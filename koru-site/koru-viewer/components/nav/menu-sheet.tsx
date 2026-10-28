@@ -23,6 +23,8 @@ import { useConta } from "@/components/nav/use-conta"
 interface MenuSheetProps {
   /** Botão que abre o menu (recebe aria-expanded/aria-controls do Radix). */
   trigger: React.ReactElement
+  /** Abre já montado (PERF-03: o menu é baixado no primeiro toque, ver menu-tardio). */
+  abertoInicial?: boolean
 }
 
 interface ItemMenu {
@@ -59,8 +61,8 @@ function itemAtual(pathname: string, prefixos: readonly string[]): boolean {
   return prefixos.some((p) => pathname === p || pathname.startsWith(`${p}/`))
 }
 
-export function MenuSheet({ trigger }: MenuSheetProps) {
-  const [aberto, setAberto] = React.useState(false)
+export function MenuSheet({ trigger, abertoInicial = false }: MenuSheetProps) {
+  const [aberto, setAberto] = React.useState(abertoInicial)
   const [buscando, setBuscando] = React.useState(false)
   const pathname = usePathname() ?? "/"
   const conta = useConta()

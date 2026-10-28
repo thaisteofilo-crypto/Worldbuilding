@@ -1,0 +1,17 @@
+{
+  "medida": "JS da primeira carga (scripts async do HTML inicial, gzip -9), build de producao next start :3300, KORU_OFFLINE=1",
+  "data": "2026-10-28",
+  "antes_kb": { "/": 215, "/contos/amara": 237, "/livro/01": 237, "/biblia/parte-01": 237, "/personagens/amara": 207, "/mundo": 209, "/galeria": 208, "/entrar": 216 },
+  "depois_kb": { "/": 199, "/contos/amara": 210, "/livro/01": 210, "/biblia/parte-01": 210, "/personagens/amara": 190, "/mundo": 197, "/galeria": 204, "/entrar": 183 },
+  "piso_framework_kb": { "react-dom": 70.7, "next app-router": 38.7, "next app internals": 12.8, "next navigation": 9.1, "turbopack runtime": 4.2, "total": 135.5 },
+  "mudancas": "Radix Dialog/Popover + floating-ui + busca + painel de leitura fora da primeira carga: menu (menu-tardio), busca (busca-dialogo), sumario (sumario-tardio) e glossario (glossario-termo) baixam na intencao (pointerenter/focus/touchstart) e abrem no clique.",
+  "radix_na_primeira_carga": { "antes": ["/", "/contos/amara", "/livro/01", "/biblia/parte-01", "/mundo"], "depois": ["/galeria (lightbox)"] },
+  "teste": "tests/e2e/orcamento/js-tardio.spec.ts (E2E_BASE_URL=http://localhost:3300): 12/12 primeira-carga sem Radix x3 repeticoes, 11 passed + 3 skipped em 390/1440",
+  "fontes": "4 woff2 no build (sem italico), grep fonts.googleapis em app/components = 0",
+  "knip": "npx knip --include files,dependencies,unlisted,devDependencies: exit 0 (restam 8 exports sem uso de outras frentes em andamento)",
+  "bloqueios": [
+    "120 KB e inalcancavel com React 19 + Next 16: o piso do framework ja e ~136 KB gzip.",
+    "Lighthouse com a maquina a ~75% de CPU (7 frentes em paralelo): TBT 100-1400 ms e LCP ~4 s variam por contencao; ver lighthouse-ciclo1*.json.",
+    "LCP de /mundo e o SVG do grafismo (58 KB sem gzip: a rota force-static /grafismo nao e comprimida pelo next start) com 1,5 s de render delay; o slot-nao-encontrado.svg e pre-carregado com fetchpriority=high em toda pagina pelo not-found do (viewer)."
+  ]
+}
