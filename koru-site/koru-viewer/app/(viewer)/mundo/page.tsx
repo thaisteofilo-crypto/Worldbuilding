@@ -1,10 +1,9 @@
-import type { ReactNode } from "react"
+import * as React from "react"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRightIcon } from "@phosphor-icons/react/dist/ssr"
 
-import { cn } from "@/lib/utils"
-import { CATALOGO } from "@/lib/navigation"
+import { CATALOGO, MUNDO } from "@/lib/navigation"
 import { characterOrder } from "@/lib/characters"
 import { getSiteContent } from "@/lib/site-content"
 import { getPublishConfig, isPublic } from "@/lib/document-publish"
@@ -12,13 +11,16 @@ import { getPublicados } from "@/lib/data/catalog"
 import { readMarkdownFresh } from "@/lib/content"
 import { BuscaCampo } from "@/components/busca/busca-campo"
 import { CharacterDot } from "@/components/koru/character-dot"
+import { slugify } from "@/components/koru/content-utils"
 import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
-import { SectionHeader } from "@/components/koru/section-header"
+import { LeituraShell, type ItemSumario } from "@/components/leitura"
+import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
 import { FICHAS } from "@/components/lore/fichas"
 import { MarcarMundoVisto } from "@/components/mundo/dica-mundo"
 
 /*
- * Porta "Mundo" = entrada da Bíblia ("Sempre começar pelo Mundo"). Ordem:
+ * Porta "Mundo" = entrada da Bíblia, lida como um conto (LeituraShell: coluna
+ * .corpo + painel à direita, sheet no mobile). Ordem:
  * 1) por onde começar, 2) as 13 regras (lidas de biblia/parte-06-regras.md,
  * sem texto novo), 3) índice de personagens e partes, 4) chamada para Livro e
  * Contos. Tudo alinhado à esquerda.
@@ -27,37 +29,6 @@ import { MarcarMundoVisto } from "@/components/mundo/dica-mundo"
 export const metadata: Metadata = {
   title: "Mundo",
   description: "As regras do mundo, como ele funciona e por onde seguir para o livro e os contos.",
-}
-
-const LINHA = "group flex min-h-[52px] items-center gap-3 border-b border-ink py-3.5 transition-colors duration-150 hover:bg-mist-50"
-/* Título de linha (IDV-07): o eixo wght acende de 400 a 700 em .3s no hover,
-   com a largura em 700 reservada (wght-reserve), então nada ao lado se mexe. */
-function Titulo({ children }: { children: string }) {
-  return (
-    <span className="wght-reserve font-serif text-obra" data-text={children}>
-      <span className="wght-hover wght-movel">{children}</span>
-    </span>
-  )
-}
-
-function Linha({ href, children, extra }: { href: string; children: ReactNode; extra?: ReactNode }) {
-  return (
-    <li>
-      <Link href={href} className={LINHA}>
-        {children}
-        {extra && <span className="ml-auto hidden max-w-[50%] text-ui md:block">{extra}</span>}
-      </Link>
-    </li>
-  )
-}
-
-function Bloco({ id, titulo, children, className }: { id: string; titulo: string; children: ReactNode; className?: string }) {
-  return (
-    <section id={id} aria-labelledby={`${id}-titulo`} className={cn("scroll-mt-[calc(var(--header-h)+21px)]", className)}>
-      <SectionHeader id={`${id}-titulo`} titulo={titulo} />
-      <ul>{children}</ul>
-    </section>
-  )
 }
 
 interface Campo {
@@ -107,6 +78,8 @@ function lerRegras(md: string): { abertura: string; regras: Regra[] } {
 
 const ORDEM_LEITURA = ["biblia/parte-01", "biblia/parte-03"] as const
 
+const LINK = "underline underline-offset-4"
+
 export default async function MundoPage() {
   const [siteContent, publicados] = await Promise.all([getSiteContent(), getPublicados()])
   const personagens = characterOrder.filter((slug) => isPublic(getPublishConfig(siteContent, `personagens/${slug}`)))
@@ -120,129 +93,147 @@ export default async function MundoPage() {
     (o): o is NonNullable<typeof o> => Boolean(o && publicados.has(o.slug))
   )
 
+  const rotuloRegra = (r: Regra) => `${r.numero}. ${r.titulo}`
+  const sumario: ItemSumario[] = [
+    { id: slugify("Por onde começar"), titulo: "Por onde começar" },
+    ...regras.map((r) => ({ id: slugify(rotuloRegra(r)), titulo: `Regra ${r.numero}` })),
+    ...(personagens.length ? [{ id: "personagens", titulo: "Personagens" }] : []),
+    ...(biblia.length ? [{ id: "biblia", titulo: "Bíblia" }] : []),
+  ]
+
   return (
-    <div className="site-container pb-24 pt-10 md:pt-[66px]">
+    <LeituraShell
+      obra={MUNDO}
+      titulo="Mundo"
+      subtitulo={abertura || "Quem habita o Akwu, como ele funciona e o que já foi visto lá."}
+      sumario={sumario}
+      capa={false}
+      fim={
+        <section aria-labelledby="seguir-titulo" data-slot="fim-de-texto" className="mt-36">
+          <div className="site-container">
+            <div aria-hidden="true" className="mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
+          </div>
+          <div className="border-t border-mist-200 bg-mist-100 py-12 lg:py-16">
+            <div className="site-container flex flex-col items-start gap-6">
+              <p id="seguir-titulo" className="font-serif text-[1.5rem] leading-[1.5625rem] lg:text-[1.75rem] lg:leading-[1.875rem]">
+                Com as regras lidas, siga para a história.
+              </p>
+              <div className="flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row">
+                <Link
+                  href="/livro/01"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 font-sans text-ui font-medium text-paper transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
+                >
+                  Ler o Livro
+                  <ArrowRightIcon aria-hidden="true" className="size-4" />
+                </Link>
+                <Link
+                  href="/contos/amara"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 font-sans text-ui font-medium transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
+                >
+                  Ler os Contos
+                  <ArrowRightIcon aria-hidden="true" className="size-4" />
+                </Link>
+              </div>
+              <Link href="/perguntas-ao-mundo" className="inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4">
+                Perguntas ao mundo
+              </Link>
+            </div>
+          </div>
+        </section>
+      }
+    >
       <MarcarMundoVisto />
-      <header className="flex max-w-[868px] flex-col items-start gap-6">
-        <h1 className="font-serif text-caps font-medium uppercase tracking-[0.011em] md:text-caps-lg">Mundo</h1>
+      <div className="mb-16 flex flex-col items-start gap-6">
         <IlustracaoSlot nome="mundo" alt="" prioridade className="max-w-[400px]" />
-        <p className="max-w-[48ch] font-serif text-obra">
-          {abertura || "Quem habita o Akwu, como ele funciona e o que já foi visto lá."}
-        </p>
-        <div className="w-full max-w-[560px]">
+        <div className="w-full">
           <BuscaCampo rotulo="Buscar no Mundo" />
         </div>
-      </header>
+      </div>
 
-      <div className="mt-16 flex max-w-[868px] flex-col gap-16 md:mt-24">
-        <section aria-labelledby="ordem-titulo">
-          <SectionHeader id="ordem-titulo" titulo="Por onde começar" />
-          <ol className="mt-4 flex flex-col gap-2 text-ui">
-            <li>
-              1.{" "}
-              <a href="#regras" className="underline underline-offset-4">
-                As 13 regras
-              </a>
-              , logo abaixo.
-            </li>
-            {ordem.map((o, i) => (
+      <RotuloCapitulo>Por onde começar</RotuloCapitulo>
+      <ol className="mb-[1lh] list-none space-y-1 pl-0">
+        <li>
+          1.{" "}
+          <a href="#regras" className={LINK}>
+            As 13 regras
+          </a>
+          , logo abaixo.
+        </li>
+        {ordem.map((o, i) => (
+          <li key={o.slug}>
+            {i + 2}.{" "}
+            <Link href={o.href} className={LINK}>
+              {o.titulo}
+            </Link>
+          </li>
+        ))}
+        <li>
+          {ordem.length + 2}. Depois, o{" "}
+          <Link href="/livro/01" className={LINK}>
+            Livro
+          </Link>{" "}
+          ou os{" "}
+          <Link href="/contos/amara" className={LINK}>
+            Contos
+          </Link>
+          .
+        </li>
+      </ol>
+
+      {regras.length > 0 && (
+        <div id="regras" className="scroll-mt-[calc(var(--header-h)+21px)] [&_h2]:mt-20">
+          {regras.map((r) => (
+            <React.Fragment key={r.numero}>
+              <RotuloCapitulo>{rotuloRegra(r)}</RotuloCapitulo>
+              {r.campos.map((c) => (
+                <p key={c.rotulo} className="mb-[1lh]">
+                  <strong className="font-semibold">{c.rotulo}:</strong> {c.texto}
+                </p>
+              ))}
+            </React.Fragment>
+          ))}
+          <p className="mb-[1lh]">
+            <Link href="/biblia/parte-06" className={LINK}>
+              Ler a parte completa, com a mecânica do toque de eleição
+            </Link>
+          </p>
+        </div>
+      )}
+
+      {personagens.length > 0 && (
+        <>
+          <RotuloCapitulo>Personagens</RotuloCapitulo>
+          <ul className="mb-[1lh] space-y-1">
+            {personagens.map((slug) => {
+              const f = FICHAS[slug]
+              return (
+                <li key={slug}>
+                  <Link href={`/personagens/${slug}`} className="inline-flex min-h-11 items-center gap-3">
+                    <CharacterDot personagem={slug} label={f.nome} decorativa />
+                    <span className={LINK}>{f.nome}</span>
+                    <span>{f.especie.split(".")[0]}</span>
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
+        </>
+      )}
+
+      {biblia.length > 0 && (
+        <>
+          <RotuloCapitulo>Bíblia</RotuloCapitulo>
+          <ul className="mb-[1lh] space-y-1">
+            {biblia.map((o) => (
               <li key={o.slug}>
-                {i + 2}.{" "}
-                <Link href={o.href} className="underline underline-offset-4">
+                <Link href={o.href} className={`${LINK} inline-flex min-h-11 items-center`}>
                   {o.titulo}
                 </Link>
               </li>
             ))}
-            <li>
-              {ordem.length + 2}. Depois, o{" "}
-              <Link href="/livro/01" className="underline underline-offset-4">
-                Livro
-              </Link>{" "}
-              ou os{" "}
-              <Link href="/contos/amara" className="underline underline-offset-4">
-                Contos
-              </Link>
-              .
-            </li>
-          </ol>
-        </section>
-
-        {regras.length > 0 && (
-          <section id="regras" aria-labelledby="regras-titulo" className="scroll-mt-[calc(var(--header-h)+21px)]">
-            <SectionHeader id="regras-titulo" titulo="As 13 regras" />
-            <ol>
-              {regras.map((r) => (
-                <li key={r.numero} className="border-b border-ink py-6">
-                  <p className="text-caption font-bold uppercase tracking-[0.14em]">Regra {r.numero}</p>
-                  <h3 className="mt-2 font-serif text-obra font-medium">{r.titulo}</h3>
-                  {r.campos.map((c) => (
-                    <p key={c.rotulo} className="mt-3 max-w-[62ch] text-ui">
-                      <strong className="font-bold">{c.rotulo}:</strong> {c.texto}
-                    </p>
-                  ))}
-                </li>
-              ))}
-            </ol>
-            <p className="mt-4 text-ui">
-              <Link href="/biblia/parte-06" className="underline underline-offset-4">
-                Ler a parte completa, com a mecânica do toque de eleição
-              </Link>
-            </p>
-          </section>
-        )}
-      </div>
-
-      <div className="mt-16 grid max-w-[1100px] gap-16 md:mt-24 lg:grid-cols-2 lg:gap-x-10">
-        {personagens.length > 0 && (
-          <Bloco id="personagens" titulo="Personagens">
-            {personagens.map((slug) => {
-              const f = FICHAS[slug]
-              return (
-                <Linha key={slug} href={`/personagens/${slug}`} extra={f.especie.split(".")[0]}>
-                  <CharacterDot personagem={slug} label={f.nome} decorativa />
-                  <Titulo>{f.nome}</Titulo>
-                </Linha>
-              )
-            })}
-          </Bloco>
-        )}
-
-        {biblia.length > 0 && (
-          <Bloco id="biblia" titulo="Bíblia">
-            {biblia.map((o) => (
-              <Linha key={o.slug} href={o.href}>
-                <Titulo>{o.titulo}</Titulo>
-              </Linha>
-            ))}
-          </Bloco>
-        )}
-      </div>
-
-      <section aria-labelledby="seguir-titulo" className="mt-16 max-w-[868px] md:mt-24">
-        <SectionHeader id="seguir-titulo" titulo="Agora, as obras" />
-        <p className="mt-4 max-w-[48ch] font-serif text-obra">Com as regras lidas, siga para a história.</p>
-        <div className="mt-6 flex flex-col items-stretch gap-3 sm:flex-row">
-          <Link
-            href="/livro/01"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 font-sans text-ui font-medium text-paper transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
-          >
-            Ler o Livro
-            <ArrowRightIcon aria-hidden="true" className="size-4" />
-          </Link>
-          <Link
-            href="/contos/amara"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 font-sans text-ui font-medium transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
-          >
-            Ler os Contos
-            <ArrowRightIcon aria-hidden="true" className="size-4" />
-          </Link>
-        </div>
-        <p className="mt-6 text-ui">
-          <Link href="/perguntas-ao-mundo" className="underline underline-offset-4">
-            Perguntas ao mundo
-          </Link>
-        </p>
-      </section>
-    </div>
+          </ul>
+        </>
+      )}
+    </LeituraShell>
   )
 }

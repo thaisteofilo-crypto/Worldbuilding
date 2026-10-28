@@ -73,6 +73,7 @@ export function rotuloDaObra(obra: Obra): string {
       return partes[1] ?? "Conto"
     }
     case "biblia":
+    case "mundo":
       return "Bíblia"
     default:
       return obra.titulo

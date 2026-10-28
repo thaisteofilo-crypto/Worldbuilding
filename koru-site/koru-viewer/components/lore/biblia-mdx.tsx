@@ -76,7 +76,7 @@ const bibliaBase: MDXComponents = {
   th: ({ children }) =>
     // Canto vazio da tabela vira <td>: axe empty-table-header (MUN-03).
     texto(children).trim() ? (
-      <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-sans text-ui font-bold tracking-[0.06em]">
+      <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-bold">
         {children}
       </th>
     ) : (
@@ -84,7 +84,7 @@ const bibliaBase: MDXComponents = {
     ),
   // Links sozinhos na célula (ex.: "Parte 01") com alvo ≥ 44px (A11Y-01).
   td: ({ children }) => (
-    <td className="px-3 py-3.5 align-top font-sans text-ui [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
+    <td className="px-3 py-3.5 align-top [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
   ),
   GlossarioTermo,
 }
