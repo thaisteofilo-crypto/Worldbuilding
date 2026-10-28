@@ -14,6 +14,8 @@ interface SectionHeaderProps extends Omit<React.ComponentProps<"header">, "title
   nivel?: 1 | 2 | 3
   tamanho?: "pequeno" | "grande"
   acoes?: React.ReactNode
+  /** Mostra as ações também no mobile. */
+  acoesMobile?: boolean
   id?: string
 }
 
@@ -22,6 +24,7 @@ export function SectionHeader({
   nivel = 2,
   tamanho = "pequeno",
   acoes,
+  acoesMobile,
   className,
   id,
   ...props
@@ -47,7 +50,7 @@ export function SectionHeader({
       >
         {titulo}
       </Titulo>
-      {acoes && <div className="ml-auto hidden gap-2.5 md:flex">{acoes}</div>}
+      {acoes && <div className={cn("ml-auto gap-2.5", acoesMobile ? "flex" : "hidden md:flex")}>{acoes}</div>}
     </header>
   )
 }

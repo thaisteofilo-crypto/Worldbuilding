@@ -20,6 +20,12 @@ import { cn } from "@/lib/utils"
 interface CarrosselProps {
   titulo: string
   idTitulo: string
+  /** Rótulo pequeno acima do título (seções da home). */
+  rotulo?: string
+  /** Texto curto abaixo do cabeçalho. */
+  descricao?: string
+  /** Faixa de banner no topo da seção (opcional). */
+  banner?: React.ReactNode
   children: React.ReactNode
 }
 
@@ -27,7 +33,7 @@ function reduzMovimento(): boolean {
   return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
 }
 
-export function Carrossel({ titulo, idTitulo, children }: CarrosselProps) {
+export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, children }: CarrosselProps) {
   const trilho = React.useRef<HTMLUListElement>(null)
   const [pontas, setPontas] = React.useState({ inicio: true, fim: false })
 
@@ -77,20 +83,25 @@ export function Carrossel({ titulo, idTitulo, children }: CarrosselProps) {
 
   return (
     <section aria-labelledby={idTitulo} className="overflow-x-clip">
+      {banner}
       <div className="site-container">
+        {rotulo && <p className="mb-2 text-caption uppercase">{rotulo}</p>}
         <SectionHeader
           id={idTitulo}
           titulo={titulo}
+          acoesMobile
+          tamanho={rotulo ? "grande" : "pequeno"}
           acoes={
             // Sempre montadas no desktop (IDV-06, CLS = 0): o servidor não sabe
             // se o trilho rola; tirar as setas depois encolhia o cabeçalho 25px
             // e puxava a página. Sem rolagem elas só ficam invisíveis.
-            <div className={cn("hidden gap-2.5 lg:flex", !rolavel && "invisible")} aria-hidden="true">
+            <div className={cn("flex gap-2.5", !rolavel && "invisible")} aria-hidden="true">
               <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
               <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
             </div>
           }
         />
+        {descricao && <p className="mt-3 mb-4 max-w-[62ch] text-ui">{descricao}</p>}
       </div>
       <ul
         ref={trilho}
