@@ -42,7 +42,7 @@ function fraseDe(obra: Obra): string {
 export function FimDeTexto({ obra, publicados, frase, voltar = { href: "/", rotulo: "Voltar ao início" } }: FimDeTextoProps) {
   const proximo = proximoDe(obra.slug, publicados)
   return (
-    <section aria-label="Fim do texto" data-slot="fim-de-texto" className="mt-24 lg:mt-32">
+    <section aria-label="Fim do texto" data-slot="fim-de-texto" className="mt-36">
       <div className="site-container">
         <div aria-hidden="true" className="mx-auto mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
       </div>

@@ -118,3 +118,23 @@
 .aviso[data-saindo] {
   opacity: 0;
 }
+
+/* LEI-07: com a interface escondida (rolar para baixo, imersivo), o
+   "Sumário" continua à mão: abrir + escolher = 2 toques de qualquer ponto.
+   Só o "Ouvir" sai; no fim do texto ([data-oculto]) os dois saem. */
+@media (max-width: 1023.98px) {
+  .cromo[data-cromo-oculto] .flutuantes:not([data-oculto]) {
+    transform: none;
+    opacity: 1;
+  }
+  .cromo[data-cromo-oculto] .flutuantes:not([data-oculto]) > :not([data-slot="abrir-sumario"]):not(:focus-visible) {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity var(--duration-fast) ease,
+      visibility 0s linear var(--duration-fast);
+  }
+  .cromo[data-cromo-oculto] .flutuantes:not([data-oculto]) > [data-slot="abrir-sumario"] {
+    pointer-events: auto;
+  }
+}

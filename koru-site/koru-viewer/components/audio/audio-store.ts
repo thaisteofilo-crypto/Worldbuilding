@@ -5,6 +5,7 @@ import * as React from "react"
 import type { FaixaAudio, IdParagrafo } from "@/lib/contracts"
 import { inicioDoParagrafo, paragrafoNoTempo } from "@/lib/audio/sincronia"
 import { track } from "@/lib/analytics/track"
+import { paragrafoVisivel } from "@/lib/reading/observador-paragrafos"
 
 /*
  * Store do áudio (AUD-01, AUD-02, AUD-05): um único <audio> no layout do
@@ -112,6 +113,9 @@ function limitar(t: number): number {
 
 function aoTempo() {
   if (!el || !snap.atual) return
+  // Busca inicial ainda não aplicada (antes de loadedmetadata, o <audio>
+  // relata 0): ignorar evita o destaque preso em p-1 depois de um seek.
+  if (buscaPendente !== null) return
   const t = el.currentTime
   const paragrafo = paragrafoNoTempo(snap.atual.faixa.mapa, t)
   if (Math.abs(t - snap.t) >= 0.2 || paragrafo !== snap.paragrafo) definir({ t, paragrafo })
@@ -260,6 +264,20 @@ export function ciclarVelocidade() {
     // sem armazenamento
   }
   definir({ velocidade })
+}
+
+/**
+ * "Ouvir" da página (LEI-02, AUD-05): se a faixa já está carregada, retoma
+ * de onde parou; senão começa na posição de áudio salva (retomada) ou, sem
+ * ela, no parágrafo onde a leitura está agora. Do topo do texto, começa do 0.
+ */
+export function tocarPagina(oferta: OfertaAudio | null = snap.pagina) {
+  if (!oferta) return
+  if (snap.atual?.faixa.id === oferta.faixa.id) return tocar(oferta)
+  const salva = retomadas.get(oferta.faixa.slug)
+  if (salva != null) return tocar(oferta, salva)
+  const p = typeof window !== "undefined" && window.scrollY > 0 ? paragrafoVisivel() : null
+  tocar(oferta, p ? (inicioDoParagrafo(oferta.faixa.mapa, p) ?? 0) : 0)
 }
 
 /** "Ouvir daqui": toca a faixa da página a partir do parágrafo. */

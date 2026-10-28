@@ -11,11 +11,16 @@ import { HeadphonesIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { paragrafoVisivel } from "@/lib/reading/observador-paragrafos"
-import { ouvirDaqui, tocar, useAudio } from "@/components/audio/audio-store"
+import { ouvirDaqui, tocarPagina, useAudio } from "@/components/audio/audio-store"
 
 let focoPendente = false
 
-/** Lido uma vez pelo PlayerSumario ao montar. */
+/** Pedido de foco para o play/pausa de quem montar primeiro (painel ou mini-player). */
+export function pedirFocoPlayer(pedido: boolean) {
+  focoPendente = pedido
+}
+
+/** Lido uma vez pelo PlayerSumario ou pelo MiniPlayer ao montar. */
 export function consumirFocoPendente(): boolean {
   const v = focoPendente
   focoPendente = false
@@ -23,8 +28,10 @@ export function consumirFocoPendente(): boolean {
 }
 
 export function PlayerInicio() {
-  const { pagina } = useAudio()
+  const { pagina, atual, estado } = useAudio()
   if (!pagina) return null
+  // HEU-01: ocupado já no toque, enquanto o player completo ainda baixa.
+  const carregando = estado === "carregando" && atual?.faixa.id === pagina.faixa.id
   const temMapa = Boolean(pagina.faixa.mapa?.length)
   return (
     <div data-slot="player" className="flex flex-wrap items-center gap-2.5">
@@ -33,9 +40,10 @@ export function PlayerInicio() {
         size="compacto"
         onClick={(e) => {
           focoPendente = e.currentTarget === document.activeElement
-          tocar(pagina)
+          tocarPagina(pagina)
         }}
         aria-label={`Ouvir ${pagina.obra.titulo}`}
+        carregando={carregando}
       >
         <HeadphonesIcon aria-hidden="true" />
         Ouvir
@@ -47,7 +55,7 @@ export function PlayerInicio() {
           onClick={() => {
             const p = paragrafoVisivel()
             if (p) ouvirDaqui(p)
-            else tocar(pagina)
+            else tocarPagina(pagina)
           }}
         >
           Ouvir daqui

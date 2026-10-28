@@ -15,6 +15,7 @@ import { DotsThreeIcon, XIcon } from "@phosphor-icons/react"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { fechar, tocar, useAudio } from "@/components/audio/audio-store"
 import { BotaoPlay, BotoesSalto, PlayerSumario } from "@/components/audio/player-sumario"
+import { consumirFocoPendente } from "@/components/audio/player-inicio"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 
 const redondo =
@@ -23,6 +24,16 @@ const redondo =
 export function MiniPlayer() {
   const { atual, estado, t, duracao } = useAudio()
   const [aberto, setAberto] = React.useState(false)
+  const caixa = React.useRef<HTMLDivElement>(null)
+
+  // "Ouvir" pelo teclado (mobile): o flutuante some e este chunk chega por
+  // import dinâmico; o foco vem para o Pausar em vez de cair no <body> (AUD-02).
+  React.useEffect(() => {
+    if (!consumirFocoPendente()) return
+    if (document.activeElement && document.activeElement !== document.body) return
+    caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")?.focus()
+  }, [])
+
   if (!atual) return null
 
   const fracao = duracao > 0 ? Math.min(1, t / duracao) : 0
@@ -30,6 +41,7 @@ export function MiniPlayer() {
 
   return (
     <div
+      ref={caixa}
       data-slot="mini-player"
       role="region"
       aria-label="Player de áudio"

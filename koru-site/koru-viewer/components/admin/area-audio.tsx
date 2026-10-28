@@ -4,10 +4,11 @@ import * as React from "react"
 
 import type { MapaParagrafos } from "@/lib/contracts"
 import { acaoAudioEnviado, acaoPrepararAudio, acaoPublicarAudio } from "@/app/admin/_lib/acoes-audio"
+import { seguro } from "@/components/admin/acao-segura"
 import { Button } from "@/components/ui/button"
 import { toast } from "@/components/ui/toast"
 import { cn } from "@/lib/utils"
-import { converterParaM4a, garantirFaststart } from "@/lib/audio/converter-m4a"
+import { converterParaM4a, ErroFormato } from "@/lib/audio/converter-m4a"
 import { mapaCompleto } from "@/lib/audio/sincronia"
 
 /*
@@ -42,6 +43,8 @@ export interface AreaAudioProps {
 const LIMITE_SIMPLES = 6 * 1024 * 1024
 /** Arquivos versionados nunca mudam: 1 ano no CDN do Storage. */
 const CACHE_ARQUIVO = "31536000"
+
+const NAO_E_AUDIO = "Esse arquivo não parece ser um áudio. Escolha um WAV, MP3 ou M4A."
 
 function ehMp3(arquivo: File): boolean {
   return arquivo.type === "audio/mpeg" || /\.mp3$/i.test(arquivo.name)
@@ -117,33 +120,31 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       return
     }
     if (!(await pareceAudio(arquivo))) {
-      setFase({ tipo: "erro", mensagem: "Este arquivo não parece ser um áudio. Escolha um WAV, MP3 ou M4A." })
+      setFase({ tipo: "erro", mensagem: NAO_E_AUDIO })
       return
     }
     // Converte aqui mesmo para M4A mono 64 kbps, faststart, -18 LUFS (AUD-03/04):
-    // a autora envia o WAV, MP3 ou memo do celular como está.
+    // a autora envia o WAV, MP3 ou memo do celular como está. O decode vem
+    // antes de qualquer envio: arquivo ilegível recebe a mensagem de formato.
+    // Sem codificador AAC o envio é recusado: nada sobe sem normalizar.
     setFase({ tipo: "enviando", pct: 0, rotulo: "Convertendo" })
     try {
       const convertido = await converterParaM4a(original, (pct) =>
         setFase({ tipo: "enviando", pct, rotulo: "Convertendo" })
       )
-      // Sem codificador AAC (Chrome no Windows, Firefox): um M4A segue como
-      // está, só com o índice movido para o começo; um MP3 segue como MP3
-      // (o player toca audio/mpeg). Só o WAV pede outro navegador.
-      const m4a = convertido ? null : await garantirFaststart(original)
-      const mp3 = !convertido && !m4a && ehMp3(original)
-      if (convertido) arquivo = convertido.arquivo
-      else if (m4a) arquivo = m4a
-      else if (mp3) arquivo = original
-      else {
+      if (!convertido) {
         setFase({
           tipo: "erro",
-          mensagem: "Este navegador não consegue converter WAV. Exporte a gravação em MP3 ou M4A, ou abra o painel no Safari ou no Chrome do celular, e escolha de novo.",
+          mensagem: "Este navegador não converte áudio. Abra o painel no Chrome ou no Safari (computador ou celular) e escolha o arquivo de novo.",
         })
         return
       }
-    } catch {
-      setFase({ tipo: "erro", mensagem: "Não deu para abrir este áudio. Confira se ele toca no aparelho e escolha outra vez." })
+      arquivo = convertido.arquivo
+    } catch (e) {
+      setFase({
+        tipo: "erro",
+        mensagem: e instanceof ErroFormato ? NAO_E_AUDIO : "A conversão parou no meio. Escolha o arquivo de novo.",
+      })
       return
     }
     const local = URL.createObjectURL(arquivo)
@@ -152,12 +153,12 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       duracao = await duracaoDoArquivo(arquivo, local)
     } catch {
       URL.revokeObjectURL(local)
-      setFase({ tipo: "erro", mensagem: "Não deu para abrir este áudio. Confira se ele toca no aparelho e escolha outra vez." })
+      setFase({ tipo: "erro", mensagem: NAO_E_AUDIO })
       return
     }
 
     setFase({ tipo: "enviando", pct: 0 })
-    const preparo = await acaoPrepararAudio(slug, ehMp3(arquivo) ? "audio/mpeg" : "audio/mp4")
+    const preparo = await seguro(acaoPrepararAudio(slug, ehMp3(arquivo) ? "audio/mpeg" : "audio/mp4"))
     if (!preparo.ok) {
       URL.revokeObjectURL(local)
       setFase({ tipo: "erro", mensagem: preparo.erro })
@@ -214,14 +215,22 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
           setFase({ tipo: "enviando", pct: Math.min(99, Math.floor(((i + passo) / arquivo.size) * 100)) })
         }
       }
-    } catch {
-      setFase({ tipo: "erro", mensagem: "O envio parou. Confira a conexão e escolha o arquivo de novo: ele continua de onde parou." })
+    } catch (e) {
+      // 400/415 do Storage = tipo recusado (formato), não queda de rede.
+      const erro = e as { statusCode?: string | number; originalResponse?: { getStatus?: () => number } } | null
+      const status = Number(erro?.statusCode ?? erro?.originalResponse?.getStatus?.())
+      setFase({
+        tipo: "erro",
+        mensagem: status === 400 || status === 415 || status === 422
+          ? NAO_E_AUDIO
+          : "O envio caiu no meio. Escolha o mesmo arquivo de novo: ele continua de onde parou.",
+      })
       return
     }
     envioRef.current = null
 
     setFase({ tipo: "preparando" })
-    const registro = await acaoAudioEnviado(slug, preparo.valor.versao, original.name, duracao)
+    const registro = await seguro(acaoAudioEnviado(slug, preparo.valor.versao, original.name, duracao))
     if (!registro.ok) {
       setFase({ tipo: "erro", mensagem: registro.erro })
       return
@@ -231,7 +240,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
   }
 
   async function publicar(versao: number, mapa: MapaParagrafos | null) {
-    const r = await acaoPublicarAudio(slug, versao, mapa)
+    const r = await seguro(acaoPublicarAudio(slug, versao, mapa))
     if (!r.ok) {
       toast.erro(r.erro)
       return
@@ -240,7 +249,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     const anterior = r.valor.anterior
     toast.sucesso("Áudio publicado.", {
       desfazer: async () => {
-        const volta = await acaoPublicarAudio(slug, anterior, null)
+        const volta = await seguro(acaoPublicarAudio(slug, anterior, null))
         if (!volta.ok) return toast.erro(volta.erro)
         setFase(anterior ? { tipo: "publicado", versao: anterior } : { tipo: "pronto", versao })
         toast.aviso("Desfeito.")
@@ -249,12 +258,12 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
   }
 
   async function tirarDoAr(versao: number | null) {
-    const r = await acaoPublicarAudio(slug, null, null)
+    const r = await seguro(acaoPublicarAudio(slug, null, null))
     if (!r.ok) return toast.erro(r.erro)
     setFase(versao ? { tipo: "pronto", versao } : { tipo: "vazio" })
     toast.sucesso("Áudio saiu do ar.", {
       desfazer: async () => {
-        const volta = await acaoPublicarAudio(slug, versao, null)
+        const volta = await seguro(acaoPublicarAudio(slug, versao, null))
         if (!volta.ok) return toast.erro(volta.erro)
         setFase({ tipo: "publicado", versao })
         toast.aviso("Desfeito.")
@@ -286,7 +295,10 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       />
 
       {passoAtual >= 0 && (
-        <p className="mt-3 flex flex-wrap items-center gap-x-2 text-ui" aria-live="polite" data-slot="estado-audio">
+        <p className="mt-3 flex flex-wrap items-center gap-x-2 text-ui" aria-live="polite"
+          aria-busy={fase.tipo === "enviando" || fase.tipo === "preparando" || undefined}
+          data-slot="estado-audio"
+        >
           {PASSOS.map((passo, i) => (
             <React.Fragment key={passo}>
               {i > 0 && <span aria-hidden="true">→</span>}

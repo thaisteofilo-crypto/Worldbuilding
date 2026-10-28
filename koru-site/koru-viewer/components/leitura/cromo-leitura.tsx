@@ -10,7 +10,8 @@
  * - Mobile: no máximo 2 flutuantes ("Sumário" e "Ouvir"), com safe-area,
  *   acima do mini-player. "Voltar à voz" só aparece quando o modo imersivo
  *   perdeu a voz por rolagem manual (e aí o "Ouvir" já virou mini-player).
- *   No fim do texto os flutuantes saem do caminho do "Próximo".
+ *   No fim do texto os flutuantes saem do caminho do "Próximo". Com a
+ *   interface escondida, o "Sumário" fica à vista (LEI-07: 2 toques).
  */
 
 import * as React from "react"
@@ -136,7 +137,9 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
       {oferta && <Imersivo slug={obra.slug} />}
       <FloatingStack
         data-slot="flutuantes-leitura"
-        data-oculto={esconder || noFim ? "" : undefined}
+        // Interface escondida: o CSS (data-cromo-oculto no <html>) tira só o
+        // "Ouvir"; o "Sumário" fica (LEI-07). No fim do texto saem os dois.
+        data-oculto={noFim ? "" : undefined}
         className={cn(styles.flutuantes, "lg:hidden")}
       >
         <SumarioSheet obra={obra} itens={itens} extras={extras} />

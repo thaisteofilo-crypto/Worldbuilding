@@ -26,7 +26,7 @@ import {
   fechar,
   ouvirDaqui,
   pular,
-  tocar,
+  tocarPagina,
   useAudio,
   voltarAVoz,
 } from "@/components/audio/audio-store"
@@ -121,12 +121,15 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
   const levarFoco = React.useRef(false)
   React.useEffect(() => {
     if (!carregada) return
+    // Painel escondido (lateral no mobile): o pedido fica para o mini-player.
+    const botao = caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")
+    if (!botao || botao.getClientRects().length === 0) return
     // Pedido aqui ou no PlayerInicio (antes de este chunk carregar).
     const pedido = consumirFocoPendente() || levarFoco.current
     levarFoco.current = false
     if (!pedido) return
     if (document.activeElement && document.activeElement !== document.body) return
-    caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")?.focus()
+    botao.focus()
   }, [carregada])
   const pedirFoco = (e: React.MouseEvent<HTMLButtonElement>) => {
     levarFoco.current = e.currentTarget === document.activeElement
@@ -148,7 +151,7 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
           size="compacto"
           onClick={(e) => {
             pedirFoco(e)
-            tocar(pagina)
+            tocarPagina(pagina)
           }}
           aria-label={`Ouvir ${pagina.obra.titulo}`}
         >
@@ -162,7 +165,7 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
             onClick={() => {
               const p = paragrafoVisivel()
               if (p) ouvirDaqui(p)
-              else tocar(pagina)
+              else tocarPagina(pagina)
             }}
           >
             Ouvir daqui

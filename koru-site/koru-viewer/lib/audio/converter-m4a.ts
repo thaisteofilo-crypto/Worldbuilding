@@ -5,8 +5,18 @@
  * Sem dependências: decodifica com Web Audio, codifica com WebCodecs
  * (AudioEncoder) e monta o MP4 à mão (ftyp + moov + mdat).
  * Só roda no cliente (admin). Quando o navegador não tem codificador AAC,
- * devolve null e quem chama decide (ex.: enviar o M4A original).
+ * devolve null e quem chama recusa com mensagem: nada sobe sem normalizar.
+ * Um arquivo que o navegador não consegue decodificar lança ErroFormato
+ * (a mensagem é de formato, nunca de conexão).
  */
+
+/** O arquivo não decodifica como áudio. */
+export class ErroFormato extends Error {
+  constructor() {
+    super("formato")
+    this.name = "ErroFormato"
+  }
+}
 
 const TAXA = 44100
 const KBPS = 64
@@ -43,7 +53,13 @@ export async function converterParaM4a(
 
   const bruto = await arquivo.arrayBuffer()
   const ctx = new OfflineAudioContext(1, TAXA, TAXA)
-  const decodificado = await ctx.decodeAudioData(bruto)
+  let decodificado: AudioBuffer
+  try {
+    decodificado = await ctx.decodeAudioData(bruto)
+  } catch {
+    throw new ErroFormato()
+  }
+  if (!(decodificado.duration > 0)) throw new ErroFormato()
   const quadros = Math.ceil(decodificado.duration * TAXA)
 
   // Mono em 44,1 kHz (o contexto offline mistura os canais e reamostra).

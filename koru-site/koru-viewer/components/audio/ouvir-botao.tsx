@@ -9,14 +9,19 @@
 import { HeadphonesIcon } from "@phosphor-icons/react"
 
 import { FloatingButton } from "@/components/ui/floating-button"
-import { tocar, useAudio } from "@/components/audio/audio-store"
+import { tocarPagina, useAudio } from "@/components/audio/audio-store"
+import { pedirFocoPlayer } from "@/components/audio/player-inicio"
 
 export function OuvirBotao() {
   const { pagina, atual, estado } = useAudio()
   if (!pagina) return null
   if (atual?.faixa.id === pagina.faixa.id && estado !== "parado") return null
   return (
-    <FloatingButton label={`Ouvir ${pagina.obra.titulo}`} data-slot="ouvir" onClick={() => tocar(pagina)}>
+    <FloatingButton label={`Ouvir ${pagina.obra.titulo}`} data-slot="ouvir" onClick={(e) => {
+        // Teclado: o botão some e o foco segue para o Pausar do mini-player (AUD-02).
+        pedirFocoPlayer(e.currentTarget === document.activeElement)
+        tocarPagina(pagina)
+      }}>
       <HeadphonesIcon aria-hidden="true" />
     </FloatingButton>
   )
