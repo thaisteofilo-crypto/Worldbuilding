@@ -11,7 +11,7 @@ import { ItemMenu } from "@/components/nav/item-menu"
  * Mesmo item de menu do header do leitor (IDV-08), sem estilo próprio.
  */
 const PORTAS = [
-  { href: "/admin", rotulo: "Escrever", ativa: (p: string) => p === "/admin" || p.startsWith("/admin/texto") },
+  { href: "/admin", rotulo: "Início", ativa: (p: string) => p === "/admin" || p.startsWith("/admin/texto") || p.startsWith("/admin/banners") },
   { href: "/admin/leitoras", rotulo: "Leitoras", ativa: (p: string) => p.startsWith("/admin/leitoras") },
   { href: "/admin/arquivo", rotulo: "Arquivo", ativa: (p: string) => p.startsWith("/admin/arquivo") },
 ] as const

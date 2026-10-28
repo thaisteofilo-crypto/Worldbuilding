@@ -14,6 +14,7 @@ export default function ArquivoPage() {
     <div className="flex flex-col gap-10">
       <h1 className="font-serif text-title font-medium md:text-title-lg">Arquivo</h1>
       <ul>
+        <LinhaIndice href="/admin/banners" titulo="Banners" legenda="Trocar a imagem de cada área do site" />
         <LinhaIndice href="/admin/arquivo/imagens" titulo="Imagens" legenda="Capas, personagens, home e galeria" />
         <LinhaIndice href="/admin/arquivo/home" titulo="Textos da home" legenda="Frase de abertura e chamadas" />
         <LinhaIndice href="/admin/arquivo/conversas" titulo="Perguntas e cadastros" legenda="Aprovar perguntas ao mundo e ver quem criou conta" />
