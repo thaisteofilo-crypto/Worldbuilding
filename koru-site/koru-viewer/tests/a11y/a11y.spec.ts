@@ -150,7 +150,8 @@ test.describe("foco visível com 2px e nunca coberto", () => {
         await page.waitForTimeout(60)
         const foco = await page.evaluate(() => {
           const el = document.activeElement as HTMLElement | null
-          if (!el || el === document.body) return null
+          // nextjs-portal é o indicador do next dev (não existe em produção).
+          if (!el || el === document.body || el.tagName === "NEXTJS-PORTAL") return null
           const s = getComputedStyle(el)
           const anel = parseFloat(s.outlineWidth) || 0
           const sombra = /\b(\d+(?:\.\d+)?)px\b(?![^(]*\))/.exec(s.boxShadow ?? "")
@@ -350,7 +351,8 @@ test.describe("tarefas só com teclado", () => {
     await tabAte(page, (el) => /^Ouvir Amara/.test(el.getAttribute("aria-label") ?? el.textContent ?? ""))
     await page.keyboard.press("Enter")
     await expect.poll(() => page.evaluate(() => !document.querySelector("audio")?.paused)).toBe(true)
-    await tabAte(page, (el) => /^Pausar/i.test(el.getAttribute("aria-label") ?? el.textContent ?? ""), 20)
+    // O foco segue do "Ouvir" para o play/pausa do player que aparece no lugar.
+    await expect(page.locator(":focus")).toHaveAttribute("aria-label", /^Pausar/)
     await page.keyboard.press("Enter")
     await expect.poll(() => page.evaluate(() => document.querySelector("audio")?.paused)).toBe(true)
   })

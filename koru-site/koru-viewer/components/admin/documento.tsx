@@ -110,6 +110,8 @@ export function Documento(props: DocumentoProps) {
         )}
       </div>
 
+      {/* O título editável é um campo: o h1 da página fica para leitores de tela (A11Y-06). */}
+      <h1 className="sr-only">{titulo.trim() || "Texto sem título"}</h1>
       <div className="mt-4 flex flex-col gap-1.5">
         <Label htmlFor="titulo">Título · {ROTULO_TIPO[props.tipo]}</Label>
         <input

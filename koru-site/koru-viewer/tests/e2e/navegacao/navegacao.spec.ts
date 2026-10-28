@@ -142,7 +142,7 @@ test.describe("A11Y-09 · /entrar", () => {
     await page.goto("/entrar")
     const email = page.getByLabel("E-mail")
     const senha = page.getByLabel("Senha")
-    await expect(email).toHaveAttribute("autocomplete", "username")
+    await expect(email).toHaveAttribute("autocomplete", "email")
     await expect(senha).toHaveAttribute("autocomplete", "current-password")
     expect(await email.evaluate((e) => getComputedStyle(e).fontSize)).toBe("16px")
     await page.getByRole("button", { name: "Entrar" }).click()

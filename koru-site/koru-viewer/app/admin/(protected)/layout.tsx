@@ -8,7 +8,7 @@ import { isAdmin } from "@/lib/auth/require-admin"
 export const dynamic = "force-dynamic"
 
 export const metadata: Metadata = {
-  title: { default: "Admin", template: "%s · Admin Korú" },
+  title: { default: "Admin", template: "%s · Admin · Korú" },
   robots: { index: false, follow: false },
 }
 

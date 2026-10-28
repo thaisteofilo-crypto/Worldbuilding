@@ -114,6 +114,20 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
   const carregada = variante === "sheet" ? Boolean(atual) : naPagina && estado !== "parado"
   const temMapa = Boolean(pagina?.faixa.mapa?.length)
 
+  // "Ouvir" some quando o player aparece: o foco segue para o play/pausa em
+  // vez de cair no <body> (A11Y-03, A11Y-04: teclado sem perder o lugar).
+  const caixa = React.useRef<HTMLDivElement>(null)
+  const levarFoco = React.useRef(false)
+  React.useEffect(() => {
+    if (!carregada || !levarFoco.current) return
+    levarFoco.current = false
+    if (document.activeElement && document.activeElement !== document.body) return
+    caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")?.focus()
+  }, [carregada])
+  const pedirFoco = (e: React.MouseEvent<HTMLButtonElement>) => {
+    levarFoco.current = e.currentTarget === document.activeElement
+  }
+
   const aoTeclar = (e: React.KeyboardEvent) => {
     if (e.key === " " && (e.target as HTMLElement).tagName === "INPUT") {
       e.preventDefault()
@@ -128,7 +142,10 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
         <Button
           variant="secundaria"
           size="compacto"
-          onClick={() => tocar(pagina)}
+          onClick={(e) => {
+            pedirFoco(e)
+            tocar(pagina)
+          }}
           aria-label={`Ouvir ${pagina.obra.titulo}`}
         >
           <HeadphonesIcon aria-hidden="true" />
@@ -154,7 +171,14 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
   if (!atual) return null
 
   return (
-    <div data-slot="player" role="group" aria-label={`Player: ${atual.obra.titulo}`} onKeyDown={aoTeclar} className="flex flex-col gap-1">
+    <div
+      ref={caixa}
+      data-slot="player"
+      role="group"
+      aria-label={`Player: ${atual.obra.titulo}`}
+      onKeyDown={aoTeclar}
+      className="flex flex-col gap-1"
+    >
       {estado === "erro" ? (
         <p role="alert" className="text-ui">
           Não foi possível tocar o áudio agora.

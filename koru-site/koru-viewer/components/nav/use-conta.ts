@@ -4,11 +4,12 @@
  * Estado da conta para o cabeçalho e o menu (P4): a inicial de quem entrou,
  * ou null. Lê a sessão do Supabase no navegador e acompanha entrar/sair.
  * Sem sessão (ou no modo offline) devolve null e o cabeçalho mostra "Entrar".
+ *
+ * O cliente do Supabase (~40 KB gzip) só é baixado quando há cookie de
+ * sessão: a visitante sem conta não paga por ele (PERF-03).
  */
 
 import * as React from "react"
-
-import { createClient } from "@/lib/supabase/client"
 
 interface Conta {
   inicial: string
@@ -34,21 +35,29 @@ export function useConta(): Conta | null {
   React.useEffect(() => {
     let ativo = true
     let cancelar: (() => void) | undefined
+    // Sem cookie de sessão (sb-<projeto>-auth-token) não há conta: nada a baixar.
+    let temSessao = false
     try {
-      const supabase = createClient()
-      supabase.auth
-        .getUser()
-        .then(({ data }: { data: { user: UsuarioMinimo } | null }) => {
-          if (ativo) setConta(paraConta(data?.user ?? null))
+      temSessao = /(?:^|;\s*)sb-[^=]+-auth-token/.test(document.cookie)
+    } catch {}
+    if (!temSessao) return
+    import("@/lib/supabase/client")
+      .then(({ createClient }) => {
+        if (!ativo) return
+        const supabase = createClient()
+        supabase.auth
+          .getUser()
+          .then(({ data }: { data: { user: UsuarioMinimo } | null }) => {
+            if (ativo) setConta(paraConta(data?.user ?? null))
+          })
+          .catch(() => {})
+        const { data } = supabase.auth.onAuthStateChange((_evento: string, sessao: { user: UsuarioMinimo } | null) => {
+          if (ativo) setConta(paraConta(sessao?.user ?? null))
         })
-        .catch(() => {})
-      const { data } = supabase.auth.onAuthStateChange((_evento: string, sessao: { user: UsuarioMinimo } | null) => {
-        if (ativo) setConta(paraConta(sessao?.user ?? null))
+        cancelar = () => data.subscription.unsubscribe()
       })
-      cancelar = () => data.subscription.unsubscribe()
-    } catch {
       // Sem chaves do Supabase: segue como visitante.
-    }
+      .catch(() => {})
     return () => {
       ativo = false
       cancelar?.()

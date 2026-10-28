@@ -174,6 +174,8 @@ test.describe("HEU-03 · arquivar com desfazer e exclusão nominal", () => {
 
   test("título vazio é avisado ao sair do campo", async ({ page }) => {
     await page.goto("/admin/texto/novo")
+    // Validação no blur só existe depois da hidratação.
+    await page.waitForLoadState("networkidle")
     await page.getByLabel("Título").focus()
     await page.getByLabel("Título").blur()
     await expect(page.getByText("Escreva um título para começar.")).toBeVisible()
@@ -294,8 +296,10 @@ test.describe("Moderação e saúde", () => {
     for (const problema of ["banco_fora", "keepalive_atrasado", "falha_audio", "falha_ingestao", "violacao_csp"]) {
       await page.goto(`/admin?saude=${problema}`)
       const linha = page.locator("[data-slot=linha-saude]")
+      // O conteúdo chega por streaming (loading.tsx): espera ficar visível.
+      await expect(linha).toBeVisible()
       await expect(linha).toHaveAttribute("data-ok", "false")
-      expect(await linha.getByRole("link").count()).toBe(1)
+      await expect(linha.locator("a[href]")).toHaveCount(1)
       expect(await linha.innerText()).not.toMatch(/\d/)
     }
     await page.goto("/admin")

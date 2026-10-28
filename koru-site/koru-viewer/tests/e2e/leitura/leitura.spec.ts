@@ -183,8 +183,17 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
     await page.waitForTimeout(350)
     const oculto = await page.evaluate(() => document.documentElement.hasAttribute("data-cromo-oculto"))
     expect(oculto).toBe(true)
-    // Toque no meio da tela, sobre o texto (fora de links).
-    await page.touchscreen.tap(195, 430)
+    // Toque no meio da tela, sobre um parágrafo sem termos nem links (um
+    // termo do glossário é botão e abre o próprio painel, de propósito).
+    const ponto = await page.evaluate(() => {
+      for (const p of Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] p'))) {
+        const r = p.getBoundingClientRect()
+        if (r.top < 200 || r.bottom > innerHeight - 120 || p.querySelector("a, button")) continue
+        return { x: r.left + 8, y: r.top + r.height / 2 }
+      }
+      return { x: 195, y: 430 }
+    })
+    await page.touchscreen.tap(ponto.x, ponto.y)
     await page.waitForTimeout(350)
     const bottom = await page.evaluate(() => document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom)
     expect(bottom).toBeGreaterThan(50)

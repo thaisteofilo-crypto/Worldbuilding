@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from "next"
 import "./globals.css"
 import { fontVariables } from "@/lib/fonts"
 import { cn } from "@/lib/utils"
-import { Toaster } from "@/components/ui/toast"
+import { ToasterTardio } from "@/components/ui/toaster-tardio"
 
 function siteUrl(): URL {
   if (process.env.NEXT_PUBLIC_SITE_URL) return new URL(process.env.NEXT_PUBLIC_SITE_URL)
@@ -44,7 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="pt-BR" className={cn(fontVariables)}>
       <body className="bg-paper font-sans text-ink">
         {children}
-        <Toaster />
+        <ToasterTardio />
       </body>
     </html>
   )

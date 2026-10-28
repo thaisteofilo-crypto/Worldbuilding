@@ -31,6 +31,8 @@ async function esconderAba(page: Page) {
 
 test.beforeEach(async ({ page }, info) => {
   test.skip(info.project.name !== "chromium-390", "medição de rede roda num projeto só")
+  // A contagem de leitura (GET/DELETE /api/e) só existe em next dev offline.
+  test.skip((await page.request.get("/api/e")).status() === 404, "contagem de eventos só no modo offline")
   await page.request.delete("/api/e")
 })
 

@@ -173,7 +173,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
             <Link
               href="/entrar"
               aria-current={pathname === "/entrar" ? "page" : undefined}
-              className="inline-flex h-11 items-center rounded-full bg-ink px-4 text-ui font-medium text-paper transition-transform duration-150 hover:-translate-y-[3px]"
+              className="inline-flex h-11 items-center rounded-full border border-ink bg-mist-100 px-4 text-ui font-medium text-ink transition-colors duration-150 hover:bg-mist-200"
             >
               Entrar
             </Link>

@@ -56,7 +56,6 @@ export function NovoTexto() {
           validar={validarTitulo}
           erro={erro}
           autoComplete="off"
-          autoFocus
         />
       </div>
       <Segmented label="Tipo de texto" mostrarRotulo options={TIPOS} value={tipo} onValueChange={setTipo} />

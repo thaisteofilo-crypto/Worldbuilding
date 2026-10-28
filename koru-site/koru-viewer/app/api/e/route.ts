@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto"
 import { NextRequest, NextResponse } from "next/server"
 import { isOffline } from "@/lib/offline"
-import { createAdminDb } from "@/lib/supabase/admin"
+import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 import { getUserId } from "@/lib/supabase/server"
 
 /*
@@ -130,6 +130,8 @@ export async function POST(req: NextRequest) {
   if (isOffline()) {
     return NextResponse.json({ aceitos: registrarOffline(validos) }, { status: 202 })
   }
+  // Sem banco configurado (preview, CI): aceita e descarta, sem erro para a leitora.
+  if (!supabaseConfigurado()) return new NextResponse(null, { status: 204 })
 
   const ua = req.headers.get("user-agent") ?? ""
   const userId = await getUserId()
