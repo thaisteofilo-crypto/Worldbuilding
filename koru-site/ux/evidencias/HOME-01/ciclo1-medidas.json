@@ -1,0 +1,99 @@
+{
+  "quando": "2026-10-28T22:45:49.240Z",
+  "home": "Figma 55:150 (carrossel por obra)",
+  "medidas": [
+    {
+      "tela": "320x568",
+      "pretasNaDobra": [
+        {
+          "texto": "Começar pelo Mundo",
+          "inert": false,
+          "top": 491,
+          "bottom": 539,
+          "left": 43
+        }
+      ],
+      "modaisOuAutoplay": 0
+    },
+    {
+      "tela": "390x844",
+      "pretasNaDobra": [
+        {
+          "texto": "Começar pelo Mundo",
+          "inert": false,
+          "top": 480,
+          "bottom": 528,
+          "left": 43
+        }
+      ],
+      "modaisOuAutoplay": 0
+    },
+    {
+      "tela": "1440x900",
+      "pretasNaDobra": [
+        {
+          "texto": "Começar pelo Mundo",
+          "inert": false,
+          "top": 693,
+          "bottom": 741,
+          "left": 69
+        }
+      ],
+      "modaisOuAutoplay": 0
+    },
+    {
+      "tela": "1920x1080",
+      "pretasNaDobra": [
+        {
+          "texto": "Começar pelo Mundo",
+          "inert": false,
+          "top": 693,
+          "bottom": 741,
+          "left": 309
+        }
+      ],
+      "modaisOuAutoplay": 0
+    }
+  ],
+  "continuar": [
+    {
+      "tela": "320x568",
+      "pretasNaDobra": [
+        {
+          "texto": "Continuar: Amara",
+          "inert": false,
+          "top": 481,
+          "bottom": 529,
+          "left": 43
+        }
+      ],
+      "href": "/contos/amara#p-40"
+    },
+    {
+      "tela": "390x844",
+      "pretasNaDobra": [
+        {
+          "texto": "Continuar: Amara",
+          "inert": false,
+          "top": 470,
+          "bottom": 518,
+          "left": 43
+        }
+      ],
+      "href": "/contos/amara#p-40"
+    },
+    {
+      "tela": "1440x900",
+      "pretasNaDobra": [
+        {
+          "texto": "Continuar: Amara",
+          "inert": false,
+          "top": 712,
+          "bottom": 760,
+          "left": 69
+        }
+      ],
+      "href": "/contos/amara#p-40"
+    }
+  ]
+}

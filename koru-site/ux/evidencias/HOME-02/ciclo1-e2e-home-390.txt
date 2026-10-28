@@ -1,0 +1,22 @@
+
+Running 18 tests using 1 worker
+
+[1/18] [chromium-390] › tests\e2e\home\home.spec.ts:60:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568
+[2/18] [chromium-390] › tests\e2e\home\home.spec.ts:60:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844
+[3/18] [chromium-390] › tests\e2e\home\home.spec.ts:60:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900
+[4/18] [chromium-390] › tests\e2e\home\home.spec.ts:60:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080
+[5/18] [chromium-390] › tests\e2e\home\home.spec.ts:74:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30%
+[6/18] [chromium-390] › tests\e2e\home\home.spec.ts:90:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato
+[7/18] [chromium-390] › tests\e2e\home\home.spec.ts:100:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo
+[8/18] [chromium-390] › tests\e2e\home\home.spec.ts:105:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima
+[9/18] [chromium-390] › tests\e2e\home\home.spec.ts:114:7 › HOME-02 · carrossel e índice › no máximo 25 focáveis
+[10/18] [chromium-390] › tests\e2e\home\home.spec.ts:119:7 › HOME-02 · carrossel e índice › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada
+[11/18] [chromium-390] › tests\e2e\home\home.spec.ts:143:7 › HOME-02 · carrossel e índice › ← → / Home / End movem o foco entre os cards sem sair do trilho
+[12/18] [chromium-390] › tests\e2e\home\home.spec.ts:157:7 › HOME-02 · carrossel e índice › Comece por aqui: 1 linha por obra, linha inteira clicável
+[13/18] [chromium-390] › tests\e2e\home\home.spec.ts:176:7 › HOME-02 · carrossel e índice › alvos de toque ≥ 44px dentro do <main>
+[14/18] [chromium-390] › tests\e2e\home\home.spec.ts:188:7 › HOME-02 · carrossel e índice › sem rolagem horizontal de 320 a 1920px
+[15/18] [chromium-390] › tests\e2e\home\home.spec.ts:198:7 › Tarefas da §4 › tarefa 1 · primeira leitura em 1 toque, sem campos
+[16/18] [chromium-390] › tests\e2e\home\home.spec.ts:210:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque
+[17/18] [chromium-390] › tests\e2e\home\home.spec.ts:219:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques
+[18/18] [chromium-390] › tests\e2e\home\home.spec.ts:232:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável
+  18 passed (1.3m)

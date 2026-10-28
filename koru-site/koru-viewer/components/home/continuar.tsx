@@ -29,6 +29,8 @@ interface ContinuarProps {
   /** Obra mostrada quando não há progresso salvo. */
   padrao: Obra
   className?: string
+  /** IDV-04: fora do slide da vez o botão não é preto (1 pílula preta por viewport). */
+  secundario?: boolean
 }
 
 interface Destino {
@@ -67,7 +69,7 @@ function deRemoto(p: ProgressoLeitura): ProgressoSalvo {
   return { slug: p.slug, paragrafo: p.paragrafo, pct: p.pct, em: Date.parse(p.atualizadoEm) || 0 }
 }
 
-export function Continuar({ padrao, className }: ContinuarProps) {
+export function Continuar({ padrao, className, secundario = false }: ContinuarProps) {
   const locais = useProgressos()
   const local = locais[0] ?? null
   const [remoto, setRemoto] = React.useState<ProgressoSalvo | null>(null)
@@ -93,6 +95,7 @@ export function Continuar({ padrao, className }: ContinuarProps) {
   return (
     <Button
       asChild
+      variant={secundario ? "secundaria" : "primaria"}
       className={cn("h-auto min-h-12 max-w-full whitespace-normal py-3 text-center leading-[1.2]", className)}
     >
       <Link href={destino.href} data-acao={destino.retomada ? "continuar" : "ler"} prefetch>

@@ -1,0 +1,238 @@
+{
+  "quando": "2026-10-28T22:45:49.240Z",
+  "limiteFocaveis": 25,
+  "medidas": [
+    {
+      "tela": "320x568",
+      "focaveis": 20,
+      "excessoHorizontal": 0,
+      "slidesInert": 3,
+      "linhasComecePorAqui": [
+        {
+          "href": "/mundo",
+          "links": 1,
+          "larguraLi": 284,
+          "larguraA": 284,
+          "altura": 76
+        },
+        {
+          "href": "/biblia/parte-00",
+          "links": 1,
+          "larguraLi": 284,
+          "larguraA": 284,
+          "altura": 55
+        },
+        {
+          "href": "/contos/temiku",
+          "links": 1,
+          "larguraLi": 284,
+          "larguraA": 284,
+          "altura": 76
+        },
+        {
+          "href": "/livro/01",
+          "links": 1,
+          "larguraLi": 284,
+          "larguraA": 284,
+          "altura": 95
+        }
+      ],
+      "trilhos": [
+        {
+          "cards": 12,
+          "unicos": 12,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 13,
+          "unicos": 13,
+          "paradasTab": 1
+        }
+      ]
+    },
+    {
+      "tela": "390x844",
+      "focaveis": 20,
+      "excessoHorizontal": 0,
+      "slidesInert": 3,
+      "linhasComecePorAqui": [
+        {
+          "href": "/mundo",
+          "links": 1,
+          "larguraLi": 354,
+          "larguraA": 354,
+          "altura": 76
+        },
+        {
+          "href": "/biblia/parte-00",
+          "links": 1,
+          "larguraLi": 354,
+          "larguraA": 354,
+          "altura": 55
+        },
+        {
+          "href": "/contos/temiku",
+          "links": 1,
+          "larguraLi": 354,
+          "larguraA": 354,
+          "altura": 55
+        },
+        {
+          "href": "/livro/01",
+          "links": 1,
+          "larguraLi": 354,
+          "larguraA": 354,
+          "altura": 76
+        }
+      ],
+      "trilhos": [
+        {
+          "cards": 12,
+          "unicos": 12,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 13,
+          "unicos": 13,
+          "paradasTab": 1
+        }
+      ]
+    },
+    {
+      "tela": "1440x900",
+      "focaveis": 23,
+      "excessoHorizontal": 0,
+      "slidesInert": 3,
+      "linhasComecePorAqui": [
+        {
+          "href": "/mundo",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/biblia/parte-00",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/contos/temiku",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/livro/01",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        }
+      ],
+      "trilhos": [
+        {
+          "cards": 12,
+          "unicos": 12,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 13,
+          "unicos": 13,
+          "paradasTab": 1
+        }
+      ]
+    },
+    {
+      "tela": "1920x1080",
+      "focaveis": 23,
+      "excessoHorizontal": 0,
+      "slidesInert": 3,
+      "linhasComecePorAqui": [
+        {
+          "href": "/mundo",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/biblia/parte-00",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/contos/temiku",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        },
+        {
+          "href": "/livro/01",
+          "links": 1,
+          "larguraLi": 1400,
+          "larguraA": 1400,
+          "altura": 57
+        }
+      ],
+      "trilhos": [
+        {
+          "cards": 12,
+          "unicos": 12,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 9,
+          "unicos": 9,
+          "paradasTab": 1
+        },
+        {
+          "cards": 13,
+          "unicos": 13,
+          "paradasTab": 1
+        }
+      ]
+    }
+  ]
+}

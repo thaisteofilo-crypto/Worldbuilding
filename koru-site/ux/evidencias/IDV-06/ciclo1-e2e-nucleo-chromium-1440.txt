@@ -1,0 +1,112 @@
+
+Running 11 tests using 1 worker
+
+[1/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /
+[2/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /livro/01
+[3/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /contos/amara
+[4/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /mundo
+[5/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /personagens/temiku
+[6/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:160:9 › IDV-04 botões › tuplas, pílula preta e 44px em /entrar
+[7/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /
+[8/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /livro/01
+  1) [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /livro/01 
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 0.001
+    Received:   0.013371262002743484
+
+      189 |       gravar("IDV-06", `${info.project.name}${url.replace(/\//g, "_") || "_"}.json`, { url, ...m })
+      190 |       expect(m.semAlt).toEqual([])
+    > 191 |       expect(m.cls).toBeLessThan(0.001)
+          |                     ^
+      192 |     })
+      193 |   }
+      194 | })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\nucleo.spec.ts:191:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--829fb--e-alt-presente-em-livro-01-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-identidade-nucleo-IDV--829fb--e-alt-presente-em-livro-01-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--829fb--e-alt-presente-em-livro-01-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-identidade-nucleo-IDV--829fb--e-alt-presente-em-livro-01-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /contos/amara
+  2) [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /contos/amara 
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 0.001
+    Received:   0.012140672153635117
+
+      189 |       gravar("IDV-06", `${info.project.name}${url.replace(/\//g, "_") || "_"}.json`, { url, ...m })
+      190 |       expect(m.semAlt).toEqual([])
+    > 191 |       expect(m.cls).toBeLessThan(0.001)
+          |                     ^
+      192 |     })
+      193 |   }
+      194 | })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\nucleo.spec.ts:191:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--03a6b-lt-presente-em-contos-amara-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-identidade-nucleo-IDV--03a6b-lt-presente-em-contos-amara-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--03a6b-lt-presente-em-contos-amara-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-identidade-nucleo-IDV--03a6b-lt-presente-em-contos-amara-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[10/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /personagens/temiku
+[11/11] [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /mundo
+  3) [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /mundo 
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 0.001
+    Received:   0.008944444444444444
+
+      189 |       gravar("IDV-06", `${info.project.name}${url.replace(/\//g, "_") || "_"}.json`, { url, ...m })
+      190 |       expect(m.semAlt).toEqual([])
+    > 191 |       expect(m.cls).toBeLessThan(0.001)
+          |                     ^
+      192 |     })
+      193 |   }
+      194 | })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\nucleo.spec.ts:191:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--83a82-S-0-e-alt-presente-em-mundo-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-identidade-nucleo-IDV--83a82-S-0-e-alt-presente-em-mundo-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-identidade-nucleo-IDV--83a82-S-0-e-alt-presente-em-mundo-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-identidade-nucleo-IDV--83a82-S-0-e-alt-presente-em-mundo-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  3 failed
+    [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /livro/01 
+    [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /contos/amara 
+    [chromium-1440] › tests\e2e\identidade\nucleo.spec.ts:173:9 › IDV-06 slots de imagem sem salto › CLS = 0 e alt presente em /mundo 
+  8 passed (37.6s)

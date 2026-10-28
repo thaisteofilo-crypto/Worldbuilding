@@ -1,0 +1,6 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [chromium-390] › tests\e2e\identidade\mob02-player.spec.ts:45:9 › MOB-02 · fixos com o mini-player aberto › 0 colisões e último interativo tocável em 390x844-iphone15
+[2/2] [chromium-390] › tests\e2e\identidade\mob02-player.spec.ts:45:9 › MOB-02 · fixos com o mini-player aberto › 0 colisões e último interativo tocável em 320x568
+  2 passed (1.7m)

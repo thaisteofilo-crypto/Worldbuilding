@@ -265,8 +265,26 @@ test.describe("IDV-08 componente único entre telas", () => {
       await expect(page.locator("header").first().locator("a").first()).toHaveScreenshot(`marca-${info.project.name}.png`, opcoes)
       const rodape = page.locator("footer").last()
       if (await rodape.isVisible()) {
+        // A altura de cada página põe o rodapé numa fração de pixel diferente
+        // (ex.: 3755,97px na home e 8260,08px no /mundo), o que muda o
+        // antisserrilhado do texto sem mudar o componente. Alinha o topo do
+        // rodapé ao pixel inteiro antes do recorte e confere o HTML idêntico.
+        const html = await rodape.evaluate((el) => {
+          const frac = (el.getBoundingClientRect().top + window.scrollY) % 1
+          if (frac) (el as HTMLElement).style.transform = `translateY(${-frac}px)`
+          return el.outerHTML.replace(/ style="[^"]*"/, "")
+        })
+        const ref = path.join(__dirname, "../../../../ux/evidencias/IDV-08", `rodape-html-${info.project.name}.txt`)
+        if (tela === "/") {
+          fs.mkdirSync(path.dirname(ref), { recursive: true })
+          fs.writeFileSync(ref, html)
+        } else if (fs.existsSync(ref)) expect(html).toBe(fs.readFileSync(ref, "utf8"))
         await rodape.scrollIntoViewIfNeeded()
-        await expect(rodape).toHaveScreenshot(`rodape-${info.project.name}.png`, opcoes)
+        // Recorte interno (1px de margem em cima e embaixo): a última linha de
+        // pixels mistura o que vem depois do rodapé em cada página.
+        const r = (await rodape.boundingBox())!
+        const clip = { x: Math.round(r.x), y: Math.ceil(r.y) + 1, width: Math.floor(r.width), height: Math.floor(r.height) - 2 }
+        await expect(page).toHaveScreenshot(`rodape-${info.project.name}.png`, { ...opcoes, clip })
       }
     })
   }

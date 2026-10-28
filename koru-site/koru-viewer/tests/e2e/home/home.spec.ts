@@ -2,7 +2,10 @@ import { expect, test, type Page } from "@playwright/test"
 
 import { countTaps } from "../_helpers/count-taps"
 import { contarFocaveis, excessoHorizontal } from "../_helpers/measure"
-import { LARGURAS_OVERFLOW, VIEWPORTS } from "../_helpers/viewports"
+import { LARGURAS_OVERFLOW, VIEWPORTS as VP } from "../_helpers/viewports"
+
+/** IDV-04 pede a medição também em 1920×1080 (telas largas). */
+const VIEWPORTS = { ...VP, largo: { width: 1920, height: 1080 } } as const
 
 /*
  * P1 · Home / biblioteca: HOME-01, HOME-02 e as tarefas 1, 2 e 10 da §4.
@@ -33,14 +36,19 @@ async function abrirHome(page: Page, progresso?: Record<string, unknown>) {
   await page.waitForTimeout(400)
 }
 
-/** Botões com estilo primário (pílula preta) visíveis na primeira dobra do <main>. */
+/**
+ * Botões com estilo primário (pílula preta) visíveis na primeira dobra do <main>.
+ * IDV-04: conta também os slides inert que espiam à direita (só o que está fora
+ * da área visível, na horizontal ou abaixo da dobra, fica de fora).
+ */
 async function primariosNaDobra(page: Page) {
   return page.evaluate(() => {
     const achados: { texto: string; bottom: number }[] = []
     for (const el of Array.from(document.querySelectorAll<HTMLElement>("main a, main button"))) {
       const s = getComputedStyle(el)
       const r = el.getBoundingClientRect()
-      if (r.width === 0 || r.height === 0 || r.top >= innerHeight || el.closest("[inert], [aria-hidden=true]")) continue
+      if (r.width === 0 || r.height === 0 || r.top >= innerHeight || r.bottom <= 0 || r.left >= innerWidth || r.right <= 0) continue
+      if (s.visibility === "hidden" || el.closest("[aria-hidden=true]")) continue
       if (s.backgroundColor === "rgb(0, 0, 0)") achados.push({ texto: el.textContent?.trim() ?? "", bottom: r.bottom })
     }
     return { achados, altura: innerHeight }
@@ -48,7 +56,7 @@ async function primariosNaDobra(page: Page) {
 }
 
 test.describe("HOME-01 · primeira dobra", () => {
-  for (const nome of ["pequeno", "mobile"] as const) {
+  for (const nome of ["pequeno", "mobile", "desktop", "largo"] as const) {
     test(`1 ação primária visível sem rolar em ${VIEWPORTS[nome].width}×${VIEWPORTS[nome].height}`, async ({ page }) => {
       await page.setViewportSize(VIEWPORTS[nome])
       await abrirHome(page)

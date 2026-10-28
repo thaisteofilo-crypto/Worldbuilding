@@ -149,7 +149,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
             inert={i !== ativo}
             className="w-[calc(100cqw-3rem)] shrink-0 grow-0 snap-start snap-always text-left"
           >
-            <Slide slide={slide} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
+            <Slide slide={slide} daVez={i === ativo} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
           </div>
         ))}
       </div>
@@ -192,8 +192,19 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
   )
 }
 
-/* PERF-01: só o slide da vez e os vizinhos carregam o grafismo; o espaço fica reservado nos demais. */
-function Slide({ slide, prioridade, montarImagem }: { slide: SlideHero; prioridade: boolean; montarImagem: boolean }) {
+/* PERF-01: só o slide da vez e os vizinhos carregam o grafismo; o espaço fica reservado nos demais.
+ * IDV-04: só o slide da vez tem a pílula preta; os outros (inert, espiando à direita) usam a secundária. */
+function Slide({
+  slide,
+  daVez,
+  prioridade,
+  montarImagem,
+}: {
+  slide: SlideHero
+  daVez: boolean
+  prioridade: boolean
+  montarImagem: boolean
+}) {
   return (
     <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper lg:min-h-[485px] lg:flex-row">
       <div className="flex flex-col items-start justify-center p-6 md:p-10 lg:w-1/2 lg:p-12">
@@ -202,9 +213,9 @@ function Slide({ slide, prioridade, montarImagem }: { slide: SlideHero; priorida
         <p className="mt-4 max-w-[34ch] text-pretty font-serif text-obra">{slide.descricao}</p>
         <div className="mt-6 flex flex-wrap items-center justify-start gap-3 md:mt-7">
           {slide.continuar ? (
-            <Continuar padrao={slide.continuar} className="rounded-sm" />
+            <Continuar padrao={slide.continuar} secundario={!daVez} className="rounded-sm" />
           ) : (
-            <Button asChild className="rounded-sm">
+            <Button asChild variant={daVez ? "primaria" : "secundaria"} className="rounded-sm">
               <Link href={slide.href} data-acao="ler">
                 {slide.cta}
               </Link>

@@ -1,0 +1,8 @@
+
+Running 4 tests using 1 worker
+
+[1/4] [chromium-390] › tests\e2e\identidade\identidade.spec.ts:254:9 › IDV-08 componente único entre telas › header e rodapé iguais em /
+[2/4] [chromium-390] › tests\e2e\identidade\identidade.spec.ts:254:9 › IDV-08 componente único entre telas › header e rodapé iguais em /mundo
+[3/4] [chromium-390] › tests\e2e\identidade\identidade.spec.ts:254:9 › IDV-08 componente único entre telas › header e rodapé iguais em /personagens
+[4/4] [chromium-390] › tests\e2e\identidade\identidade.spec.ts:294:7 › IDV-08 fonte única de cor › lib/social/cores.ts é gerado do @theme e está em dia
+  4 passed (4.1s)

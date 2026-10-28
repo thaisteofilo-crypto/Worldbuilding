@@ -4,6 +4,8 @@
  * O endereço do Instagram vem de NEXT_PUBLIC_KORU_INSTAGRAM_URL; sem ele o
  * link não aparece (nunca um link quebrado). Abaixo do conteúdo fica o
  * espaço do mini-player (--player-h) e da safe-area.
+ * IDV-08: isolate + contain:paint pintam o rodapé sempre do mesmo jeito,
+ * sem herdar camadas de fixos da tela (antisserrilhado igual em toda rota).
  */
 
 import Link from "next/link"
@@ -15,7 +17,7 @@ export function SiteFooter() {
     <footer
       data-slot="site-footer"
       data-surface="dark"
-      className="bg-ink-soft pb-[calc(var(--player-h)+env(safe-area-inset-bottom))] text-paper"
+      className="isolate bg-ink-soft pb-[calc(var(--player-h)+env(safe-area-inset-bottom))] text-paper [contain:paint]"
     >
       <div className="site-container flex flex-col items-start gap-4 py-12 md:flex-row md:items-center md:justify-between md:py-10">
         <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-extrabold">

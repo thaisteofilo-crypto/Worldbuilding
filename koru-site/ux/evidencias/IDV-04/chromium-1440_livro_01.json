@@ -1,9 +1,8 @@
 {
   "url": "/livro/01",
-  "total": 25,
+  "total": 23,
   "tuplas": {
-    "rgb(237, 240, 233)|1px|6px|": "Menu",
-    "rgb(237, 240, 233)|1px|pilula|": "Ouvir O que ela é"
+    "rgb(237, 240, 233)|1px|6px|": "Menu"
   },
   "baixos": [],
   "pretasNoViewport": 0

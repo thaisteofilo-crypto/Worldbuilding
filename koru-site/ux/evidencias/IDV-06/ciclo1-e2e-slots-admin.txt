@@ -1,0 +1,5 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium-390] › tests\e2e\identidade\slots-admin.spec.ts:23:5 › IDV-06 troca do slot em ≤3 toques e alt editável
+  1 passed (48.2s)
