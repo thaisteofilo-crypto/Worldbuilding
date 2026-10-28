@@ -6,7 +6,8 @@ import { BIBLIA_ITEMS } from "@/lib/navigation"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { GlassCard } from "@/components/ui/glass-card"
-import { Image as ImageIcon, Video } from "lucide-react"
+import { ImageIcon as ImageIcon } from '@phosphor-icons/react/dist/csr/Image'
+import { VideoCameraIcon as Video } from '@phosphor-icons/react/dist/csr/VideoCamera'
 
 const SLOT_COLORS: Record<string, string> = {
   hero: "var(--color-mel)",
@@ -122,8 +123,9 @@ export default function BannersPage() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="font-serif text-3xl text-foreground">
-          Banners da Homepage
+          Imagens da página inicial
         </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Toque numa imagem para trocar. A nova aparece no site em seguida.</p>
         <p className="mt-1 font-sans text-sm text-muted-foreground">
           Banners do mundo de Korú — cada seção da home recebe imagem e vídeo
         </p>
@@ -289,7 +291,7 @@ function BannerSlot({
             className="flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors"
             style={{ aspectRatio: "16/9", background: "hsl(var(--muted))" }}
             onClick={() => inputRef.current?.click()}
-            title="Clique para fazer upload"
+            title="Toque para escolher a imagem"
           >
             {isVideo ? (
               <Video size={36} className="opacity-20 text-muted-foreground" strokeWidth={0.8} />
@@ -366,7 +368,7 @@ function BannerSlot({
               disabled={uploading}
               size="sm"
             >
-              {imageUrl ? "Trocar" : "Upload"}
+              {imageUrl ? "Trocar" : "Escolher imagem"}
             </Button>
             {imageUrl && (
               <Button

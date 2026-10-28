@@ -5,7 +5,9 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Skeleton } from "@/components/ui/skeleton"
 import { GlassCard, GlassCardContent } from "@/components/ui/glass-card"
-import { ChevronDown, ExternalLink, Pencil } from "lucide-react"
+import { CaretDownIcon as ChevronDown } from '@phosphor-icons/react/dist/csr/CaretDown'
+import { ArrowSquareOutIcon as ExternalLink } from '@phosphor-icons/react/dist/csr/ArrowSquareOut'
+import { PencilSimpleIcon as Pencil } from '@phosphor-icons/react/dist/csr/PencilSimple'
 
 /* ─── Types ─── */
 
@@ -467,8 +469,9 @@ export default function ConteudoPage() {
         {/* Page header skeleton */}
         <div className="mb-8">
           <h1 className="font-serif text-3xl text-foreground">
-            Conteúdo do Site
+            Andamento dos textos
           </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Em que ponto está cada texto: rascunho, revisão ou pronto.</p>
           <div className="mt-1">
             <Skeleton className="h-3 w-64" />
           </div>
@@ -511,8 +514,9 @@ export default function ConteudoPage() {
       {/* Page header */}
       <div className="mb-8">
         <h1 className="font-serif text-3xl text-foreground">
-          Conteúdo do Site
+          Andamento dos textos
         </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Em que ponto está cada texto: rascunho, revisão ou pronto.</p>
         <p className="mt-1 font-sans text-xs text-muted-foreground">
           Edite textos da homepage sem tocar no código.
         </p>

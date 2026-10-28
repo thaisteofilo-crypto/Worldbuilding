@@ -1,7 +1,10 @@
 "use client"
 
 import { useEffect, useState, useCallback } from "react"
-import { Users, RefreshCw, Download } from "lucide-react"
+import { UsersIcon as Users } from '@phosphor-icons/react/dist/csr/Users'
+import { ArrowsClockwiseIcon as RefreshCw } from '@phosphor-icons/react/dist/csr/ArrowsClockwise'
+import { DownloadSimpleIcon as Download } from '@phosphor-icons/react/dist/csr/DownloadSimple'
+
 import { Button } from "@/components/ui/button"
 import { Skeleton } from "@/components/ui/skeleton"
 import { Badge } from "@/components/ui/badge"
@@ -126,7 +129,8 @@ export default function LeadsPage() {
           <p className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mb-1">
             Audiência
           </p>
-          <h1 className="font-serif text-3xl text-foreground">Leads / Usuários</h1>
+          <h1 className="font-serif text-3xl text-foreground">Cadastros</h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Quem criou conta no site, com a data da última visita.</p>
           <p className="font-sans text-sm text-muted-foreground mt-1">
             Pessoas que se cadastraram para acompanhar o projeto
           </p>

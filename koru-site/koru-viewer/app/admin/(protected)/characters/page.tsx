@@ -18,7 +18,13 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog"
-import { Plus, X, ChevronUp, ChevronDown, Trash2, Pencil, Search } from "lucide-react"
+import { PlusIcon as Plus } from '@phosphor-icons/react/dist/csr/Plus'
+import { XIcon as X } from '@phosphor-icons/react/dist/csr/X'
+import { CaretUpIcon as ChevronUp } from '@phosphor-icons/react/dist/csr/CaretUp'
+import { CaretDownIcon as ChevronDown } from '@phosphor-icons/react/dist/csr/CaretDown'
+import { TrashIcon as Trash2 } from '@phosphor-icons/react/dist/csr/Trash'
+import { PencilSimpleIcon as Pencil } from '@phosphor-icons/react/dist/csr/PencilSimple'
+import { MagnifyingGlassIcon as Search } from '@phosphor-icons/react/dist/csr/MagnifyingGlass'
 
 const VIEWS = [
   { key: "front", label: "Frente" },
@@ -516,6 +522,7 @@ export default function CharactersPage() {
     return (
       <div>
         <h1 className="font-serif text-3xl text-foreground">Personagens</h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">As fichas e os retratos dos personagens. Toque num personagem para editar.</p>
         {/* Character card skeletons */}
         <SkeletonContainer className="mt-6 flex flex-col gap-4">
           {[1, 2, 3].map((i) => (
@@ -552,6 +559,7 @@ export default function CharactersPage() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="font-serif text-3xl text-foreground">Personagens</h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">As fichas e os retratos dos personagens. Toque num personagem para editar.</p>
           <p className="mt-1 font-sans text-xs text-muted-foreground">
             {isFiltering
               ? `${filteredCharacters.length} de ${characters.length} personagens`

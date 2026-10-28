@@ -7,7 +7,12 @@ import { Skeleton, SkeletonContainer } from "@/components/ui/skeleton"
 import { Badge } from "@/components/ui/badge"
 import { Label } from "@/components/ui/label"
 import { GlassCard, GlassCardContent } from "@/components/ui/glass-card"
-import { Plus, Trash2, X, ChevronLeft, ChevronRight, Image as ImageIcon } from "lucide-react"
+import { PlusIcon as Plus } from '@phosphor-icons/react/dist/csr/Plus'
+import { TrashIcon as Trash2 } from '@phosphor-icons/react/dist/csr/Trash'
+import { XIcon as X } from '@phosphor-icons/react/dist/csr/X'
+import { CaretLeftIcon as ChevronLeft } from '@phosphor-icons/react/dist/csr/CaretLeft'
+import { CaretRightIcon as ChevronRight } from '@phosphor-icons/react/dist/csr/CaretRight'
+import { ImageIcon as ImageIcon } from '@phosphor-icons/react/dist/csr/Image'
 
 interface GalleryImage {
   name: string
@@ -253,8 +258,9 @@ export default function GalleryPage() {
         <div className="flex items-center justify-between mb-4">
           <div>
             <h1 className="font-serif text-3xl text-foreground">
-              Galeria de Arte
+              Galeria
             </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Estudos e ilustrações do mundo. Para pôr uma imagem nova, toque em adicionar.</p>
             <p className="mt-1 font-sans text-sm text-muted-foreground">
               Cenas e artes do mundo de Korú
             </p>

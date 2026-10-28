@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { AdminSidebar } from '@/components/admin/admin-sidebar'
-import { Menu } from 'lucide-react'
+import { ListIcon as Menu } from '@phosphor-icons/react/dist/csr/List'
 
 export function AdminShell({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState(false)
@@ -23,14 +23,14 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           <button
             onClick={() => setOpen(true)}
             aria-label="Abrir menu"
-            className="p-1.5 rounded-md text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
           >
             <Menu size={18} />
           </button>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-primary" />
             <span className="font-serif text-lg text-foreground">Korú</span>
-            <span className="font-mono text-[9px] text-muted-foreground uppercase tracking-widest">admin</span>
+            <span className="text-xs text-muted-foreground">painel</span>
           </div>
         </header>
         <main id="main-content" className="flex-1 overflow-auto p-4 md:p-6">

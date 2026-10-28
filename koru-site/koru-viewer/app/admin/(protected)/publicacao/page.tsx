@@ -216,6 +216,7 @@ export default function PublicacaoPage() {
         <h1 className="font-serif text-3xl mb-2" style={{ fontFamily: "var(--font-serif), Georgia, serif" }}>
           Publicação
         </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">Publique, agende ou tire do ar vários textos de uma vez.</p>
         <p className="font-sans text-sm" style={{ color: "hsl(var(--muted-foreground))" }}>
           Controla quais cards aparecem destrancados na home. Default = publicado.
           Cards em rascunho ou agendado-pra-frente aparecem com cadeado e não abrem.

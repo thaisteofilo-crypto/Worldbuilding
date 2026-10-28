@@ -2,7 +2,13 @@
 
 import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
-import { Upload, Eye, Pencil, ExternalLink, CheckCircle2, Loader2 } from "lucide-react"
+import { UploadSimpleIcon as Upload } from '@phosphor-icons/react/dist/csr/UploadSimple'
+import { EyeIcon as Eye } from '@phosphor-icons/react/dist/csr/Eye'
+import { PencilSimpleIcon as Pencil } from '@phosphor-icons/react/dist/csr/PencilSimple'
+import { ArrowSquareOutIcon as ExternalLink } from '@phosphor-icons/react/dist/csr/ArrowSquareOut'
+import { CheckCircleIcon as CheckCircle2 } from '@phosphor-icons/react/dist/csr/CheckCircle'
+import { CircleNotchIcon as Loader2 } from '@phosphor-icons/react/dist/csr/CircleNotch'
+
 import { CardCarousel } from "@/components/koru/card-carousel"
 
 // ---------------------------------------------------------------------------
@@ -279,10 +285,10 @@ function CardWithUpload({
             padding: "3px 8px", fontSize: 11, color: "rgba(255,255,255,0.85)",
             fontFamily: "var(--font-mono, monospace)",
           }}
-          title="Upload de imagem"
+          title="Trocar imagem"
         >
           <Upload size={12} />
-          Upload
+          Trocar imagem
           <input
             ref={fileRef}
             type="file"

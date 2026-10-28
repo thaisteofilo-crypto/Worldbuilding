@@ -20,7 +20,7 @@ export function EditModeBar() {
         className="font-sans text-xs uppercase tracking-widest"
         style={{ color: "oklch(1 0 0 / 0.55)" }}
       >
-        {isEditing ? "Modo edição ativo" : "Admin · Homepage"}
+        {isEditing ? "Modo edição ativo" : "Página inicial"}
       </span>
 
       <button

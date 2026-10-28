@@ -10,7 +10,9 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { GlassCard } from '@/components/ui/glass-card'
 import { Separator } from '@/components/ui/separator'
-import { ChevronLeft, ChevronRight, Pencil } from 'lucide-react'
+import { CaretLeftIcon as ChevronLeft } from '@phosphor-icons/react/dist/csr/CaretLeft'
+import { CaretRightIcon as ChevronRight } from '@phosphor-icons/react/dist/csr/CaretRight'
+import { PencilSimpleIcon as Pencil } from '@phosphor-icons/react/dist/csr/PencilSimple'
 
 const COLUMNS: { key: Task['status']; label: string }[] = [
   { key: 'todo', label: 'A fazer' },
@@ -274,6 +276,7 @@ export default function TasksPage() {
     <div>
       <div className="mb-4">
         <h1 className="font-serif text-3xl text-foreground">Tarefas</h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">O que falta fazer no projeto. Marque quando terminar.</p>
         <p className="mt-1 font-sans text-xs text-muted-foreground">
           {tasks.filter((t) => t.status !== 'done').length} pendentes · {tasks.filter((t) => t.status === 'done').length} concluídas
         </p>

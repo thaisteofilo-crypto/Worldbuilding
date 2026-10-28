@@ -1,24 +1,6 @@
-import { notFound } from 'next/navigation'
-import { createAdminClient } from '@/lib/supabase/admin'
-import { DocumentEditor } from '@/components/admin/document-editor'
+import { redirect } from 'next/navigation'
 
-export default async function DocumentEditorPage({
-  params,
-}: {
-  params: Promise<{ id: string }>
-}) {
-  const { id } = await params
-  const supabase = createAdminClient()
-
-  const { data: document } = await supabase
-    .from('documents')
-    .select('*')
-    .eq('id', id)
-    .single()
-
-  if (!document) {
-    notFound()
-  }
-
-  return <DocumentEditor document={document} />
+// "Documentos" virou "Textos" (ADM-06).
+export default function DocumentoAntigo() {
+  redirect('/admin/escrever')
 }

@@ -45,11 +45,11 @@ export async function POST(request: Request) {
     const { apiKey } = await request.json()
 
     if (!apiKey || typeof apiKey !== 'string') {
-      return NextResponse.json({ error: 'API key is required' }, { status: 400 })
+      return NextResponse.json({ error: 'Cole a chave do assistente.' }, { status: 400 })
     }
 
     if (!apiKey.startsWith('sk-ant-')) {
-      return NextResponse.json({ error: 'Invalid API key format. Must start with sk-ant-' }, { status: 400 })
+      return NextResponse.json({ error: 'Essa chave não parece certa: ela começa com sk-ant-.' }, { status: 400 })
     }
 
     let existingContent = ''
@@ -69,8 +69,8 @@ export async function POST(request: Request) {
     fs.writeFileSync(ENV_FILE, existingContent, 'utf-8')
     envCheckCache = null // invalidate cached presence check
 
-    return NextResponse.json({ success: true, message: 'API key saved. Restart the server for changes to take effect.' })
+    return NextResponse.json({ success: true, message: 'Chave guardada. Ela passa a valer quando o site reiniciar.' })
   } catch {
-    return NextResponse.json({ error: 'Failed to save API key' }, { status: 500 })
+    return NextResponse.json({ error: 'Não deu para guardar a chave agora.' }, { status: 500 })
   }
 }

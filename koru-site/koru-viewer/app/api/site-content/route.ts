@@ -5,11 +5,14 @@ import { revalidatePublicSite } from "@/lib/revalidate"
 
 export const revalidate = 30
 
+// Modo sem banco (só fora de produção): lê e grava apenas o estado local.
+const OFFLINE = process.env.KORU_OFFLINE === "1" && process.env.NODE_ENV !== "production"
+
 const CACHE_HEADERS = { "Cache-Control": "s-maxage=30, stale-while-revalidate=60" }
 
 export async function GET() {
   // Try Supabase first; fall back to local file if table doesn't exist
-  try {
+  if (!OFFLINE) try {
     const admin = createAdminClient()
     const { data, error } = await admin
       .from("site_content")
@@ -43,7 +46,8 @@ export async function PATCH(req: NextRequest) {
   // Try Supabase
   let supabaseOk = false
   let supabaseError: string | null = null
-  try {
+  if (OFFLINE) supabaseError = "offline"
+  else try {
     const admin = createAdminClient()
     const { error } = await admin.from("site_content").upsert({ key, value }, { onConflict: "key" })
     if (error) supabaseError = error.message
@@ -54,7 +58,7 @@ export async function PATCH(req: NextRequest) {
 
   if (!localOk && !supabaseOk) {
     return NextResponse.json(
-      { error: "Falha ao persistir", supabaseError, hint: "Local FS bloqueado (prod) e Supabase falhou. Verifique tabela site_content e SUPABASE_SERVICE_ROLE_KEY." },
+      { error: "Não deu para guardar agora. Confira a conexão com o banco em Configurações e tente de novo.", supabaseError },
       { status: 500 }
     )
   }

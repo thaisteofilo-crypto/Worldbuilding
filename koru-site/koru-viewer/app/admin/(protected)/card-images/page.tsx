@@ -5,7 +5,11 @@ import Image from 'next/image'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Button } from '@/components/ui/button'
 import { GlassCard } from '@/components/ui/glass-card'
-import { Upload, Trash2, Check, AlertCircle, Loader2 } from 'lucide-react'
+import { UploadSimpleIcon as Upload } from '@phosphor-icons/react/dist/csr/UploadSimple'
+import { TrashIcon as Trash2 } from '@phosphor-icons/react/dist/csr/Trash'
+import { CheckIcon as Check } from '@phosphor-icons/react/dist/csr/Check'
+import { WarningCircleIcon as AlertCircle } from '@phosphor-icons/react/dist/csr/WarningCircle'
+import { CircleNotchIcon as Loader2 } from '@phosphor-icons/react/dist/csr/CircleNotch'
 
 interface DocEntry {
   label: string
@@ -395,6 +399,7 @@ export default function CardImagesPage() {
         >
           Imagens de Cards
         </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">A capa de cada texto. Toque numa capa para trocar a imagem.</p>
         <p className="text-sm" style={{ color: 'var(--muted-foreground)' }}>
           Clique em um card para alterar a imagem.
         </p>

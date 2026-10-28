@@ -3,7 +3,7 @@ import { createAdminClient } from "@/lib/supabase/admin"
 import { ToggleHiddenButton } from "./toggle-hidden-button"
 import { Button } from "@/components/ui/button"
 import { GlassCard, GlassCardContent } from "@/components/ui/glass-card"
-import { ChevronRight } from "lucide-react"
+import { CaretRightIcon as ChevronRight } from '@phosphor-icons/react/dist/csr/CaretRight'
 
 interface SavedMessage {
   role: "user" | "assistant"
@@ -115,6 +115,7 @@ export default async function ConversasPage({ searchParams }: PageProps) {
         >
           Conversas com o mundo
         </h1>
+<p data-proposito className="mt-1 max-w-prose text-[15px] text-muted-foreground">As perguntas que fizeram ao mundo. Aprove ou esconda cada uma.</p>
         <p
           className="mt-1 font-sans text-sm"
           style={{ color: "var(--muted-foreground)" }}
