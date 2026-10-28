@@ -21,7 +21,8 @@
 import * as React from "react"
 
 import { coresDoPersonagem } from "@/lib/characters"
-import { dataUri, gerarDoppler } from "@/lib/grafismo/doppler"
+import { dataUri } from "@/lib/grafismo/doppler"
+import { gerarGrafismo } from "@/lib/grafismo/faixas"
 import { grafismoDe } from "@/lib/grafismo/mapa"
 
 import { HEX } from "./cores"
@@ -170,9 +171,8 @@ function nomeObra(peca: Peca): string {
 }
 
 function Grafismo({ peca, lado, x, y, poeira = true }: { peca: Peca; lado: number; x: number; y: number; poeira?: boolean }) {
-  const g = grafismoDe(peca.chave)
-  // margem: false = o desenho cobre a área inteira (emenda 07: de ponta a ponta)
-  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, poeira, margem: false })
+  // cobre a área inteira (emenda 07: de ponta a ponta)
+  const { svg } = gerarGrafismo({ slug: peca.chave, poeira })
   return (
     <img
       src={dataUri(svg)}

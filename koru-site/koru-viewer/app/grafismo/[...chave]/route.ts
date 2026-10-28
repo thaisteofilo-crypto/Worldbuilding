@@ -1,5 +1,6 @@
-import { gerarDoppler, normalizaProporcao } from "@/lib/grafismo/doppler"
-import { CHAVES_GRAFISMO, grafismoDe } from "@/lib/grafismo/mapa"
+import { normalizaProporcao } from "@/lib/grafismo/doppler"
+import { gerarGrafismo } from "@/lib/grafismo/faixas"
+import { CHAVES_GRAFISMO } from "@/lib/grafismo/mapa"
 
 /*
  * Grafismo da obra como arquivo SVG (07 §Variações + emenda 2026-10-28).
@@ -27,9 +28,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ chave: 
   if (!arq || partes.length > 3) return new Response("Não encontrado", { status: 404 })
   const chave = [...partes.slice(0, -1), arq[1]].join("/")
   if (!/^[a-z0-9-]+(\/[a-z0-9-]+)*$/.test(chave)) return new Response("Não encontrado", { status: 404 })
-  const g = grafismoDe(chave)
   const proporcao = normalizaProporcao(arq[2] ? Number(arq[2]) : 1)
-  const { svg } = gerarDoppler({ slug: chave, modelo: g.modelo, proporcao, margem: !arq[3] })
+  const { svg } = gerarGrafismo({ slug: chave, proporcao })
   return new Response(svg, {
     headers: {
       "Content-Type": "image/svg+xml; charset=utf-8",

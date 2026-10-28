@@ -2,8 +2,8 @@ import "server-only"
 
 import { ImageResponse } from "next/og"
 
-import { dataUri, FUNDO, gerarDoppler } from "@/lib/grafismo/doppler"
-import { grafismoDe } from "@/lib/grafismo/mapa"
+import { dataUri, FUNDO } from "@/lib/grafismo/doppler"
+import { gerarGrafismo } from "@/lib/grafismo/faixas"
 import { obraPorSlug } from "@/lib/navigation"
 
 /*
@@ -17,8 +17,7 @@ export async function responderCapaSom(request: Request, slug: string): Promise<
   const obra = obraPorSlug(slug)
   if (!obra) return new Response("Não encontrado", { status: 404 })
   const lado = new URL(request.url).searchParams.get("t") === "192" ? 192 : 512
-  const g = grafismoDe(obra.slug)
-  const { svg } = gerarDoppler({ slug: obra.slug, modelo: g.modelo, margem: false })
+  const { svg } = gerarGrafismo({ slug: obra.slug })
 
   return new ImageResponse(
     (
