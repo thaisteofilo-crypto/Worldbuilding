@@ -105,3 +105,13 @@ Nada de IP nem de identificação do aparelho fica guardado; leitoras podem desl
 - Tipos: `lib/supabase/database.types.ts`. Com o projeto ligado: `npx supabase gen types typescript --linked --schema public > lib/supabase/database.types.ts` (o diff deve sair vazio).
 - Autorização das rotas: `node scripts/test-authz.ts` (estático) e `E2E_BASE_URL=<preview> node scripts/test-authz.ts` (por HTTP).
 - Catálogo × `content/`: `node scripts/check-catalogo.mjs`.
+
+## 9. Registro da verificação no projeto novo (SUP-01, SUP-02)
+
+Feito uma vez, logo depois do passo 7, com o `.env.local` já apontando para o projeto novo:
+
+1. `node scripts/supabase-setup.mjs --verificar > ../ux/evidencias/SUP-01/verificar-projeto-novo.txt` (rodar dentro de `koru-viewer`). Tudo marcado como ok = ponta a ponta comprovado.
+2. Painel do Supabase → **Advisors → Security** e **Performance**: exportar (ou printar) cada um em `ux/evidencias/SUP-02/advisors-security.png` e `advisors-performance.png`. Meta: 0 itens de nível ERROR ou WARN.
+3. GitHub → Actions → **Supabase Keep-Alive** → Run workflow, já com os segredos do passo 7. Guardar o link da execução verde em `ux/evidencias/SUP-01/keep-alive.txt`.
+
+Estado em 2026-10-28: migrations, seed e pgTAP verdes em PGlite (`ux/evidencias/SUP-01`, `SUP-02`). Os três itens acima dependem do projeto real e ficam com a autora.

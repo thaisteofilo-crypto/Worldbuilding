@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 import { Configuracoes } from "@/components/admin/configuracoes"
+import { iaLigada } from "@/lib/ia/chave"
 
 export const metadata: Metadata = { title: "Configurações" }
 
@@ -12,7 +13,7 @@ export default function ConfiguracoesPage() {
         ← Arquivo
       </Link>
       <h1 className="font-serif text-title font-medium md:text-title-lg">Configurações</h1>
-      <Configuracoes ligada={Boolean(process.env.ANTHROPIC_API_KEY)} podeTrocar={process.env.NODE_ENV !== "production"} />
+      <Configuracoes ligada={iaLigada()} podeTrocar={process.env.NODE_ENV !== "production"} />
     </div>
   )
 }

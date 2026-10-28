@@ -1,11 +1,12 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { NextResponse } from 'next/server'
 import { exigirAdmin } from '@/lib/production-guard'
+import { chaveIa } from '@/lib/ia/chave'
 
 export async function POST() {
   const negado = await exigirAdmin()
   if (negado) return negado
-  const key = process.env.ANTHROPIC_API_KEY
+  const key = chaveIa()
   if (!key) return NextResponse.json({ ok: false, error: 'A chave da IA não está configurada. Peça para configurar e teste de novo.' })
 
   try {

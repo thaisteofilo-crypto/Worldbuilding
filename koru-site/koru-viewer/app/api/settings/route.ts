@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import fs from 'fs'
 import path from 'path'
 import { blockInProduction, erroHumano, exigirAdmin } from '@/lib/production-guard'
+import { iaLigada } from '@/lib/ia/chave'
 
 export const runtime = 'nodejs'
 
@@ -31,7 +32,7 @@ export async function GET() {
   const negado = await exigirAdmin()
   if (negado) return negado
   try {
-    const hasKey = !!process.env.ANTHROPIC_API_KEY
+    const hasKey = iaLigada()
     const fileHasKey = checkEnvFileForKey()
     return NextResponse.json(
       { configured: hasKey || fileHasKey },

@@ -113,6 +113,16 @@ const nextConfig = {
         source: "/api/:path(e|revalidate)",
         headers: [{ key: "Cache-Control", value: "no-store" }],
       },
+      {
+        // SEG-03: rotas de login ficam fora do proxy e respondem com
+        // Set-Cookie; nunca entram em cache de CDN.
+        source: "/api/auth/:path*",
+        headers: [{ key: "Cache-Control", value: "private, no-store" }],
+      },
+      {
+        source: "/auth/callback",
+        headers: [{ key: "Cache-Control", value: "private, no-store" }],
+      },
     ]
 
     // Aggressive immutable caching só em produção. Em dev quebra o HMR

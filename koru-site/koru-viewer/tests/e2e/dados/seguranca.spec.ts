@@ -55,3 +55,28 @@ test("rotas legadas de segurança não existem mais", async ({ request }) => {
   expect((await request.post("/api/auth/site-login", { data: {} })).status()).toBe(404)
   expect((await request.post("/api/auth/login", { data: { password: "x" } })).status()).toBe(404)
 })
+
+test("SEG-03: rotas de login (com Set-Cookie, fora do proxy) respondem private, no-store", async ({ request }) => {
+  for (const r of ["/api/auth/sign-out", "/api/auth/user-login", "/auth/callback"]) {
+    const res = await request.post(r, { data: {}, maxRedirects: 0 }).catch(() => request.get(r, { maxRedirects: 0 }))
+    expect(res.headers()["cache-control"] ?? "", r).toMatch(/private|no-store/)
+  }
+})
+
+test("SEG-01: ANTHROPIC_API_KEY só é lida em lib/ia/chave.ts, atrás de server-only", async () => {
+  const fs = await import("node:fs")
+  const path = await import("node:path")
+  const raiz = process.cwd()
+  const achados: string[] = []
+  const andar = (d: string) => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name)
+      if (e.isDirectory()) andar(p)
+      else if (/\.(tsx?|mjs|js)$/.test(e.name) && /process\.env\.ANTHROPIC_API_KEY/.test(fs.readFileSync(p, "utf8")))
+        achados.push(path.relative(raiz, p).split(path.sep).join("/"))
+    }
+  }
+  for (const d of ["app", "components", "lib"]) andar(path.join(raiz, d))
+  expect(achados).toEqual(["lib/ia/chave.ts"])
+  expect(fs.readFileSync(path.join(raiz, "lib/ia/chave.ts"), "utf8")).toMatch(/^import "server-only"/m)
+})

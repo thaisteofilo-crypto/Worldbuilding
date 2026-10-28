@@ -1,7 +1,7 @@
 import fs from "node:fs"
 import path from "node:path"
 
-import { expect, test, type Page } from "@playwright/test"
+import { expect, test, type Page, type TestInfo } from "@playwright/test"
 
 /*
  * Núcleo visual (IDV-01, IDV-04, IDV-06), medido nos projetos 390 e 1440.
@@ -36,7 +36,7 @@ function fontes(): [string, string][] {
 }
 
 test.describe("IDV-01 tokens (estático)", () => {
-  test.skip(({}, info) => info.project.name !== "chromium-1440", "estático: roda uma vez")
+  test.skip(({}, info: TestInfo) => info.project.name !== "chromium-1440", "estático: roda uma vez")
 
   test("0 tokens sem uso, 0 indefinidos, cor literal só nos arquivos de token, raio/sombra da lista", () => {
     const arquivos = fontes()
