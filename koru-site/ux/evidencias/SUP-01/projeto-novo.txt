@@ -1,0 +1,2 @@
+# Projeto Supabase novo · 2026-10-28T18:34:18.718Z
+✘ .env.local ainda aponta para o projeto antigo (apagado). Cole as chaves do projeto novo (SUPABASE-SETUP.md, passo 2).

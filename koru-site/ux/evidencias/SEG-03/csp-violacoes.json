@@ -1,56 +1,91 @@
 {
-  "em": "2026-10-28T18:17:35.562Z",
-  "base": "http://localhost:3200",
+  "em": "2026-10-28T18:28:47.991Z",
+  "base": "http://localhost:3211",
+  "producao": true,
   "resultado": {
-    "/biblia/parte-01": {
+    "/": {
       "status": 200,
+      "final": "/",
       "violacoes": [],
       "ouviu": true,
+      "via": "blob+host-supabase",
       "midia": [
-        "/biblia/parte-01/som-demo"
+        "http://localhost:3211/be610aa9-00aa-4978-b600-a8f50a12be9f",
+        "/storage/v1/object/sign/audio/teste.mp3"
       ],
-      "unsafeEval": true
-    },
-    "/personagens/amara": {
-      "status": 200,
-      "violacoes": [],
-      "ouviu": false,
-      "midia": [],
-      "unsafeEval": true
+      "unsafeEval": false
     },
     "/mundo": {
       "status": 200,
+      "final": "/mundo",
       "violacoes": [],
-      "ouviu": false,
-      "midia": [],
-      "unsafeEval": true
+      "ouviu": true,
+      "via": "blob+host-supabase",
+      "midia": [
+        "http://localhost:3211/225aa986-158a-4e40-a976-25dac52116f5",
+        "/storage/v1/object/sign/audio/teste.mp3"
+      ],
+      "unsafeEval": false
     },
     "/contos/amara": {
       "status": 200,
+      "final": "/contos/amara",
       "violacoes": [],
       "ouviu": true,
+      "via": "blob+host-supabase",
       "midia": [
-        "/contos/amara/som-demo"
+        "http://localhost:3211/f0bb23d3-99ea-47a9-b510-28ca85c15a75",
+        "/storage/v1/object/sign/audio/teste.mp3"
       ],
-      "unsafeEval": true
+      "unsafeEval": false
     },
-    "/livro/01": {
+    "/livro/capitulo-01": {
       "status": 200,
+      "final": "/livro/01",
       "violacoes": [],
       "ouviu": true,
+      "via": "blob+host-supabase",
       "midia": [
-        "/livro/01/som-demo"
+        "http://localhost:3211/21cf3986-aa9e-4ab7-a6b6-c157db5b811b",
+        "/storage/v1/object/sign/audio/teste.mp3"
       ],
-      "unsafeEval": true
+      "unsafeEval": false
     },
-    "/": {
+    "/biblia/parte-01": {
       "status": 200,
+      "final": "/biblia/parte-01",
       "violacoes": [],
       "ouviu": true,
+      "via": "blob+host-supabase",
       "midia": [
-        "/biblia/manifesto/som-demo"
+        "http://localhost:3211/fa66685b-0e67-4bfb-aea0-76cc3b442849",
+        "/storage/v1/object/sign/audio/teste.mp3"
       ],
-      "unsafeEval": true
+      "unsafeEval": false
+    },
+    "/personagens/amara": {
+      "status": 200,
+      "final": "/personagens/amara",
+      "violacoes": [],
+      "ouviu": true,
+      "via": "blob+host-supabase",
+      "midia": [
+        "http://localhost:3211/6b2749e2-fab9-48af-885d-efabdff9302e",
+        "/storage/v1/object/sign/audio/teste.mp3"
+      ],
+      "unsafeEval": false
+    },
+    "/galeria": {
+      "status": 404,
+      "final": "/galeria",
+      "violacoes": [],
+      "ouviu": true,
+      "via": "blob+host-supabase",
+      "midia": [
+        "http://localhost:3211/f15173ee-e654-47e7-a91b-c5f6f230c941",
+        "/storage/v1/object/sign/audio/teste.mp3"
+      ],
+      "unsafeEval": false
     }
   }
 }

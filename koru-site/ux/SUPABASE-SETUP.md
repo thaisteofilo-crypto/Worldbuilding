@@ -111,6 +111,14 @@ Nada de IP nem de identificação do aparelho fica guardado; leitoras podem desl
 
 Feito uma vez, logo depois do passo 7, com o `.env.local` já apontando para o projeto novo:
 
+Atalho (faz os 3 itens abaixo e mais o pgTAP no banco real, num comando só, dentro de `koru-viewer`):
+
+```
+SUPABASE_ACCESS_TOKEN=<token de supabase.com/dashboard/account/tokens> node scripts/supabase-projeto-novo.mjs
+```
+
+Ele para no primeiro erro e grava `ux/evidencias/SUP-01/projeto-novo.txt` e `ux/evidencias/SUP-02/advisors-projeto-novo.json`, sem chaves (o ref do projeto vira `<ref>`). Os Advisors vêm da API oficial do Supabase (os mesmos do painel). O token não é salvo.
+
 1. `node scripts/supabase-setup.mjs --verificar > ../ux/evidencias/SUP-01/verificar-projeto-novo.txt` (rodar dentro de `koru-viewer`). Tudo marcado como ok = ponta a ponta comprovado.
 2. Painel do Supabase → **Advisors → Security** e **Performance**: exportar (ou printar) cada um em `ux/evidencias/SUP-02/advisors-security.png` e `advisors-performance.png`. Meta: 0 itens de nível ERROR ou WARN.
 3. GitHub → Actions → **Supabase Keep-Alive** → Run workflow, já com os segredos do passo 7. Guardar o link da execução verde em `ux/evidencias/SUP-01/keep-alive.txt`.
@@ -129,3 +137,9 @@ Ciclo 2 de verificação (2026-10-28, `ux/evidencias/SUP-02/postgres-real.txt` e
 - PostgreSQL 17.5 real (embedded-postgres), sem Docker: 9 migrations, seed.sql 2× e seed-teste.sql 2× sem erro; pgTAP oficial 1.3.3: 196 ok, 0 falhas; Advisors (splinter): 0 ERROR, 0 WARN, 31 INFO (todos `unused_index`, esperado em banco recém-criado sem tráfego); 0 tabelas do public sem RLS; diff de tipos: 0 diferenças.
 - Os Advisors acharam 4 WARN (lints 0028/0029: funções SECURITY DEFINER chamáveis pela API). Corrigido em `supabase/migrations/20261028140000_advisors.sql`: painel_leitoras e painel_abandono só pela service role (o painel já lê assim), registrar_keepalive virou SECURITY INVOKER com RLS e grant só na coluna `em`. Testes novos em `00_estrutura` e `01_papeis`.
 - Continua bloqueado fora do código: o host do `.env.local` não existe mais (NXDOMAIN), o Docker Desktop não sobe (falta o kernel do WSL 2, `wsl --update` precisa de administrador) e não há `supabase login`. Por isso `db diff --linked`, os Advisors no painel e a execução do keep-alive ficam para depois de criar o projeto novo (passos 1, 2, 7 e 9).
+
+Ciclo 3 de verificação (2026-10-28):
+
+- `node scripts/supabase-projeto-novo.mjs` recusa rodar: o `.env.local` ainda aponta para o projeto antigo (`ux/evidencias/SUP-01/projeto-novo.txt`). Sem `supabase login` nesta máquina não dá para criar nem vincular o projeto novo por aqui.
+- Keep-alive no GitHub: as 3 últimas execuções (17 a 19/09) falharam porque o projeto antigo não existe mais, e o agendamento parou depois disso. Fica verde no passo 5 do comando acima, depois de trocar os segredos `SUPABASE_URL` e `SUPABASE_ANON_KEY`.
+- SEG-03 em produção (`next build` + `next start`, porta 3211): 0 violações de CSP nas 6 rotas do critério mais `/mundo`, com áudio tocando em todas, e 0 `unsafe-eval` (`ux/evidencias/SEG-03/csp-violacoes.json`, `headers-producao.txt`). `/livro/capitulo-01` redireciona (308) para `/livro/01`. `/galeria` responde 404, com CSP, porque a galeria foi removida.

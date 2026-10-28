@@ -86,6 +86,8 @@ const nextConfig = {
     return [
       { source: "/biblia", destination: "/mundo#biblia", permanent: false },
       { source: "/personagens", destination: "/mundo#personagens", permanent: false },
+      // Links antigos "capitulo-01" levam ao capítulo numerado (SEG-03 testa essa rota).
+      { source: "/livro/capitulo-:n(\\d+)", destination: "/livro/:n", permanent: true },
     ]
   },
   async headers() {

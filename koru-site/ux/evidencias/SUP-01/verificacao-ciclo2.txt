@@ -1,6 +1,6 @@
 # SUP-01 ciclo 2 · 2026-10-28T15:17:59-03:00
 ## host do .env.local (só o subdomínio, sem chaves)
-aaegowtthdgvbidmggct.supabase.co
+<ref-antigo>.supabase.co
 Address:  8.8.8.8
 
 ## docker
@@ -22,4 +22,4 @@ errors pretty printing info
 ✔ seed-teste.sql (2ª vez)
 ## grep do host antigo em arquivos versionados (fora de ux/)
 0 arquivo(s)
-NXDOMAIN: dns.google não encontrou aaegowtthdgvbidmggct.supabase.co (projeto apagado)
+NXDOMAIN: dns.google não encontrou <ref-antigo>.supabase.co (projeto apagado)
