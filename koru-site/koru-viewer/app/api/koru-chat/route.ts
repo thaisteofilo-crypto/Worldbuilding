@@ -5,6 +5,7 @@ import { randomUUID } from "crypto"
 import { chaveDeQuemChama, dentroDoLimite } from "@/lib/auth/limite"
 import { createAdminDb } from "@/lib/supabase/admin"
 import { isOffline } from "@/lib/offline"
+import { lerConfigSite } from "@/lib/config-site"
 import { memoria } from "@/app/admin/_lib/memoria"
 
 /**
@@ -358,6 +359,13 @@ const MAX_CARACTERES = 4000
 
 export async function POST(req: Request) {
   try {
+    // ADM-06: a autora pode pausar as perguntas ao mundo em Configurações.
+    if (!(await lerConfigSite()).perguntasLigadas) {
+      return new Response(JSON.stringify({ error: "As perguntas ao mundo estão pausadas." }), {
+        status: 503,
+        headers: { "Content-Type": "application/json" },
+      })
+    }
     // Limite por leitora ou visitante: a 21ª chamada em 10 min recebe 429.
     const chave = await chaveDeQuemChama(req, "koru-chat")
     if (!(await dentroDoLimite(chave, LIMITE_CHAMADAS, LIMITE_JANELA_S))) {

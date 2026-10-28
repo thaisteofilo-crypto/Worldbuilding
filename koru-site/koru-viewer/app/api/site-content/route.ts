@@ -3,6 +3,8 @@ import { createAdminDb } from "@/lib/supabase/admin"
 import { readLocalState, writeLocalState } from "@/lib/local-state"
 import { revalidatePublicSite } from "@/lib/revalidate"
 import { erroHumano, exigirAdmin } from "@/lib/production-guard"
+import { revalidateTag } from "next/cache"
+import { CHAVE_PERGUNTAS, CHAVE_TITULO, TAG_CONFIG } from "@/lib/config-site"
 
 export const revalidate = 30
 
@@ -41,6 +43,13 @@ export async function PATCH(req: NextRequest) {
   if (typeof key !== "string" || !key || typeof value !== "string") {
     return erroHumano("Não reconheci este texto. Recarregue a página e tente de novo.")
   }
+  // ADM-06: valores das configurações do site.
+  if (key === CHAVE_PERGUNTAS && value !== "ligadas" && value !== "desligadas") {
+    return erroHumano("Escolha ligar ou desligar as perguntas.")
+  }
+  if (key === CHAVE_TITULO && (!value.trim() || value.trim().length > 60)) {
+    return erroHumano("O título precisa ter de 1 a 60 letras.")
+  }
 
   // Try local file first (no-op in production, where FS is read-only)
   const localOk = writeLocalState(key, value)
@@ -60,5 +69,10 @@ export async function PATCH(req: NextRequest) {
   }
 
   revalidatePublicSite()
+  if (key === CHAVE_TITULO || key === CHAVE_PERGUNTAS) {
+    try {
+      revalidateTag(TAG_CONFIG, { expire: 0 })
+    } catch {}
+  }
   return NextResponse.json({ ok: true })
 }

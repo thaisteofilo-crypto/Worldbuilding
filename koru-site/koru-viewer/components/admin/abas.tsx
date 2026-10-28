@@ -31,7 +31,7 @@ export const ABAS_IMAGENS = [
   { href: "/admin/arquivo/imagens", titulo: "Todas" },
   { href: "/admin/arquivo/imagens/capa", titulo: "Capas" },
   { href: "/admin/arquivo/imagens/personagem", titulo: "Personagens" },
-  { href: "/admin/arquivo/imagens/home", titulo: "Home" },
+  { href: "/admin/arquivo/imagens/galeria", titulo: "Galeria" },
 ]
 
 export const ABAS_LEITORAS = [

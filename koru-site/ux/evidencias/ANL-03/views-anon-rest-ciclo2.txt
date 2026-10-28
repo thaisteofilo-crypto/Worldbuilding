@@ -1,0 +1,12 @@
+# ANL-03 ciclo 2: MVs como anon pela API REST (2026-10-28T18:51:08Z)
+# esperado: 401/403/404 sem linhas
+public.mv_resumo -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+private.mv_resumo -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+public.mv_funil -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+private.mv_funil -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+public.mv_abandono -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+private.mv_abandono -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+public.mv_origens -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+private.mv_origens -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+rpc painel_leitoras (anon) -> 000 Could not resolve host: aaegowtthdgvbidmggct.supabase.co
+# DNS do host do projeto: 1 resposta(s) de domínio inexistente

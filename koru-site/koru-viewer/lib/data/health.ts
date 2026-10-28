@@ -35,7 +35,7 @@ const FRASES: Record<ProblemaSaude, { mensagem: string; acao: { rotulo: string; 
   },
   falha_ia: {
     mensagem: "A IA das perguntas não está respondendo às leitoras.",
-    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes" },
+    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes?abrir=perguntas" },
   },
   agendamento_atrasado: {
     mensagem: "Um texto agendado passou da hora e ainda não entrou no ar.",

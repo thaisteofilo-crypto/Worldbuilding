@@ -7,13 +7,13 @@ import { TITULO_USO, itensDe } from "../../../_lib/imagens"
 
 export const metadata: Metadata = { title: "Imagens" }
 
-const USOS: UsoImagem[] = ["capa", "personagem", "home", "galeria"]
+const USOS: UsoImagem[] = ["capa", "personagem", "galeria"]
 
 /*
- * Imagens (ADM-01/ADM-03): uma porta só para os 4 tipos e para os Banners
- * (as imagens da home vistas por área do site, em /admin/arquivo/banners). As abas são âncoras
- * na mesma página, então trocar qualquer imagem custa Arquivo → Imagens →
- * item → arquivo (4 toques); rolar não conta como toque.
+ * Imagens (ADM-01/ADM-03): uma porta para capas, personagens e galeria. As
+ * imagens de cada área do site são os Banners, um cartão próprio de Arquivo
+ * (sem aba repetida aqui). As abas são âncoras na mesma página, então trocar
+ * custa Arquivo → Imagens → item → arquivo (4 toques); rolar não conta.
  */
 export default async function ImagensIndice() {
   const grupos = await Promise.all(USOS.map(async (uso) => ({ uso, itens: await itensDe(uso) })))
@@ -35,11 +35,6 @@ export default async function ImagensIndice() {
               </a>
             </li>
           ))}
-          <li>
-            <Link href="/admin/arquivo/banners" className="inline-flex min-h-11 items-center px-3 text-ui hover:bg-mist-50">
-              Banners
-            </Link>
-          </li>
         </ul>
       </nav>
       {grupos.map(({ uso, itens }) => (

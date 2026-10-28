@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 import { ABAS_IMAGENS, Abas } from "@/components/admin/abas"
-import { notFound } from "next/navigation"
+import { notFound, permanentRedirect } from "next/navigation"
 
 import { GradeImagens } from "@/components/admin/grade-imagens"
 import { TITULO_USO, ehUso, itensDe } from "../../../../_lib/imagens"
@@ -19,6 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ImagensPage({ params }: Props) {
   const { uso } = await params
   if (!ehUso(uso)) notFound()
+  // As imagens da home são os Banners (um cartão de Arquivo, ADM-01).
+  if (uso === "home") permanentRedirect("/admin/arquivo/banners")
   const itens = await itensDe(uso)
 
   return (

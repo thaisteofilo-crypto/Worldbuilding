@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next"
 
 import "./globals.css"
+import { lerConfigSite } from "@/lib/config-site"
 import { fontVariables } from "@/lib/fonts"
 import { HEX } from "@/lib/social/cores"
 import { cn } from "@/lib/utils"
@@ -12,22 +13,26 @@ function siteUrl(): URL {
   return new URL("http://localhost:3000")
 }
 
-export const metadata: Metadata = {
-  metadataBase: siteUrl(),
-  title: { default: "Korú", template: "%s · Korú" },
-  description: "Um mundo cuja física é baseada em memória.",
-  openGraph: {
-    title: "Korú",
+// ADM-06: o título do site vem de Arquivo → Configurações (lib/config-site, com cache por etiqueta).
+export async function generateMetadata(): Promise<Metadata> {
+  const { titulo } = await lerConfigSite()
+  return {
+    metadataBase: siteUrl(),
+    title: { default: titulo, template: `%s · ${titulo}` },
     description: "Um mundo cuja física é baseada em memória.",
-    type: "website",
-    locale: "pt_BR",
-    siteName: "Korú",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Korú",
-    description: "Um mundo cuja física é baseada em memória.",
-  },
+    openGraph: {
+      title: titulo,
+      description: "Um mundo cuja física é baseada em memória.",
+      type: "website",
+      locale: "pt_BR",
+      siteName: titulo,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: titulo,
+      description: "Um mundo cuja física é baseada em memória.",
+    },
+  }
 }
 
 export const viewport: Viewport = {

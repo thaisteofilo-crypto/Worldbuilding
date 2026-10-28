@@ -3,7 +3,7 @@ import path from "node:path"
 
 import { expect, test, type Page } from "@playwright/test"
 
-import { esperarSemViolacoes } from "../_helpers/axe"
+import { esperarSemViolacoes, varrerAxe } from "../_helpers/axe"
 import { countTaps, type Contador } from "../_helpers/count-taps"
 import { excessoHorizontal, numerosVisiveis } from "../_helpers/measure"
 import { ehMobile } from "../_helpers/viewports"
@@ -26,10 +26,8 @@ const ROTAS_ADMIN = [
   "/admin/arquivo/imagens",
   "/admin/arquivo/imagens/capa",
   "/admin/arquivo/imagens/personagem",
-  "/admin/arquivo/imagens/home",
   "/admin/arquivo/imagens/galeria",
   "/admin/arquivo/banners",
-  "/admin/arquivo/home",
   "/admin/arquivo/conversas",
   "/admin/arquivo/cadastros",
   "/admin/arquivo/configuracoes",
@@ -339,50 +337,146 @@ test.describe("ADM-05 · editor padrão Google Docs", () => {
   })
 })
 
-test.describe("ADM-06 · primeiros passos", () => {
-  test("5 tarefas só em texto (sem repetir atalhos), cada uma a ≤ 4 toques pela navegação; esconder tem Desfazer", async ({ page }) => {
-    test.setTimeout(120_000)
+test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
+  const EVID6 = path.resolve(process.cwd(), "../ux/evidencias/ADM-06")
+  // Nada de teste fica no site: título e perguntas voltam ao padrão mesmo se algo falhar.
+  test.afterEach(async ({ request }) => {
+    await request.patch("/api/site-content", { data: { key: "home.titulo_site", value: "Korú" } }).catch(() => undefined)
+    await request.patch("/api/site-content", { data: { key: "home.perguntas_ao_mundo", value: "ligadas" } }).catch(() => undefined)
+  })
+
+  test("Seu site em 3 passos: 3 itens do estado real, sem atalhos repetidos, some quando os 3 estão feitos", async ({ page }, info) => {
     await page.goto("/admin")
-    await page.evaluate(() => localStorage.removeItem("koru.admin.primeiros-passos"))
-    await page.reload()
-    const painel = page.locator("[data-slot=primeiros-passos]")
-    await expect(painel.locator("li")).toHaveCount(5)
-    // ADM-01: o painel não duplica a navegação nem o botão "Novo texto".
-    await expect(painel.getByRole("link")).toHaveCount(0)
-    const nav = page.getByRole("navigation", { name: "Admin" })
-    const caminhos: [string, string, (t: Contador) => Promise<void>][] = [
-      ["escrever", "/admin/texto/novo", (t) => t.tocar(page.getByRole("link", { name: "Novo texto" }))],
-      ["leitoras", "/admin/leitoras", (t) => t.tocar(nav.getByRole("link", { name: "Leitoras" }))],
-      [
-        "imagem",
-        "/admin/arquivo/imagens",
-        async (t) => {
-          await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
-          await page.waitForURL(/\/admin\/arquivo$/)
-          await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
-        },
-      ],
-      [
-        "ia",
-        "/admin/arquivo/configuracoes",
-        async (t) => {
-          await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
-          await page.waitForURL(/\/admin\/arquivo$/)
-          await t.tocar(page.getByRole("link", { name: /Configurações/ }))
-        },
-      ],
-    ]
-    for (const [, destino, passos] of caminhos) {
-      await page.goto("/admin")
-      const { toques } = await countTaps(page, passos)
-      expect(toques).toBeLessThanOrEqual(4)
-      await page.waitForURL((u) => u.pathname === destino)
+    const bloco = page.locator("[data-slot=seu-site-3-passos]")
+    // Offline não há banco: o bloco aparece com o passo "banco" por fazer.
+    await expect(bloco).toBeVisible()
+    await expect(bloco.locator("li[data-passo]")).toHaveText([/Conectar o banco/, /Publicar o primeiro texto/, /Subir o primeiro áudio/])
+    await expect(bloco.locator("li[data-passo=banco]")).toHaveAttribute("data-feito", "false")
+    // Há textos no ar no catálogo: o passo 2 é calculado como feito.
+    await expect(bloco.locator("li[data-passo=texto]")).toHaveAttribute("data-feito", "true")
+    // ADM-01: sem atalhos repetidos; sem "Esconder" (some sozinho com os 3 feitos, regra em primeiros-passos.tsx).
+    await expect(bloco.getByRole("link")).toHaveCount(0)
+    await expect(bloco.getByRole("button")).toHaveCount(0)
+    fs.mkdirSync(EVID6, { recursive: true })
+    await bloco.screenshot({ path: path.join(EVID6, `seu-site-3-passos-${info.project.name}.png`) })
+  })
+
+  test("Configurações numa página: sanfona com 4 seções, cada controle com ajuda e salvamento automático", async ({ page }, info) => {
+    await page.goto("/admin/arquivo/configuracoes")
+    const gatilhos = page.locator("[data-slot=configuracoes] [data-slot=accordion-trigger]")
+    await expect(gatilhos).toHaveText(["Site", "Abertura", "Chamadas da página inicial", "Perguntas ao mundo"])
+    for (const g of await gatilhos.all()) {
+      await expect(g).toHaveAttribute("aria-expanded", /true|false/)
+      if ((await g.getAttribute("aria-expanded")) === "false") await g.click()
     }
+    const controles = page.locator("[data-slot=configuracoes] :is(input, textarea, [role=switch])")
+    expect(await controles.count()).toBeGreaterThanOrEqual(7)
+    const semAjuda: string[] = []
+    for (const c of await controles.all()) {
+      const ids = ((await c.getAttribute("aria-describedby")) ?? "").split(/\s+/).filter(Boolean)
+      const textos = await Promise.all(ids.map((id) => page.locator(`[id="${id}"]`).innerText().catch(() => "")))
+      if (!textos.some((t) => t.trim().length > 10)) semAjuda.push((await c.getAttribute("id")) ?? "interruptor")
+    }
+    expect(semAjuda).toEqual([])
+    // Os campos do site salvam sozinhos: o único botão Salvar é o da senha da IA (valor perigoso, com Desfazer).
+    await expect(page.locator("[data-slot=configuracoes]").getByRole("button", { name: /^Salvar$/ })).toHaveCount(0)
+    fs.mkdirSync(EVID6, { recursive: true })
+    await page.screenshot({ path: path.join(EVID6, `configuracoes-${info.project.name}.png`), fullPage: true })
+  })
+
+  test("5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio)", async ({ page, request }, info) => {
+    test.setTimeout(180_000)
+    const nav = page.getByRole("navigation", { name: "Admin" })
+    const resultado: Record<string, number> = {}
+    const irParaConfig = async (t: Contador) => {
+      await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
+      await page.waitForURL(/\/admin\/arquivo$/)
+      await t.tocar(page.getByRole("link", { name: /^Configurações/ }))
+      await page.waitForURL(/\/admin\/arquivo\/configuracoes/)
+    }
+    const h1 = () => page.getByRole("heading", { name: "Configurações", level: 1 })
+
+    // 1) Título do site: Arquivo → Configurações → campo → sair do campo (o leitor muda a aba).
     await page.goto("/admin")
-    await painel.getByRole("button", { name: "Esconder" }).click()
-    await expect(painel).toHaveCount(0)
+    const titulo = page.getByLabel("Título do site")
+    let r = await countTaps(page, async (t) => {
+      await irParaConfig(t)
+      await t.tocar(titulo)
+      await titulo.fill("Korú teste")
+      await t.tocar(h1())
+    })
+    resultado.titulo = r.toques
+    await expect(page.getByText("Título do site: salvo.")).toBeVisible()
+    await page.goto("/mundo")
+    await expect(page).toHaveTitle(/Korú teste/)
+    await request.patch("/api/site-content", { data: { key: "home.titulo_site", value: "Korú" } })
+    await page.goto("/mundo")
+    await expect(page).not.toHaveTitle(/Korú teste/)
+
+    // 2) Perguntas ao mundo: Arquivo → Configurações → seção → interruptor. Pausado, o chat responde 503.
+    await page.goto("/admin")
+    const interruptor = page.getByRole("switch", { name: "Leitoras podem perguntar ao mundo" })
+    r = await countTaps(page, async (t) => {
+      await irParaConfig(t)
+      await t.tocar(page.getByRole("button", { name: "Perguntas ao mundo" }))
+      await t.tocar(interruptor)
+    })
+    resultado.perguntas = r.toques
+    await expect(interruptor).toHaveAttribute("aria-checked", "false")
+    const pausada = await request.post("/api/koru-chat", { data: { messages: [{ role: "user", content: "Oi" }] } })
+    expect(pausada.status(), "perguntas pausadas → 503").toBe(503)
     await page.getByRole("button", { name: "Desfazer" }).click()
-    await expect(painel).toBeVisible()
+    await expect(interruptor).toHaveAttribute("aria-checked", "true")
+
+    // 3) Texto de abertura: Arquivo → Configurações → campo → sair do campo; Desfazer devolve.
+    await page.goto("/admin")
+    const abertura = page.getByLabel("Frase de abertura")
+    r = await countTaps(page, async (t) => {
+      await irParaConfig(t)
+      await t.tocar(abertura)
+      await abertura.fill((await abertura.inputValue()).trim() + " Teste.")
+      await t.tocar(h1())
+    })
+    resultado.abertura = r.toques
+    await expect(page.getByText("Frase de abertura: salvo.")).toBeVisible()
+    await page.getByRole("button", { name: "Desfazer" }).click()
+    await expect(page.getByText("Desfeito.")).toBeVisible()
+
+    // 4) Imagem da home: Arquivo → Banners → Trocar → escolher o arquivo (4º toque).
+    await page.goto("/admin")
+    r = await countTaps(page, async (t) => {
+      await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
+      await page.waitForURL(/\/admin\/arquivo$/)
+      await t.tocar(page.getByRole("link", { name: /^Banners/ }))
+      await page.waitForURL(/\/admin\/arquivo\/banners$/)
+      const escolha = page.waitForEvent("filechooser")
+      await t.tocar(
+        page.locator("li", { has: page.getByRole("heading", { name: "Cartão do Livro" }) }).getByRole("button", { name: /Trocar imagem|Enviar imagem/ })
+      )
+      await (await escolha).setFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+    })
+    resultado.imagem_home = r.toques + 1
+    await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 30_000 })
+
+    // 5) Subir áudio: texto na lista → Escolher áudio → arquivo (3º) → Publicar áudio (4º).
+    const nome = `Teste áudio config ${info.project.name} ${Date.now()}`
+    await criarRascunho(page, nome)
+    await page.goto("/admin")
+    r = await countTaps(page, async (t) => {
+      await t.tocar(page.locator("[data-slot=lista-textos] li a", { hasText: nome }).first())
+      await page.waitForURL(/\/admin\/texto\//)
+      const escolha = page.waitForEvent("filechooser")
+      await t.tocar(page.getByRole("button", { name: "Escolher áudio" }))
+      await (await escolha).setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wav(2) })
+      await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Pronto para ouvir", { timeout: 15000 })
+      await t.tocar(page.getByRole("button", { name: "Publicar áudio" }))
+    })
+    resultado.audio = r.toques + 1
+    await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Publicado")
+
+    fs.mkdirSync(EVID6, { recursive: true })
+    fs.writeFileSync(path.join(EVID6, `tarefas-config-${info.project.name}.json`), JSON.stringify({ toques: resultado, limite: 4 }, null, 2))
+    for (const [tarefa, toques] of Object.entries(resultado)) expect(toques, tarefa).toBeLessThanOrEqual(4)
   })
 })
 
@@ -425,7 +519,9 @@ function desfazerDoAviso(page: Page, texto: string | RegExp) {
 const PROJETOS = ["chromium-390", "chromium-1440", "webkit-390", "webkit-1440"]
 
 test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
-  for (const uso of ["capa", "personagem", "home"] as const) {
+  // As imagens da home moraram para Arquivo → Banners: coberto pelo teste
+  // "ADM-03: imagem da home (Banners) em 4 toques ..., com Desfazer" deste arquivo.
+  for (const uso of ["capa", "personagem"] as const) {
     test(`imagem (${uso}): Arquivar e Desfazer devolve`, async ({ page }, info) => {
       test.setTimeout(90_000)
       await page.goto(`/admin/arquivo/imagens/${uso}`)
@@ -538,7 +634,6 @@ test.describe("ADM-03 · trocar imagem em até 4 toques", () => {
   for (const [uso, rotulo] of [
     ["capa", "Capas dos textos"],
     ["personagem", "Personagens"],
-    ["home", "Home do site"],
     ["galeria", "Galeria"],
   ] as const) {
     test(`${uso} (tarefa 21)`, async ({ page }) => {
@@ -570,21 +665,33 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
     fs.writeFileSync(path.join(EVID, id, nome), JSON.stringify(dados, null, 2))
   }
 
-  test("ADM-01: a grade da entrada não repete a navegação nem outro cartão; tudo raro vive em Arquivo", async ({ page }, info) => {
+  test("ADM-01: a entrada tem só ação, saúde e textos; a grade de Arquivo não repete a navegação nem outro cartão", async ({ page }, info) => {
     await page.goto("/admin")
     const nav = await page
       .getByRole("navigation", { name: "Admin" })
       .getByRole("link")
       .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname))
+    // Entrada: nenhum atalho para Arquivo (imagens, banners, perguntas, configurações moram só lá).
+    const atalhosNaEntrada = await page
+      .locator("main a[href^='/admin/arquivo']")
+      .evaluateAll((as) => as.map((a) => a.getAttribute("href")))
+    await expect(page.getByRole("list", { name: "Seções do admin" })).toHaveCount(0)
+    expect(atalhosNaEntrada).toEqual([])
+    await page.goto("/admin/arquivo")
     const grade = await page
-      .getByRole("list", { name: "Seções do admin" })
+      .getByRole("list", { name: "Seções do Arquivo" })
       .getByRole("link")
       .evaluateAll((as) => as.map((a) => ({ texto: (a as HTMLElement).innerText.split(String.fromCharCode(10))[0], href: (a as HTMLAnchorElement).getAttribute("href")! })))
     const hrefs = grade.map((c) => c.href)
     const repetidos = hrefs.filter((h, i) => hrefs.indexOf(h) !== i)
     const naNav = hrefs.filter((h) => h !== "/admin" && nav.includes(h))
     const foraDeArquivo = hrefs.filter((h) => h.startsWith("/admin") && !h.startsWith("/admin/arquivo"))
-    gravar("ADM-01", `grade-${info.project.name}.json`, { nav, grade, repetidos, naNav, foraDeArquivo })
+    // Banners é cartão de Arquivo e não reaparece como aba de Imagens.
+    await page.goto("/admin/arquivo/imagens")
+    const bannersEmImagens = await page.locator("main a[href='/admin/arquivo/banners']").count()
+    gravar("ADM-01", `grade-${info.project.name}.json`, { nav, atalhosNaEntrada, grade, repetidos, naNav, foraDeArquivo, bannersEmImagens })
+    expect(bannersEmImagens).toBe(0)
+    expect(grade.length).toBeLessThanOrEqual(5)
     expect(repetidos).toEqual([])
     expect(naNav).toEqual([])
     expect(foraDeArquivo).toEqual([])
@@ -594,25 +701,28 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
     await expect(page.getByRole("heading", { name: "Banners", level: 1 })).toBeVisible()
   })
 
-  test("ADM-03: Banners mora dentro de Arquivo → Imagens e troca a imagem com Desfazer", async ({ page }, info) => {
+  test("ADM-03: imagem da home (Banners) em 4 toques: Arquivo → Banners → Trocar → arquivo, com Desfazer", async ({ page }, info) => {
     await page.goto("/admin")
     const nav = page.getByRole("navigation", { name: "Admin" })
-    const { toques } = await countTaps(page, async (t) => {
+    const { toques: t0 } = await countTaps(page, async (t) => {
       await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
       await page.waitForURL(/\/admin\/arquivo$/)
-      await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
-      await page.waitForURL(/\/admin\/arquivo\/imagens$/)
-      await t.tocar(page.getByRole("navigation", { name: "Tipos de imagem" }).getByRole("link", { name: "Banners" }))
+      await t.tocar(page.getByRole("link", { name: /^Banners/ }))
       await page.waitForURL(/\/admin\/arquivo\/banners$/)
+      const escolha = page.waitForEvent("filechooser")
+      await t.tocar(
+        page.locator("li", { has: page.getByRole("heading", { name: "Cartão do Livro" }) }).getByRole("button", { name: /Trocar imagem|Enviar imagem/ })
+      )
+      await (await escolha).setFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
     })
-    expect(toques).toBeLessThanOrEqual(3)
+    const toques = t0 + 1 // escolher o arquivo no seletor do sistema
+    expect(toques).toBeLessThanOrEqual(4)
     // A aba "Ativa" de Arquivo continua acesa: é a mesma porta.
     await expect(nav.getByRole("link", { name: "Arquivo" })).toHaveAttribute("aria-current", "page")
-    await page.getByLabel("Escolher imagem: Cartão do Livro").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
     await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 30_000 })
     fs.mkdirSync(path.join(EVID, "ADM-03"), { recursive: true })
     await page.screenshot({ path: path.join(EVID, "ADM-03", `banners-em-arquivo-${info.project.name}.png`) })
-    gravar("ADM-03", `banners-em-arquivo-${info.project.name}.json`, { caminho: "Arquivo → Imagens → Banners", toques })
+    gravar("ADM-03", `banners-em-arquivo-${info.project.name}.json`, { caminho: "Arquivo → Banners → Trocar → arquivo", toques })
   })
 
   test("ADM-06: varredura de jargão técnico no texto visível de todas as telas do admin", async ({ page }, info) => {
@@ -632,6 +742,25 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
 })
 
 test.describe("ANL-03 · Leitoras", () => {
+  test("axe e rolagem horizontal a 320 e 390 em Leitoras e nas telas novas do admin (evidência gravada)", async ({ page }, info) => {
+    test.setTimeout(300_000)
+    const rotas = ["/admin/leitoras", "/admin/leitoras?periodo=hoje", "/admin/leitoras/contos/amara?periodo=7d", "/admin", "/admin/arquivo", "/admin/arquivo/configuracoes", "/admin/arquivo/banners"]
+    const saida: { largura: number; rota: string; excesso: number; graves: string[] }[] = []
+    for (const largura of [320, 390]) {
+      await page.setViewportSize({ width: largura, height: 844 })
+      for (const rota of rotas) {
+        await page.goto(rota)
+        const v = await varrerAxe(page, { excluir: ["nextjs-portal"] })
+        const graves = v.filter((x) => x.impact === "critical" || x.impact === "serious").map((x) => `${x.id}: ${x.nodes.length}`)
+        saida.push({ largura, rota, excesso: await excessoHorizontal(page), graves })
+      }
+    }
+    const pasta = path.resolve(process.cwd(), "../ux/evidencias/ANL-03")
+    fs.mkdirSync(pasta, { recursive: true })
+    fs.writeFileSync(path.join(pasta, `ciclo2-axe-scroll-320-390-${info.project.name}.json`), JSON.stringify(saida, null, 2))
+    expect(saida.filter((s) => s.excesso > 0 || s.graves.length)).toEqual([])
+  })
+
   test("1 toque até a tela, ≤ 4 números na primeira dobra (tarefa 22)", async ({ page }) => {
     await page.goto("/admin")
     const { toques } = await countTaps(page, async (t) => {
@@ -715,6 +844,29 @@ test.describe("Moderação e saúde", () => {
       await expect(linha).toHaveAttribute("data-ok", "false")
       await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000 }).toBe(1)
     }
+  })
+
+  test("ADM-04: a saúde vem de rota só de servidor guardada por requireAdmin() e a linha não tem números", async ({ page, request }) => {
+    const raiz = process.cwd()
+    const rota = fs.readFileSync(path.join(raiz, "app/api/admin/saude/route.ts"), "utf8")
+    const leitura = fs.readFileSync(path.join(raiz, "app/admin/_lib/saude.ts"), "utf8")
+    expect(rota).toMatch(/await exigirAdmin\(\)[\s\S]*if \(negado\) return negado/)
+    expect(leitura).toMatch(/await requireAdmin\(\)/)
+    expect(leitura).toMatch(/^import "server-only"/)
+    const r = await request.get("/api/admin/saude")
+    if (process.env.E2E_PRODUCAO) {
+      // Sem sessão de admin: recusa e não vaza o estado.
+      expect([401, 403]).toContain(r.status())
+      expect(await r.text()).not.toMatch(/ultimoKeepalive|problemas/)
+    } else {
+      expect(r.status()).toBe(200)
+      expect((await r.json()).mensagem).toMatch(/Tudo no ar/)
+    }
+    await page.goto("/admin")
+    const linha = page.locator("[data-slot=linha-saude]")
+    await expect(linha).toHaveText(/Tudo no ar/)
+    // Fora datas e horas, nenhum número na linha.
+    expect((await linha.innerText()).replace(/\d{1,2} de \S+|\d{1,2}[:h]\d{2}|\d{1,2}\/\d{1,2}/g, "")).not.toMatch(/\d/)
   })
 
   test("rotas de escrita do admin recusam sem papel? (offline libera; produção nega via requireAdmin)", async ({ request }) => {

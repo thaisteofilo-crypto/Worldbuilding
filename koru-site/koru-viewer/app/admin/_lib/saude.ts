@@ -1,6 +1,7 @@
 import "server-only"
 
 import type { EstadoSaude, ProblemaSaude } from "@/lib/contracts"
+import { requireAdmin } from "@/lib/auth/require-admin"
 import { getSaude } from "@/lib/data/health"
 import { isOffline } from "@/lib/offline"
 
@@ -29,7 +30,7 @@ const SIMULACOES: Record<ProblemaSaude, Pick<EstadoSaude, "mensagem" | "acao">> 
   },
   falha_ia: {
     mensagem: "A IA das perguntas não está respondendo às leitoras.",
-    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes" },
+    acao: { rotulo: "Testar a IA", href: "/admin/arquivo/configuracoes?abrir=perguntas" },
   },
   agendamento_atrasado: {
     mensagem: "Um texto agendado passou da hora e ainda não entrou no ar.",
@@ -46,6 +47,8 @@ function ehProblema(v: string | undefined): v is ProblemaSaude {
 }
 
 export async function saudeDoSite(simular?: string): Promise<EstadoSaude> {
+  // Só a autora lê o estado do site (ADM-04): sem papel de admin, lança AcessoNegado.
+  await requireAdmin()
   if (isOffline()) {
     const agora = new Date().toISOString()
     if (ehProblema(simular)) {
