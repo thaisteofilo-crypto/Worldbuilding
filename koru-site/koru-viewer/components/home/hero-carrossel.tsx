@@ -12,6 +12,9 @@
  * - a troca é anunciada numa região polite; nada se move sozinho e, com
  *   prefers-reduced-motion, a rolagem é instantânea.
  * Scroll-snap nativo como em carrossel.tsx: no celular o dedo rola.
+ * Com progresso salvo, abre no slide do Livro ("Continuar: [título]").
+ * Seta desabilitada: fio tracejado + fundo névoa (2º sinal além do cursor,
+ * sem opacidade, IDV-03).
  */
 
 import * as React from "react"
@@ -26,6 +29,7 @@ import type { OfertaAudio } from "@/components/audio/audio-store"
 
 import { Continuar } from "./continuar"
 import { OuvirObra } from "./ouvir-obra"
+import { useProgressos } from "./progresso"
 
 export interface SlideHero {
   /** Chave do grafismo (slug do catálogo). */
@@ -75,6 +79,21 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
     el.addEventListener("scroll", medir, { passive: true })
     return () => el.removeEventListener("scroll", medir)
   }, [total])
+
+  // HOME-01: com leitura salva neste aparelho, a dobra abre no slide do Livro,
+  // cuja ação vira "Continuar: [título]" (1 toque até o parágrafo). Só uma vez
+  // e só se a leitora ainda não mexeu no carrossel.
+  const progressos = useProgressos()
+  const retomou = React.useRef(false)
+  React.useEffect(() => {
+    if (retomou.current || progressos.length === 0) return
+    retomou.current = true
+    const el = trilho.current
+    const i = slides.findIndex((s) => s.continuar)
+    if (!el || i <= 0 || el.scrollLeft > 1) return
+    setAtivo(i)
+    el.scrollTo({ left: i * passo(el), behavior: "auto" })
+  }, [progressos, slides])
 
   // Teclado dentro do slide: o foco acompanha para o slide novo.
   React.useEffect(() => {
@@ -139,7 +158,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
         <p className="font-mono text-caption tabular-nums" aria-hidden="true">
           {String(ativo + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
         </p>
-        <ol className="flex items-center" aria-label="Escolher obra">
+        <ol className="-mx-2 flex items-center" aria-label="Escolher obra">
           {slides.map((slide, i) => (
             <li key={slide.chave}>
               <button
@@ -147,13 +166,13 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
                 onClick={() => ir(i)}
                 aria-label={`${slide.titulo} (${i + 1} de ${total})`}
                 aria-current={i === ativo ? "true" : undefined}
-                className="group inline-flex h-6 min-w-4 items-center justify-center px-0.5"
+                className="group inline-flex size-11 items-center justify-center"
               >
                 <span
                   aria-hidden="true"
                   className={cn(
                     "block h-2 rounded-full transition-[width,background-color] duration-150",
-                    i === ativo ? "w-6 bg-ink" : "w-2 bg-mist-200 group-hover:bg-ink/40"
+                    i === ativo ? "w-6 bg-ink" : "w-2 bg-mist-200 group-hover:bg-ink-soft"
                   )}
                 />
               </button>
@@ -215,7 +234,7 @@ function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitad
       className={cn(
         "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-paper text-ink",
         "transition-colors duration-150 ease-[ease] hover:bg-mist-100",
-        "aria-disabled:cursor-default aria-disabled:opacity-40 aria-disabled:hover:bg-paper"
+        "aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:bg-mist-100 aria-disabled:hover:bg-mist-100"
       )}
     >
       {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}

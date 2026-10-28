@@ -173,6 +173,7 @@ test.describe("A11Y-05 painéis: 5 verificações", () => {
   test("galeria: lightbox", async ({ page }) => {
     await abrir(page, "/galeria")
     const g = page.locator("main button:has(img)").first()
+    test.skip(!(await g.count()), "galeria removida (decisão da autora)")
     await cincoVerificacoes(page, "galeria: lightbox", g, porTeclado(page, g))
   })
 
@@ -215,7 +216,8 @@ test.describe("A11Y-09 toast", () => {
       return { ariaLive: regiao?.getAttribute("aria-live") ?? null, rotulo: regiao?.getAttribute("aria-label") ?? null, texto: t?.textContent?.trim() }
     })
     const focoNoBotao = await botao.evaluate((el) => el === document.activeElement)
-    await page.mouse.move(0, 0) // hover pausa o sonner; tirar o ponteiro de cima
+    // hover pausa o sonner; tirar o ponteiro de cima (só com mouse: no toque, mover o ponteiro emulado conta como interação e pausa o timer)
+    if (!test.info().project.use.hasTouch) await page.mouse.move(0, 0)
     await expect(toast).toBeHidden({ timeout: 15_000 })
     const duracaoMs = Date.now() - t0
     const focoDepois = await botao.evaluate((el) => el === document.activeElement)

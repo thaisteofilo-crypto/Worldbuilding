@@ -74,13 +74,16 @@ const bibliaBase: MDXComponents = {
   tbody: ({ children }) => <tbody>{children}</tbody>,
   tr: ({ children }) => <tr className="border-b border-ink transition-colors duration-150 hover:bg-mist-50">{children}</tr>,
   th: ({ children }) =>
-    // Canto vazio da tabela vira <td>: axe empty-table-header (MUN-03).
+    // Canto vazio ganha nome só para leitor de tela: sem cabeçalho vazio
+    // (empty-table-header, MUN-03) e a 1ª coluna continua com cabeçalho (td-has-header, A11Y-10).
     texto(children).trim() ? (
       <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-bold">
         {children}
       </th>
     ) : (
-      <td className="px-3 pb-1.5 pt-0" />
+      <th scope="col" className="px-3 pb-1.5 pt-0">
+        <span className="sr-only">Aspecto</span>
+      </th>
     ),
   // Links sozinhos na célula (ex.: "Parte 01") com alvo ≥ 44px (A11Y-01).
   td: ({ children }) => (

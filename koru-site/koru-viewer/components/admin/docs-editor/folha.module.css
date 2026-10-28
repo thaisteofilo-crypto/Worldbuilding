@@ -23,6 +23,13 @@
   word-break: break-word;
 }
 
+/* A11Y-03: o texto editável tira o outline nativo, então a folha mostra
+   o foco no próprio contêiner (2px de tinta, fora do texto). */
+.folha:has(:global(.ProseMirror:focus-visible)) {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
 .folha :global(.ProseMirror > * + *) { margin-top: 1lh; }
 .folha :global(.ProseMirror h1),
 .folha :global(.ProseMirror h2) { font-size: var(--text-read-lg); line-height: var(--text-read-lg--line-height); font-weight: 500; margin-top: 1.5lh; }
