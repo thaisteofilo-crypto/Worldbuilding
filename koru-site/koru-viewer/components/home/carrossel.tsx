@@ -6,9 +6,11 @@
  * - mobile: 1 card e a espiada do próximo; sem setas (o dedo rola);
  * - ≥ 992px: os 4 cards cabem lado a lado; as setas ← → só aparecem se o
  *   trilho de fato rolar (mais obras do que colunas), desabilitadas nas pontas.
- * As setas são atalho de mouse: quem usa teclado percorre os cards com Tab
- * (cada foco traz o card para a vista) ou usa ← → com o foco no carrossel.
- * Por isso elas ficam fora da ordem de tabulação (HOME-02: ≤ 25 focáveis).
+ * As setas são atalho de mouse e ficam fora da ordem de tabulação.
+ * Teclado (HOME-02, ciclo 1): o trilho é UMA parada de Tab (tabindex
+ * itinerante, padrão APG): só o card da vez tem tabindex=0, os outros -1;
+ * ← → / Home / End movem entre os cards e o foco traz o card para a vista.
+ * Assim a home fica com ≤ 25 focáveis mesmo com 4 seções de cards.
  */
 
 import * as React from "react"
@@ -68,16 +70,26 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
 
   // ← → só agem com o foco dentro do carrossel (A11Y-04), nunca na página.
   function teclas(e: React.KeyboardEvent<HTMLUListElement>) {
-    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return
-    const links = Array.from(e.currentTarget.querySelectorAll<HTMLAnchorElement>("a[href]"))
+    const links = Array.from(e.currentTarget.querySelectorAll<HTMLAnchorElement>(":scope > li a[href]"))
     const i = links.indexOf(document.activeElement as HTMLAnchorElement)
     if (i < 0) return
-    const alvo = links[i + (e.key === "ArrowRight" ? 1 : -1)]
+    const destino =
+      e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? links.length - 1 : -1
+    const alvo = links[destino]
     if (alvo) {
       e.preventDefault()
+      setDaVez(destino)
+      alvo.tabIndex = 0
       alvo.focus()
     }
   }
+
+  // Tabindex itinerante: depois da hidratação, só o card da vez fica na ordem de Tab.
+  const [daVez, setDaVez] = React.useState(0)
+  React.useEffect(() => {
+    const links = trilho.current?.querySelectorAll<HTMLAnchorElement>(":scope > li a[href]")
+    links?.forEach((a, i) => (a.tabIndex = i === Math.min(daVez, links.length - 1) ? 0 : -1))
+  }, [daVez, children])
 
   const rolavel = !(pontas.inicio && pontas.fim)
 
@@ -110,6 +122,7 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
         // tela; alinha o card inteiro ao início ao receber foco por teclado.
         onFocus={(e) => {
           const card = (e.target as HTMLElement).closest("li")
+          if (card) setDaVez(Array.prototype.indexOf.call(e.currentTarget.children, card))
           if (card && e.target.matches(":focus-visible"))
             card.scrollIntoView({ inline: "start", block: "nearest", behavior: reduzMovimento() ? "auto" : "smooth" })
         }}

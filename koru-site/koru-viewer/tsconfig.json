@@ -44,7 +44,17 @@
     ".next/perfwp/types/**/*.ts",
     ".next/perfwp/dev/types/**/*.ts",
     ".next-rev/types/**/*.ts",
-    ".next-rev/dev/types/**/*.ts"
+    ".next-rev/dev/types/**/*.ts",
+    ".next/seg/types/**/*.ts",
+    ".next/seg/dev/types/**/*.ts",
+    ".next/mheu/types/**/*.ts",
+    ".next/mheu/dev/types/**/*.ts",
+    ".next/soc01/types/**/*.ts",
+    ".next/soc01/dev/types/**/*.ts",
+    ".next/leitura-audio/types/**/*.ts",
+    ".next/leitura-audio/dev/types/**/*.ts",
+    ".next/a11ydev/types/**/*.ts",
+    ".next/a11ydev/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

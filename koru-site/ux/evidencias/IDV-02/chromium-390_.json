@@ -1,14 +1,13 @@
 {
   "url": "/",
-  "fora": [
-    "101.4px \"Korú\""
-  ],
+  "fora": [],
   "pequenos": [],
   "italicos": [],
   "familias": [
     "instrumentSans",
     "newsreader",
-    "bricolage"
+    "bricolage",
+    "dmMono"
   ],
   "cortes": []
 }

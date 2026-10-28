@@ -1,0 +1,563 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/social/gerar-post.spec.ts",
+      "tests/e2e/social/origem-admin.spec.ts",
+      "--project=chromium-1440",
+      "--trace=off",
+      "--output=C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc2",
+      "--reporter=json"
+    ],
+    "configFile": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\playwright.config.ts",
+    "rootDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-390",
+        "name": "chromium-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-1440",
+        "name": "chromium-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-390",
+        "name": "webkit-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-1440",
+        "name": "webkit-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\THAIST~1\\AppData\\Local\\Temp\\claude\\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\\f1c7452c-c597-4310-99a1-94fb5f9e208f\\scratchpad\\pw-soc2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium-1440",
+        "testDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "snapshotDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:3310",
+          "locale": "pt-BR",
+          "timezoneId": "America/Sao_Paulo",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium-1440"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "e2e\\social\\gerar-post.spec.ts",
+      "file": "e2e/social/gerar-post.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "≤ 2 toques até a prévia dos 3 formatos, já preenchida, 0 campos obrigatórios",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13946,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:20:19.936Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f523a733059186ba3bf-ccd97eafa7d847943f91",
+          "file": "e2e/social/gerar-post.spec.ts",
+          "line": 21,
+          "column": 5
+        },
+        {
+          "title": "1 toque por formato: baixa o PNG nas dimensões certas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8584,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:20:34.363Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f523a733059186ba3bf-968521266d04264722c6",
+          "file": "e2e/social/gerar-post.spec.ts",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "title": "1 toque para os três (computador)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19166,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:20:42.972Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f523a733059186ba3bf-6f31bd0459d3d39a821f",
+          "file": "e2e/social/gerar-post.spec.ts",
+          "line": 60,
+          "column": 5
+        },
+        {
+          "title": "copiar link: UTM completo + texto alternativo sugerido juntos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1525,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:21:02.155Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f523a733059186ba3bf-6186189d4f1de325405f",
+          "file": "e2e/social/gerar-post.spec.ts",
+          "line": 71,
+          "column": 5
+        },
+        {
+          "title": "editar a frase atualiza as prévias",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2092,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:21:03.697Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\gerar-post.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f523a733059186ba3bf-1563f91a2c21958153da",
+          "file": "e2e/social/gerar-post.spec.ts",
+          "line": 90,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "e2e\\social\\origem-admin.spec.ts",
+      "file": "e2e/social/origem-admin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "admin · documento: Gerar post em ≤ 2 toques, 3 prévias",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\origem-admin.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 60313,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\_helpers\\count-taps.ts",
+                        "column": 23,
+                        "line": 35
+                      },
+                      "message": "Error: locator.click: Test timeout of 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Gerar post' })\u001b[22m\n\n\n   at e2e\\_helpers\\count-taps.ts:35\n\n  33 |       toques++\n  34 |       if (toque) await alvo.tap()\n> 35 |       else await alvo.click()\n     |                       ^\n  36 |     },\n  37 |     async tecla(p, tecla) {\n  38 |       toques++\n    at Object.tocar (C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\_helpers\\count-taps.ts:35:23)\n    at tarefa (C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\origem-admin.spec.ts:22:13)\n    at countTaps (C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\_helpers\\count-taps.ts:61:9)\n    at C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\origem-admin.spec.ts:21:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:21:05.877Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\origem-admin.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\THAIST~1\\AppData\\Local\\Temp\\claude\\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\\f1c7452c-c597-4310-99a1-94fb5f9e208f\\scratchpad\\pw-soc2\\e2e-social-origem-admin-ad-89a37-ost-em-≤-2-toques-3-prévias-chromium-1440\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\THAIST~1\\AppData\\Local\\Temp\\claude\\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\\f1c7452c-c597-4310-99a1-94fb5f9e208f\\scratchpad\\pw-soc2\\e2e-social-origem-admin-ad-89a37-ost-em-≤-2-toques-3-prévias-chromium-1440\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "552864eac031972b2bf2-7355cf191592dd73311f",
+          "file": "e2e/social/origem-admin.spec.ts",
+          "line": 19,
+          "column": 5
+        },
+        {
+          "title": "link UTM: page_viewed leva source, medium e campaign",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests\\e2e\\social\\origem-admin.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T19:22:07.923Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "552864eac031972b2bf2-df77a5e881e832007a27",
+          "file": "e2e/social/origem-admin.spec.ts",
+          "line": 36,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-28T19:20:02.550Z",
+    "duration": 125400.495,
+    "expected": 5,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

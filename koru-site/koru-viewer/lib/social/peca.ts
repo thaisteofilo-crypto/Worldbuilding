@@ -137,7 +137,12 @@ export function nomeArquivo(chave: string, formato: FormatoPeca): string {
 }
 
 /** Caminho da rota de imagem (relativo ao site). */
-export function caminhoImagem(chave: string, formato: FormatoPeca, frase?: string | null): string {
-  const q = frase === undefined ? "" : `?frase=${encodeURIComponent(frase ?? "")}`
-  return `/og/${formato}/${chave}${q}`
+export function caminhoImagem(
+  chave: string,
+  formato: FormatoPeca,
+  frase?: string | null,
+  { mini = false }: { mini?: boolean } = {}
+): string {
+  const q = [frase === undefined ? null : `frase=${encodeURIComponent(frase ?? "")}`, mini ? "mini" : null].filter(Boolean)
+  return `/og/${formato}/${chave}${q.length ? `?${q.join("&")}` : ""}`
 }

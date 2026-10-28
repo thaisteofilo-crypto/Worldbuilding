@@ -1,0 +1,27 @@
+  ✓   1 [chromium-390] › tests\e2e\admin\admin.spec.ts:479:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia (1.8m)
+  ✓   2 [chromium-390] › tests\e2e\admin\admin.spec.ts:498:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo (7.3s)
+  ✓   3 [chromium-390] › tests\e2e\admin\admin.spec.ts:518:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve (42.2s)
+  ✓   4 [chromium-390] › tests\e2e\admin\admin.spec.ts:518:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve (24.3s)
+  ✘   5 [chromium-390] › tests\e2e\admin\admin.spec.ts:518:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (home): Arquivar e Desfazer devolve (5.3s)
+  ✓   6 [chromium-390] › tests\e2e\admin\admin.spec.ts:535:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao site (16.7s)
+  ✓   7 [chromium-390] › tests\e2e\admin\admin.spec.ts:549:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar (8.6s)
+  ✓   8 [chromium-390] › tests\e2e\admin\admin.spec.ts:571:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela interface (15ms)
+  ✓   9 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:119:7 › HEU-01 · feedback das ações › entrar (7.3s)
+  ✓  10 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo (5.1s)
+  ✓  11 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:143:7 › HEU-01 · feedback das ações › criar rascunho (7.4s)
+  ✓  12 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:156:7 › HEU-01 · feedback das ações › publicar (3.7s)
+  ✓  13 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:169:7 › HEU-01 · feedback das ações › dar play (7.9s)
+  ✓  14 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:185:7 › HEU-01 · feedback das ações › enviar áudio (8.8s)
+  ✓  15 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:204:7 › HEU-01 · feedback das ações › enviar imagem (16.0s)
+  ✓  16 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:218:7 › HEU-01 · feedback das ações › gerar template (baixar o post) (14.0s)
+  ✓  17 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:239:7 › HEU-01 · feedback das ações › despublicar (4.1s)
+  -  18 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw4\e2e-admin-admin-HEU-03-·-a-45ed0-Arquivar-e-Desfazer-devolve-chromium-390\test-failed-1.png
+  1 failed
+  1 skipped
+  16 passed (5.0m)
+  ✘  1 [chromium-390] › tests\e2e\admin\admin.spec.ts:518:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (home): Arquivar e Desfazer devolve (1.5m)
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\f1c7452c-c597-4310-99a1-94fb5f9e208f\scratchpad\pw5\e2e-admin-admin-HEU-03-·-a-45ed0-Arquivar-e-Desfazer-devolve-chromium-390\test-failed-1.png
+  1 failed
+  ✓  1 [chromium-390] › tests\e2e\admin\admin.spec.ts:699:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-03: imagem da home (Banners) em 4 to
+  1 passed (30.8s)

@@ -24,7 +24,7 @@ const relatorio = {}
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 })
   const page = await ctx.newPage()
 
-  await page.goto(`${BASE}/galeria`, { waitUntil: "networkidle" })
+  await page.goto(`${BASE}/mundo`, { waitUntil: "networkidle" })
   await salvar(page, "NAV-01", "390-header-padrao")
   await page.locator("header button").first().tap()
   await espera(500)
@@ -73,7 +73,7 @@ const relatorio = {}
     await salvar(page, rota === "/entrar" ? "A11Y-09" : "HEU-02", nome, true)
   }
   relatorio.overflow390 = {}
-  for (const rota of ["/", "/galeria", "/livro/01", "/entrar", "/manutencao", "/nao-existe"]) {
+  for (const rota of ["/", "/mundo", "/livro/01", "/entrar", "/manutencao", "/nao-existe"]) {
     for (const w of [320, 390]) {
       await page.setViewportSize({ width: w, height: 700 })
       await page.goto(`${BASE}${rota}`, { waitUntil: "networkidle" })
@@ -87,7 +87,7 @@ const relatorio = {}
 {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } })
   const page = await ctx.newPage()
-  await page.goto(`${BASE}/galeria`, { waitUntil: "networkidle" })
+  await page.goto(`${BASE}/mundo`, { waitUntil: "networkidle" })
   await salvar(page, "NAV-01", "1440-header-padrao")
   relatorio.header1440 = await page.evaluate(() => {
     const h = document.querySelector("header")

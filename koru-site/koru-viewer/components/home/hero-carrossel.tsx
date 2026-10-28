@@ -13,7 +13,7 @@
  *   prefers-reduced-motion, a rolagem é instantânea.
  * Scroll-snap nativo como em carrossel.tsx: no celular o dedo rola.
  * Com progresso salvo, abre no slide do Livro ("Continuar: [título]").
- * Seta desabilitada: fio tracejado + fundo névoa (2º sinal além do cursor,
+ * Seta desabilitada: fio tracejado (sinal de forma, além do cursor;
  * sem opacidade, IDV-03).
  */
 
@@ -234,7 +234,7 @@ function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitad
       className={cn(
         "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-paper text-ink",
         "transition-colors duration-150 ease-[ease] hover:bg-mist-100",
-        "aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:bg-mist-100 aria-disabled:hover:bg-mist-100"
+        "aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:hover:bg-paper"
       )}
     >
       {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}

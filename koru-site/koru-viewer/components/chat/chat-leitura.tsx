@@ -215,13 +215,13 @@ export function ChatLeitura({ slug, titulo, secao }: ChatLeituraProps) {
               enterKeyHint="send"
               maxLength={500}
               disabled={enviando}
-              className="h-12 min-w-0 flex-1 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink/60 disabled:opacity-60"
+              className="h-12 min-w-0 flex-1 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink disabled:border-dashed disabled:bg-mist-100"
             />
             <button
               type="submit"
               disabled={enviando || !texto.trim()}
               aria-label="Enviar pergunta"
-              className="inline-flex size-12 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 disabled:opacity-50"
+              className="inline-flex size-12 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 disabled:cursor-default disabled:border-dashed disabled:bg-paper disabled:hover:bg-paper"
             >
               <PaperPlaneRightIcon aria-hidden="true" className="size-5" />
             </button>

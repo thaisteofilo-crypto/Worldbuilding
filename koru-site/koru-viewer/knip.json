@@ -1,20 +1,27 @@
 {
   "$schema": "https://unpkg.com/knip@5/schema.json",
   "entry": [
-    "scripts/**/*.{ts,mjs}",
+    "scripts/**/*.{ts,mts,mjs}",
     "tests/**/*.{ts,mjs}"
   ],
   "project": [
-    "**/*.{ts,tsx,mjs}"
+    "**/*.{ts,tsx,mts,mjs}"
   ],
   "ignoreDependencies": [
     "tailwindcss",
     "shadcn",
-    "dictionary-pt"
+    "dictionary-pt",
+    "pixelmatch",
+    "pngjs"
   ],
   "ignore": [
     "lib/supabase/database.types.ts",
     "tests/_*.mjs",
-    "_*.mjs"
-  ]
+    "_*.mjs",
+    "*-tmp.mjs"
+  ],
+  "ignoreBinaries": [
+    "jiti"
+  ],
+  "ignoreExportsUsedInFile": true
 }

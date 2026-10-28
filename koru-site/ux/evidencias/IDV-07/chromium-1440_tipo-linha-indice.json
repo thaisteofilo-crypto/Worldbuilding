@@ -2,70 +2,21 @@
   "url": "/mundo",
   "medidas": [
     {
-      "nome": "Temiku",
+      "nome": "As 13 regras",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Amara",
+      "nome": "Personagens",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Oruku",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Beku",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Obaru",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Kemdi",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Temi",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Orike",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Kairo",
-      "transicao": "font-variation-settings 0.3s ease",
-      "wght": "\"wght\" 700",
-      "deslocamento": 0,
-      "cls": 0
-    },
-    {
-      "nome": "Manifesto",
+      "nome": "Bíblia",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,

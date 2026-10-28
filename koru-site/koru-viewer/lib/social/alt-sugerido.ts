@@ -1,43 +1,40 @@
 /*
  * Texto alternativo sugerido das peças (SOC-01 og:image:alt; SOC-02 copiado
  * junto com o link). Descreve o que se vê, em uma frase, sem jargão:
- * o grafismo Doppler (modelo e cor), o título, de quem é e a frase, se houver.
+ * o grafismo da série Faixas (degradê no par de cores da obra, fundo claro),
+ * o título, de quem é e a frase, se houver.
  */
 
-// só tipos: o gerador Doppler não entra no bundle do cliente (gerar-post usa este arquivo)
-import type { CorDoppler, ModeloDoppler } from "@/lib/grafismo/base"
-import { grafismoDe } from "@/lib/grafismo/mapa"
+// só o mapa de cores: o gerador não entra no bundle do cliente (gerar-post usa este arquivo)
+import { coresDe, type TokenCor } from "@/lib/grafismo/mapa"
 
 import { nomePersonagem, type PecaBase } from "./peca"
 
-/** Nomes dos modelos (espelham MODELOS de lib/grafismo/base.ts). */
-const NOME_MODELO: Record<ModeloDoppler, string> = {
-  1: "esfera dipolar",
-  2: "lente horizontal",
-  3: "losango",
-  4: "X xadrez",
-  5: "funil de ondas",
-  6: "ampulheta",
-  7: "ondulação central",
-  8: "ondas deslocadas",
-}
-
-/** Nome legível das cores da série Doppler (07). */
-const NOME_COR: Record<CorDoppler, string> = {
-  "salmao-marrom": "salmão e marrom",
-  ocre: "ocre",
-  amarelo: "amarelo",
+/** Nome legível de cada cor da marca (tokens de app/globals.css). */
+const NOME_COR: Record<TokenCor, string> = {
+  paper: "papel",
+  ink: "preto",
+  "ink-soft": "grafite",
+  "mist-50": "névoa",
+  "mist-100": "névoa",
+  "mist-200": "verde-névoa",
   coral: "coral",
-  "ocre-ceu": "ocre e azul-céu",
-  "salvia-floresta": "sálvia e verde-floresta",
-  rosa: "rosa",
-  "rosa-ameixa": "rosa e ameixa",
-  branco: "branco",
+  pinho: "verde-pinho",
+  amarelo: "amarelo",
+  "rosa-palido": "rosa-pálido",
+  petroleo: "azul-petróleo",
+  azul: "azul",
+  oru: "dourado",
+  temu: "lilás",
+  bomi: "lilás-claro",
+  solido: "ameixa escuro",
+  azulfrio: "azul-frio",
 }
 
 export function altSugerido(peca: PecaBase, frase?: string | null): string {
-  const g = grafismoDe(peca.chave)
-  const capa = `grafismo Doppler “${NOME_MODELO[g.modelo]}” em listras ${NOME_COR[g.cor]} sobre preto`
+  const [a, b] = coresDe(peca.chave)
+  const cores = NOME_COR[a] === NOME_COR[b] ? NOME_COR[a] : `${NOME_COR[a]} e ${NOME_COR[b]}`
+  const capa = `grafismo em faixas e degradê de ${cores} sobre fundo claro, com grão`
   const nome = nomePersonagem(peca.personagem)
   const de = peca.credito ? ` (${peca.credito})` : nome ? `, com ${nome}` : ""
   const partes = [

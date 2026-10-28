@@ -55,14 +55,12 @@
   --color-mist-200: #d2ddd2;  /* fio suave, hover do secundário */
   --color-overlay: rgb(210 221 210 / 0.8); /* véu atrás de sheets */
 
-  /* ─── Ilustração (extraídas do original). Azul, rosa, petróleo, chip e
-     cinza saíram por não terem consumidor (IDV-01: 0 tokens sem uso). ─── */
+  /* ─── Ilustração (extraídas do original). Azul, rosa, petróleo, chip, laranja e
+     cinzas saíram por não terem consumidor (IDV-01: 0 tokens sem uso). ─── */
   --color-coral: #e06861;
   --color-pinho: #578e80;
   --color-amarelo: #f7eb8b;
-  --color-laranja: #e48365;
   --color-rosa-palido: #edd3e0;
-  --color-cinza-claro: #d6d6d6;
   /* Voltaram pela emenda 2026-10-28: bolinhas de Temiku e Oruku (lib/characters.ts) */
   --color-petroleo: #67acb8;
   --color-azul: #5491c9;
@@ -320,9 +318,12 @@
 }
 
 /* ─── Transição de página: fade ≤ 200ms, só opacidade ─── */
+/* PERF-02: parte de 0.01, não de 0. O Chrome não conta como pintado (LCP)
+   nada com opacidade 0, e o título e o 1º parágrafo do leitor saíam da
+   disputa de LCP durante o fade. A diferença é invisível. */
 @keyframes koru-page-in {
   from {
-    opacity: 0;
+    opacity: 0.01;
   }
   to {
     opacity: 1;

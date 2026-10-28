@@ -55,7 +55,7 @@ export async function contarFocaveis(page: Page, opcoes: { foraDe?: string; soNo
     ({ seletor, foraDe, soNoViewport }) => {
       let n = 0
       for (const el of Array.from(document.querySelectorAll<HTMLElement>(seletor))) {
-        if (el.hasAttribute("disabled") || el.closest("[inert]")) continue
+        if (el.hasAttribute("disabled") || el.closest("[inert]") || el.tabIndex < 0) continue
         if (foraDe && el.closest(foraDe)) continue
         const r = el.getBoundingClientRect()
         if (r.width === 0 || r.height === 0) continue

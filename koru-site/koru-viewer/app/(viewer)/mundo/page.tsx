@@ -1,7 +1,7 @@
 import * as React from "react"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowRightIcon } from "@phosphor-icons/react/dist/ssr"
+import { ArrowRightIcon, CaretDownIcon } from "@phosphor-icons/react/dist/ssr"
 
 import { CATALOGO, MUNDO } from "@/lib/navigation"
 import { characterOrder } from "@/lib/characters"
@@ -16,6 +16,7 @@ import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
 import { LeituraShell, type ItemSumario } from "@/components/leitura"
 import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
 import { FICHAS } from "@/components/lore/fichas"
+import { EstadoVazio } from "@/components/ui/estado-vazio"
 import { MarcarMundoVisto } from "@/components/mundo/dica-mundo"
 
 /*
@@ -96,7 +97,8 @@ export default async function MundoPage() {
   const rotuloRegra = (r: Regra) => `${r.numero}. ${r.titulo}`
   const sumario: ItemSumario[] = [
     { id: slugify("Por onde começar"), titulo: "Por onde começar" },
-    ...regras.map((r) => ({ id: slugify(rotuloRegra(r)), titulo: `Regra ${r.numero}` })),
+    // MUN-03 (≤ 32 focáveis): as 13 regras viram 1 entrada só no sumário.
+    ...(regras.length ? [{ id: "regras", titulo: "As 13 regras" }] : []),
     ...(personagens.length ? [{ id: "personagens", titulo: "Personagens" }] : []),
     ...(biblia.length ? [{ id: "biblia", titulo: "Bíblia" }] : []),
   ]
@@ -151,34 +153,31 @@ export default async function MundoPage() {
       </div>
 
       <RotuloCapitulo>Por onde começar</RotuloCapitulo>
+      {/* Texto corrido, sem links: os destinos estão logo abaixo (regras, lista
+          da Bíblia) e no fim da página (Livro, Contos). Mantém /mundo em ≤ 32
+          focáveis (MUN-03). */}
       <ol className="mb-[1lh] list-none space-y-1 pl-0">
-        <li>
-          1.{" "}
-          <a href="#regras" className={LINK}>
-            As 13 regras
-          </a>
-          , logo abaixo.
-        </li>
+        <li>1. As 13 regras, logo abaixo.</li>
         {ordem.map((o, i) => (
           <li key={o.slug}>
-            {i + 2}.{" "}
-            <Link href={o.href} className={LINK}>
-              {o.titulo}
-            </Link>
+            {i + 2}. {o.titulo}, na lista da Bíblia.
           </li>
         ))}
-        <li>
-          {ordem.length + 2}. Depois, o{" "}
-          <Link href="/livro/01" className={LINK}>
-            Livro
-          </Link>{" "}
-          ou os{" "}
-          <Link href="/contos/amara" className={LINK}>
-            Contos
-          </Link>
-          .
-        </li>
+        <li>{ordem.length + 2}. Depois, o Livro ou os Contos, no fim da página.</li>
       </ol>
+
+      {/* HEU-02: nada publicado ainda (sem regras, personagens nem bíblia). */}
+      {regras.length === 0 && personagens.length === 0 && biblia.length === 0 && (
+        <EstadoVazio
+          className="items-start text-left"
+          frase="O mundo ainda está sendo escrito. Comece pelo Livro."
+          acao={
+            <Link href="/livro/01" className={`${LINK} inline-flex min-h-11 items-center font-sans text-ui`}>
+              Ler o Livro
+            </Link>
+          }
+        />
+      )}
 
       {regras.length > 0 && (
         <div id="regras" className="scroll-mt-[calc(var(--header-h)+21px)] [&_h2]:mt-20">
@@ -223,15 +222,22 @@ export default async function MundoPage() {
       {biblia.length > 0 && (
         <>
           <RotuloCapitulo>Bíblia</RotuloCapitulo>
-          <ul className="mb-[1lh] space-y-1">
-            {biblia.map((o) => (
-              <li key={o.slug}>
-                <Link href={o.href} className={`${LINK} inline-flex min-h-11 items-center`}>
-                  {o.titulo}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {/* As partes em ordem, recolhidas num só controle (1 focável fechado). */}
+          <details className="group mb-[1lh] [&:not([open])>ol]:hidden">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-sans text-ui font-medium underline underline-offset-4 [&::-webkit-details-marker]:hidden">
+              Ver as partes da Bíblia, em ordem
+              <CaretDownIcon aria-hidden="true" className="size-4 transition-transform group-open:rotate-180" />
+            </summary>
+            <ol className="mt-2 list-none space-y-1 pl-0">
+              {biblia.map((o) => (
+                <li key={o.slug}>
+                  <Link href={o.href} className={`${LINK} inline-flex min-h-11 items-center`}>
+                    {o.titulo}
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </details>
         </>
       )}
     </LeituraShell>

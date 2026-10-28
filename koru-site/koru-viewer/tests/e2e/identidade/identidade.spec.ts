@@ -21,6 +21,9 @@ const PAGINAS = ["/", "/contos/amara", "/livro/01", "/biblia/parte-03", "/mundo"
 // nav-sheet 22, read-lg 25, title 38, section 48, caps 56, title-lg 63,
 // caps-lg 64, section-lg 68, frase de fim 24 → 28 (05 §rodapé da história)
 // (+ 14 e 16 do admin/formulários, 32 do 404).
+// Exceção documentada (IDV-02, decisão da autora, Figma 55:150): o "Korú" do
+// hero da home usa o token --text-hero (clamp 88→160px), marca e não título
+// de obra. Só ele sai da escala; o teste confere que é o token e nada mais.
 const ESCALA = [12, 14, 15, 16, 18, 20, 22, 24, 25, 28, 32, 38, 48, 56, 63, 64, 68]
 const evid = (id: string) => path.resolve(__dirname, "../../../../ux/evidencias", id)
 
@@ -37,6 +40,7 @@ async function tamanhosForaDaEscala(page: Page) {
     while ((no = walker.nextNode())) {
       const pai = no.parentElement
       if (!(no.textContent ?? "").trim() || !pai || pai.closest(".sr-only, script, style, svg")) continue
+      if (pai.matches("h1.text-hero") && (no.textContent ?? "").trim() === "Korú") continue
       const r = pai.getBoundingClientRect()
       if (!r.width || !r.height) continue
       const px = parseFloat(getComputedStyle(pai).fontSize)
@@ -252,6 +256,9 @@ test.describe("IDV-08 componente único entre telas", () => {
       expect((await page.goto(tela))?.ok()).toBe(true)
       await page.mouse.move(0, 0)
       await page.evaluate(() => document.fonts.ready)
+      // O selo "N" do next dev (nextjs-portal) flutua sobre o rodapé e muda de
+      // estado entre telas; não é parte do site (ausente em produção).
+      await page.addStyleTag({ content: "nextjs-portal{display:none!important}" })
       const opcoes = { maxDiffPixelRatio: 0.001, animations: "disabled" as const }
       // O header marca a porta atual; na home (nenhuma porta ativa) e nas outras
       // o recorte compara só a marca e o lado direito, que não mudam por tela.

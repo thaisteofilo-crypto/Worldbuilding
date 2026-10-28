@@ -33,7 +33,8 @@ interface Medida {
 }
 
 function registrar(projeto: string, m: Medida) {
-  const pasta = path.join("test-results", "orcamento")
+  // E2E_ORCAMENTO_DIR: pasta fora de test-results (que outras execuções limpam).
+  const pasta = process.env.E2E_ORCAMENTO_DIR ?? path.join("test-results", "orcamento")
   mkdirSync(pasta, { recursive: true })
   appendFileSync(path.join(pasta, `${projeto}.jsonl`), JSON.stringify({ projeto, ...m, em: new Date().toISOString() }) + "\n")
 }
@@ -268,8 +269,13 @@ test.describe("Leitora", () => {
     await page.goto("/")
     await page.waitForLoadState("networkidle")
     await medir(page, 10, "ficha a partir de /", { mobile: 2, desktop: 2 }, async (t) => {
-      await t.tocar(page.locator("main").getByRole("link", { name: /^Mundo/ }).last())
-      await page.waitForURL(/\/mundo/)
+      // A home (Figma 55:150) já traz o carrossel de personagens: 1 toque.
+      // Sem ele, o caminho é Mundo → ficha (2 toques).
+      const direto = page.locator("main a[href^='/personagens/']").first()
+      if (!(await direto.isVisible().catch(() => false))) {
+        await t.tocar(page.locator("main a[href='/mundo']").first())
+        await page.waitForURL(/\/mundo/)
+      }
       await t.tocar(page.locator("main a[href^='/personagens/']").first())
     })
     await page.waitForURL(/\/personagens\//)
@@ -317,22 +323,10 @@ test.describe("Leitora", () => {
     await expect(page.getByText("O Bomi Veh guarda o que passou.")).toBeVisible()
   })
 
-  test("14 · abrir e fechar uma imagem da galeria", async ({ page }) => {
-    await page.goto("/galeria")
-    const miniatura = page.locator("ul button[aria-haspopup=dialog]").first()
-    pularOuFalhar((await miniatura.count()) === 0, "galeria vazia neste servidor (sem banco)")
-    await expect(miniatura).toBeVisible()
-    const abrir = await medir(page, 14, "galeria: abrir", { mobile: 1, desktop: 1 }, async (t) => {
-      await t.tocar(miniatura)
-    })
-    expect(abrir.toques).toBe(1)
-    const dialogo = page.getByRole("dialog")
-    await expect(dialogo).toBeVisible()
-    await medir(page, 14, "galeria: fechar", { mobile: 1, desktop: 1 }, async (t) => {
-      if (ehMobile(page)) await t.tocar(dialogo.getByRole("button", { name: "Fechar" }))
-      else await t.tecla(page, "Escape")
-    })
-    await expect(dialogo).toBeHidden()
+  test("14 · galeria (N/A: removida por decisão da autora)", async ({ request }) => {
+    // MUN-04 sem objeto vivo: a rota deixou de existir e responde 404.
+    expect((await request.get("/galeria", { maxRedirects: 0 })).status()).toBe(404)
+    registrar(test.info().project.name, { tarefa: 14, nome: "galeria removida (N/A)", limite: 0, medido: 0, campos: 0 })
   })
 })
 
@@ -528,8 +522,9 @@ test.describe("Admin", () => {
   for (const [uso, rotulo] of [
     ["capa", "Capas dos textos"],
     ["personagem", "Personagens"],
-    ["home", "Home do site"],
     ["galeria", "Galeria"],
+    // "home" mora em Arquivo → Banners: medido em 4 toques no teste ADM-03
+    // de tests/e2e/admin/admin.spec.ts ("imagem da home (Banners)").
   ] as const) {
     test(`21 · trocar imagem (${uso})`, async ({ page }) => {
       await page.goto("/admin")

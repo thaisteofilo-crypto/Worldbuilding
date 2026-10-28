@@ -1,9 +1,10 @@
 {
   "url": "/mundo",
-  "medidos": 23,
+  "medidos": 21,
   "cls": 0,
   "fontesDeShiftNaPagina": [],
   "duracoes": [
+    "0s",
     "0.15s"
   ],
   "problemas": []

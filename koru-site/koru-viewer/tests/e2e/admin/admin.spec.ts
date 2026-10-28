@@ -385,7 +385,7 @@ test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
   })
 
   test("5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio)", async ({ page, request }, info) => {
-    test.setTimeout(180_000)
+    test.setTimeout(600_000)
     const nav = page.getByRole("navigation", { name: "Admin" })
     const resultado: Record<string, number> = {}
     const irParaConfig = async (t: Contador) => {

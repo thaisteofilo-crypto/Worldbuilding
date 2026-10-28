@@ -19,8 +19,16 @@ import { contarParagrafos, prepararTexto } from "@/components/koru/content-utils
  * Situação em 2026-10-28: nenhuma narração real publicada (Supabase novo sem
  * chaves); todas as obras estão no fallback som-demo em desenvolvimento e
  * sem áudio em produção até a autora subir as faixas pelo admin.
- * Para ver o estado "sem áudio" no dev: KORU_SEM_AUDIO=1.
+ * Para ver o estado "sem áudio" no dev: KORU_SEM_AUDIO=1 (todas as obras) ou
+ * abrir uma obra de DEMO_SEM_AUDIO, que fica sem faixa de demonstração de
+ * propósito para que o estado "sem áudio" (AUD-01) seja verificável no mesmo
+ * servidor de revisão (tests/e2e/leitura/_comum.ts → SEM_AUDIO).
  */
+
+/** Obras (href) que ficam sem faixa de demonstração no modo offline. */
+export const DEMO_SEM_AUDIO = new Set(
+  (process.env.KORU_DEMO_SEM_AUDIO ?? "/contos/beku").split(",").map((h) => h.trim()).filter(Boolean)
+)
 
 /** Segundos por parágrafo na faixa de demonstração. */
 export const SEGUNDOS_DEMO = 5
@@ -29,6 +37,7 @@ export async function obterFaixa(obra: Obra): Promise<FaixaAudio | null> {
   const faixa = await getFaixa(obra.slug)
   if (faixa) return faixa.publicada ? faixa : null
   if (!isOffline() || process.env.KORU_SEM_AUDIO === "1" || !obra.caminho) return null
+  if (DEMO_SEM_AUDIO.has(obra.href)) return null
 
   const doc = await readMarkdownFresh(obra.caminho)
   const n = Math.max(1, contarParagrafos(prepararTexto(doc.content).corpo))

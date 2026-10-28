@@ -141,6 +141,8 @@ export function GerarPost({ obra }: GerarPostProps) {
   const fraseParam =
     fraseImagem === null || (dados && fraseImagem.trim() === (dados.frase ?? "")) ? undefined : fraseImagem.trim()
   const url = (f: FormatoPeca) => caminhoImagem(obra.slug, f, fraseParam)
+  // prévia leve (WebP de 360px); o PNG inteiro só vai no download
+  const urlPrevia = (f: FormatoPeca) => caminhoImagem(obra.slug, f, fraseParam, { mini: true })
   const fraseAtual = frase ?? dados?.frase ?? null
   const peca = { ...base, titulo: dados?.titulo ?? base.titulo }
   const alt = altSugerido(peca, fraseAtual)
@@ -210,7 +212,7 @@ export function GerarPost({ obra }: GerarPostProps) {
           className="flex shrink-0 snap-x snap-mandatory scroll-px-[18px] items-end gap-4 overflow-x-auto px-[18px] pb-2 md:snap-none"
         >
           {ORDEM_FORMATOS.map((f) => (
-            <Previa key={f} formato={f} src={url(f)} onBaixar={() => baixar([f])} />
+            <Previa key={f} formato={f} src={urlPrevia(f)} onBaixar={() => baixar([f])} />
           ))}
         </ul>
 
@@ -291,6 +293,7 @@ function Previa({ formato, src, onBaixar }: { formato: FormatoPeca; src: string;
             alt={`Prévia do formato ${nome}`}
             width={largura}
             height={altura}
+            loading="lazy"
             decoding="async"
             className="absolute inset-0 size-full object-cover"
             onLoad={() => setEstado("pronta")}

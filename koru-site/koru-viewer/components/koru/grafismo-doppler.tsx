@@ -1,3 +1,5 @@
+import * as React from "react"
+
 import { cn } from "@/lib/utils"
 
 /*
@@ -27,10 +29,26 @@ const VERSAO_GRAFISMO = "7"
 
 const fmt = (r: number) => String(Math.round(Math.min(4, Math.max(0.5, r)) * 20) / 20)
 
-function urlGrafismo(chave: string, proporcao = 1): string {
+/** Camada: "" = SVG inteiro; "g0" = sem grão; "gn" = só grão; "gp" = só poeira. */
+type Camada = "" | "g0" | "gn" | "gp"
+
+function urlGrafismo(chave: string, proporcao = 1, camada: Camada = ""): string {
   const r = fmt(proporcao)
-  return `/grafismo/${chave}${r === "1" ? "" : `.r${r}`}.m0.svg?v=${VERSAO_GRAFISMO}`
+  return `/grafismo/${chave}${r === "1" ? "" : `.r${r}`}.m0${camada ? `.${camada}` : ""}.svg?v=${VERSAO_GRAFISMO}`
 }
+
+/*
+ * PERF-02: na primeira dobra (`prioridade`) o grafismo chega em três <img>
+ * empilhados. O desenho sem grão pinta primeiro e é o LCP; o grão
+ * (soft-light, como dentro do SVG) e a poeira pintam por cima em seguida.
+ * O feTurbulence leva ~1 s para rasterizar no celular e, numa camada só,
+ * segurava o LCP. Fora da primeira dobra segue um <img> só.
+ */
+const CAMADAS_PRIORIDADE: { camada: Camada; classe: string }[] = [
+  { camada: "g0", classe: "" },
+  { camada: "gn", classe: "absolute inset-0 mix-blend-soft-light" },
+  { camada: "gp", classe: "absolute inset-0" },
+]
 
 export function GrafismoDoppler({
   chave,
@@ -47,18 +65,28 @@ export function GrafismoDoppler({
 }) {
   const base = typeof proporcao === "number" ? proporcao : proporcao.base
   const lg = typeof proporcao === "number" ? null : proporcao.lg
-  const img = (
-    <img
-      src={urlGrafismo(chave, base)}
-      alt=""
-      width={400}
-      height={Math.round(400 / base)}
-      loading={prioridade ? "eager" : "lazy"}
-      fetchPriority={prioridade ? "high" : undefined}
-      decoding="async"
-      className="block size-full object-cover"
-    />
-  )
+  const camada = (c: Camada, extra: string, primeira: boolean) => {
+    const img = (
+      <img
+        src={urlGrafismo(chave, base, c)}
+        alt=""
+        width={400}
+        height={Math.round(400 / base)}
+        loading={prioridade ? "eager" : "lazy"}
+        fetchPriority={prioridade && primeira ? "high" : undefined}
+        decoding="async"
+        className={cn("block size-full object-cover", extra)}
+      />
+    )
+    return lg ? (
+      <picture key={c} className={cn("block size-full", extra && "absolute inset-0")}>
+        <source media="(min-width: 1024px)" srcSet={urlGrafismo(chave, lg, c)} />
+        {img}
+      </picture>
+    ) : (
+      <React.Fragment key={c}>{img}</React.Fragment>
+    )
+  }
   return (
     <span
       data-slot="grafismo"
@@ -66,17 +94,13 @@ export function GrafismoDoppler({
       aria-hidden="true"
       className={cn(
         "absolute inset-0 block bg-mist-100 p-0",
+        prioridade && "isolate",
         className
       )}
     >
-      {lg ? (
-        <picture className="block size-full">
-          <source media="(min-width: 1024px)" srcSet={urlGrafismo(chave, lg)} />
-          {img}
-        </picture>
-      ) : (
-        img
-      )}
+      {prioridade
+        ? CAMADAS_PRIORIDADE.map(({ camada: c, classe }, i) => camada(c, classe, i === 0))
+        : camada("", "", true)}
     </span>
   )
 }

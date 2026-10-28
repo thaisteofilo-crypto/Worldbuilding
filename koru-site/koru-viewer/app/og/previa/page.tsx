@@ -9,6 +9,9 @@ import { MUNDO, obraPorSlug } from "@/lib/navigation"
  * na página do documento do admin. Em produção, 404.
  */
 
+// KORU_BANCADA=1 libera esta bancada em `next start` (testes SOC-02 sem o dev lento)
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Prévia do Gerar post", robots: { index: false } }
 
 export default async function PreviaGerarPost({
@@ -16,7 +19,7 @@ export default async function PreviaGerarPost({
 }: {
   searchParams: Promise<{ obra?: string }>
 }) {
-  if (process.env.NODE_ENV === "production") notFound()
+  if (process.env.NODE_ENV === "production" && process.env.KORU_BANCADA !== "1") notFound()
   const { obra: chave = "contos/amara" } = await searchParams
   const obra = chave === MUNDO.slug ? MUNDO : obraPorSlug(chave)
   if (!obra) notFound()

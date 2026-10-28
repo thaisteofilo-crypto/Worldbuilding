@@ -19,8 +19,7 @@ const TELAS = [
   { tela: "Conto", rota: "/contos/amara", dir: "app/(viewer)/contos/[personagem]", inexistente: "/contos/xyz" },
   { tela: "Ficha", rota: "/personagens/amara", dir: "app/(viewer)/personagens/[nome]", inexistente: "/personagens/xyz" },
   { tela: "Bíblia", rota: "/biblia/parte-01", dir: "app/(viewer)/biblia/[parte]", inexistente: "/biblia/xx" },
-  { tela: "Mundo", rota: "/mundo", dir: "app/(viewer)/mundo", inexistente: null },
-  { tela: "Galeria", rota: "/galeria", dir: "app/(viewer)/galeria", inexistente: null },
+  { tela: "Mundo", rota: "/mundo", dir: "app/(viewer)/mundo", inexistente: "/mundo/xyz" },
   { tela: "Perguntas", rota: "/perguntas-ao-mundo", dir: "app/(viewer)/perguntas-ao-mundo", inexistente: null },
   { tela: "Admin · Escrever", rota: "/admin", dir: "app/admin/(protected)", inexistente: null },
   { tela: "Admin · Conversas", rota: "/admin/arquivo/conversas", dir: "app/admin/(protected)/arquivo/conversas", inexistente: null },
@@ -81,7 +80,7 @@ fs.writeFileSync(path.join(SAIDA, "matriz.json"), JSON.stringify({ base: BASE, e
 const md = [
   "# HEU-02 · matriz telas × estados (rodada 3)",
   "",
-  `Gerada por tests/e2e/navegacao/heu02-matriz.mjs contra ${BASE}. 404 global (/rota-que-nao-existe): ${r404}. Vazio: EstadoVazio desenhado em galeria, perguntas e listas do admin (ver capturas das rodadas anteriores). Manutenção: 390-manutencao.png e 1440-manutencao.png.`,
+  `Gerada por tests/e2e/navegacao/heu02-matriz.mjs contra ${BASE}. 404 global (/rota-que-nao-existe): ${r404}. Galeria removida por decisão da autora (/galeria → 404). Vazio: EstadoVazio desenhado em /mundo (nada publicado), perguntas e listas do admin (ver capturas das rodadas anteriores). Manutenção: 390-manutencao.png e 1440-manutencao.png.`,
   "",
   "| Viewport | Tela | Carregando (loading.tsx em) | Erro (error.tsx em) | 404 | CLS |",
   "|---|---|---|---|---|---|",

@@ -21,6 +21,11 @@ import { requireAdmin } from "@/lib/auth/require-admin"
 import { getObra } from "./catalog"
 import type { FaixaAudio, IdParagrafo, MapaParagrafos, TrechoParagrafo } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
+import { obraPorSlug } from "@/lib/navigation"
+import { readMarkdownFresh } from "@/lib/content"
+import { prepararTexto } from "@/components/koru/content-utils"
+import { paragrafosDe } from "@/components/admin/paragrafos"
+import { mapaParaPublicar } from "@/lib/audio/mapa-publicacao"
 import { revalidarAudio } from "@/lib/revalidate"
 import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 import type { Json } from "@/lib/supabase/database.types"
@@ -261,6 +266,14 @@ export async function finalizarUploadAudio(slug: string, versao: number, duracao
   return { ok: true, id: faixa.id, duracao: mp4.duracao }
 }
 
+/** Mapa conferido (ou gerado) para a faixa da obra, a partir do texto publicado. */
+async function mapaDaObra(slug: string, mapa: MapaParagrafos | null, duracao: number): Promise<MapaParagrafos | null> {
+  const obra = obraPorSlug(slug)
+  if (!obra?.caminho || !(duracao > 0)) return null
+  const doc = await readMarkdownFresh(obra.caminho)
+  return mapaParaPublicar(mapa, paragrafosDe(prepararTexto(doc.content).corpo), duracao)
+}
+
 /** Publica a versão (arquiva a anterior sem cortar quem está ouvindo). Só admin. */
 async function publicarAudio(id: string, mapa: MapaParagrafos | null = null): Promise<boolean> {
   await requireAdmin()
@@ -308,10 +321,14 @@ export async function publicarFaixa(
 
   const { data: faixa } = await db
     .from("audio_tracks")
-    .select("id")
+    .select("id, duracao")
     .eq("slug", slug)
     .eq("versao", versao)
     .maybeSingle()
-  if (!faixa || !(await publicarAudio(faixa.id, mapa))) return { ok: false }
+  if (!faixa) return { ok: false }
+  // AUD-05: nenhuma faixa vai ao ar sem mapa p-N válido (o do admin, se
+  // estiver certo; senão o automático gerado aqui do texto e da duração).
+  const final = await mapaDaObra(slug, mapa, Number(faixa.duracao))
+  if (!final || !(await publicarAudio(faixa.id, final))) return { ok: false }
   return { ok: true, anterior }
 }

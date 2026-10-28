@@ -47,10 +47,18 @@ test.describe("MUN-03 · /mundo", () => {
   test("índice único, ≤ 32 focáveis, sem rolagem lateral", async ({ page }) => {
     await page.goto("/mundo")
     await expect(page.getByRole("heading", { level: 1, name: "Mundo" })).toBeVisible()
-    for (const nome of ["Personagens", "Bíblia", "Galeria e perguntas"]) {
+    for (const nome of ["Personagens", "Bíblia"]) {
       await expect(page.getByRole("heading", { name: nome, exact: true })).toBeVisible()
     }
+    // Galeria removida por decisão da autora (MUN-04 N/A).
+    await expect(page.getByRole("heading", { name: /Galeria/ })).toHaveCount(0)
     expect(await contarFocaveis(page)).toBeLessThanOrEqual(32)
+    // As partes da bíblia seguem em ordem, atrás de 1 controle.
+    await page.getByText("Ver as partes da Bíblia, em ordem").click()
+    const partes = await page
+      .locator('[data-slot=leitura-corpo] details a[href^="/biblia/"]')
+      .evaluateAll((as) => as.map((a) => a.getAttribute("href")))
+    expect(partes).toEqual(PARTES.map((p) => `/biblia/${p}`))
     expect(await excessoHorizontal(page)).toBe(0)
     await esperarSemViolacoes(page, { excluir: ["[data-slot=ilustracao]"] })
   })
@@ -150,39 +158,13 @@ test.describe("LEI-08 · glossário", () => {
   })
 })
 
-test.describe("MUN-04 · galeria", () => {
-  test("next/image, 1 filtro no mobile, abrir e fechar em 1 toque cada", async ({ page }) => {
-    await page.goto("/galeria")
-    const miniaturas = page.locator("ul button[aria-haspopup=dialog]")
-    test.skip((await miniaturas.count()) === 0, "galeria vazia neste servidor (sem banco; offline usa amostras)")
-    await expect(miniaturas.first()).toBeVisible()
-    const imgs = await page.locator("ul img").evaluateAll((is) =>
-      is.map((i) => ({ alt: i.getAttribute("alt") ?? "", next: (i.getAttribute("src") ?? "").includes("/_next/image") }))
-    )
-    expect(imgs.every((i) => i.alt.trim().length > 0 && i.next)).toBe(true)
-    if (ehMobile(page)) {
-      await expect(page.getByRole("button", { name: /^Filtrar/ })).toHaveCount(1)
-      await expect(page.getByRole("radiogroup")).toBeHidden()
+test.describe("MUN-04 · galeria (N/A: removida por decisão da autora)", () => {
+  test("/galeria responde 404 e nenhuma navegação aponta para ela", async ({ page, request }) => {
+    expect((await request.get("/galeria", { maxRedirects: 0 })).status()).toBe(404)
+    for (const rota of ["/", "/mundo"]) {
+      await page.goto(rota)
+      await expect(page.locator('a[href="/galeria"], a[href^="/galeria/"]')).toHaveCount(0)
     }
-
-    const abrir = await countTaps(page, async (t) => {
-      await t.tocar(miniaturas.first())
-    })
-    expect(abrir.toques).toBe(1)
-    const dialogo = page.getByRole("dialog")
-    await expect(dialogo).toBeVisible()
-    const titulo1 = await dialogo.getByRole("heading").textContent()
-    await page.keyboard.press("ArrowRight")
-    await expect(dialogo.getByRole("heading")).not.toHaveText(titulo1 ?? "")
-    const fechar = await countTaps(page, async (t) => {
-      await t.tocar(dialogo.getByRole("button", { name: "Fechar" }))
-    })
-    expect(fechar.toques).toBe(1)
-    await expect(dialogo).toBeHidden()
-
-    await miniaturas.first().focus()
-    await page.keyboard.press("Enter")
-    await conferirDialogo(page, miniaturas.first())
   })
 })
 
@@ -213,7 +195,9 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
   test("conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece", async ({ page }, info) => {
     test.setTimeout(90_000)
     // Pergunta única pela UI: se a moderação falhasse, ela apareceria no acordeão.
-    const pergunta = `Moderação ${info.project.name} ${Date.now()}: o que guarda o Bomi Veh?`
+    // Marca só com letras: mesmo se vazasse, não traria dígitos à lista pública.
+    const marca = Date.now().toString(36).replace(/\d/g, (d) => "abcdefghij"[Number(d)])
+    const pergunta = `Moderação ${info.project.name.replace(/\d/g, "")} ${marca}: o que guarda o Bomi Veh?`
     await page.goto("/perguntas-ao-mundo")
     await page.waitForLoadState("networkidle")
     await page.getByLabel("Pergunte ao mundo").fill(pergunta)
@@ -239,12 +223,23 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     await page.getByRole("button", { name: `Aprovar: ${pergunta}` }).click()
     await expect(page.getByText("Aprovada. Já aparece no site.")).toBeVisible()
 
-    await page.goto("/perguntas-ao-mundo")
-    await expect(page.getByText(pergunta).first()).toBeVisible()
-    if (id) {
-      await page.goto(`/perguntas-ao-mundo/${id}`)
+    try {
+      await page.goto("/perguntas-ao-mundo")
       await expect(page.getByText(pergunta).first()).toBeVisible()
+      if (id) {
+        await page.goto(`/perguntas-ao-mundo/${id}`)
+        await expect(page.getByText(pergunta).first()).toBeVisible()
+      }
+    } finally {
+      // Limpeza: a conversa de teste volta a ficar oculta (não fica pública).
+      await page.goto("/admin/arquivo/conversas")
+      await page.getByRole("button", { name: `Ocultar: ${pergunta}` }).click()
+      await expect(page.getByText("Ocultada.")).toBeVisible()
     }
+    await page.goto("/perguntas-ao-mundo")
+    await expect(page.getByText(pergunta)).toHaveCount(0)
+    const lista = (await page.locator("main").textContent()) ?? ""
+    expect(lista).not.toMatch(/Moderação/)
   })
 
   test("sem resposta em 20 s, a espera vira erro com Tentar de novo", async ({ page }) => {

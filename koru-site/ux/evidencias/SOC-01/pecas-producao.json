@@ -1,0 +1,643 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/social/pecas.spec.ts",
+      "--project=chromium-1440",
+      "--trace=off",
+      "--output=C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc1",
+      "--reporter=json"
+    ],
+    "configFile": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\playwright.config.ts",
+    "rootDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-390",
+        "name": "chromium-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-1440",
+        "name": "chromium-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-390",
+        "name": "webkit-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-soc1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-1440",
+        "name": "webkit-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\THAIST~1\\AppData\\Local\\Temp\\claude\\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\\f1c7452c-c597-4310-99a1-94fb5f9e208f\\scratchpad\\pw-soc1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium-1440",
+        "testDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "snapshotDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:3310",
+          "locale": "pt-BR",
+          "timezoneId": "America/Sao_Paulo",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium-1440"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "e2e\\social\\pecas.spec.ts",
+      "file": "e2e/social/pecas.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "cores das peças = tokens de app/globals.css",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 43,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:45:51.900Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-7ccedc6932fcdcc74728",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 24,
+          "column": 5
+        },
+        {
+          "title": "todas as chaves nos 3 formatos: dimensões exatas, render a frio ≤ 1,5 s (p95)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [
+                {
+                  "type": "p95 render a frio (ms)",
+                  "description": "510"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 37028,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:45:52.058Z",
+                  "annotations": [
+                    {
+                      "type": "p95 render a frio (ms)",
+                      "description": "510"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-1d0eda6f8d554cc3bfe6",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "title": "mesma chave gera sempre a mesma peça (hash de 2 renders sem cache)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 52299,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:46:29.113Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-62066701816b3d1c054e",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 53,
+          "column": 5
+        },
+        {
+          "title": "ETag e cache: segunda visita com If-None-Match devolve 304",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 60,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:47:21.432Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-c76241b21e06917da56a",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 64,
+          "column": 5
+        },
+        {
+          "title": "frase editada entra na peça; frase vazia tira a frase; chave inexistente dá 404",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 891,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:47:21.511Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-947c7e2706d428e7cc09",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "og:image 1200×630 e og:image:alt nas rotas do leitor",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-1440",
+              "projectName": "chromium-1440",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12644,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-28T18:47:22.431Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b27cf245ad2cbe79d9f-7dea0aebe640a3b8f923",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 200,
+          "column": 5
+        }
+      ],
+      "suites": [
+        {
+          "title": "OCR",
+          "file": "e2e/social/pecas.spec.ts",
+          "line": 97,
+          "column": 6,
+          "specs": [
+            {
+              "title": "story: título lido pelo OCR e todo texto na zona segura (todas as chaves)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-1440",
+                  "projectName": "chromium-1440",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 123715,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE5MQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMgo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQwMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwOAo="
+                        },
+                        {
+                          "buffer": "RGV0ZWN0ZWQgMTAgZGlhY3JpdGljcwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQxOQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI4NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI4Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI2Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDIzMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDM1Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5OAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5MAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQ1Mgo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI4NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwNAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Mgo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE3OQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Ngo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Mwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE5NAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE4NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQ0OAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI0Mgo="
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-10-28T18:47:35.100Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8b27cf245ad2cbe79d9f-af2d2a36ecce036f37ec",
+              "file": "e2e/social/pecas.spec.ts",
+              "line": 183,
+              "column": 7
+            },
+            {
+              "title": "feed e og: título lido e contraste ≥ 7:1 sobre papel (amostra por seção)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 600000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-1440",
+                  "projectName": "chromium-1440",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13228,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDMwMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQyNgo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI0MQo="
+                        },
+                        {
+                          "buffer": "RGV0ZWN0ZWQgOSBkaWFjcml0aWNzCg=="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI3MAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI5NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQyMgo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDE3Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI3NQo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQ0Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDQyMAo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDI4Nwo="
+                        },
+                        {
+                          "buffer": "RXN0aW1hdGluZyByZXNvbHV0aW9uIGFzIDM5Mgo="
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-10-28T18:49:43.166Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8b27cf245ad2cbe79d9f-79c06b2b595769c262d6",
+              "file": "e2e/social/pecas.spec.ts",
+              "line": 188,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-28T18:45:44.811Z",
+    "duration": 252331.42899999997,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

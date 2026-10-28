@@ -71,3 +71,18 @@ Ciclo 2: sem AAC o original (MP3/M4A/WAV) sobe como está para a autora não fic
 Retomada real PENDENTE de Supabase real (offline não há endpoint TUS).
 
 RESUMO: PASSA 7. Estáticos ok 3, 5, 6 (código/migração/teste). Pendentes de Supabase real/Docker: 1, 2, 3(medição), 5(medição), 6(execução). Pendente de navegador com AAC: 4.
+
+================================================================
+CICLO 1 (rodada 3, leitura-audio) · 2026-10-28T16:04:06-03:00
+== 6) pgTAP em PostgreSQL 17.5 REAL (embedded-postgres, binários oficiais, sem Docker) ==
+  scripts/supabase-testar-postgres-real.mjs (PG_MODULES fora do projeto) -> exit 0
+  ✔ teste 04_audio_publicacao.test.sql · 11 ok, 0 falhas (inclui 23505 em audio_uma_publicada_por_doc)
+  Advisors: 0 ERROR, 0 WARN. Saída completa: AUD-03/pgtap-postgres-real-ciclo1c3.txt. PASSA
+== 1), 2), 3), 4) contra Supabase real ==
+  Tentado agora com script de checagem (upload de objeto de teste no bucket audio,
+  signed URL + Range 0-1, GET sem token/anon/rota pública/token adulterado, limpeza).
+  Resultado: a URL de .env.local ainda é o projeto ANTIGO (ref aaeg…), e o host não
+  resolve mais: getaddrinfo ENOTFOUND. Não há chaves do projeto novo nesta máquina,
+  então 1-4 continuam BLOQUEADOS por ambiente (não por código).
+  Script pronto para rodar assim que .env.local apontar para o projeto novo:
+    cd koru-viewer && node ../ux/evidencias/AUD-03/check-supabase-real.mjs .env.local

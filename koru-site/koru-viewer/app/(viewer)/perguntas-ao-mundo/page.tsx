@@ -26,7 +26,10 @@ interface Props {
 export default async function PerguntasAoMundoPage({ searchParams }: Props) {
   const { pagina: bruto } = await searchParams
   const pagina = Math.max(1, Number.parseInt(bruto ?? "1", 10) || 1)
-  const { itens, temMais } = await getPerguntasPublicas(pagina)
+  // Banco fora do ar: o campo "Pergunte ao mundo" continua na tela e só a
+  // lista mostra o erro, com 1 ação (HEU-02), em vez da página inteira cair.
+  const lido = await getPerguntasPublicas(pagina).catch(() => null)
+  const { itens, temMais } = lido ?? { itens: [], temMais: false }
 
   return (
     <div className="site-container pb-24 pt-10 md:pt-[66px]">
@@ -40,7 +43,16 @@ export default async function PerguntasAoMundoPage({ searchParams }: Props) {
 
         <section aria-labelledby="ja-perguntaram">
           <SectionHeader id="ja-perguntaram" titulo="Já perguntaram" />
-          {itens.length === 0 ? (
+          {!lido ? (
+            <EstadoVazio
+              frase="As perguntas não abriram agora. Tente de novo em instantes."
+              acao={
+                <Button asChild variant="secundaria" className="w-full md:w-auto">
+                  <Link href={pagina > 1 ? `/perguntas-ao-mundo?pagina=${pagina}` : "/perguntas-ao-mundo"}>Tentar de novo</Link>
+                </Button>
+              }
+            />
+          ) : itens.length === 0 ? (
             pagina === 1 ? (
               <EstadoVazio frase="O Bomi Veh ainda não recebeu perguntas." />
             ) : (

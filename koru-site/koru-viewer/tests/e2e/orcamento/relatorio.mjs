@@ -8,7 +8,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs"
 import path from "node:path"
 
-const pasta = path.join("test-results", "orcamento")
+const pasta = process.env.E2E_ORCAMENTO_DIR ?? path.join("test-results", "orcamento")
 if (!existsSync(pasta)) {
   console.error("Nada medido: rode antes `npx playwright test tests/e2e/orcamento`.")
   process.exit(1)

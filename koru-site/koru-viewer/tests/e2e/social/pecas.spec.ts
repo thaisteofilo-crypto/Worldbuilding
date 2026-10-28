@@ -6,7 +6,7 @@ import { expect, test } from "@playwright/test"
 import { createWorker, PSM, type Worker } from "tesseract.js"
 
 import { HEX } from "../../../lib/social/cores"
-import { caixasDoCartaz } from "../../../lib/social/layouts"
+import { caixasDoCartaz } from "../../../lib/social/caixas"
 import { analisarCaixa, CHAVES, dimensoes, reduzir, sha } from "./_png"
 
 /*
@@ -205,6 +205,9 @@ test("og:image 1200×630 e og:image:alt nas rotas do leitor", async ({ request }
     const alt = /<meta property="og:image:alt" content="([^"]+)"/.exec(html)?.[1]
     expect(img, `${rota} og:image`).toBeTruthy()
     expect(alt?.length ?? 0, `${rota} og:image:alt`).toBeGreaterThan(20)
+    // o alt descreve o grafismo vigente (série Faixas), não o Doppler revogado
+    expect(alt, `${rota} og:image:alt`).toMatch(/grafismo em faixas e degradê de .+ sobre fundo claro/)
+    expect(alt).not.toMatch(/Doppler|sobre preto/)
     const r = await request.get(new URL(img!).pathname + new URL(img!).search)
     expect(r.status(), img).toBe(200)
     expect(dimensoes(await r.body())).toEqual({ largura: 1200, altura: 630 })

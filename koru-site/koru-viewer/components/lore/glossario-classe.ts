@@ -7,7 +7,7 @@
  * Módulo leve à parte (PERF-03): o termo usa a classe sem puxar o painel.
  */
 export const CLASSE_TERMO = [
-  "relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-0 py-[9px] -my-[9px] text-left align-baseline",
+  "relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 py-[9px] -my-[9px] text-left align-baseline",
   "font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
   "underline decoration-ink decoration-dashed decoration-1 underline-offset-[5px]",
   "hover:bg-mist-50 aria-expanded:bg-mist-100",

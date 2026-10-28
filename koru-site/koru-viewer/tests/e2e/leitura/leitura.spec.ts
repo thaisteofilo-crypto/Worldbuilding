@@ -1,3 +1,5 @@
+import fs from "node:fs"
+import path from "node:path"
 import { expect, test } from "@playwright/test"
 
 import { CATALOGO, TABELA_PROXIMO } from "../../../lib/navigation"
@@ -20,17 +22,20 @@ import {
  */
 
 test.describe("LEI-04 · texto na primeira tela", () => {
-  test("primeiro parágrafo visível sem rolagem em todos os textos", async ({ page }) => {
-    test.skip(!ehMobile(page), "medido no mobile (390×844 e 320×568)")
-    test.setTimeout(240_000)
-    const falhas: string[] = []
-    for (const tamanho of [
-      { width: 390, height: 844 },
-      { width: 320, height: 568 },
-    ]) {
-      await page.setViewportSize(tamanho)
-      for (const t of TEXTOS_P2) {
+  // Um teste por texto (390×844 e 320×568): um texto lento no dev não derruba
+  // a varredura inteira. Cada linha vai para ux/evidencias/LEI-04/primeira-tela.tsv.
+  const TABELA = path.join(__dirname, "../../../../ux/evidencias/LEI-04/primeira-tela.tsv")
+  for (const t of TEXTOS_P2) {
+    test(`primeiro parágrafo visível sem rolagem · ${t.href}`, async ({ page }) => {
+      test.skip(!ehMobile(page), "medido no mobile (390×844 e 320×568)")
+      const falhas: string[] = []
+      for (const tamanho of [
+        { width: 390, height: 844 },
+        { width: 320, height: 568 },
+      ]) {
+        await page.setViewportSize(tamanho)
         await page.goto(t.href, { waitUntil: "domcontentloaded" })
+        await expect(page.locator('[data-slot="leitura-corpo"] p').first()).toBeAttached()
         const m = await page.evaluate(() => {
           const p = document.querySelector('[data-slot="leitura-corpo"] p')
           const capa = document.querySelector('[data-slot="capa-leitura"]')
@@ -46,13 +51,18 @@ test.describe("LEI-04 · texto na primeira tela", () => {
             botoesLer,
           }
         })
-        if (m.p >= m.inner || m.capa > 0.55 * m.inner || m.h1 > m.inner || m.botoesLer > 0) {
-          falhas.push(`${tamanho.width}×${tamanho.height} ${t.href} ${JSON.stringify(m)}`)
-        }
+        const ok = !(m.p >= m.inner || m.capa > 0.55 * m.inner || m.h1 > m.inner || m.botoesLer > 0)
+        try {
+          fs.mkdirSync(path.dirname(TABELA), { recursive: true })
+          if (!fs.existsSync(TABELA)) fs.writeFileSync(TABELA, "texto	viewport	topo_p1	innerHeight	capa	h1_bottom	botoes_ler	ok\n")
+          fs.appendFileSync(TABELA, `${t.href}	${tamanho.width}x${tamanho.height}	${Math.round(m.p)}	${m.inner}	${Math.round(m.capa)}	${Math.round(m.h1)}	${m.botoesLer}	${ok ? "ok" : "FALHA"}
+`)
+        } catch {}
+        if (!ok) falhas.push(`${tamanho.width}×${tamanho.height} ${t.href} ${JSON.stringify(m)}`)
       }
-    }
-    expect(falhas).toEqual([])
-  })
+      expect(falhas).toEqual([])
+    })
+  }
 })
 
 test.describe("LEI-03 · próximo texto em 1 toque", () => {
@@ -160,13 +170,34 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
     await rolarAte(page, 10)
     await rolarComoLeitora(page, 400)
     await page.waitForTimeout(320)
+    // Exceção documentada (LEI-07 prevalece): com a interface escondida, o
+    // "Sumário" fica à mão no mobile (2 toques de qualquer ponto, testado em
+    // ciclo1-leitura-audio.spec.ts). Somem em ≤ 300ms o cabeçalho e os demais
+    // flutuantes ("Ouvir" e o chat).
     const escondido = await page.evaluate(() => {
       const h = document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect()
-      const f = document.querySelector<HTMLElement>('[data-slot="flutuantes-leitura"]')!
-      return { headerBottom: h.bottom, flutOpacidade: getComputedStyle(f).opacity, scrollTop: document.scrollingElement!.scrollTop }
+      const op = (el: Element | null) => {
+        if (!el) return 0
+        let o = 1
+        for (let e: Element | null = el; e; e = e.parentElement) {
+          const cs = getComputedStyle(e)
+          if (cs.visibility === "hidden" || cs.display === "none") return 0
+          o *= Number(cs.opacity)
+        }
+        return o
+      }
+      const pilha = document.querySelector('[data-slot="flutuantes-leitura"]')!
+      const outros = Array.from(pilha.children).filter((c) => c.getAttribute("data-slot") !== "abrir-sumario")
+      return {
+        headerBottom: h.bottom,
+        ouvirOpacidade: Math.max(0, ...outros.map(op)),
+        chatOpacidade: Math.max(0, ...Array.from(document.querySelector('[data-slot="flutuante-chat"]')?.children ?? []).map(op)),
+        scrollTop: document.scrollingElement!.scrollTop,
+      }
     })
     expect(escondido.headerBottom).toBeLessThanOrEqual(1)
-    if (ehMobile(page)) expect(Number(escondido.flutOpacidade)).toBe(0)
+    if (ehMobile(page)) expect(escondido.ouvirOpacidade).toBe(0)
+    expect(escondido.chatOpacidade).toBe(0)
     expect(escondido.scrollTop).toBeGreaterThan(0)
 
     await rolarComoLeitora(page, -100)

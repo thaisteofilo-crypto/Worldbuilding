@@ -9,7 +9,11 @@ import { LARGURAS_OVERFLOW, VIEWPORTS } from "../_helpers/viewports"
  * Rodar: E2E_BASE_URL=http://localhost:3101 npx playwright test tests/e2e/home
  */
 
-const PRIMARIO = "main [data-slot='button']"
+// Servidor de revisão em modo dev compartilhado: cada página leva 10–30s.
+test.describe.configure({ timeout: 240_000 })
+
+/** Ação primária do slide da vez no carrossel de obras (Figma 55:150). */
+const PRIMARIO = "main [data-slide]:not([inert]) [data-slot='button']:is([data-acao='ler'], [data-acao='continuar'])"
 
 async function abrirHome(page: Page, progresso?: Record<string, unknown>) {
   if (progresso) {
@@ -17,8 +21,16 @@ async function abrirHome(page: Page, progresso?: Record<string, unknown>) {
       localStorage.setItem(`koru:progresso:${p.slug}`, JSON.stringify(p))
     }, progresso)
   }
-  await page.goto("/")
-  await page.waitForLoadState("networkidle")
+  await page.goto("/", { waitUntil: "domcontentloaded", timeout: 150_000 })
+  // Hidratado: o carrossel já marcou os slides fora da vez como inert.
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll("[data-slide][inert]").length > 0 &&
+      [...document.querySelectorAll("section[aria-labelledby^='secao-'] ul")].every((ul) => ul.querySelectorAll("a[href]:not([tabindex='-1'])").length <= 1),
+    null,
+    { timeout: 90_000 }
+  )
+  await page.waitForTimeout(400)
 }
 
 /** Botões com estilo primário (pílula preta) visíveis na primeira dobra do <main>. */
@@ -28,7 +40,7 @@ async function primariosNaDobra(page: Page) {
     for (const el of Array.from(document.querySelectorAll<HTMLElement>("main a, main button"))) {
       const s = getComputedStyle(el)
       const r = el.getBoundingClientRect()
-      if (r.width === 0 || r.height === 0 || r.top >= innerHeight) continue
+      if (r.width === 0 || r.height === 0 || r.top >= innerHeight || el.closest("[inert], [aria-hidden=true]")) continue
       if (s.backgroundColor === "rgb(0, 0, 0)") achados.push({ texto: el.textContent?.trim() ?? "", bottom: r.bottom })
     }
     return { achados, altura: innerHeight }
@@ -42,10 +54,12 @@ test.describe("HOME-01 · primeira dobra", () => {
       await abrirHome(page)
       const { achados, altura } = await primariosNaDobra(page)
       expect(achados).toHaveLength(1)
-      expect(achados[0].texto).toBe("Começar a ler")
+      expect(achados[0].texto).toBe("Começar pelo Mundo")
       expect(achados[0].bottom).toBeLessThan(altura)
       await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
-      await expect(page.locator("main [data-slot='ilustracao']")).toBeInViewport()
+      // Figma 55:150 empilha o grafismo abaixo do texto no celular: a 320×568 ele
+      // começa logo abaixo da dobra (ação, título e frase continuam visíveis).
+      if (VIEWPORTS[nome].height >= 800) await expect(page.locator("main [data-slot='ilustracao']").first()).toBeInViewport({ ratio: 0.01 })
     })
   }
 
@@ -70,6 +84,7 @@ test.describe("HOME-01 · primeira dobra", () => {
     const acao = page.locator(PRIMARIO)
     await expect(acao).toHaveCount(1)
     await expect(acao).toHaveText("Continuar: Amara")
+    expect((await primariosNaDobra(page)).achados.map((a) => a.texto)).toEqual(["Continuar: Amara"])
     await expect(acao).toHaveAttribute("href", "/contos/amara#p-40")
     expect((await acao.boundingBox())!.y + (await acao.boundingBox())!.height).toBeLessThan(page.viewportSize()!.height)
   })
@@ -84,8 +99,6 @@ test.describe("HOME-01 · primeira dobra", () => {
     const acao = page.locator(PRIMARIO)
     await expect(acao).toHaveText("Continuar: Oruku")
     await expect(acao).toHaveAttribute("href", "/contos/oruku")
-    // A obra lida ganha o selo no índice.
-    await expect(page.getByRole("link", { name: /^Amara/ }).getByText("lido")).toBeVisible()
   })
 })
 
@@ -95,51 +108,61 @@ test.describe("HOME-02 · carrossel e índice", () => {
     expect(await contarFocaveis(page)).toBeLessThanOrEqual(25)
   })
 
-  test("carrossel sem clones, sem vazamento e sem autoplay", async ({ page }) => {
+  test("carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada", async ({ page }) => {
     await abrirHome(page)
-    const trilho = page.locator("section[aria-labelledby='comece-titulo'] ul")
-    const hrefs = await trilho.locator("a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))
-    expect(hrefs.length).toBeGreaterThanOrEqual(4)
-    expect(hrefs.length).toBeLessThanOrEqual(5)
-    expect(new Set(hrefs).size).toBe(hrefs.length)
-    expect(await trilho.locator("[aria-hidden='true'] a, a[aria-hidden='true']").count()).toBe(0)
+    const trilhos = page.locator("section[aria-labelledby^='secao-'] ul")
+    const n = await trilhos.count()
+    expect(n).toBeGreaterThanOrEqual(3)
+    for (let k = 0; k < n; k++) {
+      const trilho = trilhos.nth(k)
+      const hrefs = await trilho.locator("a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))
+      expect(new Set(hrefs).size).toBe(hrefs.length)
+      expect(await trilho.locator("[aria-hidden='true'] a, a[aria-hidden='true']").count()).toBe(0)
+      // Tabindex itinerante: só um card na ordem de Tab.
+      expect(await trilho.locator("a[href]:not([tabindex='-1'])").count()).toBe(1)
+      // Um link por card (imagem e título no mesmo <a>).
+      expect(await trilho.locator("li").evaluateAll((lis) => lis.every((li) => li.querySelectorAll("a").length === 1))).toBe(true)
+    }
+    // Slides do hero fora da vez ficam inert.
+    expect(await page.locator("[data-slide]:not([inert])").count()).toBe(1)
     expect(await excessoHorizontal(page)).toBe(0)
-    const antes = await trilho.evaluate((el) => el.scrollLeft)
+    const hero = page.locator("[aria-roledescription='carrossel'] > div").first()
+    const antes = await Promise.all([hero.evaluate((el) => el.scrollLeft), trilhos.first().evaluate((el) => el.scrollLeft)])
     await page.waitForTimeout(10_000)
-    expect(await trilho.evaluate((el) => el.scrollLeft)).toBe(antes)
-    // Setas só a partir de 992px.
-    const setas = page.locator("section[aria-labelledby='comece-titulo'] header button")
-    const largura = page.viewportSize()!.width
-    const rola = await trilho.evaluate((el) => el.scrollWidth > el.clientWidth + 1)
-    const visiveis = await setas.filter({ visible: true }).count()
-    if (largura < 992 || !rola) expect(visiveis).toBe(0)
-    else expect(visiveis).toBe(2)
+    expect(await Promise.all([hero.evaluate((el) => el.scrollLeft), trilhos.first().evaluate((el) => el.scrollLeft)])).toEqual(antes)
   })
 
-  test("índice: 1 linha por obra, linha inteira clicável, só bolinha e título no mobile", async ({ page }) => {
+  test("← → / Home / End movem o foco entre os cards sem sair do trilho", async ({ page }) => {
     await abrirHome(page)
-    const linhas = page.locator("section[aria-labelledby='indice-titulo'] li")
-    const n = await linhas.count()
-    expect(n).toBe(11) // O Livro + 9 contos + Mundo
-    const titulos = await linhas.locator("a").evaluateAll((as) => as.map((a) => a.textContent ?? ""))
-    expect(titulos[0]).toContain("O Livro")
-    expect(titulos[n - 1]).toContain("Mundo")
+    const trilho = page.locator("section[aria-labelledby='secao-biblia'] ul")
+    await trilho.locator("a[href]:not([tabindex='-1'])").focus()
+    await page.keyboard.press("ArrowRight")
+    const segundo = await trilho.locator("li").nth(1).locator("a").getAttribute("href")
+    await expect(page.locator(":focus")).toHaveAttribute("href", segundo!)
+    await expect(page.locator(":focus")).toHaveAttribute("tabindex", "0")
+    await page.keyboard.press("End")
+    const ultimo = await trilho.locator("li").last().locator("a").getAttribute("href")
+    await expect(page.locator(":focus")).toHaveAttribute("href", ultimo!)
+    expect(await trilho.locator("a[href]:not([tabindex='-1'])").count()).toBe(1)
+  })
+
+  test("Comece por aqui: 1 linha por obra, linha inteira clicável", async ({ page }) => {
+    await abrirHome(page)
+    const linhas = page.locator("section[aria-labelledby='comece-titulo'] li")
+    expect(await linhas.count()).toBe(4) // Mundo, Bíblia, Contos, Livro
     const medidas = await linhas.evaluateAll((lis) =>
       lis.map((li) => {
         const a = li.querySelector("a")!
-        return { links: li.querySelectorAll("a").length, li: li.getBoundingClientRect().width, a: a.getBoundingClientRect().width }
+        return { links: li.querySelectorAll("a").length, li: li.getBoundingClientRect().width, a: a.getBoundingClientRect().width, h: a.getBoundingClientRect().height }
       })
     )
     for (const m of medidas) {
       expect(m.links).toBe(1)
       expect(Math.abs(m.li - m.a)).toBeLessThanOrEqual(1)
+      expect(m.h).toBeGreaterThanOrEqual(44)
     }
-    const forma = linhas.first().locator("a > span[aria-hidden='true']")
-    const display = await forma.evaluate((el) => getComputedStyle(el).display)
-    if (page.viewportSize()!.width < 768) expect(display).toBe("none")
-    else expect(display).not.toBe("none")
-    // Sem números no índice.
-    expect(titulos.join(" ")).not.toMatch(/\d/)
+    const hrefs = await linhas.locator("a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))
+    expect(hrefs[0]).toBe("/mundo")
   })
 
   test("alvos de toque ≥ 44px dentro do <main>", async ({ page }) => {
@@ -167,9 +190,9 @@ test.describe("Tarefas da §4", () => {
   test("tarefa 1 · primeira leitura em 1 toque, sem campos", async ({ page }) => {
     await abrirHome(page)
     const { toques, campos } = await countTaps(page, async (t) => {
-      await t.tocar(page.getByRole("link", { name: "Começar a ler", exact: true }))
+      await t.tocar(page.getByRole("link", { name: "Começar pelo Mundo", exact: true }))
     })
-    await page.waitForURL(/\/livro\/01/, { waitUntil: "commit" })
+    await page.waitForURL(/\/mundo/, { waitUntil: "commit" })
     await expect(page.locator("main p").first()).toBeVisible()
     expect(toques).toBe(1)
     expect(campos).toBe(0)
@@ -190,7 +213,7 @@ test.describe("Tarefas da §4", () => {
     test.skip(mundo.status() === 404, "depende da página /mundo (P3)")
     await abrirHome(page)
     const { toques } = await countTaps(page, async (t) => {
-      await t.tocar(page.getByRole("link", { name: /^Mundo/ }).last())
+      await t.tocar(page.locator("section[aria-labelledby='comece-titulo'] a[href='/mundo']"))
       await page.waitForURL(/\/mundo/)
       await t.tocar(page.locator("a[href^='/personagens/']").first())
     })

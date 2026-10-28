@@ -27,7 +27,7 @@ async function abrir(page: Page, rota: string) {
   await page.goto(rota, { waitUntil: "domcontentloaded" })
   // Sem sessão de admin (produção sem conta de teste) o admin vai para /entrar.
   test.skip(rota.startsWith("/admin") && new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
-  await page.waitForLoadState("networkidle").catch(() => {})
+  await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {})
   // Fontes e hidratação assentadas antes de medir.
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
 }

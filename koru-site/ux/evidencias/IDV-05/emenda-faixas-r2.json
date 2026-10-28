@@ -1,0 +1,251 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/grafismo/emenda.spec.ts",
+      "--project=chromium-1440",
+      "--trace=off",
+      "--output=C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-graf",
+      "--reporter=json",
+      "-g",
+      "SVG Faixas|390"
+    ],
+    "configFile": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\playwright.config.ts",
+    "rootDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-graf",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-390",
+        "name": "chromium-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-graf",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-1440",
+        "name": "chromium-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-graf",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-390",
+        "name": "webkit-390",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/THAIST~1/AppData/Local/Temp/claude/C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-/f1c7452c-c597-4310-99a1-94fb5f9e208f/scratchpad/pw-graf",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit-1440",
+        "name": "webkit-1440",
+        "testDir": "C:/Users/THAIS TEOFILO/Desktop/Worldbuilding - Korú/koru-site/koru-viewer/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\THAIST~1\\AppData\\Local\\Temp\\claude\\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\\f1c7452c-c597-4310-99a1-94fb5f9e208f\\scratchpad\\pw-graf",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium-1440",
+        "testDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "snapshotDir": "C:\\Users\\THAIS TEOFILO\\Desktop\\Worldbuilding - Korú\\koru-site\\koru-viewer\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:3200",
+          "locale": "pt-BR",
+          "timezoneId": "America/Sao_Paulo",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium-1440"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "e2e\\grafismo\\emenda.spec.ts",
+      "file": "e2e/grafismo/emenda.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "grafismo · emenda 2026-10-28",
+          "file": "e2e/grafismo/emenda.spec.ts",
+          "line": 56,
+          "column": 6,
+          "specs": [
+            {
+              "title": "SVG Faixas: fundo claro, só o par A→B + papel, degradê, grão em 100%, sem preto",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-1440",
+                  "projectName": "chromium-1440",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13088,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-28T18:24:30.184Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1226d2d4175dcbf43cc7-f5a12365b4b8e952a9d8",
+              "file": "e2e/grafismo/emenda.spec.ts",
+              "line": 64,
+              "column": 7
+            },
+            {
+              "title": "ocupa toda a área destinada · 390",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-1440",
+                  "projectName": "chromium-1440",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23360,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-28T18:24:43.352Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1226d2d4175dcbf43cc7-28dfac1361f7e08b7eb6",
+              "file": "e2e/grafismo/emenda.spec.ts",
+              "line": 107,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-28T18:24:28.943Z",
+    "duration": 38366.564,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

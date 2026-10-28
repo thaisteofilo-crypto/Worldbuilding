@@ -74,11 +74,12 @@ test.describe("IDV-01 tokens (estático)", () => {
       .filter((v) => !/^(color|radius|shadow|text|font|breakpoint)-/.test(v) || !new RegExp(`--${v}\\s*:`).test(css))
 
     // Cor literal: só app/globals.css, o espelho gerado e o gerador Doppler (2 exceções comentadas).
+    // rgb(...) só conta com número dentro: a função rgb(hex) de lib/grafismo/faixas.ts não é cor.
     const EXCECOES = ["app/globals.css", "lib/social/cores.ts", "lib/grafismo/base.ts"]
     const literais = arquivos
       .filter(([f]) => !EXCECOES.includes(f))
       .flatMap(([f, s]) =>
-        s.split("\n").flatMap((l, i) => (/^\s*(\*|\/\*|\/\/)/.test(l) ? [] : /(#[0-9a-f]{6}\b|#[0-9a-f]{3}\b|rgba?\(|hsla?\(|oklch\()/i.test(l.replace(/&#\d+;/g, "")) ? [`${f}:${i + 1}`] : [])),
+        s.split("\n").flatMap((l, i) => (/^\s*(\*|\/\*|\/\/)/.test(l) ? [] : /(#[0-9a-f]{6}\b|#[0-9a-f]{3}\b|(?<![\w$.])(rgba?|hsla?|oklch)\(\s*[\d.])/i.test(l.replace(/&#\d+;/g, "")) ? [`${f}:${i + 1}`] : [])),
       )
 
     // Raio e sombra: só rounded-{sm,md,lg,full,none} e shadow-{pill,float,sheet,none}.
@@ -99,7 +100,7 @@ test.describe("IDV-01 tokens (estático)", () => {
   })
 })
 
-const LEITOR = ["/", "/contos/amara", "/livro/01", "/mundo", "/personagens", "/galeria"]
+const LEITOR = ["/", "/contos/amara", "/livro/01", "/mundo", "/personagens", "/biblia/parte-03"]
 
 test.describe("IDV-01 header e gutter", () => {
   for (const url of LEITOR) {
@@ -168,7 +169,7 @@ test.describe("IDV-04 botões", () => {
 })
 
 test.describe("IDV-06 slots de imagem sem salto", () => {
-  for (const url of ["/", "/livro/01", "/contos/amara", "/personagens/temiku", "/galeria"]) {
+  for (const url of ["/", "/livro/01", "/contos/amara", "/personagens/temiku", "/mundo"]) {
     test(`CLS = 0 e alt presente em ${url}`, async ({ page }, info) => {
       await page.addInitScript(() => {
         ;(window as unknown as { __cls: number }).__cls = 0

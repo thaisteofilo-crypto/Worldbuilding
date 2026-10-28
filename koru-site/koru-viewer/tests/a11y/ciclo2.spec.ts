@@ -31,7 +31,7 @@ async function abrir(page: Page, rota: string) {
       if (tentativa >= 3 || !/ERR_ABORTED|detached|interrupted/i.test(String(e))) throw e
     }
   }
-  await page.waitForLoadState("networkidle").catch(() => {})
+  await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {})
 }
 
 const inertos = (page: Page) => page.evaluate(() => document.querySelectorAll("[inert]").length)

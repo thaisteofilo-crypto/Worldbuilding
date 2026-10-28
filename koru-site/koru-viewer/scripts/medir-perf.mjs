@@ -26,6 +26,8 @@ const ROTAS = process.env.ROTAS ? process.env.ROTAS.split(",") : [
   "/personagens/amara",
   "/mundo",
   "/entrar",
+  // /galeria saiu do site (decisão da autora); a 8ª rota é a das perguntas.
+  "/perguntas-ao-mundo",
 ]
 
 const PROIBIDOS = ["@tiptap", "react-md-editor", "mammoth", "@anthropic-ai", "framer-motion", "prosemirror"]
@@ -40,18 +42,30 @@ const mediana = (xs) => {
 
 const chrome = await chromeLauncher.launch({ chromeFlags: ["--headless=new", "--no-sandbox"] })
 const resultado = []
+const opcoes = {
+  port: chrome.port,
+  output: "json",
+  logLevel: "error",
+  formFactor: "mobile",
+  onlyCategories: ["performance", "accessibility", "best-practices"],
+}
 try {
+  // Aquecimento: a 1ª navegação de um Chrome novo costuma falhar com
+  // NO_NAVSTART, e as variantes de grafismo sob demanda são geradas na 1ª
+  // visita (depois ficam em cache). Nada disso entra na mediana.
+  for (const rota of ROTAS) {
+    await lighthouse(BASE + rota, { ...opcoes, onlyCategories: ["performance"] }).catch(() => null)
+  }
   for (const rota of ROTAS) {
     const runs = []
-    for (let i = 0; i < RODADAS; i++) {
-      const r = await lighthouse(BASE + rota, {
-        port: chrome.port,
-        output: "json",
-        logLevel: "error",
-        formFactor: "mobile",
-        onlyCategories: ["performance", "accessibility", "best-practices"],
-      })
+    for (let i = 0, tentativas = 0; i < RODADAS; i++) {
+      const r = await lighthouse(BASE + rota, opcoes)
       const lhr = r.lhr
+      // Rodada com erro de trace (NO_NAVSTART etc.) é repetida, não contada.
+      if (lhr.runtimeError && tentativas++ < 3) {
+        i--
+        continue
+      }
       const itens = lhr.audits["network-requests"]?.details?.items ?? []
       const js = itens.filter((x) => x.resourceType === "Script")
       const jsKB = js.reduce((t, x) => t + (x.transferSize ?? 0), 0) / 1024

@@ -75,6 +75,19 @@ async function pngDaPeca(
   return { png, etag }
 }
 
+const LARGURA_MINI = 360
+
+async function miniatura({ png, etag }: { png: ArrayBuffer; etag: string }): Promise<{ png: ArrayBuffer; etag: string }> {
+  const chave = etag.replace(/"$/, '-mini"')
+  const pronto = cache.get(chave)
+  if (pronto) return { png: pronto, etag: chave }
+  const sharp = (await import("sharp")).default
+  const buf = await sharp(Buffer.from(png)).resize({ width: LARGURA_MINI }).webp({ quality: 82 }).toBuffer()
+  const mini = buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength) as ArrayBuffer
+  guardar(chave, mini)
+  return { png: mini, etag: chave }
+}
+
 /** Resposta HTTP da rota /og. */
 export async function respostaPeca(
   req: Request,
@@ -88,10 +101,14 @@ export async function respostaPeca(
   const frase = fraseFinal(peca, url.searchParams.get("frase") ?? undefined)
   // `semcache` (só fora de produção): força um render novo, para os testes de determinismo e tempo a frio
   const semCache = process.env.NODE_ENV !== "production" && url.searchParams.has("semcache")
-  const { png, etag } = await pngDaPeca(formato, peca, frase, hostDoSite(url.host), { semCache })
+  const inteira = await pngDaPeca(formato, peca, frase, hostDoSite(url.host), { semCache })
+  // `mini` (SOC-02): miniatura WebP de 1/3 para a prévia do "Gerar post"; o PNG
+  // inteiro fica só para o download. Mesma peça, ~20× menos bytes.
+  const mini = url.searchParams.has("mini")
+  const { png, etag } = mini ? await miniatura(inteira) : inteira
 
   const headers: Record<string, string> = {
-    "Content-Type": "image/png",
+    "Content-Type": mini ? "image/webp" : "image/png",
     "Cache-Control": "public, max-age=3600, s-maxage=31536000, stale-while-revalidate=86400",
     ETag: etag,
   }

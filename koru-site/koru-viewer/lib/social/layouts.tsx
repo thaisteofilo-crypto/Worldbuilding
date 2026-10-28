@@ -22,15 +22,15 @@ import * as React from "react"
 
 import { coresDoPersonagem } from "@/lib/characters"
 import { dataUri } from "@/lib/grafismo/base"
-import { gerarGrafismo } from "@/lib/grafismo/faixas"
+import { ESTILOS, gerarGrafismo } from "@/lib/grafismo/faixas"
 import { estiloGrao } from "@/lib/grafismo/grao"
-import { grafismoDe } from "@/lib/grafismo/mapa"
 
+import { type Area, caixasDoCartaz } from "./caixas"
 import { HEX } from "./cores"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "9"
+export const VERSAO_LAYOUT = "10"
 
 const PAPEL = HEX.paper
 const TINTA = HEX.ink
@@ -41,9 +41,6 @@ function corDaBolinha(peca: Peca): string {
   const token = dot ? /--color-([a-z0-9-]+)/.exec(dot)?.[1] : null
   return (token && (HEX as Record<string, string>)[token]) || TINTA
 }
-
-/** Zonas seguras do story (SOC-01). */
-const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
 
 /* ─── Medida de texto ────────────────────────────────────────────── */
 
@@ -211,7 +208,8 @@ function Circulo({ diametro, cor, children }: { diametro: number; cor: string; c
 }
 
 function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }) {
-  const g = grafismoDe(peca.chave)
+  // número do estilo da série Faixas (1–6), sorteado pelo hash da chave
+  const nEstilo = ESTILOS.indexOf(gerarGrafismo({ slug: peca.chave }).estilo) + 1
   const d = Math.round(corpo * 2.6)
   const obra = nomeObra(peca)
   // "Korú · Bíblia" + "Bíblia" repetia o nome; o dado só entra se acrescenta algo
@@ -249,7 +247,7 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
           {/* bolinha da cor do personagem (fio de tinta: o branco de Oruku some no papel) */}
           <div style={{ width: d * 0.34, height: d * 0.34, borderRadius: 999, background: corDaBolinha(peca), border: `2px solid ${cor}` }} />
         </Circulo>
-        <Circulo diametro={d} cor={cor}>{`${g.modelo}/8`}</Circulo>
+        <Circulo diametro={d} cor={cor}>{`${nEstilo}/${ESTILOS.length}`}</Circulo>
       </div>
     </div>
   )
@@ -326,50 +324,7 @@ function Cartaz({
   )
 }
 
-interface Area {
-  x: number
-  y: number
-  w: number
-  h: number
-}
-
-interface Caixas {
-  grafismo: Area
-  texto: { x: number; y: number; largura: number; altura: number }
-}
-
-/**
- * Onde ficam o grafismo e o texto em cada formato (exportado para o teste
- * e2e conferir que nenhuma palavra lida cai sobre o grafismo).
- */
-export function caixasDoCartaz(formato: FormatoPeca): Caixas {
-  const { largura: W, altura: H } = FORMATOS[formato]
-  if (formato === "og") {
-    // OG: grafismo à esquerda, altura toda e sangrando as bordas; texto à direita.
-    const w = Math.round(W * 0.44)
-    const x0 = w + 48
-    return { grafismo: { x: 0, y: 0, w, h: H }, texto: { x: x0, y: 48, largura: W - x0 - 48, altura: H - 96 } }
-  }
-  if (formato === "story") {
-    // story: o grafismo é um bloco de largura total no alto; o texto fica na zona segura
-    const { base, lateral } = ZONA_STORY
-    const h = 1100
-    const y0 = h + 56
-    return {
-      grafismo: { x: 0, y: 0, w: W, h },
-      // 16px de respiro: o contorno dos círculos não encosta na borda da zona
-      texto: { x: lateral, y: y0, largura: W - lateral * 2, altura: H - base - y0 - 16 },
-    }
-  }
-  // feed 1080×1350: grafismo de largura total no alto, texto embaixo com margem de 68px (SOC-01)
-  const h = 700
-  const pad = 68
-  const y0 = h + 48
-  return {
-    grafismo: { x: 0, y: 0, w: W, h },
-    texto: { x: pad, y: y0, largura: W - pad * 2, altura: H - y0 - pad },
-  }
-}
+export { caixasDoCartaz }
 
 /** Árvore JSX da peça para `new ImageResponse(...)`. */
 export function composicao(formato: FormatoPeca, peca: Peca, frase: string | null) {
