@@ -55,7 +55,8 @@ const AMOSTRAS: { alt: string; tags: string[] }[] = [
 function amostras(): Galeria {
   const imagens = AMOSTRAS.map((a, i) => ({
     nome: `amostra-${i + 1}`,
-    url: `/galeria/amostra/${i + 1}`,
+    // Capa Doppler com grão, variação própria por amostra (IDV-05, MUN-04).
+    url: `/grafismo/galeria/amostra-${i + 1}.svg`,
     alt: a.alt,
     tags: a.tags,
   }))

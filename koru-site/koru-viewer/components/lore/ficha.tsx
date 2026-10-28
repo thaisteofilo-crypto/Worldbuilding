@@ -18,6 +18,7 @@ import { Button } from "@/components/ui/button"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { FICHAS, type Ficha as DadosFicha } from "@/components/lore/fichas"
+import { VoltarAoTexto } from "@/components/lore/voltar-ao-texto"
 
 interface FichaProps {
   ficha: DadosFicha
@@ -25,6 +26,8 @@ interface FichaProps {
   imagem: ImagemObra | null
   /** Existe conto publicado deste personagem. */
   temConto: boolean
+  /** Leitura de onde a ficha foi aberta (?de=), já validada; mostra "Voltar ao texto". */
+  de?: string | null
 }
 
 function Capa({ ficha, imagem }: Pick<FichaProps, "ficha" | "imagem">) {
@@ -70,7 +73,7 @@ function Detalhe({ rotulo, children }: { rotulo: string; children: ReactNode }) 
   )
 }
 
-export function Ficha({ ficha, imagem, temConto }: FichaProps) {
+export function Ficha({ ficha, imagem, temConto, de }: FichaProps) {
   const idNome = `ficha-${ficha.slug}`
   return (
     <article
@@ -88,6 +91,7 @@ export function Ficha({ ficha, imagem, temConto }: FichaProps) {
         </div>
 
         <div className="flex flex-col gap-4 px-[18px] pb-8 pt-6 md:col-span-6 md:col-start-7 md:px-0 md:pb-10 md:pt-6">
+          {de && <VoltarAoTexto de={de} />}
           <h1 id={idNome} className="flex items-center gap-3 font-serif text-title font-medium md:text-title-lg">
             <CharacterDot personagem={ficha.slug} label={ficha.nome} decorativa />
             {ficha.nome}

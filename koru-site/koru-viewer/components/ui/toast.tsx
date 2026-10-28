@@ -40,12 +40,14 @@ export function Toaster() {
 type OpcoesToast = Omit<ExternalToast, "action"> & {
   /** Mostra o botão "Desfazer" e chama esta função se tocado. */
   desfazer?: () => void
+  /** Mostra o botão "Tentar de novo" (erros, HEU-05) e chama esta função se tocado. */
+  tentarDeNovo?: () => void
 }
 
-function comDesfazer({ desfazer, ...opcoes }: OpcoesToast = {}): ExternalToast {
-  return desfazer
-    ? { ...opcoes, action: { label: "Desfazer", onClick: () => desfazer() } }
-    : opcoes
+function comDesfazer({ desfazer, tentarDeNovo, ...opcoes }: OpcoesToast = {}): ExternalToast {
+  if (desfazer) return { ...opcoes, action: { label: "Desfazer", onClick: () => desfazer() } }
+  if (tentarDeNovo) return { ...opcoes, action: { label: "Tentar de novo", onClick: () => tentarDeNovo() } }
+  return opcoes
 }
 
 /** API de avisos em português. Mensagens curtas, sem código de erro. */

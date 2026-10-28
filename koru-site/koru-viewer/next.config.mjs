@@ -78,6 +78,13 @@ const nextConfig = {
   turbopack: {
     root: __dirname,
   },
+  // Índices sem página própria levam à seção do Mundo (MUN-03).
+  async redirects() {
+    return [
+      { source: "/biblia", destination: "/mundo#biblia", permanent: false },
+      { source: "/personagens", destination: "/mundo#personagens", permanent: false },
+    ]
+  },
   async headers() {
     const securityHeaders = [
       {

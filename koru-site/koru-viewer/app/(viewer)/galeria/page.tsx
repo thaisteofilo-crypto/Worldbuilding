@@ -1,6 +1,9 @@
 import type { Metadata } from "next"
 
-import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
+import Link from "next/link"
+import { EstadoVazio } from "@/components/ui/estado-vazio"
+import { Button } from "@/components/ui/button"
+import { getImagem } from "@/lib/data/images"
 import { getGaleria } from "@/components/galeria/dados"
 import { Galeria } from "@/components/galeria/galeria"
 
@@ -27,10 +30,15 @@ export default async function GaleriaPage() {
         <p className="font-serif text-obra">Cenas do Akwu.</p>
       </header>
       {imagens.length === 0 ? (
-        <div className="flex flex-col items-center gap-6 py-10 text-center">
-          <IlustracaoSlot nome="vazio" alt="" className="max-w-[480px]" />
-          <p className="font-serif text-obra">Nenhuma cena na galeria ainda.</p>
-        </div>
+        <EstadoVazio
+          frase="Nenhuma cena na galeria ainda."
+          imagem={await getImagem("slot-vazio", "home")}
+          acao={
+            <Button asChild variant="secundaria" className="w-full md:w-auto">
+              <Link href="/mundo">Ir ao Mundo</Link>
+            </Button>
+          }
+        />
       ) : (
         <Galeria imagens={imagens} tags={tags} />
       )}

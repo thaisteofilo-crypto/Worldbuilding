@@ -108,8 +108,8 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
           "grid-cols-[1fr_auto_1fr]"
         )}
       >
-        {/* Esquerda: menu (celular, ou sempre no compacto) + marca no desktop */}
-        <div className="flex items-center gap-3">
+        {/* Esquerda: menu (celular, ou sempre no compacto) + porta atual no compacto */}
+        <div className="col-start-1 row-start-1 flex items-center gap-3">
           <MenuSheet
             trigger={
               <button
@@ -124,42 +124,48 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
               </button>
             }
           />
-          <Marca className={cn("hidden", !compacto && "md:inline-flex")} />
+          {compacto && <PortaCompacta pathname={pathname} />}
         </div>
 
-        {/* Centro: marca (celular e compacto) ou as 3 portas (desktop) */}
-        <div className="flex justify-center">
-          <Marca className={cn(!compacto && "md:hidden")} />
-          {!compacto && (
-            <nav aria-label="Principal" className="hidden md:block">
-              <ul className="flex items-center gap-[23px]">
-                {PORTAS.map((p) => {
-                  const ativo = portaAtual(pathname, p.prefixo)
-                  return (
-                    <li key={p.href}>
-                      <Link
-                        href={p.href}
-                        aria-current={ativo ? "page" : undefined}
-                        className={cn(
-                          "group relative isolate inline-flex min-h-11 items-center px-1 text-nav",
-                          ativo &&
-                            "underline decoration-1 underline-offset-[6px] before:absolute before:inset-x-[-10px] before:inset-y-[7px] before:-z-10 before:rounded-sm before:border before:border-mist-200 before:bg-tint"
-                        )}
-                      >
-                        <span className="inline-block transition-transform duration-300 ease-[ease] group-hover:[transform:skewX(-8deg)]">
-                          {p.rotulo}
-                        </span>
-                      </Link>
-                    </li>
-                  )
-                })}
-              </ul>
-            </nav>
+        {/* Marca: uma só (centro no celular e no compacto; esquerda no desktop padrão) */}
+        <Marca
+          atual={pathname === "/"}
+          className={cn(
+            "col-start-2 row-start-1 justify-self-center",
+            !compacto && "md:col-start-1 md:justify-self-start"
           )}
-        </div>
+        />
+
+        {/* Centro: as 3 portas (desktop, modo padrão) */}
+        {!compacto && (
+          <nav aria-label="Principal" className="col-start-2 row-start-1 hidden justify-self-center md:block">
+            <ul className="flex items-center gap-[23px]">
+              {PORTAS.map((p) => {
+                const ativo = portaAtual(pathname, p.prefixo)
+                return (
+                  <li key={p.href}>
+                    <Link
+                      href={p.href}
+                      aria-current={ativo ? "page" : undefined}
+                      className={cn(
+                        "group relative isolate inline-flex min-h-11 items-center px-1 text-nav",
+                        ativo &&
+                          "underline decoration-1 underline-offset-[6px] before:absolute before:inset-x-[-10px] before:inset-y-[7px] before:-z-10 before:rounded-sm before:border before:border-mist-200 before:bg-tint"
+                      )}
+                    >
+                      <span className="inline-block transition-transform duration-300 ease-[ease] group-hover:[transform:skewX(-8deg)]">
+                        {p.rotulo}
+                      </span>
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </nav>
+        )}
 
         {/* Direita: 1 ação de conta */}
-        <div className="flex justify-end">
+        <div className="col-start-3 row-start-1 flex justify-end">
           {conta ? (
             <Link
               href="/entrar"
@@ -185,11 +191,33 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
   )
 }
 
-function Marca({ className }: { className?: string }) {
+/** Porta atual nas leituras (compacto): Livro, Contos ou Mundo, com aria-current. */
+function PortaCompacta({ pathname }: { pathname: string }) {
+  const porta = PORTAS.find((p) => portaAtual(pathname, p.prefixo))
+  if (!porta) return null
+  return (
+    <nav aria-label="Principal">
+      <Link
+        href={porta.href}
+        aria-current="page"
+        className="inline-flex min-h-11 items-center px-1 text-ui font-bold underline decoration-1 underline-offset-[6px]"
+      >
+        {porta.rotulo}
+      </Link>
+    </nav>
+  )
+}
+
+function Marca({ className, atual }: { className?: string; atual?: boolean }) {
   return (
     <Link
       href="/"
-      className={cn("inline-flex min-h-11 items-center font-display text-[1.5rem] leading-none tracking-tight", className)}
+      aria-current={atual ? "page" : undefined}
+      className={cn(
+        "inline-flex min-h-11 items-center font-display text-[1.5rem] leading-none tracking-tight",
+        atual && "font-bold",
+        className
+      )}
     >
       KORÚ
       <span className="sr-only"> · início</span>

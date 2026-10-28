@@ -44,7 +44,7 @@ export function ListaConversas({ conversas }: { conversas: Conversa[] }) {
         },
       })
     } catch (e) {
-      toast.erro((e as Error).message)
+      toast.erro((e as Error).message, { tentarDeNovo: () => void alternar(c) })
     }
   }
 

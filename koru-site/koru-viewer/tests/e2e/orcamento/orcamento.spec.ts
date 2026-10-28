@@ -112,6 +112,16 @@ async function abrirPainelSeMobile(page: Page, t: Contador) {
 
 /* ─── Leitora ─────────────────────────────────────────────────────── */
 
+/** Índice do primeiro parágrafo do texto visível abaixo do cabeçalho. */
+async function paragrafoNoTopo(page: Page): Promise<number> {
+  return page.evaluate(() => {
+    const ps = Array.from(document.querySelectorAll<HTMLElement>('p[id^="p-"]'))
+    const header = document.querySelector<HTMLElement>('[data-slot="site-header"]')
+    const limite = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0
+    return ps.findIndex((p) => p.getBoundingClientRect().bottom > limite)
+  })
+}
+
 test.describe("Leitora", () => {
   test("1 · primeira leitura até o 1º parágrafo do cap. 1", async ({ page }) => {
     await page.goto("/")
@@ -216,6 +226,8 @@ test.describe("Leitora", () => {
   test("9 · ficha de um personagem citado no texto", async ({ page }) => {
     await abrirLeitura(page, "/contos/amara")
     await rolarAte(page, 8)
+    await page.waitForTimeout(300)
+    const antes = await paragrafoNoTopo(page)
     await medir(page, 9, "personagem citado", { mobile: 2, desktop: 2 }, async (t) => {
       await abrirPainelSeMobile(page, t)
       const lista = painel(page).locator('[data-slot="neste-conto"]')
@@ -223,6 +235,12 @@ test.describe("Leitora", () => {
       await t.tocar(lista.getByRole("link").first())
     })
     await page.waitForURL(/\/personagens\//)
+    // MUN-01: voltar devolve o mesmo ponto da leitura (desvio ≤ 1 parágrafo).
+    await page.goBack()
+    await page.waitForURL(/\/contos\/amara/)
+    await page.waitForTimeout(800)
+    const depois = await paragrafoNoTopo(page)
+    expect(Math.abs(depois - antes)).toBeLessThanOrEqual(1)
   })
 
   test("10 · ficha de qualquer personagem a partir da home", async ({ page }) => {

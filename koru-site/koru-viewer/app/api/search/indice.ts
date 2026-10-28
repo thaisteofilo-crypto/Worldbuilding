@@ -261,9 +261,10 @@ export function buscar(consulta: string, publicados: ReadonlySet<string>): Respo
     grupos.set(d.grupo, g)
   }
 
-  // Grupos na ordem do melhor resultado de cada um.
+  // Grupos na ordem fixa da especificação (MUN-06): Livro, Contos, Mundo.
+  const ORDEM: IdGrupoBusca[] = ["livro", "contos", "mundo"]
   const lista: GrupoBusca[] = [...grupos.entries()]
-    .sort((a, b) => b[1].melhor - a[1].melhor)
+    .sort((a, b) => ORDEM.indexOf(a[0]) - ORDEM.indexOf(b[0]))
     .map(([id, g]) => ({ id, rotulo: ROTULOS[id], itens: g.itens }))
 
   return { consulta, grupos: lista }

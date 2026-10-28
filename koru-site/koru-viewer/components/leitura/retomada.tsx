@@ -16,13 +16,18 @@ import * as React from "react"
 import { cn } from "@/lib/utils"
 import { getProgresso, salvarProgresso } from "@/lib/data/progress"
 import {
+  chegouPeloHistorico,
   deveRetomar,
   gravarProgressoLocal,
+  gravarVolta,
+  lerVolta,
+  type PontoVolta,
   lerProgressoLocal,
   maisRecente,
   novoProgresso,
 } from "@/lib/reading/progresso-local"
 import {
+  alturaDoTopo,
   assinarLeitura,
   lerEstadoLeitura,
   paragrafosDoTexto,
@@ -36,6 +41,24 @@ import styles from "@/components/leitura/leitura.module.css"
 const PARADO_MS = 5000
 const SERVIDOR_MS = 15000
 const AVISO_MS = 3000
+
+/** Rola até o ponto de volta: o mesmo parágrafo, na mesma altura da tela. */
+function aplicarVolta(v: PontoVolta) {
+  const el = v.paragrafo ? document.getElementById(v.paragrafo) : null
+  const topo = el ? el.getBoundingClientRect().top + window.scrollY - v.deslocamento : v.y
+  window.scrollTo({ top: Math.max(0, topo), behavior: "instant" as ScrollBehavior })
+}
+
+/** Ponto de volta atual: o primeiro parágrafo visível abaixo do cabeçalho. */
+function pontoAtual(): Omit<PontoVolta, "em"> {
+  const limite = Math.max(alturaDoTopo(), 0)
+  const el = paragrafosDoTexto().find((p) => p.getBoundingClientRect().bottom > limite)
+  return {
+    paragrafo: el?.id ?? null,
+    deslocamento: el ? el.getBoundingClientRect().top : 0,
+    y: window.scrollY,
+  }
+}
 
 export function Retomada({ slug }: { slug: string }) {
   const [aviso, setAviso] = React.useState<"visivel" | "saindo" | null>(null)
@@ -68,6 +91,25 @@ export function Retomada({ slug }: { slug: string }) {
     aplicarEscalaSalva()
     const local = lerProgressoLocal(slug)
     definirRetomadaAudio(slug, local?.audioT ?? null)
+
+    // Voltou pelo histórico (ex.: da ficha): mesmo ponto, sem aviso (MUN-01).
+    const volta = chegouPeloHistorico() ? lerVolta(window.location.pathname) : null
+    if (volta) {
+      const reaplicar = () => {
+        if (vivo && !rolouSozinha) aplicarVolta(volta)
+      }
+      aplicarVolta(volta)
+      requestAnimationFrame(reaplicar)
+      // Fontes e o fade da troca de página mudam a métrica: realinha.
+      document.fonts?.ready.then(reaplicar)
+      timers.push(window.setTimeout(reaplicar, 120), window.setTimeout(reaplicar, 400))
+      return () => {
+        vivo = false
+        timers.forEach(clearTimeout)
+        gestos.forEach((g) => window.removeEventListener(g, marcarRolagem))
+      }
+    }
+
     const comAncora = Boolean(window.location.hash)
     let retomou = false
     if (!comAncora && deveRetomar(local)) retomou = irPara(local)
@@ -90,6 +132,32 @@ export function Retomada({ slug }: { slug: string }) {
       vivo = false
       timers.forEach(clearTimeout)
       gestos.forEach((g) => window.removeEventListener(g, marcarRolagem))
+    }
+  }, [slug])
+
+  // Ponto de volta (MUN-01): gravado ao rolar e na saída, antes do DOM sair.
+  React.useLayoutEffect(() => {
+    const caminho = window.location.pathname
+    let quadro = 0
+    let espera: number | undefined
+    const gravar = () => gravarVolta(caminho, pontoAtual())
+    const aoRolar = () => {
+      window.clearTimeout(espera)
+      espera = window.setTimeout(() => {
+        quadro = requestAnimationFrame(gravar)
+      }, 150)
+    }
+    // Clique em link: grava antes de a navegação trocar a página.
+    const aoClicar = (e: MouseEvent) => {
+      if ((e.target as Element | null)?.closest?.("a[href]")) gravar()
+    }
+    window.addEventListener("scroll", aoRolar, { passive: true })
+    document.addEventListener("click", aoClicar, true)
+    return () => {
+      window.clearTimeout(espera)
+      cancelAnimationFrame(quadro)
+      window.removeEventListener("scroll", aoRolar)
+      document.removeEventListener("click", aoClicar, true)
     }
   }, [slug])
 

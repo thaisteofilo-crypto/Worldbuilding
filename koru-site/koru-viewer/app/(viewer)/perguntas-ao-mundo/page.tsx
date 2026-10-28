@@ -5,6 +5,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { SectionHeader } from "@/components/koru/section-header"
 import { getPerguntasPublicas } from "@/components/perguntas/dados"
 import { Pergunte } from "@/components/perguntas/pergunte"
+import { EstadoVazio } from "@/components/ui/estado-vazio"
+import { Button } from "@/components/ui/button"
 
 /*
  * Perguntas ao mundo (P3, MUN-05). No topo, o campo "Pergunte ao mundo".
@@ -39,9 +41,18 @@ export default async function PerguntasAoMundoPage({ searchParams }: Props) {
         <section aria-labelledby="ja-perguntaram">
           <SectionHeader id="ja-perguntaram" titulo="Já perguntaram" />
           {itens.length === 0 ? (
-            <p className="py-10 font-serif text-obra">
-              {pagina === 1 ? "O Bomi Veh ainda não recebeu perguntas." : "Não há mais perguntas por aqui."}
-            </p>
+            pagina === 1 ? (
+              <EstadoVazio frase="O Bomi Veh ainda não recebeu perguntas." />
+            ) : (
+              <EstadoVazio
+                frase="Não há mais perguntas por aqui."
+                acao={
+                  <Button asChild variant="secundaria" className="w-full md:w-auto">
+                    <Link href="/perguntas-ao-mundo">Voltar à primeira página</Link>
+                  </Button>
+                }
+              />
+            )
           ) : (
             <Accordion>
               {itens.map((p) => (

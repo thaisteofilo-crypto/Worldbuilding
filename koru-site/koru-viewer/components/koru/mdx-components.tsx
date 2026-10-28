@@ -57,6 +57,52 @@ function resolverHref(href: string | undefined): string {
   return destino
 }
 
+const classeH3 =
+  "mb-6 mt-20 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
+const classeH4 = "mb-3 mt-12 font-sans text-ui font-bold"
+
+/**
+ * Quando o texto não tem # nem ## depois do título (ex.: bíblia parte-03),
+ * os ### viram <h2> e os #### viram <h3>, com a mesma aparência: nada de
+ * pular do h1 da página para um h3 (MUN-03, axe heading-order).
+ */
+export const niveisSubidos: MDXComponents = {
+  h3: ({ children }) => (
+    <h2 id={headingId(children)} className={classeH3}>
+      {children}
+    </h2>
+  ),
+  h4: ({ children }) => (
+    <h3 id={headingId(children)} className={classeH4}>
+      {children}
+    </h3>
+  ),
+}
+
+/** O texto MDX pula de nível (sem # ou ## fora de blocos de código)? */
+export function precisaSubirNiveis(conteudo: string): boolean {
+  const semCodigo = conteudo.replace(/```[\s\S]*?```/g, "")
+  return !/^#{1,2}\s/m.test(semCodigo) && /^#{3}\s/m.test(semCodigo)
+}
+
+/**
+ * Subtítulo em ### antes do primeiro # ou ## (ex.: glossário de lugares)
+ * pularia do h1 da página para um h3: vira linha em negrito (MUN-03).
+ */
+export function subtitulosSemNivel(conteudo: string): string {
+  if (precisaSubirNiveis(conteudo)) return conteudo
+  const linhas = conteudo.split(/\r?\n/)
+  let emCodigo = false
+  for (let i = 0; i < linhas.length; i++) {
+    if (linhas[i].trimStart().startsWith("```")) emCodigo = !emCodigo
+    if (emCodigo) continue
+    if (/^#{1,2}\s/.test(linhas[i])) break
+    const m = /^#{3,6}\s+(.+?)\s*#*\s*$/.exec(linhas[i])
+    if (m) linhas[i] = `**${m[1]}**`
+  }
+  return linhas.join("\n")
+}
+
 export const mdxComponents: MDXComponents = {
   wrapper: MDXWrapper,
   GlossarioTermo,
@@ -130,11 +176,15 @@ export const mdxComponents: MDXComponents = {
     )
   },
   thead: ({ children }) => <thead>{children}</thead>,
-  th: ({ children }) => (
-    <th scope="col" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
-      {children}
-    </th>
-  ),
+  th: ({ children }) =>
+    // Cabeçalho vazio (canto da tabela) vira célula comum: axe empty-table-header (MUN-03).
+    extractText(children).trim() ? (
+      <th scope="col" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
+        {children}
+      </th>
+    ) : (
+      <td className="border-b-2 border-ink px-3 pb-1.5 pt-2" />
+    ),
   td: ({ children }) => (
     // Links sozinhos na célula (ex.: "Parte 01") precisam de alvo ≥ 44px (A11Y-01).
     <td className="border-b border-ink px-3 py-3 align-top leading-[1.45] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">

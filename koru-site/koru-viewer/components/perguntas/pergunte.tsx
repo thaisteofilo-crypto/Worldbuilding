@@ -63,6 +63,7 @@ export function Pergunte() {
   const [enviando, setEnviando] = React.useState(false)
   const [erro, setErro] = React.useState<string | null>(null)
   const idCampo = React.useId()
+  const formRef = React.useRef<HTMLFormElement>(null)
 
   async function enviar(e: React.FormEvent) {
     e.preventDefault()
@@ -111,7 +112,7 @@ export function Pergunte() {
 
   return (
     <div data-slot="pergunte" className="flex flex-col gap-4">
-      <form onSubmit={enviar} className="flex flex-col gap-2">
+      <form ref={formRef} onSubmit={enviar} className="flex flex-col gap-2">
         <Label htmlFor={idCampo} className="font-sans text-ui font-bold">
           Pergunte ao mundo
         </Label>
@@ -132,6 +133,17 @@ export function Pergunte() {
             Enviar
           </Button>
         </div>
+        {/* Toda mensagem de erro traz a próxima ação (HEU-01, HEU-05). */}
+        {erro && !enviando && (
+          <Button
+            type="button"
+            variant="secundaria"
+            onClick={() => formRef.current?.requestSubmit()}
+            className="w-full self-start sm:w-auto"
+          >
+            Tentar de novo
+          </Button>
+        )}
       </form>
 
       {conversa.length > 0 && (

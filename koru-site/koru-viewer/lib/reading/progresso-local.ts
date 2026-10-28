@@ -91,3 +91,70 @@ export function novoProgresso(
     atualizadoEm: new Date().toISOString(),
   }
 }
+
+/* ─── Volta ao ponto exato (MUN-01) ───────────────────────────────────
+ * Ao sair do texto para uma ficha (ou qualquer página) e voltar pelo
+ * histórico, a leitura volta ao mesmo parágrafo, na mesma altura da tela,
+ * qualquer que seja a fração lida (o "Continuar" de LEI-02 só vale de 3% a
+ * 95%; aqui é a volta imediata). Fica na sessionStorage, por caminho.
+ */
+
+const CHAVE_VOLTA = "koru:leitura:volta:v1"
+const VOLTA_MAX_MS = 30 * 60 * 1000
+const HISTORICO_MS = 4000
+
+export interface PontoVolta {
+  /** id do parágrafo no topo da tela (p-N), ou null. */
+  paragrafo: string | null
+  /** Distância do topo do parágrafo ao topo da janela, em px. */
+  deslocamento: number
+  /** scrollY no momento (reserva, se o parágrafo sumir). */
+  y: number
+  em: number
+}
+
+let ultimoHistorico = 0
+if (typeof window !== "undefined") {
+  window.addEventListener("popstate", () => {
+    ultimoHistorico = Date.now()
+  })
+  try {
+    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined
+    if (nav?.type === "back_forward") ultimoHistorico = Date.now()
+  } catch {
+    // Sem Navigation Timing: só o popstate conta.
+  }
+}
+
+/** A página atual foi aberta por voltar/avançar do navegador (há pouco)? */
+export function chegouPeloHistorico(): boolean {
+  return Date.now() - ultimoHistorico < HISTORICO_MS
+}
+
+function lerVoltas(): Record<string, PontoVolta> {
+  try {
+    const bruto = window.sessionStorage.getItem(CHAVE_VOLTA)
+    const dados = bruto ? (JSON.parse(bruto) as unknown) : null
+    return dados && typeof dados === "object" ? (dados as Record<string, PontoVolta>) : {}
+  } catch {
+    return {}
+  }
+}
+
+/** Grava o ponto de volta do caminho (ex.: "/contos/amara"). */
+export function gravarVolta(caminho: string, ponto: Omit<PontoVolta, "em">): void {
+  try {
+    const mapa = lerVoltas()
+    mapa[caminho] = { ...ponto, em: Date.now() }
+    window.sessionStorage.setItem(CHAVE_VOLTA, JSON.stringify(mapa))
+  } catch {
+    // Sem armazenamento: o voltar cai na rolagem padrão do navegador.
+  }
+}
+
+/** Ponto de volta recente (≤ 30 min) do caminho, ou null. */
+export function lerVolta(caminho: string): PontoVolta | null {
+  const p = lerVoltas()[caminho]
+  if (!p || typeof p.y !== "number" || typeof p.em !== "number") return null
+  return Date.now() - p.em <= VOLTA_MAX_MS ? p : null
+}

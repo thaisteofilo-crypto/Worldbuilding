@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Popover } from "radix-ui"
 
 import { cn } from "@/lib/utils"
@@ -37,9 +38,13 @@ function useDesktop(): boolean {
 }
 
 function VerNoMundo({ entrada }: { entrada: GlossaryEntry }) {
+  const pathname = usePathname()
+  const href = hrefNoMundo(entrada)
+  // Ficha aberta de uma leitura ganha "Voltar ao texto" (MUN-01).
+  const de = entrada.personagem && pathname ? `?de=${encodeURIComponent(pathname)}` : ""
   return (
     <Link
-      href={hrefNoMundo(entrada)}
+      href={`${href}${de}`}
       className="inline-flex min-h-11 items-center self-start text-ui font-medium underline underline-offset-4"
     >
       Ver no Mundo
@@ -137,9 +142,14 @@ export function GlossarioPainel({ entrada, gatilho }: GlossarioPainelProps) {
   )
 }
 
-/** Classe do termo marcado: só o sublinhado tracejado preto, sem mudar a cor. */
+/**
+ * Classe do termo marcado: só o sublinhado tracejado preto, sem mudar a cor.
+ * Alvo de toque ≥ 44px (IDV-04): padding vertical num elemento inline não
+ * mexe na altura da linha, mas aumenta a caixa clicável; o fundo fica
+ * recortado ao texto (bg-clip-content) para não invadir as linhas vizinhas.
+ */
 export const CLASSE_TERMO = cn(
-  "inline cursor-help appearance-none border-0 bg-transparent p-0 text-left font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
+  "inline cursor-help appearance-none border-0 bg-transparent bg-clip-content px-0 py-[11px] text-left font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
   "underline decoration-ink decoration-dashed decoration-1 underline-offset-[5px]",
   "hover:bg-mist-50 aria-expanded:bg-mist-100"
 )

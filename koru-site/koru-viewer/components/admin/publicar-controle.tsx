@@ -63,7 +63,7 @@ export function PublicarControle({
     if (antesDeMudar && !(await antesDeMudar())) return
     const r = await acaoEstado(slug, novo, em)
     if (!r.ok) {
-      toast.erro(r.erro)
+      toast.erro(r.erro, { tentarDeNovo: () => void mudar(novo, em, aviso) })
       return
     }
     const anterior = r.valor.anterior
@@ -104,7 +104,7 @@ export function PublicarControle({
   async function apagar() {
     const r = await acaoExcluir(slug)
     if (!r.ok) {
-      toast.erro(r.erro)
+      toast.erro(r.erro, { tentarDeNovo: () => void apagar() })
       return
     }
     setExcluir(false)
@@ -122,6 +122,11 @@ export function PublicarControle({
           <span className="sr-only">Estado: </span>
           <span className="font-bold">{rotuloEstado(estado, publicarEm)}</span>
         </p>
+        {estado === "no_ar" && (
+          <Button variant="secundaria" onClick={() => mudar("rascunho", null, "Saiu do ar.")}>
+            Tirar do ar
+          </Button>
+        )}
         <Sheet open={aberto} onOpenChange={(v) => (setAberto(v), v || setAgendando(false))}>
           <SheetTrigger asChild>
             <Button variant={publicavel ? "primaria" : "secundaria"}>{publicavel ? "Publicar" : "Opções"}</Button>
@@ -202,12 +207,58 @@ export function PublicarControle({
           </DialogHeader>
           <DialogFooter>
             <DialogClose asChild>
-              <Button variant="secundaria">Manter</Button>
+              {/* Foco inicial no botão seguro (HEU-03). */}
+              <Button variant="secundaria" autoFocus>
+                Manter
+              </Button>
             </DialogClose>
             <Button onClick={apagar}>Excluir “{titulo}”</Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>
     </div>
+  )
+}
+
+/**
+ * Controle direto na linha da lista (ADM-02): 1 toque publica ou tira do ar,
+ * e o aviso traz "Desfazer". Agendar e o resto ficam dentro do texto.
+ */
+export function PublicarRapido({ slug, titulo, estado }: { slug: string; titulo: string; estado: EstadoEditorial }) {
+  const router = useRouter()
+  const [ocupado, setOcupado] = React.useState(false)
+  if (estado === "arquivado" || estado === "agendado") return null
+  const noAr = estado === "no_ar"
+
+  async function trocar() {
+    setOcupado(true)
+    const r = await acaoEstado(slug, noAr ? "rascunho" : "no_ar", null)
+    setOcupado(false)
+    if (!r.ok) {
+      toast.erro(r.erro)
+      return
+    }
+    const anterior = r.valor.anterior
+    router.refresh()
+    toast.sucesso(noAr ? "Saiu do ar." : "Publicado.", {
+      desfazer: async () => {
+        const volta = await acaoEstado(slug, anterior, null)
+        if (!volta.ok) return toast.erro(volta.erro)
+        router.refresh()
+        toast.aviso("Desfeito.")
+      },
+    })
+  }
+
+  return (
+    <Button
+      variant="secundaria"
+      size="compacto"
+      disabled={ocupado}
+      onClick={trocar}
+      aria-label={`${noAr ? "Tirar do ar" : "Publicar"}: ${titulo}`}
+    >
+      {noAr ? "Tirar do ar" : "Publicar"}
+    </Button>
   )
 }

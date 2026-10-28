@@ -75,7 +75,7 @@ test.describe("MUN-03 · bíblia no esqueleto de leitura", () => {
       const tabelas = await page.locator("article table").evaluateAll((ts) =>
         ts.map((t) => {
           const r = t.parentElement
-          return Boolean(r?.matches('[role="region"][aria-label][tabindex="0"]'))
+          return Boolean(r?.matches('[role="group"][aria-label][tabindex="0"]'))
         })
       )
       expect(tabelas.every(Boolean)).toBe(true)

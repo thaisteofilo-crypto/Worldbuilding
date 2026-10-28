@@ -11,6 +11,7 @@
  */
 
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { useId } from "react"
 
 import { CORES_PERSONAGEM, type CharacterSlug } from "@/lib/characters"
@@ -23,6 +24,9 @@ interface NesteContoProps {
 
 export function NesteConto({ personagens }: NesteContoProps) {
   const id = useId()
+  const pathname = usePathname()
+  // A ficha recebe a leitura de origem e mostra "Voltar ao texto" (MUN-01).
+  const de = pathname ? `?de=${encodeURIComponent(pathname)}` : ""
   if (personagens.length === 0) return null
   return (
     <section aria-labelledby={id} data-slot="neste-conto" className="mt-6">
@@ -35,7 +39,7 @@ export function NesteConto({ personagens }: NesteContoProps) {
           return (
             <li key={slug} className="border-b border-mist-200">
               <Link
-                href={`/personagens/${slug}`}
+                href={`/personagens/${slug}${de}`}
                 className="group flex min-h-11 items-center gap-2.5 py-1.5 font-sans text-ui transition-colors duration-150 hover:bg-mist-50"
               >
                 <CharacterDot personagem={slug} label={nome} decorativa />

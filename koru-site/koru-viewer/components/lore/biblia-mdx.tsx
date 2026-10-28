@@ -41,8 +41,10 @@ function Tabela({ children }: { children?: React.ReactNode }) {
   const rotulo = nomes.length ? `Tabela: ${nomes.join(", ")}` : "Tabela"
   const larga = nomes.length >= 3
   return (
+    // role=group (não landmark): tabelas com o mesmo cabeçalho repetem o
+    // rótulo sem violar landmark-unique (MUN-03).
     <div
-      role="region"
+      role="group"
       aria-label={rotulo}
       tabIndex={0}
       data-tabela-biblia=""
@@ -58,11 +60,15 @@ export const bibliaMdx: MDXComponents = {
   thead: ({ children }) => <thead className="border-b-2 border-ink">{children}</thead>,
   tbody: ({ children }) => <tbody>{children}</tbody>,
   tr: ({ children }) => <tr className="border-b border-ink transition-colors duration-150 hover:bg-mist-50">{children}</tr>,
-  th: ({ children }) => (
-    <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-sans text-ui font-bold tracking-[0.06em]">
-      {children}
-    </th>
-  ),
+  th: ({ children }) =>
+    // Canto vazio da tabela vira <td>: axe empty-table-header (MUN-03).
+    texto(children).trim() ? (
+      <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-sans text-ui font-bold tracking-[0.06em]">
+        {children}
+      </th>
+    ) : (
+      <td className="px-3 pb-1.5 pt-0" />
+    ),
   // Links sozinhos na célula (ex.: "Parte 01") com alvo ≥ 44px (A11Y-01).
   td: ({ children }) => (
     <td className="px-3 py-3.5 align-top font-sans text-ui [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
