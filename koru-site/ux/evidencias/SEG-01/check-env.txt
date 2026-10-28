@@ -1,1 +1,1 @@
-env: 26 lidas no código, 26 no .env.example
+env: 28 lidas no código, 28 no .env.example
