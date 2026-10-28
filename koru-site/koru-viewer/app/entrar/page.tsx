@@ -65,14 +65,14 @@ export default async function EntrarPage({ searchParams }: { searchParams: Busca
       <main id="conteudo" tabIndex={-1} className="site-container pb-20 pt-8 md:pb-32 md:pt-14">
         <div className="mx-auto flex w-full max-w-[420px] flex-col">
           <IlustracaoSlot nome="entrar" alt="" proporcao={2} prioridade className="max-w-[320px]" />
-          <h1 className="mt-6 text-center font-serif text-title font-medium uppercase tracking-[0.04em] md:mt-8">
+          <h1 className="mt-6 font-serif text-title font-medium uppercase tracking-[0.04em] md:mt-8">
             {email ? "Sua conta" : criar ? "Criar conta" : "Entrar"}
           </h1>
           {email ? (
             <ContaPainel email={email} />
           ) : (
             <>
-              <p className="mt-3 text-center text-ui">
+              <p className="mt-3 text-ui">
                 É opcional: serve para guardar onde você parou, em qualquer aparelho.
               </p>
               <EntrarForm criar={criar} destino={destino} erroInicial={erroInicial} />

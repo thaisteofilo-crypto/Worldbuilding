@@ -10,7 +10,7 @@ export function tituloCurto(obra: Obra): string {
   return obra.tipo === "conto" ? obra.titulo.split(" · ")[0] : obra.titulo
 }
 
-/** Forma da obra: "O Livro", "Conto de origem", "Bíblia", "Personagens, bíblia e galeria". */
+/** Forma da obra: "O Livro", "Conto de origem", "Bíblia", "Personagens e bíblia". */
 export function formaDe(obra: Obra): string {
   switch (obra.tipo) {
     case "capitulo":
@@ -23,7 +23,7 @@ export function formaDe(obra: Obra): string {
     case "biblia":
       return "Bíblia"
     case "mundo":
-      return "Personagens, bíblia e galeria"
+      return "Personagens e bíblia"
   }
 }
 

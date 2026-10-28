@@ -25,7 +25,6 @@ const ROTAS = [
   "/biblia/parte-01",
   "/personagens/amara",
   "/mundo",
-  "/galeria",
   "/entrar",
 ]
 

@@ -4,8 +4,8 @@
  * Menu do leitor (P4, NAV-01). Assinatura congelada: `MenuSheet({ trigger })`.
  *
  * Sheet #1C1C1C que sobe da base com raio de 24px (05 §9.1, nav-mobile-open):
- * busca no topo, 3 grupos e 7 itens (Ler · Mundo · Conta), links grandes
- * centralizados, item atual em negrito entre duas bolinhas brancas e com
+ * busca no topo, 2 grupos (Ler: Bíblia · Contos · Livro; Conta), links grandes
+ * alinhados à esquerda, item atual em negrito com uma bolinha branca e com
  * aria-current="page". Ao tocar no campo, o sheet vira a tela de busca
  * inteira (sem os grupos) para o teclado não cobrir nada; esvaziar o campo
  * devolve o menu. A partir de 768px o sheet vira um painel à direita.
@@ -38,17 +38,9 @@ const GRUPOS_MENU: readonly { titulo: string; itens: readonly ItemMenu[] }[] = [
   {
     titulo: "Ler",
     itens: [
-      { href: "/livro/01", rotulo: "Livro", prefixos: ["/livro"] },
+      { href: "/mundo", rotulo: "Bíblia", prefixos: ["/mundo", "/biblia", "/personagens"] },
       { href: "/contos/amara", rotulo: "Contos", prefixos: ["/contos"] },
-    ],
-  },
-  {
-    titulo: "Mundo",
-    itens: [
-      { href: "/mundo#personagens", rotulo: "Personagens", prefixos: ["/mundo", "/personagens"] },
-      { href: "/biblia/manifesto", rotulo: "Bíblia", prefixos: ["/biblia"] },
-      { href: "/galeria", rotulo: "Galeria", prefixos: ["/galeria"] },
-      { href: "/perguntas-ao-mundo", rotulo: "Perguntar", prefixos: ["/perguntas-ao-mundo"] },
+      { href: "/livro/01", rotulo: "Livro", prefixos: ["/livro"] },
     ],
   },
   {
@@ -120,7 +112,7 @@ export function MenuSheet({ trigger, abertoInicial = false }: MenuSheetProps) {
         </div>
 
         {!buscando && (
-          <nav ref={navRef} aria-label="Menu" className="flex flex-1 flex-col justify-center gap-8 px-[18px] pb-6 pt-10 text-center">
+          <nav ref={navRef} aria-label="Menu" className="flex flex-1 flex-col justify-center gap-8 px-[18px] pb-6 pt-10">
             {GRUPOS_MENU.map((grupo) => (
               <div key={grupo.titulo} role="group" aria-label={grupo.titulo}>
                 <ul className="flex flex-col items-stretch text-paper">
@@ -128,24 +120,21 @@ export function MenuSheet({ trigger, abertoInicial = false }: MenuSheetProps) {
                     const ativo = itemAtual(pathname, item.prefixos)
                     const rotulo = item.href === "/entrar" && conta ? "Sua conta" : item.rotulo
                     return (
-                      <li key={item.href} className="relative flex justify-center">
+                      <li key={item.href} className="relative flex justify-start">
                         {ativo && (
-                          <span aria-hidden="true" className="absolute left-3 top-1/2 size-3 -translate-y-1/2 rounded-full bg-paper" />
+                          <span aria-hidden="true" className="absolute left-3 top-1/2 size-2.5 -translate-y-1/2 rounded-full bg-paper" />
                         )}
                         <Link
                           href={item.href}
                           aria-current={ativo ? "page" : undefined}
                           onClick={() => mudar(false)}
                           className={cn(
-                            "inline-flex min-h-11 items-center px-3 text-nav-sheet",
+                            "inline-flex min-h-11 items-center pl-8 pr-3 text-nav-sheet",
                             ativo && "font-bold"
                           )}
                         >
                           {rotulo}
                         </Link>
-                        {ativo && (
-                          <span aria-hidden="true" className="absolute right-3 top-1/2 size-3 -translate-y-1/2 rounded-full bg-paper" />
-                        )}
                       </li>
                     )
                   })}

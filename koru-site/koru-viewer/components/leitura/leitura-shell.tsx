@@ -28,6 +28,7 @@ import { CapaLeitura } from "@/components/leitura/capa-leitura"
 import { getImagem } from "@/lib/data/images"
 import { RotuloObra, personagemDaObra } from "@/components/leitura/rotulo-capitulo"
 import { PainelLeitura } from "@/components/leitura/painel-leitura"
+import { DicaMundo } from "@/components/mundo/dica-mundo"
 import { CromoLeitura } from "@/components/leitura/cromo-leitura"
 import styles from "@/components/leitura/leitura.module.css"
 
@@ -104,13 +105,14 @@ export async function LeituraShell({
     >
       {capa && <CapaLeitura obra={obra} slot={slot} imagem={imagemSlot} />}
 
-      <header className="site-container pb-9 pt-7 text-center lg:pb-16 lg:pt-14">
+      <header className="site-container pb-9 pt-7 lg:pb-16 lg:pt-14">
+        {obra.tipo !== "biblia" && obra.tipo !== "mundo" && <DicaMundo />}
         <RotuloObra obra={obra} />
-        <h1 className="mx-auto mt-3 max-w-[18ch] text-balance font-serif text-title font-medium lg:mt-5 lg:text-title-lg">
+        <h1 className="mt-3 max-w-[18ch] text-balance font-serif text-title font-medium lg:mt-5 lg:text-title-lg">
           {titulo}
         </h1>
         {subtitulo && (
-          <p className="mx-auto mt-4 max-w-[32ch] text-balance font-serif text-obra lg:mt-6">{subtitulo}</p>
+          <p className="mt-4 max-w-[32ch] text-balance font-serif text-obra lg:mt-6">{subtitulo}</p>
         )}
       </header>
 

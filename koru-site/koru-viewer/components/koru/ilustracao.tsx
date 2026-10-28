@@ -69,7 +69,7 @@ export function Ilustracao({
       data-nome={nome}
       data-vazio={imagem ? undefined : "true"}
       className={cn(
-        "relative mx-auto w-full max-w-[868px] overflow-hidden rounded-md bg-mist-100",
+        "relative w-full max-w-[868px] overflow-hidden rounded-md bg-mist-100",
         // Grafismo e imagem ocupam a área inteira, sem moldura (emenda 2026-10-28);
         // o fio só marca o slot vazio no admin.
         !imagem && admin && "border border-ink",

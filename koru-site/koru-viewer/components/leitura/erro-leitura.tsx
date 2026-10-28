@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 
 export function ErroLeitura({ tentarDeNovo }: { tentarDeNovo: () => void }) {
   return (
-    <section className="site-container flex min-h-[60svh] flex-col items-center justify-center gap-6 py-20 text-center">
+    <section className="site-container flex min-h-[60svh] flex-col items-start justify-center gap-6 py-20">
       <h1 className="max-w-[24ch] text-balance font-serif text-[1.75rem] font-medium leading-tight">
         Este texto não abriu agora.
       </h1>

@@ -17,7 +17,7 @@ export function SiteFooter() {
       data-surface="dark"
       className="bg-ink-soft pb-[calc(var(--player-h)+env(safe-area-inset-bottom))] text-paper"
     >
-      <div className="site-container flex flex-col items-center gap-4 py-12 text-center md:flex-row md:justify-between md:py-10 md:text-left">
+      <div className="site-container flex flex-col items-start gap-4 py-12 md:flex-row md:items-center md:justify-between md:py-10">
         <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-extrabold">
           Korú
         </Link>

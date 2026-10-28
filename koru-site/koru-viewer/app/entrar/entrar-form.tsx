@@ -144,7 +144,7 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
         <a href={`/api/auth/google${sufixoSimples}`}>Continuar com Google</a>
       </Button>
 
-      <p className="mt-6 text-center text-ui">
+      <p className="mt-6 text-ui">
         {criar ? (
           <Link href={`/entrar${sufixoSimples}`} className="inline-flex min-h-11 items-center underline underline-offset-4">
             Já tenho conta

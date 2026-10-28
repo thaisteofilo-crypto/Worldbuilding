@@ -4,7 +4,7 @@
  * Cabeçalho do leitor (P4, NAV-01). Assinatura congelada: `SiteHeader({ modo })`.
  *
  * - "padrao" (Figma 21:153, Nav 21:52): marca "Korú" (Bricolage 800, caixa
- *   normal) à esquerda; Livro · Contos · Mundo · Perguntar no centro; "Buscar"
+ *   normal) à esquerda; Bíblia · Contos · Livro no centro; "Buscar"
  *   e o botão preto "Entrar" à direita; fio de 1px ink embaixo. No celular
  *   as portas e a busca vão para o menu (sheet) e a marca fica no centro.
  * - "compacto" (leituras: livro, contos, bíblia): marca, menu e conta. Some
@@ -34,10 +34,9 @@ interface SiteHeaderProps {
 }
 
 const PORTAS = [
-  { href: "/livro/01", rotulo: "Livro", prefixo: "/livro" },
+  { href: "/mundo", rotulo: "Bíblia", prefixo: "/mundo" },
   { href: "/contos/amara", rotulo: "Contos", prefixo: "/contos" },
-  { href: "/mundo", rotulo: "Mundo", prefixo: "/mundo" },
-  { href: "/perguntas-ao-mundo", rotulo: "Perguntar", prefixo: "/perguntas-ao-mundo" },
+  { href: "/livro/01", rotulo: "Livro", prefixo: "/livro" },
 ] as const
 
 /** Rotas de leitura, que usam o cabeçalho compacto. */
@@ -45,10 +44,10 @@ function ehLeitura(pathname: string): boolean {
   return /^\/(livro|contos|biblia)\/[^/]+/.test(pathname)
 }
 
-/** Porta atual: Mundo também cobre personagens, bíblia e galeria. */
+/** Porta atual: Bíblia (entrada em /mundo) também cobre personagens e as partes da bíblia. */
 function portaAtual(pathname: string, prefixo: string): boolean {
   if (prefixo === "/mundo") {
-    return /^\/(mundo|personagens|biblia|galeria)(\/|$)/.test(pathname)
+    return /^\/(mundo|personagens|biblia)(\/|$)/.test(pathname)
   }
   return pathname === prefixo || pathname.startsWith(`${prefixo}/`)
 }
@@ -196,7 +195,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
   )
 }
 
-/** Porta atual nas leituras (compacto): Livro, Contos ou Mundo, com aria-current. */
+/** Porta atual nas leituras (compacto): Bíblia, Contos ou Livro, com aria-current. */
 function PortaCompacta({ pathname }: { pathname: string }) {
   const porta = PORTAS.find((p) => portaAtual(pathname, p.prefixo))
   if (!porta) return null

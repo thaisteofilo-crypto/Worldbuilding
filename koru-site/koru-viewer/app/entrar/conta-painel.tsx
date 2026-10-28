@@ -24,7 +24,7 @@ export function ContaPainel({ email }: { email: string }) {
   }
 
   return (
-    <div className="mt-6 flex flex-col items-center gap-6 text-center">
+    <div className="mt-6 flex flex-col items-start gap-6">
       <p className="text-ui">
         Você entrou como <strong className="break-all">{email}</strong>.
       </p>

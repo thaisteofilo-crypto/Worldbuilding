@@ -44,10 +44,10 @@ export function FimDeTexto({ obra, publicados, frase, voltar = { href: "/", rotu
   return (
     <section aria-label="Fim do texto" data-slot="fim-de-texto" className="mt-36">
       <div className="site-container">
-        <div aria-hidden="true" className="mx-auto mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
+        <div aria-hidden="true" className="mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
       </div>
       <div className="border-t border-mist-200 bg-mist-100 py-12 lg:py-16">
-        <div className="site-container flex flex-col items-center gap-6 text-center">
+        <div className="site-container flex flex-col items-start gap-6">
           <p className="font-serif text-[1.5rem] leading-[1.5625rem] lg:text-[1.75rem] lg:leading-[1.875rem]">
             {frase ?? fraseDe(obra)}
           </p>

@@ -26,7 +26,7 @@ export function EstadoTela({ ilustracao, imagem, frase, acao, children, classNam
   return (
     <section
       data-slot="estado-tela"
-      className={cn("site-container flex flex-col items-center pb-20 pt-10 text-center md:pb-32 md:pt-16", className)}
+      className={cn("site-container flex flex-col items-start pb-20 pt-10 md:pb-32 md:pt-16", className)}
     >
       <Ilustracao nome={ilustracao} alt="" imagem={imagem} proporcao={1.6} prioridade className="max-w-[min(520px,100%)]" />
       <h1 className="mt-8 max-w-[22ch] font-serif text-title font-medium md:mt-10 md:text-title-lg">{frase}</h1>
