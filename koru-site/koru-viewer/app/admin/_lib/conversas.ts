@@ -2,6 +2,7 @@ import "server-only"
 
 import { isOffline } from "@/lib/offline"
 import { createAdminDb } from "@/lib/supabase/admin"
+import type { Json } from "@/lib/supabase/database.types"
 import { memoria } from "./memoria"
 
 /*
@@ -18,9 +19,15 @@ export interface Conversa {
   oculta: boolean
 }
 
-interface Mensagem {
+type Mensagem = {
   role: "user" | "assistant"
   content: string
+}
+
+// messages é jsonb: valida cada item em vez de forçar o tipo.
+function ehMensagem(m: Json): m is Mensagem {
+  return typeof m === "object" && m !== null && !Array.isArray(m) &&
+    (m.role === "user" || m.role === "assistant") && typeof m.content === "string"
 }
 
 const EXEMPLOS: Omit<Conversa, "oculta">[] = [
@@ -57,7 +64,7 @@ export async function listarConversas(): Promise<Conversa[]> {
       .order("created_at", { ascending: false })
       .limit(100)
     return (data ?? []).map((row) => {
-      const msgs = (Array.isArray(row.messages) ? row.messages : []) as unknown as Mensagem[]
+      const msgs = (Array.isArray(row.messages) ? row.messages : []).filter(ehMensagem)
       return {
         id: String(row.id),
         pergunta: msgs.find((m) => m.role === "user")?.content ?? "(sem pergunta)",

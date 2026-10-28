@@ -1,0 +1,361 @@
+{
+ "inicio": "2026-10-28T17:55:20.749Z",
+ "postgres": "PostgreSQL 17.5 on x86_64-windows, compiled by msvc-19.43.34808, 64-bit",
+ "etapas": [
+  {
+   "nome": "stubs supabase",
+   "ok": true
+  },
+  {
+   "nome": "pgTAP 1.3.3 (oficial)",
+   "ok": true
+  },
+  {
+   "nome": "20261027120000_base.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261027120100_conteudo.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261027120200_leitura_audio.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261027120300_analytics.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261027120400_storage.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261027120500_rotinas.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261028120000_saude_ia_agendados.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261028130000_audio_wav_original.sql",
+   "ok": true
+  },
+  {
+   "nome": "20261028140000_advisors.sql",
+   "ok": true
+  },
+  {
+   "nome": "seed.sql",
+   "ok": true
+  },
+  {
+   "nome": "seed.sql (2ª vez)",
+   "ok": true
+  },
+  {
+   "nome": "seed-teste.sql",
+   "ok": true
+  },
+  {
+   "nome": "seed-teste.sql (2ª vez)",
+   "ok": true
+  }
+ ],
+ "pgtap": {
+  "ok": 196,
+  "falhas": 0,
+  "arquivos": [
+   {
+    "arquivo": "00_estrutura.test.sql",
+    "ok": 24,
+    "falhas": []
+   },
+   {
+    "arquivo": "01_papeis.test.sql",
+    "ok": 95,
+    "falhas": []
+   },
+   {
+    "arquivo": "02_storage.test.sql",
+    "ok": 27,
+    "falhas": []
+   },
+   {
+    "arquivo": "03_lgpd_eventos.test.sql",
+    "ok": 24,
+    "falhas": []
+   },
+   {
+    "arquivo": "04_audio_publicacao.test.sql",
+    "ok": 11,
+    "falhas": []
+   },
+   {
+    "arquivo": "05_painel.test.sql",
+    "ok": 15,
+    "falhas": []
+   }
+  ]
+ },
+ "advisors": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 31,
+  "achados": [
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`profiles_admin_idx\\` on table \\`public.profiles\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`documents_catalog_estado_idx\\` on table \\`public.documents_catalog\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`documents_catalog_agendados_idx\\` on table \\`public.documents_catalog\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`characters_ordem_idx\\` on table \\`public.characters\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`tasks_status_ordem_idx\\` on table \\`public.tasks\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`koru_chat_session_idx\\` on table \\`public.koru_chat_conversations\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`koru_chat_created_idx\\` on table \\`public.koru_chat_conversations\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`koru_chat_updated_idx\\` on table \\`public.koru_chat_conversations\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`koru_chat_visiveis_idx\\` on table \\`public.koru_chat_conversations\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`reading_progress_slug_idx\\` on table \\`public.reading_progress\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`reading_progress_recente_idx\\` on table \\`public.reading_progress\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`audio_tracks_criado_por_idx\\` on table \\`public.audio_tracks\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`audio_tracks_falhas_idx\\` on table \\`public.audio_tracks\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`sessions_user_idx\\` on table \\`public.sessions\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`sessions_iniciada_idx\\` on table \\`public.sessions\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_default_slug_nome_em_idx\\` on table \\`private.events_default\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_default_user_id_em_idx\\` on table \\`private.events_default\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_default_session_id_idx\\` on table \\`private.events_default\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_10_slug_nome_em_idx\\` on table \\`private.events_2026_10\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_10_user_id_em_idx\\` on table \\`private.events_2026_10\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_10_session_id_idx\\` on table \\`private.events_2026_10\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_11_slug_nome_em_idx\\` on table \\`private.events_2026_11\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_11_user_id_em_idx\\` on table \\`private.events_2026_11\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_11_session_id_idx\\` on table \\`private.events_2026_11\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_11_em_idx\\` on table \\`private.events_2026_11\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_12_slug_nome_em_idx\\` on table \\`private.events_2026_12\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_12_user_id_em_idx\\` on table \\`private.events_2026_12\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_12_session_id_idx\\` on table \\`private.events_2026_12\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`events_2026_12_em_idx\\` on table \\`private.events_2026_12\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`event_ids_recebido_idx\\` on table \\`private.event_ids\\` has not been used"
+   },
+   {
+    "nome": "unused_index",
+    "nivel": "INFO",
+    "categorias": [
+     "PERFORMANCE"
+    ],
+    "detalhe": "Index \\`falhas_tipo_em_idx\\` on table \\`private.falhas\\` has not been used"
+   }
+  ]
+ },
+ "semRls": [],
+ "tipos": [],
+ "fim": "2026-10-28T17:55:42.490Z",
+ "erros": 0
+}

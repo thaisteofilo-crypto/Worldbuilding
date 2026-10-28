@@ -1,0 +1,25 @@
+# SUP-01 ciclo 2 · 2026-10-28T15:17:59-03:00
+## host do .env.local (só o subdomínio, sem chaves)
+aaegowtthdgvbidmggct.supabase.co
+Address:  8.8.8.8
+
+## docker
+ERROR: Error response from daemon: Docker Desktop is unable to start
+errors pretty printing info
+## Postgres real: migrations + seeds 2x
+✔ 20261027120000_base.sql
+✔ 20261027120100_conteudo.sql
+✔ 20261027120200_leitura_audio.sql
+✔ 20261027120300_analytics.sql
+✔ 20261027120400_storage.sql
+✔ 20261027120500_rotinas.sql
+✔ 20261028120000_saude_ia_agendados.sql
+✔ 20261028130000_audio_wav_original.sql
+✔ 20261028140000_advisors.sql
+✔ seed.sql
+✔ seed.sql (2ª vez)
+✔ seed-teste.sql
+✔ seed-teste.sql (2ª vez)
+## grep do host antigo em arquivos versionados (fora de ux/)
+0 arquivo(s)
+NXDOMAIN: dns.google não encontrou aaegowtthdgvbidmggct.supabase.co (projeto apagado)

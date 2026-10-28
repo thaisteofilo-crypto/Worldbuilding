@@ -83,8 +83,13 @@ select is(
 -- Schema privado fora do alcance da API.
 select is(
   (select count(*)::int from information_schema.role_table_grants
-   where table_schema = 'private' and grantee in ('anon', 'authenticated')),
-  0, 'nenhum grant de tabela em private para anon/authenticated');
+   where table_schema = 'private' and grantee in ('anon', 'authenticated')
+     and not (table_name = 'keepalive' and privilege_type = 'SELECT')),
+  0, 'nenhum grant de tabela em private para anon/authenticated (exceto ler o keep-alive)');
+select is(
+  (select string_agg(distinct column_name || ':' || privilege_type, ',') from information_schema.column_privileges
+   where table_schema = 'private' and grantee = 'anon' and privilege_type <> 'SELECT'),
+  'em:UPDATE', 'anon só atualiza a coluna em de private.keepalive');
 
 -- ingest_events é security definer com search_path fixo e só para service_role.
 select ok(
@@ -93,6 +98,12 @@ select ok(
 select ok(not has_function_privilege('anon', 'public.ingest_events(jsonb, jsonb)', 'execute'), 'anon não chama ingest_events');
 select ok(not has_function_privilege('authenticated', 'public.ingest_events(jsonb, jsonb)', 'execute'), 'authenticated não chama ingest_events');
 select ok(not has_function_privilege('anon', 'public.consumir_limite(text, integer, integer)', 'execute'), 'anon não mexe no limite do chat');
+
+-- Security Advisors 0028/0029: nenhuma SECURITY DEFINER do public executável pela API
+select is((select count(*)::int from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+  where n.nspname = 'public' and p.prosecdef
+    and (has_function_privilege('anon', p.oid, 'execute') or has_function_privilege('authenticated', p.oid, 'execute'))), 0,
+  'nenhuma função SECURITY DEFINER do public é executável por anon/authenticated');
 
 select * from finish();
 rollback;

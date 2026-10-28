@@ -71,6 +71,9 @@ select throws_ok($$select count(*) from public.sessions$$, '42501', null, 'anon:
 select throws_ok($$select count(*) from public.events$$, '42501', null, 'anon: sem acesso a eventos');
 select throws_ok($$select count(*) from private.mv_funil$$, '42501', null, 'anon: MV fora de alcance');
 select throws_ok($$select public.painel_leitoras('7d')$$, '42501', null, 'anon: painel negado');
+select lives_ok($$select public.registrar_keepalive()$$, 'anon: keep-alive funciona sem SECURITY DEFINER');
+select throws_ok($$select count(*) from private.falhas$$, '42501', null, 'anon: keep-alive não abre o resto do schema private');
+select throws_ok($$delete from private.keepalive$$, '42501', null, 'anon: não apaga o keep-alive');
 reset role;
 
 -- ─── leitora A ───────────────────────────────────────────────────────
@@ -145,7 +148,7 @@ select is((select versao from public.audio_tracks where estado = 'publicada'), 2
 select is((select count(*)::int from public.reading_progress), 0, 'admin: progresso das leitoras não aparece pela API');
 select isnt((select count(*)::int from public.profiles), 1, 'admin: lê os perfis');
 select isnt((select count(*)::int from public.sessions), 0, 'admin: lê sessões');
-select lives_ok($$select public.painel_leitoras('7d')$$, 'admin: lê o painel');
+select throws_ok($$select public.painel_leitoras('7d')$$, '42501', null, 'admin: painel só pelo servidor (service role), nunca pela API');
 select throws_ok($$update public.profiles set role = 'leitora' where id = 'aaaaaaaa-0000-4000-8000-00000000000a'$$, '42501', null, 'admin: papel só muda pelo banco, nunca pela API');
 reset role;
 

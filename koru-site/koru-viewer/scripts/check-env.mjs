@@ -12,7 +12,7 @@ const PASTAS = ['app', 'components', 'lib', 'scripts', 'supabase']
 const SOLTOS = ['proxy.ts', 'next.config.mjs', 'playwright.config.ts']
 // Variáveis da plataforma, do Node ou só de teste: não pertencem ao .env.example.
 // Também as chaves de ferramenta passadas na linha de comando (ANALYZE=true npm run build etc.).
-const DA_PLATAFORMA = /^(NODE_ENV|CI|VERCEL|VERCEL_ENV|VERCEL_URL|NEXT_RUNTIME|NEXT_PHASE|PORT|E2E_[A-Z_]+|GITHUB_ACTIONS|GITHUB_SHA|GITHUB_REF|ANALYZE|VERBOSE|SQL|DATABASE_URL|KORU_SUPABASE_PASTA|KORU_COOKIE_LEITORA)$/
+const DA_PLATAFORMA = /^(NODE_ENV|CI|VERCEL|VERCEL_ENV|VERCEL_URL|NEXT_RUNTIME|NEXT_PHASE|PORT|E2E_[A-Z_]+|GITHUB_ACTIONS|GITHUB_SHA|GITHUB_REF|ANALYZE|VERBOSE|SQL)$/
 
 function arquivos(dir) {
   if (!fs.existsSync(dir)) return []

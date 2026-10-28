@@ -102,6 +102,7 @@ Nada de IP nem de identificação do aparelho fica guardado; leitoras podem desl
 - Schema: `koru-viewer/supabase/migrations/*.sql` (única fonte do DDL). Seed: `supabase/seed.sql` (produção) e `supabase/seed-teste.sql` (só banco local: 20 leitoras fictícias para o painel; números esperados em `tests/e2e/dados/seed-esperado.json`).
 - Banco local com Docker: `npx supabase start && npx supabase db reset && npx supabase test db`.
 - Sem Docker: `npm i --no-save @electric-sql/pglite && node scripts/testar-banco-pglite.mjs` (migrations + seeds 2× + 191 testes pgTAP em Postgres na memória).
+- Sem Docker, em PostgreSQL 17 real: instalar `embedded-postgres@17.5.0-beta.15 pg` numa pasta fora do projeto e rodar `PG_MODULES=<pasta> node scripts/supabase-testar-postgres-real.mjs saida.json`. Faz migrations + seeds 2×, pgTAP oficial 1.3.3, os Advisors do Supabase (splinter.sql, o mesmo SQL do painel), contagem de tabelas sem RLS e o diff de tipos banco × `database.types.ts`. Sai com 1 se houver falha, ERROR/WARN de Advisor, tabela sem RLS ou diferença de tipo.
 - Tipos: `lib/supabase/database.types.ts`. Com o projeto ligado: `npx supabase gen types typescript --linked --schema public > lib/supabase/database.types.ts` (o diff deve sair vazio).
 - Autorização das rotas: `node scripts/test-authz.ts` (estático) e `E2E_BASE_URL=<preview> node scripts/test-authz.ts` (por HTTP).
 - Catálogo × `content/`: `node scripts/check-catalogo.mjs`.
@@ -122,3 +123,9 @@ Ciclo 1 de verificação (2026-10-28, `ux/evidencias/SUP-01/verificacao-ciclo1.t
 - `supabase db reset` e `supabase test db` precisam do Docker Desktop. Nesta máquina ele não iniciou ("Docker Desktop is unable to start").
 - `supabase db diff --linked` e os Advisors precisam de `supabase login` (token da conta) e de um projeto vinculado com `supabase link`.
 - Os scripts não têm mais DDL: a tabela de controle está em `supabase/setup/schema_migrations.sql` e a emulação do PGlite em `supabase/pglite/stubs-supabase.sql`.
+
+Ciclo 2 de verificação (2026-10-28, `ux/evidencias/SUP-02/postgres-real.txt` e `.json`):
+
+- PostgreSQL 17.5 real (embedded-postgres), sem Docker: 9 migrations, seed.sql 2× e seed-teste.sql 2× sem erro; pgTAP oficial 1.3.3: 196 ok, 0 falhas; Advisors (splinter): 0 ERROR, 0 WARN, 31 INFO (todos `unused_index`, esperado em banco recém-criado sem tráfego); 0 tabelas do public sem RLS; diff de tipos: 0 diferenças.
+- Os Advisors acharam 4 WARN (lints 0028/0029: funções SECURITY DEFINER chamáveis pela API). Corrigido em `supabase/migrations/20261028140000_advisors.sql`: painel_leitoras e painel_abandono só pela service role (o painel já lê assim), registrar_keepalive virou SECURITY INVOKER com RLS e grant só na coluna `em`. Testes novos em `00_estrutura` e `01_papeis`.
+- Continua bloqueado fora do código: o host do `.env.local` não existe mais (NXDOMAIN), o Docker Desktop não sobe (falta o kernel do WSL 2, `wsl --update` precisa de administrador) e não há `supabase login`. Por isso `db diff --linked`, os Advisors no painel e a execução do keep-alive ficam para depois de criar o projeto novo (passos 1, 2, 7 e 9).

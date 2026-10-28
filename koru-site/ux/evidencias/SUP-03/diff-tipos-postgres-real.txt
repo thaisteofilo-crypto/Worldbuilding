@@ -1,0 +1,6 @@
+# SUP-03 diff de tipos · banco Postgres 17 real × lib/supabase/database.types.ts
+PostgreSQL 17.5 on x86_64-windows, compiled by msvc-19.43.34808, 64-bit
+Diff de tipos: 0 diferença(s)
+# casts 'as unknown as' em lib/supabase, lib/data, app/api, app/admin:
+lib/supabase/offline.ts:14:  const alvo = function () {} as unknown as object
+app/admin/_lib/imagens.ts:66:  const g = globalThis as unknown as { __korualts?: Map<string, string> }

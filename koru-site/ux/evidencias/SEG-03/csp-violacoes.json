@@ -1,42 +1,56 @@
 {
-  "em": "2026-10-28T17:41:19.352Z",
-  "base": "http://localhost:3210",
+  "em": "2026-10-28T18:17:35.562Z",
+  "base": "http://localhost:3200",
   "resultado": {
-    "/": {
+    "/biblia/parte-01": {
+      "status": 200,
+      "violacoes": [],
+      "ouviu": true,
+      "midia": [
+        "/biblia/parte-01/som-demo"
+      ],
+      "unsafeEval": true
+    },
+    "/personagens/amara": {
       "status": 200,
       "violacoes": [],
       "ouviu": false,
-      "unsafeEval": false
+      "midia": [],
+      "unsafeEval": true
     },
     "/mundo": {
       "status": 200,
       "violacoes": [],
       "ouviu": false,
-      "unsafeEval": false
+      "midia": [],
+      "unsafeEval": true
     },
     "/contos/amara": {
       "status": 200,
       "violacoes": [],
-      "ouviu": false,
-      "unsafeEval": false
+      "ouviu": true,
+      "midia": [
+        "/contos/amara/som-demo"
+      ],
+      "unsafeEval": true
     },
-    "/biblia": {
+    "/livro/01": {
       "status": 200,
       "violacoes": [],
-      "ouviu": false,
-      "unsafeEval": false
+      "ouviu": true,
+      "midia": [
+        "/livro/01/som-demo"
+      ],
+      "unsafeEval": true
     },
-    "/livro": {
-      "status": 404,
+    "/": {
+      "status": 200,
       "violacoes": [],
-      "ouviu": false,
-      "unsafeEval": false
-    },
-    "/livro/capitulo-01": {
-      "status": 404,
-      "violacoes": [],
-      "ouviu": false,
-      "unsafeEval": false
+      "ouviu": true,
+      "midia": [
+        "/biblia/manifesto/som-demo"
+      ],
+      "unsafeEval": true
     }
   }
 }
