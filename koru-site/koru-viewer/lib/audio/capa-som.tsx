@@ -18,7 +18,7 @@ export async function responderCapaSom(request: Request, slug: string): Promise<
   if (!obra) return new Response("Não encontrado", { status: 404 })
   const lado = new URL(request.url).searchParams.get("t") === "192" ? 192 : 512
   const g = grafismoDe(obra.slug)
-  const { svg } = gerarDoppler({ slug: obra.slug, modelo: g.modelo, cor: g.cor })
+  const { svg } = gerarDoppler({ slug: obra.slug, modelo: g.modelo, margem: false })
 
   return new ImageResponse(
     (

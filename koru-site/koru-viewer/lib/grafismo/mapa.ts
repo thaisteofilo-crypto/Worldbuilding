@@ -4,12 +4,13 @@ import type { CorDoppler, ModeloDoppler } from "./doppler"
 
 /*
  * EMENDA 2026-10-28 (07): do Doppler fica só a forma (modelo + variação).
- * A cor de cada obra é um par da marca [A topo, B base], de Fundações:
- * - contos/<p> e personagens/<p>: CORES_PERSONAGEM[p].capa (lib/characters);
- * - livro, epílogo, bíblia, Mundo: pares da paleta Korú/Ilustração abaixo,
- *   começando pelo par de CORES_OBRA da seção, e variando por capítulo/parte
- *   para os cards vizinhos não repetirem cor;
- * - slots de imagem e chave sem regra: par pelo hash da chave.
+ * A cor de cada obra é o MESMO par [A topo, B base] que a capa granulada
+ * anterior usava (obra.cores em lib/navigation.ts, antes do pacote A):
+ * - contos/<p> e personagens/<p>: CORES_PERSONAGEM[p].capa;
+ * - livro/<n>: CORES_OBRA.livro; livro/epilogo: CORES_OBRA.epilogo;
+ * - biblia/*: CORES_OBRA.biblia; mundo e conto sem personagem: CORES_OBRA.mundo;
+ * - chave sem regra (slots de imagem): um desses pares, pelo hash da chave.
+ * Nenhum par novo: a variação entre cards vizinhos vem da forma (semente).
  * O campo `cor` (série Doppler) continua no tipo só por compatibilidade e
  * não pinta nada.
  */
@@ -21,42 +22,20 @@ type Par = readonly [TokenCor, TokenCor]
 const token = (v: string) => v.replace(/^var\(--color-([a-z0-9-]+)\)$/, "$1") as TokenCor
 const par = (p: readonly [string, string]): Par => [token(p[0]), token(p[1])]
 
-/** Pares da marca (Fundações: Korú + Ilustração), sempre claro → escuro. */
+/** Todos os pares das capas anteriores (Fundações), sem repetição. */
 export const PARES_MARCA: readonly Par[] = [
-  ["oru", "temu"],
-  ["amarelo", "laranja"],
-  ["azulfrio", "pinho"],
-  ["rosa-palido", "coral"],
-  ["bomi", "solido"],
-  ["oru", "coral"],
-  ["temu", "pinho"],
-  ["azulfrio", "solido"],
-  ["amarelo", "oru"],
-  ["rosa-palido", "temu"],
-  ["bomi", "pinho"],
-  ["mist-200", "solido"],
-]
-
-const desloca = (base: Par, i: number): Par => {
-  const k = PARES_MARCA.findIndex((x) => x[0] === base[0] && x[1] === base[1])
-  return PARES_MARCA[((k < 0 ? 0 : k) + i) % PARES_MARCA.length]
-}
+  ...Object.values(CORES_PERSONAGEM).map((c) => par(c.capa)),
+  ...Object.values(CORES_OBRA).map(par),
+].filter((p, i, todos) => todos.findIndex((q) => q[0] === p[0] && q[1] === p[1]) === i)
 
 /** Par de cores [topo, base] do grafismo de uma chave. */
 export function coresDe(chave: string): Par {
   const [secao, slug = ""] = chave.split("/")
   if ((secao === "contos" || secao === "personagens") && slug in CORES_PERSONAGEM)
     return par(CORES_PERSONAGEM[slug as keyof typeof CORES_PERSONAGEM].capa)
-  if (secao === "livro") {
-    if (slug === "epilogo") return par(CORES_OBRA.epilogo)
-    const n = Number.parseInt(slug, 10)
-    return desloca(par(CORES_OBRA.livro), Number.isFinite(n) && n > 0 ? n - 1 : 0)
-  }
-  if (secao === "biblia") {
-    const i = CHAVES_BIBLIA.indexOf(slug)
-    return desloca(par(CORES_OBRA.biblia), i < 0 ? 0 : i)
-  }
-  if (secao === "mundo") return par(CORES_OBRA.mundo)
+  if (secao === "contos" || secao === "mundo") return par(CORES_OBRA.mundo)
+  if (secao === "livro") return par(slug === "epilogo" ? CORES_OBRA.epilogo : CORES_OBRA.livro)
+  if (secao === "biblia") return par(CORES_OBRA.biblia)
   return PARES_MARCA[hash(chave) % PARES_MARCA.length]
 }
 

@@ -4,7 +4,8 @@
  * Estrutura do cartaz Doppler (07-identidade-doppler.md §Estrutura do
  * cartaz, node Figma 25:100) sobre a base switch-lit (SOC-01, rodada 3):
  * fundo papel #F9F9F7, grafismo procedural da obra (lib/grafismo, com grão)
- * como bloco preto, como no card de obra do site; título em caixa alta em
+ * em degradê da marca sobre fundo claro, de ponta a ponta na sua área
+ * (emenda 07 de 2026-10-28), como no card de obra do site; título em caixa alta em
  * Newsreader 500 com tracking, subtítulo de até 2 linhas e rodapé com a
  * marca "Korú" em Bricolage 800, bolinha da cor do personagem, dado curto
  * e dois círculos de contorno. Texto sempre em tinta #000 sobre papel liso
@@ -170,7 +171,8 @@ function nomeObra(peca: Peca): string {
 
 function Grafismo({ peca, lado, x, y, poeira = true }: { peca: Peca; lado: number; x: number; y: number; poeira?: boolean }) {
   const g = grafismoDe(peca.chave)
-  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, cor: g.cor, poeira })
+  // margem: false = o desenho cobre a área inteira (emenda 07: de ponta a ponta)
+  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, poeira, margem: false })
   return (
     // eslint-disable-next-line @next/next/no-img-element -- Satori: só <img>
     <img
@@ -250,11 +252,12 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
 }
 
 /**
- * Estrutura do "RF · Cartaz Doppler" (07 §Estrutura do cartaz): fundo preto,
+ * Estrutura do "RF · Cartaz Doppler" (07 §Estrutura do cartaz), com a emenda
+ * 2026-10-28: fundo papel claro, grafismo em degradê da marca de ponta a ponta,
  * grafismo no canto superior esquerdo sangrando 0,8%, título em caixa alta
  * numa linha, subtítulo até 2 linhas, rodapé com obra, dado e dois círculos.
- * O texto fica sempre sobre preto liso (o grão mora só dentro do grafismo)
- * e usa a cor "texto sobre preto" da série (≥7:1).
+ * O texto fica sempre em tinta #000 sobre papel liso (o grão mora só dentro
+ * do grafismo): contraste 19,8:1.
  */
 function Cartaz({
   formato,
