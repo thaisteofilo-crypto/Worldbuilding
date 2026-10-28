@@ -186,10 +186,11 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
     // Toque no meio da tela, sobre um parágrafo sem termos nem links (um
     // termo do glossário é botão e abre o próprio painel, de propósito).
     const ponto = await page.evaluate(() => {
-      for (const p of Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] p'))) {
-        const r = p.getBoundingClientRect()
-        if (r.top < 200 || r.bottom > innerHeight - 120 || p.querySelector("a, button")) continue
-        return { x: r.left + 8, y: r.top + r.height / 2 }
+      for (let y = 300; y < innerHeight - 150; y += 6) {
+        for (let x = 30; x < innerWidth - 30; x += 15) {
+          const el = document.elementFromPoint(x, y)
+          if (el?.tagName === "P" && el.closest('[data-slot="leitura-corpo"]')) return { x, y }
+        }
       }
       return { x: 195, y: 430 }
     })

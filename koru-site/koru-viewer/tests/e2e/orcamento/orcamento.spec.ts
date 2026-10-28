@@ -64,6 +64,12 @@ async function abrirLeitura(page: Page, href: string) {
 
 /** Áudio só existe com faixa publicada (offline: faixa de demonstração). */
 async function exigirAudio(page: Page) {
+  // O player do painel chega por import dinâmico: dá tempo para ele aparecer.
+  await page
+    .getByRole("button", { name: /^Ouvir / })
+    .first()
+    .waitFor({ timeout: 8000 })
+    .catch(() => {})
   test.skip((await page.getByRole("button", { name: /^Ouvir / }).count()) === 0, "sem faixa publicada neste servidor")
 }
 

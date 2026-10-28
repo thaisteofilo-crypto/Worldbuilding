@@ -121,6 +121,9 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
     else raiz.removeAttribute("data-cromo-oculto")
     if (seguindoVoz) raiz.setAttribute("data-seguindo-voz", "")
     else raiz.removeAttribute("data-seguindo-voz")
+    // O cabeçalho (P4) tem o próprio "some ao rolar": avisa para ele seguir
+    // o cromo (ex.: tocar no texto traz os dois de volta juntos).
+    window.dispatchEvent(new CustomEvent("koru:cromo", { detail: { visivel: !esconder } }))
   }, [esconder, seguindoVoz])
 
   return (

@@ -124,6 +124,8 @@ test.describe("MUN-02 · fichas", () => {
 test.describe("LEI-08 · glossário", () => {
   test("tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco", async ({ page }) => {
     await page.goto("/biblia/parte-05")
+    // Os termos são trocados na hidratação: espera a página assentar.
+    await page.waitForLoadState("networkidle")
     const url = page.url()
     const termos = page.locator("[data-glossario-termo]")
     expect(await termos.count()).toBeGreaterThanOrEqual(5)
