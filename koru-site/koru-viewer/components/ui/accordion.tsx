@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import { CaretDownIcon } from "@phosphor-icons/react"
 import { Accordion as AccordionPrimitive } from "radix-ui"
 
 import { cn } from "@/lib/utils"
@@ -53,9 +54,10 @@ function AccordionTrigger({ className, children, ...props }: React.ComponentProp
         {...props}
       >
         <span className="wght-hover">{children}</span>
-        <span
+        <CaretDownIcon
           aria-hidden="true"
-          className="size-0 shrink-0 border-x-[5px] border-t-[5px] border-x-transparent border-t-ink transition-transform duration-150 ease-[ease] group-data-[state=open]:rotate-180"
+          weight="fill"
+          className="size-3 shrink-0 transition-transform duration-150 ease-[ease] group-data-[state=open]:rotate-180"
         />
       </AccordionPrimitive.Trigger>
     </AccordionPrimitive.Header>

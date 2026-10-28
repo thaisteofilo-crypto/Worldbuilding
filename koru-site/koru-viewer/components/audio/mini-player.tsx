@@ -15,6 +15,7 @@ import { DotsThreeIcon, XIcon } from "@phosphor-icons/react"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { fechar, tocar, useAudio } from "@/components/audio/audio-store"
 import { BotaoPlay, BotoesSalto, PlayerSumario } from "@/components/audio/player-sumario"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 
 const redondo =
   "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 aria-expanded:bg-mist-200"
@@ -74,6 +75,10 @@ export function MiniPlayer() {
         ) : (
           <>
             <BotaoPlay />
+            {/* miniatura do grafismo Doppler da obra (07 §Uso no site) */}
+            <span className="relative size-10 shrink-0 overflow-hidden rounded-sm">
+              <GrafismoDoppler chave={atual.obra.slug} ajuste="cobrir" />
+            </span>
             <p className="min-w-0 flex-1 truncate text-ui font-medium">{atual.obra.titulo.split(" · ")[0]}</p>
             <BotoesSalto />
             <Sheet open={aberto} onOpenChange={setAberto}>

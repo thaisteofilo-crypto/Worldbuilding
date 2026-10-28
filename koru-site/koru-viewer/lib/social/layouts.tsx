@@ -1,17 +1,15 @@
 /*
- * Composições das peças sociais em `next/og` (P7, SOC-01).
+ * Composições das peças sociais em `next/og` (P7, SOC-01; pacote A).
  *
- * Identidade switch-lit (05 §10): fundo papel #F9F9F7, tinta preta, fios de
- * 1px, capa granulada do slug (o MESMO componente da P0), título em
- * Newsreader 500, marca em Bricolage Grotesque 800, bolinha do personagem.
- * Sem itálico. Todo texto é preto sobre papel (contraste 19,6:1) e nunca
- * fica sobre a capa. Corpo mínimo de 32px.
+ * Estrutura do cartaz Doppler (07-identidade-doppler.md §Estrutura do
+ * cartaz, node Figma 25:100): fundo preto, grafismo procedural da obra
+ * (lib/grafismo, com grão) no canto superior esquerdo, título em caixa
+ * alta, subtítulo de até 2 linhas e rodapé "Korú · obra" com dado curto e
+ * dois círculos de contorno. Texto sempre sobre preto liso, na cor "texto
+ * sobre preto" da série (≥7:1). Corpo mínimo de 32px. Sem itálico.
  *
- * Formatos:
- * - feed 1080×1350: capa 2:3 à esquerda, título ao lado, frase embaixo.
- * - story 1080×1920: composição central dentro da zona segura
- *   (250px no topo e na base, 120px nas laterais).
- * - og 1200×630: capa sangrando à esquerda, título à direita.
+ * Formatos: feed 1080×1350 (padrão), story 1080×1920 (zona segura de
+ * 250px no topo e na base, 120px nas laterais) e og 1200×630.
  *
  * O título nunca é cortado: `ajustar()` escolhe o maior corpo em que ele
  * cabe inteiro na caixa. Estilos inline porque o Satori não lê classes.
@@ -19,14 +17,13 @@
 
 import * as React from "react"
 
-import { CapaGranulada } from "@/components/koru/capa-granulada"
-import { CORES_PERSONAGEM } from "@/lib/characters"
+import { dataUri, FUNDO as PRETO, gerarDoppler, TEXTO_SOBRE_PRETO } from "@/lib/grafismo/doppler"
+import { grafismoDe } from "@/lib/grafismo/mapa"
 
-import { HEX, hexDe } from "./cores"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "3"
+export const VERSAO_LAYOUT = "4"
 
 /** Zonas seguras do story (SOC-01). */
 const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
@@ -118,442 +115,212 @@ function ajustar(
   }
 }
 
-/* ─── Peças ──────────────────────────────────────────────────────── */
 
-const TINTA = HEX.ink
-const PAPEL = HEX.paper
-const FIO = `1px solid ${TINTA}`
+/* ─── Cartaz Doppler ─────────────────────────────────────────────── */
 
 const fonte = {
-  marca: { fontFamily: "Bricolage", fontWeight: 800 },
-  titulo: { fontFamily: "Newsreader", fontWeight: 500 },
-  rotulo: { fontFamily: "Instrument", fontWeight: 600 },
+  titulo: { fontFamily: "Bricolage", fontWeight: 800 },
+  frase: { fontFamily: "Newsreader", fontWeight: 500 },
   ui: { fontFamily: "Instrument", fontWeight: 400 },
+  rotulo: { fontFamily: "Instrument", fontWeight: 600 },
 } as const
 
-function Capa({
-  peca,
-  largura,
-  altura,
-  raio,
-}: {
-  peca: Peca
-  largura: number
-  altura: number
-  raio: number
-}) {
-  const svg = CapaGranulada({
-    slug: peca.chave,
-    a: hexDe(peca.cores[0]),
-    b: hexDe(peca.cores[1]),
-    variante: peca.dissolucao ? "dissolucao" : "padrao",
-  })
+const ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
+
+/** Dado curto do rodapé ("Cap. III", "Conto", "Personagem"). */
+function dadoCurto(peca: Peca): string {
+  const livro = /^livro\/(\d+)$/.exec(peca.chave)
+  if (livro) return `Cap. ${ROMANOS[Number(livro[1]) - 1] ?? livro[1]}`
+  if (peca.chave === "livro/epilogo") return "Epílogo"
+  const secao = peca.chave.split("/")[0]
+  const nomes: Record<string, string> = { contos: "Conto", personagens: "Ficha", biblia: "Bíblia", mundo: "Mundo" }
+  return nomes[secao] ?? "Korú"
+}
+
+/** Corta a frase por palavra até caber em 2 linhas no corpo dado. */
+function ate2Linhas(frase: string, largura: number, corpo: number): string {
+  const palavras = frase.split(/\s+/).filter(Boolean)
+  let texto = frase
+  while (palavras.length > 1 && (quebrar(`“${texto}”`, corpo, largura)?.length ?? 3) > 2) {
+    palavras.pop()
+    texto = `${palavras.join(" ").replace(/[.,;:…]+$/, "")}…`
+  }
+  return texto
+}
+
+/** Nome da obra no rodapé ("Korú · Amara"). */
+function nomeObra(peca: Peca): string {
+  return peca.credito ?? nomePersonagem(peca.personagem) ?? peca.rotulo.split(" · ")[0]
+}
+
+function Grafismo({ peca, lado, x, y }: { peca: Peca; lado: number; x: number; y: number }) {
+  const g = grafismoDe(peca.chave)
+  const { svg } = gerarDoppler({ slug: peca.chave, modelo: g.modelo, cor: g.cor })
+  return (
+    // eslint-disable-next-line @next/next/no-img-element -- Satori: só <img>
+    <img
+      src={dataUri(svg)}
+      alt=""
+      width={lado}
+      height={lado}
+      style={{ position: "absolute", left: x, top: y, width: lado, height: lado }}
+    />
+  )
+}
+
+function Circulo({ diametro, cor, children }: { diametro: number; cor: string; children: React.ReactNode }) {
   return (
     <div
       style={{
         display: "flex",
-        width: largura,
-        height: altura,
-        borderRadius: raio,
-        overflow: "hidden",
-        flexShrink: 0,
-      }}
-    >
-      {React.cloneElement(svg, {
-        width: largura,
-        height: altura,
-        style: { borderRadius: raio },
-      })}
-    </div>
-  )
-}
-
-function Marca({ corpo }: { corpo: number }) {
-  return (
-    <div
-      style={{
-        ...fonte.marca,
-        fontSize: corpo,
-        lineHeight: 1,
-        letterSpacing: "0.01em",
-      }}
-    >
-      KORÚ
-    </div>
-  )
-}
-
-function Rotulo({ texto, corpo = 32 }: { texto: string; corpo?: number }) {
-  return (
-    <div
-      style={{
+        alignItems: "center",
+        justifyContent: "center",
+        width: diametro,
+        height: diametro,
+        borderRadius: 999,
+        border: `2px solid ${cor}`,
         ...fonte.rotulo,
-        fontSize: corpo,
-        lineHeight: 1.2,
-        letterSpacing: "0.12em",
-        textTransform: "uppercase",
+        fontSize: Math.round(diametro * 0.3),
+        letterSpacing: "0.02em",
       }}
     >
-      {texto}
+      {children}
     </div>
   )
 }
 
-/** Bolinha 2× a do site (24px, fio de 2px) + nome em caixa alta. */
-function Credito({ peca, corpo = 32 }: { peca: Peca; corpo?: number }) {
-  const nome = peca.credito ?? nomePersonagem(peca.personagem)
-  if (!nome || !peca.personagem) return null
+function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }) {
+  const g = grafismoDe(peca.chave)
+  const d = Math.round(corpo * 2.6)
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-      <div
-        style={{
-          width: 24,
-          height: 24,
-          borderRadius: 999,
-          border: `2px solid ${TINTA}`,
-          background: hexDe(CORES_PERSONAGEM[peca.personagem].dot),
-        }}
-      />
-      <div
-        style={{
-          ...fonte.ui,
-          fontSize: corpo,
-          lineHeight: 1.2,
-          letterSpacing: "0.1em",
-          textTransform: "uppercase",
-        }}
-      >
-        {nome}
+    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24 }}>
+      <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, letterSpacing: "0.04em", whiteSpace: "nowrap" }}>
+        {`Korú · ${nomeObra(peca)}`}
+      </div>
+      <div style={{ display: "flex", alignItems: "center", gap: Math.round(corpo * 0.5) }}>
+        <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, marginRight: Math.round(corpo * 0.3), whiteSpace: "nowrap" }}>
+          {dadoCurto(peca)}
+        </div>
+        <Circulo diametro={d} cor={cor}>
+          {/* símbolo: o ponto central dos modelos Doppler */}
+          <div style={{ width: d * 0.22, height: d * 0.22, borderRadius: 999, background: cor }} />
+        </Circulo>
+        <Circulo diametro={d} cor={cor}>{`${g.modelo}/8`}</Circulo>
       </div>
     </div>
   )
 }
 
-function Titulo({
-  texto,
-  ajuste,
-  centro,
-  largura,
-}: {
-  texto: string
-  ajuste: Ajuste
-  centro?: boolean
-  largura: number
-}) {
-  return (
-    <div
-      style={{
-        ...fonte.titulo,
-        width: largura,
-        fontSize: ajuste.corpo,
-        lineHeight: 1.08,
-        letterSpacing: "-0.005em",
-        textAlign: centro ? "center" : "left",
-      }}
-    >
-      {texto}
-    </div>
-  )
-}
-
-function Frase({
-  texto,
-  ajuste,
-  centro,
-  largura,
-}: {
-  texto: string
-  ajuste: Ajuste
-  centro?: boolean
-  largura: number
-}) {
-  return (
-    <div
-      style={{
-        ...fonte.titulo,
-        width: largura,
-        fontSize: ajuste.corpo,
-        lineHeight: 1.28,
-        textAlign: centro ? "center" : "left",
-      }}
-    >
-      {`“${texto}”`}
-    </div>
-  )
-}
-
-function Rodape({ host }: { host: string }) {
-  return (
-    <div style={{ display: "flex", borderTop: FIO, paddingTop: 18 }}>
-      <div
-        style={{
-          ...fonte.ui,
-          fontSize: 32,
-          lineHeight: 1.2,
-          letterSpacing: "0.04em",
-        }}
-      >
-        {host}
-      </div>
-    </div>
-  )
-}
-
-function Cabecalho({ rotulo, marca }: { rotulo: string; marca: number }) {
-  return (
-    <div
-      style={{
-        display: "flex",
-        alignItems: "flex-end",
-        justifyContent: "space-between",
-        borderBottom: FIO,
-        paddingBottom: 18,
-        gap: 24,
-      }}
-    >
-      <Marca corpo={marca} />
-      <Rotulo texto={rotulo} />
-    </div>
-  )
-}
-
-const raiz = (formato: FormatoPeca): React.CSSProperties => ({
-  display: "flex",
-  flexDirection: "column",
-  width: FORMATOS[formato].largura,
-  height: FORMATOS[formato].altura,
-  background: PAPEL,
-  color: TINTA,
-})
-
-function Feed({
+/**
+ * Estrutura do "RF · Cartaz Doppler" (07 §Estrutura do cartaz): fundo preto,
+ * grafismo no canto superior esquerdo sangrando 0,8%, título em caixa alta
+ * numa linha, subtítulo até 2 linhas, rodapé com obra, dado e dois círculos.
+ * O texto fica sempre sobre preto liso (o grão mora só dentro do grafismo)
+ * e usa a cor "texto sobre preto" da série (≥7:1).
+ */
+function Cartaz({
+  formato,
   peca,
   frase,
-  host,
+  grafismo,
+  texto,
 }: {
+  formato: FormatoPeca
   peca: Peca
   frase: string | null
-  host: string
+  /** Lado e posição do grafismo. */
+  grafismo: { lado: number; x: number; y: number }
+  /** Caixa do texto (título, subtítulo e rodapé). */
+  texto: { x: number; y: number; largura: number; altura: number }
 }) {
-  const lateral = 72
-  const util = FORMATOS.feed.largura - lateral * 2 // 936
-  const capa = { largura: 440, altura: 660 }
-  const coluna = util - capa.largura - 48 // 448
-  const titulo = ajustar(peca.titulo, {
-    largura: coluna,
-    altura: capa.altura - 80,
-    maxLinhas: 6,
-    maximo: 84,
-    minimo: 40,
-    entrelinha: 1.08,
+  const { largura: W, altura: H } = FORMATOS[formato]
+  const cor = TEXTO_SOBRE_PRETO[grafismoDe(peca.chave).cor]
+  const titulo = peca.titulo.toLocaleUpperCase("pt-BR")
+  const tit = ajustar(titulo, {
+    largura: texto.largura,
+    altura: W * 0.2,
+    maxLinhas: 1,
+    maximo: Math.round(W * 0.09),
+    minimo: 34,
+    entrelinha: 1.05,
   })
-  const fr = frase
-    ? ajustar(`“${frase}”`, {
-        largura: util,
-        altura: 236,
-        maxLinhas: 5,
-        maximo: 46,
-        minimo: 34,
-        entrelinha: 1.28,
-      })
-    : null
+  const corpoFrase = Math.max(32, Math.round(W * 0.034))
+  const sub = frase ? ate2Linhas(frase, texto.largura * 0.92, corpoFrase) : null
+  const fr = sub ? { corpo: corpoFrase } : null
   return (
-    <div style={{ ...raiz("feed"), padding: `64px ${lateral}px` }}>
-      <Cabecalho rotulo={peca.rotulo} marca={52} />
+    <div style={{ display: "flex", position: "relative", width: W, height: H, background: PRETO, color: cor }}>
+      <Grafismo peca={peca} {...grafismo} />
       <div
         style={{
           display: "flex",
           flexDirection: "column",
-          flexGrow: 1,
-          justifyContent: "center",
-          paddingBottom: 24,
+          position: "absolute",
+          left: texto.x,
+          top: texto.y,
+          width: texto.largura,
+          height: texto.altura,
         }}
       >
-        <div style={{ display: "flex", gap: 48 }}>
-          <Capa
-            peca={peca}
-            largura={capa.largura}
-            altura={capa.altura}
-            raio={12}
-          />
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              justifyContent: "space-between",
-              width: coluna,
-              height: capa.altura,
-            }}
-          >
-            <Titulo texto={peca.titulo} ajuste={titulo} largura={coluna} />
-            <Credito peca={peca} />
-          </div>
+        <div style={{ ...fonte.rotulo, fontSize: 32, lineHeight: 1.2, letterSpacing: "0.12em", textTransform: "uppercase" }}>
+          {peca.rotulo}
         </div>
-        {fr && frase && (
-          <div style={{ display: "flex", marginTop: 44 }}>
-            <Frase texto={frase} ajuste={fr} largura={util} />
+        <div style={{ ...fonte.titulo, fontSize: tit.corpo, lineHeight: 1.05, marginTop: 16, width: texto.largura }}>
+          {titulo}
+        </div>
+        {fr && sub && (
+          <div style={{ ...fonte.frase, fontSize: fr.corpo, lineHeight: 1.3, marginTop: 20, width: texto.largura }}>
+            {`“${sub}”`}
           </div>
         )}
-      </div>
-      <div style={{ display: "flex", flexDirection: "column" }}>
-        <Rodape host={host} />
-      </div>
-    </div>
-  )
-}
-
-function Story({
-  peca,
-  frase,
-  host,
-}: {
-  peca: Peca
-  frase: string | null
-  host: string
-}) {
-  const { topo, base, lateral } = ZONA_STORY
-  // 12px de respiro dentro da zona: serifas e aspas passam da caixa do glifo
-  const respiro = 12
-  const util = FORMATOS.story.largura - (lateral + respiro) * 2 // 816
-  const capa = { largura: 460, altura: 690 }
-  const titulo = ajustar(peca.titulo, {
-    largura: util,
-    altura: 190,
-    maxLinhas: 3,
-    maximo: 84,
-    minimo: 44,
-    entrelinha: 1.08,
-  })
-  const fr = frase
-    ? ajustar(`“${frase}”`, {
-        largura: util,
-        altura: 170,
-        maxLinhas: 4,
-        maximo: 40,
-        minimo: 32,
-        entrelinha: 1.28,
-      })
-    : null
-  return (
-    <div
-      style={{ ...raiz("story"), padding: `${topo}px ${lateral + respiro}px ${base}px` }}
-    >
-      {/* moldura da zona segura: tudo mora aqui dentro */}
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          width: util,
-          height: FORMATOS.story.altura - topo - base,
-        }}
-      >
-        {/* 16px de respiro: o acento do Ú passa da caixa da linha e não pode sair da zona */}
-        <div style={{ display: "flex", flexDirection: "column", paddingTop: 16 }}>
-          <Cabecalho rotulo={peca.rotulo} marca={56} />
-        </div>
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            flexGrow: 1,
-            justifyContent: "center",
-            paddingBottom: 24,
-          }}
-        >
-          <div style={{ display: "flex", justifyContent: "center" }}>
-            <Capa
-              peca={peca}
-              largura={capa.largura}
-              altura={capa.altura}
-              raio={12}
-            />
-          </div>
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              marginTop: 36,
-              gap: 18,
-            }}
-          >
-            <Titulo texto={peca.titulo} ajuste={titulo} largura={util} centro />
-            <Credito peca={peca} />
-          </div>
-          {fr && frase && (
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "center",
-                marginTop: 32,
-              }}
-            >
-              <Frase texto={frase} ajuste={fr} largura={util} centro />
-            </div>
-          )}
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <Rodape host={host} />
+        <div style={{ display: "flex", flexDirection: "column", marginTop: "auto" }}>
+          <Rodape peca={peca} corpo={32} cor={cor} />
         </div>
       </div>
     </div>
   )
 }
 
-function Og({ peca }: { peca: Peca }) {
-  const { largura, altura } = FORMATOS.og
-  const capa = { largura: 420, altura }
-  const pad = 56
-  const coluna = largura - capa.largura - pad * 2 // 668
-  const titulo = ajustar(peca.titulo, {
-    largura: coluna,
-    altura: 250,
-    maxLinhas: 4,
-    maximo: 76,
-    minimo: 40,
-    entrelinha: 1.08,
-  })
-  return (
-    <div style={{ ...raiz("og"), flexDirection: "row" }}>
-      <Capa peca={peca} largura={capa.largura} altura={capa.altura} raio={0} />
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          width: largura - capa.largura,
-          height: altura,
-          padding: pad,
-          borderLeft: FIO,
-        }}
-      >
-        <Cabecalho rotulo={peca.rotulo} marca={48} />
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            marginTop: 40,
-            gap: 20,
-          }}
-        >
-          <Titulo texto={peca.titulo} ajuste={titulo} largura={coluna} />
-        </div>
-        <div style={{ display: "flex", marginTop: "auto" }}>
-          <Credito peca={peca} />
-        </div>
-      </div>
-    </div>
-  )
+interface Caixas {
+  grafismo: { lado: number; x: number; y: number }
+  texto: { x: number; y: number; largura: number; altura: number }
+}
+
+/**
+ * Onde ficam o grafismo e o texto em cada formato (exportado para o teste
+ * e2e conferir que nenhuma palavra lida cai sobre o grafismo).
+ */
+export function caixasDoCartaz(formato: FormatoPeca): Caixas {
+  const { largura: W, altura: H } = FORMATOS[formato]
+  const sangra = Math.round(W * -0.008)
+  if (formato === "og") {
+    // OG: grafismo à esquerda na altura toda, texto à direita.
+    const lado = H - sangra * 2
+    const x0 = lado + sangra + 48
+    return { grafismo: { lado, x: sangra, y: sangra }, texto: { x: x0, y: 48, largura: W - x0 - 48, altura: H - 96 } }
+  }
+  if (formato === "story") {
+    // story: o grafismo fica dentro da zona segura (as interfaces cobrem as bordas)
+    const { topo, base, lateral } = ZONA_STORY
+    const lado = W - lateral * 2
+    const y0 = topo + lado + 56
+    return {
+      grafismo: { lado, x: lateral, y: topo },
+      // 16px de respiro: o contorno dos círculos não encosta na borda da zona
+      texto: { x: lateral, y: y0, largura: W - lateral * 2, altura: H - base - y0 - 16 },
+    }
+  }
+  // feed 1080×1350 (padrão do cartaz)
+  const lado = Math.round(W * 0.65)
+  const pad = Math.round(W * 0.06)
+  const y0 = lado + sangra + 48
+  return {
+    grafismo: { lado, x: sangra, y: sangra },
+    texto: { x: pad, y: y0, largura: W - pad * 2, altura: H - y0 - pad },
+  }
 }
 
 /** Árvore JSX da peça para `new ImageResponse(...)`. */
-export function composicao(
-  formato: FormatoPeca,
-  peca: Peca,
-  frase: string | null,
-  host: string
-) {
-  if (formato === "feed") return <Feed peca={peca} frase={frase} host={host} />
-  if (formato === "story")
-    return <Story peca={peca} frase={frase} host={host} />
-  return <Og peca={peca} />
+export function composicao(formato: FormatoPeca, peca: Peca, frase: string | null) {
+  const caixas = caixasDoCartaz(formato)
+  return <Cartaz formato={formato} peca={peca} frase={formato === "og" ? null : frase} {...caixas} />
 }

@@ -36,10 +36,3 @@ export function corDaBolinha(obra: Obra): string {
 export function rotuloDaBolinha(obra: Obra): string {
   return obra.personagem ? CORES_PERSONAGEM[obra.personagem].rotulo : formaDe(obra)
 }
-
-/** Variante da capa: "dissolução" só para quem tem (Amara). */
-export function varianteDaCapa(obra: Obra): "padrao" | "dissolucao" {
-  if (!obra.personagem) return "padrao"
-  const cores = CORES_PERSONAGEM[obra.personagem] as { dissolucao?: boolean }
-  return cores.dissolucao ? "dissolucao" : "padrao"
-}

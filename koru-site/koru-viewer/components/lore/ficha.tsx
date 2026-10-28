@@ -11,11 +11,11 @@
 import type { ReactNode } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import { CaretDownIcon } from "@phosphor-icons/react/ssr"
 
 import type { ImagemObra } from "@/lib/contracts"
-import { CORES_PERSONAGEM } from "@/lib/characters"
 import { Button } from "@/components/ui/button"
-import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { FICHAS, type Ficha as DadosFicha } from "@/components/lore/fichas"
 
@@ -51,15 +51,7 @@ function Capa({ ficha, imagem }: Pick<FichaProps, "ficha" | "imagem">) {
       />
     )
   }
-  const cores = CORES_PERSONAGEM[ficha.slug]
-  return (
-    <CapaGranulada
-      slug={`personagens/${ficha.slug}`}
-      a={cores.capa[0]}
-      b={cores.capa[1]}
-      variante={"dissolucao" in cores && cores.dissolucao ? "dissolucao" : "padrao"}
-    />
-  )
+  return <GrafismoDoppler chave={`personagens/${ficha.slug}`} prioridade />
 }
 
 function Detalhe({ rotulo, children }: { rotulo: string; children: ReactNode }) {
@@ -67,9 +59,10 @@ function Detalhe({ rotulo, children }: { rotulo: string; children: ReactNode }) 
     <details className="group border-b border-mist-200">
       <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-webkit-details-marker]:hidden">
         <span className="wght-hover">{rotulo}</span>
-        <span
+        <CaretDownIcon
           aria-hidden="true"
-          className="size-0 shrink-0 border-x-[5px] border-t-[5px] border-x-transparent border-t-ink transition-transform duration-150 ease-[ease] group-open:rotate-180"
+          weight="fill"
+          className="size-3 shrink-0 transition-transform duration-150 ease-[ease] group-open:rotate-180"
         />
       </summary>
       <div className="pb-6 font-serif text-read">{children}</div>

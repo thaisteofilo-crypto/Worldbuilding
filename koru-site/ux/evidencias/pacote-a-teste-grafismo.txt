@@ -1,0 +1,34 @@
+unicidade: 44 grafismos, 44 hashes distintos, maior SVG 56.0 KB
+FALHA fidelidade 01-esfera-dipolar-cor: 27.1% (limite 10%)
+FALHA fidelidade 01-esfera-dipolar-branco: 22.2% (limite 10%)
+FALHA fidelidade 02-lente-horizontal-cor: 12.3% (limite 10%)
+FALHA fidelidade 02-lente-horizontal-branco: 12.4% (limite 10%)
+FALHA fidelidade 03-losango-cor: 25.6% (limite 10%)
+FALHA fidelidade 03-losango-branco: 25.6% (limite 10%)
+FALHA fidelidade 04-x-xadrez-cor: 25.4% (limite 10%)
+FALHA fidelidade 04-x-xadrez-branco: 25.6% (limite 10%)
+FALHA fidelidade 05-funil-de-ondas-cor: 37.9% (limite 10%)
+FALHA fidelidade 05-funil-de-ondas-branco: 26.7% (limite 10%)
+FALHA fidelidade 06-ampulheta-cor: 32.9% (limite 10%)
+FALHA fidelidade 06-ampulheta-branco: 32.1% (limite 10%)
+FALHA fidelidade 07-ondulacao-central-cor: 17.9% (limite 10%)
+FALHA fidelidade 07-ondulacao-central-branco: 17.9% (limite 10%)
+FALHA fidelidade 08-ondas-deslocadas-cor: 30.6% (limite 10%)
+FALHA fidelidade 08-ondas-deslocadas-branco: 27.2% (limite 10%)
+01-esfera-dipolar-cor: 27.1%
+01-esfera-dipolar-branco: 22.2%
+02-lente-horizontal-cor: 12.3%
+02-lente-horizontal-branco: 12.4%
+03-losango-cor: 25.6%
+03-losango-branco: 25.6%
+04-x-xadrez-cor: 25.4%
+04-x-xadrez-branco: 25.6%
+05-funil-de-ondas-cor: 37.9%
+05-funil-de-ondas-branco: 26.7%
+06-ampulheta-cor: 32.9%
+06-ampulheta-branco: 32.1%
+07-ondulacao-central-cor: 17.9%
+07-ondulacao-central-branco: 17.9%
+08-ondas-deslocadas-cor: 30.6%
+08-ondas-deslocadas-branco: 27.2%
+folha: ../ux/evidencias/pacote-a-fidelidade.png
