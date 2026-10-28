@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from "next/server"
 import { memoria } from "@/app/admin/_lib/memoria"
 import { listarTextos } from "@/app/admin/_lib/textos"
 import { isOffline } from "@/lib/offline"
+import { exigirAdmin } from "@/lib/production-guard"
 
 /*
  * Só no modo offline (testes e2e): tira da lista os textos que os testes
@@ -20,6 +21,8 @@ function velho(titulo: string, agora: number) {
 }
 
 export async function DELETE(_req: NextRequest) {
+  const negado = await exigirAdmin()
+  if (negado) return negado
   if (!isOffline()) return new NextResponse(null, { status: 404 })
   const agora = Date.now()
   const alvo = (await listarTextos()).filter(

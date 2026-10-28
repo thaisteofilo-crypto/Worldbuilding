@@ -1,0 +1,42 @@
+{
+  "em": "2026-10-28T17:41:19.352Z",
+  "base": "http://localhost:3210",
+  "resultado": {
+    "/": {
+      "status": 200,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    },
+    "/mundo": {
+      "status": 200,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    },
+    "/contos/amara": {
+      "status": 200,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    },
+    "/biblia": {
+      "status": 200,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    },
+    "/livro": {
+      "status": 404,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    },
+    "/livro/capitulo-01": {
+      "status": 404,
+      "violacoes": [],
+      "ouviu": false,
+      "unsafeEval": false
+    }
+  }
+}

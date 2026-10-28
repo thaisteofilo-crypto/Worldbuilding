@@ -28,7 +28,8 @@ const MUTANTES: readonly Metodo[] = ["POST", "PUT", "PATCH", "DELETE"]
 /* Inventário em código. Toda rota de app/api precisa estar aqui. */
 const ROTAS: Record<string, Regra> = {
   "admin/conversas/[id]": { acesso: { PATCH: "admin" }, motivo: "moderação de conversas" },
-  "admin/imagens": { acesso: { POST: "admin", DELETE: "admin", PATCH: "admin" }, motivo: "trocar, tirar e restaurar imagens" },
+  "admin/imagens": { acesso: { POST: "admin", DELETE: "admin", PATCH: "admin", PUT: "admin" }, motivo: "trocar, tirar, restaurar e reordenar imagens" },
+  "admin/textos-teste": { acesso: { DELETE: "admin" }, motivo: "limpeza dos textos de teste (só offline; 404 em produção)" },
   "auth/google": { acesso: { GET: "publica" }, motivo: "login" },
   "auth/preferencias": { acesso: { GET: "publica", PATCH: "publica" }, motivo: "opt-out da própria conta (RLS)" },
   "auth/register": { acesso: { POST: "publica" }, motivo: "cadastro sem poder de escrita" },

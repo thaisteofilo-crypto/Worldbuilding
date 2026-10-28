@@ -1,0 +1,4 @@
+# SEG-01 gitleaks 8.21.2 (git, --redact) no histórico completo do repo, 2026-10-28T14:39:35-03:00
+2:39PM INF 341 commits scanned.
+2:39PM INF scan completed in 12.5s
+2:39PM INF no leaks found

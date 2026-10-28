@@ -31,7 +31,7 @@ const csp = [
   `img-src 'self' data: blob: ${supabaseOrigin}`.trim(),
   `media-src 'self' blob: ${supabaseOrigin}`.trim(),
   `connect-src 'self' ${supabaseOrigin} ${storageOrigin} ${supabaseWs}`.trim(),
-  "worker-src 'self' blob:",
+  "worker-src 'self'", // sem Worker/blob worker no código (blob: só em img-src e media-src)
   "manifest-src 'self'",
   "frame-src 'none'",
   "frame-ancestors 'none'",

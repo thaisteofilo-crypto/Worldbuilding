@@ -1,0 +1,7 @@
+# SEG-01 grep dos valores das chaves secretas do .env.local no bundle de produção (.next/seg/static), 2026-10-28T14:40:13-03:00
+next build: exit 0 (log em ../SEG-03/next-build.log)
+arquivos em static com nome SERVICE_ROLE/service_role: 0
+SUPABASE_SERVICE_ROLE_KEY (valor, 219 chars): 0 arquivo(s)
+ANTHROPIC_API_KEY (valor, 108 chars): 0 arquivo(s)
+GOOGLE_API_KEY (valor, 39 chars): 0 arquivo(s)
+variáveis NEXT_PUBLIC_ no código: NEXT_PUBLIC_KORU_INSTAGRAM_URL NEXT_PUBLIC_SITE_URL NEXT_PUBLIC_SUPABASE_ANON_KEY NEXT_PUBLIC_SUPABASE_URL 

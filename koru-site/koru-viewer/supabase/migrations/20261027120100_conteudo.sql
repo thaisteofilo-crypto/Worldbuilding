@@ -97,7 +97,7 @@ alter table public.site_content enable row level security;
 -- Conteúdo público de leitura (texto da home).
 create policy "home: leitura pública"
   on public.site_content for select to anon, authenticated
-  using (true);
+  using (true);  -- conteúdo público da home (texto editorial), sem dado de leitora
 create policy "home: admin cria"
   on public.site_content for insert to authenticated
   with check ((select private.is_admin()));
@@ -168,7 +168,7 @@ alter table public.characters enable row level security;
 -- Conteúdo público de leitura (fichas de personagem).
 create policy "personagens: leitura pública"
   on public.characters for select to anon, authenticated
-  using (true);
+  using (true);  -- conteúdo público (fichas de personagem), sem dado de leitora
 create policy "personagens: admin cria"
   on public.characters for insert to authenticated
   with check ((select private.is_admin()));
@@ -197,7 +197,7 @@ alter table public.image_positions enable row level security;
 -- Conteúdo público de leitura (enquadramento das imagens).
 create policy "enquadramento: leitura pública"
   on public.image_positions for select to anon, authenticated
-  using (true);
+  using (true);  -- conteúdo público (enquadramento de imagens), sem dado de leitora
 create policy "enquadramento: admin cria"
   on public.image_positions for insert to authenticated
   with check ((select private.is_admin()));

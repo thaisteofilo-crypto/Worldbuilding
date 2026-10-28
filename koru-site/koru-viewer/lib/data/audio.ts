@@ -19,7 +19,7 @@ import "server-only"
 import { unstable_cache } from "next/cache"
 import { requireAdmin } from "@/lib/auth/require-admin"
 import { getObra } from "./catalog"
-import type { FaixaAudio, MapaParagrafos } from "@/lib/contracts"
+import type { FaixaAudio, IdParagrafo, MapaParagrafos, TrechoParagrafo } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
 import { revalidarAudio } from "@/lib/revalidate"
 import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
@@ -32,19 +32,21 @@ const SLUG = /^(livro|contos|biblia)\/[a-z0-9-]+$/
 /** Tamanho máximo aceito para um arquivo de narração. */
 const LIMITE_AUDIO_BYTES = 200 * 1024 * 1024
 
+function ehIdParagrafo(v: unknown): v is IdParagrafo {
+  return typeof v === "string" && /^p-d+$/.test(v)
+}
+
+/** Parse tipado do jsonb `mapa` (AUD-05): devolve null se algum trecho vier fora do contrato. */
 function mapaValido(mapa: Json | null): MapaParagrafos | null {
   if (!Array.isArray(mapa)) return null
-  const ok = mapa.every(
-    (t) =>
-      t !== null &&
-      typeof t === "object" &&
-      !Array.isArray(t) &&
-      typeof t.paragrafo === "string" &&
-      /^p-\d+$/.test(t.paragrafo) &&
-      typeof t.inicio === "number" &&
-      typeof t.fim === "number"
-  )
-  return ok ? (mapa as unknown as MapaParagrafos) : null
+  const trechos: TrechoParagrafo[] = []
+  for (const t of mapa) {
+    if (t === null || typeof t !== "object" || Array.isArray(t)) return null
+    const { paragrafo, inicio, fim } = t
+    if (!ehIdParagrafo(paragrafo) || typeof inicio !== "number" || typeof fim !== "number") return null
+    trechos.push({ paragrafo, inicio, fim })
+  }
+  return trechos
 }
 
 function mimeDoContrato(mime: string): FaixaAudio["mime"] {
@@ -264,7 +266,7 @@ async function publicarAudio(id: string, mapa: MapaParagrafos | null = null): Pr
   await requireAdmin()
   if (isOffline() || !supabaseConfigurado()) return false
   const db = createAdminDb()
-  if (mapa) await db.from("audio_tracks").update({ mapa: mapa as unknown as Json }).eq("id", id)
+  if (mapa) await db.from("audio_tracks").update({ mapa: mapa.map((t): Json => ({ paragrafo: t.paragrafo, inicio: t.inicio, fim: t.fim })) }).eq("id", id)
   const { data: faixa } = await db.from("audio_tracks").select("slug").eq("id", id).maybeSingle()
   const { error } = await db.rpc("publicar_audio", { p_id: id })
   if (error || !faixa) return false

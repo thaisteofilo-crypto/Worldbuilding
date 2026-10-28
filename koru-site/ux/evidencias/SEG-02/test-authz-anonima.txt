@@ -1,0 +1,35 @@
+# SEG-02 test-authz.ts estático + dinâmico como anônima contra next start (produção, porta 3210), 2026-10-28T14:40:42-03:00
+(node:32196) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/THAIS%20TEOFILO/Desktop/Worldbuilding%20-%20Kor%C3%BA/koru-site/koru-viewer/scripts/test-authz.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Inventário: 23 métodos em 15 rotas
+
+PATCH  /api/admin/conversas/[id]                 admin    moderação de conversas
+POST   /api/admin/imagens                        admin    trocar, tirar, restaurar e reordenar imagens
+DELETE /api/admin/imagens                        admin    trocar, tirar, restaurar e reordenar imagens
+PATCH  /api/admin/imagens                        admin    trocar, tirar, restaurar e reordenar imagens
+PUT    /api/admin/imagens                        admin    trocar, tirar, restaurar e reordenar imagens
+DELETE /api/admin/textos-teste                   admin    limpeza dos textos de teste (só offline; 404 em produção)
+GET    /api/auth/google                          publica  login
+GET    /api/auth/preferencias                    publica  opt-out da própria conta (RLS)
+PATCH  /api/auth/preferencias                    publica  opt-out da própria conta (RLS)
+POST   /api/auth/register                        publica  cadastro sem poder de escrita
+POST   /api/auth/sign-out                        publica  sair da própria conta
+POST   /api/auth/user-login                      publica  login
+GET    /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+DELETE /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+POST   /api/e                                    publica  ingestão de eventos (GET/DELETE só em dev offline, 404 fora dele)
+POST   /api/koru-chat                            publica  chat público com limite (429 na 21ª em 10 min)
+POST   /api/revalidate                           segredo  pg_cron (Bearer) ou admin
+GET    /api/search                               publica  busca
+GET    /api/settings                             admin    chaves do admin
+POST   /api/settings                             admin    chaves do admin
+POST   /api/settings/test                        admin    IA (custo)
+GET    /api/site-content                         publica  textos da home
+PATCH  /api/site-content                         admin    textos da home
+
+HTTP contra http://localhost:3210 (anônima)
+
+✓ Todas as rotas classificadas e protegidas.
+exit: 0

@@ -1,0 +1,58 @@
+# SEG-03 headers de produção (next build + next start, NODE_ENV=production, distDir .next/seg, porta 3210), 2026-10-28T14:40:25-03:00
+## GET /
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://<ref>.supabase.co; media-src 'self' blob: https://<ref>.supabase.co; connect-src 'self' https://<ref>.supabase.co https://<ref>.storage.supabase.co wss://<ref>.supabase.co; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com https://<ref>.supabase.co; upgrade-insecure-requests; report-uri /api/e?csp=1; report-to csp
+Reporting-Endpoints: csp="/api/e?csp=1"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Cache-Control: s-maxage=3600, stale-while-revalidate=31532400
+## GET /contos/amara
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://<ref>.supabase.co; media-src 'self' blob: https://<ref>.supabase.co; connect-src 'self' https://<ref>.supabase.co https://<ref>.storage.supabase.co wss://<ref>.supabase.co; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com https://<ref>.supabase.co; upgrade-insecure-requests; report-uri /api/e?csp=1; report-to csp
+Reporting-Endpoints: csp="/api/e?csp=1"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Cache-Control: s-maxage=3600, stale-while-revalidate=31532400
+## GET /mundo
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://<ref>.supabase.co; media-src 'self' blob: https://<ref>.supabase.co; connect-src 'self' https://<ref>.supabase.co https://<ref>.storage.supabase.co wss://<ref>.supabase.co; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com https://<ref>.supabase.co; upgrade-insecure-requests; report-uri /api/e?csp=1; report-to csp
+Reporting-Endpoints: csp="/api/e?csp=1"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Cache-Control: s-maxage=3600, stale-while-revalidate=31532400
+## GET /biblia
+HTTP/1.1 307 Temporary Redirect
+## GET /livro
+HTTP/1.1 404 Not Found
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://<ref>.supabase.co; media-src 'self' blob: https://<ref>.supabase.co; connect-src 'self' https://<ref>.supabase.co https://<ref>.storage.supabase.co wss://<ref>.supabase.co; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com https://<ref>.supabase.co; upgrade-insecure-requests; report-uri /api/e?csp=1; report-to csp
+Reporting-Endpoints: csp="/api/e?csp=1"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+## GET /entrar
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://<ref>.supabase.co; media-src 'self' blob: https://<ref>.supabase.co; connect-src 'self' https://<ref>.supabase.co https://<ref>.storage.supabase.co wss://<ref>.supabase.co; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com https://<ref>.supabase.co; upgrade-insecure-requests; report-uri /api/e?csp=1; report-to csp
+Reporting-Endpoints: csp="/api/e?csp=1"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate

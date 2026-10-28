@@ -64,11 +64,7 @@ function lerEnvLocal() {
 /* ─── Migrations ───────────────────────────────────────────────────── */
 async function aplicarMigrations(db) {
   etapa("1/5 · Estrutura do banco (supabase/migrations)")
-  await db.query(`
-    create schema if not exists supabase_migrations;
-    create table if not exists supabase_migrations.schema_migrations (
-      version text primary key, statements text[], name text
-    );`)
+  await db.query(fs.readFileSync(path.join(PASTA_SUPABASE, "setup", "schema_migrations.sql"), "utf8"))
   const { rows } = await db.query("select version from supabase_migrations.schema_migrations")
   const aplicadas = new Set(rows.map((r) => r.version))
   const arquivos = fs.readdirSync(path.join(PASTA_SUPABASE, "migrations")).filter((f) => f.endsWith(".sql")).sort()

@@ -115,3 +115,10 @@ Feito uma vez, logo depois do passo 7, com o `.env.local` já apontando para o p
 3. GitHub → Actions → **Supabase Keep-Alive** → Run workflow, já com os segredos do passo 7. Guardar o link da execução verde em `ux/evidencias/SUP-01/keep-alive.txt`.
 
 Estado em 2026-10-28: migrations, seed e pgTAP verdes em PGlite (`ux/evidencias/SUP-01`, `SUP-02`). Os três itens acima dependem do projeto real e ficam com a autora.
+
+Ciclo 1 de verificação (2026-10-28, `ux/evidencias/SUP-01/verificacao-ciclo1.txt`):
+
+- O `.env.local` ainda aponta para o projeto antigo, que foi apagado (o host não resolve no DNS). Falta criar o projeto novo e colar as 3 chaves dele no `.env.local` (passo 2).
+- `supabase db reset` e `supabase test db` precisam do Docker Desktop. Nesta máquina ele não iniciou ("Docker Desktop is unable to start").
+- `supabase db diff --linked` e os Advisors precisam de `supabase login` (token da conta) e de um projeto vinculado com `supabase link`.
+- Os scripts não têm mais DDL: a tabela de controle está em `supabase/setup/schema_migrations.sql` e a emulação do PGlite em `supabase/pglite/stubs-supabase.sql`.

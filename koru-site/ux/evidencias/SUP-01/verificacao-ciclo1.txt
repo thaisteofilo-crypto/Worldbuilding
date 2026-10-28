@@ -1,0 +1,31 @@
+# SUP-01/SUP-02 verificação, 2026-10-28T14:41:29-03:00
+## grep -riE 'create table|alter table|create policy' scripts/ = 0
+## node scripts/testar-banco-pglite.mjs
+✔ stub supabase
+✔ 20261027120000_base.sql
+✔ 20261027120100_conteudo.sql
+✔ 20261027120200_leitura_audio.sql
+✔ 20261027120300_analytics.sql
+✔ 20261027120400_storage.sql
+✔ 20261027120500_rotinas.sql
+✔ 20261028120000_saude_ia_agendados.sql
+✔ 20261028130000_audio_wav_original.sql
+✔ seed.sql
+✔ seed.sql (2ª vez)
+✔ seed-teste.sql
+✔ seed-teste.sql (2ª vez)
+✔ teste 00_estrutura.test.sql · 22 ok, 0 falhas
+✔ teste 01_papeis.test.sql · 92 ok, 0 falhas
+✔ teste 02_storage.test.sql · 27 ok, 0 falhas
+✔ teste 03_lgpd_eventos.test.sql · 24 ok, 0 falhas
+✔ teste 04_audio_publicacao.test.sql · 11 ok, 0 falhas
+✔ teste 05_painel.test.sql · 15 ok, 0 falhas
+tudo verde
+## supabase CLI (node_modules/.bin/supabase 2.122.0)
+$ supabase db reset
+{"_tag":"Error","error":{"code":"LocalDbRunningError","message":"failed to inspect service: Error response from daemon: Docker Desktop is unable to start"}}
+$ supabase projects list
+{"_tag":"Error","error":{"code":"AccessTokenRequiredError","message":"Access token not provided. Supply an access token by running `supabase login` or setting the SUPABASE_ACCESS_TOKEN environment variable."}}
+## DNS do NEXT_PUBLIC_SUPABASE_URL do .env.local (curl): curl: (6) Could not resolve host: <ref>.supabase.co => projeto antigo apagado (lib/offline.ts); o .env.local NÃO tem chaves do projeto novo
+## docker
+Error response from daemon: Docker Desktop is unable to start
