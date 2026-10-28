@@ -15,7 +15,6 @@
  */
 
 import * as React from "react"
-import dynamic from "next/dynamic"
 
 import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
@@ -31,7 +30,6 @@ import type { ItemSumario } from "@/components/leitura/leitura-shell"
 import styles from "@/components/leitura/leitura.module.css"
 
 /* PERF-03: o painel de conversa (Sheet, streaming) baixa à parte, fora do JS da primeira carga. */
-const ChatLeitura = dynamic(() => import("@/components/chat/chat-leitura").then((m) => m.ChatLeitura), { ssr: false })
 
 const LIMIAR_PX = 8
 const TOPO_PX = 120
@@ -141,20 +139,13 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
       {oferta && <Imersivo slug={obra.slug} />}
       <FloatingStack
         data-slot="flutuantes-leitura"
-        // Interface escondida: o CSS (data-cromo-oculto no <html>) tira só o
-        // "Ouvir"; o "Sumário" fica (LEI-07). No fim do texto saem os dois.
+        // Interface escondida (data-cromo-oculto no <html>): "Sumário" e
+        // "Ouvir" saem juntos (LEI-06); no fim do texto também.
         data-oculto={noFim ? "" : undefined}
         className={cn(styles.flutuantes, "lg:hidden")}
       >
         <SumarioTardio obra={obra} itens={itens} extras={extras} />
         <OuvirBotao oferta={oferta} />
-      </FloatingStack>
-      <FloatingStack
-        data-slot="flutuante-chat"
-        data-oculto={noFim ? "" : undefined}
-        className={cn(styles.flutuantes, "max-lg:bottom-[calc(18px+env(safe-area-inset-bottom)+var(--player-h)+110px)]")}
-      >
-        <ChatLeitura slug={obra.slug} titulo={obra.titulo} secao={obra.tipo} />
       </FloatingStack>
       {perdeuVoz && (
         <FloatingStack data-slot="voltar-a-voz" className="left-1/2 right-auto -translate-x-1/2 lg:hidden">

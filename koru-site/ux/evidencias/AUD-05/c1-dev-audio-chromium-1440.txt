@@ -1,0 +1,12 @@
+
+Running 7 tests using 2 workers
+
+  ✓  2 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:209:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (5.4s)
+  ✓  3 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:276:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (8.0s)
+  ✓  1 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:232:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (15.9s)
+  ✓  4 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:431:7 › AUD-05 · destaque da voz sem o modo imersivo › ao tocar, o parágrafo da voz é marcado sem precisar do imersivo (2.7s)
+  ✓  5 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:28:7 › LEI-02 · áudio retomado a ±5 s de 3:12 › progresso salvo com audioT = 192 s: o 1º Ouvir começa em 3:12 ±5 s (4.3s)
+  ✓  6 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:55:7 › AUD-05 · Ouvir simples começa no ponto de leitura › sem posição de áudio salva, Ouvir no meio do texto começa a ±1 parágrafo do visível (4.4s)
+  ✓  7 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:451:7 › LEI-02 · retomada (regras de 3% e 95% e áudio) › áudio pausado em 3:12 volta a ±5 s depois de recarregar (3.0s)
+
+  7 passed (26.5s)

@@ -27,6 +27,12 @@ interface ChatLeituraProps {
   titulo: string
   /** Tipo da obra: livro, contos ou biblia. */
   secao: string
+  /**
+   * Onde mora o gatilho. "painel" (padrão na leitura): botão de texto dentro
+   * do painel do Sumário, como A−/A+ e Topo (LEI-05: 0 chats flutuantes).
+   * "flutuante": o círculo da pilha flutuante.
+   */
+  gatilho?: "painel" | "flutuante"
 }
 
 const INDISPONIVEL = "A conversa volta em instantes."
@@ -86,7 +92,7 @@ async function lerStream(res: Response, aoReceber: (t: string) => void): Promise
   return recebeu
 }
 
-export function ChatLeitura({ slug, titulo, secao }: ChatLeituraProps) {
+export function ChatLeitura({ slug, titulo, secao, gatilho = "painel" }: ChatLeituraProps) {
   const desktop = useDesktop()
   const [aberto, setAberto] = React.useState(false)
   const [conversa, setConversa] = React.useState<Mensagem[]>([])
@@ -155,9 +161,20 @@ export function ChatLeitura({ slug, titulo, secao }: ChatLeituraProps) {
   return (
     <Sheet open={aberto} onOpenChange={aoMudar}>
       <SheetTrigger asChild>
-        <FloatingButton label="Conversar sobre este texto" data-slot="abrir-chat">
-          <ChatCircleTextIcon aria-hidden="true" />
-        </FloatingButton>
+        {gatilho === "flutuante" ? (
+          <FloatingButton label="Conversar sobre este texto" data-slot="abrir-chat">
+            <ChatCircleTextIcon aria-hidden="true" />
+          </FloatingButton>
+        ) : (
+          <button
+            type="button"
+            data-slot="abrir-chat"
+            className="inline-flex min-h-11 items-center gap-2 px-1 text-left font-sans text-ui underline underline-offset-4"
+          >
+            <ChatCircleTextIcon aria-hidden="true" className="size-5 shrink-0" />
+            Conversar sobre este texto
+          </button>
+        )}
       </SheetTrigger>
       <SheetContent
         side={desktop ? "right" : "bottom"}

@@ -1,3 +1,5 @@
+import fs from "node:fs"
+import path from "node:path"
 import { expect, test, type Page } from "@playwright/test"
 
 import { CATALOGO } from "../../../lib/navigation"
@@ -243,6 +245,7 @@ test.describe("AUD-05 · texto e voz por parágrafo", () => {
     const foco = await page.evaluate(() => document.activeElement?.outerHTML.slice(0, 80))
     const total = await page.locator('[data-slot="leitura-corpo"] p[id^="p-"]').count()
     let acertos = 0
+    const instantes: { t: number; esperado: number; marcado: number }[] = []
     for (let i = 0; i < 20; i++) {
       const alvo = 1 + Math.floor(((i * 37) % 97) / 97 * (total - 2))
       await page.evaluate((t) => {
@@ -251,7 +254,15 @@ test.describe("AUD-05 · texto e voz por parágrafo", () => {
       await page.waitForTimeout(450)
       const marcado = await page.evaluate(() => document.querySelector("[data-voz]")?.id ?? "")
       if (Math.abs(Number(marcado.slice(2)) - alvo) <= 1) acertos++
+      instantes.push({ t: (alvo - 1) * SEGUNDOS_POR_PARAGRAFO + 2, esperado: alvo, marcado: Number(marcado.slice(2)) })
     }
+    const focoDepois = await page.evaluate(() => document.activeElement?.outerHTML.slice(0, 80))
+    const saida = path.join(__dirname, "../../../../ux/evidencias/AUD-05")
+    fs.mkdirSync(saida, { recursive: true })
+    fs.writeFileSync(
+      path.join(saida, `sincronia-${test.info().project.name}.json`),
+      JSON.stringify({ data: new Date().toISOString(), baseURL: test.info().project.use.baseURL, acertos, instantes, focoMudou: focoDepois !== foco }, null, 2) + "\n"
+    )
     expect(acertos).toBe(20)
     // A página acompanha a voz: o parágrafo marcado está na tela.
     await expect(page.locator("[data-voz]")).toBeInViewport()

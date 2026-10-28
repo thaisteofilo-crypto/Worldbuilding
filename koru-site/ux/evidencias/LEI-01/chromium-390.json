@@ -1,0 +1,58 @@
+{
+  "projeto": "chromium-390",
+  "baseURL": "http://localhost:3310",
+  "data": "2026-10-28T22:18:34.383Z",
+  "destino": "/livro/01",
+  "naPrimeiraDobra": true,
+  "toques": 1,
+  "camposPreenchidos": 0,
+  "primeiroParagrafoIntersecta": true,
+  "barreirasNaHome": {
+    "dialogos": 0,
+    "fixosCobrindo": 0
+  },
+  "barreirasNaLeitura": {
+    "dialogos": 0,
+    "fixosCobrindo": 0
+  },
+  "redirecionamentos": [],
+  "redirecionamentosParaEntrar": 0,
+  "diretas": [
+    {
+      "href": "/livro/01",
+      "status": 200,
+      "url": "/livro/01",
+      "paragrafo": true,
+      "dialogos": 0
+    },
+    {
+      "href": "/livro/epilogo",
+      "status": 200,
+      "url": "/livro/epilogo",
+      "paragrafo": true,
+      "dialogos": 0
+    },
+    {
+      "href": "/contos/amara",
+      "status": 200,
+      "url": "/contos/amara",
+      "paragrafo": true,
+      "dialogos": 0
+    },
+    {
+      "href": "/contos/orike",
+      "status": 200,
+      "url": "/contos/orike",
+      "paragrafo": true,
+      "dialogos": 0
+    },
+    {
+      "href": "/contos/kairo",
+      "status": 200,
+      "url": "/contos/kairo",
+      "paragrafo": true,
+      "dialogos": 0
+    }
+  ],
+  "diretasOk": 5
+}

@@ -97,22 +97,36 @@ test.describe("AUD-02 · teclado no mobile: tocar e pausar", () => {
   })
 })
 
-test.describe("LEI-07 · Sumário à mão com a interface escondida", () => {
-  test("rolar para baixo esconde a interface e o Sumário segue tocável: seção em 2 toques", async ({ page }) => {
+test.describe("LEI-06/LEI-07 · o Sumário some ao rolar e volta com o gesto", () => {
+  test("rolar para baixo esconde também o Sumário; rolar para cima o traz: seção em 2 toques", async ({ page }) => {
     test.skip(!ehMobile(page))
     await abrir(page, "/contos/amara")
     await rolarComoLeitora(page, 1400)
     await expect.poll(() => page.evaluate(() => document.documentElement.hasAttribute("data-cromo-oculto"))).toBe(true)
-    await page.waitForTimeout(350)
+    await page.waitForTimeout(320)
     const botao = page.locator('[data-slot="abrir-sumario"]')
-    await expect(botao).toBeVisible()
+    // LEI-06: em ≤ 300ms o Sumário saiu (opacidade 0 ou fora da tela).
+    const oculto = await botao.evaluate((el) => {
+      const r = el.getBoundingClientRect()
+      let o = 1
+      for (let e: Element | null = el; e; e = e.parentElement) o *= Number(getComputedStyle(e).opacity)
+      return { opacidade: o, foraDaTela: r.top >= innerHeight }
+    })
+    expect(oculto.opacidade === 0 || oculto.foraDaTela).toBe(true)
+    // Rolar um pouco para cima (gesto, não toque) traz a interface de volta.
+    await rolarComoLeitora(page, -80)
+    await page.waitForTimeout(320)
     await expect(botao).toBeInViewport()
+    let toques = 0
     await botao.tap()
+    toques++
     const item = page.getByRole("navigation", { name: "Sumário" }).locator("visible=true").getByRole("link", { name: /^IV\./ })
     await item.tap()
+    toques++
     await expect
       .poll(() => page.evaluate(() => document.getElementById("iv-o-que-chegou-perto-sem-chegar")!.getBoundingClientRect().top), { timeout: 3000 })
       .toBeLessThan(140)
+    expect(toques).toBe(2)
   })
 })
 

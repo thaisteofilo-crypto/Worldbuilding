@@ -4,7 +4,7 @@
  * Conteúdo do painel de leitura, o mesmo no desktop (painel sage fixo ao
  * lado do texto) e no mobile (sheet do botão "Sumário"):
  * player (só com áudio publicado) → sumário com a linha de progresso →
- * A−/A+ e "Topo" → extras (ex.: "Neste conto", da P3).
+ * A−/A+ e "Topo" → "Conversar sobre este texto" → extras (ex.: "Neste conto").
  * Tudo o que não é texto mora aqui (LEI-05): fora do painel, a leitura
  * tem só o cabeçalho compacto e os 2 flutuantes.
  */
@@ -18,6 +18,13 @@ import { PlayerInicio } from "@/components/audio/player-inicio"
 import { AjusteTexto } from "@/components/leitura/ajuste-texto"
 import { EVENTO_ESCOLHA, Sumario, irPara } from "@/components/leitura/sumario"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
+
+// "Conversar sobre este texto" mora no painel (LEI-05: nenhum chat
+// flutuante); o código do chat só baixa no cliente, fora do first-load.
+const ChatLeitura = dynamic(() => import("@/components/chat/chat-leitura").then((m) => m.ChatLeitura), {
+  ssr: false,
+  loading: () => <div className="min-h-11" aria-hidden="true" />,
+})
 
 // O player completo chega por import dinâmico só depois do primeiro
 // "Ouvir" (AUD-01: fora do first-load JS); antes, o PlayerInicio leve.
@@ -74,6 +81,7 @@ export function PainelLeitura({ obra, itens, extras, variante, oferta = null }: 
           Topo
         </button>
       </div>
+      <ChatLeitura slug={obra.slug} titulo={obra.titulo} secao={obra.tipo} />
       {extras}
     </div>
   )

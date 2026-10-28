@@ -1,0 +1,35 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium-390] › tests\e2e\leitura\audio.spec.ts:309:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável (4.5s)
+  ✘  2 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:124:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (4.1s)
+  ✓  3 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:169:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho (6.0s)
+
+
+  1) [chromium-390] › tests\e2e\leitura\leitura.spec.ts:124:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números 
+
+    Error: Menu | Contos | Korú · início | Entrar | Sumário | Ouvir Amara · Conto de Origem
+
+    expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 5
+    Received:    6
+
+      151 |       JSON.stringify({ data: new Date().toISOString(), baseURL: test.info().project.use.baseURL, controles, cabecalho: header, numeros }, null, 2) + "\n"
+      152 |     )
+    > 153 |     if (ehMobile(page)) expect(controles.length, controles.join(" | ")).toBeLessThanOrEqual(5)
+          |                                                                         ^
+      154 |     // Desktop: o cabeçalho compacto da leitura é da P4 (pedido registrado).
+      155 |     test.info().annotations.push({ type: "cabeçalho", description: `${header} controles no cabeçalho` })
+      156 |     expect(numeros).toEqual([])
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\leitura\leitura.spec.ts:153:73
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\9830730a-b5fd-4e44-bc64-976e42932796\scratchpad\pw-out-b\e2e-leitura-leitura-LEI-05-c93a9--≤-3-no-cabeçalho-0-números-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\claude\C--Users-THAIS-TEOFILO-Desktop-Worldbuilding---Kor-\9830730a-b5fd-4e44-bc64-976e42932796\scratchpad\pw-out-b\e2e-leitura-leitura-LEI-05-c93a9--≤-3-no-cabeçalho-0-números-chromium-390\error-context.md
+
+  1 failed
+    [chromium-390] › tests\e2e\leitura\leitura.spec.ts:124:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números 
+  2 passed (17.5s)

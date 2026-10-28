@@ -1,0 +1,108 @@
+{
+  "data": "2026-10-28T22:28:08.263Z",
+  "baseURL": "http://localhost:3311",
+  "acertos": 20,
+  "instantes": [
+    {
+      "t": 2,
+      "esperado": 1,
+      "marcado": 1
+    },
+    {
+      "t": 147,
+      "esperado": 30,
+      "marcado": 30
+    },
+    {
+      "t": 292,
+      "esperado": 59,
+      "marcado": 59
+    },
+    {
+      "t": 57,
+      "esperado": 12,
+      "marcado": 12
+    },
+    {
+      "t": 202,
+      "esperado": 41,
+      "marcado": 41
+    },
+    {
+      "t": 347,
+      "esperado": 70,
+      "marcado": 70
+    },
+    {
+      "t": 112,
+      "esperado": 23,
+      "marcado": 23
+    },
+    {
+      "t": 257,
+      "esperado": 52,
+      "marcado": 52
+    },
+    {
+      "t": 17,
+      "esperado": 4,
+      "marcado": 4
+    },
+    {
+      "t": 167,
+      "esperado": 34,
+      "marcado": 34
+    },
+    {
+      "t": 312,
+      "esperado": 63,
+      "marcado": 63
+    },
+    {
+      "t": 77,
+      "esperado": 16,
+      "marcado": 16
+    },
+    {
+      "t": 222,
+      "esperado": 45,
+      "marcado": 45
+    },
+    {
+      "t": 367,
+      "esperado": 74,
+      "marcado": 74
+    },
+    {
+      "t": 132,
+      "esperado": 27,
+      "marcado": 27
+    },
+    {
+      "t": 277,
+      "esperado": 56,
+      "marcado": 56
+    },
+    {
+      "t": 37,
+      "esperado": 8,
+      "marcado": 8
+    },
+    {
+      "t": 187,
+      "esperado": 38,
+      "marcado": 38
+    },
+    {
+      "t": 332,
+      "esperado": 67,
+      "marcado": 67
+    },
+    {
+      "t": 97,
+      "esperado": 20,
+      "marcado": 20
+    }
+  ],
+  "focoMudou": false
+}

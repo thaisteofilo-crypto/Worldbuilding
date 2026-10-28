@@ -1,0 +1,75 @@
+
+Running 69 tests using 4 workers
+
+  -   1 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:101:7 › LEI-06/LEI-07 · o Sumário some ao rolar e volta com o gesto › rolar para baixo esconde também o Sumário; rolar para cima o traz: seção em 2 toques
+  ✓   2 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:139:7 › LEI-07 · item ativo correto em 25, 50 e 90% · /biblia/parte-03 (4.9s)
+  ✓   6 [chromium-1440] › tests\e2e\leitura\lei01-sem-conta.spec.ts:36:7 › LEI-01 · da home ao 1º parágrafo sem conta › 1 toque, 0 campos, 0 modais, 0 redirecionamentos para /entrar e 5/5 URLs diretas (41.1s)
+  ✓   4 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:139:7 › LEI-07 · item ativo correto em 25, 50 e 90% · /contos/amara (45.8s)
+  ✓   5 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:178:7 › LEI-06 · respiro do fim do texto › último parágrafo → bloco final entre 130 e 180px em todos os tamanhos (44.1s)
+  ✓   3 [chromium-1440] › tests\e2e\leitura\ciclo1-leitura-audio.spec.ts:139:7 › LEI-07 · item ativo correto em 25, 50 e 90% · /livro/01 (45.7s)
+  -   7 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/03
+  -   9 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/02
+  -   8 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/04
+  -  10 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/01
+  -  11 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/05
+  -  12 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/06
+  -  14 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/08
+  -  13 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/07
+  -  15 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/09
+  -  16 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/10
+  -  17 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/11
+  -  18 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/12
+  -  19 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /livro/epilogo
+  -  20 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/amara
+  -  22 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/beku
+  -  21 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/oruku
+  -  23 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/obaru
+  -  26 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/kemdi
+  -  24 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/temi
+  -  25 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/orike
+  -  27 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/temiku
+  -  28 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:29:9 › LEI-04 · texto na primeira tela › primeiro parágrafo visível sem rolagem · /contos/kairo
+  ✓  32 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:124:7 › LEI-05 · poucos controles e nenhum número › meio do texto: ≤ 5 controles fora do texto no mobile, ≤ 3 no cabeçalho, 0 números (33.1s)
+  -  33 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:169:7 › LEI-05 · poucos controles e nenhum número › A−/A+ em 2 toques no mobile, guardado no aparelho
+  ✓  30 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:101:7 › LEI-03 · próximo texto em 1 toque › 1 toque no Próximo abre o texto seguinte (33.9s)
+  -  35 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:224:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta
+  ✓  31 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:112:7 › LEI-01 · abre sem conta › 5 URLs diretas abrem o texto, sem redirecionar nem modal (38.6s)
+  ✓  36 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:249:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (5.0s)
+  ✓  34 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:185:7 › LEI-06 · a interface some e a leitura respira › rolar para baixo esconde em ≤ 300ms; para cima traz de volta (6.3s)
+  -  39 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:314:7 › LEI-07 · sumário com progresso › fechar o sumário sem escolher mantém o scrollY (mobile)
+  ✓  38 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:284:7 › LEI-07 · sumário com progresso › seção N em 1 toque no desktop e 2 no mobile, com aria-current (1.5s)
+  ✓  37 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:273:7 › LEI-06 · a interface some e a leitura respira › no fim, o último parágrafo e o Próximo ficam visíveis sem sobreposição (2.1s)
+  ✓  40 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:329:7 › LEI-07 · sumário com progresso › item ativo e linha de progresso acompanham 25, 50 e 90% (2.3s)
+  ✓  43 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:400:7 › A11Y-08 (contribuição) · movimento reduzido na leitura › a interface some sem deslizar (2.3s)
+  ✓  42 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:377:7 › LEI-02 · retomada no parágrafo exato › abaixo de 3% e acima de 95% o texto abre no topo (5.0s)
+  ✓  29 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:71:7 › LEI-03 · próximo texto em 1 toque › bloco final com 1 pílula na ordem canônica, 2 interativos e sem números (46.1s)
+  ✓  45 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/manifesto: respiro 130–180px antes de cada h2 e fim visível (2.4s)
+  ✓  46 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-00: respiro 130–180px antes de cada h2 e fim visível (3.1s)
+  ✓  47 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-01: respiro 130–180px antes de cada h2 e fim visível (2.3s)
+  ✓  48 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-02: respiro 130–180px antes de cada h2 e fim visível (3.4s)
+  ✓  49 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-03: respiro 130–180px antes de cada h2 e fim visível (2.1s)
+  ✓  44 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:473:7 › LEI-02 · Continuar da home leva ao parágrafo salvo › 1 toque no card: p-40 no topo (±1) e aviso some em ≤ 3 s (8.2s)
+  ✓  41 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:361:7 › LEI-02 · retomada no parágrafo exato › parar em p-40, sair e voltar: abre em p-40 com aviso de 3 s (12.7s)
+  ✓  50 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-04: respiro 130–180px antes de cada h2 e fim visível (2.1s)
+  ✓  51 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-05: respiro 130–180px antes de cada h2 e fim visível (2.0s)
+  ✓  52 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-06: respiro 130–180px antes de cada h2 e fim visível (2.5s)
+  ✓  53 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-07: respiro 130–180px antes de cada h2 e fim visível (2.4s)
+  ✓  54 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/parte-08: respiro 130–180px antes de cada h2 e fim visível (1.9s)
+  ✓  55 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/glossario-de-koru: respiro 130–180px antes de cada h2 e fim visível (2.3s)
+  ✓  57 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:515:7 › LEI-06 · respiro e fim em todas as partes da bíblia › a interface volta em ≤ 200ms (transição do cromo) (1.5s)
+  ✓  56 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:495:9 › LEI-06 · respiro e fim em todas as partes da bíblia › /biblia/glossario-de-lugares: respiro 130–180px antes de cada h2 e fim visível (2.0s)
+  -  58 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/manifesto: item ativo em 25, 50 e 90%
+  ✓  59 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-00: item ativo em 25, 50 e 90% (1.6s)
+  ✓  60 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-01: item ativo em 25, 50 e 90% (1.4s)
+  ✓  61 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-02: item ativo em 25, 50 e 90% (1.2s)
+  ✓  62 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-03: item ativo em 25, 50 e 90% (1.5s)
+  ✓  63 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-04: item ativo em 25, 50 e 90% (1.5s)
+  ✓  64 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-05: item ativo em 25, 50 e 90% (1.8s)
+  ✓  66 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-07: item ativo em 25, 50 e 90% (1.4s)
+  ✓  65 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-06: item ativo em 25, 50 e 90% (1.9s)
+  ✓  67 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/parte-08: item ativo em 25, 50 e 90% (1.1s)
+  ✓  69 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/glossario-de-lugares: item ativo em 25, 50 e 90% (1.0s)
+  ✓  68 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:529:9 › LEI-07 · item ativo certo em toda a bíblia › /biblia/glossario-de-koru: item ativo em 25, 50 e 90% (1.5s)
+
+  27 skipped
+  42 passed (2.9m)

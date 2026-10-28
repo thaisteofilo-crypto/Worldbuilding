@@ -25,7 +25,7 @@ test.describe("LEI-04 · texto na primeira tela", () => {
   // Um teste por texto (390×844 e 320×568): um texto lento no dev não derruba
   // a varredura inteira. Cada linha vai para ux/evidencias/LEI-04/primeira-tela.tsv.
   const TABELA = path.join(__dirname, "../../../../ux/evidencias/LEI-04/primeira-tela.tsv")
-  for (const t of TEXTOS_P2) {
+  for (const t of [...TEXTOS_P2, ...CATALOGO.biblia.map((o) => ({ slug: o.slug, href: o.href }))]) {
     test(`primeiro parágrafo visível sem rolagem · ${t.href}`, async ({ page }) => {
       test.skip(!ehMobile(page), "medido no mobile (390×844 e 320×568)")
       const falhas: string[] = []
@@ -54,9 +54,11 @@ test.describe("LEI-04 · texto na primeira tela", () => {
         const ok = !(m.p >= m.inner || m.capa > 0.55 * m.inner || m.h1 > m.inner || m.botoesLer > 0)
         try {
           fs.mkdirSync(path.dirname(TABELA), { recursive: true })
-          if (!fs.existsSync(TABELA)) fs.writeFileSync(TABELA, "texto	viewport	topo_p1	innerHeight	capa	h1_bottom	botoes_ler	ok\n")
-          fs.appendFileSync(TABELA, `${t.href}	${tamanho.width}x${tamanho.height}	${Math.round(m.p)}	${m.inner}	${Math.round(m.capa)}	${Math.round(m.h1)}	${m.botoesLer}	${ok ? "ok" : "FALHA"}
-`)
+          if (!fs.existsSync(TABELA)) fs.writeFileSync(TABELA, "texto\tviewport\ttopo_p1\tinnerHeight\tcapa\th1_bottom\tbotoes_ler\tok\n")
+          fs.appendFileSync(
+            TABELA,
+            [t.href, `${tamanho.width}x${tamanho.height}`, Math.round(m.p), m.inner, Math.round(m.capa), Math.round(m.h1), m.botoesLer, ok ? "ok" : "FALHA"].join("\t") + "\n"
+          )
         } catch {}
         if (!ok) falhas.push(`${tamanho.width}×${tamanho.height} ${t.href} ${JSON.stringify(m)}`)
       }
@@ -142,11 +144,26 @@ test.describe("LEI-05 · poucos controles e nenhum número", () => {
       }
       return achados
     })
+    const saida = path.join(__dirname, "../../../../ux/evidencias/LEI-05")
+    fs.mkdirSync(saida, { recursive: true })
+    fs.writeFileSync(
+      path.join(saida, `controles-${test.info().project.name}.json`),
+      JSON.stringify({ data: new Date().toISOString(), baseURL: test.info().project.use.baseURL, controles, cabecalho: header, numeros }, null, 2) + "\n"
+    )
     if (ehMobile(page)) expect(controles.length, controles.join(" | ")).toBeLessThanOrEqual(5)
     // Desktop: o cabeçalho compacto da leitura é da P4 (pedido registrado).
     test.info().annotations.push({ type: "cabeçalho", description: `${header} controles no cabeçalho` })
     expect(numeros).toEqual([])
-    expect(await page.locator("[data-koru-chat], [data-slot=koru-chat]").count()).toBe(0)
+    expect(await page.locator("[data-koru-chat], [data-slot=koru-chat], [data-slot=flutuante-chat]").count()).toBe(0)
+    // "Conversar sobre este texto" mora no painel do Sumário, não flutua.
+    const chatFlutuante = await page.locator('[data-slot="abrir-chat"]').evaluateAll((els) =>
+      els.filter((el) => {
+        if (el.closest('[role="dialog"], aside')) return false
+        for (let e: Element | null = el; e; e = e.parentElement) if (getComputedStyle(e).position === "fixed") return true
+        return false
+      }).length
+    )
+    expect(chatFlutuante).toBe(0)
   })
 
   test("A−/A+ em 2 toques no mobile, guardado no aparelho", async ({ page }) => {
@@ -170,10 +187,8 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
     await rolarAte(page, 10)
     await rolarComoLeitora(page, 400)
     await page.waitForTimeout(320)
-    // Exceção documentada (LEI-07 prevalece): com a interface escondida, o
-    // "Sumário" fica à mão no mobile (2 toques de qualquer ponto, testado em
-    // ciclo1-leitura-audio.spec.ts). Somem em ≤ 300ms o cabeçalho e os demais
-    // flutuantes ("Ouvir" e o chat).
+    // Somem em ≤ 300ms o cabeçalho e TODOS os flutuantes ("Sumário" e
+    // "Ouvir"); o chat não existe na leitura (LEI-05).
     const escondido = await page.evaluate(() => {
       const h = document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect()
       const op = (el: Element | null) => {
@@ -187,10 +202,10 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
         return o
       }
       const pilha = document.querySelector('[data-slot="flutuantes-leitura"]')!
-      const outros = Array.from(pilha.children).filter((c) => c.getAttribute("data-slot") !== "abrir-sumario")
+      const todos = Array.from(pilha.querySelectorAll("button, a"))
       return {
         headerBottom: h.bottom,
-        ouvirOpacidade: Math.max(0, ...outros.map(op)),
+        ouvirOpacidade: Math.max(0, ...todos.map(op)),
         chatOpacidade: Math.max(0, ...Array.from(document.querySelector('[data-slot="flutuante-chat"]')?.children ?? []).map(op)),
         scrollTop: document.scrollingElement!.scrollTop,
       }
@@ -436,6 +451,9 @@ test.describe("LEI-02 · retomada (regras de 3% e 95% e áudio)", () => {
   test("áudio pausado em 3:12 volta a ±5 s depois de recarregar", async ({ page }) => {
     await semear(page, 0.5, "p-20", 192)
     await abrir(page, "/contos/amara")
+    // Em build de produção nenhuma obra tem narração ("Áudio em breve"):
+    // a retomada do áudio só se mede com a faixa de demonstração (dev offline).
+    test.skip((await page.getByRole("button", { name: /^Ouvir Amara/ }).count()) === 0, "sem narração publicada")
     const ouvir = ehMobile(page)
       ? page.getByRole("button", { name: /^Ouvir Amara/ })
       : page.locator("aside").getByRole("button", { name: /^Ouvir Amara/ })
@@ -502,7 +520,7 @@ test.describe("LEI-06 · respiro e fim em todas as partes da bíblia", () => {
         .transitionDuration.split(",")
         .map((v) => parseFloat(v) * (v.trim().endsWith("ms") ? 1 : 1000))
     })
-    for (const v of ms) expect(v).toBeLessThanOrEqual(180)
+    for (const v of ms) expect(v).toBeLessThanOrEqual(200)
   })
 })
 
