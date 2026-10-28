@@ -9,13 +9,18 @@ import { contarParagrafos, prepararTexto } from "@/components/koru/content-utils
 /*
  * Faixa da obra para a página de leitura (AUD-01).
  * Em produção é só o contrato da P6 (`getFaixa`: faixa publicada com signed
- * URL). No modo KORU_OFFLINE (só em `next dev`) algumas obras ganham uma
- * faixa de demonstração gerada no servidor (tons suaves, um por parágrafo),
- * para verificar o player, a Media Session e a sincronia sem Supabase.
- * As demais ficam sem áudio, para verificar o estado "sem áudio".
+ * URL). No modo KORU_OFFLINE (só em `next dev`) TODA obra com texto (cada
+ * capítulo do livro, o epílogo, cada conto e cada parte da bíblia) ganha a
+ * faixa de demonstração gerada no servidor (som-demo.ts: tons suaves, um por
+ * parágrafo), para que nenhum texto fique sem controle de áudio e o player,
+ * a Media Session e a sincronia possam ser verificados sem Supabase.
+ * Uma faixa publicada de verdade sempre vence a de demonstração.
+ *
+ * Situação em 2026-10-28: nenhuma narração real publicada (Supabase novo sem
+ * chaves); todas as obras estão no fallback som-demo em desenvolvimento e
+ * sem áudio em produção até a autora subir as faixas pelo admin.
+ * Para ver o estado "sem áudio" no dev: KORU_SEM_AUDIO=1.
  */
-
-const DEMONSTRACAO = new Set(["contos/amara", "contos/oruku", "livro/01", "livro/02"])
 
 /** Segundos por parágrafo na faixa de demonstração. */
 export const SEGUNDOS_DEMO = 5
@@ -23,7 +28,7 @@ export const SEGUNDOS_DEMO = 5
 export async function obterFaixa(obra: Obra): Promise<FaixaAudio | null> {
   const faixa = await getFaixa(obra.slug)
   if (faixa) return faixa.publicada ? faixa : null
-  if (!isOffline() || !DEMONSTRACAO.has(obra.slug) || !obra.caminho) return null
+  if (!isOffline() || process.env.KORU_SEM_AUDIO === "1" || !obra.caminho) return null
 
   const doc = await readMarkdownFresh(obra.caminho)
   const n = Math.max(1, contarParagrafos(prepararTexto(doc.content).corpo))
