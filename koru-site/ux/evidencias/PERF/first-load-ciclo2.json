@@ -1,0 +1,11 @@
+{
+  "medida": "JS da primeira carga (scripts type=module/async do HTML inicial, sem o polyfill noModule, gzip -9), build de producao next start, KORU_OFFLINE=1",
+  "data": "2026-10-28",
+  "turbopack_kb": { "/": 208.1, "/contos/amara": 218.8, "/livro/01": 218.4, "/biblia/parte-01": 218.5, "/personagens/amara": 199.3, "/mundo": 205.6, "/galeria": 213.0, "/entrar": 191.8 },
+  "webpack_kb":   { "/": 170.3, "/contos/amara": 181.5, "/livro/01": 180.9, "/biblia/parte-01": 181.0, "/personagens/amara": 166.5, "/mundo": 168.1, "/galeria": 180.2, "/entrar": 158.2 },
+  "causa": "Turbopack (build) duplicava Button + radix Slot + next/image + cva em 5 chunks diferentes da mesma pagina; o splitChunks do webpack deduplica. package.json build = next build --webpack; ci.yml usa npm run build.",
+  "lcp_diagnostico": "Lighthouse /livro/01: FCP 1,5 s, LCP 5,1 s; elemento LCP = grafismo hero (img SVG 19 KB, eager+fetchpriority high); fases: TTFB 9%, load delay 0, load time 0, render delay 91% (4,66 s). O HTML SSG traz o esqueleto de app/(viewer)/loading.tsx e o conteudo num boundary <div hidden id=S:0> revelado por $RC: o hero espera a revelacao do Suspense. Proximo passo: tirar o loading.tsx do caminho das rotas SSG do leitor (ou mover o Suspense para so o trecho dinamico).",
+  "lighthouse": "lighthouse-ciclo2-webpack.json (mediana de 3, mobile; maquina com ~35 processos node de outras frentes, TBT ruidoso: 105-3136 ms)",
+  "knip": "npx knip: 0 achados (livroChapters e garantirFaststart removidos; TEMPO_LIMITE_MS, CONTRASTE_MIN_LISTRA, urlGrafismo deixaram de ser exportados)",
+  "eslint_disable": "3 supressoes removidas; regra @next/next/no-img-element desligada so para grafismo-doppler.tsx, capa-som.tsx e social/layouts.tsx em eslint.config.mjs (Satori so aceita img; picture/source por breakpoint)"
+}

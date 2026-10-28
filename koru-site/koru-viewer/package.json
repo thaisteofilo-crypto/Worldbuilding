@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "prebuild": "node scripts/gerar-cores.mjs --check",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write \"**/*.{ts,tsx}\"",
@@ -13,7 +13,7 @@
     "test:e2e": "playwright test",
     "test:db": "supabase test db",
     "test:grafismo": "node --no-warnings scripts/teste-grafismo.mts",
-    "analyze": "ANALYZE=true next build",
+    "analyze": "ANALYZE=true next build --webpack",
     "knip": "knip",
     "cores": "node scripts/gerar-cores.mjs",
     "lhci": "lhci autorun"

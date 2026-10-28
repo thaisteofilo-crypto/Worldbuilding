@@ -85,7 +85,7 @@ jobs:
           echo "supressões novas: $n"
           test "$n" -eq 0
       - name: Build de produção
-        run: npx next build
+        run: npm run build  # webpack: dedup de chunks, -37 KB gzip por rota (PERF-03)
       - name: Sem service_role no bundle do navegador
         run: |
           if grep -rIl "service_role\|SUPABASE_SERVICE_ROLE_KEY" .next/static; then
