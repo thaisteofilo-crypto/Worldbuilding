@@ -120,7 +120,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
       )}
       {itens.map((item) => {
         const previa = item.chave in previas ? previas[item.chave] : item.url
-        const id = `img-${item.chave}`
+        const id = `img-${uso}-${item.chave}`
         return (
           <li key={item.chave} className="flex flex-col gap-1.5">
             <label htmlFor={id} className="group flex cursor-pointer flex-col gap-1.5" aria-busy={ocupado === item.chave || undefined}>

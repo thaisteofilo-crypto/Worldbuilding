@@ -123,6 +123,8 @@ jobs:
       - run: npm ci
       - name: Subir Supabase local (só o necessário)
         run: npx supabase start -x studio,imgproxy,inbucket,edge-runtime,logflare,vector,supavisor
+      - name: Recriação do zero (SUP-01, todas as migrations + seed num banco limpo)
+        run: npx supabase db reset --local
       - name: Diff de tipos (lib/supabase/database.types.ts igual ao banco)
         run: |
           # SUP-03: regenera por cima do arquivo versionado; qualquer diferença reprova.
@@ -154,6 +156,10 @@ jobs:
       # playwright.config.ts sobe o servidor sozinho na porta 3100.
       - name: Smoke + orçamento de toques + acessibilidade
         run: npx playwright test --project=chromium-390 --project=chromium-1440 tests/e2e/orcamento tests/a11y tests/e2e/leitura/leitura.spec.ts
+        env:
+          CI: "1"
+      - name: Admin a 390px (ADM-01..06: portas, rotas órfãs, toques, saúde)
+        run: npx playwright test --project=chromium-390 tests/e2e/admin
         env:
           CI: "1"
           KORU_OFFLINE: "1"

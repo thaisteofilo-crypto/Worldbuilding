@@ -1,6 +1,8 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 
+import { ABAS_LEITORAS, Abas } from "@/components/admin/abas"
+
 import { dataCurta } from "@/components/admin/estado"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { requireAdmin } from "@/lib/auth/require-admin"
@@ -43,6 +45,7 @@ export default async function CadastrosPage() {
       <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
         ← Arquivo
       </Link>
+      <Abas rotulo="Perguntas e cadastros" itens={ABAS_LEITORAS} atual="/admin/arquivo/cadastros" />
       <h1 className="font-serif text-title font-medium md:text-title-lg">Cadastros</h1>
       {cadastros === null ? (
         <p role="alert" className="text-ui">

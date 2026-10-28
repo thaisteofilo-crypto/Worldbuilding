@@ -23,6 +23,7 @@ const ROTAS_ADMIN = [
   "/admin/leitoras?periodo=hoje",
   "/admin/leitoras/contos/amara?periodo=7d",
   "/admin/arquivo",
+  "/admin/arquivo/imagens",
   "/admin/arquivo/imagens/capa",
   "/admin/arquivo/imagens/personagem",
   "/admin/arquivo/imagens/home",
@@ -76,8 +77,10 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
     await page.goto("/admin")
     const itens = page.getByRole("navigation", { name: "Admin" }).getByRole("link")
     await expect(itens).toHaveText(["Escrever", "Leitoras", "Arquivo"])
-    const primarios = await page.locator("main .bg-ink.text-paper:visible").count()
-    expect(primarios).toBe(1)
+    // A ação de entrada é "Novo texto" (pílula sage); a única pílula preta,
+    // quando há, é a dos primeiros passos (IDV-04). Nunca duas.
+    await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveCount(1)
+    expect(await page.locator("main .bg-ink.text-paper:visible").count()).toBeLessThanOrEqual(1)
     await expect(page.locator("[data-slot=linha-saude]")).toBeVisible()
     expect(await page.locator("body").innerText()).not.toMatch(/Em construção|Lorem|dashboard|draft|published/i)
   })
@@ -91,6 +94,14 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
         expect(await excessoHorizontal(page), `${rota} a ${largura}px`).toBe(0)
       }
     }
+  })
+
+  test("Arquivo tem ≤ 5 portas; telas irmãs ficam em abas", async ({ page }) => {
+    await page.goto("/admin/arquivo")
+    const portas = page.locator("main ul > li > a")
+    expect(await portas.count()).toBeLessThanOrEqual(5)
+    await page.goto("/admin/arquivo/conversas")
+    await expect(page.getByRole("navigation", { name: "Perguntas e cadastros" }).getByRole("link")).toHaveCount(2)
   })
 
   test("rotas órfãs saíram", async ({ page }) => {
@@ -268,11 +279,11 @@ test.describe("ADM-06 · primeiros passos", () => {
       ["leitoras", "/admin/leitoras", (t) => t.tocar(nav.getByRole("link", { name: "Leitoras" }))],
       [
         "imagem",
-        "/admin/arquivo/imagens/capa",
+        "/admin/arquivo/imagens",
         async (t) => {
           await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
           await page.waitForURL(/\/admin\/arquivo$/)
-          await t.tocar(page.getByRole("link", { name: /Capas dos textos/ }))
+          await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
         },
       ],
       [
@@ -372,10 +383,12 @@ test.describe("ADM-03 · trocar imagem em até 4 toques", () => {
       const { toques } = await countTaps(page, async (t) => {
         await t.tocar(page.getByRole("navigation", { name: "Admin" }).getByRole("link", { name: "Arquivo" }))
         await page.waitForURL(/\/admin\/arquivo$/)
-        await t.tocar(page.getByRole("link", { name: new RegExp(rotulo) }))
-        await page.waitForURL(new RegExp(`/imagens/${uso}`))
+        await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
+        await page.waitForURL(/\/admin\/arquivo\/imagens$/)
+        await expect(page.getByRole("heading", { name: rotulo })).toBeVisible()
         const escolha = page.waitForEvent("filechooser")
-        const alvo = page.locator("main li label").first()
+        const alvo = page.locator(`#img-${uso} li label`).first()
+        await alvo.scrollIntoViewIfNeeded()
         await t.tocar(alvo)
         const chooser = await escolha
         // escolher o arquivo no seletor do sistema é o 4º toque (somado abaixo)
@@ -431,7 +444,7 @@ test.describe("Moderação e saúde", () => {
     const { toques } = await countTaps(page, async (t) => {
       await t.tocar(page.getByRole("navigation", { name: "Admin" }).getByRole("link", { name: "Arquivo" }))
         await page.waitForURL(/\/admin\/arquivo$/)
-      await t.tocar(page.getByRole("link", { name: /Perguntas ao mundo/ }))
+      await t.tocar(page.getByRole("link", { name: /Perguntas e cadastros/ }))
       await page.waitForURL(/\/conversas$/)
       await t.tocar(page.getByRole("button", { name: /^(Aprovar|Ocultar):/ }).first())
     })

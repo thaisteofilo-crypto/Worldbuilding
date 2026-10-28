@@ -12,6 +12,7 @@
     "shadcn"
   ],
   "ignore": [
-    "lib/supabase/database.types.ts"
+    "lib/supabase/database.types.ts",
+    "tests/_*.mjs"
   ]
 }
