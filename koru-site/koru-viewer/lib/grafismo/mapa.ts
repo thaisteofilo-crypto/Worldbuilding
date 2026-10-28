@@ -18,7 +18,7 @@ export type TokenCor = keyof typeof HEX
 type Par = readonly [TokenCor, TokenCor]
 
 /** "var(--color-oru)" → "oru". */
-const token = (v: string) => v.replace(/^var(--color-([a-z0-9-]+))$/, "$1") as TokenCor
+const token = (v: string) => v.replace(/^var\(--color-([a-z0-9-]+)\)$/, "$1") as TokenCor
 const par = (p: readonly [string, string]): Par => [token(p[0]), token(p[1])]
 
 /** Pares da marca (Fundações: Korú + Ilustração), sempre claro → escuro. */

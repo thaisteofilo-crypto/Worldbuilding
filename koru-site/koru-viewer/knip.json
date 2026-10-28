@@ -14,6 +14,7 @@
   ],
   "ignore": [
     "lib/supabase/database.types.ts",
-    "tests/_*.mjs"
+    "tests/_*.mjs",
+    "_*.mjs"
   ]
 }

@@ -6,12 +6,11 @@ import { cn } from "@/lib/utils"
  * claro mist-100 e grão switch-lit. Único por chave (slug do catálogo ou
  * "personagens/<slug>").
  *
- * Tamanho: o grafismo ocupa a ÁREA ÚTIL do componente que o recebe. O bloco
- * preenche o componente (inset 0, herda o raio pelo overflow-hidden do pai)
- * e o desenho fica dentro da margem base --grafismo-margem (padrão 1rem =
- * padding do Card base, px-4/py-4). O SVG vem sem margem própria (.m0) e na
- * proporção da área útil (.r<largura/altura>), então não encolhe num
- * quadrado no meio de uma faixa larga nem invade a margem.
+ * Tamanho (emenda 2026-10-28, ajuste da autora): o grafismo ocupa TODA a
+ * área destinada a ele, de ponta a ponta, como as capas anteriores: bloco em
+ * inset 0, sem moldura nem respiro interno, raio herdado pelo
+ * overflow-hidden do pai. O SVG vem sem margem própria (.m0) e na proporção
+ * do componente (.r<largura/altura>), e o <img> cobre a área (object-cover).
  *
  * O SVG vem da rota estática /grafismo/<chave>[.r<p>].m0.svg (gerado no
  * servidor, cache imutável): aqui só há <picture>/<img>, então serve em
@@ -20,9 +19,7 @@ import { cn } from "@/lib/utils"
  *
  * `proporcao`: largura/altura do componente (número) ou { base, lg } quando a
  * área muda de forma a partir de 1024px (faixa de abertura).
- * O <img> cobre a área útil (object-cover): se a proporção real diferir um
- * pouco da pedida, o desenho é aparado rente à margem, nunca a ultrapassa.
- * `ajuste` "cobrir": miniaturas pequenas (player), sem margem.
+ * `ajuste`: mantido por compatibilidade; os dois valores cobrem a área.
  */
 
 /** Versão do gerador: muda quando o desenho muda (o cache é imutável). */
@@ -69,8 +66,7 @@ export function GrafismoDoppler({
       data-ajuste={ajuste}
       aria-hidden="true"
       className={cn(
-        "absolute inset-0 block bg-mist-100",
-        ajuste === "cobrir" ? "p-0" : "p-[var(--grafismo-margem,1rem)]",
+        "absolute inset-0 block bg-mist-100 p-0",
         className
       )}
     >
