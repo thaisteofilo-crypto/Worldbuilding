@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 
-import { Ilustracao } from "@/components/koru/ilustracao"
+import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
 import { getGaleria } from "@/components/galeria/dados"
 import { Galeria } from "@/components/galeria/galeria"
 
@@ -28,7 +28,7 @@ export default async function GaleriaPage() {
       </header>
       {imagens.length === 0 ? (
         <div className="flex flex-col items-center gap-6 py-10 text-center">
-          <Ilustracao nome="vazio" alt="" className="max-w-[480px]" />
+          <IlustracaoSlot nome="vazio" alt="" className="max-w-[480px]" />
           <p className="font-serif text-obra">Nenhuma cena na galeria ainda.</p>
         </div>
       ) : (

@@ -12,6 +12,7 @@
  */
 
 import * as React from "react"
+import Image from "next/image"
 import { DownloadSimpleIcon, ExportIcon, LinkSimpleIcon } from "@phosphor-icons/react"
 
 import type { Obra } from "@/lib/contracts"
@@ -282,8 +283,9 @@ function Previa({ formato, src, onBaixar }: { formato: FormatoPeca; src: string;
           )}
           style={{ aspectRatio: String(proporcao) }}
         >
-          {/* eslint-disable-next-line @next/next/no-img-element -- PNG gerado na hora; next/image não otimiza rota dinâmica */}
-          <img
+          {/* PNG gerado na hora pela rota /og: sem otimizador. */}
+          <Image
+            unoptimized
             src={src}
             alt={`Prévia do formato ${nome}`}
             width={largura}

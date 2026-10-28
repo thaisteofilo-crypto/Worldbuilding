@@ -2,7 +2,8 @@ import { defineConfig, devices } from "@playwright/test"
 
 /*
  * E2E do Korú (P0). Cada pacote escreve em tests/e2e/<pacote>/ usando os
- * helpers de tests/e2e/_helpers/.
+ * helpers de tests/e2e/_helpers/. As auditorias transversais da P8 ficam em
+ * tests/a11y/ e o orçamento de toques em tests/e2e/orcamento/.
  *
  * Projetos: Chromium e WebKit, cada um em 390×844 (mobile) e 1440×900 (desktop).
  * Servidor:
@@ -18,7 +19,7 @@ const mobile = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch
 const desktop = { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }
 
 export default defineConfig({
-  testDir: "./tests/e2e",
+  testDir: "./tests",
   outputDir: "./test-results",
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),

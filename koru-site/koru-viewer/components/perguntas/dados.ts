@@ -8,7 +8,7 @@ import "server-only"
  */
 
 import { isOffline } from "@/lib/offline"
-import { createAdminDb } from "@/lib/supabase/admin"
+import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 
 interface Mensagem {
   role: "user" | "assistant"
@@ -105,6 +105,8 @@ export async function getPerguntasPublicas(pagina: number): Promise<{ itens: Per
     const itens = pagina === 1 ? EXEMPLOS.map((e) => resumir(e.id, e.msgs)).filter((p): p is PerguntaPublica => p !== null) : []
     return { itens, temMais: false }
   }
+  // Sem banco configurado (preview, CI): nenhuma pergunta pública ainda.
+  if (!supabaseConfigurado()) return { itens: [], temMais: false }
   const de = (pagina - 1) * POR_PAGINA
   const supabase = createAdminDb()
   const { data, error } = await supabase
@@ -127,7 +129,7 @@ export async function getConversaPublica(id: string): Promise<TrocaPublica[] | n
   if (isOffline()) {
     msgs = EXEMPLOS.find((e) => e.id === id)?.msgs ?? null
   } else {
-    if (!/^[0-9a-f-]{36}$/i.test(id)) return null
+    if (!/^[0-9a-f-]{36}$/i.test(id) || !supabaseConfigurado()) return null
     const supabase = createAdminDb()
     const { data, error } = await supabase
       .from("koru_chat_conversations")

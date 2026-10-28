@@ -20,7 +20,10 @@ export interface AlvoMedido {
 
 /**
  * Alvos interativos visíveis menores que `minimo` (padrão 44px).
- * Links dentro de texto corrido (p, li) ficam de fora (exceção inline da WCAG 2.5.8).
+ * - Alvos em linha dentro de texto corrido (p, li) ficam de fora (exceção
+ *   inline da WCAG 2.5.8): links e os termos do glossário no meio da frase.
+ * - Campo dentro de <label> mede a caixa do rótulo, que é a área clicável.
+ * - Link de pular (sr-only, 1×1 até receber foco) não é alvo de toque.
  */
 export async function alvosPequenos(page: Page, minimo = 44): Promise<AlvoMedido[]> {
   return page.evaluate(
@@ -30,10 +33,14 @@ export async function alvosPequenos(page: Page, minimo = 44): Promise<AlvoMedido
         const r = el.getBoundingClientRect()
         const estilo = getComputedStyle(el)
         if (r.width === 0 || r.height === 0 || estilo.visibility === "hidden" || estilo.display === "none") continue
-        if (el.tagName === "A" && el.closest("p, li") && !el.closest("nav")) continue
-        if (r.width < minimo || r.height < minimo) {
+        if (r.width <= 1 && r.height <= 1) continue
+        const emLinha = estilo.display === "inline" || el.tagName === "A"
+        if (emLinha && el.closest("p, li") && !el.closest("nav")) continue
+        const rotulo = el.tagName === "INPUT" ? el.closest("label") : null
+        const caixa = rotulo ? rotulo.getBoundingClientRect() : r
+        if (caixa.width < minimo || caixa.height < minimo) {
           const nome = (el.getAttribute("aria-label") || el.textContent || el.tagName).trim().slice(0, 60)
-          pequenos.push({ descricao: `${el.tagName.toLowerCase()} "${nome}"`, largura: Math.round(r.width), altura: Math.round(r.height) })
+          pequenos.push({ descricao: `${el.tagName.toLowerCase()} "${nome}"`, largura: Math.round(caixa.width), altura: Math.round(caixa.height) })
         }
       }
       return pequenos

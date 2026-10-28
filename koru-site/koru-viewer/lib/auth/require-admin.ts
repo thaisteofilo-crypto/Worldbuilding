@@ -9,6 +9,7 @@ import "server-only"
  */
 
 import { cache } from "react"
+import { connection } from "next/server"
 import { isOffline } from "@/lib/offline"
 import { createClient } from "@/lib/supabase/server"
 
@@ -31,6 +32,8 @@ export class AcessoNegado extends Error {
 
 const verificar = cache(async (): Promise<SessaoAdmin> => {
   if (isOffline()) return { userId: "offline", email: null }
+  // Sempre por requisição: nunca decidir acesso no pré-render do build.
+  await connection()
   if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
     throw new AcessoNegado()
   }

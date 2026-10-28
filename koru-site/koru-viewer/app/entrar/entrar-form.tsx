@@ -101,7 +101,7 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
             name="email"
             type="email"
             inputMode="email"
-            autoComplete={criar ? "email" : "username"}
+            autoComplete="email"
             autoCapitalize="none"
             spellCheck={false}
             required

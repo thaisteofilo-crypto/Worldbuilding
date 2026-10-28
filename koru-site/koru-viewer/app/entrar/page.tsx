@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 
 import { createClient } from "@/lib/supabase/server"
-import { Ilustracao } from "@/components/koru/ilustracao"
+import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
 import { SiteHeader } from "@/components/nav/site-header"
 import { SiteFooter } from "@/components/nav/site-footer"
 import { EntrarForm } from "./entrar-form"
@@ -64,7 +64,7 @@ export default async function EntrarPage({ searchParams }: { searchParams: Busca
       <SiteHeader modo="padrao" />
       <main id="conteudo" tabIndex={-1} className="site-container pb-20 pt-8 md:pb-32 md:pt-14">
         <div className="mx-auto flex w-full max-w-[420px] flex-col">
-          <Ilustracao nome="entrar" alt="" proporcao={2} prioridade className="max-w-[320px]" />
+          <IlustracaoSlot nome="entrar" alt="" proporcao={2} prioridade className="max-w-[320px]" />
           <h1 className="mt-6 text-center font-serif text-title font-medium uppercase tracking-[0.04em] md:mt-8">
             {email ? "Sua conta" : criar ? "Criar conta" : "Entrar"}
           </h1>

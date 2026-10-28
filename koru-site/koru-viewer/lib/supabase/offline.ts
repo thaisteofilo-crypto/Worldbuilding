@@ -52,11 +52,11 @@ const bucket = {
 }
 
 /**
- * Cliente falso com a forma mínima usada pelo app. Tipado como `any` de
- * propósito: substitui o SupabaseClient real só em desenvolvimento.
+ * Cliente falso com a forma mínima usada pelo app. Devolve `unknown`: quem
+ * chama faz a asserção para o tipo do SupabaseClient que está substituindo
+ * (só em desenvolvimento).
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-export function createOfflineClient(): any {
+export function createOfflineClient(): unknown {
   return {
     from: () => cadeia(),
     rpc: () => cadeia(),

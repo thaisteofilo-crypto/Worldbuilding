@@ -63,6 +63,9 @@ export const bibliaMdx: MDXComponents = {
       {children}
     </th>
   ),
-  td: ({ children }) => <td className="px-3 py-3.5 align-top font-sans text-ui">{children}</td>,
+  // Links sozinhos na célula (ex.: "Parte 01") com alvo ≥ 44px (A11Y-01).
+  td: ({ children }) => (
+    <td className="px-3 py-3.5 align-top font-sans text-ui [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
+  ),
   GlossarioTermo,
 }

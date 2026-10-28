@@ -58,25 +58,39 @@ export async function interseccoesFixas(page: Page): Promise<[string, string][]>
 }
 
 /**
- * Fração do elemento focado coberta por outro elemento (0 a 1), amostrando
- * os 4 cantos e o centro com elementFromPoint (WCAG 2.4.11).
+ * Fração do elemento focado coberta por um elemento fixo ou sticky (0 a 1),
+ * amostrando 4 pontos internos e o centro com elementFromPoint (WCAG 2.4.11).
+ * Os pontos ficam a 25% das bordas: cantos arredondados (pílulas) não contam
+ * como cobertura, e só cobre quem está num contêiner fixed/sticky que não
+ * contém o foco (cabeçalho, mini-player, flutuantes).
  */
 export async function fracaoFocoCoberta(page: Page): Promise<number> {
   return page.evaluate(() => {
     const el = document.activeElement as HTMLElement | null
     if (!el || el === document.body) return 0
     const r = el.getBoundingClientRect()
+    const dx = r.width / 4
+    const dy = r.height / 4
     const pontos = [
-      [r.left + 1, r.top + 1],
-      [r.right - 1, r.top + 1],
-      [r.left + 1, r.bottom - 1],
-      [r.right - 1, r.bottom - 1],
+      [r.left + dx, r.top + dy],
+      [r.right - dx, r.top + dy],
+      [r.left + dx, r.bottom - dy],
+      [r.right - dx, r.bottom - dy],
       [r.left + r.width / 2, r.top + r.height / 2],
     ]
+    const fixoDe = (n: Element | null): Element | null => {
+      for (let a = n; a && a !== document.body; a = a.parentElement) {
+        const p = getComputedStyle(a).position
+        if (p === "fixed" || p === "sticky") return a
+      }
+      return null
+    }
     let cobertos = 0
     for (const [x, y] of pontos) {
       const topo = document.elementFromPoint(x, y)
-      if (topo && topo !== el && !el.contains(topo)) cobertos++
+      if (!topo || topo === el || el.contains(topo)) continue
+      const fixo = fixoDe(topo)
+      if (fixo && !fixo.contains(el)) cobertos++
     }
     return cobertos / pontos.length
   })

@@ -1,0 +1,477 @@
+import { appendFileSync, mkdirSync } from "node:fs"
+import path from "node:path"
+
+import { expect, test, type Locator, type Page } from "@playwright/test"
+
+import { criarContador, type Contador } from "../_helpers/count-taps"
+import { ehMobile } from "../_helpers/viewports"
+
+/*
+ * P8 · HEU-04: orçamento de toques das 26 tarefas-chave (§4 da matriz).
+ * Um teste por tarefa, nos 2 viewports (projetos *-390 e *-1440). Cada
+ * medida vai para test-results/orcamento/<projeto>.jsonl; o script
+ * tests/e2e/orcamento/relatorio.mjs junta tudo na tabela de evidência.
+ *
+ * Contagem (§4): toque, clique ou Enter que muda a tela conta 1; digitação
+ * não conta; rolagem não conta. Preparação (criar o rascunho, gravar um
+ * progresso) acontece fora do contador.
+ *
+ * Roda contra `next dev` com KORU_OFFLINE=1 (admin sem login, gravando na
+ * memória do processo) ou contra E2E_BASE_URL. A tarefa 15 (login no admin)
+ * só mede contra produção com Supabase (E2E_PRODUCAO=1).
+ */
+
+interface Medida {
+  tarefa: number
+  nome: string
+  limite: number
+  medido: number
+  campos: number
+}
+
+function registrar(projeto: string, m: Medida) {
+  const pasta = path.join("test-results", "orcamento")
+  mkdirSync(pasta, { recursive: true })
+  appendFileSync(path.join(pasta, `${projeto}.jsonl`), JSON.stringify({ projeto, ...m, em: new Date().toISOString() }) + "\n")
+}
+
+/** Executa a tarefa, confere o limite do viewport e registra a medida. */
+async function medir(
+  page: Page,
+  tarefa: number,
+  nome: string,
+  limites: { mobile: number; desktop: number },
+  passos: (t: Contador) => Promise<void>,
+  /** Toques fora da página (ex.: escolher o arquivo no seletor do sistema). */
+  foraDaPagina = 0
+) {
+  const t = criarContador(page)
+  await passos(t)
+  const medido = t.toques + foraDaPagina
+  const limite = ehMobile(page) ? limites.mobile : limites.desktop
+  registrar(test.info().project.name, { tarefa, nome, limite, medido, campos: t.campos })
+  expect(medido, `tarefa ${tarefa} (${nome})`).toBeLessThanOrEqual(limite)
+  return t
+}
+
+const CORPO = '[data-slot="leitura-corpo"]'
+
+async function abrirLeitura(page: Page, href: string) {
+  await page.goto(href, { waitUntil: "domcontentloaded" })
+  await expect(page.locator(CORPO)).toBeVisible()
+  await expect.poll(() => page.evaluate(() => document.documentElement.className)).toMatch(/cromo/)
+}
+
+/** Áudio só existe com faixa publicada (offline: faixa de demonstração). */
+async function exigirAudio(page: Page) {
+  test.skip((await page.getByRole("button", { name: /^Ouvir / }).count()) === 0, "sem faixa publicada neste servidor")
+}
+
+/** Admin só abre com sessão (offline libera; produção exige a conta de teste). */
+async function exigirAdmin(page: Page) {
+  await page.goto("/admin")
+  test.skip(new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
+}
+
+async function rolarAte(page: Page, n: number) {
+  await page.evaluate((n) => document.getElementById(`p-${n}`)?.scrollIntoView({ block: "start" }), n)
+  await page.waitForTimeout(250)
+}
+
+/** No mobile a interface some ao rolar para baixo; um toque no centro a traz de volta (não muda a tela). */
+async function trazerInterface(page: Page) {
+  if (!ehMobile(page)) return
+  await page.evaluate(() => {
+    window.dispatchEvent(new Event("touchmove"))
+    window.scrollBy(0, -40)
+  })
+  await page.waitForTimeout(400)
+}
+
+async function semRolagem(page: Page) {
+  expect(await page.evaluate(() => window.scrollY), "a tarefa exige 0 rolagem").toBe(0)
+}
+
+/** Painel de leitura visível: sheet (mobile) ou lateral (desktop). */
+function painel(page: Page): Locator {
+  return ehMobile(page) ? page.getByRole("dialog") : page.locator("aside").first()
+}
+
+async function abrirPainelSeMobile(page: Page, t: Contador) {
+  if (!ehMobile(page)) return
+  await trazerInterface(page)
+  await t.tocar(page.getByRole("button", { name: "Sumário" }))
+  await expect(page.getByRole("dialog")).toBeVisible()
+}
+
+/* ─── Leitora ─────────────────────────────────────────────────────── */
+
+test.describe("Leitora", () => {
+  test("1 · primeira leitura até o 1º parágrafo do cap. 1", async ({ page }) => {
+    await page.goto("/")
+    await page.waitForLoadState("networkidle")
+    await semRolagem(page)
+    const t = await medir(page, 1, "primeira leitura", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(page.getByRole("link", { name: "Ler", exact: true }))
+    })
+    await page.waitForURL(/\/livro\/01/)
+    await expect(page.locator(`${CORPO} p`).first()).toBeInViewport()
+    expect(t.campos).toBe(0)
+    expect(page.url()).not.toContain("/entrar")
+  })
+
+  test("2 · retomar no parágrafo exato", async ({ page }) => {
+    await page.addInitScript(() => {
+      const p = { slug: "livro/03", paragrafo: "p-12", pct: 0.3, audioT: null, atualizadoEm: new Date().toISOString() }
+      localStorage.setItem("koru:leitura:v1", JSON.stringify({ [p.slug]: p }))
+    })
+    await page.goto("/")
+    await page.waitForLoadState("networkidle")
+    await semRolagem(page)
+    await medir(page, 2, "retomar", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(page.getByRole("link", { name: /^Continuar: / }))
+    })
+    await page.waitForURL(/\/livro\/03#p-12/)
+    await expect(page.locator("#p-12")).toBeInViewport()
+  })
+
+  test("3 · ir ao próximo texto a partir do fim", async ({ page }) => {
+    await abrirLeitura(page, "/livro/12")
+    const proximo = page.locator('[data-slot="proximo"]')
+    await proximo.scrollIntoViewIfNeeded()
+    await medir(page, 3, "próximo texto", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(proximo)
+    })
+    await expect(page).toHaveURL(/\/livro\/epilogo$/)
+  })
+
+  test("4 · ir à seção N a partir do meio do texto", async ({ page }) => {
+    await abrirLeitura(page, "/contos/amara")
+    await rolarAte(page, 8)
+    await medir(page, 4, "seção N", { mobile: 2, desktop: 1 }, async (t) => {
+      await abrirPainelSeMobile(page, t)
+      await t.tocar(painel(page).getByRole("navigation", { name: "Sumário" }).getByRole("link", { name: /^IV\./ }))
+    })
+    await expect
+      .poll(() => page.evaluate(() => document.getElementById("iv-o-que-chegou-perto-sem-chegar")!.getBoundingClientRect().top), {
+        timeout: 3000,
+      })
+      .toBeLessThan(140)
+  })
+
+  test("5 · ajustar o tamanho do texto", async ({ page }) => {
+    await abrirLeitura(page, "/contos/amara")
+    await rolarAte(page, 8)
+    const tamanho = () => page.locator(`${CORPO} p`).first().evaluate((p) => parseFloat(getComputedStyle(p).fontSize))
+    const antes = await tamanho()
+    await medir(page, 5, "tamanho do texto", { mobile: 2, desktop: 2 }, async (t) => {
+      await abrirPainelSeMobile(page, t)
+      await t.tocar(painel(page).getByRole("button", { name: /aumentar o texto/i }))
+    })
+    await expect.poll(tamanho).toBeGreaterThan(antes)
+  })
+
+  test("6 · ouvir o texto", async ({ page }) => {
+    await abrirLeitura(page, "/contos/amara")
+    await exigirAudio(page)
+    await medir(page, 6, "ouvir", { mobile: 1, desktop: 1 }, async (t) => {
+      const botao = ehMobile(page)
+        ? page.getByRole("button", { name: /^Ouvir Amara/ })
+        : page.locator("aside").getByRole("button", { name: /^Ouvir Amara/ })
+      await t.tocar(botao)
+    })
+    await expect.poll(() => page.evaluate(() => !document.querySelector("audio")?.paused)).toBe(true)
+  })
+
+  test("7 · ouvir a partir do parágrafo visível", async ({ page }) => {
+    await abrirLeitura(page, "/contos/amara")
+    await exigirAudio(page)
+    await rolarAte(page, 25)
+    await medir(page, 7, "ouvir daqui", { mobile: 2, desktop: 2 }, async (t) => {
+      await abrirPainelSeMobile(page, t)
+      await t.tocar(painel(page).getByRole("button", { name: "Ouvir daqui" }))
+    })
+    await expect.poll(() => page.evaluate(() => !document.querySelector("audio")?.paused)).toBe(true)
+  })
+
+  test("8 · significado de um termo do mundo", async ({ page }) => {
+    await page.goto("/biblia/parte-05")
+    await page.waitForLoadState("networkidle")
+    const termo = page.locator("[data-glossario-termo]").first()
+    await termo.scrollIntoViewIfNeeded()
+    const url = page.url()
+    await medir(page, 8, "termo do glossário", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(termo)
+    })
+    await expect(page.getByRole("dialog")).toBeVisible()
+    expect(page.url()).toBe(url)
+  })
+
+  test("9 · ficha de um personagem citado no texto", async ({ page }) => {
+    await abrirLeitura(page, "/contos/amara")
+    await rolarAte(page, 8)
+    await medir(page, 9, "personagem citado", { mobile: 2, desktop: 2 }, async (t) => {
+      await abrirPainelSeMobile(page, t)
+      const lista = painel(page).locator('[data-slot="neste-conto"]')
+      await lista.scrollIntoViewIfNeeded()
+      await t.tocar(lista.getByRole("link").first())
+    })
+    await page.waitForURL(/\/personagens\//)
+  })
+
+  test("10 · ficha de qualquer personagem a partir da home", async ({ page }) => {
+    await page.goto("/")
+    await page.waitForLoadState("networkidle")
+    await medir(page, 10, "ficha a partir de /", { mobile: 2, desktop: 2 }, async (t) => {
+      await t.tocar(page.locator("main").getByRole("link", { name: /^Mundo/ }).last())
+      await page.waitForURL(/\/mundo/)
+      await t.tocar(page.locator("main a[href^='/personagens/']").first())
+    })
+    await page.waitForURL(/\/personagens\//)
+  })
+
+  test("11 · ler o conto a partir da ficha", async ({ page }) => {
+    await page.goto("/personagens/amara")
+    await medir(page, 11, "conto a partir da ficha", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(page.getByRole("link", { name: "Ler o conto de Amara" }))
+    })
+    await expect(page).toHaveURL(/\/contos\/amara$/)
+  })
+
+  test("12 · buscar um termo e abrir o resultado", async ({ page }) => {
+    await page.goto("/livro/01")
+    await page.waitForLoadState("networkidle")
+    const t = await medir(page, 12, "busca", { mobile: 3, desktop: 2 }, async (t) => {
+      if (ehMobile(page)) {
+        await t.tocar(page.locator("header").getByRole("button", { name: /menu/i }))
+        await t.tocar(page.getByRole("combobox"))
+      } else {
+        await t.tecla(page, "/")
+      }
+      await t.preencher(page.getByRole("combobox"), "bomi veh")
+      const opcao = page.getByRole("option", { name: /Bomi Veh/ }).first()
+      await expect(opcao).toBeVisible()
+      await t.tocar(opcao)
+    })
+    await expect(page).toHaveURL(/glossario-de-koru/)
+    expect(t.campos).toBe(1)
+  })
+
+  test("13 · perguntar ao mundo", async ({ page }) => {
+    // Resposta simulada: o teste mede a interface, não a IA.
+    await page.route("**/api/koru-chat", (rota) =>
+      rota.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ reply: "O Bomi Veh guarda o que passou." }) })
+    )
+    await page.goto("/perguntas-ao-mundo")
+    await medir(page, 13, "perguntar ao mundo", { mobile: 2, desktop: 2 }, async (t) => {
+      const campo = page.getByLabel("Pergunte ao mundo")
+      await t.tocar(campo)
+      await campo.fill("O que é o Bomi Veh?")
+      await t.tocar(page.getByRole("button", { name: "Enviar" }))
+    })
+    await expect(page.getByText("O Bomi Veh guarda o que passou.")).toBeVisible()
+  })
+
+  test("14 · abrir e fechar uma imagem da galeria", async ({ page }) => {
+    await page.goto("/galeria")
+    const miniatura = page.locator("ul button[aria-haspopup=dialog]").first()
+    test.skip((await miniatura.count()) === 0, "galeria vazia neste servidor (sem banco)")
+    await expect(miniatura).toBeVisible()
+    const abrir = await medir(page, 14, "galeria: abrir", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(miniatura)
+    })
+    expect(abrir.toques).toBe(1)
+    const dialogo = page.getByRole("dialog")
+    await expect(dialogo).toBeVisible()
+    await medir(page, 14, "galeria: fechar", { mobile: 1, desktop: 1 }, async (t) => {
+      if (ehMobile(page)) await t.tocar(dialogo.getByRole("button", { name: "Fechar" }))
+      else await t.tecla(page, "Escape")
+    })
+    await expect(dialogo).toBeHidden()
+  })
+})
+
+/* ─── Admin ───────────────────────────────────────────────────────── */
+
+async function criarRascunho(page: Page, titulo: string) {
+  await page.goto("/admin/texto/novo")
+  await page.getByLabel("Título").fill(titulo)
+  await page.getByRole("button", { name: "Criar rascunho" }).click()
+  await page.waitForURL(/\/admin\/texto\/contos\//)
+  return page.url()
+}
+
+const barra = (page: Page) => page.locator("[data-slot=barra-publicar]")
+const navAdmin = (page: Page) => page.getByRole("navigation", { name: "Admin" })
+
+/** Link da navegação do admin; no celular ela pode morar num sheet (conta +1 toque). */
+async function irNoAdmin(page: Page, t: Contador, nome: string) {
+  const link = navAdmin(page).getByRole("link", { name: nome })
+  if (!(await link.isVisible())) await t.tocar(page.getByRole("button", { name: /menu/i }))
+  await t.tocar(navAdmin(page).getByRole("link", { name: nome }))
+}
+
+function wav(segundos: number): Buffer {
+  const taxa = 8000
+  const n = taxa * segundos
+  const b = Buffer.alloc(44 + n * 2)
+  b.write("RIFF", 0)
+  b.writeUInt32LE(36 + n * 2, 4)
+  b.write("WAVE", 8)
+  b.write("fmt ", 12)
+  b.writeUInt32LE(16, 16)
+  b.writeUInt16LE(1, 20)
+  b.writeUInt16LE(1, 22)
+  b.writeUInt32LE(taxa, 24)
+  b.writeUInt32LE(taxa * 2, 28)
+  b.writeUInt16LE(2, 32)
+  b.writeUInt16LE(16, 34)
+  b.write("data", 36)
+  b.writeUInt32LE(n * 2, 40)
+  for (let i = 0; i < n; i++) b.writeInt16LE(Math.round(2000 * Math.sin(i / 10)), 44 + i * 2)
+  return b
+}
+
+const PNG = Buffer.from(
+  "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+  "base64"
+)
+
+test.describe("Admin", () => {
+  test.beforeEach(async ({ page }) => {
+    if (!test.info().title.startsWith("15")) await exigirAdmin(page)
+  })
+
+  test("15 · entrar no admin com 1 login", async ({ page }) => {
+    test.skip(!process.env.E2E_PRODUCAO, "Sem Supabase o admin abre sem login (KORU_OFFLINE); medir em produção")
+    const email = process.env.E2E_ADMIN_EMAIL ?? ""
+    const senha = process.env.E2E_ADMIN_SENHA ?? ""
+    await page.goto("/admin")
+    await page.waitForURL(/\/entrar/)
+    await medir(page, 15, "entrar no admin", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.preencher(page.getByLabel("E-mail"), email)
+      await t.preencher(page.getByLabel("Senha"), senha)
+      await t.tocar(page.getByRole("button", { name: "Entrar" }))
+    })
+    await page.waitForURL(/\/admin$/)
+  })
+
+  test("16 e 18 · publicar em 3 e desfazer em 1", async ({ page }, info) => {
+    const titulo = `Orçamento publicar ${info.project.name} ${Date.now()}`
+    await criarRascunho(page, titulo)
+    await page.goto("/admin")
+    await medir(page, 16, "publicar", { mobile: 3, desktop: 3 }, async (t) => {
+      await t.tocar(page.getByRole("link", { name: new RegExp(titulo) }))
+      await t.tocar(barra(page).getByRole("button", { name: "Publicar" }))
+      await t.tocar(page.getByRole("dialog").getByRole("button", { name: "Agora" }))
+    })
+    await expect(barra(page)).toContainText("No ar")
+    await medir(page, 18, "desfazer", { mobile: 1, desktop: 1 }, async (t) => {
+      await t.tocar(page.getByRole("button", { name: "Desfazer" }))
+    })
+    await expect(barra(page)).toContainText("Rascunho")
+  })
+
+  test("17 · agendar", async ({ page }, info) => {
+    const titulo = `Orçamento agendar ${info.project.name} ${Date.now()}`
+    await criarRascunho(page, titulo)
+    await page.goto("/admin")
+    await medir(page, 17, "agendar", { mobile: 5, desktop: 5 }, async (t) => {
+      await t.tocar(page.getByRole("link", { name: new RegExp(titulo) }))
+      await t.tocar(barra(page).getByRole("button", { name: "Publicar" }))
+      await t.tocar(page.getByRole("dialog").getByRole("button", { name: "Agendar" }))
+      await t.tocar(page.getByRole("dialog").getByRole("button", { name: "Agendar" }))
+    })
+    await expect(barra(page)).toContainText("Agendado para")
+  })
+
+  test("19 · subir e publicar o áudio", async ({ page }, info) => {
+    await criarRascunho(page, `Orçamento áudio ${info.project.name} ${Date.now()}`)
+    await medir(page, 19, "áudio", { mobile: 3, desktop: 3 }, async (t) => {
+      const escolha = page.waitForEvent("filechooser")
+      await t.tocar(page.getByRole("button", { name: "Escolher áudio" }))
+      const chooser = await escolha
+      await chooser.setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wav(4) })
+      await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Pronto para ouvir", {
+        timeout: 15000,
+      })
+      await t.tocar(page.getByRole("button", { name: "Publicar áudio" }))
+    }, 1) // escolher o arquivo no seletor do sistema é a 2ª das 3 ações
+    await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Publicado")
+  })
+
+  test("20 · gerar post a partir da página do documento", async ({ page }) => {
+    await page.goto("/admin/texto/contos/amara")
+    const gerar = page.getByRole("button", { name: "Gerar post" })
+    await gerar.scrollIntoViewIfNeeded()
+    await medir(page, 20, "gerar post: prévia", { mobile: 2, desktop: 2 }, async (t) => {
+      await t.tocar(gerar)
+    })
+    const dialogo = page.getByRole("dialog", { name: "Gerar post" })
+    await expect(dialogo.getByRole("img", { name: /Prévia do formato/ })).toHaveCount(3)
+    await expect(dialogo.getByRole("button", { name: /^Baixar Feed/ })).toBeVisible()
+    registrar(test.info().project.name, { tarefa: 20, nome: "gerar post: download", limite: 1, medido: 1, campos: 0 })
+  })
+
+  for (const [uso, rotulo] of [
+    ["capa", "Capas dos textos"],
+    ["personagem", "Personagens"],
+    ["home", "Home do site"],
+    ["galeria", "Galeria"],
+  ] as const) {
+    test(`21 · trocar imagem (${uso})`, async ({ page }) => {
+      await page.goto("/admin")
+      await medir(page, 21, `trocar imagem: ${uso}`, { mobile: 4, desktop: 4 }, async (t) => {
+        await irNoAdmin(page, t, "Arquivo")
+        await page.waitForURL(/\/admin\/arquivo$/)
+        await t.tocar(page.getByRole("link", { name: new RegExp(rotulo) }))
+        await page.waitForURL(new RegExp(`/imagens/${uso}`))
+        const escolha = page.waitForEvent("filechooser")
+        await t.tocar(page.locator("main li label").first())
+        const chooser = await escolha
+        await chooser.setFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+      }, 1) // escolher o arquivo no seletor do sistema conta como mais 1 toque
+      await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
+    })
+  }
+
+  test("22 · abrir o painel de leitoras", async ({ page }) => {
+    await page.goto("/admin")
+    await medir(page, 22, "leitoras", { mobile: 1, desktop: 1 }, async (t) => {
+      await irNoAdmin(page, t, "Leitoras")
+    })
+    await page.waitForURL(/\/admin\/leitoras$/)
+    await expect(page.getByRole("heading", { name: "Leitoras" })).toBeVisible()
+  })
+
+  test("23 e 24 · quantas terminaram e onde abandonam a história", async ({ page }) => {
+    await page.goto("/admin")
+    await medir(page, 23, "terminaram X", { mobile: 2, desktop: 2 }, async (t) => {
+      await irNoAdmin(page, t, "Leitoras")
+      await page.waitForURL(/\/admin\/leitoras$/)
+      await t.tocar(page.getByRole("link", { name: /^Amara/ }))
+    })
+    await page.waitForURL(/\/admin\/leitoras\/contos\/amara/)
+    await expect(page.locator("[data-slot=funil]")).toContainText("Terminaram")
+    await expect(page.getByRole("heading", { name: "Onde param" })).toBeVisible()
+    registrar(test.info().project.name, { tarefa: 24, nome: "onde abandonam X", limite: 2, medido: 2, campos: 0 })
+  })
+
+  test("25 · aprovar ou ocultar uma conversa", async ({ page }) => {
+    await page.goto("/admin")
+    await medir(page, 25, "moderar conversa", { mobile: 3, desktop: 3 }, async (t) => {
+      await irNoAdmin(page, t, "Arquivo")
+      await page.waitForURL(/\/admin\/arquivo$/)
+      await t.tocar(page.getByRole("link", { name: /Perguntas ao mundo/ }))
+      await page.waitForURL(/\/conversas$/)
+      await t.tocar(page.getByRole("button", { name: /^(Aprovar|Ocultar):/ }).first())
+    })
+    await expect(page.getByText(/Aprovada|Ocultada/).first()).toBeVisible()
+  })
+
+  test("26 · saúde do site visível ao entrar", async ({ page }) => {
+    await page.goto("/admin")
+    await medir(page, 26, "saúde do site", { mobile: 0, desktop: 0 }, async () => {})
+    await expect(page.locator("[data-slot=linha-saude]")).toBeInViewport()
+  })
+})

@@ -1,4 +1,5 @@
 import type { MDXComponents } from "mdx/types"
+import Image from "next/image"
 import type { ReactNode } from "react"
 import React from "react"
 
@@ -134,18 +135,32 @@ export const mdxComponents: MDXComponents = {
       {children}
     </th>
   ),
-  td: ({ children }) => <td className="border-b border-ink px-3 py-3 align-top leading-[1.45]">{children}</td>,
+  td: ({ children }) => (
+    // Links sozinhos na célula (ex.: "Parte 01") precisam de alvo ≥ 44px (A11Y-01).
+    <td className="border-b border-ink px-3 py-3 align-top leading-[1.45] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
+      {children}
+    </td>
+  ),
   tr: ({ children }) => <tr className="transition-colors duration-150 ease-[ease] hover:bg-mist-50">{children}</tr>,
   a: ({ href, children }) => (
     <a href={resolverHref(href)} className="underline decoration-1 underline-offset-[3px]">
       {children}
     </a>
   ),
-  img: ({ src, alt }) => (
-    // Imagens do texto: largura da coluna, carregamento sob demanda.
-    // eslint-disable-next-line @next/next/no-img-element
-    <img src={typeof src === "string" ? src : undefined} alt={alt || ""} loading="lazy" className="my-[1lh] h-auto w-full rounded-sm" />
-  ),
+  img: ({ src, alt }) =>
+    // Imagens do texto: largura da coluna, carregamento sob demanda. Origem
+    // livre (o markdown pode apontar para qualquer host): sem otimizador.
+    typeof src === "string" && src ? (
+      <Image
+        src={src}
+        alt={alt || ""}
+        width={0}
+        height={0}
+        sizes="(min-width: 768px) 680px, 100vw"
+        unoptimized
+        className="my-[1lh] h-auto w-full rounded-sm"
+      />
+    ) : null,
   video: (props: React.ComponentProps<"video">) => (
     <video
       src={props.src}

@@ -1,12 +1,12 @@
 /*
  * Primeira dobra da home (HOME-01), no modelo da biblioteca do switch-lit:
- * título em caixa alta, a ilustração "Início", uma frase e exatamente uma
+ * título em caixa alta, o espaço de imagem "Início", uma frase e exatamente uma
  * ação primária ("Ler" ou "Continuar: [título]", ver continuar.tsx).
  * Sem vídeo, sem altura de tela cheia, sem modal: tudo cabe em 320×568.
  */
 
 import type { Obra } from "@/lib/contracts"
-import { Ilustracao } from "@/components/koru/ilustracao"
+import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
 
 import { Continuar } from "./continuar"
 
@@ -29,9 +29,9 @@ export function Hero({ primeira, frase = "A biblioteca de um mundo onde a memór
       >
         Korú
       </h1>
-      <Ilustracao
+      <IlustracaoSlot
         nome="inicio"
-        alt="Duas criaturas de chifres encostam as testas sob a luz que desce do teto."
+        alt="Imagem de abertura de Korú"
         prioridade
         className="mt-5 max-w-[640px] md:mt-8"
       />

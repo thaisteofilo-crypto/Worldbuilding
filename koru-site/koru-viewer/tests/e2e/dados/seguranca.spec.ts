@@ -39,8 +39,11 @@ for (const rota of ROTAS) {
     })
     await page.goto(rota)
     await page.waitForLoadState("networkidle")
-    // Áudio tocando, quando a página tiver player (P2).
-    await page.evaluate(() => document.querySelector("audio")?.play().catch(() => {}))
+    // Áudio tocando, quando a página tiver player (P2). Sem fonte carregada a
+    // promessa de play() pode nunca resolver: dispara sem esperar.
+    await page.evaluate(() => {
+      void document.querySelector("audio")?.play().catch(() => {})
+    })
     await page.waitForTimeout(500)
     const doNavegador = await page.evaluate(() => (window as unknown as { __csp?: string[] }).__csp ?? [])
     expect([...violacoes, ...doNavegador]).toEqual([])

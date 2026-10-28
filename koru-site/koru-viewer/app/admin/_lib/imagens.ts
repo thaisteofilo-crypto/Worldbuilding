@@ -43,6 +43,13 @@ const HOME = [
   { chave: "home-livro", titulo: "Cartão do Livro", cores: CORES_OBRA.livro },
   { chave: "home-contos", titulo: "Cartão dos Contos", cores: CORES_OBRA.mundo },
   { chave: "home-mundo", titulo: "Cartão do Mundo", cores: CORES_OBRA.biblia },
+  // Espaços de imagem do site (IDV-06): lidos por components/koru/ilustracao-slot.tsx.
+  { chave: "slot-inicio", titulo: "Abertura da home", cores: CORES_OBRA.livro },
+  { chave: "slot-mundo", titulo: "Abertura do Mundo", cores: CORES_OBRA.mundo },
+  { chave: "slot-entrar", titulo: "Tela de entrar", cores: CORES_OBRA.biblia },
+  { chave: "slot-vazio", titulo: "Galeria vazia", cores: CORES_OBRA.biblia },
+  { chave: "slot-nao-encontrado", titulo: "Página não encontrada", cores: CORES_OBRA.biblia },
+  { chave: "slot-manutencao", titulo: "Manutenção", cores: CORES_OBRA.biblia },
 ] as const
 
 /** Nome do arquivo no bucket para a chave (sem extensão). */

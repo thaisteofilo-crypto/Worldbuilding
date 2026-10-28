@@ -7,7 +7,7 @@ import "server-only"
  */
 
 import { isOffline } from "@/lib/offline"
-import { createAdminDb } from "@/lib/supabase/admin"
+import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 
 export interface ImagemGaleria {
   nome: string
@@ -64,6 +64,8 @@ function amostras(): Galeria {
 
 export async function getGaleria(): Promise<Galeria> {
   if (isOffline()) return amostras()
+  // Sem banco configurado (preview, CI): galeria vazia, com o estado desenhado.
+  if (!supabaseConfigurado()) return { imagens: [], tags: [] }
 
   const admin = createAdminDb()
   const [lista, meta] = await Promise.all([

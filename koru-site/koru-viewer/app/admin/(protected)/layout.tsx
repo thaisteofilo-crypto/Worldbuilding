@@ -4,6 +4,9 @@ import { redirect } from "next/navigation"
 import { AdminNav } from "@/components/admin/admin-nav"
 import { isAdmin } from "@/lib/auth/require-admin"
 
+// O admin depende da sessão: nunca é pré-renderizado.
+export const dynamic = "force-dynamic"
+
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s · Admin Korú" },
   robots: { index: false, follow: false },

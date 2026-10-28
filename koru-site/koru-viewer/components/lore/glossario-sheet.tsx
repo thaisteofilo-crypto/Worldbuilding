@@ -139,7 +139,7 @@ export function GlossarioPainel({ entrada, gatilho }: GlossarioPainelProps) {
 
 /** Classe do termo marcado: só o sublinhado tracejado preto, sem mudar a cor. */
 export const CLASSE_TERMO = cn(
-  "cursor-help appearance-none border-0 bg-transparent p-0 text-left font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
+  "inline cursor-help appearance-none border-0 bg-transparent p-0 text-left font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
   "underline decoration-ink decoration-dashed decoration-1 underline-offset-[5px]",
   "hover:bg-mist-50 aria-expanded:bg-mist-100"
 )

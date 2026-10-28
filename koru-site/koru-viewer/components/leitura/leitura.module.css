@@ -11,6 +11,9 @@
 .corpo {
   --escala: 1;
   max-width: 31em;
+  /* Nunca mais largo que a coluna (texto a 200%, tabelas largas: MOB-01). */
+  width: 100%;
+  min-width: 0;
   margin-inline: auto;
   font-family: var(--font-serif);
   font-size: calc(var(--text-read) * var(--escala));

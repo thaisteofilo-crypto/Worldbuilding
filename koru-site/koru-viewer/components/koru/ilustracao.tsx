@@ -1,17 +1,19 @@
-"use client"
+import Image from "next/image"
 
-import * as React from "react"
-
+import type { ImagemObra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 
 /*
- * Ilustração-assinatura em traço (05 §11, IDV-06). Carrega
- * `public/ilustracoes/<nome>.svg` (produzidos pela P1). Enquanto o arquivo
- * não existe (ou falha), mostra um fallback neutro: quadro sage com fio
- * preto, sem desenho — nunca um espaço vazio.
- * Sob prefers-reduced-motion o SVG é carregado como <img>, que congela
- * qualquer animação interna (quadro estático, A11Y-08).
- * No máximo uma ilustração por tela.
+ * Espaço de imagem (IDV-06, emenda da autora de 2026-10-27): nada de
+ * ilustração vetorial desenhada no código. Cada lugar que antes tinha uma
+ * ilustração (hero da home, Mundo, estados vazios, 404, manutenção, entrar)
+ * tem um slot com proporção fixa (sem CLS):
+ * - com imagem enviada pela autora (Arquivo · Home do site, chave
+ *   `slot-<nome>`): next/image com `sizes` e o `alt` do slot;
+ * - sem imagem: placeholder neutro #EDF0E9 com fio preto, decorativo.
+ * Sem hooks: funciona em Server e Client Components. No servidor, use
+ * <IlustracaoSlot/> (ilustracao-slot.tsx), que busca a imagem do slot.
+ * No máximo um slot de destaque por tela.
  */
 
 export type NomeIlustracao =
@@ -26,65 +28,38 @@ export type NomeIlustracao =
 
 interface IlustracaoProps {
   nome: NomeIlustracao
-  /** Texto alternativo; vazio ("") quando a ilustração é decorativa. */
+  /** Texto alternativo da imagem enviada; vazio ("") quando ela é decorativa. */
   alt: string
-  /** Proporção largura/altura (padrão 2.66, como no original). */
+  /** Proporção largura/altura (padrão 2.66). */
   proporcao?: number
-  /** Carregar com prioridade (hero acima da dobra). */
+  /** Carregar com prioridade (slot acima da dobra). */
   prioridade?: boolean
+  /** Imagem enviada pela autora; null/ausente mostra o placeholder. */
+  imagem?: ImagemObra | null
   className?: string
 }
 
-export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, className }: IlustracaoProps) {
-  const [falhou, setFalhou] = React.useState(false)
-  const imgRef = React.useRef<HTMLImageElement>(null)
-  const src = `/ilustracoes/${nome}.svg`
-
-  // O erro pode acontecer antes da hidratação (onError não dispara): confere.
-  React.useEffect(() => {
-    const img = imgRef.current
-    if (!img || !img.complete || img.naturalWidth > 0) return
-    // SVG sem dimensões também pode ter naturalWidth 0: confirma pela rede.
-    let ativo = true
-    fetch(src, { method: "HEAD" })
-      .then((r) => {
-        if (ativo && !r.ok) setFalhou(true)
-      })
-      .catch(() => {
-        if (ativo) setFalhou(true)
-      })
-    return () => {
-      ativo = false
-    }
-  }, [src])
-
+export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, imagem, className }: IlustracaoProps) {
   return (
     <div
       data-slot="ilustracao"
       data-nome={nome}
-      className={cn("relative mx-auto w-full max-w-[868px]", className)}
+      data-vazio={imagem ? undefined : "true"}
+      className={cn(
+        "relative mx-auto w-full max-w-[868px] overflow-hidden rounded-md border border-ink bg-mist-100",
+        className
+      )}
       style={{ aspectRatio: String(proporcao) }}
+      aria-hidden={imagem && alt ? undefined : true}
     >
-      {falhou ? (
-        <div
-          role={alt ? "img" : undefined}
-          aria-label={alt || undefined}
-          aria-hidden={alt ? undefined : true}
-          className="absolute inset-0 rounded-md border border-ink bg-mist-100"
-        />
-      ) : (
-        // SVG estático servido de public/: <img> congela animações internas
-        // e não passa pelo otimizador de imagens.
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          ref={imgRef}
-          src={src}
+      {imagem && (
+        <Image
+          src={imagem.url}
           alt={alt}
-          className="absolute inset-0 size-full object-contain"
-          loading={prioridade ? "eager" : "lazy"}
-          fetchPriority={prioridade ? "high" : undefined}
-          decoding="async"
-          onError={() => setFalhou(true)}
+          fill
+          sizes="(min-width: 900px) 868px, calc(100vw - 36px)"
+          className="object-cover"
+          priority={prioridade}
         />
       )}
     </div>
