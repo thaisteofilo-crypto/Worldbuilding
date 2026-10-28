@@ -1,0 +1,220 @@
+[
+ {
+  "w": 390,
+  "r": "/livro/01",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.2s",
+   "0.15s",
+   "0.3s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 0,
+  "cls": 0.0016
+ },
+ {
+  "w": 390,
+  "r": "/mundo",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "cls": 0
+ },
+ {
+  "w": 390,
+  "r": "/personagens/temiku",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(0, 0, 0)|0px|rgb(0, 0, 0)|3.35544e+07px"
+  ],
+  "pilulasVisiveis": 1,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 0,
+  "cls": 0
+ },
+ {
+  "w": 390,
+  "r": "/galeria",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|6px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 18,
+  "cls": 0
+ },
+ {
+  "w": 390,
+  "r": "/entrar",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(0, 0, 0)|0px|rgb(0, 0, 0)|3.35544e+07px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px"
+  ],
+  "pilulasVisiveis": 1,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "cls": 0
+ },
+ {
+  "w": 1440,
+  "r": "/livro/01",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|6px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.2s",
+   "0.15s",
+   "0.3s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 0,
+  "cls": 0.0036
+ },
+ {
+  "w": 1440,
+  "r": "/contos/amara",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(237, 240, 233)|1px|rgb(210, 221, 210)|6px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|6px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.2s",
+   "0.15s",
+   "0.3s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 0,
+  "cls": 0.0014
+ },
+ {
+  "w": 1440,
+  "r": "/mundo",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "cls": 0
+ },
+ {
+  "w": 1440,
+  "r": "/personagens/temiku",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(0, 0, 0)|0px|rgb(0, 0, 0)|3.35544e+07px"
+  ],
+  "pilulasVisiveis": 1,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 0,
+  "cls": 0
+ },
+ {
+  "w": 1440,
+  "r": "/galeria",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(210, 221, 210)|1px|rgb(0, 0, 0)|6px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|6px"
+  ],
+  "pilulasVisiveis": 0,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "gutterCard": 20,
+  "cls": 0
+ },
+ {
+  "w": 1440,
+  "r": "/entrar",
+  "headerH": 56,
+  "headerBorder": "1px",
+  "tuplas": [
+   "rgb(0, 0, 0)|0px|rgb(0, 0, 0)|3.35544e+07px",
+   "rgb(237, 240, 233)|1px|rgb(0, 0, 0)|3.35544e+07px"
+  ],
+  "pilulasVisiveis": 1,
+  "botoesBaixos": [],
+  "duracoes": [
+   "0.3s",
+   "0.15s"
+  ],
+  "small": 0,
+  "ital": 0,
+  "cls": 0
+ }
+]

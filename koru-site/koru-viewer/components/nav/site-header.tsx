@@ -116,7 +116,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
               <button
                 type="button"
                 className={cn(
-                  "inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-sm border border-mist-200 bg-mist-100 px-2.5 text-ui hover:bg-mist-200",
+                  "inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-sm border border-ink bg-mist-100 px-2.5 text-ui hover:bg-mist-200",
                   !compacto && "md:hidden"
                 )}
               >

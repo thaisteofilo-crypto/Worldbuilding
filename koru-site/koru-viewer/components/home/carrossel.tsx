@@ -82,12 +82,13 @@ export function Carrossel({ titulo, idTitulo, children }: CarrosselProps) {
           id={idTitulo}
           titulo={titulo}
           acoes={
-            rolavel ? (
-              <div className="hidden gap-2.5 lg:flex" aria-hidden="true">
-                <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
-                <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
-              </div>
-            ) : undefined
+            // Sempre montadas no desktop (IDV-06, CLS = 0): o servidor não sabe
+            // se o trilho rola; tirar as setas depois encolhia o cabeçalho 25px
+            // e puxava a página. Sem rolagem elas só ficam invisíveis.
+            <div className={cn("hidden gap-2.5 lg:flex", !rolavel && "invisible")} aria-hidden="true">
+              <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
+              <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
+            </div>
           }
         />
       </div>

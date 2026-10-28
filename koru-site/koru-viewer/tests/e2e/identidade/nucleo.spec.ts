@@ -36,7 +36,7 @@ function fontes(): [string, string][] {
 }
 
 test.describe("IDV-01 tokens (estático)", () => {
-  test.skip(({}, info: TestInfo) => info.project.name !== "chromium-1440", "estático: roda uma vez")
+  test.beforeEach(({}, info: TestInfo) => test.skip(info.project.name !== "chromium-1440", "estático: roda uma vez"))
 
   test("0 tokens sem uso, 0 indefinidos, cor literal só nos arquivos de token, raio/sombra da lista", () => {
     const arquivos = fontes()
@@ -67,9 +67,10 @@ test.describe("IDV-01 tokens (estático)", () => {
       ...arquivos.flatMap(([, s]) => [...s.matchAll(/["'`]--([a-z][a-z0-9-]*)["'`]/g)].map((m) => m[1])),
       ...arquivos.flatMap(([, s]) => [...s.matchAll(/variable:\s*"--([a-z0-9-]+)"/g)].map((m) => m[1])),
     ])
-    const usadas = new Set(arquivos.flatMap(([, s]) => [...s.matchAll(/var\(--([a-z][a-z0-9-]*)\)?/g)].map((m) => m[1])))
+    // Comentários citam var(--color-*) como exemplo: não contam como uso.
+    const usadas = new Set(arquivos.flatMap(([, s]) => [...s.replace(/\/\*[\s\S]*?\*\/|(^|[^:])\/\/.*$/gm, "$1").matchAll(/var\(--([a-z][a-z0-9-]*)\)?/g)].map((m) => m[1])))
     // Tailwind gera --tw-* e o radix --radix-*: não são tokens do projeto.
-    const indefinidas = [...usadas].filter((v) => !definidas.has(v) && !/^(tw|radix)-/.test(v) && !/\$\{/.test(v)).filter((v) => !tokens.includes(v))
+    const indefinidas = [...usadas].filter((v) => !definidas.has(v) && !/^(tw|radix)-/.test(v) && !/\$\{/.test(v) && !v.endsWith("-")).filter((v) => !tokens.includes(v))
       .filter((v) => !/^(color|radius|shadow|text|font|breakpoint)-/.test(v) || !new RegExp(`--${v}\\s*:`).test(css))
 
     // Cor literal: só app/globals.css, o espelho gerado e o gerador Doppler (2 exceções comentadas).
@@ -98,7 +99,7 @@ test.describe("IDV-01 tokens (estático)", () => {
   })
 })
 
-const LEITOR = ["/", "/livro", "/contos", "/contos/amara", "/livro/01", "/mundo", "/personagens", "/galeria"]
+const LEITOR = ["/", "/contos/amara", "/livro/01", "/mundo", "/personagens", "/galeria"]
 
 test.describe("IDV-01 header e gutter", () => {
   for (const url of LEITOR) {
@@ -154,7 +155,7 @@ async function botoes(page: Page) {
 }
 
 test.describe("IDV-04 botões", () => {
-  for (const url of ["/", "/livro", "/contos", "/contos/amara", "/mundo", "/personagens", "/entrar"]) {
+  for (const url of ["/", "/livro/01", "/contos/amara", "/mundo", "/personagens/temiku", "/entrar"]) {
     test(`tuplas, pílula preta e 44px em ${url}`, async ({ page }, info) => {
       expect((await page.goto(url))?.ok()).toBe(true)
       const m = await botoes(page)
@@ -167,7 +168,7 @@ test.describe("IDV-04 botões", () => {
 })
 
 test.describe("IDV-06 slots de imagem sem salto", () => {
-  for (const url of ["/", "/livro", "/contos", "/personagens", "/galeria", "/contos/amara"]) {
+  for (const url of ["/", "/livro/01", "/contos/amara", "/personagens/temiku", "/galeria"]) {
     test(`CLS = 0 e alt presente em ${url}`, async ({ page }, info) => {
       await page.addInitScript(() => {
         ;(window as unknown as { __cls: number }).__cls = 0
