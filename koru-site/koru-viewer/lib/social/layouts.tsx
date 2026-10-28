@@ -192,6 +192,10 @@ function Circulo({ diametro, cor, children }: { diametro: number; cor: string; c
 function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }) {
   const g = grafismoDe(peca.chave)
   const d = Math.round(corpo * 2.6)
+  const obra = nomeObra(peca)
+  // "Korú · Bíblia" + "Bíblia" repetia o nome; o dado só entra se acrescenta algo
+  const dado = dadoCurto(peca)
+  const mostrarDado = dado && dado !== obra
   return (
     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24, width: "100%" }}>
       {/* a obra encolhe com reticências; o dado e os círculos nunca são cobertos (SOC-01) */}
@@ -209,12 +213,14 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
           textOverflow: "ellipsis",
         }}
       >
-        {`Korú · ${nomeObra(peca)}`}
+        {`Korú · ${obra}`}
       </div>
       <div style={{ display: "flex", flexShrink: 0, alignItems: "center", gap: Math.round(corpo * 0.5) }}>
-        <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, marginRight: Math.round(corpo * 0.3), whiteSpace: "nowrap" }}>
-          {dadoCurto(peca)}
-        </div>
+        {mostrarDado && (
+          <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, marginRight: Math.round(corpo * 0.3), whiteSpace: "nowrap" }}>
+            {dado}
+          </div>
+        )}
         <Circulo diametro={d} cor={cor}>
           {/* símbolo: o ponto central dos modelos Doppler */}
           <div style={{ width: d * 0.22, height: d * 0.22, borderRadius: 999, background: cor }} />
