@@ -107,10 +107,10 @@ function ListaSecoes({ itens, ativo }: { itens: readonly ItemSumario[]; ativo: s
 }
 
 export function Sumario({ itens, obra, titulo = "Sumário" }: SumarioProps) {
-  const { secao, atual: paragrafoAtual } = useEstadoLeitura()
+  const { secao } = useEstadoLeitura()
   const livro = obra.tipo === "capitulo" || obra.tipo === "epilogo"
-  // Antes do primeiro parágrafo, a primeira seção conta como atual.
-  const ativo = secao ?? (paragrafoAtual < 0 ? (itens[0]?.id ?? null) : null)
+  // A seção vem dos h2 (não dos parágrafos); sem ela, a primeira conta.
+  const ativo = secao && itens.some((i) => i.id === secao) ? secao : (itens[0]?.id ?? null)
   if (!livro && itens.length === 0) return null
 
   return (

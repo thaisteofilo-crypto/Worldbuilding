@@ -38,6 +38,15 @@ export interface AreaAudioProps {
 }
 
 /** Confere a assinatura do arquivo: um .txt renomeado para .mp3 não passa. */
+/** Até aqui, envio padrão; acima, TUS em partes deste tamanho (AUD-03). */
+const LIMITE_SIMPLES = 6 * 1024 * 1024
+/** Arquivos versionados nunca mudam: 1 ano no CDN do Storage. */
+const CACHE_ARQUIVO = "31536000"
+
+function ehMp3(arquivo: File): boolean {
+  return arquivo.type === "audio/mpeg" || /\.mp3$/i.test(arquivo.name)
+}
+
 async function pareceAudio(arquivo: File): Promise<boolean> {
   const b = new Uint8Array(await arquivo.slice(0, 12).arrayBuffer())
   const txt = (i: number, n: number) => String.fromCharCode(...b.slice(i, i + n))
@@ -119,14 +128,17 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
         setFase({ tipo: "enviando", pct, rotulo: "Convertendo" })
       )
       // Sem codificador AAC (Chrome no Windows, Firefox): um M4A segue como
-      // está, só com o índice movido para o começo; WAV/MP3 pedem outro navegador.
+      // está, só com o índice movido para o começo; um MP3 segue como MP3
+      // (o player toca audio/mpeg). Só o WAV pede outro navegador.
       const m4a = convertido ? null : await garantirFaststart(original)
+      const mp3 = !convertido && !m4a && ehMp3(original)
       if (convertido) arquivo = convertido.arquivo
       else if (m4a) arquivo = m4a
+      else if (mp3) arquivo = original
       else {
         setFase({
           tipo: "erro",
-          mensagem: "Este navegador não consegue preparar o áudio. Abra o painel no Chrome ou no Safari atualizado e escolha o arquivo de novo.",
+          mensagem: "Este navegador não consegue converter WAV. Exporte a gravação em MP3 ou M4A, ou abra o painel no Safari ou no Chrome do celular, e escolha de novo.",
         })
         return
       }
@@ -145,7 +157,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     }
 
     setFase({ tipo: "enviando", pct: 0 })
-    const preparo = await acaoPrepararAudio(slug)
+    const preparo = await acaoPrepararAudio(slug, ehMp3(arquivo) ? "audio/mpeg" : "audio/mp4")
     if (!preparo.ok) {
       URL.revokeObjectURL(local)
       setFase({ tipo: "erro", mensagem: preparo.erro })
@@ -155,25 +167,44 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     try {
       if (preparo.valor.modo === "tus") {
         const { url, caminho } = preparo.valor
-        const { Upload } = await import("tus-js-client")
-        await new Promise<void>((resolve, reject) => {
-          const envio = new Upload(arquivo, {
-            endpoint: url,
-            chunkSize: 6 * 1024 * 1024,
-            retryDelays: [0, 1000, 3000, 5000, 10000, 20000],
-            removeFingerprintOnSuccess: true,
-            metadata: { bucketName: "audio", objectName: caminho, contentType: arquivo.type || "audio/mp4" },
-            onProgress: (enviados, total) => setFase({ tipo: "enviando", pct: Math.floor((enviados / total) * 100) }),
-            onSuccess: () => resolve(),
-            onError: (e) => reject(e),
+        // Token da sessão da autora: o Storage só aceita o envio dela (policy).
+        const { createClient } = await import("@/lib/supabase/client")
+        const supabase = createClient()
+        const { data: sessao } = await supabase.auth.getSession()
+        const token = sessao.session?.access_token
+        if (!token) throw new Error("sem sessão")
+        const tipo = ehMp3(arquivo) ? "audio/mpeg" : arquivo.type || "audio/mp4"
+        if (arquivo.size <= LIMITE_SIMPLES) {
+          // Até 6 MB: envio padrão, de uma vez (AUD-03).
+          setFase({ tipo: "enviando", pct: 10 })
+          const { error } = await supabase.storage
+            .from("audio")
+            .upload(caminho, arquivo, { cacheControl: CACHE_ARQUIVO, upsert: false, contentType: tipo })
+          if (error) throw error
+        } else {
+          // Acima de 6 MB: TUS, em partes de 6 MB, com retomada.
+          const { Upload } = await import("tus-js-client")
+          await new Promise<void>((resolve, reject) => {
+            const envio = new Upload(arquivo, {
+              endpoint: url,
+              chunkSize: LIMITE_SIMPLES,
+              retryDelays: [0, 1000, 3000, 5000, 10000, 20000],
+              removeFingerprintOnSuccess: true,
+              uploadDataDuringCreation: true,
+              headers: { authorization: `Bearer ${token}`, "x-upsert": "false" },
+              metadata: { bucketName: "audio", objectName: caminho, contentType: tipo, cacheControl: CACHE_ARQUIVO },
+              onProgress: (enviados, total) => setFase({ tipo: "enviando", pct: Math.floor((enviados / total) * 100) }),
+              onSuccess: () => resolve(),
+              onError: (e) => reject(e),
+            })
+            envioRef.current = envio
+            // Retoma um envio interrompido do mesmo arquivo (queda de conexão).
+            envio.findPreviousUploads().then((anteriores) => {
+              if (anteriores.length) envio.resumeFromPreviousUpload(anteriores[0])
+              envio.start()
+            })
           })
-          envioRef.current = envio
-          // Retoma um envio interrompido do mesmo arquivo (queda de conexão).
-          envio.findPreviousUploads().then((anteriores) => {
-            if (anteriores.length) envio.resumeFromPreviousUpload(anteriores[0])
-            envio.start()
-          })
-        })
+        }
       } else {
         // Modo de desenvolvimento: lê o arquivo em partes para mostrar o progresso real da leitura.
         const passo = Math.max(512 * 1024, Math.ceil(arquivo.size / 20))
@@ -386,11 +417,34 @@ function Marcacao({
     setInicios((v) => [...v, audio?.currentTime ?? 0])
   }
 
-  // Sem marcação (ou marcação parcial), o resto do mapa sai da duração,
-  // proporcional ao tamanho de cada parágrafo (AUD-05): nunca publica sem mapa.
+  // AUD-05: o destaque só sai com o início de cada parágrafo marcado ouvindo
+  // a voz real (nada de estimativa por tamanho). Sem marcação completa, o
+  // áudio pode ir ao ar, mas sem destaque nem "Ouvir daqui".
+  const completo = paragrafos.length <= 1 || inicios.length >= paragrafos.length
   function mapa(): MapaParagrafos | null {
-    return mapaCompleto(paragrafos, duracao, inicios)
+    return completo ? mapaCompleto(paragrafos, duracao, inicios) : null
   }
+
+  // Pré-visualização do destaque: o parágrafo da voz no instante da prévia.
+  const [voz, setVoz] = React.useState<number | null>(null)
+  React.useEffect(() => {
+    if (!completo) return
+    const audio = document.getElementById("previa-audio") as HTMLAudioElement | null
+    if (!audio) return
+    const m = mapaCompleto(paragrafos, duracao, inicios)
+    const atualizar = () => {
+      const t = audio.currentTime
+      const i = m ? m.findIndex((tr) => t >= tr.inicio && t < tr.fim) : -1
+      setVoz(i >= 0 ? i : null)
+    }
+    atualizar()
+    audio.addEventListener("timeupdate", atualizar)
+    audio.addEventListener("seeked", atualizar)
+    return () => {
+      audio.removeEventListener("timeupdate", atualizar)
+      audio.removeEventListener("seeked", atualizar)
+    }
+  }, [completo, paragrafos, duracao, inicios])
 
   return (
     <div className="flex flex-col gap-3">
@@ -418,11 +472,28 @@ function Marcacao({
           )}
         </div>
       )}
+      {completo && paragrafos.length > 1 && (
+        <div data-slot="previa-destaque" className="rounded-md border border-mist-200 p-3">
+          <p className="text-caption font-bold uppercase tracking-[0.1em]">Como a leitora vai ver</p>
+          <p className="mt-1 text-ui" aria-live="polite">
+            {voz === null ? "Toque a prévia para conferir o destaque." : `A voz está no parágrafo ${voz + 1}.`}
+          </p>
+          {voz !== null && (
+            <p className="mt-2 line-clamp-3 border-l-2 border-ink pl-3 font-serif text-read">{paragrafos[voz]}</p>
+          )}
+        </div>
+      )}
+      {!completo && (
+        <p className="text-ui">
+          Para o texto acompanhar a voz, marque onde cada parágrafo começa ouvindo a prévia ({inicios.length} de{" "}
+          {paragrafos.length}). Sem isso, o áudio vai ao ar sem o destaque.
+        </p>
+      )}
       <div className="flex flex-wrap gap-2.5">
         <Button variant="secundaria" onClick={() => onPublicar(mapa())}>
           Publicar áudio
         </Button>
-        {!marcando && paragrafos.length > 1 && (
+        {!marcando && !completo && (
           <Button variant="secundaria" onClick={() => setMarcando(true)}>
             Marcar parágrafos
           </Button>

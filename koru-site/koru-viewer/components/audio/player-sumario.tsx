@@ -31,6 +31,7 @@ import {
   voltarAVoz,
 } from "@/components/audio/audio-store"
 import { Velocidade } from "@/components/audio/velocidade"
+import { consumirFocoPendente } from "@/components/audio/player-inicio"
 import styles from "@/components/audio/audio.module.css"
 
 const SALTO = 15
@@ -119,8 +120,11 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
   const caixa = React.useRef<HTMLDivElement>(null)
   const levarFoco = React.useRef(false)
   React.useEffect(() => {
-    if (!carregada || !levarFoco.current) return
+    if (!carregada) return
+    // Pedido aqui ou no PlayerInicio (antes de este chunk carregar).
+    const pedido = consumirFocoPendente() || levarFoco.current
     levarFoco.current = false
+    if (!pedido) return
     if (document.activeElement && document.activeElement !== document.body) return
     caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")?.focus()
   }, [carregada])

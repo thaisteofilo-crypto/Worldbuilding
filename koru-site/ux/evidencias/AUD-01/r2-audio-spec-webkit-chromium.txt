@@ -1,0 +1,50 @@
+  ✓   3 [chromium-390] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (2.6s)
+  ✓   2 [chromium-390] › tests\e2e\leitura\audio.spec.ts:111:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português (3.7s)
+  ✓   4 [chromium-390] › tests\e2e\leitura\audio.spec.ts:119:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento (2.3s)
+  ✓   5 [chromium-390] › tests\e2e\leitura\audio.spec.ts:131:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho (3.2s)
+  ✓   6 [chromium-390] › tests\e2e\leitura\audio.spec.ts:148:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (4.9s)
+  ✓   1 [chromium-390] › tests\e2e\leitura\audio.spec.ts:37:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (13.3s)
+  ✓   7 [chromium-390] › tests\e2e\leitura\audio.spec.ts:196:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (6.6s)
+  ✓   8 [chromium-390] › tests\e2e\leitura\audio.spec.ts:207:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (3.8s)
+  ✓  11 [chromium-390] › tests\e2e\leitura\audio.spec.ts:298:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável (3.1s)
+  ✓  10 [chromium-390] › tests\e2e\leitura\audio.spec.ts:265:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (8.4s)
+  -  13 [chromium-390] › tests\e2e\leitura\audio.spec.ts:363:7 › AUD-02 · 5 tarefas só com teclado › localizar, tocar, ir a 1:30, mudar velocidade e fechar
+  ✓  14 [chromium-390] › tests\e2e\leitura\audio.spec.ts:402:7 › AUD-01 · player completo fora do first-load › o código do PlayerSumario só chega depois do 1º Ouvir (3.2s)
+  ✓   9 [chromium-390] › tests\e2e\leitura\audio.spec.ts:230:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (14.4s)
+  ✓  15 [chromium-390] › tests\e2e\leitura\audio.spec.ts:420:7 › AUD-05 · destaque da voz sem o modo imersivo › ao tocar, o parágrafo da voz é marcado sem precisar do imersivo (2.9s)
+  ✓  17 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (1.8s)
+  ✓  18 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:111:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português (4.0s)
+  ✓  19 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:119:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento (2.9s)
+  -  20 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:131:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho
+  ✓  21 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:148:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (4.4s)
+  ✓  16 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:37:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (14.9s)
+  ✓  23 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:207:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (2.2s)
+  ✓  22 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:196:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (8.7s)
+  ✓  25 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:265:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (6.6s)
+  -  26 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:298:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável
+  ✓  24 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:230:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (13.9s)
+  ✓  28 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:363:7 › AUD-02 · 5 tarefas só com teclado › localizar, tocar, ir a 1:30, mudar velocidade e fechar (3.6s)
+  ✓  29 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:402:7 › AUD-01 · player completo fora do first-load › o código do PlayerSumario só chega depois do 1º Ouvir (3.7s)
+  ✓  30 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:420:7 › AUD-05 · destaque da voz sem o modo imersivo › ao tocar, o parágrafo da voz é marcado sem precisar do imersivo (3.5s)
+  ✓  12 [chromium-390] › tests\e2e\leitura\audio.spec.ts:335:7 › AUD-02 · play() só por gesto, em todas as rotas de leitura › abrir não chama play(); o 1º play vem de evento confiável (1.0m)
+  ✓  32 [webkit-390] › tests\e2e\leitura\audio.spec.ts:105:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › texto sem áudio não mostra Ouvir nem player (5.7s)
+  -  33 [webkit-390] › tests\e2e\leitura\audio.spec.ts:111:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › arquivo com 404 mostra o estado de erro em português
+  -  34 [webkit-390] › tests\e2e\leitura\audio.spec.ts:119:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › rede lenta mostra o indicador de carregamento
+  ✓  31 [webkit-390] › tests\e2e\leitura\audio.spec.ts:37:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › 1 toque toca; mini-player ≤ 64px com ≤ 4 controles; segue no Próximo e na ficha (18.9s)
+  ✓  35 [webkit-390] › tests\e2e\leitura\audio.spec.ts:131:7 › AUD-01 · ouvir em 1 toque, áudio que segue entre páginas › no fim da faixa oferece o próximo texto sem tocar sozinho (6.6s)
+  ✓  36 [webkit-390] › tests\e2e\leitura\audio.spec.ts:148:7 › AUD-02 · player acessível › rótulos, trilho por extenso, setas de 5 s, espaço só no player, alvos ≥ 44px, axe (7.1s)
+  ✓  38 [webkit-390] › tests\e2e\leitura\audio.spec.ts:207:7 › AUD-05 · texto e voz por parágrafo › Ouvir daqui em ≤ 2 toques a ±1 parágrafo do visível (5.2s)
+  ✓  37 [webkit-390] › tests\e2e\leitura\audio.spec.ts:196:7 › AUD-02 · player acessível › nunca há autoplay: abrir e navegar não chama play() (12.8s)
+  ✓  40 [webkit-390] › tests\e2e\leitura\audio.spec.ts:265:7 › AUD-05 · texto e voz por parágrafo › rolagem manual desliga o acompanhamento; Voltar à voz religa; pausar rola até a voz (9.6s)
+  ✘  39 [webkit-390] › tests\e2e\leitura\audio.spec.ts:230:7 › AUD-05 · texto e voz por parágrafo › imersivo marca o parágrafo certo em 20 instantes, sem roubar foco nem opacidade (16.8s)
+  ✓  27 [chromium-1440] › tests\e2e\leitura\audio.spec.ts:335:7 › AUD-02 · play() só por gesto, em todas as rotas de leitura › abrir não chama play(); o 1º play vem de evento confiável (1.0m)
+  ✓  41 [webkit-390] › tests\e2e\leitura\audio.spec.ts:298:7 › MOB-02 · fixos sem colisão com o mini-player › 0 interseções, ≤ 2 flutuantes e o último interativo tocável (5.6s)
+  -  44 [webkit-390] › tests\e2e\leitura\audio.spec.ts:363:7 › AUD-02 · 5 tarefas só com teclado › localizar, tocar, ir a 1:30, mudar velocidade e fechar
+  ✓  45 [webkit-390] › tests\e2e\leitura\audio.spec.ts:420:7 › AUD-05 · destaque da voz sem o modo imersivo › ao tocar, o parágrafo da voz é marcado sem precisar do imersivo (4.4s)
+  ✓  43 [webkit-390] › tests\e2e\leitura\audio.spec.ts:402:7 › AUD-01 · player completo fora do first-load › o código do PlayerSumario só chega depois do 1º Ouvir (5.7s)
+  ✓  42 [webkit-390] › tests\e2e\leitura\audio.spec.ts:335:7 › AUD-02 · play() só por gesto, em todas as rotas de leitura › abrir não chama play(); o 1º play vem de evento confiável (1.1m)
+    test-results\e2e-leitura-audio-AUD-05-·-66da7-m-roubar-foco-nem-opacidade-webkit-390\test-failed-1.png
+  1 failed
+  6 skipped
+  38 passed (3.2m)
+# reexecução isolada: AUD-05 '20 instantes' webkit-390 -> 1 passed (falhou só sob 3 workers em paralelo)

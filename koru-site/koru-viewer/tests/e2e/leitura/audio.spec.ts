@@ -1,9 +1,11 @@
 import { expect, test, type Page } from "@playwright/test"
 
+import { CATALOGO } from "../../../lib/navigation"
 import { varrerAxe } from "../_helpers/axe"
 import { ehMobile } from "../_helpers/viewports"
 import {
   SEGUNDOS_POR_PARAGRAFO,
+  TEXTOS_P2,
   SEM_AUDIO,
   abrir,
   audioTocando,
@@ -319,5 +321,111 @@ test.describe("MOB-02 · fixos sem colisão com o mini-player", () => {
       return { ok: Boolean(topo && (topo === el || el.contains(topo))), texto: el.textContent?.trim() }
     })
     expect(ultimo.ok, ultimo.texto).toBe(true)
+  })
+})
+
+/* ─── Rodada 2 ─────────────────────────────────────────────────────── */
+
+const ROTAS_LEITURA = [
+  ...TEXTOS_P2.map((t) => t.href),
+  ...CATALOGO.biblia.map((o) => o.href),
+]
+
+test.describe("AUD-02 · play() só por gesto, em todas as rotas de leitura", () => {
+  test("abrir não chama play(); o 1º play vem de evento confiável", async ({ page }) => {
+    test.setTimeout(180_000)
+    await page.addInitScript(() => {
+      const w = window as unknown as { __playsR2: { confiavel: boolean | null }[] }
+      w.__playsR2 = []
+      const original = HTMLMediaElement.prototype.play
+      HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+        const ev = (window as unknown as { event?: Event }).event
+        w.__playsR2.push({ confiavel: ev ? ev.isTrusted : (navigator.userActivation?.isActive ?? null) })
+        return original.call(this)
+      }
+    })
+    for (const rota of ROTAS_LEITURA) {
+      await abrir(page, rota)
+      await page.waitForTimeout(250)
+      const n = await page.evaluate(() => (window as unknown as { __playsR2: unknown[] }).__playsR2.length)
+      expect(n, rota).toBe(0)
+    }
+    await abrir(page, "/contos/amara")
+    await ouvir(page)
+    await expect.poll(() => audioTocando(page)).toBe(true)
+    const plays = await page.evaluate(() => (window as unknown as { __playsR2: { confiavel: boolean | null }[] }).__playsR2)
+    expect(plays.length).toBeGreaterThan(0)
+    expect(plays.every((p) => p.confiavel !== false)).toBe(true)
+  })
+})
+
+test.describe("AUD-02 · 5 tarefas só com teclado", () => {
+  test("localizar, tocar, ir a 1:30, mudar velocidade e fechar", async ({ page }) => {
+    test.skip(ehMobile(page), "teclado físico: desktop")
+    await abrir(page, "/contos/amara")
+    const focoAte = async (teste: (rotulo: string) => boolean, tecla = "Tab", max = 80) => {
+      for (let i = 0; i < max; i++) {
+        await page.keyboard.press(tecla)
+        const rotulo = await page.evaluate(() => {
+          const el = document.activeElement as HTMLElement | null
+          return el?.getAttribute("aria-label") ?? el?.textContent?.trim() ?? ""
+        })
+        if (teste(rotulo)) return rotulo
+      }
+      throw new Error(`não chegou ao controle pelo ${tecla}; foco em: ${await page.evaluate(() => document.activeElement?.outerHTML.slice(0, 120))}`)
+    }
+    // 1. localizar  2. tocar
+    await focoAte((r) => /^Ouvir Amara/.test(r))
+    await page.keyboard.press("Enter")
+    await expect.poll(() => audioTocando(page)).toBe(true)
+    // 3. ir a 1:30 (setas de 5 s no trilho)
+    // Só Tab (dá a volta na página se preciso).
+    await focoAte((r) => r === "Posição no áudio", "Tab", 120)
+    await page.keyboard.press("Home")
+    for (let i = 0; i < 18; i++) await page.keyboard.press("ArrowRight")
+    await expect.poll(() => tempoDoAudio(page)).toBeGreaterThanOrEqual(88)
+    expect(Math.abs((await tempoDoAudio(page)) - 90)).toBeLessThanOrEqual(5)
+    // 4. velocidade
+    const antes = await focoAte((r) => /^Velocidade /.test(r))
+    await page.keyboard.press("Enter")
+    await expect
+      .poll(() => page.evaluate(() => document.activeElement?.getAttribute("aria-label")))
+      .not.toBe(antes)
+    // 5. fechar: no painel da própria página, o play/pausa encerra a escuta.
+    await focoAte((r) => r === "Pausar" || r === "Fechar o player", "Tab", 120)
+    await page.keyboard.press("Enter")
+    await expect.poll(() => audioTocando(page)).toBe(false)
+  })
+})
+
+test.describe("AUD-01 · player completo fora do first-load", () => {
+  test("o código do PlayerSumario só chega depois do 1º Ouvir", async ({ page }) => {
+    // Procura o código do player (trilho "Posição no áudio") nos scripts
+    // baixados; o nome do chunk pode aparecer antes como stub de carga.
+    const scripts: Promise<string>[] = []
+    page.on("response", (r) => {
+      if (r.request().resourceType() === "script") scripts.push(r.text().catch(() => ""))
+    })
+    const temPlayer = async () => (await Promise.all(scripts)).some((t) => t.includes("Posição no áudio"))
+    await abrir(page, "/contos/amara")
+    await page.waitForTimeout(800)
+    expect(await temPlayer()).toBe(false)
+    await ouvir(page)
+    await expect.poll(() => audioTocando(page)).toBe(true)
+    await expect.poll(temPlayer, { timeout: 5000 }).toBe(true)
+  })
+})
+
+test.describe("AUD-05 · destaque da voz sem o modo imersivo", () => {
+  test("ao tocar, o parágrafo da voz é marcado sem precisar do imersivo", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    await ouvir(page)
+    await expect.poll(() => audioTocando(page)).toBe(true)
+    await page.evaluate((t) => {
+      document.querySelector("audio")!.currentTime = t
+    }, 9 * SEGUNDOS_POR_PARAGRAFO + 2)
+    await expect
+      .poll(() => page.evaluate(() => document.querySelector("[data-voz]")?.id ?? ""))
+      .toMatch(/^p-(9|10|11)$/)
   })
 })

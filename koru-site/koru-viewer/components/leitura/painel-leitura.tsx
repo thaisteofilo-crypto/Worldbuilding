@@ -14,11 +14,13 @@ import dynamic from "next/dynamic"
 
 import type { Obra } from "@/lib/contracts"
 import { useAudio } from "@/components/audio/audio-store"
+import { PlayerInicio } from "@/components/audio/player-inicio"
 import { AjusteTexto } from "@/components/leitura/ajuste-texto"
 import { EVENTO_ESCOLHA, Sumario, irPara } from "@/components/leitura/sumario"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
 
-// O player chega por import dinâmico (AUD-01: fora do first-load JS).
+// O player completo chega por import dinâmico só depois do primeiro
+// "Ouvir" (AUD-01: fora do first-load JS); antes, o PlayerInicio leve.
 const PlayerSumario = dynamic(
   () => import("@/components/audio/player-sumario").then((m) => m.PlayerSumario),
   { ssr: false, loading: () => <div className="h-11" /> }
@@ -33,13 +35,18 @@ interface PainelLeituraProps {
 }
 
 export function PainelLeitura({ obra, itens, extras, variante }: PainelLeituraProps) {
-  const { pagina } = useAudio()
+  const { pagina, atual, estado } = useAudio()
+  const carregada = Boolean(pagina && atual?.faixa.id === pagina.faixa.id && estado !== "parado")
   const fecharSheet = () => window.dispatchEvent(new CustomEvent(EVENTO_ESCOLHA))
   return (
     <div className="flex flex-col gap-5">
       {pagina && (
         <div className="pb-1">
-          <PlayerSumario variante="painel" aoIrAoTexto={variante === "sheet" ? fecharSheet : undefined} />
+          {carregada ? (
+            <PlayerSumario variante="painel" aoIrAoTexto={variante === "sheet" ? fecharSheet : undefined} />
+          ) : (
+            <PlayerInicio />
+          )}
         </div>
       )}
       <Sumario itens={itens} obra={obra} titulo={variante === "sheet" ? "" : "Sumário"} />

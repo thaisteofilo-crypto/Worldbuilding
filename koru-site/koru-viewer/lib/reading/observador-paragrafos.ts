@@ -126,16 +126,21 @@ export function observarParagrafos(raiz: HTMLElement, slug: string): () => void 
   const total = ps.length
   const indice = new Map<Element, number>(ps.map((p, i) => [p, i]))
 
-  // Seção (h2) de cada parágrafo, pela ordem no documento.
+  // Seção ativa: o último h2[id] cujo topo já passou da linha de leitura
+  // (logo abaixo do cabeçalho). Independe de parágrafos, para que partes
+  // feitas de tabelas também acendam o item certo. Antes do primeiro h2,
+  // o primeiro item.
   const titulos = Array.from(raiz.querySelectorAll<HTMLElement>("h2[id]"))
-  const secaoDe: (string | null)[] = ps.map((p) => {
-    let achado: string | null = null
+  const secaoAtual = (): string | null => {
+    if (titulos.length === 0) return null
+    const linha = Math.max(alturaDoTopo(), HEADER_PX) + Math.min(window.innerHeight * 0.25, 160)
+    let achado = titulos[0].id
     for (const h of titulos) {
-      if (h.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING) achado = h.id
+      if (h.getBoundingClientRect().top <= linha) achado = h.id
       else break
     }
     return achado
-  })
+  }
 
   const visiveis = new Set<number>()
   let maisDistante = -1
@@ -158,12 +163,23 @@ export function observarParagrafos(raiz: HTMLElement, slug: string): () => void 
     publicar({
       atual,
       maisDistante,
-      secao: atual >= 0 ? secaoDe[atual] : null,
+      secao: secaoAtual(),
       progresso,
     })
   }
 
-  publicar({ ...VAZIO, slug, total })
+  publicar({ ...VAZIO, slug, total, secao: secaoAtual() })
+
+  // A seção também muda onde não há parágrafo (tabelas): segue a rolagem.
+  let quadroSecao = 0
+  const aoRolarSecao = () => {
+    cancelAnimationFrame(quadroSecao)
+    quadroSecao = requestAnimationFrame(() => {
+      const secao = secaoAtual()
+      if (secao !== estado.secao) publicar({ secao })
+    })
+  }
+  window.addEventListener("scroll", aoRolarSecao, { passive: true })
 
   const io = new IntersectionObserver(
     (entradas) => {
@@ -186,6 +202,8 @@ export function observarParagrafos(raiz: HTMLElement, slug: string): () => void 
   if (fim) ioFim.observe(fim)
 
   return () => {
+    cancelAnimationFrame(quadroSecao)
+    window.removeEventListener("scroll", aoRolarSecao)
     io.disconnect()
     ioFim.disconnect()
     if (raizAtual === raiz) raizAtual = null

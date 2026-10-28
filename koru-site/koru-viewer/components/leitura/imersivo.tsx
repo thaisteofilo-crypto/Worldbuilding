@@ -2,8 +2,9 @@
 
 /*
  * Texto e voz juntos (AUD-05, LEI-06).
- * - Modo imersivo: o parágrafo narrado ganha um fio preto de 2px na margem
- *   (data-voz) e a página acompanha a voz. Os outros parágrafos não perdem
+ * - Enquanto a faixa da página toca (ou está pausada), o parágrafo narrado
+ *   ganha um fio preto de 2px na margem (data-voz), sem precisar do modo
+ *   imersivo. O rolar-junto continua opt-in (modo imersivo). Os outros parágrafos não perdem
  *   opacidade; o foco nunca sai de onde a leitora deixou.
  * - Qualquer rolagem feita pela leitora (roda, arrastar no toque, teclas de
  *   rolagem) desliga o acompanhamento; "Voltar à voz" religa com 1 toque.
@@ -54,7 +55,8 @@ export function Imersivo({ slug }: { slug: string }) {
       const daPagina = a.atual?.faixa.slug === slug && a.pagina?.faixa.id === a.atual?.faixa.id
 
       // Marcador da voz.
-      if (daPagina && a.imersivo && a.paragrafo) {
+      const ativa = a.estado !== "parado" && a.estado !== "erro"
+      if (daPagina && ativa && a.paragrafo) {
         const el = document.getElementById(a.paragrafo)
         if (el !== marcado) {
           desmarcar()

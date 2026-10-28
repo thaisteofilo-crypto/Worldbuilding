@@ -10,7 +10,7 @@ import { proximaVersaoTeste, publicarTeste, registrarEnvioTeste } from "./audio"
 
 /*
  * Ações da área "Áudio" (AUD-04). O envio vai direto do aparelho para o
- * Storage por TUS (com retomada) usando o endpoint assinado da P6; o servidor
+ * Storage (padrão até 6 MB, TUS com retomada acima) com o token da sessão; o servidor
  * só prepara, registra e publica. Mensagens sempre humanas (HEU-05).
  */
 
@@ -20,14 +20,17 @@ type PreparoEnvio =
   | { modo: "tus"; url: string; caminho: string; versao: number }
   | { modo: "teste"; versao: number }
 
-export async function acaoPrepararAudio(slug: string): Promise<Resultado<PreparoEnvio>> {
+export async function acaoPrepararAudio(
+  slug: string,
+  mime: "audio/mp4" | "audio/mpeg" = "audio/mp4"
+): Promise<Resultado<PreparoEnvio>> {
   try {
     await requireAdmin()
   } catch {
     return { ok: false, erro: SEM_ACESSO }
   }
   if (isOffline()) return { ok: true, valor: { modo: "teste", versao: proximaVersaoTeste(slug) } }
-  const envio = await prepararUploadAudio(slug)
+  const envio = await prepararUploadAudio(slug, mime === "audio/mpeg" ? "audio/mpeg" : "audio/mp4")
   if (!envio) {
     return { ok: false, erro: "O envio de áudio ainda não está ligado no servidor. Tente de novo mais tarde." }
   }
@@ -45,7 +48,7 @@ export async function acaoAudioEnviado(slug: string, versao: number, nome: strin
     return { ok: true, valor: undefined }
   }
   // Confere o arquivo no Storage (M4A faststart, ≤ 200 MB) e marca "pronto".
-  const conferido = await finalizarUploadAudio(slug, versao)
+  const conferido = await finalizarUploadAudio(slug, versao, duracao)
   return conferido.ok ? { ok: true, valor: undefined } : { ok: false, erro: conferido.mensagem }
 }
 

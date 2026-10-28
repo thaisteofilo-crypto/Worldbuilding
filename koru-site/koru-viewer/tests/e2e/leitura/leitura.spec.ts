@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test"
 
-import { TABELA_PROXIMO } from "../../../lib/navigation"
+import { CATALOGO, TABELA_PROXIMO } from "../../../lib/navigation"
 import { ehMobile } from "../_helpers/viewports"
 import {
   CORPO,
@@ -293,7 +293,9 @@ test.describe("LEI-07 · sumário com progresso", () => {
       const medir = () => page.evaluate(() => {
         const header = document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom
         const hs = Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] h2'))
-        const visivel = hs.filter((h) => h.getBoundingClientRect().top < Math.max(header, 0) + 4).pop()
+        // Linha de leitura do scroll-spy: abaixo do cabeçalho + até 160px.
+        const linhaLeitura = Math.max(header, 56) + Math.min(innerHeight * 0.25, 160)
+        const visivel = hs.filter((h) => h.getBoundingClientRect().top <= linhaLeitura).pop() ?? hs[0]
         const nav = Array.from(document.querySelectorAll("aside nav[aria-label='Sumário']"))[0]
         const ativo = nav?.querySelector("[aria-current='location']")?.getAttribute("href")
         const linha = Number(nav?.querySelector<HTMLElement>("[data-progresso]")?.dataset.progresso ?? -1)
@@ -412,4 +414,92 @@ test.describe("LEI-02 · retomada (regras de 3% e 95% e áudio)", () => {
     const t = await page.evaluate(() => document.querySelector("audio")!.currentTime)
     expect(Math.abs(t - 192)).toBeLessThanOrEqual(5)
   })
+})
+
+/* ─── Rodada 2 ─────────────────────────────────────────────────────── */
+
+const BIBLIA = CATALOGO.biblia.map((o) => o.href)
+
+test.describe("LEI-02 · Continuar da home leva ao parágrafo salvo", () => {
+  test("1 toque no card: p-40 no topo (±1) e aviso some em ≤ 3 s", async ({ page }) => {
+    await page.addInitScript((valor) => {
+      if (!sessionStorage.getItem("semeado")) {
+        localStorage.setItem("koru:leitura:v1", valor)
+        sessionStorage.setItem("semeado", "1")
+      }
+    }, JSON.stringify({ "contos/amara": { slug: "contos/amara", paragrafo: "p-40", pct: 0.42, audioT: null, atualizadoEm: new Date().toISOString() } }))
+    await page.goto("/", { waitUntil: "domcontentloaded" })
+    const card = page.locator('a[data-acao="continuar"]').first()
+    await expect(card).toHaveAttribute("href", "/contos/amara#p-40")
+    if (ehMobile(page)) await card.tap()
+    else await card.click()
+    await expect(page).toHaveURL(/\/contos\/amara#p-40$/)
+    await expect(page.getByText("Você parou aqui")).toBeVisible()
+    await page.waitForTimeout(600)
+    expect(Math.abs((await paragrafoNoTopo(page)) - 40)).toBeLessThanOrEqual(1)
+    await expect(page.getByText("Você parou aqui")).toHaveCount(0, { timeout: 3300 })
+  })
+})
+
+test.describe("LEI-06 · respiro e fim em todas as partes da bíblia", () => {
+  for (const rota of BIBLIA) {
+    test(`${rota}: respiro 130–180px antes de cada h2 e fim visível`, async ({ page }) => {
+      await abrir(page, rota)
+      const respiros = await page.evaluate(() =>
+        Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] h2'))
+          .map((h) => {
+            const anterior = h.previousElementSibling
+            return anterior ? Math.round(h.getBoundingClientRect().top - anterior.getBoundingClientRect().bottom) : null
+          })
+          .filter((v): v is number => v !== null)
+      )
+      for (const r of respiros) {
+        expect(r).toBeGreaterThanOrEqual(130)
+        expect(r).toBeLessThanOrEqual(180)
+      }
+      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+      await page.waitForTimeout(400)
+      expect(await colisoesDeFixos(page)).toEqual([])
+    })
+  }
+
+  test("a interface volta em ≤ 200ms (transição do cromo)", async ({ page }) => {
+    await abrir(page, "/contos/amara")
+    const ms = await page.evaluate(() => {
+      const h = document.querySelector('[data-slot="site-header"]')!
+      return getComputedStyle(h)
+        .transitionDuration.split(",")
+        .map((v) => parseFloat(v) * (v.trim().endsWith("ms") ? 1 : 1000))
+    })
+    for (const v of ms) expect(v).toBeLessThanOrEqual(180)
+  })
+})
+
+test.describe("LEI-07 · item ativo certo em toda a bíblia", () => {
+  for (const rota of BIBLIA) {
+    test(`${rota}: item ativo em 25, 50 e 90%`, async ({ page }) => {
+      test.skip(ehMobile(page), "painel lateral no desktop")
+      await abrir(page, rota)
+      const temItens = await page.locator("aside nav[aria-label='Sumário'] a[href^='#']").count()
+      test.skip(temItens === 0, "parte sem seções")
+      for (const fracao of [0.25, 0.5, 0.9]) {
+        await page.evaluate((f) => {
+          const corpo = document.querySelector('[data-slot="leitura-corpo"]')!
+          const r = corpo.getBoundingClientRect()
+          window.scrollTo(0, window.scrollY + r.top + r.height * f - 100)
+        }, fracao)
+        const medir = () =>
+          page.evaluate(() => {
+            const header = Math.max(document.querySelector('[data-slot="site-header"]')!.getBoundingClientRect().bottom, 56)
+            const linha = header + Math.min(innerHeight * 0.25, 160)
+            const hs = Array.from(document.querySelectorAll<HTMLElement>('[data-slot="leitura-corpo"] h2[id]'))
+            const esperado = hs.filter((h) => h.getBoundingClientRect().top <= linha).pop() ?? hs[0]
+            const nav = document.querySelector("aside nav[aria-label='Sumário']")
+            const ativo = nav?.querySelector("[aria-current='location']")?.getAttribute("href")
+            return ativo === `#${esperado?.id}`
+          })
+        await expect.poll(medir, { timeout: 2000 }).toBe(true)
+      }
+    })
+  }
 })

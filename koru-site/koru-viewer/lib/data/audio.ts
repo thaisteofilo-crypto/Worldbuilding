@@ -5,8 +5,15 @@ import "server-only"
  * <secao>/<doc>/<versão>.m4a, nunca sobrescrito (cacheControl de 1 ano).
  * A leitora recebe uma signed URL de 6 h gerada no servidor e reutilizada
  * por 5 h (cache por obra), para o CDN do Storage servir do cache.
- * Upload: TUS direto do navegador da autora para o Storage (só admin pela
- * policy), depois finalizarUploadAudio() confere o arquivo e marca "pronto".
+ * Upload: direto do navegador da autora para o Storage, com o token da
+ * sessão dela (Authorization Bearer, só admin pela policy), x-upsert false e
+ * cacheControl 31536000 nos metadados (area-audio.tsx). Até 6 MB, envio
+ * padrão; acima, TUS com retomada. Depois finalizarUploadAudio() confere o
+ * arquivo e marca "pronto".
+ * Cache da signed URL: unstable_cache com revalidate de 5 h e tag "audio".
+ * É o equivalente de `'use cache'` + cacheLife({ revalidate: 5 h }) +
+ * cacheTag("audio"); a troca exige ligar cacheComponents no next.config,
+ * o que muda o modelo de cache do site inteiro (fora desta área).
  */
 
 import { unstable_cache } from "next/cache"
@@ -100,7 +107,7 @@ interface UploadAudio {
  * autora envia com o próprio token (a policy só deixa admin gravar) e
  * `x-upsert: false` (nunca sobrescreve). null quando indisponível.
  */
-export async function prepararUploadAudio(slug: string): Promise<UploadAudio | null> {
+export async function prepararUploadAudio(slug: string, mime: "audio/mp4" | "audio/mpeg" = "audio/mp4"): Promise<UploadAudio | null> {
   const sessao = await requireAdmin()
   if (!SLUG.test(slug) || isOffline() || !supabaseConfigurado()) return null
 
@@ -113,13 +120,14 @@ export async function prepararUploadAudio(slug: string): Promise<UploadAudio | n
     .limit(1)
     .maybeSingle()
   const versao = (ultima?.versao ?? 0) + 1
-  const caminho = `${slug}/${versao}.m4a`
+  // MP3 só quando o navegador da autora não tem codificador AAC (AUD-04).
+  const caminho = `${slug}/${versao}.${mime === "audio/mpeg" ? "mp3" : "m4a"}`
 
   const { error } = await db.from("audio_tracks").insert({
     slug,
     versao,
     caminho,
-    mime: "audio/mp4",
+    mime,
     estado: "enviando",
     criado_por: sessao.userId === "offline" ? null : sessao.userId,
   })
@@ -176,7 +184,7 @@ function lerCabecalhoMp4(buf: Uint8Array): { ftyp: boolean; duracao: number | nu
  * converte WAV/MP3/M4A no navegador antes (lib/audio/converter-m4a.ts).
  * Mensagens em português, sem código, com uma ação de correção.
  */
-export async function finalizarUploadAudio(slug: string, versao: number): Promise<ResultadoAudio> {
+export async function finalizarUploadAudio(slug: string, versao: number, duracaoCliente?: number): Promise<ResultadoAudio> {
   await requireAdmin()
   if (!SLUG.test(slug) || !Number.isInteger(versao) || versao < 1) {
     return { ok: false, mensagem: "Não encontramos este áudio. Envie o arquivo de novo." }
@@ -210,6 +218,24 @@ export async function finalizarUploadAudio(slug: string, versao: number): Promis
   const cabeca = new Uint8Array(await resp.arrayBuffer())
 
   if (total > LIMITE_AUDIO_BYTES) return falhar("O arquivo passa de 200 MB. Divida a gravação em partes menores e envie de novo.")
+  // MP3 (navegador sem AAC): confere a assinatura; a duração vem do aparelho,
+  // que já tocou o arquivo, limitada a 6 h.
+  if (faixa.caminho.endsWith(".mp3")) {
+    const id3 = cabeca[0] === 0x49 && cabeca[1] === 0x44 && cabeca[2] === 0x33
+    const quadro = cabeca[0] === 0xff && (cabeca[1] & 0xe0) === 0xe0
+    const dur = Number(duracaoCliente)
+    if (!(id3 || quadro) || !Number.isFinite(dur) || dur <= 0 || dur > 6 * 3600) {
+      return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
+    }
+    const kbpsMp3 = total ? (total * 8) / dur / 1000 : 0
+    if (kbpsMp3 > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
+    await db
+      .from("audio_tracks")
+      .update({ estado: "pronto", duracao: Math.round(dur * 100) / 100, bytes: total || null, erro: null })
+      .eq("id", faixa.id)
+    return { ok: true, id: faixa.id, duracao: dur }
+  }
+
   const mp4 = lerCabecalhoMp4(cabeca)
   if (!mp4.ftyp) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
   if (!mp4.moovNoInicio || !mp4.duracao) {

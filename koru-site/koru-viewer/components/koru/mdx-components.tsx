@@ -58,7 +58,7 @@ function resolverHref(href: string | undefined): string {
 }
 
 const classeH3 =
-  "mb-6 mt-20 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
+  "mb-6 mt-36 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
 const classeH4 = "mb-3 mt-12 font-sans text-ui font-bold"
 
 /**

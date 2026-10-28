@@ -110,9 +110,24 @@ export function Retomada({ slug }: { slug: string }) {
       }
     }
 
-    const comAncora = Boolean(window.location.hash)
+    // Âncora de parágrafo (#p-N, vinda do card "Continuar"): é retomada,
+    // não rolagem do navegador. Âncoras de seção ficam com o navegador.
+    const hash = window.location.hash
+    const alvoHash = /^#p-\d+$/.test(hash) ? (hash.slice(1) as IdParagrafo) : null
+    const comAncora = Boolean(hash)
     let retomou = false
-    if (!comAncora && deveRetomar(local)) retomou = irPara(local)
+    if (alvoHash) {
+      const realinhar = () => {
+        if (vivo && !rolouSozinha) rolarAteParagrafo(alvoHash)
+      }
+      retomou = rolarAteParagrafo(alvoHash)
+      if (retomou) {
+        requestAnimationFrame(realinhar)
+        document.fonts?.ready.then(realinhar)
+        // O fade da troca de página e a hidratação mexem na métrica: realinha.
+        timers.push(window.setTimeout(realinhar, 120), window.setTimeout(realinhar, 400))
+      }
+    } else if (!comAncora && deveRetomar(local)) retomou = irPara(local)
     if (retomou) mostrarAviso()
 
     getProgresso(slug)
