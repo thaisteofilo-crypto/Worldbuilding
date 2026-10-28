@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
     "test:db": "supabase test db",
-    "test:grafismo": "node --no-warnings scripts/teste-grafismo.mts",
+    "test:grafismo": "jiti scripts/teste-grafismo.mts && jiti scripts/relatorio-delta-e.mts",
     "analyze": "ANALYZE=true next build --webpack",
     "knip": "knip",
     "cores": "node scripts/gerar-cores.mjs",

@@ -236,6 +236,24 @@ export interface GrafismoGerado {
 
 const cache = new Map<string, GrafismoGerado>()
 
+/*
+ * Semente fixa de algumas chaves do catálogo (IDV-05: ΔE médio ≥ 10 entre
+ * todos os pares). Obras da mesma seção dividem o par de cores, então a
+ * semente 0 às vezes caía em formas parecidas. Tabela gerada por
+ * scripts/buscar-sementes.mts e conferida por scripts/relatorio-delta-e.mts;
+ * as demais chaves usam a semente 0.
+ */
+const SEMENTES_CATALOGO: Readonly<Record<string, number>> = {
+  "livro/04": 7,
+  "livro/08": 12,
+  "livro/09": 6,
+  "personagens/temiku": 10,
+  "personagens/oruku": 4,
+  "biblia/parte-04": 14,
+  "biblia/parte-08": 10,
+  "biblia/glossario-de-lugares": 10,
+}
+
 export function estiloDe(slug: string, semente = 0): EstiloFaixas {
   return ESTILOS[hashTexto(`${slug}~${semente}`) % ESTILOS.length]
 }
@@ -245,8 +263,9 @@ export function gerarGrafismo(op: OpcoesFaixas): GrafismoGerado {
   const poeira = op.poeira !== false
   const prop = normalizaProporcao(op.proporcao)
   const cores = op.cores ?? coresDe(op.slug)
-  const estilo = op.estilo ?? estiloDe(op.slug, op.semente)
-  const chave = `${op.slug}|${estilo}|${cores.join(",")}|${op.semente ?? 0}|${grao ? 1 : 0}${poeira ? 1 : 0}|${prop}`
+  const semente = op.semente ?? SEMENTES_CATALOGO[op.slug] ?? 0
+  const estilo = op.estilo ?? estiloDe(op.slug, semente)
+  const chave = `${op.slug}|${estilo}|${cores.join(",")}|${semente}|${grao ? 1 : 0}${poeira ? 1 : 0}|${prop}`
   const pronto = cache.get(chave)
   if (pronto) return pronto
 
@@ -259,7 +278,7 @@ export function gerarGrafismo(op: OpcoesFaixas): GrafismoGerado {
     H,
     A: paradas[0],
     B: paradas[1],
-    r: rng(hashTexto(`${op.slug}#${op.semente ?? 0}`)),
+    r: rng(hashTexto(`${op.slug}#${semente}`)),
     id,
     defs: [],
     corpo: [],
@@ -292,7 +311,10 @@ export function gerarGrafismo(op: OpcoesFaixas): GrafismoGerado {
     `</svg>`
 
   const d = `${estilo}:${c.geo.join(";")}`
-  const g = { svg, d, hash: hashTexto(d).toString(16).padStart(8, "0"), id, estilo, paradas, fundo: FUNDO }
+  // Impressão digital do desenho: cores + todas as formas e degradês, sem o
+  // id interno (que já carrega a chave e tornaria qualquer par "único").
+  const desenho = `${paradas.join(",")}|${(c.defs.join("") + c.corpo.join("")).split(id).join("")}`
+  const g = { svg, d, hash: hashTexto(desenho).toString(16).padStart(8, "0"), id, estilo, paradas, fundo: FUNDO }
   cache.set(chave, g)
   return g
 }

@@ -12,21 +12,23 @@ import fs from "node:fs"
 import path from "node:path"
 import { chromium } from "@playwright/test"
 
-import { dataUri, gerarDoppler } from "../lib/grafismo/doppler.ts"
-import { CHAVES_GRAFISMO, grafismoDe } from "../lib/grafismo/mapa.ts"
+import { dataUri } from "../lib/grafismo/base.ts"
+import { gerarGrafismo } from "../lib/grafismo/faixas.ts"
+import { CHAVES_GRAFISMO } from "../lib/grafismo/mapa.ts"
 
 const LADO = 64
 const raiz = path.resolve(import.meta.dirname, "..")
 const saida = path.resolve(raiz, "../ux/evidencias/IDV-05")
 
-const chaves = CHAVES_GRAFISMO.filter((c) => !c.startsWith("personagens/") || !CHAVES_GRAFISMO.includes(c.replace("personagens/", "contos/")))
+// Série Faixas: conto e ficha do mesmo personagem têm variações próprias,
+// então todas as chaves do catálogo entram.
+const chaves = [...CHAVES_GRAFISMO]
 
 const browser = await chromium.launch()
 const page = await browser.newPage()
 const lab = new Map<string, Float32Array>()
 for (const chave of chaves) {
-  const g = grafismoDe(chave)
-  const { svg } = gerarDoppler({ slug: chave, modelo: g.modelo, cor: g.cor })
+  const { svg } = gerarGrafismo({ slug: chave })
   const px: number[] = await page.evaluate(
     async ({ uri, lado }) => {
       const img = new Image()

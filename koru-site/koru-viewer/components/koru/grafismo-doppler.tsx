@@ -23,7 +23,7 @@ import { cn } from "@/lib/utils"
  */
 
 /** Versão do gerador: muda quando o desenho muda (o cache é imutável). */
-const VERSAO_GRAFISMO = "6"
+const VERSAO_GRAFISMO = "7"
 
 const fmt = (r: number) => String(Math.round(Math.min(4, Math.max(0.5, r)) * 20) / 20)
 

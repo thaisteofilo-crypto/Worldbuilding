@@ -1,0 +1,42 @@
+{
+  "gerado_em": "2026-10-28T17:49:09.268Z",
+  "base": "http://localhost:3200",
+  "resultado": [
+    {
+      "par": "home-desktop",
+      "ok": true
+    },
+    {
+      "par": "home-mobile",
+      "ok": true
+    },
+    {
+      "par": "linha-hover",
+      "ok": true
+    },
+    {
+      "par": "card-hover",
+      "ok": true
+    },
+    {
+      "par": "leitura-desktop",
+      "ok": true
+    },
+    {
+      "par": "leitura-mobile",
+      "ok": true
+    },
+    {
+      "par": "menu-mobile",
+      "ok": true
+    },
+    {
+      "par": "fim-desktop",
+      "ok": true
+    },
+    {
+      "par": "sumario-mobile",
+      "ok": true
+    }
+  ]
+}

@@ -1,61 +1,61 @@
 {
-  "gerado_em": "2026-10-28T05:21:37.874Z",
+  "gerado_em": "2026-10-28T17:38:40.384Z",
   "metodo": "ΔE76 médio pixel a pixel, 64px, CIELAB D65, com grão",
-  "grafismos": 35,
-  "pares": 595,
-  "delta_e_minimo": 17.81,
-  "delta_e_medio": 34.96,
+  "grafismos": 44,
+  "pares": 946,
+  "delta_e_minimo": 11.49,
+  "delta_e_medio": 27.98,
   "pares_abaixo_de_10": 0,
   "dez_pares_mais_proximos": [
     {
-      "a": "livro/epilogo",
-      "b": "biblia/glossario-de-lugares",
-      "deltaE": 17.81
+      "a": "contos/oruku",
+      "b": "personagens/oruku",
+      "deltaE": 11.49
     },
     {
-      "a": "livro/02",
-      "b": "livro/epilogo",
-      "deltaE": 17.88
+      "a": "biblia/parte-02",
+      "b": "biblia/parte-03",
+      "deltaE": 11.54
     },
     {
-      "a": "contos/obaru",
-      "b": "biblia/glossario-de-lugares",
-      "deltaE": 18.02
+      "a": "biblia/parte-00",
+      "b": "biblia/parte-06",
+      "deltaE": 11.66
     },
     {
-      "a": "livro/02",
-      "b": "biblia/glossario-de-lugares",
-      "deltaE": 18.04
+      "a": "livro/03",
+      "b": "livro/07",
+      "deltaE": 11.82
     },
     {
-      "a": "livro/epilogo",
-      "b": "contos/obaru",
-      "deltaE": 18.29
+      "a": "livro/05",
+      "b": "livro/07",
+      "deltaE": 12.08
     },
     {
-      "a": "livro/02",
-      "b": "contos/obaru",
-      "deltaE": 18.64
+      "a": "biblia/parte-03",
+      "b": "biblia/glossario-de-koru",
+      "deltaE": 12.45
     },
     {
       "a": "livro/01",
-      "b": "contos/temiku",
-      "deltaE": 19.43
+      "b": "livro/03",
+      "deltaE": 12.56
     },
     {
-      "a": "livro/11",
-      "b": "contos/temiku",
-      "deltaE": 20.89
+      "a": "personagens/obaru",
+      "b": "biblia/parte-02",
+      "deltaE": 13.18
     },
     {
       "a": "contos/kemdi",
-      "b": "mundo",
-      "deltaE": 21.05
+      "b": "personagens/kemdi",
+      "deltaE": 13.38
     },
     {
-      "a": "livro/01",
-      "b": "livro/09",
-      "deltaE": 21.8
+      "a": "contos/kemdi",
+      "b": "biblia/parte-03",
+      "deltaE": 14.13
     }
   ],
   "aprovacao_da_autora": {

@@ -1,0 +1,372 @@
+{
+  "gerado_em": "2026-10-28T17:38:24.245Z",
+  "grafismos": 44,
+  "hashes_distintos": 44,
+  "renders_identicos_3_processos": 44,
+  "maior_svg_kb": 9.7,
+  "estilos_no_catalogo": [
+    "barras",
+    "colunas",
+    "cortina",
+    "escada",
+    "faixas",
+    "tijolos"
+  ],
+  "fundo": "#edf0e9",
+  "fundo_luminancia": 0.862,
+  "falhas": [],
+  "por_chave": [
+    {
+      "chave": "livro/01",
+      "estilo": "barras",
+      "hash": "a8a02a07",
+      "kb": 2.8,
+      "cores": 5,
+      "distancia_max_par": 0.6
+    },
+    {
+      "chave": "livro/02",
+      "estilo": "faixas",
+      "hash": "2b6797b9",
+      "kb": 1.9,
+      "cores": 8,
+      "distancia_max_par": 2.08
+    },
+    {
+      "chave": "livro/03",
+      "estilo": "barras",
+      "hash": "a92a6fa9",
+      "kb": 3.1,
+      "cores": 5,
+      "distancia_max_par": 0.6
+    },
+    {
+      "chave": "livro/04",
+      "estilo": "colunas",
+      "hash": "72c64e58",
+      "kb": 2.3,
+      "cores": 4,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "livro/05",
+      "estilo": "barras",
+      "hash": "cd43f501",
+      "kb": 2.8,
+      "cores": 5,
+      "distancia_max_par": 0.6
+    },
+    {
+      "chave": "livro/06",
+      "estilo": "faixas",
+      "hash": "1b8ac637",
+      "kb": 2.1,
+      "cores": 11,
+      "distancia_max_par": 1.83
+    },
+    {
+      "chave": "livro/07",
+      "estilo": "barras",
+      "hash": "b38a90fa",
+      "kb": 2.8,
+      "cores": 5,
+      "distancia_max_par": 0.6
+    },
+    {
+      "chave": "livro/08",
+      "estilo": "colunas",
+      "hash": "b94a9074",
+      "kb": 2.3,
+      "cores": 5,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "livro/09",
+      "estilo": "colunas",
+      "hash": "4e2a982c",
+      "kb": 3,
+      "cores": 5,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "livro/10",
+      "estilo": "escada",
+      "hash": "1b406fc2",
+      "kb": 9.7,
+      "cores": 15,
+      "distancia_max_par": 2.26
+    },
+    {
+      "chave": "livro/11",
+      "estilo": "tijolos",
+      "hash": "ed266029",
+      "kb": 5.8,
+      "cores": 18,
+      "distancia_max_par": 2.13
+    },
+    {
+      "chave": "livro/12",
+      "estilo": "escada",
+      "hash": "63443ba2",
+      "kb": 6.5,
+      "cores": 13,
+      "distancia_max_par": 0.87
+    },
+    {
+      "chave": "livro/epilogo",
+      "estilo": "barras",
+      "hash": "6f02b024",
+      "kb": 3.1,
+      "cores": 5,
+      "distancia_max_par": 0.2
+    },
+    {
+      "chave": "contos/amara",
+      "estilo": "tijolos",
+      "hash": "e1609def",
+      "kb": 4.9,
+      "cores": 14,
+      "distancia_max_par": 1.65
+    },
+    {
+      "chave": "contos/oruku",
+      "estilo": "tijolos",
+      "hash": "63d5df36",
+      "kb": 6,
+      "cores": 17,
+      "distancia_max_par": 0.68
+    },
+    {
+      "chave": "contos/beku",
+      "estilo": "colunas",
+      "hash": "83efa8da",
+      "kb": 2.3,
+      "cores": 5,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "contos/obaru",
+      "estilo": "barras",
+      "hash": "68ec1cfc",
+      "kb": 3.4,
+      "cores": 5,
+      "distancia_max_par": 0.6
+    },
+    {
+      "chave": "contos/kemdi",
+      "estilo": "faixas",
+      "hash": "5685b010",
+      "kb": 2,
+      "cores": 9,
+      "distancia_max_par": 0.81
+    },
+    {
+      "chave": "contos/temi",
+      "estilo": "barras",
+      "hash": "fa9fabc0",
+      "kb": 3.4,
+      "cores": 5,
+      "distancia_max_par": 0.33
+    },
+    {
+      "chave": "contos/orike",
+      "estilo": "cortina",
+      "hash": "c783bc2f",
+      "kb": 2.2,
+      "cores": 3,
+      "distancia_max_par": 0
+    },
+    {
+      "chave": "contos/temiku",
+      "estilo": "colunas",
+      "hash": "1e11f112",
+      "kb": 3.2,
+      "cores": 5,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "contos/kairo",
+      "estilo": "tijolos",
+      "hash": "7fc81c06",
+      "kb": 5.9,
+      "cores": 18,
+      "distancia_max_par": 1.24
+    },
+    {
+      "chave": "personagens/temiku",
+      "estilo": "colunas",
+      "hash": "1964283e",
+      "kb": 2.9,
+      "cores": 5,
+      "distancia_max_par": 0.71
+    },
+    {
+      "chave": "personagens/amara",
+      "estilo": "escada",
+      "hash": "816abb12",
+      "kb": 8.6,
+      "cores": 15,
+      "distancia_max_par": 2.54
+    },
+    {
+      "chave": "personagens/oruku",
+      "estilo": "escada",
+      "hash": "73136154",
+      "kb": 8.6,
+      "cores": 15,
+      "distancia_max_par": 0.65
+    },
+    {
+      "chave": "personagens/beku",
+      "estilo": "cortina",
+      "hash": "6d85eee9",
+      "kb": 1.9,
+      "cores": 3,
+      "distancia_max_par": 0
+    },
+    {
+      "chave": "personagens/obaru",
+      "estilo": "faixas",
+      "hash": "6ac233e2",
+      "kb": 2,
+      "cores": 9,
+      "distancia_max_par": 0.64
+    },
+    {
+      "chave": "personagens/kemdi",
+      "estilo": "barras",
+      "hash": "54880b83",
+      "kb": 3.1,
+      "cores": 5,
+      "distancia_max_par": 0.81
+    },
+    {
+      "chave": "personagens/temi",
+      "estilo": "tijolos",
+      "hash": "2df77f0a",
+      "kb": 5.9,
+      "cores": 18,
+      "distancia_max_par": 2.62
+    },
+    {
+      "chave": "personagens/orike",
+      "estilo": "barras",
+      "hash": "d4090cff",
+      "kb": 3.4,
+      "cores": 5,
+      "distancia_max_par": 0.81
+    },
+    {
+      "chave": "personagens/kairo",
+      "estilo": "escada",
+      "hash": "6da14435",
+      "kb": 4.6,
+      "cores": 11,
+      "distancia_max_par": 1.07
+    },
+    {
+      "chave": "biblia/manifesto",
+      "estilo": "escada",
+      "hash": "94ba5932",
+      "kb": 7.7,
+      "cores": 13,
+      "distancia_max_par": 0.87
+    },
+    {
+      "chave": "biblia/parte-00",
+      "estilo": "cortina",
+      "hash": "d5be550d",
+      "kb": 2.4,
+      "cores": 3,
+      "distancia_max_par": 0
+    },
+    {
+      "chave": "biblia/parte-01",
+      "estilo": "colunas",
+      "hash": "597c4275",
+      "kb": 2.2,
+      "cores": 4,
+      "distancia_max_par": 0.83
+    },
+    {
+      "chave": "biblia/parte-02",
+      "estilo": "faixas",
+      "hash": "be3cac1b",
+      "kb": 2.1,
+      "cores": 11,
+      "distancia_max_par": 1.01
+    },
+    {
+      "chave": "biblia/parte-03",
+      "estilo": "barras",
+      "hash": "e8478e08",
+      "kb": 2.8,
+      "cores": 5,
+      "distancia_max_par": 0.33
+    },
+    {
+      "chave": "biblia/parte-04",
+      "estilo": "colunas",
+      "hash": "21238497",
+      "kb": 3.2,
+      "cores": 5,
+      "distancia_max_par": 0.83
+    },
+    {
+      "chave": "biblia/parte-05",
+      "estilo": "colunas",
+      "hash": "22b6f936",
+      "kb": 2.6,
+      "cores": 5,
+      "distancia_max_par": 0.83
+    },
+    {
+      "chave": "biblia/parte-06",
+      "estilo": "cortina",
+      "hash": "dd3145b3",
+      "kb": 3,
+      "cores": 3,
+      "distancia_max_par": 0
+    },
+    {
+      "chave": "biblia/parte-07",
+      "estilo": "escada",
+      "hash": "ea0e17ac",
+      "kb": 5.8,
+      "cores": 11,
+      "distancia_max_par": 0.87
+    },
+    {
+      "chave": "biblia/parte-08",
+      "estilo": "colunas",
+      "hash": "c0ed7e78",
+      "kb": 2.5,
+      "cores": 5,
+      "distancia_max_par": 0.83
+    },
+    {
+      "chave": "biblia/glossario-de-koru",
+      "estilo": "tijolos",
+      "hash": "1c1d1ab9",
+      "kb": 4.2,
+      "cores": 14,
+      "distancia_max_par": 1.1
+    },
+    {
+      "chave": "biblia/glossario-de-lugares",
+      "estilo": "colunas",
+      "hash": "64b9b475",
+      "kb": 3.3,
+      "cores": 5,
+      "distancia_max_par": 0.83
+    },
+    {
+      "chave": "mundo",
+      "estilo": "cortina",
+      "hash": "c3b70a7c",
+      "kb": 2.7,
+      "cores": 3,
+      "distancia_max_par": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# SOC-02 · ciclo 1 grafismo (2026-10-28)
+
+- `gerar-post.spec.ts` + `origem-admin.spec.ts` contra :3200 (offline): chromium-1440 **7/7**; chromium-390 **6/6 + 1 skip** (só desktop). Uma rodada anterior a 390 teve 2 falhas intermitentes (download "canceled", cópia), por carga do dev compartilhado; na repetição, tudo passou.
+- Ponta a ponta com Supabase real: **BLOQUEADO**. O host de `NEXT_PUBLIC_SUPABASE_URL` em `.env.local` não resolve no DNS (NXDOMAIN em 2026-10-28 ~14:45; supabase.co resolve normalmente). Ou o projeto não existe ou a URL está errada. Precisa da autora (dashboard).
+- Pronto para quando o banco responder: `tests/e2e/social/origem-supabase.spec.ts` (E2E_SUPABASE=1, E2E_ADMIN_EMAIL/SENHA de conta descartável, servidor sem KORU_OFFLINE). Abre o link UTM em contexto limpo e exige 202 do /api/e. Confere a origem no RPC `painel_leitoras('hoje')`, que é calculado na hora; as MVs de 7d/30d têm REFRESH pelo pg_cron às :07. Depois confere "De onde vieram" no admin e salva origem-real-{390,1440}.png.

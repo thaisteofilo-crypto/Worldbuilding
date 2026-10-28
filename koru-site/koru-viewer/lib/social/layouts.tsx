@@ -30,7 +30,7 @@ import { HEX } from "./cores"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "8"
+export const VERSAO_LAYOUT = "9"
 
 const PAPEL = HEX.paper
 const TINTA = HEX.ink
