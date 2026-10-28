@@ -1,0 +1,10 @@
+# ADM-04/ANL-03 ciclo 1 (2026-10-28T22:14:53Z) — build de produção (.next/admin, next start :3461), sem sessão de admin
+GET /api/admin/saude -> 401  | vaza estado? nao
+GET /admin -> 307 http://localhost:3461/entrar?next=%2Fadmin | vaza estado? nao
+GET /admin/leitoras -> 307 http://localhost:3461/entrar?next=%2Fadmin%2Fleitoras | vaza estado? nao
+GET /admin/leitoras/contos/amara?periodo=7d -> 307 http://localhost:3461/entrar?next=%2Fadmin%2Fleitoras%2Fcontos%2Famara | vaza estado? nao
+GET /admin/arquivo/configuracoes -> 307 http://localhost:3461/entrar?next=%2Fadmin%2Farquivo%2Fconfiguracoes | vaza estado? nao
+POST /api/admin/imagens -> 401
+PATCH /api/admin/conversas/x -> 401
+PATCH /api/site-content -> 401
+POST /api/settings -> 401

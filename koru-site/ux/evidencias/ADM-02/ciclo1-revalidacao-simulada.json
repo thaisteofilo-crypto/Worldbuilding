@@ -1,0 +1,9 @@
+{
+  "tags": [
+    "catalogo",
+    "doc:<slug>"
+  ],
+  "expire": 0,
+  "segundosAteLeitora": 0,
+  "limite": 10
+}

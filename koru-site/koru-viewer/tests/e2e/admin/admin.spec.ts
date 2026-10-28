@@ -89,15 +89,23 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
     expect(await page.locator("body").innerText()).not.toMatch(/Em construção|Lorem|dashboard|draft|published/i)
   })
 
-  test("nenhuma tela do admin rola na horizontal (320 e largura do projeto)", async ({ page }) => {
+  test("nenhuma tela do admin rola na horizontal (320 e largura do projeto)", async ({ page }, info) => {
     test.setTimeout(300_000)
+    const medidas: { rota: string; largura: number; excessoPx: number }[] = []
     for (const largura of [320, page.viewportSize()!.width]) {
       await page.setViewportSize({ width: largura, height: 844 })
       for (const rota of ROTAS_ADMIN) {
         await page.goto(rota)
-        expect(await excessoHorizontal(page), `${rota} a ${largura}px`).toBe(0)
+        medidas.push({ rota, largura, excessoPx: await excessoHorizontal(page) })
       }
     }
+    const pasta = path.resolve(process.cwd(), "../ux/evidencias/ADM-01")
+    fs.mkdirSync(pasta, { recursive: true })
+    fs.writeFileSync(
+      path.join(pasta, `ciclo1-scrollwidth-${info.project.name}.json`),
+      JSON.stringify({ base: info.project.use.baseURL, telas: medidas.length, comRolagem: medidas.filter((m) => m.excessoPx > 0), medidas }, null, 2)
+    )
+    for (const m of medidas) expect(m.excessoPx, `${m.rota} a ${m.largura}px`).toBe(0)
   })
 
   test("Arquivo tem ≤ 5 portas; telas irmãs ficam em abas", async ({ page }) => {
@@ -119,18 +127,22 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
     test.setTimeout(240_000)
     const vistas = new Set<string>()
     const fila = ["/admin"]
-    while (fila.length && vistas.size < 80) {
+    while (fila.length && vistas.size < 150) {
       const rota = fila.shift()!
       if (vistas.has(rota)) continue
       vistas.add(rota)
       const r = await page.goto(rota)
       expect(r?.status(), rota).toBeLessThan(400)
+      // O conteúdo chega por streaming (loading.tsx): espera o esqueleto sair antes de ler os links.
+      await expect(page.locator("main [aria-label='Carregando']")).toHaveCount(0, { timeout: 30_000 })
       const hrefs = await page
         .locator("main a[href^='/admin'], nav a[href^='/admin']")
         .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname))
       for (const h of hrefs) {
-        // /admin/texto/<pasta>/<slug> são muitos: basta um por pasta para provar o caminho.
-        const pasta = h.startsWith("/admin/texto/") && h !== "/admin/texto/novo" ? h.split("/").slice(0, 4).join("/") + "/" : null
+        // /admin/texto/<pasta>/<slug> e /admin/leitoras/<pasta>/<slug> são muitos:
+        // basta um por pasta para provar o caminho (sem estourar o limite da varredura).
+        const porObra = (h.startsWith("/admin/texto/") && h !== "/admin/texto/novo") || /^\/admin\/leitoras\/[^/]+\/[^/]+/.test(h)
+        const pasta = porObra ? h.split("/").slice(0, 4).join("/") + "/" : null
         if (vistas.has(h) || fila.includes(h)) continue
         if (pasta && [...vistas, ...fila].some((v) => v.startsWith(pasta))) continue
         fila.push(h)
@@ -844,6 +856,40 @@ test.describe("Moderação e saúde", () => {
       await expect(linha).toHaveAttribute("data-ok", "false")
       await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000 }).toBe(1)
     }
+  })
+
+  test("ADM-04: as 4 falhas do critério (banco, keep-alive > 26 h, envio de áudio, CSP) em ≤ 60 s, 1 ação, 0 números (evidência gravada)", async ({ page }, info) => {
+    const pasta = path.resolve(process.cwd(), "../ux/evidencias/ADM-04")
+    fs.mkdirSync(pasta, { recursive: true })
+    const frases: Record<string, RegExp> = {
+      banco_fora: /banco/i,
+      keepalive_atrasado: /.+/,
+      falha_audio: /áudio/i,
+      violacao_csp: /.+/,
+    }
+    const linhas: Record<string, { texto: string; acao: string; href: string | null; ms: number }> = {}
+    const inicio = Date.now()
+    for (const [problema, frase] of Object.entries(frases)) {
+      const t0 = Date.now()
+      await page.goto(`/admin?saude=${problema}`)
+      const linha = page.locator("[data-slot=linha-saude]")
+      await expect(linha).toHaveAttribute("data-ok", "false")
+      await expect(linha).toContainText(frase)
+      await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000, message: `${problema}: 1 ação` }).toBe(1)
+      const texto = (await linha.innerText()).trim()
+      expect(texto, `${problema}: sem números`).not.toMatch(/\d/)
+      const link = linha.getByRole("link")
+      linhas[problema] = { texto, acao: (await link.innerText()).trim(), href: await link.getAttribute("href"), ms: Date.now() - t0 }
+      await linha.screenshot({ path: path.join(pasta, `ciclo1-${problema}-${info.project.name}.png`) })
+    }
+    const total = Date.now() - inicio
+    expect(total, "4 falhas em ≤ 60 s").toBeLessThanOrEqual(60_000)
+    await page.goto("/admin")
+    await expect(page.locator("[data-slot=linha-saude]")).toHaveText(/Tudo no ar/)
+    fs.writeFileSync(
+      path.join(pasta, `ciclo1-4-falhas-${info.project.name}.json`),
+      JSON.stringify({ base: info.project.use.baseURL, totalMs: total, linhas, semFalhaSimulada: "Tudo no ar" }, null, 2)
+    )
   })
 
   test("ADM-04: a saúde vem de rota só de servidor guardada por requireAdmin() e a linha não tem números", async ({ page, request }) => {

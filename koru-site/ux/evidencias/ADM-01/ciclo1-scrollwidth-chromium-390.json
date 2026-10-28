@@ -1,0 +1,157 @@
+{
+  "base": "http://localhost:3461",
+  "telas": 30,
+  "comRolagem": [],
+  "medidas": [
+    {
+      "rota": "/admin",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/texto/novo",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/texto/livro/01",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras?periodo=hoje",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras/contos/amara?periodo=7d",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/capa",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/personagem",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/galeria",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/banners",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/conversas",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/cadastros",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/configuracoes",
+      "largura": 320,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/texto/novo",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/texto/livro/01",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras?periodo=hoje",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/leitoras/contos/amara?periodo=7d",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/capa",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/personagem",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/imagens/galeria",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/banners",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/conversas",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/cadastros",
+      "largura": 390,
+      "excessoPx": 0
+    },
+    {
+      "rota": "/admin/arquivo/configuracoes",
+      "largura": 390,
+      "excessoPx": 0
+    }
+  ]
+}

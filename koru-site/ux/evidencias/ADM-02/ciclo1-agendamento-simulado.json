@@ -1,0 +1,7 @@
+{
+  "cron": "*/5 * * * *",
+  "avisoTimeoutMs": 5000,
+  "segundosSimulados": 86400,
+  "piorCasoMin": 5.07,
+  "limiteMin": 11
+}

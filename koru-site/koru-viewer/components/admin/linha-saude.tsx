@@ -35,13 +35,14 @@ export function LinhaSaude({ saude }: { saude: EstadoSaude }) {
       </p>
       {saude.acao && (
         <Button variant="secundaria" size="compacto" asChild>
-          {externo ? (
-            <a href={saude.acao.href} target="_blank" rel="noopener noreferrer">
-              {saude.acao.rotulo}
-            </a>
-          ) : (
-            <Link href={saude.acao.href}>{saude.acao.rotulo}</Link>
-          )}
+          {/* Sempre <Link>: um <a> cru como filho do Slot não saía no HTML do
+              servidor e a ação só aparecia depois da hidratação (ADM-04). */}
+          <Link
+            href={saude.acao.href}
+            {...(externo ? { target: "_blank", rel: "noopener noreferrer", prefetch: false } : {})}
+          >
+            {saude.acao.rotulo}
+          </Link>
         </Button>
       )}
     </div>

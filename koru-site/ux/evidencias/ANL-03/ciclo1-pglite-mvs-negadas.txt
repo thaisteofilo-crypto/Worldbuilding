@@ -1,0 +1,235 @@
+✔ stub supabase
+✔ 20261027120000_base.sql
+✔ 20261027120100_conteudo.sql
+✔ 20261027120200_leitura_audio.sql
+✔ 20261027120300_analytics.sql
+✔ 20261027120400_storage.sql
+✔ 20261027120500_rotinas.sql
+✔ 20261028120000_saude_ia_agendados.sql
+✔ 20261028130000_audio_wav_original.sql
+✔ 20261028140000_advisors.sql
+✔ seed.sql
+✔ seed.sql (2ª vez)
+✔ seed-teste.sql
+✔ seed-teste.sql (2ª vez)
+✔ teste 00_estrutura.test.sql · 24 ok, 0 falhas
+   · ok - todas as tabelas de public têm RLS ativa
+   · ok - exec_sql não existe
+   · ok - documents, images e gallery_metadata não foram recriadas
+   · ok - as 12 tabelas do site existem em public
+   · ok - policies usam (select auth.uid())
+   · ok - nenhuma policy de public vale para o papel public (sempre to anon/authenticated)
+   · ok - using (true) só em characters, image_positions e site_content
+   · ok - enum doc_estado
+   · ok - progresso, áudio e eventos referenciam o catálogo
+   · ok - site_content recusa chave legada publish.* [23514 new row for relation "site_content" violates check constraint "site_content_key_check"]
+   · ok - site_content recusa título de obra [23514 new row for relation "site_content" violates check constraint "site_content_key_check"]
+   · ok - site_content sem chaves legadas
+   · ok - agendado exige publish_at [23514 new row for relation "documents_catalog" violates check constraint "catalogo_agendado_tem_data"]
+   · ok - catálogo com 34 obras
+   · ok - um caminho por obra
+   · ok - 5 buckets, só audio privado
+   · ok - jobs de refresh, partição, retenção, salt e agendados
+   · ok - nenhum grant de tabela em private para anon/authenticated (exceto ler o keep-alive)
+   · ok - anon só atualiza a coluna em de private.keepalive
+   · ok - ingest_events: security definer com search_path
+   · ok - anon não chama ingest_events
+   · ok - authenticated não chama ingest_events
+   · ok - anon não mexe no limite do chat
+   · ok - nenhuma função SECURITY DEFINER do public é executável por anon/authenticated
+✔ teste 01_papeis.test.sql · 95 ok, 0 falhas
+   · ok - anon: não vê rascunho no catálogo
+   · ok - anon: vê texto no ar
+   · ok - anon: não cria no catálogo [42501 new row violates row-level security policy for table "documents_catalog"]
+   · ok - anon: não altera catálogo
+   · ok - anon: não apaga catálogo
+   · ok - anon: lê textos da home
+   · ok - anon: não grava na home [42501 new row violates row-level security policy for table "site_content"]
+   · ok - anon: não altera a home
+   · ok - anon: não apaga a home
+   · ok - anon: lê personagens
+   · ok - anon: não cria personagem [42501 new row violates row-level security policy for table "characters"]
+   · ok - anon: não altera personagem
+   · ok - anon: não apaga personagem
+   · ok - anon: não grava enquadramento [42501 new row violates row-level security policy for table "image_positions"]
+   · ok - anon: não altera enquadramento
+   · ok - anon: não vê tarefas
+   · ok - anon: não cria tarefa [42501 new row violates row-level security policy for table "tasks"]
+   · ok - anon: não vê configurações
+   · ok - anon: não lê conversas pela API
+   · ok - anon: não grava conversa pela API [42501 new row violates row-level security policy for table "koru_chat_conversations"]
+   · ok - anon: vê só a faixa publicada
+   · ok - anon: não vê faixa não publicada
+   · ok - anon: não cria faixa [42501 new row violates row-level security policy for table "audio_tracks"]
+   · ok - anon: sem acesso a progresso [42501 permission denied for table reading_progress]
+   · ok - anon: sem acesso a perfis [42501 permission denied for table profiles]
+   · ok - anon: sem acesso a sessões [42501 permission denied for table sessions]
+   · ok - anon: sem acesso a eventos [42501 permission denied for table events]
+   · ok - anon: MV fora de alcance [42501 permission denied for materialized view mv_funil]
+   · ok - anon: painel negado [42501 permission denied for function painel_leitoras]
+   · ok - anon: keep-alive funciona sem SECURITY DEFINER
+   · ok - anon: keep-alive não abre o resto do schema private [42501 permission denied for table falhas]
+   · ok - anon: não apaga o keep-alive [42501 permission denied for table keepalive]
+   · ok - A: vê só o próprio progresso
+   · ok - A: não lê o progresso de B
+   · ok - A: grava o próprio progresso
+   · ok - A: não grava progresso em nome de B [42501 new row violates row-level security policy for table "reading_progress"]
+   · ok - A: não altera progresso de B
+   · ok - A: não apaga progresso de B
+   · ok - A: apaga o próprio progresso
+   · ok - A: vê só o próprio perfil
+   · ok - A: liga o próprio opt-out
+   · ok - A: não se promove a admin [42501 permission denied for table profiles]
+   · ok - A: não altera perfil de B
+   · ok - A: não apaga perfil pela API [42501 permission denied for table profiles]
+   · ok - A: não vê rascunho
+   · ok - A: não publica
+   · ok - A: não grava na home [42501 new row violates row-level security policy for table "site_content"]
+   · ok - A: não cria personagem [42501 new row violates row-level security policy for table "characters"]
+   · ok - A: não apaga personagem
+   · ok - A: não vê tarefas
+   · ok - A: não altera tarefas
+   · ok - A: não vê configurações
+   · ok - A: não lê conversas
+   · ok - A: não modera conversas
+   · ok - A: não vê faixa não publicada
+   · ok - A: não publica áudio
+   · ok - A: não lê sessões
+   · ok - A: não lê eventos
+   · ok - A: não grava evento direto [42501 permission denied for table events]
+   · ok - A: MV fora de alcance [42501 permission denied for materialized view mv_resumo]
+   · ok - A: painel negado [42501 permission denied for function painel_leitoras]
+   · ok - B: não lê o progresso da leitora A
+   · ok - B: lê o próprio progresso
+   · ok - B: grava progresso antigo
+   · ok - B: o mais recente vence (antigo não sobrescreve)
+   · ok - B: grava progresso novo
+   · ok - B: o novo substitui
+   · ok - B: não vê perfil de A
+   · ok - B: não apaga áudio
+   · ok - B: não apaga enquadramento
+   · ok - B: não apaga a home
+   · ok - B: não apaga configurações
+   · ok - B: não apaga conversas
+   · ok - B: não apaga tarefas
+   · ok - admin: vê todo o catálogo, inclusive rascunho
+   · ok - admin: agenda
+   · ok - admin: grava na home
+   · ok - admin: altera a home
+   · ok - admin: apaga da home
+   · ok - admin: cria personagem
+   · ok - admin: apaga personagem
+   · ok - admin: grava enquadramento
+   · ok - admin: lê tarefas
+   · ok - admin: altera tarefa
+   · ok - admin: lê configurações
+   · ok - admin: lê conversas
+   · ok - admin: modera
+   · ok - admin: vê todas as faixas
+   · ok - admin: publica nova versão
+   · ok - admin: a nova versão substitui a anterior
+   · ok - admin: progresso das leitoras não aparece pela API
+   · ok - admin: lê os perfis
+   · ok - admin: lê sessões
+   · ok - admin: painel só pelo servidor (service role), nunca pela API [42501 permission denied for function painel_leitoras]
+   · ok - admin: papel só muda pelo banco, nunca pela API [42501 permission denied for table profiles]
+✔ teste 02_storage.test.sql · 27 ok, 0 falhas
+   · ok - anon: lista as imagens públicas
+   · ok - anon: não vê o áudio
+   · ok - anon: não grava em banners [42501 new row violates row-level security policy for table "objects"]
+   · ok - anon: não grava em card-images [42501 new row violates row-level security policy for table "objects"]
+   · ok - anon: não grava em characters [42501 new row violates row-level security policy for table "objects"]
+   · ok - anon: não grava em gallery [42501 new row violates row-level security policy for table "objects"]
+   · ok - anon: não grava em audio [42501 new row violates row-level security policy for table "objects"]
+   · ok - anon: não substitui imagem
+   · ok - anon: não apaga arquivo
+   · ok - leitora: vê a galeria
+   · ok - leitora: não lista o áudio (só signed URL)
+   · ok - leitora: não grava em banners [42501 new row violates row-level security policy for table "objects"]
+   · ok - leitora: não grava em card-images [42501 new row violates row-level security policy for table "objects"]
+   · ok - leitora: não grava em characters [42501 new row violates row-level security policy for table "objects"]
+   · ok - leitora: não grava em gallery [42501 new row violates row-level security policy for table "objects"]
+   · ok - leitora: não grava em audio [42501 new row violates row-level security policy for table "objects"]
+   · ok - leitora: não substitui arquivo
+   · ok - leitora: não apaga arquivo
+   · ok - admin: envia banner
+   · ok - admin: envia card
+   · ok - admin: envia personagem
+   · ok - admin: envia arte
+   · ok - admin: envia nova versão de áudio
+   · ok - admin: vê o áudio
+   · ok - admin: substitui imagem
+   · ok - admin: áudio nunca é sobrescrito
+   · ok - admin: apaga versão de áudio
+✔ teste 03_lgpd_eventos.test.sql · 24 ok, 0 falhas
+   · ok - eventos e sessões sem ip nem user agent
+   · ok - conversas do chat sem user agent
+   · ok - ingestão: 2 eventos novos (repetido no lote descartado)
+   · ok - ingestão: reenvio 1 não duplica
+   · ok - ingestão: reenvio 2 não duplica
+   · ok - ingestão: 0 duplicatas
+   · ok - ingestão: parágrafo extraído
+   · ok - ingestão: descarta event_id inválido e nome fora da taxonomia
+   · ok - ingestão: visitante sem conta entra pelo hash
+   · ok - ingestão: slug desconhecido vira null
+   · ok - ingestão: leitora anônima = hash diário
+   · ok - opt-out marcado no cadastro
+   · ok - opt-out: nenhum evento gravado
+   · ok - opt-out: 0 eventos
+   · ok - opt-out: 0 sessões
+   · ok - pg_cron: refresh, partição e retenção agendados
+   · ok - eventos particionados (mês corrente + 2 à frente + default)
+   · ok - apagar a conta zera eventos, sessões e progresso
+   · ok - salt do dia com 256 bits
+   · ok - mesmo salt durante o dia
+   · ok - job do salt roda
+   · ok - nenhum salt com mais de 24 h
+   · ok - retenção roda
+   · ok - criação de partições é idempotente
+✔ teste 04_audio_publicacao.test.sql · 11 ok, 0 falhas
+   · ok - duas faixas publicadas para o mesmo documento violam a constraint [23505 duplicate key value violates unique constraint "audio_uma_publicada_por_doc"]
+   · ok - caminho de áudio sempre versionado <secao>/<doc>/<versao>.m4a [23514 new row for relation "audio_tracks" violates check constraint "audio_tracks_caminho_check"]
+   · ok - faixa publicada exige duração [23514 new row for relation "audio_tracks" violates check constraint "audio_publicada_tem_duracao"]
+   · ok - publica só o que passou da hora
+   · ok - kairo entrou no ar
+   · ok - publicado_em marcado
+   · ok - temiku continua agendado
+   · ok - 20 chamadas passam
+   · ok - a 21ª chamada é barrada
+   · ok - keep-alive registra
+   · ok - saúde lê o keep-alive
+✔ teste 05_painel.test.sql · 15 ok, 0 falhas
+   · ok - 7d: entraram
+   · ok - 7d: leram
+   · ok - 7d: terminaram
+   · ok - 7d: voltaram
+   · ok - 30d: leram
+   · ok - 30d: terminaram
+   · ok - hoje: entraram
+   · ok - hoje: voltaram
+   · ok - 7d: funil de contos/amara
+   · ok - 30d: origens
+   · ok - 7d: onde param em contos/amara
+   · ok - 7d: terminaram = query independente
+   · ok - 30d: entraram = query independente
+   · ok - hoje: evento novo aparece sem esperar o refresh
+   · ok - refresh concorrente das MVs
+✔ teste 06_paineis_negados.test.sql · 16 ok, 0 falhas
+   · ok - anon: mv_resumo negada [42501 permission denied for materialized view mv_resumo]
+   · ok - anon: mv_funil negada [42501 permission denied for materialized view mv_funil]
+   · ok - anon: mv_origens negada [42501 permission denied for materialized view mv_origens]
+   · ok - anon: mv_abandono negada [42501 permission denied for materialized view mv_abandono]
+   · ok - anon: painel_leitoras negado [42501 permission denied for function painel_leitoras]
+   · ok - anon: painel_abandono negado [42501 permission denied for function painel_abandono]
+   · ok - leitora: mv_resumo negada [42501 permission denied for materialized view mv_resumo]
+   · ok - leitora: mv_funil negada [42501 permission denied for materialized view mv_funil]
+   · ok - leitora: mv_origens negada [42501 permission denied for materialized view mv_origens]
+   · ok - leitora: mv_abandono negada [42501 permission denied for materialized view mv_abandono]
+   · ok - leitora: painel_leitoras negado [42501 permission denied for function painel_leitoras]
+   · ok - leitora: painel_abandono negado [42501 permission denied for function painel_abandono]
+   · ok - admin no navegador: painel_leitoras negado (só servidor) [42501 permission denied for function painel_leitoras]
+   · ok - admin no navegador: MV direta negada [42501 permission denied for materialized view mv_resumo]
+   · ok - service_role: painel_leitoras liberado
+   · ok - service_role: painel_abandono liberado
+
+tudo verde

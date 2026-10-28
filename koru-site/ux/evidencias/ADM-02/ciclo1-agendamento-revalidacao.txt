@@ -1,0 +1,8 @@
+
+Running 3 tests using 3 workers
+
+  ✓  1 [chromium-390] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min (28ms)
+  ✓  2 [chromium-390] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s (40ms)
+  ✓  3 [chromium-390] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual (99ms)
+
+  3 passed (2.7s)

@@ -1,0 +1,86 @@
+[
+  {
+    "largura": 320,
+    "rota": "/admin/leitoras",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin/leitoras?periodo=hoje",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin/leitoras/contos/amara?periodo=7d",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin/arquivo",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin/arquivo/configuracoes",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 320,
+    "rota": "/admin/arquivo/banners",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/leitoras",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/leitoras?periodo=hoje",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/leitoras/contos/amara?periodo=7d",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/arquivo",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/arquivo/configuracoes",
+    "excesso": 0,
+    "graves": []
+  },
+  {
+    "largura": 390,
+    "rota": "/admin/arquivo/banners",
+    "excesso": 0,
+    "graves": []
+  }
+]
