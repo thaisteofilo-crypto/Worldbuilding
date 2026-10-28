@@ -1,0 +1,230 @@
+
+Running 20 tests using 1 worker
+
+  ✘   1 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:119:7 › HEU-01 · feedback das ações › entrar (44.0s)
+  ✘   2 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo (7.7s)
+  ✘   3 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:143:7 › HEU-01 · feedback das ações › criar rascunho (53.6s)
+  ✓   4 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:156:7 › HEU-01 · feedback das ações › publicar (6.3s)
+  ✓   5 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:169:7 › HEU-01 · feedback das ações › dar play (6.3s)
+  ✘   6 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:185:7 › HEU-01 · feedback das ações › enviar áudio (25.9s)
+  ✓   7 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:204:7 › HEU-01 · feedback das ações › enviar imagem (9.9s)
+  ✓   8 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:218:7 › HEU-01 · feedback das ações › gerar template (baixar o post) (14.9s)
+  ✘   9 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:239:7 › HEU-01 · feedback das ações › despublicar (1.7m)
+  ✘  10 [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração (35.5s)
+  ✓  11 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:119:7 › HEU-01 · feedback das ações › entrar (13.7s)
+  ✘  12 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo (19.9s)
+  ✓  13 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:143:7 › HEU-01 · feedback das ações › criar rascunho (7.5s)
+  ✓  14 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:156:7 › HEU-01 · feedback das ações › publicar (4.2s)
+  ✘  15 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:169:7 › HEU-01 · feedback das ações › dar play (6.2s)
+  -  16 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:185:7 › HEU-01 · feedback das ações › enviar áudio
+  ✓  17 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:204:7 › HEU-01 · feedback das ações › enviar imagem (5.5s)
+  ✓  18 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:218:7 › HEU-01 · feedback das ações › gerar template (baixar o post) (7.8s)
+  ✓  19 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:239:7 › HEU-01 · feedback das ações › despublicar (6.7s)
+  ✘  20 [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração (16.5s)
+
+
+  1) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:119:7 › HEU-01 · feedback das ações › entrar 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    116.80000001192093
+
+      125 |     await armarRelogio(page)
+      126 |     await page.getByRole("button", { name: "Entrar", exact: true }).dblclick()
+    > 127 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      128 |     await expect(mensagemDeErro(page)).toBeVisible({ timeout: LENTO_MS + 8000 })
+      129 |     expect(vistas).toHaveLength(1)
+      130 |   })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:127:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-01-·-feedback-das-ações-entrar-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-01-·-feedback-das-ações-entrar-chromium-390\error-context.md
+
+  2) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    2342.899999976158
+
+      136 |     await armarRelogio(page)
+      137 |     await page.getByRole("button", { name: "Enviar" }).dblclick()
+    > 138 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      139 |     await expect(mensagemDeErro(page)).toBeVisible({ timeout: LENTO_MS + 8000 })
+      140 |     expect(vistas).toHaveLength(1)
+      141 |   })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:138:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-6754a-as-ações-perguntar-ao-mundo-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-6754a-as-ações-perguntar-ao-mundo-chromium-390\error-context.md
+
+  3) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:143:7 › HEU-01 · feedback das ações › criar rascunho 
+
+    TimeoutError: page.waitForURL: Timeout 43000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      150 |     await page.getByRole("button", { name: "Criar rascunho" }).dblclick()
+      151 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+    > 152 |     await page.waitForURL(/\/admin\/texto\/contos\//, { timeout: LENTO_MS + 40000 })
+          |                ^
+      153 |     expect(vistas).toHaveLength(1)
+      154 |   })
+      155 |
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:152:16
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-c3f4f-ck-das-ações-criar-rascunho-chromium-390\error-context.md
+
+  4) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:185:7 › HEU-01 · feedback das ações › enviar áudio 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    170.5
+
+      192 |     await page.getByRole("button", { name: "Escolher áudio" }).click()
+      193 |     await (await escolha).setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wav(2) })
+    > 194 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      195 |     const alerta = page.getByRole("alert").filter({ has: page.getByRole("button", { name: "Escolher outro arquivo" }) })
+      196 |     await expect(alerta).toBeVisible({ timeout: LENTO_MS + 30000 })
+      197 |     test.skip(/não converte áudio/.test(await alerta.innerText()), "este navegador de teste não tem codificador AAC")
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:194:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-1580b-back-das-ações-enviar-áudio-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-1580b-back-das-ações-enviar-áudio-chromium-390\error-context.md
+
+  5) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:239:7 › HEU-01 · feedback das ações › despublicar 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: page.goto: Test timeout of 90000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3211/admin/texto/novo", waiting until "load"
+
+
+      104 |
+      105 | async function criarRascunho(page: Page, titulo: string) {
+    > 106 |   await page.goto("/admin/texto/novo")
+          |              ^
+      107 |   await page.getByLabel("Título").fill(titulo)
+      108 |   await page.getByRole("button", { name: "Criar rascunho" }).click()
+      109 |   await page.waitForURL(/\/admin\/texto\/contos\//)
+        at criarRascunho (C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:106:14)
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:242:11
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-421ad-dback-das-ações-despublicar-chromium-390\error-context.md
+
+  6) [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    116.90000000596046
+
+      264 |     await armarRelogio(page)
+      265 |     await page.getByRole("button", { name: "Salvar chave" }).dblclick()
+    > 266 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      267 |     await expect(mensagemDeErro(page)).toBeVisible({ timeout: LENTO_MS + 8000 })
+      268 |     expect(vistas).toHaveLength(1)
+      269 |   })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:266:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-573dd-s-ações-salvar-configuração-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-573dd-s-ações-salvar-configuração-chromium-390\error-context.md
+
+  7) [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    398.40000000596046
+
+      136 |     await armarRelogio(page)
+      137 |     await page.getByRole("button", { name: "Enviar" }).dblclick()
+    > 138 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      139 |     await expect(mensagemDeErro(page)).toBeVisible({ timeout: LENTO_MS + 8000 })
+      140 |     expect(vistas).toHaveLength(1)
+      141 |   })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:138:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-6754a-as-ações-perguntar-ao-mundo-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-6754a-as-ações-perguntar-ao-mundo-chromium-1440\error-context.md
+
+  8) [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:169:7 › HEU-01 · feedback das ações › dar play 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    176.19999998807907
+
+      175 |     await armarRelogio(page)
+      176 |     await ouvir.click()
+    > 177 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      178 |     await expect(page.getByText(/Não foi possível tocar o áudio/).locator("visible=true").first()).toBeVisible({
+      179 |       timeout: LENTO_MS + 10000,
+      180 |     })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:177:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-01-·-feedback-das-ações-dar-play-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-01-·-feedback-das-ações-dar-play-chromium-1440\error-context.md
+
+  9) [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 100
+    Received:    124.59999999403954
+
+      264 |     await armarRelogio(page)
+      265 |     await page.getByRole("button", { name: "Salvar chave" }).dblclick()
+    > 266 |     expect(await atrasoDoIndicador(page)).toBeLessThanOrEqual(100)
+          |                                           ^
+      267 |     await expect(mensagemDeErro(page)).toBeVisible({ timeout: LENTO_MS + 8000 })
+      268 |     expect(vistas).toHaveLength(1)
+      269 |   })
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\orcamento\feedback.spec.ts:266:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-573dd-s-ações-salvar-configuração-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out\e2e-orcamento-feedback-HEU-573dd-s-ações-salvar-configuração-chromium-1440\error-context.md
+
+  9 failed
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:119:7 › HEU-01 · feedback das ações › entrar 
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo 
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:143:7 › HEU-01 · feedback das ações › criar rascunho 
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:185:7 › HEU-01 · feedback das ações › enviar áudio 
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:239:7 › HEU-01 · feedback das ações › despublicar 
+    [chromium-390] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração 
+    [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:132:7 › HEU-01 · feedback das ações › perguntar ao mundo 
+    [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:169:7 › HEU-01 · feedback das ações › dar play 
+    [chromium-1440] › tests\e2e\orcamento\feedback.spec.ts:256:7 › HEU-01 · feedback das ações › salvar configuração 
+  1 skipped
+  10 passed (10.2m)

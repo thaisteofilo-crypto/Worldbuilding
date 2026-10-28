@@ -1,0 +1,178 @@
+
+Running 8 tests using 1 worker
+
+  ✘  1 [chromium-1440] › tests\e2e\admin\admin.spec.ts:389:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia (2.7m)
+  ✘  2 [chromium-1440] › tests\e2e\admin\admin.spec.ts:408:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo (1.1m)
+  ✘  3 [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve (1.7m)
+  ✘  4 [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve (1.5m)
+  ✘  5 [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (home): Arquivar e Desfazer devolve (1.5m)
+  -  6 [chromium-1440] › tests\e2e\admin\admin.spec.ts:445:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao site
+  ✘  7 [chromium-1440] › tests\e2e\admin\admin.spec.ts:459:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar (1.5m)
+  ✓  8 [chromium-1440] › tests\e2e\admin\admin.spec.ts:481:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela interface (99ms)
+
+
+  1) [chromium-1440] › tests\e2e\admin\admin.spec.ts:389:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia 
+
+    Test timeout of 120000ms exceeded.
+
+    Error: page.waitForURL: Test timeout of 120000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   await page.getByLabel("Título").fill(titulo)
+      68 |   await page.getByRole("button", { name: "Criar rascunho" }).click()
+    > 69 |   await page.waitForURL(/\/admin\/texto\/contos\//)
+         |              ^
+      70 |   return page.url()
+      71 | }
+      72 |
+        at criarRascunho (C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:69:14)
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:392:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-a0783-ados-com-diálogo-que-nomeia-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-a0783-ados-com-diálogo-que-nomeia-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-a0783-ados-com-diálogo-que-nomeia-chromium-1440\error-context.md
+
+  2) [chromium-1440] › tests\e2e\admin\admin.spec.ts:408:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.waitForLoadState: Test timeout of 60000ms exceeded.
+
+      409 |     await page.goto("/admin/texto/novo")
+      410 |     // Validação no blur só existe depois da hidratação.
+    > 411 |     await page.waitForLoadState("networkidle")
+          |                ^
+      412 |     await page.getByLabel("Título").focus()
+      413 |     await page.getByLabel("Título").blur()
+      414 |     await expect(page.getByText("Escreva um título para começar.")).toBeVisible()
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:411:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-23621--é-avisado-ao-sair-do-campo-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-23621--é-avisado-ao-sair-do-campo-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-23621--é-avisado-ao-sair-do-campo-chromium-1440\error-context.md
+
+  3) [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.setInputFiles: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('li:has(input[id^="img-capa-"])').nth(2).locator('input[type=file]')
+
+
+      432 |       const indice = Math.max(0, PROJETOS.indexOf(info.project.name)) + 1
+      433 |       const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
+    > 434 |       await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+          |       ^
+      435 |       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
+      436 |       await item.getByRole("button", { name: "Arquivar imagem" }).click()
+      437 |       await expect(page.getByText("Imagem arquivada. Volta a capa gerada.")).toBeVisible()
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:434:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-71b5a-Arquivar-e-Desfazer-devolve-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-71b5a-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-71b5a-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+  4) [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.setInputFiles: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('li:has(input[id^="img-personagem-"])').nth(2).locator('input[type=file]')
+
+
+      432 |       const indice = Math.max(0, PROJETOS.indexOf(info.project.name)) + 1
+      433 |       const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
+    > 434 |       await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+          |       ^
+      435 |       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
+      436 |       await item.getByRole("button", { name: "Arquivar imagem" }).click()
+      437 |       await expect(page.getByText("Imagem arquivada. Volta a capa gerada.")).toBeVisible()
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:434:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-fee81-Arquivar-e-Desfazer-devolve-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-fee81-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-fee81-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+  5) [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (home): Arquivar e Desfazer devolve 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.setInputFiles: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('li:has(input[id^="img-home-"])').nth(2).locator('input[type=file]')
+
+
+      432 |       const indice = Math.max(0, PROJETOS.indexOf(info.project.name)) + 1
+      433 |       const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
+    > 434 |       await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+          |       ^
+      435 |       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
+      436 |       await item.getByRole("button", { name: "Arquivar imagem" }).click()
+      437 |       await expect(page.getByText("Imagem arquivada. Volta a capa gerada.")).toBeVisible()
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:434:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-45ed0-Arquivar-e-Desfazer-devolve-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-45ed0-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-45ed0-Arquivar-e-Desfazer-devolve-chromium-1440\error-context.md
+
+  6) [chromium-1440] › tests\e2e\admin\admin.spec.ts:459:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: page.waitForURL: Test timeout of 90000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://localhost:3211/admin/texto/novo"
+    ============================================================
+
+      67 |   await page.getByLabel("Título").fill(titulo)
+      68 |   await page.getByRole("button", { name: "Criar rascunho" }).click()
+    > 69 |   await page.waitForURL(/\/admin\/texto\/contos\//)
+         |              ^
+      70 |   return page.url()
+      71 | }
+      72 |
+        at criarRascunho (C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:69:14)
+        at C:\Users\THAIS TEOFILO\Desktop\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:461:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-adfb6-e-Desfazer-volta-a-publicar-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-adfb6-e-Desfazer-volta-a-publicar-chromium-1440\error-context.md
+
+    Error Context: ..\..\..\..\..\THAIST~1\AppData\Local\Temp\heu-out3\e2e-admin-admin-HEU-03-·-a-adfb6-e-Desfazer-volta-a-publicar-chromium-1440\error-context.md
+
+  6 failed
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:389:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:408:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:428:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (home): Arquivar e Desfazer devolve 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:459:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar 
+  1 skipped
+  1 passed (12.6m)
