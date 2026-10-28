@@ -57,7 +57,7 @@ function reduzMovimento(): boolean {
 }
 
 export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
-  const trilho = React.useRef<HTMLUListElement>(null)
+  const trilho = React.useRef<HTMLDivElement>(null)
   const [ativo, setAtivo] = React.useState(0)
   const focarSlide = React.useRef(false)
   const total = slides.length
