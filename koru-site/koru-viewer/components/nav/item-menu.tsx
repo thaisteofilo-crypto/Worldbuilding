@@ -4,7 +4,8 @@ import { cn } from "@/lib/utils"
 
 /*
  * Item de menu do header (IDV-07/IDV-08): o mesmo no leitor e no admin.
- * Ativo = sublinhado + fundo tint atrás (pseudo, sem mexer no layout);
+ * Ativo = chip do Figma (Nav 21:52): mist-100 com fio 1px ink, raio 6,
+ * rótulo Medium (pseudo atrás, sem mexer no layout nem no alvo de 44px);
  * hover inclina o rótulo (skewX −8°, só com ponteiro fino via group-hover).
  */
 export function ItemMenu({
@@ -25,7 +26,7 @@ export function ItemMenu({
       className={cn(
         "group relative isolate inline-flex min-h-11 items-center px-1 text-nav",
         ativo &&
-          "underline decoration-1 underline-offset-[6px] before:absolute before:inset-x-[-10px] before:inset-y-[7px] before:-z-10 before:rounded-sm before:border before:border-mist-200 before:bg-tint",
+          "font-medium before:absolute before:inset-x-[-8px] before:inset-y-[6px] before:-z-10 before:rounded-sm before:border before:border-ink before:bg-mist-100",
         className
       )}
     >

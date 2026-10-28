@@ -23,7 +23,7 @@ export function AdminNav() {
       <div className="mx-auto flex h-14 max-w-[960px] items-center gap-2 px-[var(--gutter)] sm:gap-3 sm:px-5">
         <Link
           href="/"
-          className="inline-flex min-h-11 items-center font-display text-nav font-extrabold uppercase tracking-[0.04em]"
+          className="inline-flex min-h-11 items-center font-display text-marca font-extrabold"
           aria-label="Korú, abrir o site"
         >
           Korú

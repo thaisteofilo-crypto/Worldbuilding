@@ -64,7 +64,7 @@ export default async function MundoPage() {
   return (
     <div className="site-container pb-24 pt-10 md:pt-[66px]">
       <header className="mx-auto flex max-w-[868px] flex-col items-center gap-6 text-center">
-        <h1 className="font-display text-caps uppercase md:text-caps-lg">Mundo</h1>
+        <h1 className="font-serif text-caps font-medium uppercase tracking-[0.011em] md:text-caps-lg">Mundo</h1>
         <IlustracaoSlot nome="mundo" alt="" prioridade className="max-w-[400px]" />
         <p className="max-w-[36ch] font-serif text-obra">Quem habita o Akwu, como ele funciona e o que já foi visto lá.</p>
         <div className="w-full max-w-[560px]">

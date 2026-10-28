@@ -47,7 +47,7 @@ export default async function Manutencao() {
         Pular para o conteúdo
       </a>
       <div className="site-container flex h-[var(--header-h)] items-center justify-center border-b border-ink md:justify-start">
-        <span className="font-display text-[1.5rem] leading-none tracking-tight">KORÚ</span>
+        <span className="font-display text-marca font-extrabold">Korú</span>
       </div>
       <main id="conteudo" tabIndex={-1}>
         <EstadoTela ilustracao="manutencao" imagem={imagem} frase="O Korú está em manutenção por alguns minutos.">

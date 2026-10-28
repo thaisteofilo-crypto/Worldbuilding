@@ -32,7 +32,7 @@ export default async function PerguntasAoMundoPage({ searchParams }: Props) {
     <div className="site-container pb-24 pt-10 md:pt-[66px]">
       <div className="mx-auto flex max-w-[760px] flex-col gap-10">
         <header className="flex flex-col gap-3">
-          <h1 className="font-display text-title uppercase sm:text-caps md:text-caps-lg">Perguntas ao mundo</h1>
+          <h1 className="font-serif text-title font-medium uppercase tracking-[0.011em] sm:text-caps md:text-caps-lg">Perguntas ao mundo</h1>
           <p className="font-serif text-obra">O que já perguntaram ao Akwu, e o que ele respondeu.</p>
         </header>
 

@@ -131,6 +131,12 @@
   --text-section--line-height: 2.5rem;
   --text-section-lg: 4.25rem;         /* 68 / 50 */
   --text-section-lg--line-height: 3.125rem;
+  /* display/marca (Figma 20:261 e 21:153): Bricolage 800, caixa normal. */
+  --text-marca: 1.625rem;             /* 26 / 26, logo do cabeçalho */
+  --text-marca--line-height: 1;
+  --text-hero: clamp(5.5rem, 26vw, 10rem); /* 160 / 140 no desktop */
+  --text-hero--line-height: 0.875;
+  --text-hero--letter-spacing: -0.1px;
 }
 
 :root {

@@ -18,6 +18,9 @@ import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
  * - sem imagem, no admin (`admin`): placeholder neutro mist-100 com o
  *   marcador de slot (só o ícone Phosphor, sem texto), para a autora saber
  *   qual espaço falta preencher.
+ * - sem imagem, com `espaco` (hero da home, Figma 21:153 / componente
+ *   "Espaço para imagem" 33:1390): fio tracejado ink sobre mist-100, ícone
+ *   e rótulo do slot, como no frame aprovado.
  * Sem hooks: funciona em Server e Client Components. No servidor, use
  * <IlustracaoSlot/> (ilustracao-slot.tsx), que busca a imagem do slot.
  * No máximo um slot de destaque por tela.
@@ -45,6 +48,8 @@ interface IlustracaoProps {
   imagem?: ImagemObra | null
   /** Só no admin: sem imagem, mostra o marcador de slot (ícone). */
   admin?: boolean
+  /** Sem imagem: mostra o "Espaço para imagem" do Figma (tracejado + rótulo) no lugar do grafismo. */
+  espaco?: string
   className?: string
 }
 
@@ -55,6 +60,7 @@ export function Ilustracao({
   prioridade = false,
   imagem,
   admin = false,
+  espaco,
   className,
 }: IlustracaoProps) {
   return (
@@ -67,12 +73,23 @@ export function Ilustracao({
         // Grafismo e imagem ocupam a área inteira, sem moldura (emenda 2026-10-28);
         // o fio só marca o slot vazio no admin.
         !imagem && admin && "border border-ink",
+        !imagem && espaco && "border border-dashed border-ink",
         className
       )}
       style={{ aspectRatio: String(proporcao) }}
       aria-hidden={imagem && (imagem.alt || alt) ? undefined : true}
     >
-      {!imagem && !admin && <GrafismoDoppler chave={`slot-${nome}`} proporcao={proporcao} prioridade={prioridade} />}
+      {!imagem && !admin && espaco && (
+        <span
+          data-slot-espaco
+          className="absolute inset-0 flex flex-col items-center justify-center gap-2.5 px-4 text-center text-ink"
+        >
+          <ImageSquareIcon size={32} aria-hidden />
+          <span className="text-[0.875rem] font-medium leading-tight">{espaco}</span>
+          <span className="text-caption tracking-normal">troca pelo admin · alt obrigatório</span>
+        </span>
+      )}
+      {!imagem && !admin && !espaco && <GrafismoDoppler chave={`slot-${nome}`} proporcao={proporcao} prioridade={prioridade} />}
       {!imagem && admin && (
         <span
           data-slot-marcador

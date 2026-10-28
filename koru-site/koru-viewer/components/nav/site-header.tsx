@@ -3,16 +3,17 @@
 /*
  * Cabeçalho do leitor (P4, NAV-01). Assinatura congelada: `SiteHeader({ modo })`.
  *
- * - "padrao": marca, Livro · Contos · Mundo e 1 ação de conta. No celular
- *   as portas vão para o menu (sheet) e a marca fica no centro, como no
- *   switch-lit.
+ * - "padrao" (Figma 21:153, Nav 21:52): marca "Korú" (Bricolage 800, caixa
+ *   normal) à esquerda; Livro · Contos · Mundo · Perguntar no centro; "Buscar"
+ *   e o botão preto "Entrar" à direita; fio de 1px ink embaixo. No celular
+ *   as portas e a busca vão para o menu (sheet) e a marca fica no centro.
  * - "compacto" (leituras: livro, contos, bíblia): marca, menu e conta. Some
  *   ao rolar para baixo e volta ao rolar para cima (≤ 300ms; sob
  *   reduced-motion, sem animação). Quem controla a leitura (P2) pode forçar
  *   com `window.dispatchEvent(new CustomEvent("koru:cromo", { detail: { visivel } }))`.
- * Sem `modo`, decide pela rota. Item atual em sublinhado + chip, com
- * aria-current="page"; nada de itálico. A inclinação (skewX −8°) só existe
- * no hover de mouse. Sem ícone de busca: ela mora no menu e nos atalhos
+ * Sem `modo`, decide pela rota. Item atual em chip mist-100 com fio ink
+ * (Medium), com aria-current="page"; nada de itálico. A inclinação (skewX
+ * −8°) só existe no hover de mouse. "Buscar" abre a mesma busca dos atalhos
  * "/" e Ctrl+K (montados aqui).
  */
 
@@ -25,7 +26,7 @@ import { cn } from "@/lib/utils"
 import { ItemMenu } from "@/components/nav/item-menu"
 import { MenuTardio } from "@/components/nav/menu-tardio"
 import { useConta } from "@/components/nav/use-conta"
-import { BuscaGlobal } from "@/components/busca/busca-sheet"
+import { BuscaGlobal, abrirBusca } from "@/components/busca/busca-sheet"
 
 interface SiteHeaderProps {
   /** "padrao": 3 portas + conta. "compacto" (leituras): marca, menu e conta. */
@@ -36,6 +37,7 @@ const PORTAS = [
   { href: "/livro/01", rotulo: "Livro", prefixo: "/livro" },
   { href: "/contos/amara", rotulo: "Contos", prefixo: "/contos" },
   { href: "/mundo", rotulo: "Mundo", prefixo: "/mundo" },
+  { href: "/perguntas-ao-mundo", rotulo: "Perguntar", prefixo: "/perguntas-ao-mundo" },
 ] as const
 
 /** Rotas de leitura, que usam o cabeçalho compacto. */
@@ -43,10 +45,10 @@ function ehLeitura(pathname: string): boolean {
   return /^\/(livro|contos|biblia)\/[^/]+/.test(pathname)
 }
 
-/** Porta atual: Mundo também cobre personagens, bíblia, galeria e perguntas. */
+/** Porta atual: Mundo também cobre personagens, bíblia e galeria. */
 function portaAtual(pathname: string, prefixo: string): boolean {
   if (prefixo === "/mundo") {
-    return /^\/(mundo|personagens|biblia|galeria|perguntas-ao-mundo)(\/|$)/.test(pathname)
+    return /^\/(mundo|personagens|biblia|galeria)(\/|$)/.test(pathname)
   }
   return pathname === prefixo || pathname.startsWith(`${prefixo}/`)
 }
@@ -155,8 +157,17 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
           </nav>
         )}
 
-        {/* Direita: 1 ação de conta */}
-        <div className="col-start-3 row-start-1 flex justify-end">
+        {/* Direita: Buscar (desktop) + 1 ação de conta */}
+        <div className="col-start-3 row-start-1 flex items-center justify-end gap-4">
+          {!compacto && (
+            <button
+              type="button"
+              onClick={abrirBusca}
+              className="hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+            >
+              Buscar
+            </button>
+          )}
           {conta ? (
             <Link
               href="/entrar"
@@ -170,9 +181,12 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
             <Link
               href="/entrar"
               aria-current={pathname === "/entrar" ? "page" : undefined}
-              className="inline-flex h-11 items-center rounded-full border border-ink bg-mist-100 px-4 text-ui font-medium text-ink transition-colors duration-150 hover:bg-mist-200"
+              className="group inline-flex min-h-11 items-center"
             >
-              Entrar
+              {/* Figma: bloco ink 32px, raio 6; o alvo de toque (44px) é o link inteiro. */}
+              <span className="inline-flex h-8 items-center rounded-sm bg-ink px-[19px] text-ui font-medium text-paper transition-transform duration-150 ease-[ease] group-hover:-translate-y-0.5">
+                Entrar
+              </span>
             </Link>
           )}
         </div>
@@ -205,12 +219,11 @@ function Marca({ className, atual }: { className?: string; atual?: boolean }) {
       href="/"
       aria-current={atual ? "page" : undefined}
       className={cn(
-        "inline-flex min-h-11 items-center font-display text-[1.5rem] leading-none tracking-tight",
-        atual && "font-bold",
+        "inline-flex min-h-11 items-center font-display text-marca font-extrabold",
         className
       )}
     >
-      KORÚ
+      Korú
       <span className="sr-only"> · início</span>
     </Link>
   )

@@ -18,8 +18,8 @@ export function SiteFooter() {
       className="bg-ink-soft pb-[calc(var(--player-h)+env(safe-area-inset-bottom))] text-paper"
     >
       <div className="site-container flex flex-col items-center gap-4 py-12 text-center md:flex-row md:justify-between md:py-10 md:text-left">
-        <Link href="/" className="inline-flex min-h-11 items-center font-display text-[1.5rem] leading-none">
-          KORÚ
+        <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-extrabold">
+          Korú
         </Link>
         <p className="text-ui">Um mundo cuja física é baseada em memória.</p>
         {INSTAGRAM ? (

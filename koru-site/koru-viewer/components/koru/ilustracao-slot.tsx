@@ -14,6 +14,7 @@ export async function IlustracaoSlot(props: {
   alt: string
   proporcao?: number
   prioridade?: boolean
+  espaco?: string
   className?: string
 }) {
   const imagem = await getImagem(`slot-${props.nome}`, "home")

@@ -18,8 +18,8 @@ export default function Error({ error, reset }: { error: Error & { digest?: stri
   return (
     <>
       <div className="site-container flex h-[var(--header-h)] items-center border-b border-ink">
-        <Link href="/" className="inline-flex min-h-11 items-center font-display text-[1.5rem] leading-none tracking-tight">
-          KORÚ
+        <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-extrabold">
+          Korú
           <span className="sr-only"> · início</span>
         </Link>
       </div>

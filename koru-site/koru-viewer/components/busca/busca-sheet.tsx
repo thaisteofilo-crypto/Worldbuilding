@@ -44,6 +44,11 @@ function useAtalhoBusca(abrir: () => void) {
   }, [abrir])
 }
 
+/** Abre a busca de qualquer lugar (ex.: "Buscar" do cabeçalho). */
+export function abrirBusca() {
+  window.dispatchEvent(new Event("koru:busca"))
+}
+
 /** Diálogo de busca já ligado aos atalhos. Montado pelo cabeçalho. */
 export function BuscaGlobal() {
   const [aberto, setAberto] = React.useState(false)
@@ -56,6 +61,10 @@ export function BuscaGlobal() {
     setAberto(true)
   }, [])
   useAtalhoBusca(abrir)
+  React.useEffect(() => {
+    window.addEventListener("koru:busca", abrir)
+    return () => window.removeEventListener("koru:busca", abrir)
+  }, [abrir])
   if (!usada) return null
   return <BuscaSheet aberto={aberto} aoMudar={setAberto} origemRef={origem} />
 }

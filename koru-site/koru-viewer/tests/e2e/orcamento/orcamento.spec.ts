@@ -147,7 +147,7 @@ test.describe("Leitora", () => {
     await page.waitForLoadState("networkidle")
     await semRolagem(page)
     const t = await medir(page, 1, "primeira leitura", { mobile: 1, desktop: 1 }, async (t) => {
-      await t.tocar(page.getByRole("link", { name: "Ler", exact: true }))
+      await t.tocar(page.getByRole("link", { name: "Começar a ler", exact: true }))
     })
     await page.waitForURL(/\/livro\/01/)
     await expect(page.locator(`${CORPO} p`).first()).toBeInViewport()

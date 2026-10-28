@@ -2,7 +2,7 @@
 
 /*
  * A única ação primária da home (HOME-01, LEI-01, LEI-02).
- * Sem progresso salvo: "Ler", para a obra padrão (capítulo 1).
+ * Sem progresso salvo: "Começar a ler" (Figma 21:153), para a obra padrão (capítulo 1).
  * Com progresso: "Continuar: [título]", 1 toque até o parágrafo exato.
  * - entre 3% e 95%: abre no parágrafo salvo (âncora #p-N);
  * - abaixo de 3%: abre a mesma obra no topo;
@@ -19,6 +19,7 @@ import Link from "next/link"
 import type { Obra, ProgressoLeitura } from "@/lib/contracts"
 import { obraPorSlug, proximoDe } from "@/lib/navigation"
 import { getUltimoProgresso } from "@/lib/data/progress"
+import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 
 import { tituloCurto } from "./rotulos"
@@ -27,6 +28,7 @@ import { LIMIAR_INICIO, LIMIAR_LIDO, useProgressos, type ProgressoSalvo } from "
 interface ContinuarProps {
   /** Obra mostrada quando não há progresso salvo. */
   padrao: Obra
+  className?: string
 }
 
 interface Destino {
@@ -36,7 +38,7 @@ interface Destino {
 }
 
 function destinoDe(registro: ProgressoSalvo | null, padrao: Obra): Destino {
-  const ler: Destino = { rotulo: "Ler", href: padrao.href, retomada: false }
+  const ler: Destino = { rotulo: "Começar a ler", href: padrao.href, retomada: false }
   if (!registro) return ler
   const obra = obraPorSlug(registro.slug)
   if (!obra) return ler
@@ -65,7 +67,7 @@ function deRemoto(p: ProgressoLeitura): ProgressoSalvo {
   return { slug: p.slug, paragrafo: p.paragrafo, pct: p.pct, em: Date.parse(p.atualizadoEm) || 0 }
 }
 
-export function Continuar({ padrao }: ContinuarProps) {
+export function Continuar({ padrao, className }: ContinuarProps) {
   const locais = useProgressos()
   const local = locais[0] ?? null
   const [remoto, setRemoto] = React.useState<ProgressoSalvo | null>(null)
@@ -91,7 +93,7 @@ export function Continuar({ padrao }: ContinuarProps) {
   return (
     <Button
       asChild
-      className="h-auto min-h-12 max-w-full whitespace-normal py-3 text-center leading-[1.2]"
+      className={cn("h-auto min-h-12 max-w-full whitespace-normal py-3 text-center leading-[1.2]", className)}
     >
       <Link href={destino.href} data-acao={destino.retomada ? "continuar" : "ler"} prefetch>
         {destino.rotulo}

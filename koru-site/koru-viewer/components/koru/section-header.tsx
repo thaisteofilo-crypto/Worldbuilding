@@ -41,7 +41,7 @@ export function SectionHeader({
         id={id}
         className={cn(
           tamanho === "grande"
-            ? "font-display text-section md:text-section-lg"
+            ? "font-display text-section font-extrabold tracking-[-0.1px] md:text-section-lg"
             : "relative -bottom-2 font-sans text-ui font-bold"
         )}
       >

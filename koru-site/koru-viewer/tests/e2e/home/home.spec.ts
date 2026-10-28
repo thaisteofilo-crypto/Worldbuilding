@@ -42,7 +42,7 @@ test.describe("HOME-01 · primeira dobra", () => {
       await abrirHome(page)
       const { achados, altura } = await primariosNaDobra(page)
       expect(achados).toHaveLength(1)
-      expect(achados[0].texto).toBe("Ler")
+      expect(achados[0].texto).toBe("Começar a ler")
       expect(achados[0].bottom).toBeLessThan(altura)
       await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
       await expect(page.locator("main [data-slot='ilustracao']")).toBeInViewport()
@@ -167,7 +167,7 @@ test.describe("Tarefas da §4", () => {
   test("tarefa 1 · primeira leitura em 1 toque, sem campos", async ({ page }) => {
     await abrirHome(page)
     const { toques, campos } = await countTaps(page, async (t) => {
-      await t.tocar(page.getByRole("link", { name: "Ler", exact: true }))
+      await t.tocar(page.getByRole("link", { name: "Começar a ler", exact: true }))
     })
     await page.waitForURL(/\/livro\/01/, { waitUntil: "commit" })
     await expect(page.locator("main p").first()).toBeVisible()

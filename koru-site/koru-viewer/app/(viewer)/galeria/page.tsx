@@ -39,7 +39,7 @@ export default async function GaleriaPage() {
   return (
     <div className="site-container pb-24 pt-10 md:pt-[66px]">
       <header className="mb-8 flex flex-col gap-3 border-b border-ink pb-5 md:mb-10">
-        <h1 className="font-display text-caps uppercase md:text-caps-lg">Galeria</h1>
+        <h1 className="font-serif text-caps font-medium uppercase tracking-[0.011em] md:text-caps-lg">Galeria</h1>
         <p className="font-serif text-obra">Cenas do Akwu.</p>
       </header>
       {imagens.length === 0 ? (
