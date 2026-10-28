@@ -15,6 +15,7 @@
  */
 
 import * as React from "react"
+import dynamic from "next/dynamic"
 
 import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
@@ -22,13 +23,15 @@ import { FloatingStack } from "@/components/ui/floating-button"
 import { observarParagrafos, useEstadoLeitura } from "@/lib/reading/observador-paragrafos"
 import { useMedicaoLeitura } from "@/lib/reading/medicao"
 import { definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
-import { ChatLeitura } from "@/components/chat/chat-leitura"
 import { OuvirBotao } from "@/components/audio/ouvir-botao"
 import { SumarioTardio } from "@/components/leitura/sumario-tardio"
 import { Retomada } from "@/components/leitura/retomada"
 import { Imersivo, rolagemProgramada } from "@/components/leitura/imersivo"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
 import styles from "@/components/leitura/leitura.module.css"
+
+/* PERF-03: o painel de conversa (Sheet, streaming) baixa à parte, fora do JS da primeira carga. */
+const ChatLeitura = dynamic(() => import("@/components/chat/chat-leitura").then((m) => m.ChatLeitura), { ssr: false })
 
 const LIMIAR_PX = 8
 const TOPO_PX = 120

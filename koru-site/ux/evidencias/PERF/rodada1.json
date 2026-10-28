@@ -1,0 +1,203 @@
+{
+  "base": "http://localhost:3300",
+  "rodadas": 3,
+  "data": "2026-10-28T16:57:35.636Z",
+  "resultado": [
+    {
+      "rota": "/",
+      "perf": 0.54,
+      "a11y": 0.91,
+      "bp": 0.96,
+      "lcp": 3842.993,
+      "cls": 0,
+      "tbt": 905.505,
+      "jsKB": 318.475,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": null,
+          "a11y": 0.91,
+          "bp": null,
+          "jsKB": 318.474609375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.54,
+          "a11y": 0.91,
+          "bp": 1,
+          "lcp": 4525.472900000001,
+          "cls": 0,
+          "tbt": 3575.0000000000005,
+          "jsKB": 318.474609375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.68,
+          "a11y": 0.91,
+          "bp": 0.96,
+          "lcp": 3842.9927000000002,
+          "cls": 0,
+          "tbt": 905.5054749999999,
+          "jsKB": 318.474609375,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/mundo",
+      "perf": 0.54,
+      "a11y": 1,
+      "bp": 0.96,
+      "lcp": 4130.093,
+      "cls": 0,
+      "tbt": 1073,
+      "jsKB": 322.354,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.54,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4130.093000000001,
+          "cls": 0,
+          "tbt": 1072.9999999999995,
+          "jsKB": 322.353515625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.52,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4823.6546,
+          "cls": 0,
+          "tbt": 9085,
+          "jsKB": 322.353515625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.66,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 3937.8558999999996,
+          "cls": 0,
+          "tbt": 991.5,
+          "jsKB": 322.353515625,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/contos/amara",
+      "perf": 0.87,
+      "a11y": 1,
+      "bp": 0.96,
+      "lcp": 4065.52,
+      "cls": 0,
+      "tbt": 209.976,
+      "jsKB": 313.036,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.64,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4087.148124718038,
+          "cls": 0,
+          "tbt": 1015.4259376409809,
+          "jsKB": 313.0361328125,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.94,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 2477.9033999999997,
+          "cls": 0,
+          "tbt": 209.97585000000026,
+          "jsKB": 313.0361328125,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.87,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4065.5200999999993,
+          "cls": 0,
+          "tbt": 60,
+          "jsKB": 313.0361328125,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/livro/01",
+      "perf": 0.87,
+      "a11y": 1,
+      "bp": 0.96,
+      "lcp": 4068.092,
+      "cls": 0,
+      "tbt": 81.445,
+      "jsKB": 312.682,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.87,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4068.0921,
+          "cls": 0,
+          "tbt": 80.97697500000004,
+          "jsKB": 312.681640625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.87,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4067.1899000000003,
+          "cls": 0,
+          "tbt": 91.70252500000106,
+          "jsKB": 312.681640625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.87,
+          "a11y": 1,
+          "bp": 0.96,
+          "lcp": 4068.2180000000008,
+          "cls": 0,
+          "tbt": 81.44549999999981,
+          "jsKB": 312.681640625,
+          "fontesExternas": 0
+        }
+      ]
+    }
+  ],
+  "falhas": [
+    "/: perf 0.54",
+    "/: a11y 0.91",
+    "/: bp 0.96",
+    "/: LCP 3843",
+    "/: TBT 906",
+    "/: JS 318.5KB",
+    "/mundo: perf 0.54",
+    "/mundo: bp 0.96",
+    "/mundo: LCP 4130",
+    "/mundo: TBT 1073",
+    "/mundo: JS 322.4KB",
+    "/contos/amara: perf 0.87",
+    "/contos/amara: bp 0.96",
+    "/contos/amara: LCP 4066",
+    "/contos/amara: TBT 210",
+    "/contos/amara: JS 313.0KB",
+    "/livro/01: perf 0.87",
+    "/livro/01: bp 0.96",
+    "/livro/01: LCP 4068",
+    "/livro/01: JS 312.7KB",
+    "só 0 rota(s) com perf ≥ 95 (meta 4)"
+  ]
+}

@@ -18,7 +18,7 @@ const BASE = process.argv[2] ?? "http://localhost:3300"
 const RODADAS = Number(process.argv[3] ?? 3)
 const SAIDA = process.argv[4]
 
-const ROTAS = [
+const ROTAS = process.env.ROTAS ? process.env.ROTAS.split(",") : [
   "/",
   "/contos/amara",
   "/livro/01",

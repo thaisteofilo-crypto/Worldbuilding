@@ -127,7 +127,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
             inert={i !== ativo}
             className="flex w-full shrink-0 grow-0 basis-full snap-start snap-always flex-col items-start text-left"
           >
-            <Slide slide={slide} prioridade={i === 0} />
+            <Slide slide={slide} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
           </li>
         ))}
       </ul>
@@ -165,7 +165,8 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
   )
 }
 
-function Slide({ slide, prioridade }: { slide: SlideHero; prioridade: boolean }) {
+/* PERF-01: só o slide da vez e os vizinhos carregam imagem; o espaço (aspect-ratio) fica reservado nos demais. */
+function Slide({ slide, prioridade, montarImagem }: { slide: SlideHero; prioridade: boolean; montarImagem: boolean }) {
   return (
     <>
       <p className="flex items-center justify-start gap-1.5 text-caption uppercase">
@@ -198,7 +199,7 @@ function Slide({ slide, prioridade }: { slide: SlideHero; prioridade: boolean })
         style={{ aspectRatio: String(PROPORCAO) }}
         aria-hidden={slide.imagem?.alt ? undefined : true}
       >
-        {slide.imagem ? (
+        {!montarImagem ? null : slide.imagem ? (
           <Image
             src={slide.imagem.url}
             alt={slide.imagem.alt}
