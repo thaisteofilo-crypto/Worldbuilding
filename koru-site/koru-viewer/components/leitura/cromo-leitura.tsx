@@ -22,6 +22,7 @@ import { FloatingStack } from "@/components/ui/floating-button"
 import { observarParagrafos, useEstadoLeitura } from "@/lib/reading/observador-paragrafos"
 import { useMedicaoLeitura } from "@/lib/reading/medicao"
 import { definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
+import { ChatLeitura } from "@/components/chat/chat-leitura"
 import { OuvirBotao } from "@/components/audio/ouvir-botao"
 import { SumarioTardio } from "@/components/leitura/sumario-tardio"
 import { Retomada } from "@/components/leitura/retomada"
@@ -144,6 +145,13 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
       >
         <SumarioTardio obra={obra} itens={itens} extras={extras} />
         <OuvirBotao oferta={oferta} />
+      </FloatingStack>
+      <FloatingStack
+        data-slot="flutuante-chat"
+        data-oculto={noFim ? "" : undefined}
+        className={cn(styles.flutuantes, "max-lg:bottom-[calc(18px+env(safe-area-inset-bottom)+var(--player-h)+110px)]")}
+      >
+        <ChatLeitura slug={obra.slug} titulo={obra.titulo} secao={obra.tipo} />
       </FloatingStack>
       {perdeuVoz && (
         <FloatingStack data-slot="voltar-a-voz" className="left-1/2 right-auto -translate-x-1/2 lg:hidden">
