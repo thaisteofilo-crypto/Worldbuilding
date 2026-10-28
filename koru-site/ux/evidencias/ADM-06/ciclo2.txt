@@ -1,0 +1,6 @@
+ADM-06 ciclo 2 (2026-10-28) - chromium-390
+"5 tarefas só em texto ..., cada uma a ≤ 4 toques pela navegação; esconder tem Desfazer": PASSED (17.0s)
+Limpeza dos textos de teste: nova rota offline-only DELETE /api/admin/textos-teste (404 em produção) tira da
+entrada os textos "Orçamento …", "Teste …", "E2E …" com mais de 5 min (não pega testes em curso; nunca canônicos).
+Chamada no afterEach de orcamento.spec.ts e no afterAll de admin.spec.ts.
+Execução manual em :3200: {"removidos":3}  (as sobras "Orçamento publicar chromium-390…" saíram da entrada)

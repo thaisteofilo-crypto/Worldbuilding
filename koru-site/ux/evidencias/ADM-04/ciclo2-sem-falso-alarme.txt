@@ -1,0 +1,7 @@
+ADM-04 ciclo 2 (2026-10-28) - tests/e2e/admin/saude-regras.spec.ts (chromium-390): 3 passed (1.4s)
+Regras extraídas para lib/data/saude-regras.ts (puras, testáveis); lib/data/health.ts usa diagnosticar().
+Limite do keep-alive alinhado à rubrica: 26 h (era 36 h) = 24 h + 2 h de tolerância ao atraso do agendador do GitHub.
+ADM-04 simulação 7 dias: 2016 leituras, 0 falsos alarmes (limite 26 h)
+  - keep-alive diário com atraso pseudoaleatório 0-120 min, linha lida a cada 5 min por 7 dias
+Janela: 25h59 -> [] ; 26h01 -> [keepalive_atrasado] ; ausente -> [keepalive_atrasado]
+Cada falha real vira só o seu problema: audio, agendamento, csp, ia.

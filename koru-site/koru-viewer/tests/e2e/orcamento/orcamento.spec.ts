@@ -374,6 +374,8 @@ async function apagarCriados(page: Page) {
 
 test.afterEach(async ({ page }) => {
   await apagarCriados(page)
+  // Rede de segurança (ADM-06): sobras de execuções antigas saem da entrada.
+  await page.request.delete("/api/admin/textos-teste").catch(() => undefined)
 })
 
 const barra = (page: Page) => page.locator("[data-slot=barra-publicar]")

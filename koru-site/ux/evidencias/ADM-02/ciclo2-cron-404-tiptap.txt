@@ -1,0 +1,10 @@
+ADM-02 ciclo 2 (2026-10-28)
+Job que publica agendados a cada 5 min (koru-viewer/supabase/migrations/20261027120500_rotinas.sql:121):
+  select cron.schedule('koru-agendados', '*/5 * * * *', 'select private.publicar_agendados()');
+  private.publicar_agendados(): estado 'agendado' e publish_at <= now() -> 'no_ar' e private.avisar_revalidacao(slugs)
+  => pior caso: 5 min do cron + revalidação < 11 min.
+Novo teste "rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s" (admin.spec.ts):
+  rodada em :3200: a parte do rascunho PASSOU (status 404 para a leitora em outro contexto);
+  a medição publicado->leitor fica restrita a preview com banco (offline o leitor lê só content/, o texto do admin vive na memória do processo).
+Leitor sem Tiptap: teste "leitor não carrega Tiptap" (scripts de /contos/amara sem @tiptap/prosemirror-view).
+Servidor :3200 compartilhado caiu/reiniciou durante a rodada final (ERR_CONNECTION_RESET), por isso o log verde completo não foi regravado aqui.

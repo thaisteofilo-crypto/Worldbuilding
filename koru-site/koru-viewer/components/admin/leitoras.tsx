@@ -125,7 +125,7 @@ export function Origens({ origens }: { origens: ResumoLeitoras["origens"] }) {
         {origens.slice(0, 5).map((o) => (
           <li key={o.origem} className="flex min-h-12 items-center gap-3 border-b border-mist-200 py-2">
             <span className="w-32 shrink-0 text-ui sm:w-44">{o.origem}</span>
-            <span className="sr-only">: {o.visitas} visitas</span>
+            <span className="sr-only">: {o.visitas} {o.visitas === 1 ? "visita" : "visitas"}</span>
             <span aria-hidden="true" className="block h-1 flex-1 bg-mist-200">
               <span className="block h-full bg-ink" style={{ width: `${(o.visitas / max) * 100}%` }} />
             </span>

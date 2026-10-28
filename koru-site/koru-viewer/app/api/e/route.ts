@@ -42,9 +42,15 @@ function navegador(ua: string): string {
 const texto = (v: unknown, max: number) => (typeof v === "string" && v ? v.slice(0, max) : null)
 
 /* ─── Modo offline (dev): guarda em memória para os testes e2e ─────── */
-const memoria = { ids: new Set<string>(), contagem: {} as Record<string, number>, csp: 0 }
+const memoria = {
+  ids: new Set<string>(),
+  contagem: {} as Record<string, number>,
+  // Por sessão: testes paralelos no mesmo servidor não se misturam.
+  porSessao: new Map<string, Record<string, number>>(),
+  csp: 0,
+}
 
-function registrarOffline(eventos: EventoRecebido[]): number {
+function registrarOffline(eventos: EventoRecebido[], sessao?: string): number {
   let n = 0
   for (const e of eventos) {
     const id = String(e.event_id)
@@ -52,14 +58,23 @@ function registrarOffline(eventos: EventoRecebido[]): number {
     memoria.ids.add(id)
     const nome = String(e.nome)
     memoria.contagem[nome] = (memoria.contagem[nome] ?? 0) + 1
+    if (sessao) {
+      const c = memoria.porSessao.get(sessao) ?? {}
+      c[nome] = (c[nome] ?? 0) + 1
+      const porSlug = `${nome}@${String(e.slug ?? "")}`
+      c[porSlug] = (c[porSlug] ?? 0) + 1
+      memoria.porSessao.set(sessao, c)
+    }
     n++
   }
   return n
 }
 
 /** Só em dev offline: contagens recebidas, para os testes de ANL-01. */
-export async function GET() {
+export async function GET(req: NextRequest) {
   if (!isOffline()) return new NextResponse(null, { status: 404 })
+  const sessao = req.nextUrl.searchParams.get("sessao")
+  if (sessao) return NextResponse.json(memoria.porSessao.get(sessao) ?? {})
   return NextResponse.json({ ...memoria.contagem, _csp: memoria.csp, _total: memoria.ids.size })
 }
 
@@ -68,6 +83,7 @@ export async function DELETE() {
   if (!isOffline()) return new NextResponse(null, { status: 404 })
   memoria.ids.clear()
   memoria.contagem = {}
+  memoria.porSessao.clear()
   memoria.csp = 0
   return new NextResponse(null, { status: 204 })
 }
@@ -128,7 +144,7 @@ export async function POST(req: NextRequest) {
   const validos = eventos.filter((e) => typeof e?.event_id === "string" && UUID.test(e.event_id) && typeof e.nome === "string")
 
   if (isOffline()) {
-    return NextResponse.json({ aceitos: registrarOffline(validos) }, { status: 202 })
+    return NextResponse.json({ aceitos: registrarOffline(validos, sessao) }, { status: 202 })
   }
   // Sem banco configurado (preview, CI): aceita e descarta, sem erro para a leitora.
   if (!supabaseConfigurado()) return new NextResponse(null, { status: 204 })

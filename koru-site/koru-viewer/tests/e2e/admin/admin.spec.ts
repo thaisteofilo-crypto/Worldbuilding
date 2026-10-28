@@ -72,6 +72,11 @@ async function criarRascunho(page: Page, titulo: string) {
 
 const barra = (page: Page) => page.locator("[data-slot=barra-publicar]")
 
+// ADM-06: sobras de execuções antigas ("Teste …") não poluem a entrada do admin.
+test.afterAll(async ({ request }) => {
+  await request.delete("/api/admin/textos-teste").catch(() => undefined)
+})
+
 test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
   test("navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26)", async ({ page }) => {
     await page.goto("/admin")
@@ -194,6 +199,41 @@ test.describe("ADM-02 · publicar, agendar e desfazer", () => {
     await expect(page.getByRole("button", { name: `Publicar: ${titulo}` })).toBeVisible()
   })
 
+  test("rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s", async ({ page, browser }, info) => {
+    const titulo = `Teste leitor ${info.project.name} ${Date.now()}`
+    const url = await criarRascunho(page, titulo)
+    const marca = `Kemdi encostou a testa na pedra ${Date.now()}.`
+    await page.locator(".ProseMirror").fill(marca)
+    await expect(page.locator("[data-slot=salvamento]")).toHaveText("Salvo", { timeout: 15_000 })
+    const rota = new URL(url).pathname.replace(/^\/admin\/texto/, "")
+
+    // Leitora: outro contexto, sem sessão de admin.
+    const leitora = await browser.newContext()
+    const p2 = await leitora.newPage()
+    const rascunho = await p2.goto(rota)
+    expect(rascunho?.status(), "rascunho para a leitora").toBe(404)
+
+    await page.goto("/admin")
+    await page.getByRole("button", { name: `Publicar: ${titulo}` }).click()
+    await expect(page.getByText("Publicado.")).toBeVisible()
+    // Offline, o leitor lê só o catálogo de content/ (texto do admin fica na memória
+    // do processo): o tempo até a leitora só é medível com Supabase (E2E_BASE_URL de preview).
+    const offline = (await page.request.get("/api/e")).status() === 200
+    console.log(`ADM-02 leitor: rascunho deu 404 para a leitora (${rota})`)
+    test.skip(offline, "tempo publicado→leitor medido só com banco (preview)")
+    const t0 = Date.now()
+    await expect
+      .poll(async () => {
+        const r = await p2.goto(rota)
+        return r?.status() === 200 && (await p2.getByText(marca).count()) > 0
+      }, { timeout: 10_000, intervals: [250, 500, 1000] })
+      .toBe(true)
+    const segundos = (Date.now() - t0) / 1000
+    console.log(`ADM-02 leitor: publicado visível em ${segundos.toFixed(1)} s (${rota})`)
+    expect(segundos).toBeLessThanOrEqual(10)
+    await leitora.close()
+  })
+
   test("leitor não carrega Tiptap", async ({ page }) => {
     const scripts: Promise<string>[] = []
     page.on("response", (r) => {
@@ -234,7 +274,10 @@ test.describe("ADM-05 · editor padrão Google Docs", () => {
     await expect(editor).toBeVisible()
     await editor.evaluate((el) => el.scrollIntoView({ block: "end" }))
     await expect(editor.getByRole("toolbar", { name: "Formatação" }).locator("visible=true")).toHaveCount(1)
-    await expect(editor.getByRole("button", { name: /Negrito/ }).locator("visible=true").first()).toBeInViewport()
+    // No celular a barra é uma linha rolável: Negrito pode estar além da borda e chega com 1 rolagem lateral.
+    const negrito = editor.getByRole("button", { name: /Negrito/ }).locator("visible=true").first()
+    await negrito.scrollIntoViewIfNeeded()
+    await expect(negrito).toBeInViewport()
     expect(await excessoHorizontal(page)).toBe(0)
   })
 
@@ -259,7 +302,39 @@ test.describe("ADM-05 · editor padrão Google Docs", () => {
       )
       if (volta !== md) perdas.push(path.relative(raiz, arq))
     }
+    console.log(`ADM-05 ida e volta: ${arquivos.length - perdas.length}/${arquivos.length} textos idênticos`)
     expect(perdas, "textos que mudaram na ida e volta").toEqual([])
+  })
+
+  test("390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada", async ({ page }) => {
+    test.skip(!ehMobile(page), "só no celular")
+    await page.goto("/admin/texto/livro/01")
+    const editor = page.locator("[data-slot=editor-docs]")
+    await expect(editor).toBeVisible()
+    const pm = page.locator(".ProseMirror")
+    await pm.click()
+    await page.keyboard.press("Control+End")
+    // Simula o teclado virtual: a viewport visual encolhe 300px.
+    const TECLADO = 300
+    await page.evaluate((t) => {
+      const vv = window.visualViewport!
+      const alto = window.innerHeight - t
+      Object.defineProperty(vv, "height", { get: () => alto, configurable: true })
+      vv.dispatchEvent(new Event("resize"))
+    }, TECLADO)
+    await page.keyboard.type(" Kemdi encostou a testa na pedra.")
+    await page.waitForTimeout(300)
+    const m = await page.evaluate((t) => {
+      const barras = [...document.querySelectorAll('[data-slot=editor-docs] [role=toolbar][aria-label="Formatação"]')]
+      const barra = barras.map((b) => b.getBoundingClientRect()).find((r) => r.height > 0)!
+      const sel = window.getSelection()!
+      const r = sel.getRangeAt(0).getBoundingClientRect()
+      const topoTeclado = window.innerHeight - t
+      return { barraTopo: barra.top, barraBase: barra.bottom, cursorBase: r.bottom, topoTeclado }
+    }, TECLADO)
+    console.log("ADM-05 teclado 390:", JSON.stringify(m))
+    expect(m.barraBase, "barra encosta no teclado, sem ficar atrás dele").toBeLessThanOrEqual(m.topoTeclado + 1)
+    expect(m.cursorBase, "linha digitada acima da barra").toBeLessThanOrEqual(m.barraTopo)
   })
 })
 

@@ -1,0 +1,16 @@
+ANL-01 ciclo 2 (2026-10-28) - chromium-390, KORU_OFFLINE=1, servidor :3200
+Teste: koru-viewer/tests/e2e/dados/analytics.spec.ts (-g "realista|negativo")
+Contagens lidas por sessão em GET /api/e?sessao=<id> (chave nome@slug), isolando testes paralelos.
+
+[realista] contos/amara, 1 tela (780px) a cada 8 s (relógio do Playwright), releitura do fim, clique em "Próximo"
+ANL-01 leitura realista (22 telas a cada 8 s): {"page_viewed":1,"reading_started":1,"reading_progressed":3,"reading_completed":1,"next_clicked":1}
+  -> esperado 1/1/3/1/1: OK (passed)
+
+[negativo] contos/amara rolado até o fim em < 5 s
+ANL-01 negativo (<5 s): {"reading_completed":0}   (reading_progressed = 3)
+  -> esperado 0 reading_completed: OK (passed, 32.7s)
+
+Tamanho do cliente de analytics (esbuild --minify, react/next externos, gzip):
+  lib/analytics/root.tsx + track.ts (cliente completo: page_viewed, lote, beacon, fila IndexedDB, opt-out) = 1512 B gzip  (<= 2048 B)
+  track.ts sozinho = 920 B gzip
+  + lib/reading/medicao.ts com o observador de parágrafos do leitor (compartilhado com a leitura) = 2165 B gzip

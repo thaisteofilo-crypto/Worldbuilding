@@ -7,9 +7,9 @@ import "server-only"
 
 import type { EstadoSaude, ProblemaSaude } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
+import { diagnosticar, type SaudeBruta } from "@/lib/data/saude-regras"
 import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 
-const KEEPALIVE_MAX_H = 36
 const PAINEL_SUPABASE = "https://supabase.com/dashboard/projects"
 
 const FRASES: Record<ProblemaSaude, { mensagem: string; acao: { rotulo: string; href: string } }> = {
@@ -43,16 +43,6 @@ const FRASES: Record<ProblemaSaude, { mensagem: string; acao: { rotulo: string; 
   },
 }
 
-interface SaudeBruta {
-  ultimo_keepalive?: string | null
-  ultima_publicacao?: string | null
-  falhas_ingestao?: number
-  falhas_audio?: number
-  violacoes_csp?: number
-  falhas_ia?: number
-  agendados_atrasados?: number
-}
-
 function montar(problemas: ProblemaSaude[], bruta: SaudeBruta | null): EstadoSaude {
   const primeiro = problemas[0]
   return {
@@ -81,14 +71,7 @@ export async function getSaude(): Promise<EstadoSaude> {
     if (error || !data || typeof data !== "object" || Array.isArray(data)) return montar(["banco_fora"], null)
 
     const s = data as SaudeBruta
-    const problemas: ProblemaSaude[] = []
-    const keepalive = s.ultimo_keepalive ? Date.parse(s.ultimo_keepalive) : NaN
-    if (Number.isNaN(keepalive) || Date.now() - keepalive > KEEPALIVE_MAX_H * 3600_000) problemas.push("keepalive_atrasado")
-    if (Number(s.agendados_atrasados) > 0) problemas.push("agendamento_atrasado")
-    if (!process.env.GOOGLE_API_KEY || Number(s.falhas_ia) > 0) problemas.push("falha_ia")
-    if (Number(s.falhas_audio) > 0) problemas.push("falha_audio")
-    if (Number(s.falhas_ingestao) > 0) problemas.push("falha_ingestao")
-    if (Number(s.violacoes_csp) > 0) problemas.push("violacao_csp")
+    const problemas = diagnosticar(s, Date.now(), Boolean(process.env.GOOGLE_API_KEY))
     return montar(problemas, s)
   } catch {
     return montar(["banco_fora"], null)

@@ -150,6 +150,9 @@ function Divisor() {
   return <Separator orientation="vertical" suave className="mx-1 !h-6 !self-center" />
 }
 
+/** Abaixo disso é arredondamento da viewport, não teclado. */
+const TECLADO_MIN_PX = 100
+
 export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
   const embutido = inicial !== undefined
   const conversor = useMemo(() => new MarkdownSemPerda(criarExtensoes()), [])
@@ -418,6 +421,22 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
     atualizar()
     return () => { vv.removeEventListener('resize', atualizar); vv.removeEventListener('scroll', atualizar) }
   }, [])
+
+  /* ── com o teclado aberto, a linha digitada fica acima da barra (ADM-05) ── */
+  useEffect(() => {
+    if (!editor || tecladoOffset < TECLADO_MIN_PX) return
+    const manterVisivel = () => {
+      const { head } = editor.state.selection
+      let base: number
+      try { base = editor.view.coordsAtPos(head).bottom } catch { return }
+      const limite = window.innerHeight - tecladoOffset - 56 // barra móvel (~48px) + folga
+      if (base > limite) window.scrollBy(0, base - limite)
+    }
+    manterVisivel()
+    editor.on('selectionUpdate', manterVisivel)
+    editor.on('update', manterVisivel)
+    return () => { editor.off('selectionUpdate', manterVisivel); editor.off('update', manterVisivel) }
+  }, [editor, tecladoOffset])
 
   /* ── Esc fecha o painel aberto ── */
   useEffect(() => {
@@ -811,8 +830,9 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
       <div
         role="toolbar"
         aria-label="Formatação"
-        className={`${styles.barraMovel} ${embutido ? 'relative' : 'fixed inset-x-0 z-50'} flex items-center gap-0.5 overflow-x-auto border-t border-ink bg-paper px-2 py-1 md:hidden`}
-        style={embutido ? undefined : { bottom: tecladoOffset || 'var(--publicar-h, 0px)', paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
+        className={`${styles.barraMovel} ${embutido && tecladoOffset < TECLADO_MIN_PX ? 'relative' : 'fixed inset-x-0 z-50'} flex items-center gap-0.5 overflow-x-auto border-t border-ink bg-paper px-2 py-1 md:hidden`}
+        // Com o teclado aberto, a barra encosta nele mesmo no modo embutido (ADM-05).
+        style={embutido && tecladoOffset < TECLADO_MIN_PX ? undefined : { bottom: tecladoOffset || 'var(--publicar-h, 0px)', paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
       >
         <Botao rotulo={mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'} ativo={mostrarEstrutura} onClick={() => setMostrarEstrutura((v) => !v)}>
           <ListDashes size={18} />

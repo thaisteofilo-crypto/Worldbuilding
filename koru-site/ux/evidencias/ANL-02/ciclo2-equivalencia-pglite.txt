@@ -1,0 +1,6 @@
+ANL-02 ciclo 2 (2026-10-28)
+`supabase test db` exige Docker + stack local, indisponível nesta máquina (KORU_OFFLINE=1). Os mesmos arquivos
+pgTAP (supabase/tests/01_papeis.test.sql, 03_lgpd_eventos.test.sql) rodaram em PGlite (Postgres 16 em WASM) com a
+extensão pgtap; as migrações são aplicadas na mesma ordem. Diferenças conhecidas: pg_cron não executa jobs em PGlite
+(o teste confere a linha em cron.job criada por cron.schedule), e auth.* é simulado pelos mesmos papéis anon/authenticated.
+Para fechar contra Postgres real: `npm run test:db` com o stack do Supabase CLI no ar.

@@ -1,0 +1,25 @@
+ADM-05 ciclo 2 (2026-10-28) - chromium-390, :3200 offline
+Round-trip (tests/e2e/admin/admin.spec.ts "ida e volta"): PASSED
+  ADM-05 ida e volta: 37/37 textos idênticos   (livro+contos+biblia de content/, >= 21 exigidos)
+Teclado aberto a 390 (teste "390 com teclado aberto"): PASSED
+  ADM-05 teclado 390: {"barraTopo":491,"barraBase":544,"cursorBase":404,"topoTeclado":544}
+  -> barra encosta no teclado (base 544 = topo do teclado) e a linha digitada (404) fica acima da barra (491).
+  Correção: no modo embutido a barra era relativa e ficava atrás do teclado; agora fixa acima dele
+  (limite de 100px separa teclado de arredondamento) e o cursor é rolado para cima da barra.
+Barra visível no documento (390, linha rolável): PASSED
+
+Checklist de paridade com o Google Docs (14), onde está no código (components/admin/docs-editor/editor-de-texto.tsx salvo indicação):
+[x] 1 Folha branca centrada (folha.module.css)
+[x] 2 WYSIWYG, sem markdown visível (Tiptap; markdown-sem-perda.ts converte)
+[x] 3 Barra fixa no topo (role=toolbar "Formatação", desktop) / linha rolável acima do teclado (mobile)
+[x] 4 Desfazer/Refazer
+[x] 5 Estilo de parágrafo Texto normal/Título 1/2/3 (Ctrl+Alt+0..3)
+[x] 6 Negrito, Sublinhado (Ctrl+B/U)
+[x] 7 Lista e Citação
+[x] 8 Link (Ctrl+K) e Alinhamento (extensions.ts)
+[x] 9 Limpar formatação
+[x] 10 Salvamento automático com "Salvando…"/"Salvo" junto ao título (teste "autosave sem botão Salvar")
+[x] 11 Título editável inline; contagem de palavras/tempo de leitura sob demanda (Ctrl+Shift+C)
+[x] 12 Painel de estrutura (outline) recolhível ("Mostrar/Esconder estrutura")
+[x] 13 Colar de Docs/Word limpo (colar-limpo.ts, transformPastedHTML) e inserir imagem/áudio por colar/arrastar (handlePaste/handleDrop)
+[x] 14 Histórico de versões com restauração em 2 toques (versoes.ts: "Histórico de versões" -> "Restaurar esta versão") e "Publicar" primário no canto superior direito (barra-publicar)
