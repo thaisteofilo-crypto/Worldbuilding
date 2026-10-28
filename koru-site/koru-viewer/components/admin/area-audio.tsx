@@ -23,7 +23,7 @@ const ACEITOS = ".wav,.mp3,.m4a,.aac,audio/wav,audio/x-wav,audio/mpeg,audio/mp4,
 
 type Fase =
   | { tipo: "vazio" }
-  | { tipo: "enviando"; pct: number; rotulo?: string }
+  | { tipo: "enviando"; pct: number }
   | { tipo: "preparando" }
   | { tipo: "pronto"; versao: number }
   | { tipo: "publicado"; versao: number | null }
@@ -48,6 +48,18 @@ const NAO_E_AUDIO = "Esse arquivo não parece ser um áudio. Escolha um WAV, MP3
 
 function ehMp3(arquivo: File): boolean {
   return arquivo.type === "audio/mpeg" || /\.mp3$/i.test(arquivo.name)
+}
+
+type MimeEnvio = "audio/mp4" | "audio/mpeg" | "audio/wav"
+
+/** Tipo do arquivo que sobe: M4A convertido, ou o original (MP3, M4A ou WAV) sem codificador AAC. */
+async function mimeDoEnvio(arquivo: File): Promise<MimeEnvio> {
+  if (ehMp3(arquivo)) return "audio/mpeg"
+  const b = new Uint8Array(await arquivo.slice(0, 12).arrayBuffer())
+  const txt = (i: number, n: number) => String.fromCharCode(...b.slice(i, i + n))
+  if (txt(0, 4) === "RIFF" && txt(8, 4) === "WAVE") return "audio/wav"
+  if (txt(0, 3) === "ID3" || (b[0] === 0xff && (b[1] & 0xe0) === 0xe0 && (b[1] & 0x06) !== 0)) return "audio/mpeg"
+  return "audio/mp4"
 }
 
 async function pareceAudio(arquivo: File): Promise<boolean> {
@@ -126,20 +138,20 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     // Converte aqui mesmo para M4A mono 64 kbps, faststart, -18 LUFS (AUD-03/04):
     // a autora envia o WAV, MP3 ou memo do celular como está. O decode vem
     // antes de qualquer envio: arquivo ilegível recebe a mensagem de formato.
-    // Sem codificador AAC o envio é recusado: nada sobe sem normalizar.
-    setFase({ tipo: "enviando", pct: 0, rotulo: "Convertendo" })
+    // Sem codificador AAC (Chromium sem codecs proprietários, WebKit sem
+    // AudioEncoder) o original sobe como está (MP3, M4A ou WAV): o servidor
+    // confere e registra; a autora nunca fica sem enviar (AUD-04, ciclo 2).
+    // A conversão é a primeira parte de "Enviando N%" (0-40%), não um 5º estado.
+    setFase({ tipo: "enviando", pct: 0 })
+    let inicioEnvio = 0
     try {
       const convertido = await converterParaM4a(original, (pct) =>
-        setFase({ tipo: "enviando", pct, rotulo: "Convertendo" })
+        setFase({ tipo: "enviando", pct: Math.floor(pct * 0.4) })
       )
-      if (!convertido) {
-        setFase({
-          tipo: "erro",
-          mensagem: "Este navegador não converte áudio. Abra o painel no Chrome ou no Safari (computador ou celular) e escolha o arquivo de novo.",
-        })
-        return
+      if (convertido) {
+        arquivo = convertido.arquivo
+        inicioEnvio = 40
       }
-      arquivo = convertido.arquivo
     } catch (e) {
       setFase({
         tipo: "erro",
@@ -157,8 +169,10 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       return
     }
 
-    setFase({ tipo: "enviando", pct: 0 })
-    const preparo = await seguro(acaoPrepararAudio(slug, ehMp3(arquivo) ? "audio/mpeg" : "audio/mp4"))
+    const pctEnvio = (p: number) => Math.min(99, inicioEnvio + Math.floor((p * (100 - inicioEnvio)) / 100))
+    setFase({ tipo: "enviando", pct: pctEnvio(0) })
+    const mime = await mimeDoEnvio(arquivo)
+    const preparo = await seguro(acaoPrepararAudio(slug, mime))
     if (!preparo.ok) {
       URL.revokeObjectURL(local)
       setFase({ tipo: "erro", mensagem: preparo.erro })
@@ -174,10 +188,10 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
         const { data: sessao } = await supabase.auth.getSession()
         const token = sessao.session?.access_token
         if (!token) throw new Error("sem sessão")
-        const tipo = ehMp3(arquivo) ? "audio/mpeg" : arquivo.type || "audio/mp4"
+        const tipo = mime
         if (arquivo.size <= LIMITE_SIMPLES) {
           // Até 6 MB: envio padrão, de uma vez (AUD-03).
-          setFase({ tipo: "enviando", pct: 10 })
+          setFase({ tipo: "enviando", pct: pctEnvio(10) })
           const { error } = await supabase.storage
             .from("audio")
             .upload(caminho, arquivo, { cacheControl: CACHE_ARQUIVO, upsert: false, contentType: tipo })
@@ -194,7 +208,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
               uploadDataDuringCreation: true,
               headers: { authorization: `Bearer ${token}`, "x-upsert": "false" },
               metadata: { bucketName: "audio", objectName: caminho, contentType: tipo, cacheControl: CACHE_ARQUIVO },
-              onProgress: (enviados, total) => setFase({ tipo: "enviando", pct: Math.floor((enviados / total) * 100) }),
+              onProgress: (enviados, total) => setFase({ tipo: "enviando", pct: pctEnvio((enviados / total) * 100) }),
               onSuccess: () => resolve(),
               onError: (e) => reject(e),
             })
@@ -212,7 +226,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
         for (let i = 0; i < arquivo.size; i += passo) {
           await arquivo.slice(i, i + passo).arrayBuffer()
           await new Promise((r) => setTimeout(r, 60))
-          setFase({ tipo: "enviando", pct: Math.min(99, Math.floor(((i + passo) / arquivo.size) * 100)) })
+          setFase({ tipo: "enviando", pct: pctEnvio(((i + passo) / arquivo.size) * 100) })
         }
       }
     } catch (e) {
@@ -305,7 +319,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
               {i > 0 && <span aria-hidden="true">→</span>}
               <span className={cn(i === passoAtual ? "font-bold" : "font-normal", i > passoAtual && "text-ink")}>
                 {i === passoAtual && <span className="sr-only">Agora: </span>}
-                {i === 0 && fase.tipo === "enviando" ? `${fase.rotulo ?? "Enviando"} ${fase.pct}%` : passo}
+                {i === 0 && fase.tipo === "enviando" ? `Enviando ${fase.pct}%` : passo}
               </span>
             </React.Fragment>
           ))}

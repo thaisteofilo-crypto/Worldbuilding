@@ -107,7 +107,7 @@ interface UploadAudio {
  * autora envia com o próprio token (a policy só deixa admin gravar) e
  * `x-upsert: false` (nunca sobrescreve). null quando indisponível.
  */
-export async function prepararUploadAudio(slug: string, mime: "audio/mp4" | "audio/mpeg" = "audio/mp4"): Promise<UploadAudio | null> {
+export async function prepararUploadAudio(slug: string, mime: "audio/mp4" | "audio/mpeg" | "audio/wav" = "audio/mp4"): Promise<UploadAudio | null> {
   const sessao = await requireAdmin()
   if (!SLUG.test(slug) || isOffline() || !supabaseConfigurado()) return null
 
@@ -120,8 +120,9 @@ export async function prepararUploadAudio(slug: string, mime: "audio/mp4" | "aud
     .limit(1)
     .maybeSingle()
   const versao = (ultima?.versao ?? 0) + 1
-  // MP3 só quando o navegador da autora não tem codificador AAC (AUD-04).
-  const caminho = `${slug}/${versao}.${mime === "audio/mpeg" ? "mp3" : "m4a"}`
+  // MP3/WAV original só quando o navegador da autora não tem codificador AAC (AUD-04).
+  const ext = mime === "audio/mpeg" ? "mp3" : mime === "audio/wav" ? "wav" : "m4a"
+  const caminho = `${slug}/${versao}.${ext}`
 
   const { error } = await db.from("audio_tracks").insert({
     slug,
@@ -218,17 +219,20 @@ export async function finalizarUploadAudio(slug: string, versao: number, duracao
   const cabeca = new Uint8Array(await resp.arrayBuffer())
 
   if (total > LIMITE_AUDIO_BYTES) return falhar("O arquivo passa de 200 MB. Divida a gravação em partes menores e envie de novo.")
-  // MP3 (navegador sem AAC): confere a assinatura; a duração vem do aparelho,
-  // que já tocou o arquivo, limitada a 6 h.
-  if (faixa.caminho.endsWith(".mp3")) {
+  // MP3/WAV original (navegador sem AAC): confere a assinatura; a duração vem
+  // do aparelho, que já tocou o arquivo, limitada a 6 h.
+  const ehWav = faixa.caminho.endsWith(".wav")
+  if (faixa.caminho.endsWith(".mp3") || ehWav) {
+    const txt = (i: number) => String.fromCharCode(cabeca[i], cabeca[i + 1], cabeca[i + 2], cabeca[i + 3])
     const id3 = cabeca[0] === 0x49 && cabeca[1] === 0x44 && cabeca[2] === 0x33
     const quadro = cabeca[0] === 0xff && (cabeca[1] & 0xe0) === 0xe0
+    const assinatura = ehWav ? txt(0) === "RIFF" && txt(8) === "WAVE" : id3 || quadro
     const dur = Number(duracaoCliente)
-    if (!(id3 || quadro) || !Number.isFinite(dur) || dur <= 0 || dur > 6 * 3600) {
+    if (!assinatura || !Number.isFinite(dur) || dur <= 0 || dur > 6 * 3600) {
       return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
     }
     const kbpsMp3 = total ? (total * 8) / dur / 1000 : 0
-    if (kbpsMp3 > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
+    if (!ehWav && kbpsMp3 > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
     await db
       .from("audio_tracks")
       .update({ estado: "pronto", duracao: Math.round(dur * 100) / 100, bytes: total || null, erro: null })
@@ -237,12 +241,16 @@ export async function finalizarUploadAudio(slug: string, versao: number, duracao
   }
 
   const mp4 = lerCabecalhoMp4(cabeca)
-  if (!mp4.ftyp) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
-  if (!mp4.moovNoInicio || !mp4.duracao) {
-    return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
+  if (!mp4.ftyp) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
+  // M4A original do celular (sem AAC no navegador) pode ter o índice no fim:
+  // aceita com a duração do aparelho; o player busca o índice por Range.
+  const durCliente = Number(duracaoCliente)
+  if (!mp4.duracao && Number.isFinite(durCliente) && durCliente > 0 && durCliente <= 6 * 3600) mp4.duracao = durCliente
+  if (!mp4.duracao) {
+    return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
   }
   const kbps = total && mp4.duracao ? (total * 8) / mp4.duracao / 1000 : 0
-  if (kbps > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
+  if (kbps > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo.")
 
   await db
     .from("audio_tracks")

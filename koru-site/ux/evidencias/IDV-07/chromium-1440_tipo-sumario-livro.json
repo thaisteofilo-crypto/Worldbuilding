@@ -1,0 +1,75 @@
+{
+  "url": "/livro/01",
+  "medidas": [
+    {
+      "nome": "II · Manhãs",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "III · A cidade",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "IV · A mentira silenciosa",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "V · Entre o lilás e o cinza",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "VI · O que a floresta guarda",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "VII · O projeto do fim do luto",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "VIII · A chuva",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "IX · O limiar como morada",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "X · A noite antes",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "XI · O que ela paga",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    }
+  ]
+}

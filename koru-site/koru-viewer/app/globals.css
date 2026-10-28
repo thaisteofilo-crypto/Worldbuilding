@@ -304,6 +304,22 @@
   }
 }
 
+/* `md:wght-hover` (listas e tabelas do admin): a mesma assinatura só a
+   partir de 768px; abaixo o título já nasce em 700 (font-bold). Não é
+   utilitário Tailwind, então a variante é declarada aqui (IDV-07). */
+@media (min-width: 48rem) {
+  .md\:wght-hover {
+    font-variation-settings: "wght" 400;
+    transition: font-variation-settings var(--duration-slow) ease;
+  }
+}
+@media (min-width: 48rem) and (hover: hover) and (pointer: fine) {
+  .group:hover .md\:wght-hover,
+  .md\:wght-hover:hover {
+    font-variation-settings: "wght" 700;
+  }
+}
+
 /* ─── Transição de página: fade ≤ 200ms, só opacidade ─── */
 @keyframes koru-page-in {
   from {

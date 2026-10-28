@@ -1,13 +1,11 @@
 {
   "url": "/livro/01",
-  "medidos": 37,
+  "medidos": 39,
   "cls": 0,
-  "fontesDeShiftNaPagina": [
-    "nav.flex flex-col gap-2.5"
-  ],
+  "fontesDeShiftNaPagina": [],
   "duracoes": [
-    "0.15s",
-    "0s"
+    "0s",
+    "0.15s"
   ],
   "problemas": []
 }

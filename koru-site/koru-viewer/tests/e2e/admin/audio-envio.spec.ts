@@ -49,3 +49,48 @@ for (const caso of CASOS) {
     expect(await page.locator("audio[controls]").count()).toBe(0)
   })
 }
+
+/* AUD-04 (ciclo 2): sem codificador AAC o original sobe; o 1º rótulo é "Enviando N%". */
+function wavSeno(segundos: number): Buffer {
+  const taxa = 8000
+  const n = taxa * segundos
+  const b = Buffer.alloc(44 + n * 2)
+  b.write("RIFF", 0, "ascii"); b.writeUInt32LE(36 + n * 2, 4); b.write("WAVE", 8, "ascii")
+  b.write("fmt ", 12, "ascii"); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22)
+  b.writeUInt32LE(taxa, 24); b.writeUInt32LE(taxa * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34)
+  b.write("data", 36, "ascii"); b.writeUInt32LE(n * 2, 40)
+  for (let i = 0; i < n; i++) b.writeInt16LE(Math.round(Math.sin((2 * Math.PI * 440 * i) / taxa) * 8000), 44 + i * 2)
+  return b
+}
+
+test("AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%'", async ({ page }, info) => {
+  test.setTimeout(120_000)
+  await page.goto("/admin/texto/contos/amara", { waitUntil: "domcontentloaded" })
+  const input = page.locator("#arquivo-audio")
+  await expect(input).toHaveCount(1, { timeout: 60000 })
+  await page.evaluate(() => {
+    const w = window as unknown as { __estados: string[] }
+    w.__estados = []
+    const anotar = () => {
+      const t = document.querySelector("[data-slot=estado-audio] .font-bold")?.textContent?.trim()
+      if (t && w.__estados.at(-1) !== t) w.__estados.push(t)
+      const alerta = document.querySelector("[role=alert]")?.textContent?.trim()
+      if (alerta && w.__estados.at(-1) !== alerta) w.__estados.push(`ALERTA: ${alerta}`)
+    }
+    new MutationObserver(anotar).observe(document.body, { subtree: true, childList: true, characterData: true })
+  })
+  const estado = page.locator("[data-slot=estado-audio] .font-bold")
+  await expect(async () => {
+    await input.setInputFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wavSeno(4) })
+    await expect(estado).toContainText(/Enviando|Preparando|Pronto/, { timeout: 3000 })
+  }).toPass({ timeout: 30000 })
+  await expect(estado).toContainText("Pronto para ouvir", { timeout: 60000 })
+  const estados = await page.evaluate(() => (window as unknown as { __estados: string[] }).__estados)
+  await info.attach("estados", { body: estados.join("\n"), contentType: "text/plain" })
+  console.log(`[${info.project.name}] estados: ${estados.join(" | ")}`)
+  expect(estados.find((e) => !/^Publicado$/.test(e))).toMatch(/^Enviando \d+%$/)
+  expect(estados.join("\n")).not.toMatch(/Convertendo|não converte|ALERTA/)
+  const ordem = ["Enviando", "Preparando", "Pronto para ouvir"].map((p) => estados.findIndex((e) => e.startsWith(p)))
+  expect(ordem[0]).toBeGreaterThanOrEqual(0)
+  expect(ordem[2]).toBeGreaterThan(ordem[0])
+})

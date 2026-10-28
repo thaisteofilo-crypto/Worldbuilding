@@ -1,0 +1,75 @@
+{
+  "url": "/admin",
+  "medidas": [
+    {
+      "nome": "O que ela é",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "Manhãs",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "A cidade",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "A mentira silenciosa",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "Entre o lilás e o cinza",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "O que a floresta guarda",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "O projeto do fim do luto",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "A chuva",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "O limiar como morada",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    },
+    {
+      "nome": "A noite antes",
+      "transicao": "font-variation-settings 0.3s ease",
+      "wght": "\"wght\" 700",
+      "deslocamento": 0,
+      "cls": 0
+    }
+  ]
+}

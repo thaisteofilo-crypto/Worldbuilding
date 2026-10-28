@@ -22,7 +22,7 @@ type PreparoEnvio =
 
 export async function acaoPrepararAudio(
   slug: string,
-  mime: "audio/mp4" | "audio/mpeg" = "audio/mp4"
+  mime: "audio/mp4" | "audio/mpeg" | "audio/wav" = "audio/mp4"
 ): Promise<Resultado<PreparoEnvio>> {
   try {
     await requireAdmin()
@@ -30,7 +30,7 @@ export async function acaoPrepararAudio(
     return { ok: false, erro: SEM_ACESSO }
   }
   if (isOffline()) return { ok: true, valor: { modo: "teste", versao: proximaVersaoTeste(slug) } }
-  const envio = await prepararUploadAudio(slug, mime === "audio/mpeg" ? "audio/mpeg" : "audio/mp4")
+  const envio = await prepararUploadAudio(slug, mime === "audio/mpeg" || mime === "audio/wav" ? mime : "audio/mp4")
   if (!envio) {
     return { ok: false, erro: "O envio de áudio ainda não está ligado no servidor. Tente de novo mais tarde." }
   }
