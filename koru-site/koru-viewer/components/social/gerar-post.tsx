@@ -144,7 +144,8 @@ export function GerarPost({ obra }: GerarPostProps) {
   const fraseAtual = frase ?? dados?.frase ?? null
   const peca = { ...base, titulo: dados?.titulo ?? base.titulo }
   const alt = altSugerido(peca, fraseAtual)
-  const link = linkComUtm(base.href, base.chave)
+  // utm_content = "post" completa o UTM (o painel "De onde vieram" agrupa por campaign)
+  const link = linkComUtm(base.href, base.chave, { conteudo: "post" })
 
   async function baixar(formatos: readonly FormatoPeca[]) {
     try {

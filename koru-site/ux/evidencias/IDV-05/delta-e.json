@@ -1,0 +1,66 @@
+{
+  "gerado_em": "2026-10-28T05:21:37.874Z",
+  "metodo": "ΔE76 médio pixel a pixel, 64px, CIELAB D65, com grão",
+  "grafismos": 35,
+  "pares": 595,
+  "delta_e_minimo": 17.81,
+  "delta_e_medio": 34.96,
+  "pares_abaixo_de_10": 0,
+  "dez_pares_mais_proximos": [
+    {
+      "a": "livro/epilogo",
+      "b": "biblia/glossario-de-lugares",
+      "deltaE": 17.81
+    },
+    {
+      "a": "livro/02",
+      "b": "livro/epilogo",
+      "deltaE": 17.88
+    },
+    {
+      "a": "contos/obaru",
+      "b": "biblia/glossario-de-lugares",
+      "deltaE": 18.02
+    },
+    {
+      "a": "livro/02",
+      "b": "biblia/glossario-de-lugares",
+      "deltaE": 18.04
+    },
+    {
+      "a": "livro/epilogo",
+      "b": "contos/obaru",
+      "deltaE": 18.29
+    },
+    {
+      "a": "livro/02",
+      "b": "contos/obaru",
+      "deltaE": 18.64
+    },
+    {
+      "a": "livro/01",
+      "b": "contos/temiku",
+      "deltaE": 19.43
+    },
+    {
+      "a": "livro/11",
+      "b": "contos/temiku",
+      "deltaE": 20.89
+    },
+    {
+      "a": "contos/kemdi",
+      "b": "mundo",
+      "deltaE": 21.05
+    },
+    {
+      "a": "livro/01",
+      "b": "livro/09",
+      "deltaE": 21.8
+    }
+  ],
+  "aprovacao_da_autora": {
+    "status": "pendente",
+    "data": null,
+    "nota": "Revisão lado a lado a registrar pela autora."
+  }
+}

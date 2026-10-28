@@ -1,0 +1,1114 @@
+[
+ {
+  "w": 320,
+  "r": "/",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/livro/capitulo-01",
+  "status": 404,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 2,
+  "title": "Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": [
+   "landmark-main-is-top-level(moderate)x1",
+   "landmark-no-duplicate-main(moderate)x1",
+   "landmark-unique(moderate)x1"
+  ]
+ },
+ {
+  "w": 320,
+  "r": "/livro/epilogo",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Epílogo · Korú",
+  "skip": true,
+  "small": 11,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Akwu 44x27",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Temiku 55x27",
+   "BUTTON.Oruku 48x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/contos/amara",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Amara · Conto de Origem · Korú",
+  "skip": true,
+  "small": 18,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Amara 49x27",
+   "BUTTON.Bomi Veh 71x27",
+   "BUTTON.Oru 30x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/biblia/parte-01",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "skip": true,
+  "small": 17,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Akwu 46x27",
+   "BUTTON.Ngurui 52x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Zoeji 37x27",
+   "BUTTON.Rimba Ngozi 94x27"
+  ],
+  "ax": [
+   "heading-order(moderate)x1"
+  ]
+ },
+ {
+  "w": 320,
+  "r": "/mundo",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/personagens/temiku",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Temiku · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/galeria",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Galeria · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/perguntas-ao-mundo",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Perguntas ao mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/entrar",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Entrar · Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1",
+   "INPUT. 24x24"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/admin",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Escrever · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/admin/texto/novo",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Novo texto · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/admin/leitoras",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Leitoras · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/admin/arquivo",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Arquivo · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 320,
+  "r": "/admin/arquivo/home",
+  "status": 200,
+  "sw": 320,
+  "cw": 320,
+  "h1": 1,
+  "main": 1,
+  "title": "Textos da home · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/livro/capitulo-01",
+  "status": 404,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 2,
+  "title": "Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": [
+   "landmark-main-is-top-level(moderate)x1",
+   "landmark-no-duplicate-main(moderate)x1",
+   "landmark-unique(moderate)x1"
+  ]
+ },
+ {
+  "w": 390,
+  "r": "/livro/epilogo",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Epílogo · Korú",
+  "skip": true,
+  "small": 11,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Akwu 44x27",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Temiku 55x27",
+   "BUTTON.Oruku 48x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/contos/amara",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Amara · Conto de Origem · Korú",
+  "skip": true,
+  "small": 18,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Amara 49x27",
+   "BUTTON.Bomi Veh 71x27",
+   "BUTTON.Oru 30x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/biblia/parte-01",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "skip": true,
+  "small": 17,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Akwu 46x27",
+   "BUTTON.Ngurui 52x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Zoeji 37x27",
+   "BUTTON.Rimba Ngozi 94x27"
+  ],
+  "ax": [
+   "heading-order(moderate)x1"
+  ]
+ },
+ {
+  "w": 390,
+  "r": "/mundo",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/personagens/temiku",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Temiku · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/galeria",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Galeria · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/perguntas-ao-mundo",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Perguntas ao mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/entrar",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Entrar · Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1",
+   "INPUT. 24x24"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/admin",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Escrever · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/admin/texto/novo",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Novo texto · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/admin/leitoras",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Leitoras · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/admin/arquivo",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Arquivo · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 390,
+  "r": "/admin/arquivo/home",
+  "status": 200,
+  "sw": 390,
+  "cw": 390,
+  "h1": 1,
+  "main": 1,
+  "title": "Textos da home · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/livro/capitulo-01",
+  "status": 404,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 2,
+  "title": "Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": [
+   "landmark-main-is-top-level(moderate)x1",
+   "landmark-no-duplicate-main(moderate)x1",
+   "landmark-unique(moderate)x1"
+  ]
+ },
+ {
+  "w": 768,
+  "r": "/livro/epilogo",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Epílogo · Korú",
+  "skip": true,
+  "small": 11,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Akwu 44x27",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Temiku 55x27",
+   "BUTTON.Oruku 48x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/contos/amara",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Amara · Conto de Origem · Korú",
+  "skip": true,
+  "small": 18,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Rimba Ngozi 94x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Amara 49x27",
+   "BUTTON.Bomi Veh 71x27",
+   "BUTTON.Oru 30x27"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/biblia/parte-01",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "skip": true,
+  "small": 17,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Akwu 46x27",
+   "BUTTON.Ngurui 52x27",
+   "BUTTON.Ariku 42x27",
+   "BUTTON.Zoeji 37x27",
+   "BUTTON.Rimba Ngozi 94x27"
+  ],
+  "ax": [
+   "heading-order(moderate)x1"
+  ]
+ },
+ {
+  "w": 768,
+  "r": "/mundo",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/personagens/temiku",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Temiku · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/galeria",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Galeria · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/perguntas-ao-mundo",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Perguntas ao mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/entrar",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Entrar · Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1",
+   "INPUT. 24x24"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/admin",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Escrever · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/admin/texto/novo",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Novo texto · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/admin/leitoras",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Leitoras · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/admin/arquivo",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Arquivo · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 768,
+  "r": "/admin/arquivo/home",
+  "status": 200,
+  "sw": 768,
+  "cw": 768,
+  "h1": 1,
+  "main": 1,
+  "title": "Textos da home · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/livro/capitulo-01",
+  "status": 404,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 2,
+  "title": "Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": [
+   "landmark-main-is-top-level(moderate)x1",
+   "landmark-no-duplicate-main(moderate)x1",
+   "landmark-unique(moderate)x1"
+  ]
+ },
+ {
+  "w": 1440,
+  "r": "/livro/epilogo",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Epílogo · Korú",
+  "skip": true,
+  "small": 11,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Ariku 60x34",
+   "BUTTON.Akwu 62x34",
+   "BUTTON.Rimba Ngozi 133x34",
+   "BUTTON.Temiku 78x34",
+   "BUTTON.Oruku 68x34"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/contos/amara",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Amara · Conto de Origem · Korú",
+  "skip": true,
+  "small": 18,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Rimba Ngozi 133x34",
+   "BUTTON.Ariku 60x34",
+   "BUTTON.Amara 69x34",
+   "BUTTON.Bomi Veh 101x34",
+   "BUTTON.Oru 42x34"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/biblia/parte-01",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "skip": true,
+  "small": 17,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1",
+   "BUTTON.Akwu 65x34",
+   "BUTTON.Ngurui 73x34",
+   "BUTTON.Ariku 60x34",
+   "BUTTON.Zoeji 53x34",
+   "BUTTON.Rimba Ngozi 133x34"
+  ],
+  "ax": [
+   "heading-order(moderate)x1"
+  ]
+ },
+ {
+  "w": 1440,
+  "r": "/mundo",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/personagens/temiku",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Temiku · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/galeria",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Galeria · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/perguntas-ao-mundo",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Perguntas ao mundo · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o texto 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/entrar",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Entrar · Korú",
+  "skip": true,
+  "small": 2,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1",
+   "INPUT. 24x24"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/admin",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Escrever · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/admin/texto/novo",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Novo texto · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/admin/leitoras",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Leitoras · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/admin/arquivo",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Arquivo · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ },
+ {
+  "w": 1440,
+  "r": "/admin/arquivo/home",
+  "status": 200,
+  "sw": 1440,
+  "cw": 1440,
+  "h1": 1,
+  "main": 1,
+  "title": "Textos da home · Admin · Korú",
+  "skip": true,
+  "small": 1,
+  "vh": 0,
+  "smallEx": [
+   "A.Pular para o conteúd 1x1"
+  ],
+  "ax": []
+ }
+]

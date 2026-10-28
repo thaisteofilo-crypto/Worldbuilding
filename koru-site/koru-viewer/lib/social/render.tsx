@@ -42,6 +42,18 @@ function hostDoSite(fallback: string): string {
 const LIMITE_CACHE = 120
 const cache = new Map<string, ArrayBuffer>()
 
+/*
+ * Render a frio (SOC-01, p95 ≤ 1,5 s): ao carregar o módulo, lê as fontes e
+ * renderiza a peça da home em segundo plano. Isso inicializa Satori/resvg
+ * (o grosso do primeiro render) e já deixa o OG da home no cache.
+ */
+if (typeof window === "undefined" && process.env.NODE_ENV !== "test") {
+  setTimeout(() => {
+    const inicio = resolverPeca("inicio")
+    if (inicio) void pngDaPeca("og", inicio, null, hostDoSite("korú")).catch(() => null)
+  }, 0)
+}
+
 function guardar(chave: string, png: ArrayBuffer) {
   if (cache.size >= LIMITE_CACHE) cache.delete(cache.keys().next().value!)
   cache.set(chave, png)

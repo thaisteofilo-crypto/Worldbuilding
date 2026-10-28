@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { ImageSquareIcon } from "@phosphor-icons/react/dist/ssr/ImageSquare"
 
 import type { ImagemObra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
@@ -10,7 +11,8 @@ import { cn } from "@/lib/utils"
  * tem um slot com proporção fixa (sem CLS):
  * - com imagem enviada pela autora (Arquivo · Home do site, chave
  *   `slot-<nome>`): next/image com `sizes` e o `alt` do slot;
- * - sem imagem: placeholder neutro #EDF0E9 com fio preto, decorativo.
+ * - sem imagem: placeholder neutro mist-100 com fio preto, decorativo, com
+ *   marcador discreto de slot (ícone Phosphor + proporção) no canto.
  * Sem hooks: funciona em Server e Client Components. No servidor, use
  * <IlustracaoSlot/> (ilustracao-slot.tsx), que busca a imagem do slot.
  * No máximo um slot de destaque por tela.
@@ -52,6 +54,15 @@ export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, im
       style={{ aspectRatio: String(proporcao) }}
       aria-hidden={imagem && alt ? undefined : true}
     >
+      {!imagem && (
+        <span
+          data-slot-marcador
+          className="absolute bottom-2 left-2 inline-flex items-center gap-1 font-sans text-caption text-ink-soft"
+        >
+          <ImageSquareIcon size={14} aria-hidden />
+          {formatarProporcao(proporcao)}
+        </span>
+      )}
       {imagem && (
         <Image
           src={imagem.url}
@@ -64,4 +75,9 @@ export function Ilustracao({ nome, alt, proporcao = 2.66, prioridade = false, im
       )}
     </div>
   )
+}
+
+/** 2.66 → "2,66:1"; 2 → "2:1". */
+function formatarProporcao(p: number): string {
+  return `${Number(p.toFixed(2)).toLocaleString("pt-BR")}:1`
 }

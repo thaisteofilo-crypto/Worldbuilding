@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next"
 
 import "./globals.css"
 import { fontVariables } from "@/lib/fonts"
+import { HEX } from "@/lib/social/cores"
 import { cn } from "@/lib/utils"
 import { ToasterTardio } from "@/components/ui/toaster-tardio"
 
@@ -35,7 +36,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
   // Exceção comentada de IDV-01: a meta theme-color não aceita var(); é o
   // mesmo valor de --color-paper em app/globals.css.
-  themeColor: "#f9f9f7",
+  themeColor: HEX.paper, // meta não lê var(); HEX espelha --color-paper
   colorScheme: "light",
 }
 

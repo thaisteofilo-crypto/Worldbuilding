@@ -72,6 +72,15 @@
   pointer-events: none;
 }
 
+/* Altura reservada pela pilha "Sumário" + "Ouvir" (2×48px + 10px de vão +
+   18px da borda) no mobile: entra no scroll-padding-bottom do <html> e no
+   rodapé, para o foco e o último link nunca ficarem por baixo (A11Y-03, MOB-02). */
+@media (max-width: 1023.98px) {
+  .cromo {
+    --flutuantes-h: 124px;
+  }
+}
+
 .flutuantes {
   transition:
     transform var(--duration-base) ease,

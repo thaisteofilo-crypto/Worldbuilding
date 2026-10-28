@@ -37,10 +37,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const obra = await carregar(capitulo)
   if (!obra) return {}
   const titulo = obra.tipo === "epilogo" ? "Epílogo" : `${obra.titulo}, ${rotuloDaObra(obra).toLowerCase()}`
-  return {
-    title: titulo,
-    description: `${obra.titulo}. A história de Temiku, no mundo de Korú.`,
-  }
+  const description = `${obra.titulo}. A história de Temiku, no mundo de Korú.`
+  // og:image e og:image:alt vêm de ./opengraph-image.tsx (mesma peça de /og/og/livro/<n>)
+  return { title: titulo, description, openGraph: { title: `${titulo} · Korú`, description } }
 }
 
 export default async function CapituloPage({ params }: Props) {

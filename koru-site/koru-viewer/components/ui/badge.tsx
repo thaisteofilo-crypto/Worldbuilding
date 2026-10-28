@@ -34,7 +34,12 @@ function Badge({
   variant = "default",
   asChild = false,
   ...props
-}: React.ComponentProps<"span"> & VariantProps<typeof badgeVariants> & { asChild?: boolean }) {
+}: React.ComponentProps<"span"> &
+  VariantProps<typeof badgeVariants> & {
+    asChild?: boolean
+    /** Texto do selo, obrigatório: a cor nunca carrega o estado sozinha (A11Y-07). */
+    children: React.ReactNode
+  }) {
   const Comp = asChild ? Slot.Root : "span"
   return <Comp data-slot="badge" className={cn(badgeVariants({ variant }), className)} {...props} />
 }

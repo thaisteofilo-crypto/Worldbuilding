@@ -1,0 +1,8 @@
+{
+  "painel": "busca",
+  "nome": "Busca",
+  "modal": true,
+  "focoDentro": true,
+  "preso": true,
+  "devolvido": true
+}

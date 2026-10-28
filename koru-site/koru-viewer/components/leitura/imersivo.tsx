@@ -31,8 +31,6 @@ function rolarProgramado(id: string) {
   rolarAteParagrafo(id, true)
 }
 
-const TECLAS_DE_ROLAGEM = new Set(["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "])
-
 function noTercoDeCima(id: string): boolean {
   const el = document.getElementById(id)
   if (!el) return true
@@ -87,24 +85,24 @@ export function Imersivo({ slug }: { slug: string }) {
     const manual = () => {
       if (lerAudio().seguindo) desviar()
     }
-    const tecla = (e: KeyboardEvent) => {
-      if (!TECLAS_DE_ROLAGEM.has(e.key)) return
-      // Dentro do player as setas movem o trilho, não a página.
-      if ((e.target as HTMLElement | null)?.closest("input, textarea, select, [data-slot=player]")) return
-      manual()
+    // Rolagem pelo teclado (setas, PageDown, espaço) é detectada pelo próprio
+    // evento de rolagem, sem escutar teclas no window (A11Y-04): qualquer
+    // rolagem fora da janela programada é da leitora.
+    const rolou = () => {
+      if (!rolagemProgramada()) manual()
     }
 
     const tirar = assinarAudio(aplicar)
     aplicar()
     window.addEventListener("wheel", manual, { passive: true })
     window.addEventListener("touchmove", manual, { passive: true })
-    window.addEventListener("keydown", tecla, { passive: true })
+    window.addEventListener("scroll", rolou, { passive: true })
     return () => {
       tirar()
       desmarcar()
       window.removeEventListener("wheel", manual)
       window.removeEventListener("touchmove", manual)
-      window.removeEventListener("keydown", tecla)
+      window.removeEventListener("scroll", rolou)
     }
   }, [slug])
 

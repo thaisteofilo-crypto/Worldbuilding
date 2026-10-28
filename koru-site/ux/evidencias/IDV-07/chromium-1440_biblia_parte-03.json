@@ -1,0 +1,14 @@
+{
+  "url": "/biblia/parte-03",
+  "medidos": 40,
+  "cls": 0,
+  "fontesDeShiftNaPagina": [
+    "div.flex items-center gap-2 border-t border-mist-200 pt-3",
+    "li.border-t border-mist-200 first:border-t-0"
+  ],
+  "duracoes": [
+    "0s",
+    "0.15s"
+  ],
+  "problemas": []
+}

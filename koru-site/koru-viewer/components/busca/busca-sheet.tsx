@@ -16,13 +16,25 @@ import { BuscaCampo } from "@/components/busca/busca-campo"
 interface BuscaSheetProps {
   aberto: boolean
   aoMudar: (aberto: boolean) => void
+  /** Elemento com foco quando a busca abriu (para devolver ao fechar). */
+  origem?: React.RefObject<HTMLElement | null>
 }
 
-function BuscaSheet({ aberto, aoMudar }: BuscaSheetProps) {
+function BuscaSheet({ aberto, aoMudar, origem }: BuscaSheetProps) {
   return (
     <Dialog open={aberto} onOpenChange={aoMudar}>
       <DialogContent
         aria-describedby={undefined}
+        // Aberta por atalho, sem gatilho: o foco volta para onde estava (A11Y-05).
+        // Se a busca navegou, o elemento sumiu e o Next cuida do foco.
+        onCloseAutoFocus={(e) => {
+          const alvo = origem?.current ?? null
+          if (origem) origem.current = null
+          if (alvo && alvo.isConnected && alvo !== document.body) {
+            e.preventDefault()
+            alvo.focus()
+          }
+        }}
         rotuloFechar="Fechar busca"
         className={[
           // celular: tela inteira
@@ -73,7 +85,11 @@ function useAtalhoBusca(abrir: () => void) {
 /** Diálogo de busca já ligado aos atalhos. Montado pelo cabeçalho. */
 export function BuscaGlobal() {
   const [aberto, setAberto] = React.useState(false)
-  const abrir = React.useCallback(() => setAberto(true), [])
+  const origem = React.useRef<HTMLElement | null>(null)
+  const abrir = React.useCallback(() => {
+    origem.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    setAberto(true)
+  }, [])
   useAtalhoBusca(abrir)
-  return <BuscaSheet aberto={aberto} aoMudar={setAberto} />
+  return <BuscaSheet aberto={aberto} aoMudar={setAberto} origem={origem} />
 }

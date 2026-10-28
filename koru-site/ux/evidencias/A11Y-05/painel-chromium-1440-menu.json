@@ -1,0 +1,8 @@
+{
+  "painel": "menu",
+  "nome": "Menu",
+  "modal": true,
+  "focoDentro": true,
+  "preso": true,
+  "devolvido": true
+}

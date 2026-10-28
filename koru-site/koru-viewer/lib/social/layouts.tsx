@@ -23,7 +23,7 @@ import { grafismoDe } from "@/lib/grafismo/mapa"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "4"
+export const VERSAO_LAYOUT = "5"
 
 /** Zonas seguras do story (SOC-01). */
 const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
@@ -193,11 +193,25 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
   const g = grafismoDe(peca.chave)
   const d = Math.round(corpo * 2.6)
   return (
-    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24 }}>
-      <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, letterSpacing: "0.04em", whiteSpace: "nowrap" }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24, width: "100%" }}>
+      {/* a obra encolhe com reticências; o dado e os círculos nunca são cobertos (SOC-01) */}
+      <div
+        style={{
+          ...fonte.ui,
+          display: "block",
+          flex: 1,
+          minWidth: 0,
+          fontSize: corpo,
+          lineHeight: 1.2,
+          letterSpacing: "0.04em",
+          whiteSpace: "nowrap",
+          overflow: "hidden",
+          textOverflow: "ellipsis",
+        }}
+      >
         {`Korú · ${nomeObra(peca)}`}
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: Math.round(corpo * 0.5) }}>
+      <div style={{ display: "flex", flexShrink: 0, alignItems: "center", gap: Math.round(corpo * 0.5) }}>
         <div style={{ ...fonte.ui, fontSize: corpo, lineHeight: 1.2, marginRight: Math.round(corpo * 0.3), whiteSpace: "nowrap" }}>
           {dadoCurto(peca)}
         </div>

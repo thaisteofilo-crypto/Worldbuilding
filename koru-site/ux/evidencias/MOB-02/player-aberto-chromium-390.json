@@ -1,0 +1,12 @@
+{
+  "fixos": [
+    {
+      "descricao": "mini-player",
+      "x": 0,
+      "y": 780,
+      "largura": 390,
+      "altura": 64
+    }
+  ],
+  "coberto": false
+}

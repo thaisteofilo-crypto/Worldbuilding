@@ -4,6 +4,7 @@
  *   utm_source   = instagram (padrão) | outra rede
  *   utm_medium   = social
  *   utm_campaign = chave da obra com "/" trocado por "-" ("contos-amara")
+ *   utm_content  = onde o link nasceu ("post" no Gerar post), quando informado
  *
  * `obraDaCampanha()` faz o caminho de volta para o painel "De onde vieram".
  */
@@ -25,15 +26,20 @@ function origemDoSite(): string {
   return "http://localhost:3000"
 }
 
-/** Link da obra com os três parâmetros UTM. */
+/** Link da obra com os parâmetros UTM (content só quando informado). */
 export function linkComUtm(
   href: string,
   chave: string,
-  { origem = "instagram", base = origemDoSite() }: { origem?: OrigemSocial; base?: string } = {}
+  {
+    origem = "instagram",
+    base = origemDoSite(),
+    conteudo,
+  }: { origem?: OrigemSocial; base?: string; conteudo?: string } = {}
 ): string {
   const url = new URL(href, base)
   url.searchParams.set("utm_source", origem)
   url.searchParams.set("utm_medium", UTM_MEDIUM)
   url.searchParams.set("utm_campaign", campanhaDe(chave))
+  if (conteudo) url.searchParams.set("utm_content", conteudo)
   return url.toString()
 }

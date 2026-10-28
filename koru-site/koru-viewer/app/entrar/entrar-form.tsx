@@ -55,6 +55,10 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
     setErrosCampo(novos)
     if (novos.email || novos.senha) {
       setErro(null)
+      // O foco vai para o 1º campo com erro; a mensagem dele é lida junto
+      // (aria-describedby + aria-invalid) (A11Y-09).
+      const campo = e.currentTarget.elements.namedItem(novos.email ? "email" : "senha")
+      if (campo instanceof HTMLElement) campo.focus()
       return
     }
 

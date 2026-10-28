@@ -27,7 +27,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { parte } = await params
   const obra = obraPorSlug(`biblia/${parte}`)
   if (!obra) return {}
-  return { title: obra.titulo, description: `${obra.titulo}. Bíblia do Mundo de Korú.` }
+  const description = `${obra.titulo}. Bíblia do Mundo de Korú.`
+  // og:image e og:image:alt vêm de ./opengraph-image.tsx (mesma peça de /og/og/biblia/<parte>)
+  return { title: obra.titulo, description, openGraph: { title: `${obra.titulo} · Korú`, description } }
 }
 
 const plugins = mdxOptions.mdxOptions.remarkPlugins as unknown[]

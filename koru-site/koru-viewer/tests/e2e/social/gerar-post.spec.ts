@@ -80,6 +80,7 @@ test("copiar link: UTM completo + texto alternativo sugerido juntos", async ({ p
   expect(url.searchParams.get("utm_source")).toBe("instagram")
   expect(url.searchParams.get("utm_medium")).toBe("social")
   expect(url.searchParams.get("utm_campaign")).toBe("contos-amara")
+  expect(url.searchParams.get("utm_content")).toBe("post")
   expect(copiado).toMatch(/Texto alternativo: Korú, conto de origem: “.+”, com Amara\./)
 })
 

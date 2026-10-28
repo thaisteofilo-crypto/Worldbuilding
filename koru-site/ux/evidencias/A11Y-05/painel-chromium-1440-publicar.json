@@ -1,0 +1,8 @@
+{
+  "painel": "publicar",
+  "nome": "Opções",
+  "modal": true,
+  "focoDentro": true,
+  "preso": true,
+  "devolvido": true
+}

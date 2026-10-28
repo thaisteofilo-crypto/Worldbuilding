@@ -1,0 +1,8 @@
+{
+  "painel": "sumário",
+  "nome": "Sumário",
+  "modal": true,
+  "focoDentro": true,
+  "preso": true,
+  "devolvido": true
+}

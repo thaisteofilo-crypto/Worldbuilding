@@ -19,6 +19,19 @@ export const dynamic = "force-dynamic"
 export const metadata: Metadata = {
   title: "Galeria",
   description: "Cenas do Akwu.",
+  openGraph: {
+    title: "Galeria · Korú",
+    description: "Cenas do Akwu.",
+    // mesma peça de /og/og/mundo, com alt próprio da galeria (SOC-01)
+    images: [
+      {
+        url: "/og/og/mundo",
+        width: 1200,
+        height: 630,
+        alt: "Korú, galeria: cenas do Akwu. Ao lado, grafismo Doppler “funil de ondas” em listras rosa sobre preto.",
+      },
+    ],
+  },
 }
 
 export default async function GaleriaPage() {

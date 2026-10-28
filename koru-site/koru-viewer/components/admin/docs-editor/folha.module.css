@@ -1,61 +1,59 @@
-/* Folha do editor (ADM-05): página clara centrada, como no Google Docs.
-   Escopo local; não mexe no leitor nem no globals.css. */
+/* Folha do editor (ADM-05): página centrada, como no Google Docs.
+   Só tokens da identidade (IDV-01/08): papel, tinta e mist; tipografia
+   igual à do leitor (--text-read). Sem cor literal, sem azul. */
 
 .mesa {
-  background: color-mix(in oklab, var(--color-gray-200, #e5e5e2) 70%, transparent);
+  background: var(--color-mist-100);
 }
 
 .folha {
-  background: #fcfcfa;
-  color: #1a1a18;
-  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 0 0 1px rgb(0 0 0 / 0.06);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-float);
 }
 
 .folha :global(.ProseMirror) {
   outline: none;
-  font-family: var(--font-serif), Georgia, serif;
-  font-size: 1.125rem;
-  line-height: 1.7;
+  font-family: var(--font-serif);
+  font-size: var(--text-read);
+  line-height: var(--text-read--line-height);
+  letter-spacing: var(--text-read--letter-spacing);
   min-height: 60vh;
-  caret-color: #1a1a18;
+  caret-color: var(--color-ink);
   word-break: break-word;
 }
 
-.folha :global(.ProseMirror > * + *) { margin-top: 0.9em; }
-.folha :global(.ProseMirror h1) { font-size: 2rem; line-height: 1.2; font-weight: 500; margin-top: 1.4em; }
-.folha :global(.ProseMirror h2) { font-size: 1.5rem; line-height: 1.25; font-weight: 500; margin-top: 1.3em; }
-.folha :global(.ProseMirror h3) { font-size: 1.25rem; line-height: 1.3; font-weight: 600; margin-top: 1.2em; }
+.folha :global(.ProseMirror > * + *) { margin-top: 1lh; }
+.folha :global(.ProseMirror h1),
+.folha :global(.ProseMirror h2) { font-size: var(--text-read-lg); line-height: var(--text-read-lg--line-height); font-weight: 500; margin-top: 1.5lh; }
+.folha :global(.ProseMirror h3),
 .folha :global(.ProseMirror h4),
 .folha :global(.ProseMirror h5),
-.folha :global(.ProseMirror h6) { font-size: 1.05rem; font-weight: 600; }
+.folha :global(.ProseMirror h6) { font-size: var(--text-read); font-weight: 600; margin-top: 1.5lh; }
 .folha :global(.ProseMirror > :first-child) { margin-top: 0; }
 .folha :global(.ProseMirror ul) { list-style: disc; padding-left: 1.6em; }
 .folha :global(.ProseMirror ol) { list-style: decimal; padding-left: 1.6em; }
 .folha :global(.ProseMirror li > p) { margin: 0; }
-.folha :global(.ProseMirror blockquote) {
-  border-left: 3px solid #c9c6bd;
-  padding-left: 1em;
-  color: #45443f;
-}
-.folha :global(.ProseMirror a) { color: #1d4ed8; text-decoration: underline; text-underline-offset: 2px; }
-.folha :global(.ProseMirror hr) { border: 0; border-top: 1px solid #d6d3ca; margin: 2em 0; }
+.folha :global(.ProseMirror blockquote) { border-left: var(--line); padding-left: 1em; }
+.folha :global(.ProseMirror a) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.folha :global(.ProseMirror hr) { border: 0; border-top: var(--line-soft); margin: 2lh 0; }
 .folha :global(.ProseMirror img) { max-width: 100%; height: auto; display: block; margin-inline: auto; }
 .folha :global(.ProseMirror audio) { width: 100%; }
-.folha :global(.ProseMirror code) { font-family: var(--font-mono), monospace; font-size: 0.9em; background: #efede6; padding: 0 0.25em; border-radius: 3px; }
-.folha :global(.ProseMirror table) { border-collapse: collapse; width: 100%; font-family: var(--font-sans), sans-serif; font-size: 0.9rem; }
+.folha :global(.ProseMirror code) { font-family: var(--font-mono); font-size: 0.85em; background: var(--color-mist-100); padding: 0 0.25em; border-radius: var(--radius-sm); }
+.folha :global(.ProseMirror table) { border-collapse: collapse; width: 100%; font-family: var(--font-sans); font-size: var(--text-ui); }
 .folha :global(.ProseMirror th),
-.folha :global(.ProseMirror td) { border: 1px solid #d6d3ca; padding: 0.35em 0.6em; vertical-align: top; }
-.folha :global(.ProseMirror th) { background: #f1efe8; font-weight: 600; }
-.folha :global(.ProseMirror .ProseMirror-selectednode) { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+.folha :global(.ProseMirror td) { border-bottom: var(--line-soft); padding: 0.5em 0.6em; vertical-align: top; text-align: left; }
+.folha :global(.ProseMirror th) { border-bottom: var(--line); font-weight: 600; }
+.folha :global(.ProseMirror .ProseMirror-selectednode) { outline: 2px solid var(--color-ink); outline-offset: 2px; }
 .folha :global(.ProseMirror p.vazio:first-child::before) {
   content: attr(data-placeholder);
-  color: #8a877d;
+  color: var(--color-ink-soft);
   float: left;
   height: 0;
   pointer-events: none;
 }
 
-.arrastando { outline: 2px dashed #1d4ed8; outline-offset: 6px; }
+.arrastando { outline: 2px dashed var(--color-ink); outline-offset: 6px; }
 
 /* Barra no celular: linha rolável colada acima do teclado. */
 .barraMovel {

@@ -75,6 +75,7 @@ function SheetContent({
       <SheetPrimitive.Content
         ref={ref}
         data-slot="sheet-content"
+        aria-modal="true"
         data-koru-sheet=""
         data-side={side}
         data-surface={escura ? "dark" : undefined}

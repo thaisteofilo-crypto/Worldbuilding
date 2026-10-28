@@ -61,6 +61,7 @@ function DialogContent({
       <DialogPrimitive.Content
         ref={ref}
         data-slot="dialog-content"
+        aria-modal="true"
         data-koru-dialog=""
         className={cn(
           "fixed left-1/2 top-1/2 z-50 grid w-[calc(100%-36px)] max-w-lg -translate-x-1/2 -translate-y-1/2 gap-4",

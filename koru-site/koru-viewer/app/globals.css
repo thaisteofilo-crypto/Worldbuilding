@@ -189,6 +189,7 @@
   /* Alturas fixas: header 56px (faixa 53–60), mini-player 64px. */
   --header-h: 56px;
   --player-h: 0px; /* a P2 passa a 64px quando o mini-player estiver aberto */
+  --flutuantes-h: 0px; /* pilha de flutuantes da leitura no mobile (A11Y-03, MOB-02) */
   --gutter: 18px;
   --grid-max: 1440px;
   --duration-fast: 150ms;
@@ -229,7 +230,7 @@
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top));
-    scroll-padding-bottom: calc(var(--player-h) + env(safe-area-inset-bottom));
+    scroll-padding-bottom: calc(var(--player-h) + var(--flutuantes-h) + env(safe-area-inset-bottom));
   }
 
   body {

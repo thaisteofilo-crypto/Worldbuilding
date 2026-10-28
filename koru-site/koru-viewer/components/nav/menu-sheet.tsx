@@ -79,6 +79,7 @@ export function MenuSheet({ trigger }: MenuSheetProps) {
         superficie="escura"
         rotuloFechar="Fechar menu"
         aria-describedby={undefined}
+        aria-modal="true"
         data-buscando={buscando || undefined}
         // Foco inicial no item atual (ou no primeiro), não no campo: abrir o
         // menu não deve levantar o teclado do celular.
