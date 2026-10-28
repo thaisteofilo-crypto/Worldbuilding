@@ -10,7 +10,9 @@ import { cn } from "@/lib/utils"
  * Três tipos de botão e nenhum outro (IDV-04):
  * - primaria: pílula preta sólida, uma por viewport (h-12).
  * - secundaria: pílula sage #EDF0E9 com fio preto; hover → #D2DDD2.
- * - segmentado: opção de um seletor (ver components/ui/segmented.tsx).
+ * - segmentado: sage #EDF0E9, raio 6px e fio preto (mesma tupla do botão
+ *   Menu); opção de um seletor (ver components/ui/segmented.tsx). Não há
+ *   variante papel/6px (IDV-04, rodada 3).
  * O botão flutuante (só ícone) mora em components/ui/floating-button.tsx.
  *
  * Alvo de toque ≥ 44px em todas as variantes e tamanhos (A11Y-01).
@@ -39,8 +41,8 @@ const buttonVariants = cva(
           "disabled:border-dashed disabled:hover:bg-mist-100",
         ].join(" "),
         segmentado: [
-          "rounded-sm border border-ink bg-paper text-ink",
-          "hover:bg-mist-50",
+          "rounded-sm border border-ink bg-mist-100 text-ink",
+          "hover:bg-mist-200",
           "aria-checked:bg-mist-200 aria-checked:font-bold aria-pressed:bg-mist-200 aria-pressed:font-bold",
           "disabled:border-dashed",
         ].join(" "),

@@ -1,0 +1,13 @@
+import { chromium } from 'playwright';
+const b=await chromium.launch();
+const ctx=await b.newContext({viewport:{width:390,height:844},hasTouch:true});
+const p=await ctx.newPage();
+await p.goto('http://localhost:3200/livro/01',{waitUntil:'load'});await p.waitForTimeout(1500);
+await p.evaluate(()=>document.querySelector('button[data-slot=ouvir]').click());await p.waitForTimeout(2000);
+console.log(await p.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>getComputedStyle(e).position==='fixed'&&e.getBoundingClientRect().width>0&&!e.closest('nextjs-portal')).map(e=>{const r=e.getBoundingClientRect();return e.tagName+'.'+String(e.className).slice(0,22)+' y'+Math.round(r.top)+'-'+Math.round(r.bottom)+' x'+Math.round(r.left)+'-'+Math.round(r.right)}).join(' ; ')));
+await p.screenshot({path:'../ux/evidencias/MOB-02/r3-play-390.png'});
+await p.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));await p.waitForTimeout(1000);
+await p.screenshot({path:'../ux/evidencias/MOB-02/r3-end-play-390.png'});
+const last=await p.evaluate(()=>{const els=[...document.querySelectorAll('a,button')].filter(e=>e.getBoundingClientRect().width>0&&!e.closest('[data-slot=mini-player]')&&getComputedStyle(e).position!=='fixed');const e=els[els.length-1];const r=e.getBoundingClientRect();const t=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return (e.textContent||'').trim().slice(0,20)+' b='+Math.round(r.bottom)+' hit='+(t===e||e.contains(t))});
+console.log('last',last);
+await b.close();

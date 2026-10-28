@@ -2,11 +2,13 @@
  * Composições das peças sociais em `next/og` (P7, SOC-01; pacote A).
  *
  * Estrutura do cartaz Doppler (07-identidade-doppler.md §Estrutura do
- * cartaz, node Figma 25:100): fundo preto, grafismo procedural da obra
- * (lib/grafismo, com grão) no canto superior esquerdo, título em caixa
- * alta, subtítulo de até 2 linhas e rodapé "Korú · obra" com dado curto e
- * dois círculos de contorno. Texto sempre sobre preto liso, na cor "texto
- * sobre preto" da série (≥7:1). Corpo mínimo de 32px. Sem itálico.
+ * cartaz, node Figma 25:100) sobre a base switch-lit (SOC-01, rodada 3):
+ * fundo papel #F9F9F7, grafismo procedural da obra (lib/grafismo, com grão)
+ * como bloco preto, como no card de obra do site; título em caixa alta em
+ * Newsreader 500 com tracking, subtítulo de até 2 linhas e rodapé com a
+ * marca "Korú" em Bricolage 800, bolinha da cor do personagem, dado curto
+ * e dois círculos de contorno. Texto sempre em tinta #000 sobre papel liso
+ * (20:1, ≥7:1). Corpo mínimo de 32px. Sem itálico.
  *
  * Formatos: feed 1080×1350 (padrão), story 1080×1920 (zona segura de
  * 250px no topo e na base, 120px nas laterais) e og 1200×630.
@@ -17,13 +19,25 @@
 
 import * as React from "react"
 
-import { dataUri, FUNDO as PRETO, gerarDoppler, TEXTO_SOBRE_PRETO } from "@/lib/grafismo/doppler"
+import { coresDoPersonagem } from "@/lib/characters"
+import { dataUri, gerarDoppler } from "@/lib/grafismo/doppler"
 import { grafismoDe } from "@/lib/grafismo/mapa"
 
+import { HEX } from "./cores"
 import { FORMATOS, nomePersonagem, type FormatoPeca, type Peca } from "./peca"
 
 /** Versão do desenho: muda a ETag e invalida o cache quando o layout muda. */
-export const VERSAO_LAYOUT = "5"
+export const VERSAO_LAYOUT = "6"
+
+const PAPEL = HEX.paper
+const TINTA = HEX.ink
+
+/** Hex da bolinha do personagem (CORES_PERSONAGEM guarda var(--color-x)). */
+function corDaBolinha(peca: Peca): string {
+  const dot = peca.personagem ? coresDoPersonagem(peca.personagem)?.dot : null
+  const token = dot ? /--color-([a-z0-9-]+)/.exec(dot)?.[1] : null
+  return (token && (HEX as Record<string, string>)[token]) || TINTA
+}
 
 /** Zonas seguras do story (SOC-01). */
 const ZONA_STORY = { topo: 250, base: 250, lateral: 120 } as const
@@ -119,7 +133,8 @@ function ajustar(
 /* ─── Cartaz Doppler ─────────────────────────────────────────────── */
 
 const fonte = {
-  titulo: { fontFamily: "Bricolage", fontWeight: 800 },
+  marca: { fontFamily: "Bricolage", fontWeight: 800 },
+  titulo: { fontFamily: "Newsreader", fontWeight: 500 },
   frase: { fontFamily: "Newsreader", fontWeight: 500 },
   ui: { fontFamily: "Instrument", fontWeight: 400 },
   rotulo: { fontFamily: "Instrument", fontWeight: 600 },
@@ -199,6 +214,8 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
   return (
     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24, width: "100%" }}>
       {/* a obra encolhe com reticências; o dado e os círculos nunca são cobertos (SOC-01) */}
+      <div style={{ display: "flex", alignItems: "baseline", flex: 1, minWidth: 0 }}>
+      <div style={{ ...fonte.marca, flexShrink: 0, fontSize: corpo, lineHeight: 1.2 }}>Korú</div>
       <div
         style={{
           ...fonte.ui,
@@ -213,7 +230,8 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
           textOverflow: "ellipsis",
         }}
       >
-        {`Korú · ${obra}`}
+        {` · ${obra}`}
+      </div>
       </div>
       <div style={{ display: "flex", flexShrink: 0, alignItems: "center", gap: Math.round(corpo * 0.5) }}>
         {mostrarDado && (
@@ -222,8 +240,8 @@ function Rodape({ peca, corpo, cor }: { peca: Peca; corpo: number; cor: string }
           </div>
         )}
         <Circulo diametro={d} cor={cor}>
-          {/* símbolo: o ponto central dos modelos Doppler */}
-          <div style={{ width: d * 0.22, height: d * 0.22, borderRadius: 999, background: cor }} />
+          {/* bolinha da cor do personagem (fio de tinta: o branco de Oruku some no papel) */}
+          <div style={{ width: d * 0.34, height: d * 0.34, borderRadius: 999, background: corDaBolinha(peca), border: `2px solid ${cor}` }} />
         </Circulo>
         <Circulo diametro={d} cor={cor}>{`${g.modelo}/8`}</Circulo>
       </div>
@@ -254,21 +272,22 @@ function Cartaz({
   texto: { x: number; y: number; largura: number; altura: number }
 }) {
   const { largura: W, altura: H } = FORMATOS[formato]
-  const cor = TEXTO_SOBRE_PRETO[grafismoDe(peca.chave).cor]
+  const cor = TINTA
   const titulo = peca.titulo.toLocaleUpperCase("pt-BR")
   const tit = ajustar(titulo, {
-    largura: texto.largura,
-    altura: W * 0.2,
-    maxLinhas: 1,
-    maximo: Math.round(W * 0.09),
+    // folga de 8% para o tracking de .02em do título em caixa alta
+    largura: texto.largura * 0.92,
+    altura: formato === "og" ? H * 0.5 : W * 0.2,
+    maxLinhas: formato === "og" ? 3 : 2, // título de obra em serifa pede corpo grande: até 2 linhas
+    maximo: Math.round(formato === "og" ? H * 0.12 : W * 0.075),
     minimo: 34,
-    entrelinha: 1.05,
+    entrelinha: 1.15, // folga para til e acento em caixa alta
   })
   const corpoFrase = Math.max(32, Math.round(W * 0.034))
   const sub = frase ? ate2Linhas(frase, texto.largura * 0.92, corpoFrase) : null
   const fr = sub ? { corpo: corpoFrase } : null
   return (
-    <div style={{ display: "flex", position: "relative", width: W, height: H, background: PRETO, color: cor }}>
+    <div style={{ display: "flex", position: "relative", width: W, height: H, background: PAPEL, color: cor }}>
       <Grafismo peca={peca} {...grafismo} poeira={formato !== "feed"} />
       <div
         style={{
@@ -284,7 +303,7 @@ function Cartaz({
         <div style={{ ...fonte.rotulo, fontSize: 32, lineHeight: 1.2, letterSpacing: "0.12em", textTransform: "uppercase" }}>
           {peca.rotulo}
         </div>
-        <div style={{ ...fonte.titulo, fontSize: tit.corpo, lineHeight: 1.05, marginTop: 16, width: texto.largura }}>
+        <div style={{ ...fonte.titulo, fontSize: tit.corpo, lineHeight: 1.15, letterSpacing: "0.02em", marginTop: 24, width: texto.largura }}>
           {titulo}
         </div>
         {fr && sub && (

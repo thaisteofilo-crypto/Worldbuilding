@@ -1,0 +1,223 @@
+{
+  "base": "http://localhost:3200",
+  "em": "2026-10-28T07:34:38.949Z",
+  "rota404Global": 404,
+  "linhas": [
+    {
+      "viewport": "390",
+      "tela": "Home",
+      "rota": "/",
+      "carregando": "(viewer)\\(home)",
+      "erro": "(viewer)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Capítulo",
+      "rota": "/livro/01",
+      "carregando": "(viewer)\\livro\\[capitulo]",
+      "erro": "(viewer)\\livro\\[capitulo]",
+      "naoEncontrado": "/livro/99 → 404",
+      "cls": 0.001
+    },
+    {
+      "viewport": "390",
+      "tela": "Conto",
+      "rota": "/contos/amara",
+      "carregando": "(viewer)\\contos\\[personagem]",
+      "erro": "(viewer)\\contos\\[personagem]",
+      "naoEncontrado": "/contos/xyz → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Ficha",
+      "rota": "/personagens/amara",
+      "carregando": "(viewer)\\personagens\\[nome]",
+      "erro": "(viewer)\\personagens\\[nome]",
+      "naoEncontrado": "/personagens/xyz → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Bíblia",
+      "rota": "/biblia/parte-01",
+      "carregando": "(viewer)\\biblia\\[parte]",
+      "erro": "(viewer)\\biblia\\[parte]",
+      "naoEncontrado": "/biblia/xx → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Mundo",
+      "rota": "/mundo",
+      "carregando": "(viewer)\\mundo",
+      "erro": "(viewer)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Galeria",
+      "rota": "/galeria",
+      "carregando": "(viewer)\\galeria",
+      "erro": "(viewer)\\galeria",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Perguntas",
+      "rota": "/perguntas-ao-mundo",
+      "carregando": "(viewer)\\perguntas-ao-mundo",
+      "erro": "(viewer)\\perguntas-ao-mundo",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Admin · Escrever",
+      "rota": "/admin",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Admin · Conversas",
+      "rota": "/admin/arquivo/conversas",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Admin · Imagens",
+      "rota": "/admin/arquivo/imagens",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "390",
+      "tela": "Admin · Leitoras",
+      "rota": "/admin/leitoras",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Home",
+      "rota": "/",
+      "carregando": "(viewer)\\(home)",
+      "erro": "(viewer)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0.003
+    },
+    {
+      "viewport": "1440",
+      "tela": "Capítulo",
+      "rota": "/livro/01",
+      "carregando": "(viewer)\\livro\\[capitulo]",
+      "erro": "(viewer)\\livro\\[capitulo]",
+      "naoEncontrado": "/livro/99 → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Conto",
+      "rota": "/contos/amara",
+      "carregando": "(viewer)\\contos\\[personagem]",
+      "erro": "(viewer)\\contos\\[personagem]",
+      "naoEncontrado": "/contos/xyz → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Ficha",
+      "rota": "/personagens/amara",
+      "carregando": "(viewer)\\personagens\\[nome]",
+      "erro": "(viewer)\\personagens\\[nome]",
+      "naoEncontrado": "/personagens/xyz → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Bíblia",
+      "rota": "/biblia/parte-01",
+      "carregando": "(viewer)\\biblia\\[parte]",
+      "erro": "(viewer)\\biblia\\[parte]",
+      "naoEncontrado": "/biblia/xx → 404",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Mundo",
+      "rota": "/mundo",
+      "carregando": "(viewer)\\mundo",
+      "erro": "(viewer)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Galeria",
+      "rota": "/galeria",
+      "carregando": "(viewer)\\galeria",
+      "erro": "(viewer)\\galeria",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Perguntas",
+      "rota": "/perguntas-ao-mundo",
+      "carregando": "(viewer)\\perguntas-ao-mundo",
+      "erro": "(viewer)\\perguntas-ao-mundo",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Admin · Escrever",
+      "rota": "/admin",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Admin · Conversas",
+      "rota": "/admin/arquivo/conversas",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Admin · Imagens",
+      "rota": "/admin/arquivo/imagens",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    },
+    {
+      "viewport": "1440",
+      "tela": "Admin · Leitoras",
+      "rota": "/admin/leitoras",
+      "carregando": "admin\\(protected)",
+      "erro": "admin\\(protected)",
+      "naoEncontrado": "n/a (rota fixa; 404 global)",
+      "cls": 0
+    }
+  ]
+}

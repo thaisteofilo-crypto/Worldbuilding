@@ -23,7 +23,15 @@ import type { ItemSumario } from "@/components/leitura/leitura-shell"
 // "Ouvir" (AUD-01: fora do first-load JS); antes, o PlayerInicio leve.
 const PlayerSumario = dynamic(
   () => import("@/components/audio/player-sumario").then((m) => m.PlayerSumario),
-  { ssr: false, loading: () => <div className="h-11" /> }
+  {
+    ssr: false,
+    // HEU-01: ocupado já no toque, enquanto o chunk do player baixa.
+    loading: () => (
+      <div className="h-11" role="status" aria-busy="true">
+        <span className="sr-only">Carregando o áudio</span>
+      </div>
+    ),
+  }
 )
 
 interface PainelLeituraProps {

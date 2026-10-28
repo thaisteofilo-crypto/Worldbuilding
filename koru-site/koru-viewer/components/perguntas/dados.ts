@@ -8,6 +8,7 @@ import "server-only"
  */
 
 import { isOffline } from "@/lib/offline"
+import { memoria } from "@/app/admin/_lib/memoria"
 import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 
 interface Mensagem {
@@ -100,9 +101,24 @@ const EXEMPLOS: { id: string; msgs: Mensagem[] }[] = [
   },
 ]
 
+/** Offline: perguntas feitas nesta sessão do servidor que a autora já aprovou. */
+function novasAprovadas(): { id: string; msgs: Mensagem[] }[] {
+  const { conversasNovas, conversasVisiveis } = memoria()
+  return [...conversasNovas]
+    .filter(([id]) => conversasVisiveis.has(id))
+    .reverse()
+    .map(([id, c]) => ({
+      id,
+      msgs: [
+        { role: "user", content: c.pergunta },
+        { role: "assistant", content: c.resposta },
+      ],
+    }))
+}
+
 export async function getPerguntasPublicas(pagina: number): Promise<{ itens: PerguntaPublica[]; temMais: boolean }> {
   if (isOffline()) {
-    const itens = pagina === 1 ? EXEMPLOS.map((e) => resumir(e.id, e.msgs)).filter((p): p is PerguntaPublica => p !== null) : []
+    const itens = pagina === 1 ? [...novasAprovadas(), ...EXEMPLOS].map((e) => resumir(e.id, e.msgs)).filter((p): p is PerguntaPublica => p !== null) : []
     return { itens, temMais: false }
   }
   // Sem banco configurado (preview, CI): nenhuma pergunta pública ainda.
@@ -127,7 +143,7 @@ export async function getPerguntasPublicas(pagina: number): Promise<{ itens: Per
 export async function getConversaPublica(id: string): Promise<TrocaPublica[] | null> {
   let msgs: Mensagem[] | null = null
   if (isOffline()) {
-    msgs = EXEMPLOS.find((e) => e.id === id)?.msgs ?? null
+    msgs = [...novasAprovadas(), ...EXEMPLOS].find((e) => e.id === id)?.msgs ?? null
   } else {
     if (!/^[0-9a-f-]{36}$/i.test(id) || !supabaseConfigurado()) return null
     const supabase = createAdminDb()

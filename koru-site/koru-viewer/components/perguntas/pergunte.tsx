@@ -20,6 +20,9 @@ interface Mensagem {
 }
 
 const FALHOU = "O mundo não respondeu agora. Tente de novo em instantes."
+const DEMOROU = "O mundo demorou demais para responder. Tente de novo."
+/** Sem resposta completa em 20 s, a espera vira erro com "Tentar de novo". */
+export const TEMPO_LIMITE_MS = 20_000
 
 /** Lê o corpo SSE (`data: {"delta": "…"}`) e chama `aoReceber` a cada pedaço. */
 async function lerStream(res: Response, aoReceber: (texto: string) => void): Promise<boolean> {
@@ -74,11 +77,14 @@ export function Pergunte() {
     setTexto("")
     setErro(null)
     setEnviando(true)
+    const controle = new AbortController()
+    const relogio = window.setTimeout(() => controle.abort(), TEMPO_LIMITE_MS)
     try {
       const res = await fetch("/api/koru-chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: historico }),
+        signal: controle.signal,
       })
       const tipo = res.headers.get("content-type") ?? ""
       if (!res.ok) throw new Error()
@@ -102,8 +108,9 @@ export function Pergunte() {
       // Tira a resposta vazia, devolve a pergunta ao campo para tentar de novo.
       setConversa((c) => c.filter((m, i) => !(i >= historico.length - 1)))
       setTexto(pergunta)
-      setErro(FALHOU)
+      setErro(controle.signal.aborted ? DEMOROU : FALHOU)
     } finally {
+      window.clearTimeout(relogio)
       setEnviando(false)
     }
   }
@@ -165,6 +172,10 @@ export function Pergunte() {
                 )}
               </div>
             )
+          )}
+          {/* Antes do 1º pedaço da resposta: espera dita em palavras, não só no botão. */}
+          {enviando && conversa[conversa.length - 1]?.role === "user" && (
+            <p className="font-serif text-read">O mundo está respondendo…</p>
           )}
           {respondeu && !enviando && (
             <p className="border-t border-mist-200 pt-3 font-sans text-ui">

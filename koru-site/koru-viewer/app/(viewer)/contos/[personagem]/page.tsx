@@ -2,7 +2,8 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { MDXRemote } from "next-mdx-remote/rsc"
 
-import { contoSlugs, readMarkdownFresh } from "@/lib/content"
+import { readMarkdownFresh } from "@/lib/content"
+import { CATALOGO } from "@/lib/navigation"
 import { getObra, getPublicados } from "@/lib/data/catalog"
 import { mdxOptions } from "@/lib/mdx-options"
 import { sanitizeForMdx } from "@/lib/sanitize-md"
@@ -36,8 +37,14 @@ function nomeDoConto(titulo: string): string {
   return titulo.split(" · ")[0] ?? titulo
 }
 
+/*
+ * HEU-02: slug fora do catálogo responde 404 de verdade. Sem isto o
+ * loading.tsx faz stream do shell (200) antes do notFound() da página.
+ */
+export const dynamicParams = false
+
 export async function generateStaticParams() {
-  return contoSlugs()
+  return CATALOGO.contos.map((o) => ({ personagem: o.slug.replace(/^contos[/]/, "") }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

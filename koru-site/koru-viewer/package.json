@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
+    "prebuild": "node scripts/gerar-cores.mjs --check",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -14,6 +15,7 @@
     "test:grafismo": "node --no-warnings scripts/teste-grafismo.mts",
     "analyze": "ANALYZE=true next build",
     "knip": "knip",
+    "cores": "node scripts/gerar-cores.mjs",
     "lhci": "lhci autorun"
   },
   "dependencies": {
@@ -59,8 +61,10 @@
     "@types/node": "^25.5.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
+    "dictionary-pt": "4.0.0",
     "eslint": "^9.39.4",
     "eslint-config-next": "^16.2.3",
+    "hunspell-asm": "4.0.2",
     "knip": "^5.64.0",
     "pg": "^8.20.0",
     "pixelmatch": "^7.2.0",

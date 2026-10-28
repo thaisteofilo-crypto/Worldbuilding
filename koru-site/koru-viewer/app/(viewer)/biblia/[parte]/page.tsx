@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import { MDXRemote } from "next-mdx-remote/rsc"
 
 import { readMarkdownFresh } from "@/lib/content"
-import { obraPorSlug } from "@/lib/navigation"
+import { CATALOGO, obraPorSlug } from "@/lib/navigation"
 import { getPublicados } from "@/lib/data/catalog"
 import { mdxOptions } from "@/lib/mdx-options"
 import { glossaryRemark } from "@/lib/glossary-remark"
@@ -21,6 +21,16 @@ import { criarBibliaMdx } from "@/components/lore/biblia-mdx"
 
 interface Props {
   params: Promise<{ parte: string }>
+}
+
+/*
+ * HEU-02: slug fora do catálogo responde 404 de verdade. Sem isto o
+ * loading.tsx faz stream do shell (200) antes do notFound() da página.
+ */
+export const dynamicParams = false
+
+export async function generateStaticParams() {
+  return CATALOGO.biblia.map((o) => ({ parte: o.slug.replace(/^biblia[/]/, "") }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

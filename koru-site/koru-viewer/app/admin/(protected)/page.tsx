@@ -1,10 +1,11 @@
 import type { Metadata } from "next"
+import { cookies } from "next/headers"
 import Link from "next/link"
 
 import { AtualizarSozinho } from "@/components/admin/atualizar-sozinho"
 import { LinhaSaude } from "@/components/admin/linha-saude"
 import { ListaTextos } from "@/components/admin/lista-textos"
-import { PrimeirosPassos } from "@/components/admin/primeiros-passos"
+import { COOKIE_PRIMEIROS_PASSOS, PrimeirosPassos } from "@/components/admin/primeiros-passos"
 import { Button } from "@/components/ui/button"
 import { saudeDoSite } from "../_lib/saude"
 import { listarTextos } from "../_lib/textos"
@@ -23,7 +24,9 @@ interface Props {
  */
 export default async function EscreverPage({ searchParams }: Props) {
   const { saude: simular } = await searchParams
-  const [textos, saude] = await Promise.all([listarTextos(), saudeDoSite(simular)])
+  const [textos, saude, biscoitos] = await Promise.all([listarTextos(), saudeDoSite(simular), cookies()])
+  // HEU-02 (CLS): o servidor já sabe se o painel está escondido; nada pula na hidratação.
+  const passosEscondidos = biscoitos.get(COOKIE_PRIMEIROS_PASSOS)?.value === "1"
 
   return (
     <div className="flex flex-col gap-8">
@@ -36,7 +39,7 @@ export default async function EscreverPage({ searchParams }: Props) {
         </div>
         <LinhaSaude saude={saude} />
       </div>
-      <PrimeirosPassos />
+      <PrimeirosPassos escondidoNoServidor={passosEscondidos} />
       <ListaTextos textos={textos} />
       <AtualizarSozinho segundos={60} />
     </div>

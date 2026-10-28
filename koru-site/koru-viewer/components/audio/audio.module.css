@@ -53,13 +53,15 @@
   outline-offset: 2px;
 }
 
-/* Indicador de carregamento: gira; sob reduced-motion fica parado. */
+/* Indicador de carregamento (IDV-07): pulsa a opacidade em 300ms ease,
+   dentro da escala 150/200/300; nada de rotação linear contínua.
+   Sob reduced-motion fica parado. */
 .girando {
-  animation: girar 0.9s linear infinite;
+  animation: girar var(--duration-slow) ease infinite alternate;
 }
 @keyframes girar {
   to {
-    transform: rotate(360deg);
+    opacity: 0.35;
   }
 }
 @media (prefers-reduced-motion: reduce) {

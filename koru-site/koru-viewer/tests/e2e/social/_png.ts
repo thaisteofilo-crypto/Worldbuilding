@@ -102,7 +102,8 @@ export async function reduzir(page: Page, png: Buffer, escala: number): Promise<
       c.height = Math.round(img.height * escala)
       const ctx = c.getContext("2d")!
       ctx.imageSmoothingQuality = "high"
-      ctx.filter = "grayscale(1) invert(1) contrast(6)"
+      // peças em papel (SOC-01 r3): tinta escura já sobre claro, sem inverter
+      ctx.filter = "grayscale(1) contrast(6)"
       ctx.drawImage(img, 0, 0, c.width, c.height)
       return c.toDataURL("image/png").split(",")[1]
     },

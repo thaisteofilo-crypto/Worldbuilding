@@ -4,7 +4,7 @@ import { notFound } from "next/navigation"
 import { contoSlugs } from "@/lib/content"
 import { getSiteContent } from "@/lib/site-content"
 import { getPublishConfig, isPublic } from "@/lib/document-publish"
-import { isCharacterSlug } from "@/lib/characters"
+import { characterOrder, isCharacterSlug } from "@/lib/characters"
 import { getImagem } from "@/lib/data/images"
 import { getPublicados } from "@/lib/data/catalog"
 import { FICHAS } from "@/components/lore/fichas"
@@ -24,6 +24,16 @@ function caminhoDeLeitura(de: string | string[] | undefined): string | null {
 interface Props {
   params: Promise<{ nome: string }>
   searchParams?: Promise<Record<string, string | string[] | undefined>>
+}
+
+/*
+ * HEU-02: slug fora do catálogo responde 404 de verdade. Sem isto o
+ * loading.tsx faz stream do shell (200) antes do notFound() da página.
+ */
+export const dynamicParams = false
+
+export async function generateStaticParams() {
+  return characterOrder.map((nome) => ({ nome }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

@@ -22,7 +22,7 @@ function Textarea({ className, id, erro, validar, onBlur, "aria-describedby": de
         onBlur={campo.handleBlur}
         className={cn(
           "flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 font-sans text-base text-ink",
-          "placeholder:text-ink aria-invalid:border-2",
+          "placeholder:text-ink aria-invalid:shadow-[inset_0_0_0_1px_var(--color-ink)]",
           "disabled:cursor-not-allowed disabled:border-dashed disabled:bg-mist-100",
           className
         )}

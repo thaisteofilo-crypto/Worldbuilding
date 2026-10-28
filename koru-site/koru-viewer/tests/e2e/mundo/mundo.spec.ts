@@ -210,18 +210,57 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     await esperarSemViolacoes(page)
   })
 
-  test("conversa nova não aparece em público antes da aprovação", async ({ page, request }) => {
-    // Pergunta única: se a moderação falhasse, ela apareceria no acordeão.
-    const pergunta = `Pergunta de moderação ${Date.now()}: o que guarda o Bomi Veh?`
-    const r = await request.post("/api/koru-chat", {
-      data: { messages: [{ role: "user", content: pergunta }] },
-      failOnStatusCode: false,
-    })
-    // Sem chave da IA o envio pode falhar; a prova é a mesma: nada público.
-    expect([200, 400, 429, 500, 502, 503]).toContain(r.status())
+  test("conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece", async ({ page }, info) => {
+    test.setTimeout(90_000)
+    // Pergunta única pela UI: se a moderação falhasse, ela apareceria no acordeão.
+    const pergunta = `Moderação ${info.project.name} ${Date.now()}: o que guarda o Bomi Veh?`
+    await page.goto("/perguntas-ao-mundo")
+    await page.waitForLoadState("networkidle")
+    await page.getByLabel("Pergunte ao mundo").fill(pergunta)
+    const resposta = page.waitForResponse((r) => r.url().includes("/api/koru-chat") && r.request().method() === "POST")
+    await page.getByRole("button", { name: "Enviar" }).click()
+    const r = await resposta
+    test.skip(r.status() !== 200, `o chat respondeu ${r.status()} neste servidor (sem IA nem modo offline)`)
+    const { id } = (await r.json().catch(() => ({}))) as { id?: string }
+    await expect(page.getByText("só aparece nesta página depois que a autora aprovar")).toBeVisible()
+
+    // Antes da aprovação: nem na lista, nem pela URL direta.
     await page.goto("/perguntas-ao-mundo")
     await expect(page.getByLabel("Pergunte ao mundo")).toBeVisible()
     await expect(page.getByText(pergunta)).toHaveCount(0)
+    if (id) {
+      await page.goto(`/perguntas-ao-mundo/${id}`)
+      await expect(page.getByText(pergunta)).toHaveCount(0)
+    }
+
+    // Aprovar no admin (offline abre sem login; em produção exige a autora).
+    await page.goto("/admin/arquivo/conversas")
+    test.skip(new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
+    await page.getByRole("button", { name: `Aprovar: ${pergunta}` }).click()
+    await expect(page.getByText("Aprovada. Já aparece no site.")).toBeVisible()
+
+    await page.goto("/perguntas-ao-mundo")
+    await expect(page.getByText(pergunta).first()).toBeVisible()
+    if (id) {
+      await page.goto(`/perguntas-ao-mundo/${id}`)
+      await expect(page.getByText(pergunta).first()).toBeVisible()
+    }
+  })
+
+  test("sem resposta em 20 s, a espera vira erro com Tentar de novo", async ({ page }) => {
+    test.setTimeout(60_000)
+    await page.clock.install()
+    await page.route("**/api/koru-chat", () => {
+      /* nunca responde */
+    })
+    await page.goto("/perguntas-ao-mundo")
+    await page.waitForLoadState("networkidle")
+    await page.getByLabel("Pergunte ao mundo").fill("De onde vem a luz?")
+    await page.getByRole("button", { name: "Enviar" }).click()
+    await expect(page.getByText("O mundo está respondendo…")).toBeVisible()
+    await page.clock.runFor(20_500)
+    await expect(page.getByText("O mundo demorou demais para responder. Tente de novo.")).toBeVisible()
+    await expect(page.getByRole("button", { name: "Tentar de novo" })).toBeVisible()
   })
 
   test("acordeão aberto sem violações axe (A11Y-04/05)", async ({ page }) => {

@@ -14,6 +14,8 @@ import { toast } from "@/components/ui/toast"
  */
 
 const CHAVE = "koru.admin.primeiros-passos"
+/** Espelho da escolha em cookie, para o servidor renderizar já certo (sem salto de layout). */
+export const COOKIE_PRIMEIROS_PASSOS = "koru-admin-pp"
 
 const PASSOS = [
   { id: "escrever", rotulo: "Escrever um texto novo", onde: "Botão Novo texto, aqui em cima. Ele nasce rascunho: ninguém vê até você publicar." },
@@ -36,19 +38,26 @@ function gravar(escondido: boolean) {
   try {
     localStorage.setItem(CHAVE, JSON.stringify({ escondido }))
   } catch {}
+  document.cookie = `${COOKIE_PRIMEIROS_PASSOS}=${escondido ? "1" : "0"}; path=/admin; max-age=31536000; samesite=lax`
 }
 
-export function PrimeirosPassos() {
-  const [escondido, setEscondido] = React.useState<boolean | null>(null)
+export function PrimeirosPassos({ escondidoNoServidor = false }: { escondidoNoServidor?: boolean }) {
+  const [escondido, setEscondido] = React.useState<boolean>(escondidoNoServidor)
 
-  React.useEffect(() => setEscondido(lerEscondido()), [])
+  // Quem escondeu antes do cookie existir: migra a escolha deste aparelho.
+  React.useEffect(() => {
+    if (!escondidoNoServidor && lerEscondido()) {
+      setEscondido(true)
+      gravar(true)
+    }
+  }, [escondidoNoServidor])
 
   const mudar = React.useCallback((novo: boolean) => {
     setEscondido(novo)
     gravar(novo)
   }, [])
 
-  if (escondido !== false) return null
+  if (escondido) return null
 
   return (
     <section aria-labelledby="primeiros-passos" data-slot="primeiros-passos" className="rounded-sm border border-ink p-4">

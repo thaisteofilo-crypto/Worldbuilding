@@ -1,9 +1,9 @@
 /*
  * Cores das peças sociais (P7, SOC-01).
  *
- * `next/og` (Satori + resvg) não resolve `var(--color-*)`, então as peças
- * precisam do hex. Os valores abaixo são cópia exata de app/globals.css
- * (@theme); tests/e2e/social/cores.spec.ts falha se divergirem.
+ * GERADO por scripts/gerar-cores.mjs a partir do @theme de app/globals.css
+ * (fonte única de cor, IDV-08). Não editar à mão: mude o @theme e rode
+ * `npm run cores`. `next/og` (Satori + resvg) não resolve var(--color-*).
  */
 
 export const HEX = {
@@ -30,4 +30,13 @@ export const HEX = {
   solido: "#4a4458",
   cinza: "#a7a6a9",
   azulfrio: "#8fc3e6",
+  "dp-fundo": "#000000",
+  "dp-salmao": "#dc625e",
+  "dp-ocre": "#d6a461",
+  "dp-amarelo": "#fbdd7a",
+  "dp-coral": "#f87c56",
+  "dp-ceu": "#bfe3ed",
+  "dp-salvia": "#79876d",
+  "dp-rosa": "#f4c3cc",
+  "dp-ameixa": "#8b355f",
 } as const

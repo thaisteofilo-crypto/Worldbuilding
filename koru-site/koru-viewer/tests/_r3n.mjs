@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+const b=await chromium.launch();
+const ctx=await b.newContext({viewport:{width:390,height:844},hasTouch:true});
+const p=await ctx.newPage();
+await p.goto('http://localhost:3200/livro/01',{waitUntil:'load'});await p.waitForTimeout(1500);
+const q=async(tag)=>{await p.waitForTimeout(900);console.log(tag,await p.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>getComputedStyle(e).position==='fixed'&&e.getBoundingClientRect().width>0&&!e.closest('nextjs-portal')).map(e=>{const r=e.getBoundingClientRect();return e.tagName+'.'+String(e.className).slice(0,22)+' y'+Math.round(r.top)+'-'+Math.round(r.bottom)+' x'+Math.round(r.left)+'-'+Math.round(r.right)}).join(' ; ')))};
+await q('top');
+await p.mouse.wheel(0,1500);await q('down');
+await p.mouse.wheel(0,-300);await q('up');
+await p.screenshot({path:'../ux/evidencias/MOB-02/r3-up-390.png'});
+const pill=p.locator('button:has-text("Ouvir")').first();console.log('pill',await pill.count());
+await pill.click({timeout:5000,force:true}).catch(e=>console.log('clickfail'));await q('playing');
+await p.screenshot({path:'../ux/evidencias/MOB-02/r3-play-390.png'});
+await p.mouse.wheel(0,20000);await q('end');
+await p.screenshot({path:'../ux/evidencias/MOB-02/r3-end-play-390.png'});
+await b.close();

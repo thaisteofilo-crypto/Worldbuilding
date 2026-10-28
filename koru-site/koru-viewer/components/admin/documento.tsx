@@ -8,6 +8,7 @@ import type { EstadoEditorial, Obra } from "@/lib/contracts"
 import { acaoSalvar } from "@/app/admin/_lib/acoes"
 import { GerarPost } from "@/components/social/gerar-post"
 import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { AreaAudio, type AreaAudioProps } from "./area-audio"
 import { PublicarControle } from "./publicar-controle"
@@ -114,8 +115,10 @@ export function Documento(props: DocumentoProps) {
       <h1 className="sr-only">{titulo.trim() || "Texto sem título"}</h1>
       <div className="mt-4 flex flex-col gap-1.5">
         <Label htmlFor="titulo">Título · {ROTULO_TIPO[props.tipo]}</Label>
-        <input
+        {/* HEU-03: valida ao sair do campo, com a mensagem junto dele. */}
+        <Input
           id="titulo"
+          validar={(v) => (v.trim() ? null : "Escreva um título para o texto.")}
           value={titulo}
           onChange={(e) => {
             setTitulo(e.target.value)

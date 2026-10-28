@@ -20,7 +20,10 @@ export default function ViewerLayout({ children }: { children: React.ReactNode }
         Pular para o texto
       </a>
       <SiteHeader />
-      <main id="conteudo" tabIndex={-1} className="min-h-[60svh]">
+      {/* IDV-06: o <main> ocupa ao menos a tela inteira, então o rodapé nasce
+          abaixo da dobra enquanto loading.tsx/streaming trocam de altura e
+          não desloca nada visível (CLS 0 nas aberturas de Livro e Contos). */}
+      <main id="conteudo" tabIndex={-1} className="min-h-svh">
         {children}
       </main>
       <SiteFooter />

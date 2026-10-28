@@ -4,6 +4,8 @@ import path from "path"
 import { randomUUID } from "crypto"
 import { chaveDeQuemChama, dentroDoLimite } from "@/lib/auth/limite"
 import { createAdminDb } from "@/lib/supabase/admin"
+import { isOffline } from "@/lib/offline"
+import { memoria } from "@/app/admin/_lib/memoria"
 
 /**
  * Endpoint público do chatbot do mundo de Korú.
@@ -384,6 +386,16 @@ export async function POST(req: Request) {
         JSON.stringify({ error: "Mensagens não fornecidas." }),
         { status: 400, headers: { "Content-Type": "application/json" } }
       )
+    }
+
+    // KORU_OFFLINE=1 (só dev): resposta de teste, guardada OCULTA na memória
+    // do processo. Só vira pública depois de aprovada no admin (MUN-05).
+    if (isOffline()) {
+      const pergunta = [...messages].reverse().find((m) => m.role === "user")?.content ?? ""
+      const reply = "Resposta de teste do modo de desenvolvimento: a IA não está ligada neste servidor."
+      const id = `offline-${randomUUID()}`
+      memoria().conversasNovas.set(id, { pergunta, resposta: reply, em: new Date().toISOString() })
+      return new Response(JSON.stringify({ reply, id }), { status: 200, headers: { "Content-Type": "application/json" } })
     }
 
     const apiKey = process.env.GOOGLE_API_KEY

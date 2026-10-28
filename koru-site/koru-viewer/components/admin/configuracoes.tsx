@@ -20,6 +20,8 @@ const validarChave = (v: string) =>
 export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolean }) {
   const [chave, setChave] = React.useState("")
   const [erro, setErro] = React.useState<string | null>(null)
+  // HEU-01: ocupado (aria-busy) já no toque e 1 só envio com 2 cliques.
+  const [salvando, setSalvando] = React.useState(false)
 
   async function testar() {
     const res = await fetch("/api/settings/test", { method: "POST" })
@@ -32,15 +34,24 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
     e.preventDefault()
     const problema = validarChave(chave)
     setErro(problema)
-    if (problema) return
-    const res = await fetch("/api/settings", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ apiKey: chave.trim() }),
-    })
-    const dados = await res.json().catch(() => ({}))
-    if (!res.ok) {
-      toast.erro(dados.error ?? "Não deu para salvar. Tente de novo.")
+    if (problema || salvando) return
+    setSalvando(true)
+    let res: Response | null = null
+    let dados: { error?: string } = {}
+    try {
+      res = await fetch("/api/settings", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ apiKey: chave.trim() }),
+      })
+      dados = await res.json().catch(() => ({}))
+    } catch {
+      res = null
+    } finally {
+      setSalvando(false)
+    }
+    if (!res?.ok) {
+      toast.erro(dados.error ?? "Não deu para salvar. Confira a conexão e tente de novo.")
       return
     }
     setChave("")
@@ -94,7 +105,7 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
             validar={validarChave}
             erro={erro}
           />
-          <Button type="submit" variant="secundaria" className="self-start">
+          <Button type="submit" variant="secundaria" className="self-start" carregando={salvando}>
             Salvar chave
           </Button>
         </form>

@@ -107,9 +107,22 @@ test.describe("OCR", () => {
   })
 
   /** OCR na escala ESCALA; as caixas voltam à escala real. */
-  async function lerPalavras(page: import("@playwright/test").Page, png: Buffer) {
+  async function lerPalavras(page: import("@playwright/test").Page, png: Buffer, formato: Formato) {
     const ESCALA = 0.6
-    const { data } = await ocr.recognize(await reduzir(page, png, ESCALA), {}, { blocks: true, text: true })
+    // Lê só a área fora do grafismo (abaixo dele no feed/story, à direita no
+    // og): as listras do Doppler confundiam a segmentação do Tesseract e
+    // derrubavam palavras do título em caixa alta (SOC-01, rodada 3).
+    const [W, H] = FORMATOS[formato]
+    const g = caixasDoCartaz(formato).grafismo
+    const x = formato === "og" ? g.x + g.lado : 0
+    const y = formato === "og" ? 0 : g.y + g.lado
+    const rectangle = {
+      left: Math.round(x * ESCALA),
+      top: Math.round(y * ESCALA),
+      width: Math.round((W - x) * ESCALA),
+      height: Math.round((H - y) * ESCALA),
+    }
+    const { data } = await ocr.recognize(await reduzir(page, png, ESCALA), { rectangle }, { blocks: true, text: true })
     const palavras = (data.blocks ?? [])
       .flatMap((b) => b.paragraphs.flatMap((p) => p.lines.flatMap((l) => l.words)))
       .filter((w) => w.text.trim().length > 1)
@@ -134,7 +147,7 @@ test.describe("OCR", () => {
   ) {
     const dados = await (await request.get(`/og/dados/${chave}`)).json()
     const png = await (await request.get(`/og/${formato}/${chave}`)).body()
-    const { texto, palavras: todas } = await lerPalavras(page, png)
+    const { texto, palavras: todas } = await lerPalavras(page, png, formato)
     // posição só das palavras lidas com confiança; o título confere no texto todo
     const palavras = todas.filter((w) => w.confidence > 60)
     const lidas = new Set(normaliza(texto))
@@ -172,7 +185,7 @@ test.describe("OCR", () => {
     for (const chave of CHAVES) await conferir(page, request, "story", chave, { contraste: true })
   })
 
-  test("feed e og: título lido e contraste ≥ 7:1 sobre preto (amostra por seção)", async ({ page, request }) => {
+  test("feed e og: título lido e contraste ≥ 7:1 sobre papel (amostra por seção)", async ({ page, request }) => {
     test.setTimeout(600_000)
     const amostra = ["livro/05", "contos/amara", "biblia/parte-01", "personagens/oruku", "mundo", "inicio"]
     for (const chave of amostra) {

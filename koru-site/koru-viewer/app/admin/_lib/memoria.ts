@@ -43,6 +43,8 @@ interface Memoria {
   imagens: Map<string, ImagemMemoria>
   home: Map<string, string>
   conversasVisiveis: Set<string>
+  /** Perguntas feitas em /perguntas-ao-mundo no modo offline (nascem ocultas). */
+  conversasNovas: Map<string, { pergunta: string; resposta: string; em: string }>
 }
 
 const CHAVE = Symbol.for("koru.admin.memoria")
@@ -61,7 +63,10 @@ export function memoria(): Memoria {
     imagens: new Map(),
     home: new Map(),
     conversasVisiveis: new Set(),
+    conversasNovas: new Map(),
   }
+  // Processo de dev que já tinha a memória antes deste campo (HMR).
+  g[CHAVE].conversasNovas ??= new Map()
   return g[CHAVE]
 }
 

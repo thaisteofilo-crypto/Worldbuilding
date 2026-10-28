@@ -260,3 +260,11 @@ test.describe("IDV-08 componente único entre telas", () => {
     })
   }
 })
+
+test.describe("IDV-08 fonte única de cor", () => {
+  test("lib/social/cores.ts é gerado do @theme e está em dia", async () => {
+    const { execFileSync } = await import("node:child_process")
+    const saida = execFileSync(process.execPath, [path.join(process.cwd(), "scripts/gerar-cores.mjs"), "--check"], { encoding: "utf8" })
+    expect(saida).toContain("em dia")
+  })
+})

@@ -46,8 +46,9 @@ const EXEMPLOS: Omit<Conversa, "oculta">[] = [
 
 export async function listarConversas(): Promise<Conversa[]> {
   if (isOffline()) {
-    const visiveis = memoria().conversasVisiveis
-    return EXEMPLOS.map((c) => ({ ...c, oculta: !visiveis.has(c.id) }))
+    const { conversasVisiveis: visiveis, conversasNovas } = memoria()
+    const novas = [...conversasNovas].map(([id, c]) => ({ id, ...c })).reverse()
+    return [...novas, ...EXEMPLOS].map((c) => ({ ...c, oculta: !visiveis.has(c.id) }))
   }
   try {
     const { data } = await createAdminDb()

@@ -636,7 +636,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           href="/admin"
           hidden={embutido}
           aria-label="Voltar para Textos"
-          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-ink bg-paper text-ink hover:bg-mist-50"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-ink bg-mist-100 text-ink hover:bg-mist-200"
         >
           <ArrowLeft size={18} />
         </Link>
@@ -672,13 +672,13 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           </Button>
           {painel === 'menu' && (
             <div role="menu" className="absolute right-0 top-full z-50 mt-1 w-64 rounded-md border border-ink bg-paper p-1 shadow-float">
-              <button role="menuitem" type="button" onClick={() => { setMostrarEstrutura((v) => !v); setPainel(null) }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
+              <button role="menuitem" type="button" onClick={() => { setMostrarEstrutura((v) => !v); setPainel(null) }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
                 <ListDashes size={16} aria-hidden /> {mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'}
               </button>
-              <button role="menuitem" type="button" onClick={() => setPainel('contagem')} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
+              <button role="menuitem" type="button" onClick={() => setPainel('contagem')} className="flex w-full items-center gap-2 rounded-sm px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
                 <TextAa size={16} aria-hidden /> Contagem de palavras <span className="ml-auto text-xs text-ink-soft">Ctrl+Shift+C</span>
               </button>
-              <button role="menuitem" type="button" onClick={() => { setVersoes(listarVersoes(caminho)); setPainel('historico') }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
+              <button role="menuitem" type="button" onClick={() => { setVersoes(listarVersoes(caminho)); setPainel('historico') }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
                 <ClockCounterClockwise size={16} aria-hidden /> Histórico de versões
               </button>
             </div>
@@ -747,7 +747,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
                       type="button"
                       onClick={() => irPara(item.pos)}
                       style={{ paddingLeft: `${(item.nivel - 1) * 12 + 8}px` }}
-                      className="block w-full truncate rounded py-1.5 pr-2 text-left text-sm text-ink-soft hover:bg-mist-100 hover:text-ink"
+                      className="block w-full truncate rounded-sm py-1.5 pr-2 text-left text-sm text-ink-soft hover:bg-mist-100 hover:text-ink"
                     >
                       {item.texto}
                     </button>

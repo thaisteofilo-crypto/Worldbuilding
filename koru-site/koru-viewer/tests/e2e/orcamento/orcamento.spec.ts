@@ -18,7 +18,10 @@ import { ehMobile } from "../_helpers/viewports"
  *
  * Roda contra `next dev` com KORU_OFFLINE=1 (admin sem login, gravando na
  * memória do processo) ou contra E2E_BASE_URL. A tarefa 15 (login no admin)
- * só mede contra produção com Supabase (E2E_PRODUCAO=1).
+ * mede contra produção com Supabase (E2E_PRODUCAO=1) e, fora dela, com a
+ * rota de login simulada (o orçamento é de toques, não de autenticação).
+ * No CI (KORU_OFFLINE=1) o seed offline TEM faixa, galeria e admin: ali os
+ * pulos condicionais viram falha, para não mascarar as tarefas 6, 7 e 14.
  */
 
 interface Medida {
@@ -70,13 +73,25 @@ async function exigirAudio(page: Page) {
     .first()
     .waitFor({ timeout: 8000 })
     .catch(() => {})
-  test.skip((await page.getByRole("button", { name: /^Ouvir / }).count()) === 0, "sem faixa publicada neste servidor")
+  pularOuFalhar((await page.getByRole("button", { name: /^Ouvir / }).count()) === 0, "sem faixa publicada neste servidor")
 }
 
 /** Admin só abre com sessão (offline libera; produção exige a conta de teste). */
 async function exigirAdmin(page: Page) {
   await page.goto("/admin")
-  test.skip(new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
+  pularOuFalhar(new URL(page.url()).pathname === "/entrar", "admin exige login neste servidor")
+}
+
+/**
+ * HEU-04: fora do CI, falta de dado do servidor pula o teste; no CI (seed
+ * offline com faixa, galeria e admin) a falta é defeito e o teste falha.
+ */
+function pularOuFalhar(faltou: boolean, motivo: string) {
+  if (process.env.CI && !process.env.E2E_BASE_URL) {
+    expect(faltou, `seed do CI deveria cobrir: ${motivo}`).toBe(false)
+    return
+  }
+  test.skip(faltou, motivo)
 }
 
 async function rolarAte(page: Page, n: number) {
@@ -305,7 +320,7 @@ test.describe("Leitora", () => {
   test("14 · abrir e fechar uma imagem da galeria", async ({ page }) => {
     await page.goto("/galeria")
     const miniatura = page.locator("ul button[aria-haspopup=dialog]").first()
-    test.skip((await miniatura.count()) === 0, "galeria vazia neste servidor (sem banco)")
+    pularOuFalhar((await miniatura.count()) === 0, "galeria vazia neste servidor (sem banco)")
     await expect(miniatura).toBeVisible()
     const abrir = await medir(page, 14, "galeria: abrir", { mobile: 1, desktop: 1 }, async (t) => {
       await t.tocar(miniatura)
@@ -416,11 +431,21 @@ test.describe("Admin", () => {
   })
 
   test("15 · entrar no admin com 1 login", async ({ page }) => {
-    test.skip(!process.env.E2E_PRODUCAO, "Sem Supabase o admin abre sem login (KORU_OFFLINE); medir em produção")
-    const email = process.env.E2E_ADMIN_EMAIL ?? ""
-    const senha = process.env.E2E_ADMIN_SENHA ?? ""
-    await page.goto("/admin")
-    await page.waitForURL(/\/entrar/)
+    const producao = Boolean(process.env.E2E_PRODUCAO)
+    const email = process.env.E2E_ADMIN_EMAIL ?? "autora@exemplo.com"
+    const senha = process.env.E2E_ADMIN_SENHA ?? "senha-de-teste-123"
+    if (producao) {
+      await page.goto("/admin")
+      await page.waitForURL(/\/entrar/)
+    } else {
+      // Sem Supabase: a rota de login responde como a de produção (200) e o
+      // offline já libera /admin. Mede-se o mesmo formulário, com os mesmos toques.
+      await page.route("**/api/auth/user-login", (r) =>
+        r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ ok: true }) })
+      )
+      await page.goto("/entrar?next=/admin")
+      await page.waitForLoadState("networkidle")
+    }
     await medir(page, 15, "entrar no admin", { mobile: 1, desktop: 1 }, async (t) => {
       await t.preencher(page.getByLabel("E-mail"), email)
       await t.preencher(page.getByLabel("Senha"), senha)
@@ -440,7 +465,10 @@ test.describe("Admin", () => {
     })
     await expect(barra(page)).toContainText("No ar")
     await medir(page, 18, "desfazer", { mobile: 1, desktop: 1 }, async (t) => {
-      await t.tocar(page.getByRole("button", { name: "Desfazer" }))
+      // O Desfazer do aviso "Publicado." (pode haver outro aviso na pilha).
+      await t.tocar(
+        page.locator("[data-sonner-toast]").filter({ hasText: "Publicado." }).getByRole("button", { name: "Desfazer" })
+      )
     })
     await expect(barra(page)).toContainText("Rascunho")
   })
@@ -471,9 +499,12 @@ test.describe("Admin", () => {
           ? { name: "memo.wav", mimeType: "audio/wav", buffer: wav(4) }
           : { name: "memo.mp3", mimeType: "audio/mpeg", buffer: mp3(4) }
       )
-      await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Pronto para ouvir", {
-        timeout: 15000,
-      })
+      const estado = page.locator("[data-slot=estado-audio] .font-bold")
+      const semConversor = page.getByText("Este navegador não converte áudio")
+      await expect(estado.or(semConversor).first()).toBeVisible({ timeout: 15000 })
+      // Limite do navegador de teste (sem codificador AAC), não do orçamento.
+      test.skip(await semConversor.isVisible(), "este navegador de teste não converte áudio (sem AAC)")
+      await expect(estado).toContainText("Pronto para ouvir", { timeout: 15000 })
       await t.tocar(page.getByRole("button", { name: "Publicar áudio" }))
     }, 1) // escolher o arquivo no seletor do sistema é a 2ª das 3 ações
     await expect(page.locator("[data-slot=estado-audio] .font-bold")).toContainText("Publicado")
@@ -503,10 +534,14 @@ test.describe("Admin", () => {
       await medir(page, 21, `trocar imagem: ${uso}`, { mobile: 4, desktop: 4 }, async (t) => {
         await irNoAdmin(page, t, "Arquivo")
         await page.waitForURL(/\/admin\/arquivo$/)
-        await t.tocar(page.getByRole("link", { name: new RegExp(rotulo) }))
-        await page.waitForURL(new RegExp(`/imagens/${uso}`))
+        // Arquivo → Imagens (uma tela com os 4 tipos) → item → arquivo.
+        await t.tocar(page.getByRole("link", { name: /^Imagens/ }))
+        await page.waitForURL(/\/admin\/arquivo\/imagens$/)
+        await expect(page.getByRole("heading", { name: rotulo })).toBeVisible()
         const escolha = page.waitForEvent("filechooser")
-        await t.tocar(page.locator("main li label").first())
+        const alvo = page.locator(`#img-${uso} li label`).first()
+        await alvo.scrollIntoViewIfNeeded()
+        await t.tocar(alvo)
         const chooser = await escolha
         await chooser.setFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
       }, 1) // escolher o arquivo no seletor do sistema conta como mais 1 toque
@@ -541,7 +576,7 @@ test.describe("Admin", () => {
     await medir(page, 25, "moderar conversa", { mobile: 3, desktop: 3 }, async (t) => {
       await irNoAdmin(page, t, "Arquivo")
       await page.waitForURL(/\/admin\/arquivo$/)
-      await t.tocar(page.getByRole("link", { name: /Perguntas ao mundo/ }))
+      await t.tocar(page.getByRole("link", { name: /Perguntas e cadastros/ }))
       await page.waitForURL(/\/conversas$/)
       await t.tocar(page.getByRole("button", { name: /^(Aprovar|Ocultar):/ }).first())
     })

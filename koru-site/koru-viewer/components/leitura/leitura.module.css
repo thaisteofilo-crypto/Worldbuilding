@@ -70,7 +70,7 @@
    o foco devolvido a um botão depois de um toque não prende a interface. */
 .cromo :global([data-slot="site-header"]) {
   transition:
-    transform 170ms ease,
+    transform var(--duration-base) ease,
     opacity var(--duration-fast) ease;
 }
 .cromo[data-cromo-oculto] :global([data-slot="site-header"]:not(:has(:focus-visible))) {
@@ -89,7 +89,7 @@
 
 .flutuantes {
   transition:
-    transform 170ms ease,
+    transform var(--duration-base) ease,
     opacity var(--duration-fast) ease;
 }
 .flutuantes[data-oculto]:not(:has(:focus-visible)),

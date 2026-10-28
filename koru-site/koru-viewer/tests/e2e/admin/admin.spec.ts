@@ -340,6 +340,90 @@ test.describe("HEU-03 · arquivar com desfazer e exclusão nominal", () => {
   })
 })
 
+/** Botão "Desfazer" do aviso que traz `texto` (há outros avisos na tela). */
+function desfazerDoAviso(page: Page, texto: string | RegExp) {
+  return page.locator("[data-sonner-toast]").filter({ hasText: texto }).getByRole("button", { name: "Desfazer" })
+}
+
+/** Cada projeto mexe num item diferente da grade (a memória offline é do processo). */
+const PROJETOS = ["chromium-390", "chromium-1440", "webkit-390", "webkit-1440"]
+
+test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
+  for (const uso of ["capa", "personagem"] as const) {
+    test(`imagem (${uso}): tirar arquiva e Desfazer devolve`, async ({ page }, info) => {
+      test.setTimeout(90_000)
+      await page.goto(`/admin/arquivo/imagens/${uso}`)
+      await page.waitForLoadState("networkidle")
+      const indice = Math.max(0, PROJETOS.indexOf(info.project.name)) + 1
+      const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
+      await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
+      await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
+      await item.getByRole("button", { name: "Tirar imagem" }).click()
+      await expect(page.getByText("Imagem tirada. Volta a capa gerada.")).toBeVisible()
+      await expect(item.getByRole("button", { name: "Tirar imagem" })).toHaveCount(0)
+      await desfazerDoAviso(page, "Imagem tirada").click()
+      // Offline não há URL pública: a grade volta ao que o servidor diz.
+      await expect(page.getByText("Desfeito.")).toBeVisible()
+    })
+  }
+
+  test("conversa: ocultar e Desfazer devolve ao site", async ({ page, request }, info) => {
+    const pergunta = `Arquivar conversa ${info.project.name} ${Date.now()}: de onde vem a luz?`
+    const r = await request.post("/api/koru-chat", { data: { messages: [{ role: "user", content: pergunta }] }, failOnStatusCode: false })
+    test.skip(r.status() !== 200, "sem chat neste servidor")
+    await page.goto("/admin/arquivo/conversas")
+    await page.getByRole("button", { name: `Aprovar: ${pergunta}` }).click()
+    await expect(page.getByRole("button", { name: `Ocultar: ${pergunta}` })).toBeVisible()
+    await page.getByRole("button", { name: `Ocultar: ${pergunta}` }).click()
+    await expect(page.getByRole("button", { name: `Aprovar: ${pergunta}` })).toBeVisible()
+    await desfazerDoAviso(page, "Ocultada.").click()
+    await expect(page.getByText("Desfeito.")).toBeVisible()
+    await expect(page.getByRole("button", { name: `Ocultar: ${pergunta}` })).toBeVisible()
+  })
+
+  test("áudio: tirar do ar e Desfazer volta a publicar", async ({ page }, info) => {
+    test.setTimeout(90_000)
+    await criarRascunho(page, `Teste arquivar áudio ${info.project.name} ${Date.now()}`)
+    const escolha = page.waitForEvent("filechooser")
+    await page.getByRole("button", { name: "Escolher áudio" }).click()
+    await (await escolha).setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wav(2) })
+    const estado = page.locator("[data-slot=estado-audio] .font-bold")
+    const semConversor = page.getByText("Este navegador não converte áudio")
+    await expect(estado.or(semConversor).first()).toBeVisible({ timeout: 20_000 })
+    test.skip(await semConversor.isVisible(), "este navegador de teste não tem codificador AAC")
+    await expect(estado).toContainText("Pronto para ouvir", { timeout: 20_000 })
+    await page.getByRole("button", { name: "Publicar áudio" }).click()
+    await expect(estado).toContainText("Publicado")
+    const area = page.locator('section[aria-labelledby="audio-titulo"]')
+    await area.getByRole("button", { name: "Tirar do ar" }).click()
+    await expect(page.getByText("Áudio saiu do ar.")).toBeVisible()
+    await expect(estado).not.toContainText("Publicado")
+    await desfazerDoAviso(page, "Áudio saiu do ar.").click()
+    await expect(page.getByText("Desfeito.")).toBeVisible()
+    await expect(estado).toContainText("Publicado")
+  })
+
+  test("nenhum DELETE físico alcançável pela interface", async () => {
+    // Rotas e ações que a UI chama: nenhuma apaga linha do banco nem arquivo do Storage.
+    const raiz = process.cwd()
+    const pastas = ["app/api/admin", "app/admin/_lib", "lib/data"]
+    const achados: string[] = []
+    const varrer = (dir: string) => {
+      if (!fs.existsSync(dir)) return
+      for (const nome of fs.readdirSync(dir)) {
+        const caminho = path.join(dir, nome)
+        if (fs.statSync(caminho).isDirectory()) varrer(caminho)
+        else if (/\.(ts|tsx)$/.test(nome)) {
+          const texto = fs.readFileSync(caminho, "utf8")
+          if (/\.delete\(\s*\)|\.storage[\s\S]{0,120}?\.remove\(/.test(texto)) achados.push(path.relative(raiz, caminho))
+        }
+      }
+    }
+    for (const p of pastas) varrer(path.join(raiz, p))
+    expect(achados).toEqual([])
+  })
+})
+
 test.describe("AUD-04 · áudio em 3 ações", () => {
   test("escolher → aguardar → publicar, com os estados em ordem (tarefa 19)", async ({ page }, info) => {
     await criarRascunho(page, `Teste áudio ${info.project.name} ${Date.now()}`)

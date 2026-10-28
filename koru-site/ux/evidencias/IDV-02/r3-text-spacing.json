@@ -1,0 +1,49 @@
+{
+ "data": "2026-10-28",
+ "textSpacing": {
+  "/@320": [],
+  "/@390": [],
+  "/@1440": [],
+  "/livro/01@320": [],
+  "/livro/01@390": [],
+  "/livro/01@1440": [],
+  "/contos/amara@320": [],
+  "/contos/amara@390": [],
+  "/contos/amara@1440": [],
+  "/biblia/parte-01@320": [],
+  "/biblia/parte-01@390": [],
+  "/biblia/parte-01@1440": []
+ },
+ "gutter390": {
+  "/": {
+   "primeiroBloco": "H1",
+   "left": 108
+  },
+  "/livro/01": {
+   "primeiroBloco": "P",
+   "left": 143
+  },
+  "/contos/amara": {
+   "primeiroBloco": "P",
+   "left": 116
+  },
+  "/biblia/parte-01": {
+   "primeiroBloco": "P",
+   "left": 171
+  }
+ },
+ "italico": {
+  "/@320": 0,
+  "/@390": 0,
+  "/@1440": 0,
+  "/livro/01@320": 0,
+  "/livro/01@390": 0,
+  "/livro/01@1440": 0,
+  "/contos/amara@320": 0,
+  "/contos/amara@390": 0,
+  "/contos/amara@1440": 0,
+  "/biblia/parte-01@320": 0,
+  "/biblia/parte-01@390": 0,
+  "/biblia/parte-01@1440": 0
+ }
+}

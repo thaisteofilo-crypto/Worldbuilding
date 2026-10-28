@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+const b=await chromium.launch();
+const ctx=await b.newContext({viewport:{width:390,height:844}});
+const p=await ctx.newPage();
+await p.goto('http://localhost:3200/entrar',{waitUntil:'networkidle'});
+await p.click('button[type=submit]');await p.waitForTimeout(500);
+console.log('empty submit focus',await p.evaluate(()=>document.activeElement.outerHTML.slice(0,100)));
+await p.fill('#email','a@b.co');await p.fill('#senha','123');await p.click('button[type=submit]');await p.waitForTimeout(500);
+console.log('short pw focus',await p.evaluate(()=>document.activeElement.id+' '+document.querySelector('#senha').getAttribute('aria-describedby')));
+await p.goto('http://localhost:3200/admin',{waitUntil:'networkidle'});
+console.log(await p.evaluate(()=>document.querySelector('input[type=search]').outerHTML.slice(0,300)));
+await p.goto('http://localhost:3200/admin/texto/livro/01',{waitUntil:'networkidle'});
+console.log(await p.evaluate(()=>document.querySelector('select').outerHTML.slice(0,200)+' || '+document.querySelector('select').closest('div').outerHTML.slice(0,300)));
+await p.goto('http://localhost:3200/admin/arquivo/configuracoes',{waitUntil:'networkidle'});
+console.log(await p.evaluate(()=>document.querySelector('input[type=password]').outerHTML.slice(0,300)));
+await b.close();

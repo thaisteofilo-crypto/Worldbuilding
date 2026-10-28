@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation"
 
 import type { EstadoEditorial } from "@/lib/contracts"
 import { acaoEstado, acaoExcluir } from "@/app/admin/_lib/acoes"
+import { seguro } from "@/components/admin/acao-segura"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -61,7 +62,7 @@ export function PublicarControle({
 
   async function mudar(novo: EstadoEditorial, em: string | null, aviso: string) {
     if (antesDeMudar && !(await antesDeMudar())) return
-    const r = await acaoEstado(slug, novo, em)
+    const r = await seguro(acaoEstado(slug, novo, em))
     if (!r.ok) {
       toast.erro(r.erro, { tentarDeNovo: () => void mudar(novo, em, aviso) })
       return
@@ -72,7 +73,6 @@ export function PublicarControle({
     setAberto(false)
     setAgendando(false)
     router.refresh()
-    toast.sucesso(aviso, {
     // A11Y-04: "Tirar do ar" some depois da ação; o foco não pode cair no body.
     requestAnimationFrame(() => {
       const ativo = document.activeElement
@@ -80,8 +80,9 @@ export function PublicarControle({
         barraRef.current?.querySelector<HTMLButtonElement>("button[data-gatilho-publicar]")?.focus()
       }
     })
+    toast.sucesso(aviso, {
       desfazer: async () => {
-        const volta = await acaoEstado(slug, anterior, anterior === "agendado" ? anteriorEm : null)
+        const volta = await seguro(acaoEstado(slug, anterior, anterior === "agendado" ? anteriorEm : null))
         if (!volta.ok) {
           toast.erro(volta.erro)
           return
@@ -108,7 +109,6 @@ export function PublicarControle({
     await mudar("agendado", iso, `Agendado para ${dataCurta(iso)}.`)
   }
 
-  async function apagar() {
   // A11Y-03: a barra é sticky no rodapé; publica a altura dela em --publicar-h
   // para o scroll-padding-bottom do html não deixar controle focado por baixo.
   const barraRef = React.useRef<HTMLDivElement>(null)
@@ -126,7 +126,8 @@ export function PublicarControle({
     }
   }, [])
 
-    const r = await acaoExcluir(slug)
+  async function apagar() {
+    const r = await seguro(acaoExcluir(slug))
     if (!r.ok) {
       toast.erro(r.erro, { tentarDeNovo: () => void apagar() })
       return
@@ -138,8 +139,8 @@ export function PublicarControle({
 
   return (
     <div
-      data-slot="barra-publicar"
       ref={barraRef}
+      data-slot="barra-publicar"
       className="sticky bottom-0 z-30 -mx-[var(--gutter)] mt-8 border-t border-ink bg-paper px-[var(--gutter)] pb-[max(12px,env(safe-area-inset-bottom))] pt-3 sm:-mx-5 sm:px-5"
     >
       <div className="flex items-center gap-3">
@@ -208,6 +209,13 @@ export function PublicarControle({
                   <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Voltou para rascunho.")}>
                     Voltar para rascunho
                   </Button>
+                  {/*
+                    HEU-03, exceção documentada: "Excluir para sempre" só existe
+                    em Arquivados, só para texto não canônico e passa pelo
+                    diálogo que nomeia o item. É exclusão lógica (excluirTexto
+                    marca o texto como excluído); a UI nunca dispara DELETE
+                    físico no banco nem no Storage.
+                  */}
                   {!canonico && (
                     <Button variant="secundaria" className="w-full border-dashed" onClick={() => setExcluir(true)}>
                       Excluir para sempre
@@ -257,7 +265,7 @@ export function PublicarRapido({ slug, titulo, estado }: { slug: string; titulo:
 
   async function trocar() {
     setOcupado(true)
-    const r = await acaoEstado(slug, noAr ? "rascunho" : "no_ar", null)
+    const r = await seguro(acaoEstado(slug, noAr ? "rascunho" : "no_ar", null))
     setOcupado(false)
     if (!r.ok) {
       toast.erro(r.erro)
@@ -267,7 +275,7 @@ export function PublicarRapido({ slug, titulo, estado }: { slug: string; titulo:
     router.refresh()
     toast.sucesso(noAr ? "Saiu do ar." : "Publicado.", {
       desfazer: async () => {
-        const volta = await acaoEstado(slug, anterior, null)
+        const volta = await seguro(acaoEstado(slug, anterior, null))
         if (!volta.ok) return toast.erro(volta.erro)
         router.refresh()
         toast.aviso("Desfeito.")

@@ -93,17 +93,6 @@
      (lib/grafismo/doppler.ts); as variantes de texto "sobre preto/papel"
      saíram por não terem uso (IDV-01: 0 tokens sem uso). */
 
-  /* ─── Aliases semânticos (legado shadcn) ───
-     Só os que algum componente ainda lê (IDV-01); os sem uso saíram. */
-  --color-background: var(--color-paper);
-  --color-card: var(--color-paper);
-  --color-popover: var(--color-paper);
-  --color-secondary: var(--color-mist-100);
-  --color-accent: var(--color-mist-50);
-  --color-destructive: var(--color-ink);
-  --color-border: var(--color-ink);
-  --color-input: var(--color-ink);
-
   /* ─── Raios: 6 (botão, capa), 12 (painel), 24 (sheet) e pílula (rounded-full) ─── */
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -111,12 +100,8 @@
 
   /* ─── Sombras ─── */
   --shadow-pill: 0 2px 6px 0 rgb(0 0 0 / 0.2);
-  --shadow-pill-hover: 0 2px 6px 0 rgb(0 0 0 / 0.4);
   --shadow-float: 0 1px 3px 0 rgb(0 0 0 / 0.3);
   --shadow-sheet: 0 0 6px 0 rgb(0 0 0 / 0.4);
-
-  /* ─── Movimento ─── */
-  --ease-site: ease;
 
   /* ─── Breakpoints (iguais ao original) ─── */
   --breakpoint-sm: 36rem;   /* 576 */
@@ -138,7 +123,7 @@
   --text-nav-sheet: 1.375rem;         /* 22 */
   --text-nav-sheet--line-height: 1.6875rem;
   /* Título de obra em card, linha de índice e FAQ. Não se chama "card"
-     porque --color-card (legado) faria `text-card` virar cor. */
+     para não colidir com nomes de cor. */
   --text-obra: 1.25rem;               /* 20 */
   --text-obra--line-height: 1.4375rem;
   --text-obra--letter-spacing: 0.025em;
@@ -152,7 +137,6 @@
   --text-title--line-height: 2.25rem;
   --text-title-lg: 3.9375rem;         /* 63 / 60 */
   --text-title-lg--line-height: 3.75rem;
-  --publicar-h: 0px; /* barra fixa de publicação do admin; medida por publicar-controle (A11Y-03) */
   --text-caps: 3.5rem;                /* 56 / 44 */
   --text-caps--line-height: 2.75rem;
   --text-caps-lg: 4rem;               /* 64 / 50 */
@@ -168,6 +152,7 @@
   --header-h: 56px;
   --player-h: 0px; /* a P2 passa a 64px quando o mini-player estiver aberto */
   --flutuantes-h: 0px; /* pilha de flutuantes da leitura no mobile (A11Y-03, MOB-02) */
+  --publicar-h: 0px; /* barra fixa de publicação do admin; medida por publicar-controle (A11Y-03) */
   --gutter: 18px;
   --grid-max: 1440px;
   --duration-fast: 150ms;
@@ -176,28 +161,6 @@
   --line: 1px solid var(--color-ink);
   --line-soft: 1px solid var(--color-mist-200);
 
-  /* Legado: triplets HSL usados em `hsl(var(--x))` inline pelas telas antigas.
-     Mapeados para o núcleo switch-lit. A P8 apaga junto com o legado. */
-  --background: 60 14% 97%;
-  --foreground: 0 0% 0%;
-  --card: 60 14% 97%;
-  --card-foreground: 0 0% 0%;
-  --popover: 60 14% 97%;
-  --popover-foreground: 0 0% 0%;
-  --primary: 0 0% 0%;
-  --primary-foreground: 60 14% 97%;
-  --secondary: 86 19% 93%;
-  --secondary-foreground: 0 0% 0%;
-  --muted: 86 19% 93%;
-  --muted-foreground: 0 0% 0%;
-  --accent-shadcn: 96 17% 94%;
-  --accent-foreground-shadcn: 0 0% 0%;
-  --destructive: 0 0% 0%;
-  --border-shadcn: 0 0% 0%;
-  --input: 0 0% 0%;
-  --ring: 0 0% 0%;
-  --admin-hover: var(--color-mist-50);
-  --admin-active: var(--color-mist-100);
 }
 
 /* ─── Base ─── */
