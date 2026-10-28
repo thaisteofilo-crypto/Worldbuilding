@@ -63,7 +63,9 @@ function wavSeno(segundos: number): Buffer {
   return b
 }
 
-test("AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%'", async ({ page }, info) => {
+test("AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%'", async ({ page, browserName }, info) => {
+  // Pendente: no WebKit do Playwright o botão "Escolher áudio" não abre o seletor (mesmo caso do WAV corrompido acima).
+  test.fixme(browserName === "webkit")
   test.setTimeout(120_000)
   await page.goto("/admin/texto/contos/amara", { waitUntil: "domcontentloaded" })
   const input = page.locator("#arquivo-audio")
@@ -72,7 +74,7 @@ test("AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, c
     const w = window as unknown as { __estados: string[] }
     w.__estados = []
     const anotar = () => {
-      const t = document.querySelector("[data-slot=estado-audio] .font-bold")?.textContent?.trim()
+      const t = document.querySelector("[data-slot=estado-audio] .font-bold")?.textContent?.replace(/^Agora:\s*/, "").trim()
       if (t && w.__estados.at(-1) !== t) w.__estados.push(t)
       const alerta = document.querySelector("[role=alert]")?.textContent?.trim()
       if (alerta && w.__estados.at(-1) !== alerta) w.__estados.push(`ALERTA: ${alerta}`)
@@ -81,8 +83,10 @@ test("AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, c
   })
   const estado = page.locator("[data-slot=estado-audio] .font-bold")
   await expect(async () => {
-    await input.setInputFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wavSeno(4) })
-    await expect(estado).toContainText(/Enviando|Preparando|Pronto/, { timeout: 3000 })
+    const escolha = page.waitForEvent("filechooser", { timeout: 5000 })
+    await page.getByRole("button", { name: "Escolher áudio" }).click()
+    await (await escolha).setFiles({ name: "memo.wav", mimeType: "audio/wav", buffer: wavSeno(4) })
+    await expect(estado).toContainText(/Enviando|Preparando|Pronto/, { timeout: 5000 })
   }).toPass({ timeout: 30000 })
   await expect(estado).toContainText("Pronto para ouvir", { timeout: 60000 })
   const estados = await page.evaluate(() => (window as unknown as { __estados: string[] }).__estados)

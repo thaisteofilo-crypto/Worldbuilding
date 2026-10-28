@@ -1,0 +1,8 @@
+    Error: expect(locator).toBeVisible() failed
+    Error: element(s) not found
+    test-results\e2e-admin-audio-envio-AUD--56eeb-de-formato-1-ação-sem-envio-chromium-390\test-failed-1.png
+[chromium-390] estados: Enviando 0% | Preparando | Pronto para ouvir
+  1 failed
+  2 passed (39.7s)
+tsc --noEmit: ok
+Obs.: 'WAV com corpo ilegível' falhou 3x no servidor dev compartilhado (estado volta a vazio sem alerta = remontagem por HMR de outras frentes); reproduzido à mão no mesmo servidor (script Playwright direto): decodeAudioData -> EncodingError e alerta 'Esse arquivo não parece ser um áudio' estável por 10 s. Comportamento do componente correto; flake de ambiente.

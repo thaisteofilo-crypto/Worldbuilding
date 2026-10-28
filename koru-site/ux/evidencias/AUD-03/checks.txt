@@ -1,0 +1,73 @@
+AUD-03 · checks (ciclo 2, leitura-audio) · 2026-10-28T10:50:36-03:00 · máquina local Windows, KORU_OFFLINE=1
+
+== 7) ls public/media ==
+ls: cannot access 'public/media': No such file or directory
+-> pasta não existe: 0 arquivos de áudio em public/media. PASSA
+
+   busca por áudio em public/:
+0
+
+== 6) 2 faixas publicadas p/ o mesmo doc violam a constraint ==
+pgTAP: supabase/tests/04_audio_publicacao.test.sql
+4:select * from no_plan();
+8:select throws_ok(
+11:  '23505', null, 'duas faixas publicadas para o mesmo documento violam a constraint');
+12:select throws_ok(
+15:select throws_ok(
+supabase/migrations/20261027120200_leitura_audio.sql:89:create unique index audio_uma_publicada_por_doc on public.audio_tracks (slug) where estado = 'publicada';
+Execução: PENDENTE nesta máquina. 'npx supabase test db' exige o stack local (Docker).
+  docker ps -> Error response from daemon: Docker Desktop is unable to start
+  Rodar: cd koru-viewer && npx supabase start && npx supabase test db (espera: ok 04_audio_publicacao, 23505).
+
+== 1) Range bytes=0-1 na signed URL -> 206 ==
+PENDENTE de Supabase real (KORU_OFFLINE=1 não gera signed URL).
+  Rodar: curl -sI -H 'Range: bytes=0-1' "<signedURL>" | head -1   (espera HTTP/2 206)
+  O próprio servidor já depende disso: finalizarUploadAudio() lê Range bytes=0-524287 (lib/data/audio.ts).
+
+== 2) GET sem token -> 400/403 ==
+PENDENTE de Supabase real. Bucket privado (migrations/20261027120400_storage.sql):
+8:insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+18:  ('audio', 'audio', false, 209715200,
+21:  set public = excluded.public,
+  Rodar: curl -s -o /dev/null -w '%{http_code}' https://<ref>.supabase.co/storage/v1/object/audio/<caminho>  (espera 400)
+
+== 3) Mesma signed URL em 2 renderizações dentro de 5 h ==
+13: * Cache da signed URL: unstable_cache com revalidate de 5 h e tag "audio".
+14: * É o equivalente de `'use cache'` + cacheLife({ revalidate: 5 h }) +
+19:import { unstable_cache } from "next/cache"
+24:import { revalidarAudio } from "@/lib/revalidate"
+54:const faixaEmCache = unstable_cache(
+65:    const { data: assinada } = await db.storage.from(BUCKET).createSignedUrl(faixa.caminho, VALIDADE_URL_S)
+80:  { revalidate: CACHE_S, tags: ["audio"] }
+213:  const { data: assinada } = await db.storage.from(BUCKET).createSignedUrl(faixa.caminho, 120)
+Decisão registrada: unstable_cache (revalidate 5 h, tag 'audio') em vez de 'use cache' + cacheLife.
+  Motivo: 'use cache' exige cacheComponents: true no next.config, o que troca o modelo de cache
+  do site inteiro (todas as frentes). Semântica igual: URL de 6 h reaproveitada por 5 h; tag 'audio'
+  invalida ao publicar. Medição real (duas cargas com a mesma URL) pendente de Supabase real.
+
+== 4) ffprobe aac/1 canal/64 kb/s/moov no início; ebur128 -18 ±1 LUFS ==
+Configuração em lib/audio/converter-m4a.ts:
+21:const TAXA = 44100
+22:const KBPS = 64
+23:const ALVO_LUFS = -18
+36:      codec: "mp4a.40.2",
+38:      numberOfChannels: 1,
+158:  enc.configure({ codec: "mp4a.40.2", sampleRate: TAXA, numberOfChannels: 1, bitrate: KBPS * 1000 })
+Medição do arquivo gerado: PENDENTE. Nenhum navegador local tem codificador AAC no WebCodecs
+  (ux/evidencias/AUD-04/rev2-aac-por-navegador.txt: mp4a.40.2 false em Chromium/Chrome/Edge; WebKit sem AudioEncoder),
+  então o converter devolve null e nenhum M4A é gerado aqui; ffprobe/ffmpeg também não existem nesta máquina.
+  Estrutura faststart (ftyp+moov antes de mdat) já medida: ux/evidencias/AUD-04/rev2-muxer-faststart.json.
+  Rodar em Safari 17+/Chrome macOS: gerar o M4A pelo admin e 'ffprobe -show_streams x.m4a; ffmpeg -i x.m4a -af ebur128 -f null -'.
+Ciclo 2: sem AAC o original (MP3/M4A/WAV) sobe como está para a autora não ficar sem enviar (AUD-04);
+  nesse caso a faixa NÃO é normalizada (mime registrado em audio_tracks: audio/mpeg|audio/wav|audio/mp4).
+
+== 5) TUS 25 MB, rede derrubada a 50%, retoma ==
+43:const LIMITE_SIMPLES = 6 * 1024 * 1024
+197:            .upload(caminho, arquivo, { cacheControl: CACHE_ARQUIVO, upsert: false, contentType: tipo })
+209:              headers: { authorization: `Bearer ${token}`, "x-upsert": "false" },
+210:              metadata: { bucketName: "audio", objectName: caminho, contentType: tipo, cacheControl: CACHE_ARQUIVO },
+217:            envio.findPreviousUploads().then((anteriores) => {
+218:              if (anteriores.length) envio.resumeFromPreviousUpload(anteriores[0])
+Retomada real PENDENTE de Supabase real (offline não há endpoint TUS).
+
+RESUMO: PASSA 7. Estáticos ok 3, 5, 6 (código/migração/teste). Pendentes de Supabase real/Docker: 1, 2, 3(medição), 5(medição), 6(execução). Pendente de navegador com AAC: 4.
