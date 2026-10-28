@@ -6,6 +6,7 @@ import { expect, test } from "@playwright/test"
 import { createWorker, PSM, type Worker } from "tesseract.js"
 
 import { HEX } from "../../../lib/social/cores"
+import { caixasDoCartaz } from "../../../lib/social/layouts"
 import { analisarCaixa, CHAVES, dimensoes, reduzir, sha } from "./_png"
 
 /*
@@ -107,7 +108,7 @@ test.describe("OCR", () => {
 
   /** OCR na escala ESCALA; as caixas voltam à escala real. */
   async function lerPalavras(page: import("@playwright/test").Page, png: Buffer) {
-    const ESCALA = 1
+    const ESCALA = 0.6
     const { data } = await ocr.recognize(await reduzir(page, png, ESCALA), {}, { blocks: true, text: true })
     const palavras = (data.blocks ?? [])
       .flatMap((b) => b.paragraphs.flatMap((p) => p.lines.flatMap((l) => l.words)))
@@ -158,8 +159,10 @@ test.describe("OCR", () => {
         const a = await analisarCaixa(page, png, { x: x0, y: y0, w: x1 - x0, h: y1 - y0 })
         expect(a.temTinta).toBe(true)
         expect(a.contraste, `contraste de "${w.text}"`).toBeGreaterThanOrEqual(7)
-        // o texto nunca fica sobre a capa: o fundo da caixa é papel
-        expect(a.fundoPapel, `fundo de "${w.text}"`).toBeGreaterThanOrEqual(0.98)
+        // o texto nunca fica sobre o grafismo (o grão mora só dentro dele)
+        const g = caixasDoCartaz(formato).grafismo
+        const sobre = x0 < g.x + g.lado && x1 > g.x && y0 < g.y + g.lado && y1 > g.y
+        expect(sobre, `"${w.text}" sobre o grafismo`).toBe(false)
       }
     }
   }
@@ -169,7 +172,7 @@ test.describe("OCR", () => {
     for (const chave of CHAVES) await conferir(page, request, "story", chave, { contraste: true })
   })
 
-  test("feed e og: título lido e contraste ≥ 7:1 sobre papel (amostra por seção)", async ({ page, request }) => {
+  test("feed e og: título lido e contraste ≥ 7:1 sobre preto (amostra por seção)", async ({ page, request }) => {
     test.setTimeout(600_000)
     const amostra = ["livro/05", "contos/amara", "biblia/parte-01", "personagens/oruku", "mundo", "inicio"]
     for (const chave of amostra) {

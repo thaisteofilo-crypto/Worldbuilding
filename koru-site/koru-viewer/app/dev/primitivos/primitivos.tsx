@@ -27,7 +27,7 @@ import { Badge } from "@/components/ui/badge"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { CharacterDot } from "@/components/koru/character-dot"
-import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { SectionHeader } from "@/components/koru/section-header"
 import { Ilustracao } from "@/components/koru/ilustracao"
 import { CORES_PERSONAGEM, characterOrder } from "@/lib/characters"
@@ -162,13 +162,8 @@ export function Primitivos() {
             const c = CORES_PERSONAGEM[slug]
             return (
               <li key={slug} className="flex flex-col gap-1.5">
-                <div className="relative aspect-[2/3] overflow-hidden rounded-sm">
-                  <CapaGranulada
-                    slug={`contos/${slug}`}
-                    a={c.capa[0]}
-                    b={c.capa[1]}
-                    variante={"dissolucao" in c && c.dissolucao ? "dissolucao" : "padrao"}
-                  />
+                <div className="relative aspect-square overflow-hidden rounded-sm bg-dp-fundo">
+                  <GrafismoDoppler chave={`contos/${slug}`} />
                 </div>
                 <CharacterDot label={c.rotulo} personagem={slug} mostrarNome className="text-ui" />
               </li>

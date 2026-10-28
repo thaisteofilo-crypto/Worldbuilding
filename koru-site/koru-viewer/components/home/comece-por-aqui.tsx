@@ -8,11 +8,11 @@
 import Link from "next/link"
 
 import type { Obra } from "@/lib/contracts"
-import { CapaGranulada } from "@/components/koru/capa-granulada"
+import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { CharacterDot } from "@/components/koru/character-dot"
 
 import { Carrossel } from "./carrossel"
-import { corDaBolinha, formaDe, tituloCurto, varianteDaCapa } from "./rotulos"
+import { corDaBolinha, formaDe, tituloCurto } from "./rotulos"
 
 interface ComecePorAquiProps {
   /** 4 a 5 obras em ordem de leitura. */
@@ -37,11 +37,10 @@ export function ComecePorAqui({ obras }: ComecePorAquiProps) {
 
 function CardObra({ obra }: { obra: Obra }) {
   const titulo = tituloCurto(obra)
-  const [a, b] = obra.cores
   return (
     <Link href={obra.href} className="group block rounded-sm text-ink">
-      <div className="relative aspect-[2/3] overflow-hidden rounded-sm bg-mist-100">
-        <CapaGranulada slug={obra.slug} a={a} b={b} variante={varianteDaCapa(obra)} />
+      <div className="relative aspect-square overflow-hidden rounded-sm bg-dp-fundo">
+        <GrafismoDoppler chave={obra.slug} />
       </div>
       <h3 className="mt-2 font-serif text-obra">
         <span className="wght-reserve" data-text={titulo}>

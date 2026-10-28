@@ -68,13 +68,6 @@ function tokenDe(valor: string): TokenCor | null {
   return t && t in HEX ? (t as TokenCor) : null
 }
 
-/** Resolve um token `var(--color-*)` (ou hex) para hex. */
-export function hexDe(valor: string): string {
-  const t = tokenDe(valor)
-  if (t) return HEX[t]
-  return /^#[0-9a-f]{3,8}$/i.test(valor) ? valor : HEX.paper
-}
-
 /** Nome legível da cor para o texto alternativo. */
 export function nomeDaCor(valor: string): string {
   const t = tokenDe(valor)

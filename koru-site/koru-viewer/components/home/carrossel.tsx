@@ -12,6 +12,7 @@
  */
 
 import * as React from "react"
+import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react"
 
 import { SectionHeader } from "@/components/koru/section-header"
 import { cn } from "@/lib/utils"
@@ -120,7 +121,7 @@ function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitad
         "disabled:cursor-default disabled:border-dashed disabled:bg-paper disabled:hover:bg-paper"
       )}
     >
-      <span aria-hidden="true">{direcao === 1 ? "→" : "←"}</span>
+      {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}
       <span className="sr-only">{direcao === 1 ? "Próximos" : "Anteriores"}</span>
     </button>
   )

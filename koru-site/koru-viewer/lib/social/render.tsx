@@ -2,7 +2,7 @@ import "server-only"
 
 import { ImageResponse } from "next/og"
 
-import { hashSlug } from "@/components/koru/capa-granulada"
+import { hashTexto as hashSlug } from "@/lib/grafismo/doppler"
 
 import { altSugerido } from "./alt-sugerido"
 import { resolverPeca } from "./conteudo"
@@ -59,7 +59,7 @@ async function pngDaPeca(
   const pronto = semCache ? undefined : cache.get(etag)
   if (pronto) return { png: pronto, etag }
   const { largura, altura } = FORMATOS[formato]
-  const resposta = new ImageResponse(composicao(formato, peca, frase, host), {
+  const resposta = new ImageResponse(composicao(formato, peca, frase), {
     width: largura,
     height: altura,
     fonts: await fontesOg(),

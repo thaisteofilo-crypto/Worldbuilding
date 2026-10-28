@@ -38,20 +38,16 @@ export const CHAVES = [
 ]
 
 export interface AnaliseCaixa {
-  /** Razão de contraste entre a tinta mais escura e o fundo da caixa. */
+  /** Razão de contraste entre o texto (mais claro) e o fundo da caixa. */
   contraste: number
-  /**
-   * Fração dos pixels claros da caixa que são neutros (papel ou papel+tinta
-   * no antisserrilhado). Cor saturada aqui = texto sobre a capa.
-   */
-  fundoPapel: number
   /** Há tinta (texto) na caixa? */
   temTinta: boolean
 }
 
 /**
  * Lê a caixa (x, y, w, h) do PNG num canvas do navegador e mede o contraste
- * do texto contra o fundo. "Fundo" = pixels claros (luminância > 0,6); o fundo esperado é o papel #F9F9F7.
+ * do texto (pixel mais claro) contra o fundo (pixel mais escuro); o fundo
+ * esperado é o preto liso do cartaz Doppler, e o texto é claro.
  */
 export async function analisarCaixa(
   page: Page,
@@ -73,31 +69,28 @@ export async function analisarCaixa(
         const s = v / 255
         return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4
       }
-      let minL = 1
-      let maxFundo = 0
-      let fundo = 0
-      let papel = 0
+      let maxL = 0
+      let minFundo = 1
       for (let i = 0; i < data.length; i += 4) {
         const [r, g, b] = [data[i], data[i + 1], data[i + 2]]
         const L = 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
-        if (L < minL) minL = L
-        if (L > 0.6) {
-          fundo++
-          if (L > maxFundo) maxFundo = L
-          if (Math.max(r, g, b) - Math.min(r, g, b) <= 6) papel++
-        }
+        if (L > maxL) maxL = L
+        if (L < minFundo) minFundo = L
       }
       return {
-        contraste: (maxFundo + 0.05) / (minL + 0.05),
-        fundoPapel: fundo ? papel / fundo : 0,
-        temTinta: minL < 0.05,
+        contraste: (maxL + 0.05) / (minFundo + 0.05),
+        temTinta: maxL > 0.3,
       }
     },
     { dataUrl: `data:image/png;base64,${png.toString("base64")}`, caixa }
   )
 }
 
-/** Reduz o PNG pela escala dada (no canvas do navegador). O OCR lê melhor letras de 20–50px. */
+/**
+ * Reduz o PNG pela escala dada (no canvas do navegador) e inverte as cores:
+ * o cartaz é texto claro sobre preto, e o OCR lê melhor tinta escura sobre
+ * claro. O OCR lê melhor letras de 20–50px.
+ */
 export async function reduzir(page: Page, png: Buffer, escala: number): Promise<Buffer> {
   const b64 = await page.evaluate(
     async ({ dataUrl, escala }) => {
@@ -109,6 +102,7 @@ export async function reduzir(page: Page, png: Buffer, escala: number): Promise<
       c.height = Math.round(img.height * escala)
       const ctx = c.getContext("2d")!
       ctx.imageSmoothingQuality = "high"
+      ctx.filter = "grayscale(1) invert(1) contrast(6)"
       ctx.drawImage(img, 0, 0, c.width, c.height)
       return c.toDataURL("image/png").split(",")[1]
     },
