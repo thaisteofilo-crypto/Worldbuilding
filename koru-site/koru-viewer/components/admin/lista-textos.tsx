@@ -89,7 +89,7 @@ export function ListaTextos({ textos }: { textos: TextoAdmin[] }) {
           onChange={(e) => setBusca(e.target.value)}
           placeholder="Buscar pelo título"
           autoComplete="off"
-          className="h-11 w-full rounded-sm border border-ink bg-paper px-3 text-ui sm:max-w-xs"
+          className="h-11 w-full rounded-sm border border-ink bg-paper px-3 text-base sm:max-w-xs"
         />
         <div role="group" aria-label="Tipo de texto" className="flex flex-wrap gap-2">
           {FILTROS.map((f) => (

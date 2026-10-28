@@ -553,7 +553,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         aria-label="Estilo do parágrafo"
         value={estilo}
         onChange={(e) => mudarEstilo(e.target.value)}
-        className="h-11 min-w-11 shrink-0 rounded-md border border-ink bg-paper px-2 text-sm text-ink"
+        className="h-11 min-w-11 shrink-0 rounded-md border border-ink bg-paper px-2 text-base text-ink md:text-sm"
         title="Estilo do parágrafo (Ctrl+Alt+0 a 3)"
       >
         <option value="p">Texto normal</option>
@@ -812,7 +812,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         role="toolbar"
         aria-label="Formatação"
         className={`${styles.barraMovel} ${embutido ? 'relative' : 'fixed inset-x-0 z-50'} flex items-center gap-0.5 overflow-x-auto border-t border-ink bg-paper px-2 py-1 md:hidden`}
-        style={embutido ? undefined : { bottom: tecladoOffset, paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
+        style={embutido ? undefined : { bottom: tecladoOffset || 'var(--publicar-h, 0px)', paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
       >
         <Botao rotulo={mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'} ativo={mostrarEstrutura} onClick={() => setMostrarEstrutura((v) => !v)}>
           <ListDashes size={18} />
@@ -829,7 +829,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         <div role="dialog" aria-label="Link" className="fixed left-1/2 top-28 z-50 w-[min(92vw,420px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-3 shadow-sheet">
           <form onSubmit={(e) => { e.preventDefault(); aplicarLink() }} className="flex flex-col gap-2">
             <label htmlFor="link-url" className="text-sm text-ink">Endereço do link</label>
-            <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-10 rounded-md border border-ink bg-paper px-3 text-sm text-ink" onKeyDown={(e) => { if (e.key === 'Escape') setPainel(null) }} />
+            <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-11 rounded-md border border-ink bg-paper px-3 text-base text-ink md:text-sm" onKeyDown={(e) => { if (e.key === 'Escape') setPainel(null) }} />
             <div className="flex justify-end gap-2">
               {ed?.isActive('link') && (
                 <Button variant="secundaria" size="compacto" onClick={() => { ed.chain().focus().extendMarkRange('link').unsetLink().run(); setPainel(null) }}>Tirar link</Button>
@@ -867,8 +867,8 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         </div>
       )}
 
-      <input ref={inputImagem} type="file" accept="image/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
-      <input ref={inputAudio} type="file" accept="audio/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
+      <input ref={inputImagem} type="file" aria-label="Enviar imagem" accept="image/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
+      <input ref={inputAudio} type="file" aria-label="Enviar áudio" accept="audio/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
     </div>
   )
 }

@@ -283,6 +283,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       <input
         ref={inputRef}
         id="arquivo-audio"
+        aria-label="Enviar arquivo de áudio"
         type="file"
         accept={ACEITOS}
         className="sr-only"

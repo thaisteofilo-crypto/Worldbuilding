@@ -152,6 +152,7 @@
   --text-title--line-height: 2.25rem;
   --text-title-lg: 3.9375rem;         /* 63 / 60 */
   --text-title-lg--line-height: 3.75rem;
+  --publicar-h: 0px; /* barra fixa de publicação do admin; medida por publicar-controle (A11Y-03) */
   --text-caps: 3.5rem;                /* 56 / 44 */
   --text-caps--line-height: 2.75rem;
   --text-caps-lg: 4rem;               /* 64 / 50 */
@@ -207,7 +208,7 @@
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top));
-    scroll-padding-bottom: calc(var(--player-h) + var(--flutuantes-h) + env(safe-area-inset-bottom));
+    scroll-padding-bottom: calc(var(--player-h) + var(--flutuantes-h) + var(--publicar-h) + env(safe-area-inset-bottom));
   }
 
   body {

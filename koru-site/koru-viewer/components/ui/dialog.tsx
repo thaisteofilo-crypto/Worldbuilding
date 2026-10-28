@@ -53,8 +53,7 @@ function DialogContent({
   rotuloFechar = "Fechar",
   ...props
 }: DialogContentProps) {
-  const ref = React.useRef<HTMLDivElement>(null)
-  useInertBackground(ref)
+  const ref = useInertBackground<HTMLDivElement>()
   return (
     <DialogPortal>
       <DialogOverlay />

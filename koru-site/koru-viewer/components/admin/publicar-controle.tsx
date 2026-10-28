@@ -73,6 +73,13 @@ export function PublicarControle({
     setAgendando(false)
     router.refresh()
     toast.sucesso(aviso, {
+    // A11Y-04: "Tirar do ar" some depois da ação; o foco não pode cair no body.
+    requestAnimationFrame(() => {
+      const ativo = document.activeElement
+      if (!ativo || ativo === document.body || !ativo.isConnected) {
+        barraRef.current?.querySelector<HTMLButtonElement>("button[data-gatilho-publicar]")?.focus()
+      }
+    })
       desfazer: async () => {
         const volta = await acaoEstado(slug, anterior, anterior === "agendado" ? anteriorEm : null)
         if (!volta.ok) {
@@ -102,6 +109,23 @@ export function PublicarControle({
   }
 
   async function apagar() {
+  // A11Y-03: a barra é sticky no rodapé; publica a altura dela em --publicar-h
+  // para o scroll-padding-bottom do html não deixar controle focado por baixo.
+  const barraRef = React.useRef<HTMLDivElement>(null)
+  React.useEffect(() => {
+    const el = barraRef.current
+    if (!el) return
+    const raiz = document.documentElement
+    const medir = () => raiz.style.setProperty("--publicar-h", `${el.offsetHeight}px`)
+    medir()
+    const ro = new ResizeObserver(medir)
+    ro.observe(el)
+    return () => {
+      ro.disconnect()
+      raiz.style.removeProperty("--publicar-h")
+    }
+  }, [])
+
     const r = await acaoExcluir(slug)
     if (!r.ok) {
       toast.erro(r.erro, { tentarDeNovo: () => void apagar() })
@@ -115,6 +139,7 @@ export function PublicarControle({
   return (
     <div
       data-slot="barra-publicar"
+      ref={barraRef}
       className="sticky bottom-0 z-30 -mx-[var(--gutter)] mt-8 border-t border-ink bg-paper px-[var(--gutter)] pb-[max(12px,env(safe-area-inset-bottom))] pt-3 sm:-mx-5 sm:px-5"
     >
       <div className="flex items-center gap-3">
@@ -129,7 +154,7 @@ export function PublicarControle({
         )}
         <Sheet open={aberto} onOpenChange={(v) => (setAberto(v), v || setAgendando(false))}>
           <SheetTrigger asChild>
-            <Button variant={publicavel ? "primaria" : "secundaria"}>{publicavel ? "Publicar" : "Opções"}</Button>
+            <Button data-gatilho-publicar="" variant={publicavel ? "primaria" : "secundaria"}>{publicavel ? "Publicar" : "Opções"}</Button>
           </SheetTrigger>
           <SheetContent side="bottom" className="sm:mx-auto sm:max-w-lg sm:rounded-b-none">
             <SheetHeader>

@@ -62,28 +62,19 @@ function Nome({ entrada }: { entrada: GlossaryEntry }) {
 }
 
 function PopoverGlossario({ entrada, gatilho }: { entrada: GlossaryEntry; gatilho: React.ReactElement }) {
-  const ref = React.useRef<HTMLDivElement>(null)
   const id = React.useId()
   return (
     <Popover.Root modal>
       <Popover.Trigger asChild>{gatilho}</Popover.Trigger>
       <Popover.Portal>
-        <ConteudoPopover refConteudo={ref} id={id} entrada={entrada} />
+        <ConteudoPopover id={id} entrada={entrada} />
       </Popover.Portal>
     </Popover.Root>
   )
 }
 
-function ConteudoPopover({
-  refConteudo,
-  id,
-  entrada,
-}: {
-  refConteudo: React.RefObject<HTMLDivElement | null>
-  id: string
-  entrada: GlossaryEntry
-}) {
-  useInertBackground(refConteudo)
+function ConteudoPopover({ id, entrada }: { id: string; entrada: GlossaryEntry }) {
+  const refConteudo = useInertBackground<HTMLDivElement>()
   return (
     <Popover.Content
       ref={refConteudo}
@@ -144,13 +135,13 @@ export function GlossarioPainel({ entrada, gatilho }: GlossarioPainelProps) {
 
 /**
  * Classe do termo marcado: só o sublinhado tracejado preto, sem mudar a cor.
- * Alvo de toque ≥ 44px (IDV-04): um ::after transparente de 44px de altura,
- * centrado no termo, amplia a área de toque sem mexer na altura da linha
- * (padding num <button> mexeria: o botão é atômico na linha).
+ * Alvo de toque ≥ 44px (IDV-04, A11Y-01): o próprio botão ganha 9px de padding
+ * vertical compensado por -9px de margem (inline-block), então a caixa medida
+ * tem ≥ 44px e a altura da linha não muda. O fundo de hover fica só no
+ * conteúdo (bg-clip-content) para não invadir as linhas vizinhas.
  */
 export const CLASSE_TERMO = cn(
-  "relative inline cursor-help appearance-none border-0 bg-transparent p-0 text-left",
-  "after:absolute after:inset-x-0 after:top-1/2 after:h-11 after:-translate-y-1/2 after:content-['']",
+  "relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-0 py-[9px] -my-[9px] text-left align-baseline",
   " font-[inherit] text-[length:inherit] leading-[inherit] tracking-[inherit] text-ink",
   "underline decoration-ink decoration-dashed decoration-1 underline-offset-[5px]",
   "hover:bg-mist-50 aria-expanded:bg-mist-100"

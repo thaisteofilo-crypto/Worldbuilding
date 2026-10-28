@@ -66,8 +66,7 @@ function SheetContent({
   rotuloFechar = "Fechar",
   ...props
 }: SheetContentProps) {
-  const ref = React.useRef<HTMLDivElement>(null)
-  useInertBackground(ref)
+  const ref = useInertBackground<HTMLDivElement>()
   const escura = superficie === "escura"
   return (
     <SheetPortal>
