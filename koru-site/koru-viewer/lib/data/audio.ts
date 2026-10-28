@@ -172,7 +172,8 @@ function lerCabecalhoMp4(buf: Uint8Array): { ftyp: boolean; duracao: number | nu
 
 /**
  * Confere o arquivo enviado (só admin) e marca a versão como "pronto".
- * Aceita AAC em .m4a com o índice no começo (faststart), até 200 MB.
+ * Aceita AAC em .m4a com o índice no começo (faststart), até 200 MB. O admin
+ * converte WAV/MP3/M4A no navegador antes (lib/audio/converter-m4a.ts).
  * Mensagens em português, sem código, com uma ação de correção.
  */
 export async function finalizarUploadAudio(slug: string, versao: number): Promise<ResultadoAudio> {
@@ -208,14 +209,14 @@ export async function finalizarUploadAudio(slug: string, versao: number): Promis
   const total = Number(resp.headers.get("content-range")?.split("/")[1] ?? resp.headers.get("content-length") ?? 0)
   const cabeca = new Uint8Array(await resp.arrayBuffer())
 
-  if (total > LIMITE_AUDIO_BYTES) return falhar("O arquivo passa de 200 MB. Exporte em M4A (AAC, 64 kbps, mono) e envie de novo.")
+  if (total > LIMITE_AUDIO_BYTES) return falhar("O arquivo passa de 200 MB. Divida a gravação em partes menores e envie de novo.")
   const mp4 = lerCabecalhoMp4(cabeca)
-  if (!mp4.ftyp) return falhar("Este arquivo não é um áudio M4A. Exporte em M4A (AAC, 64 kbps, mono) e envie de novo.")
+  if (!mp4.ftyp) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
   if (!mp4.moovNoInicio || !mp4.duracao) {
-    return falhar("O áudio precisa ser exportado com a opção de streaming (faststart). Exporte de novo e envie.")
+    return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
   }
   const kbps = total && mp4.duracao ? (total * 8) / mp4.duracao / 1000 : 0
-  if (kbps > 320) return falhar("O áudio está pesado demais para ouvir no celular. Exporte em 64 kbps e envie de novo.")
+  if (kbps > 320) return falhar("O áudio não foi preparado no envio. Escolha o arquivo de novo no Chrome ou no Safari atualizado.")
 
   await db
     .from("audio_tracks")

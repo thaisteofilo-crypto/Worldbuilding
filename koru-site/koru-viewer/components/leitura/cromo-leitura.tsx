@@ -31,7 +31,7 @@ import styles from "@/components/leitura/leitura.module.css"
 const LIMIAR_PX = 8
 const TOPO_PX = 120
 const INTERATIVO =
-  'a, button, input, select, textarea, summary, label, [role=button], [tabindex]:not([tabindex="-1"]), [data-slot=glossario-termo]'
+  'a, button, input, select, textarea, summary, label, [role=button], [tabindex]:not([tabindex="-1"]), [data-glossario-termo]'
 
 interface CromoLeituraProps {
   obra: Obra
@@ -97,13 +97,17 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
         setOculto(proximo)
       })
     }
-    // Tocar no meio do texto (fora de links e botões) traz a interface de volta.
+    // Tocar no meio do texto (fora de links e botões) alterna o modo imersivo
+    // em 1 toque: esconde a interface se ela está à vista, traz de volta se não.
     const corpo = document.querySelector<HTMLElement>('[data-slot="leitura-corpo"]')
     const aoTocar = (e: MouseEvent) => {
       const alvo = e.target as HTMLElement | null
       if (alvo?.closest(INTERATIVO)) return
       if (window.getSelection()?.toString()) return
-      setOculto(false)
+      const escondida = document.documentElement.hasAttribute("data-cromo-oculto")
+      if (escondida) document.documentElement.removeAttribute("data-cromo-oculto")
+      else document.documentElement.setAttribute("data-cromo-oculto", "")
+      setOculto(!escondida)
     }
     window.addEventListener("scroll", aoRolar, { passive: true })
     corpo?.addEventListener("click", aoTocar)

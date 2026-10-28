@@ -2,11 +2,13 @@
 
 import * as React from "react"
 
-import type { IdParagrafo, MapaParagrafos, TrechoParagrafo } from "@/lib/contracts"
+import type { MapaParagrafos } from "@/lib/contracts"
 import { acaoAudioEnviado, acaoPrepararAudio, acaoPublicarAudio } from "@/app/admin/_lib/acoes-audio"
 import { Button } from "@/components/ui/button"
 import { toast } from "@/components/ui/toast"
 import { cn } from "@/lib/utils"
+import { converterParaM4a, garantirFaststart } from "@/lib/audio/converter-m4a"
+import { mapaCompleto } from "@/lib/audio/sincronia"
 
 /*
  * Área "Áudio" do documento (AUD-04): escolher o arquivo (ou arrastar),
@@ -20,7 +22,7 @@ const ACEITOS = ".wav,.mp3,.m4a,.aac,audio/wav,audio/x-wav,audio/mpeg,audio/mp4,
 
 type Fase =
   | { tipo: "vazio" }
-  | { tipo: "enviando"; pct: number }
+  | { tipo: "enviando"; pct: number; rotulo?: string }
   | { tipo: "preparando" }
   | { tipo: "pronto"; versao: number }
   | { tipo: "publicado"; versao: number | null }
@@ -95,17 +97,41 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     }
   }, [previa])
 
-  async function receber(arquivo: File | undefined) {
-    if (!arquivo) return
+  async function receber(original: File | undefined) {
+    if (!original) return
+    let arquivo: File = original
     if (arquivo.size > LIMITE_MB * 1024 * 1024) {
       setFase({
         tipo: "erro",
-        mensagem: `Este áudio passa de ${LIMITE_MB} MB. Exporte em M4A ou MP3, que fica bem menor, e escolha de novo.`,
+        mensagem: `Este áudio passa de ${LIMITE_MB} MB. Divida a gravação em partes menores e escolha de novo.`,
       })
       return
     }
     if (!(await pareceAudio(arquivo))) {
       setFase({ tipo: "erro", mensagem: "Este arquivo não parece ser um áudio. Escolha um WAV, MP3 ou M4A." })
+      return
+    }
+    // Converte aqui mesmo para M4A mono 64 kbps, faststart, -18 LUFS (AUD-03/04):
+    // a autora envia o WAV, MP3 ou memo do celular como está.
+    setFase({ tipo: "enviando", pct: 0, rotulo: "Convertendo" })
+    try {
+      const convertido = await converterParaM4a(original, (pct) =>
+        setFase({ tipo: "enviando", pct, rotulo: "Convertendo" })
+      )
+      // Sem codificador AAC (Chrome no Windows, Firefox): um M4A segue como
+      // está, só com o índice movido para o começo; WAV/MP3 pedem outro navegador.
+      const m4a = convertido ? null : await garantirFaststart(original)
+      if (convertido) arquivo = convertido.arquivo
+      else if (m4a) arquivo = m4a
+      else {
+        setFase({
+          tipo: "erro",
+          mensagem: "Este navegador não consegue preparar o áudio. Abra o painel no Chrome ou no Safari atualizado e escolha o arquivo de novo.",
+        })
+        return
+      }
+    } catch {
+      setFase({ tipo: "erro", mensagem: "Não deu para abrir este áudio. Confira se ele toca no aparelho e escolha outra vez." })
       return
     }
     const local = URL.createObjectURL(arquivo)
@@ -114,7 +140,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
       duracao = await duracaoDoArquivo(arquivo, local)
     } catch {
       URL.revokeObjectURL(local)
-      setFase({ tipo: "erro", mensagem: "Não deu para abrir este áudio. Exporte de novo em M4A ou MP3 e escolha outra vez." })
+      setFase({ tipo: "erro", mensagem: "Não deu para abrir este áudio. Confira se ele toca no aparelho e escolha outra vez." })
       return
     }
 
@@ -164,7 +190,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     envioRef.current = null
 
     setFase({ tipo: "preparando" })
-    const registro = await acaoAudioEnviado(slug, preparo.valor.versao, arquivo.name, duracao)
+    const registro = await acaoAudioEnviado(slug, preparo.valor.versao, original.name, duracao)
     if (!registro.ok) {
       setFase({ tipo: "erro", mensagem: registro.erro })
       return
@@ -235,7 +261,7 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
               {i > 0 && <span aria-hidden="true">→</span>}
               <span className={cn(i === passoAtual ? "font-bold" : "font-normal", i > passoAtual && "text-ink")}>
                 {i === passoAtual && <span className="sr-only">Agora: </span>}
-                {i === 0 && fase.tipo === "enviando" ? `Enviando ${fase.pct}%` : passo}
+                {i === 0 && fase.tipo === "enviando" ? `${fase.rotulo ?? "Enviando"} ${fase.pct}%` : passo}
               </span>
             </React.Fragment>
           ))}
@@ -360,13 +386,10 @@ function Marcacao({
     setInicios((v) => [...v, audio?.currentTime ?? 0])
   }
 
+  // Sem marcação (ou marcação parcial), o resto do mapa sai da duração,
+  // proporcional ao tamanho de cada parágrafo (AUD-05): nunca publica sem mapa.
   function mapa(): MapaParagrafos | null {
-    if (inicios.length < 2) return null
-    return inicios.map<TrechoParagrafo>((inicio, i) => ({
-      paragrafo: `p-${i + 1}` as IdParagrafo,
-      inicio,
-      fim: inicios[i + 1] ?? duracao,
-    }))
+    return mapaCompleto(paragrafos, duracao, inicios)
   }
 
   return (
@@ -396,7 +419,7 @@ function Marcacao({
         </div>
       )}
       <div className="flex flex-wrap gap-2.5">
-        <Button variant="secundaria" onClick={() => onPublicar(marcando ? mapa() : null)}>
+        <Button variant="secundaria" onClick={() => onPublicar(mapa())}>
           Publicar áudio
         </Button>
         {!marcando && paragrafos.length > 1 && (

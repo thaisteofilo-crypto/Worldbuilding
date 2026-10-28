@@ -154,11 +154,22 @@ export function prepararTexto(markdown: string): TextoPreparado {
   return { corpo, epigrafe: epigrafe || null }
 }
 
-/** Itens do sumário: os h2 do texto preparado, com os mesmos ids do render. */
+/**
+ * Itens do sumário: os h2 do texto preparado, com os mesmos ids do render.
+ * Textos com menos de 2 h2 (partes da bíblia organizadas em h3) usam os h3
+ * como seções, para o sumário nunca sair vazio (LEI-07). Rótulo só com
+ * numeral ("VI.") vira o numeral limpo ("VI").
+ */
 export function itensDoSumario(corpo: string): { id: string; titulo: string }[] {
-  return extractHeadings(corpo)
-    .filter((h) => h.level === 2)
-    .map((h) => ({ id: h.id, titulo: h.text }))
+  const todos = extractHeadings(corpo)
+  const h2 = todos.filter((h) => h.level === 2)
+  const escolhidos = h2.length >= 2 ? h2 : todos.filter((h) => h.level === 3).length >= 2 ? todos : h2
+  return escolhidos.map((h) => ({ id: h.id, titulo: limparRotulo(h.text) }))
+}
+
+function limparRotulo(titulo: string): string {
+  const so = titulo.trim().match(/^([IVXLCDM]+|\d+)[.:)]?$/)
+  return so ? so[1] : titulo
 }
 
 interface RotuloSecao {

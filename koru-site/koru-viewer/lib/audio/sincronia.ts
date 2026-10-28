@@ -1,4 +1,4 @@
-import type { IdParagrafo, MapaParagrafos } from "@/lib/contracts"
+import type { IdParagrafo, MapaParagrafos, TrechoParagrafo } from "@/lib/contracts"
 
 /*
  * Texto e voz sincronizados por parágrafo (AUD-05, 04 §a.5).
@@ -59,4 +59,37 @@ export function tempoCurto(segundos: number): string {
   const m = Math.floor((s % 3600) / 60)
   const r = String(s % 60).padStart(2, "0")
   return h ? `${h}:${String(m).padStart(2, "0")}:${r}` : `${m}:${r}`
+}
+
+/**
+ * Mapa completo de uma faixa (AUD-05). Usa os inícios marcados à mão para os
+ * primeiros parágrafos; o restante do tempo é dividido entre os parágrafos
+ * que faltam, proporcional ao número de caracteres de cada um (a voz lê em
+ * ritmo quase constante). Nunca devolve mapa vazio quando há texto e duração.
+ */
+export function mapaCompleto(
+  paragrafos: readonly string[],
+  duracao: number,
+  inicios: readonly number[] = []
+): MapaParagrafos | null {
+  const n = paragrafos.length
+  if (!n || !(duracao > 0)) return null
+  const marcados = inicios.slice(0, n)
+  const tempos = [...marcados]
+  const desde = marcados.length ? marcados[marcados.length - 1] : 0
+  const restantes = paragrafos.slice(marcados.length ? marcados.length - 1 : 0)
+  const pesos = restantes.map((p) => Math.max(1, p.length))
+  const total = pesos.reduce((a, b) => a + b, 0)
+  const janela = Math.max(0, duracao - desde)
+  let acc = desde
+  // O último marcado já está em `tempos`; os seguintes começam ao fim dele.
+  pesos.forEach((peso, i) => {
+    if (i > 0 || !marcados.length) tempos.push(acc)
+    acc += (peso / total) * janela
+  })
+  return tempos.slice(0, n).map<TrechoParagrafo>((inicio, i) => ({
+    paragrafo: `p-${i + 1}` as IdParagrafo,
+    inicio: Math.round(inicio * 100) / 100,
+    fim: Math.round((tempos[i + 1] ?? duracao) * 100) / 100,
+  }))
 }

@@ -1,0 +1,4 @@
+chrome {"mp4a.40.2@44100":false,"opus@44100":true,"mp4a.40.2@48000":false,"opus@48000":true}
+chrome-headful {"mp4a.40.2@44100":false,"opus@44100":true,"mp4a.40.2@48000":false,"opus@48000":true}
+msedge {"mp4a.40.2@44100":false,"opus@44100":true,"mp4a.40.2@48000":false,"opus@48000":true}
+webkit "sem AudioEncoder"

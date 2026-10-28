@@ -365,3 +365,51 @@ test.describe("A11Y-08 (contribuição) · movimento reduzido na leitura", () =>
     expect(m.fT).toBe("none")
   })
 })
+
+test.describe("LEI-02 · retomada (regras de 3% e 95% e áudio)", () => {
+  const CHAVE = "koru:leitura:v1"
+  async function semear(page: import("@playwright/test").Page, pct: number, paragrafo: string, audioT: number | null = null) {
+    await page.addInitScript(
+      ([chave, valor]) => {
+        if (!sessionStorage.getItem("semeado")) {
+          localStorage.setItem(chave as string, valor as string)
+          sessionStorage.setItem("semeado", "1")
+        }
+      },
+      [CHAVE, JSON.stringify({ "contos/amara": { slug: "contos/amara", paragrafo, pct, audioT, atualizadoEm: new Date().toISOString() } })]
+    )
+  }
+
+  for (const [pct, abreNoTopo] of [
+    [0.02, true],
+    [0.5, false],
+    [0.97, true],
+  ] as const) {
+    test(`progresso de ${Math.round(pct * 100)}% abre ${abreNoTopo ? "no topo" : "no parágrafo salvo"}`, async ({ page }) => {
+      await semear(page, pct, "p-20")
+      await abrir(page, "/contos/amara")
+      await page.waitForTimeout(600)
+      const y = await page.evaluate(() => window.scrollY)
+      if (abreNoTopo) {
+        expect(y).toBeLessThan(10)
+        await expect(page.locator('[data-slot="aviso-retomada"]')).toHaveCount(0)
+      } else {
+        expect(y).toBeGreaterThan(500)
+        expect(await paragrafoNoTopo(page)).toBeGreaterThanOrEqual(19)
+      }
+    })
+  }
+
+  test("áudio pausado em 3:12 volta a ±5 s depois de recarregar", async ({ page }) => {
+    await semear(page, 0.5, "p-20", 192)
+    await abrir(page, "/contos/amara")
+    const ouvir = ehMobile(page)
+      ? page.getByRole("button", { name: /^Ouvir Amara/ })
+      : page.locator("aside").getByRole("button", { name: /^Ouvir Amara/ })
+    if (ehMobile(page)) await ouvir.tap()
+    else await ouvir.click()
+    await expect.poll(() => page.evaluate(() => document.querySelector("audio")?.currentTime ?? 0), { timeout: 10_000 }).toBeGreaterThan(187)
+    const t = await page.evaluate(() => document.querySelector("audio")!.currentTime)
+    expect(Math.abs(t - 192)).toBeLessThanOrEqual(5)
+  })
+})

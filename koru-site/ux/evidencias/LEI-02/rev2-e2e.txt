@@ -1,0 +1,24 @@
+
+Running 18 tests using 8 workers
+
+  -   8 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta
+  ✓   7 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:203:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (7.2s)
+  ✓   2 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:203:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (7.6s)
+  ✓   9 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 2% abre no topo (7.3s)
+  ✓   5 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:403:7 › LEI-02 · retomada (regras de 3% e 95% e áudio) › áudio pausado em 3:12 volta a ±5 s depois de recarregar (7.9s)
+  ✓   3 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 50% abre no parágrafo salvo (8.0s)
+  ✓   4 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 2% abre no topo (8.2s)
+  ✓   6 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 97% abre no topo (8.1s)
+  ✓   1 [chromium-390] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta (8.3s)
+  ✓  10 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 50% abre no parágrafo salvo (8.9s)
+  ✓  11 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:403:7 › LEI-02 · retomada (regras de 3% e 95% e áudio) › áudio pausado em 3:12 volta a ±5 s depois de recarregar (8.7s)
+  ✓  12 [chromium-1440] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 97% abre no topo (8.2s)
+  ✓  14 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:203:7 › LEI-06 · a interface some e a leitura respira › respiro entre seções de 130 a 180px e nenhum contêiner de rolagem interno (14.2s)
+  ✓  17 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 50% abre no parágrafo salvo (14.8s)
+  ✓  16 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 97% abre no topo (14.8s)
+  ✓  15 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:388:9 › LEI-02 · retomada (regras de 3% e 95% e áudio) › progresso de 2% abre no topo (15.0s)
+  ✓  13 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:178:7 › LEI-06 · a interface some e a leitura respira › tocar no meio do texto traz a interface de volta (15.6s)
+  ✓  18 [webkit-390] › tests\e2e\leitura\leitura.spec.ts:403:7 › LEI-02 · retomada (regras de 3% e 95% e áudio) › áudio pausado em 3:12 volta a ±5 s depois de recarregar (16.5s)
+
+  1 skipped
+  17 passed (36.6s)

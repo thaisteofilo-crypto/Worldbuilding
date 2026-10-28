@@ -15,6 +15,7 @@
  * bloqueio. Texto sem áudio não mostra nada de áudio.
  */
 
+import { PainelFixo } from "@/components/leitura/painel-fixo"
 import * as React from "react"
 
 import type { Obra } from "@/lib/contracts"
@@ -113,9 +114,9 @@ export async function LeituraShell({
           {children}
         </div>
         <aside aria-label="Sumário e áudio" className="hidden lg:block">
-          <div data-slot="painel-leitura" className="sticky top-[calc(var(--header-h)+21px)] max-h-[calc(100svh-var(--header-h)-var(--player-h)-42px)] overflow-y-auto rounded-md border border-mist-200 bg-mist-100 px-5 pb-3 pt-4">
+          <PainelFixo>
             <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" />
-          </div>
+          </PainelFixo>
         </aside>
       </div>
 

@@ -8,8 +8,9 @@ import { getPublicados } from "@/lib/data/catalog"
 import { mdxOptions } from "@/lib/mdx-options"
 import { glossaryRemark } from "@/lib/glossary-remark"
 import { sanitizeForMdx, stripLeadingHeadings } from "@/lib/sanitize-md"
-import { extractHeadings } from "@/components/koru/content-utils"
+import { itensDoSumario } from "@/components/koru/content-utils"
 import { FimDeTexto, LeituraShell, mdxComponents, type ItemSumario } from "@/components/leitura"
+import { niveisSubidos, precisaSubirNiveis, subtitulosSemNivel } from "@/components/koru/mdx-components"
 import { bibliaMdx } from "@/components/lore/biblia-mdx"
 
 /*
@@ -51,11 +52,9 @@ export default async function BibliaPage({ params }: Props) {
 
   const doc = await readMarkdownFresh(obra.caminho)
   if (doc.title === "Documento não encontrado") notFound()
-  const conteudo = sanitizeForMdx(stripLeadingHeadings(doc.content))
+  const conteudo = subtitulosSemNivel(sanitizeForMdx(stripLeadingHeadings(doc.content)))
 
-  const sumario: ItemSumario[] = extractHeadings(conteudo)
-    .filter((h) => h.level === 2)
-    .map((h) => ({ id: h.id, titulo: h.text }))
+  const sumario: ItemSumario[] = itensDoSumario(conteudo)
 
   return (
     <LeituraShell
@@ -73,7 +72,11 @@ export default async function BibliaPage({ params }: Props) {
         />
       }
     >
-      <MDXRemote source={conteudo} components={componentes} options={opcoesBiblia} />
+      <MDXRemote
+        source={conteudo}
+        components={precisaSubirNiveis(conteudo) ? { ...componentes, ...niveisSubidos } : componentes}
+        options={opcoesBiblia}
+      />
     </LeituraShell>
   )
 }
