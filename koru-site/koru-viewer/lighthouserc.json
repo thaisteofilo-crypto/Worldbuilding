@@ -7,19 +7,33 @@
       "numberOfRuns": 3,
       "url": [
         "http://localhost:3100/",
-        "http://localhost:3100/contos/amara",
         "http://localhost:3100/livro/01",
+        "http://localhost:3100/livro/epilogo",
+        "http://localhost:3100/contos/amara",
+        "http://localhost:3100/contos/kairo",
         "http://localhost:3100/biblia/parte-01",
-        "http://localhost:3100/personagens/amara",
+        "http://localhost:3100/biblia/glossario-de-koru",
         "http://localhost:3100/mundo",
+        "http://localhost:3100/personagens/temiku",
+        "http://localhost:3100/personagens/oruku",
+        "http://localhost:3100/personagens/amara",
         "http://localhost:3100/galeria",
+        "http://localhost:3100/perguntas-ao-mundo",
+        "http://localhost:3100/perguntas-ao-mundo/exemplo-luz",
         "http://localhost:3100/entrar",
+        "http://localhost:3100/manutencao",
         "http://localhost:3100/admin",
-        "http://localhost:3100/admin/leitoras"
+        "http://localhost:3100/admin/texto/novo",
+        "http://localhost:3100/admin/leitoras",
+        "http://localhost:3100/admin/arquivo"
       ],
       "settings": {
         "formFactor": "mobile",
-        "onlyCategories": ["performance", "accessibility", "best-practices"],
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices"
+        ],
         "chromeFlags": "--no-sandbox --headless=new"
       }
     },
@@ -29,20 +43,60 @@
           "matchingUrlPattern": "^http://localhost:3100/(?!admin)",
           "aggregationMethod": "median",
           "assertions": {
-            "categories:performance": ["error", { "minScore": 0.9 }],
-            "categories:accessibility": ["error", { "minScore": 0.98 }],
-            "categories:best-practices": ["error", { "minScore": 1 }],
-            "largest-contentful-paint": ["error", { "maxNumericValue": 2000 }],
-            "cumulative-layout-shift": ["error", { "maxNumericValue": 0.02 }],
-            "total-blocking-time": ["error", { "maxNumericValue": 150 }]
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 0.9
+              }
+            ],
+            "categories:accessibility": [
+              "error",
+              {
+                "minScore": 0.98
+              }
+            ],
+            "categories:best-practices": [
+              "error",
+              {
+                "minScore": 1
+              }
+            ],
+            "largest-contentful-paint": [
+              "error",
+              {
+                "maxNumericValue": 2000
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.02
+              }
+            ],
+            "total-blocking-time": [
+              "error",
+              {
+                "maxNumericValue": 150
+              }
+            ]
           }
         },
         {
           "matchingUrlPattern": "^http://localhost:3100/admin",
           "aggregationMethod": "median",
           "assertions": {
-            "categories:performance": ["error", { "minScore": 0.8 }],
-            "categories:accessibility": ["error", { "minScore": 0.98 }]
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 0.8
+              }
+            ],
+            "categories:accessibility": [
+              "error",
+              {
+                "minScore": 0.98
+              }
+            ]
           }
         }
       ]

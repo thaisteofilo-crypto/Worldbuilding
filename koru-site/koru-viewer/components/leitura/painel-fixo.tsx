@@ -36,7 +36,7 @@ export function PainelFixo({ children }: { children: React.ReactNode }) {
       data-fixo={cabe ? "" : undefined}
       className={
         (cabe ? "sticky " : "relative ") +
-        "top-[calc(var(--header-h)+21px)] rounded-md border border-mist-200 bg-mist-100 px-5 pb-3 pt-4"
+        "top-[calc(var(--header-h)+env(safe-area-inset-top)+21px)] rounded-md border border-mist-200 bg-mist-100 px-5 pb-3 pt-4"
       }
     >
       {children}

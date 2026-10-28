@@ -1,0 +1,8 @@
+{"rota":"/personagens/temiku","capas":1,"textosSobreCapa":0}
+{"rota":"/","capas":5,"textosSobreCapa":0}
+{"rota":"/contos/amara","capas":1,"textosSobreCapa":0}
+{"rota":"/livro/01","capas":1,"textosSobreCapa":0}
+{"rota":"/mundo","capas":1,"textosSobreCapa":0}
+{"estado":"erro","cor":"rgb(0, 0, 0)","fundo":"rgb(249, 249, 247)","razao":19.92}
+{"estado":"hover","cor":"rgb(249, 249, 247)","fundo":"rgb(0, 0, 0)","razao":19.92}
+{"estado":"foco","cor":"rgb(249, 249, 247)","fundo":"rgb(0, 0, 0)","razao":19.92}

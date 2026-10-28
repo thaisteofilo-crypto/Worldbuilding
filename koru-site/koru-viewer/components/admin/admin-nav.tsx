@@ -18,7 +18,7 @@ const PORTAS = [
 export function AdminNav() {
   const pathname = usePathname() ?? "/admin"
   return (
-    <header className="sticky top-0 z-40 border-b border-ink bg-paper pt-safe">
+    <header className="sticky top-0 z-40 border-b border-ink bg-paper pt-safe pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]">
       <div className="mx-auto flex h-14 max-w-[960px] items-center gap-2 px-[var(--gutter)] sm:gap-3 sm:px-5">
         <Link
           href="/"

@@ -47,12 +47,14 @@ export function AvisoMedicao() {
         aqui.
       </p>
       <label className="mt-3 flex min-h-11 cursor-pointer items-center gap-3 text-ui font-medium">
+        <span className="-ml-2.5 inline-flex size-11 shrink-0 items-center justify-center">
         <input
           type="checkbox"
           checked={desligada}
           onChange={(e) => mudar(e.target.checked)}
           className="size-6 shrink-0 cursor-pointer accent-ink"
         />
+        </span>
         Não contar minhas leituras
       </label>
     </section>

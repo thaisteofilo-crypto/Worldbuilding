@@ -1,3 +1,6 @@
+/* A11Y-10: camada declarada antes do Tailwind para que seu !important vença o
+   [hidden]{display:none!important} do preflight quando não há JS. */
+@layer sem-js;
 @import "tailwindcss";
 
 /*
@@ -526,4 +529,17 @@
   border-bottom: 1px solid var(--color-ink);
   padding: 0.55rem 0.7rem;
   line-height: 1.45;
+}
+
+/* A11Y-10: sem JS, o conteúdo transmitido por Suspense (loading.tsx) fica em
+   div[hidden id="S:n"] à espera do script. Mostra o texto, esconde o esqueleto. */
+@layer sem-js {
+  @media (scripting: none) {
+    div[hidden][id^="S:"] {
+      display: block !important;
+    }
+    [data-slot="skeleton-container"] {
+      display: none !important;
+    }
+  }
 }

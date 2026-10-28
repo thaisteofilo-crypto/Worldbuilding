@@ -282,6 +282,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
   const enviarRef = useRef(enviarArquivos)
   enviarRef.current = enviarArquivos
   const editorRef = useRef<Editor | null>(null)
+  const raizRef = useRef<HTMLDivElement>(null)
 
   const editor = useEditor({
     extensions: [...criarExtensoes(), atalhos],
@@ -422,9 +423,12 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
   /* ── Esc fecha o painel aberto ── */
   useEffect(() => {
     if (!painel) return
+    // escopado ao container do editor (A11Y-04): não intercepta Esc fora dele
+    const raiz = raizRef.current
+    if (!raiz) return
     const fechar = (e: KeyboardEvent) => { if (e.key === 'Escape') { setPainel(null); editorRef.current?.commands.focus() } }
-    window.addEventListener('keydown', fechar)
-    return () => window.removeEventListener('keydown', fechar)
+    raiz.addEventListener('keydown', fechar)
+    return () => raiz.removeEventListener('keydown', fechar)
   }, [painel])
 
   /* ── aviso some sozinho ── */
@@ -545,12 +549,12 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         <ArrowClockwise size={18} />
       </Botao>
       <Divisor />
-      <label className="sr-only" htmlFor="estilo-paragrafo">Estilo do parágrafo</label>
+      {/* a barra é montada duas vezes (desktop e celular): aria-label em vez de id fixo */}
       <select
-        id="estilo-paragrafo"
+        aria-label="Estilo do parágrafo"
         value={estilo}
         onChange={(e) => mudarEstilo(e.target.value)}
-        className="h-11 md:h-9 shrink-0 rounded-md border border-ink bg-paper px-2 text-sm text-ink"
+        className="h-11 min-w-11 shrink-0 rounded-md border border-ink bg-paper px-2 text-sm text-ink"
         title="Estilo do parágrafo (Ctrl+Alt+0 a 3)"
       >
         <option value="p">Texto normal</option>
@@ -621,13 +625,14 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
 
   return (
     <div
+      ref={raizRef}
       data-slot="editor-docs"
       className={embutido
         ? 'relative flex h-[80svh] flex-col overflow-hidden rounded-sm border border-ink bg-paper'
         : 'fixed inset-0 z-40 flex flex-col bg-paper'}
     >
       {/* ── cabeçalho: voltar · título · salvo · publicar ── */}
-      <header className="flex items-center gap-2 border-b border-ink bg-paper px-2 py-2 md:px-4">
+      <header className={`flex items-center gap-2 border-b border-ink bg-paper px-2 py-2 md:px-4 ${embutido ? '' : 'pt-[max(0.5rem,env(safe-area-inset-top))] pl-[max(0.5rem,env(safe-area-inset-left))] pr-[max(0.5rem,env(safe-area-inset-right))]'}`}>
         <Link
           href="/admin"
           hidden={embutido}
@@ -685,7 +690,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           aria-label="Histórico de versões"
           title="Histórico de versões"
           onClick={() => { setVersoes(listarVersoes(caminho)); setPainel((p) => (p === 'historico' ? null : 'historico')) }}
-          className="hidden md:inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
+          className="hidden md:inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
         >
           <ClockCounterClockwise size={18} />
         </button>
@@ -728,7 +733,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           <nav aria-label="Estrutura do texto" className="absolute inset-y-0 left-0 z-30 w-72 max-w-[85vw] overflow-y-auto border-r border-ink bg-paper p-3 lg:static lg:z-auto">
             <div className="mb-2 flex items-center justify-between">
               <h2 className="text-sm font-medium text-ink">Estrutura</h2>
-              <button type="button" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
+              <button type="button" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
                 <X size={16} />
               </button>
             </div>
@@ -772,7 +777,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
           <aside aria-label="Histórico de versões" className="absolute inset-y-0 right-0 z-30 flex w-80 max-w-[90vw] flex-col border-l border-ink bg-paper">
             <div className="flex items-center justify-between border-b border-ink p-3">
               <h2 className="text-sm font-medium text-ink">Histórico de versões</h2>
-              <button type="button" aria-label="Fechar histórico" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
+              <button type="button" aria-label="Fechar histórico" onClick={() => setPainel(null)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
                 <X size={16} />
               </button>
             </div>
@@ -841,7 +846,7 @@ export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
         <div role="dialog" aria-label="Contagem de palavras" className="fixed left-1/2 top-28 z-50 w-[min(92vw,360px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-4 shadow-sheet">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-sm font-medium text-ink">Contagem de palavras</h2>
-            <button type="button" aria-label="Fechar contagem" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100"><X size={16} /></button>
+            <button type="button" aria-label="Fechar contagem" onClick={() => setPainel(null)} className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100"><X size={16} /></button>
           </div>
           <dl className="grid grid-cols-2 gap-y-2 text-sm">
             <dt className="text-ink-soft">Palavras</dt><dd className="text-right text-ink">{palavras.toLocaleString('pt-BR')}</dd>

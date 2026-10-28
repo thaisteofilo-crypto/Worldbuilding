@@ -94,6 +94,13 @@ export function Carrossel({ titulo, idTitulo, children }: CarrosselProps) {
       <ul
         ref={trilho}
         onKeyDown={teclas}
+        // A11Y-03: o snap obrigatório pode devolver o card focado meio fora da
+        // tela; alinha o card inteiro ao início ao receber foco por teclado.
+        onFocus={(e) => {
+          const card = (e.target as HTMLElement).closest("li")
+          if (card && e.target.matches(":focus-visible"))
+            card.scrollIntoView({ inline: "start", block: "nearest", behavior: reduzMovimento() ? "auto" : "smooth" })
+        }}
         className={cn(
           "scrollbar-hide flex snap-x snap-mandatory gap-2.5 overflow-x-auto overscroll-x-contain pt-1 pb-2",
           // Alinha o 1º card ao contêiner e deixa o trilho sangrar à direita.

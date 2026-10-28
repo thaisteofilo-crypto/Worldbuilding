@@ -85,7 +85,7 @@ export function Ficha({ ficha, imagem, temConto, de }: FichaProps) {
       <div className="flex min-h-[calc(100svh-var(--header-h))] flex-col md:contents">
         <div
           data-slot="ficha-capa"
-          className="relative min-h-[34svh] flex-1 overflow-hidden md:sticky md:top-[calc(var(--header-h)+21px)] md:col-span-5 md:row-span-2 md:aspect-[2/3] md:max-h-[calc(100svh-var(--header-h)-42px)] md:flex-none md:self-start md:rounded-sm md:border md:border-ink"
+          className="relative min-h-[34svh] flex-1 overflow-hidden md:sticky md:top-[calc(var(--header-h)+env(safe-area-inset-top)+21px)] md:col-span-5 md:row-span-2 md:aspect-[2/3] md:max-h-[calc(100svh-var(--header-h)-42px)] md:flex-none md:self-start md:rounded-sm md:border md:border-ink"
         >
           <Capa ficha={ficha} imagem={imagem} />
         </div>
