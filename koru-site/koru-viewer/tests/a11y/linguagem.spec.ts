@@ -44,11 +44,10 @@ async function varrer(page: import("@playwright/test").Page, rota: string) {
 
 /** Mensagens de erro visíveis (alertas e avisos de erro). */
 async function mensagensDeErro(page: import("@playwright/test").Page): Promise<string> {
-  const alvo = page.locator('[role="alert"]:visible, [data-sonner-toast][data-type="error"]').first()
-  await expect(alvo).toBeVisible({ timeout: 15_000 })
-  // O aviso entra com animação: espera o texto aparecer.
-  const ler = async () =>
-    (await page.locator('[role="alert"]:visible, [data-sonner-toast][data-type="error"]').allTextContents()).join("\n").trim()
+  // O anúncio de rota do Next também é role=alert (vazio): só conta o que tem texto.
+  const erros = page.locator('[role="alert"]:visible, [data-sonner-toast]').filter({ hasText: /\S/ })
+  await expect(erros.first()).toBeVisible({ timeout: 15_000 })
+  const ler = async () => (await erros.allTextContents()).join("\n").trim()
   await expect.poll(ler).not.toBe("")
   return ler()
 }

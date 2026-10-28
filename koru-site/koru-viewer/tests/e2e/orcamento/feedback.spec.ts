@@ -109,7 +109,9 @@ async function criarRascunho(page: Page, titulo: string) {
   await page.waitForURL(/\/admin\/texto\/contos\//)
 }
 
-const mensagemDeErro = (page: Page) => page.locator('[role="alert"]:visible, [data-sonner-toast][data-type="error"]').first()
+// toast.erro é um aviso comum do Sonner; o anúncio de rota do Next é role=alert vazio: só conta o que tem texto.
+const mensagemDeErro = (page: Page) =>
+  page.locator('[role="alert"]:visible, [data-sonner-toast]').filter({ hasText: /\S/ }).first()
 
 test.describe("HEU-01 · feedback das ações", () => {
   test.describe.configure({ mode: "default" })
