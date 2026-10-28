@@ -54,7 +54,6 @@
   --color-mist-100: #edf0e9;  /* botão secundário, sumário, skeleton */
   --color-mist-200: #d2ddd2;  /* fio suave, hover do secundário */
   --color-overlay: rgb(210 221 210 / 0.8); /* véu atrás de sheets */
-  --color-tint: rgb(210 221 210 / 0.2);    /* item ativo, faixa de créditos */
 
   /* ─── Ilustração (extraídas do original). Azul, rosa, petróleo, chip e
      cinza saíram por não terem consumidor (IDV-01: 0 tokens sem uso). ─── */
