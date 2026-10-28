@@ -5,12 +5,12 @@
  */
 
 // só tipos: o gerador Doppler não entra no bundle do cliente (gerar-post usa este arquivo)
-import type { CorDoppler, ModeloDoppler } from "@/lib/grafismo/doppler"
+import type { CorDoppler, ModeloDoppler } from "@/lib/grafismo/base"
 import { grafismoDe } from "@/lib/grafismo/mapa"
 
 import { nomePersonagem, type PecaBase } from "./peca"
 
-/** Nomes dos modelos (espelham MODELOS de lib/grafismo/doppler.ts). */
+/** Nomes dos modelos (espelham MODELOS de lib/grafismo/base.ts). */
 const NOME_MODELO: Record<ModeloDoppler, string> = {
   1: "esfera dipolar",
   2: "lente horizontal",

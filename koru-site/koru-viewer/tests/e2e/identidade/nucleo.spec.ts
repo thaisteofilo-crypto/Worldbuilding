@@ -74,7 +74,7 @@ test.describe("IDV-01 tokens (estático)", () => {
       .filter((v) => !/^(color|radius|shadow|text|font|breakpoint)-/.test(v) || !new RegExp(`--${v}\\s*:`).test(css))
 
     // Cor literal: só app/globals.css, o espelho gerado e o gerador Doppler (2 exceções comentadas).
-    const EXCECOES = ["app/globals.css", "lib/social/cores.ts", "lib/grafismo/doppler.ts"]
+    const EXCECOES = ["app/globals.css", "lib/social/cores.ts", "lib/grafismo/base.ts"]
     const literais = arquivos
       .filter(([f]) => !EXCECOES.includes(f))
       .flatMap(([f, s]) =>

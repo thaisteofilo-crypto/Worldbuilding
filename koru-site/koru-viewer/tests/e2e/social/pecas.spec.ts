@@ -114,8 +114,8 @@ test.describe("OCR", () => {
     // derrubavam palavras do título em caixa alta (SOC-01, rodada 3).
     const [W, H] = FORMATOS[formato]
     const g = caixasDoCartaz(formato).grafismo
-    const x = formato === "og" ? g.x + g.lado : 0
-    const y = formato === "og" ? 0 : g.y + g.lado
+    const x = formato === "og" ? g.x + g.w : 0
+    const y = formato === "og" ? 0 : g.y + g.h
     const rectangle = {
       left: Math.round(x * ESCALA),
       top: Math.round(y * ESCALA),
@@ -174,7 +174,7 @@ test.describe("OCR", () => {
         expect(a.contraste, `contraste de "${w.text}"`).toBeGreaterThanOrEqual(7)
         // o texto nunca fica sobre o grafismo (o grão mora só dentro dele)
         const g = caixasDoCartaz(formato).grafismo
-        const sobre = x0 < g.x + g.lado && x1 > g.x && y0 < g.y + g.lado && y1 > g.y
+        const sobre = x0 < g.x + g.w && x1 > g.x && y0 < g.y + g.h && y1 > g.y
         expect(sobre, `"${w.text}" sobre o grafismo`).toBe(false)
       }
     }

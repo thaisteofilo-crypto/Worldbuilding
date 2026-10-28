@@ -14,7 +14,7 @@
  */
 
 import { HEX } from "../social/cores"
-import { FUNDO, hashTexto, normalizaProporcao, paradasDe } from "./doppler"
+import { FUNDO, hashTexto, normalizaProporcao, paradasDe } from "./base"
 import { coresDe, type TokenCor } from "./mapa"
 
 export const ESTILOS = ["tijolos", "colunas", "cortina", "barras", "faixas", "escada"] as const
@@ -102,7 +102,12 @@ function tijolos(c: Ctx) {
     cortes[0] = 0
     for (let j = 0; j < cortes.length - 1; j++) {
       const ida = (i + j + Math.floor(c.r() * 2)) % 2 === 0
-      const [p, q] = ida ? [claroEm(c, y), forteEm(c, y)] : [forteEm(c, y), claroEm(c, y)]
+      // a cor forte vai só até ~70% (sem metal em pares frio/escuro) e um terço
+      // dos blocos termina no papel; nada de cor nova, só A, B e papel
+      const claro = claroEm(c, y)
+      const forte = mistura(claro, forteEm(c, y), 0.65)
+      const ponta = c.r() < 1 / 3 ? mistura(claro, PAPEL, 0.7) : claro
+      const [p, q] = ida ? [ponta, forte] : [forte, ponta]
       ret(c, cortes[j], y, cortes[j + 1] - cortes[j] + 0.5, h + 0.5, grad(c, "h", [[0, p], [1, q]]))
     }
   }
