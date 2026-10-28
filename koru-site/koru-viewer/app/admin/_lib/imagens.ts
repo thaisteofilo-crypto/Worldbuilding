@@ -37,6 +37,8 @@ interface ItemImagem {
   /** Cores da capa gerada (fallback). */
   cores: readonly [string, string]
   url: string | null
+  /** Texto alternativo editável (só espaços de imagem `slot-*`, IDV-06). */
+  alt?: string
 }
 
 const HOME = [
@@ -53,6 +55,36 @@ const HOME = [
   { chave: "slot-nao-encontrado", titulo: "Página não encontrada", cores: CORES_OBRA.biblia },
   { chave: "slot-manutencao", titulo: "Manutenção", cores: CORES_OBRA.biblia },
 ] as const
+
+/*
+ * Texto alternativo dos espaços de imagem (IDV-06): arquivo `<chave>.alt.txt`
+ * ao lado da imagem no bucket banners (lido por lib/data/images.ts);
+ * offline, fica em memória nesta sessão.
+ */
+export const LIMITE_ALT = 200
+export function altsOffline(): Map<string, string> {
+  const g = globalThis as unknown as { __korualts?: Map<string, string> }
+  return (g.__korualts ??= new Map())
+}
+export function nomeAlt(chave: string) {
+  return `${chave}.alt.txt`
+}
+async function altsNoBucket(): Promise<Map<string, string>> {
+  if (isOffline()) return altsOffline()
+  const mapa = new Map<string, string>()
+  try {
+    const admin = createAdminDb()
+    await Promise.all(
+      HOME.filter((h) => h.chave.startsWith("slot-")).map(async (h) => {
+        const { data } = await admin.storage.from(BUCKET.home).download(nomeAlt(h.chave))
+        if (data) mapa.set(h.chave, (await data.text()).trim())
+      })
+    )
+  } catch {
+    /* sem banco: alt vazio */
+  }
+  return mapa
+}
 
 /** Nome do arquivo no bucket para a chave (sem extensão). */
 export function baseArquivo(uso: UsoImagem, chave: string) {
@@ -96,7 +128,14 @@ export async function itensDe(uso: UsoImagem): Promise<ItemImagem[]> {
       url: url(slug),
     }))
   }
-  if (uso === "home") return HOME.map((h) => ({ ...h, url: url(h.chave) }))
+  if (uso === "home") {
+    const alts = await altsNoBucket()
+    return HOME.map((h) => ({
+      ...h,
+      url: url(h.chave),
+      ...(h.chave.startsWith("slot-") ? { alt: alts.get(h.chave) ?? "" } : {}),
+    }))
+  }
 
   // Galeria: o que estiver no bucket (e, offline, o que foi enviado nesta sessão).
   const chaves = new Set(arquivos.keys())

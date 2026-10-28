@@ -9,11 +9,14 @@
 import { HeadphonesIcon } from "@phosphor-icons/react"
 
 import { FloatingButton } from "@/components/ui/floating-button"
-import { tocarPagina, useAudio } from "@/components/audio/audio-store"
+import { tocarPagina, useAudio, type OfertaAudio } from "@/components/audio/audio-store"
 import { pedirFocoPlayer } from "@/components/audio/player-inicio"
 
-export function OuvirBotao() {
-  const { pagina, atual, estado } = useAudio()
+/** `oferta`: a faixa da página já no SSR (IDV-06: sem salto quando a store hidrata). */
+export function OuvirBotao({ oferta = null }: { oferta?: OfertaAudio | null } = {}) {
+  const loja = useAudio()
+  const { atual, estado } = loja
+  const pagina = loja.pagina ?? oferta
   if (!pagina) return null
   if (atual?.faixa.id === pagina.faixa.id && estado !== "parado") return null
   return (

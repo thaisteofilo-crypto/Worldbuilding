@@ -11,7 +11,7 @@ import { HeadphonesIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { paragrafoVisivel } from "@/lib/reading/observador-paragrafos"
-import { ouvirDaqui, tocarPagina, useAudio } from "@/components/audio/audio-store"
+import { ouvirDaqui, tocarPagina, useAudio, type OfertaAudio } from "@/components/audio/audio-store"
 
 let focoPendente = false
 
@@ -27,8 +27,11 @@ export function consumirFocoPendente(): boolean {
   return v
 }
 
-export function PlayerInicio() {
-  const { pagina, atual, estado } = useAudio()
+/** `oferta`: a faixa da página já no SSR (IDV-06: sem salto quando a store hidrata). */
+export function PlayerInicio({ oferta = null }: { oferta?: OfertaAudio | null } = {}) {
+  const loja = useAudio()
+  const { atual, estado } = loja
+  const pagina = loja.pagina ?? oferta
   if (!pagina) return null
   // HEU-01: ocupado já no toque, enquanto o player completo ainda baixa.
   const carregando = estado === "carregando" && atual?.faixa.id === pagina.faixa.id

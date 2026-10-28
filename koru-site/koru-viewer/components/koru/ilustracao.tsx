@@ -70,7 +70,7 @@ export function Ilustracao({
         className
       )}
       style={{ aspectRatio: String(proporcao) }}
-      aria-hidden={imagem && alt ? undefined : true}
+      aria-hidden={imagem && (imagem.alt || alt) ? undefined : true}
     >
       {!imagem && !admin && <GrafismoDoppler chave={`slot-${nome}`} proporcao={proporcao} prioridade={prioridade} />}
       {!imagem && admin && (
@@ -84,7 +84,7 @@ export function Ilustracao({
       {imagem && (
         <Image
           src={imagem.url}
-          alt={alt}
+          alt={imagem.alt || alt}
           fill
           sizes="(min-width: 900px) 868px, calc(100vw - 36px)"
           className="object-cover"

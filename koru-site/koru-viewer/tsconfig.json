@@ -40,7 +40,9 @@
     ".next-heu/types/**/*.ts",
     ".next-heu/dev/types/**/*.ts",
     ".next-heu-dev/types/**/*.ts",
-    ".next-heu-dev/dev/types/**/*.ts"
+    ".next-heu-dev/dev/types/**/*.ts",
+    ".next/perfwp/types/**/*.ts",
+    ".next/perfwp/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

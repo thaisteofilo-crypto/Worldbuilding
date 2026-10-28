@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server"
 
-import { BUCKET, PASTA_ARQUIVO, baseArquivo, ehUso } from "@/app/admin/_lib/imagens"
+import { BUCKET, LIMITE_ALT, PASTA_ARQUIVO, altsOffline, baseArquivo, ehUso, nomeAlt } from "@/app/admin/_lib/imagens"
 import { chaveImagem, memoria } from "@/app/admin/_lib/memoria"
 import type { UsoImagem } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
@@ -131,6 +131,33 @@ export async function PATCH(req: NextRequest) {
     }
     revalidatePublicSite()
     return NextResponse.json({ ok: true })
+  } catch {
+    return erroHumano(SEM_BANCO, 503)
+  }
+}
+
+/** Texto alternativo de um espaço de imagem `slot-*` (IDV-06). */
+export async function PUT(req: NextRequest) {
+  const negado = await exigirAdmin()
+  if (negado) return negado
+  const { uso, chave, alt } = await req.json().catch(() => ({}))
+  if (uso !== "home" || !chaveSegura(chave) || !chave.startsWith("slot-")) {
+    return erroHumano("Não reconheci este espaço de imagem. Volte e escolha de novo.")
+  }
+  const texto = typeof alt === "string" ? alt.replace(/\s+/g, " ").trim() : ""
+  if (texto.length > LIMITE_ALT) return erroHumano(`Use até ${LIMITE_ALT} caracteres na descrição.`)
+
+  if (isOffline()) {
+    altsOffline().set(chave, texto)
+    return NextResponse.json({ ok: true, alt: texto })
+  }
+  try {
+    const { error } = await createAdminDb()
+      .storage.from(BUCKET.home)
+      .upload(nomeAlt(chave), new TextEncoder().encode(texto), { contentType: "text/plain; charset=utf-8", upsert: true })
+    if (error) return erroHumano("Não deu para salvar a descrição. Tente de novo.", 502)
+    revalidatePublicSite()
+    return NextResponse.json({ ok: true, alt: texto })
   } catch {
     return erroHumano(SEM_BANCO, 503)
   }

@@ -79,6 +79,15 @@ const buscar = unstable_cache(
   { revalidate: 86400, tags: ["imagens"] }
 )
 
+const buscarAlt = unstable_cache(
+  async (bucket: string, nome: string): Promise<string> => {
+    const { data } = await createAdminDb().storage.from(bucket).download(nome)
+    return data ? (await data.text()).trim().slice(0, 200) : ""
+  },
+  ["imagens-alt:v1"],
+  { revalidate: 86400, tags: ["imagens"] }
+)
+
 export async function getImagem(slug: string, uso: UsoImagem): Promise<ImagemObra | null> {
   if (isOffline() || !supabaseConfigurado() || !SEGURO.test(slug) || slug.includes("..")) return null
   try {
@@ -86,7 +95,11 @@ export async function getImagem(slug: string, uso: UsoImagem): Promise<ImagemObr
     if (!achada) return null
     const obra = uso === "capa" ? await getObra(slug) : null
     const alt =
-      uso === "capa" ? `Capa de ${obra?.titulo ?? slug}` : uso === "personagem" ? `Retrato de ${slug.charAt(0).toUpperCase()}${slug.slice(1)}` : ""
+      uso === "capa" ? `Capa de ${obra?.titulo ?? slug}` : uso === "personagem"
+          ? `Retrato de ${slug.charAt(0).toUpperCase()}${slug.slice(1)}`
+          : slug.startsWith("slot-")
+            ? await buscarAlt(BUCKET[uso], `${slug}.alt.txt`).catch(() => "")
+            : ""
     return { url: achada.url, alt, largura: achada.largura, altura: achada.altura }
   } catch {
     return null

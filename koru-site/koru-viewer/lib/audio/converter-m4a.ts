@@ -55,7 +55,11 @@ export async function converterParaM4a(
   const ctx = new OfflineAudioContext(1, TAXA, TAXA)
   let decodificado: AudioBuffer
   try {
-    decodificado = await ctx.decodeAudioData(bruto)
+    // WebKit às vezes não resolve nem rejeita um WAV com corpo ilegível: 20 s e é formato.
+    decodificado = await Promise.race([
+      ctx.decodeAudioData(bruto),
+      new Promise<never>((_, rejeitar) => setTimeout(() => rejeitar(new ErroFormato()), 20000)),
+    ])
   } catch {
     throw new ErroFormato()
   }

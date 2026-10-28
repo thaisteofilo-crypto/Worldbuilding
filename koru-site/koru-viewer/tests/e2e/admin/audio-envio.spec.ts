@@ -31,11 +31,14 @@ for (const caso of CASOS) {
     await page.goto("/admin/texto/contos/amara", { waitUntil: "domcontentloaded" })
     const input = page.locator("#arquivo-audio")
     await expect(input).toHaveCount(1, { timeout: 60000 })
-    // Espera a hidratação (o onChange precisa existir).
-    await expect.poll(() => input.evaluate((el) => Object.keys(el).some((k) => k.startsWith("__react"))), { timeout: 60000 }).toBe(true)
-    await input.setInputFiles(caso.arquivo)
+    // Antes da hidratação o onChange ainda não existe: escolhe de novo até o aviso.
     const alerta = page.getByRole("alert").filter({ hasText: NAO_E_AUDIO })
-    await expect(alerta).toBeVisible({ timeout: 15000 })
+    const reagiu = page.locator('[data-slot="estado-audio"], [role="alert"]')
+    await expect(async () => {
+      await input.setInputFiles(caso.arquivo)
+      await expect(reagiu.first()).toBeVisible({ timeout: 4000 })
+    }).toPass({ timeout: 90000 })
+    await expect(alerta).toBeVisible({ timeout: 30000 })
     await expect(alerta).not.toContainText(/conex/i)
     await expect(alerta.getByRole("button")).toHaveCount(1)
     await expect(alerta.getByRole("button")).toHaveText("Escolher outro arquivo")

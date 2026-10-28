@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation"
 import type { UsoImagem } from "@/lib/contracts"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
 import { toast } from "@/components/ui/toast"
 import { cn } from "@/lib/utils"
 
@@ -21,11 +22,13 @@ interface ItemGrade {
   titulo: string
   cores: readonly [string, string]
   url: string | null
+  /** Só nos espaços de imagem `slot-*` (IDV-06): descrição editável da imagem. */
+  alt?: string
 }
 
 const ACEITA = "image/jpeg,image/png,image/webp,image/avif"
 
-async function chamar(metodo: "POST" | "DELETE" | "PATCH", corpo: FormData | object) {
+async function chamar(metodo: "POST" | "DELETE" | "PATCH" | "PUT", corpo: FormData | object) {
   const res = await fetch("/api/admin/imagens", {
     method: metodo,
     body: corpo instanceof FormData ? corpo : JSON.stringify(corpo),
@@ -153,6 +156,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
                 }}
               />
             </label>
+            {item.alt !== undefined && <CampoAlt uso={uso} chave={item.chave} inicial={item.alt} />}
             {previa && (
               <Button variant="secundaria" size="compacto" className="self-start" onClick={() => tirar(item.chave)}>
                 Arquivar imagem
@@ -162,5 +166,37 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
         )
       })}
     </ul>
+  )
+}
+
+/* Descrição (alt) do espaço de imagem: salva ao sair do campo ou com Enter (IDV-06). */
+function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: string; inicial: string }) {
+  const [valor, setValor] = React.useState(inicial)
+  const salvo = React.useRef(inicial)
+  async function salvar() {
+    if (valor.trim() === salvo.current) return
+    try {
+      await chamar("PUT", { uso, chave, alt: valor })
+      salvo.current = valor.trim()
+      toast.sucesso("Descrição salva.")
+    } catch (e) {
+      toast.erro((e as Error).message)
+    }
+  }
+  return (
+    <label className="flex flex-col gap-1 text-caption text-ink-soft">
+      Descrição da imagem (alt)
+      <Input
+        data-slot="alt-slot"
+        value={valor}
+        maxLength={200}
+        placeholder="Vazio: imagem decorativa"
+        onChange={(e) => setValor(e.target.value)}
+        onBlur={() => void salvar()}
+        onKeyDown={(e) => {
+          if (e.key === "Enter") e.currentTarget.blur()
+        }}
+      />
+    </label>
   )
 }

@@ -120,7 +120,7 @@ export async function LeituraShell({
         </div>
         <aside aria-label="Sumário e áudio" className="hidden lg:block">
           <PainelFixo>
-            <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" />
+            <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" oferta={oferta} />
           </PainelFixo>
         </aside>
       </div>

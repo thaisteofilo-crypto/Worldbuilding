@@ -13,7 +13,7 @@ import * as React from "react"
 import dynamic from "next/dynamic"
 
 import type { Obra } from "@/lib/contracts"
-import { useAudio } from "@/components/audio/audio-store"
+import { useAudio, type OfertaAudio } from "@/components/audio/audio-store"
 import { PlayerInicio } from "@/components/audio/player-inicio"
 import { AjusteTexto } from "@/components/leitura/ajuste-texto"
 import { EVENTO_ESCOLHA, Sumario, irPara } from "@/components/leitura/sumario"
@@ -40,10 +40,14 @@ interface PainelLeituraProps {
   extras?: React.ReactNode
   /** "lateral" (desktop, com título) ou "sheet" (mobile, o sheet já tem título). */
   variante: "lateral" | "sheet"
+  /** Faixa da página já no SSR (IDV-06: o player não entra depois e não empurra o sumário). */
+  oferta?: OfertaAudio | null
 }
 
-export function PainelLeitura({ obra, itens, extras, variante }: PainelLeituraProps) {
-  const { pagina, atual, estado } = useAudio()
+export function PainelLeitura({ obra, itens, extras, variante, oferta = null }: PainelLeituraProps) {
+  const loja = useAudio()
+  const { atual, estado } = loja
+  const pagina = loja.pagina ?? oferta
   const carregada = Boolean(pagina && atual?.faixa.id === pagina.faixa.id && estado !== "parado")
   const fecharSheet = () => window.dispatchEvent(new CustomEvent(EVENTO_ESCOLHA))
   return (
@@ -53,7 +57,7 @@ export function PainelLeitura({ obra, itens, extras, variante }: PainelLeituraPr
           {carregada ? (
             <PlayerSumario variante="painel" aoIrAoTexto={variante === "sheet" ? fecharSheet : undefined} />
           ) : (
-            <PlayerInicio />
+            <PlayerInicio oferta={oferta} />
           )}
         </div>
       )}

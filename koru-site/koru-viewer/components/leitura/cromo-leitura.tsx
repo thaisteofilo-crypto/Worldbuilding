@@ -143,7 +143,7 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
         className={cn(styles.flutuantes, "lg:hidden")}
       >
         <SumarioTardio obra={obra} itens={itens} extras={extras} />
-        <OuvirBotao />
+        <OuvirBotao oferta={oferta} />
       </FloatingStack>
       {perdeuVoz && (
         <FloatingStack data-slot="voltar-a-voz" className="left-1/2 right-auto -translate-x-1/2 lg:hidden">
