@@ -71,3 +71,68 @@
 {"rota":"/admin/texto/contos/amara","alvo":"Estilo do parágrafo","tipo":"borda-campo","razao":19.92}
 {"rota":"/livro/01","alvo":"TemikuCapítulo I","tipo":"bolinha","razao":19.92}
 {"rota":"/livro/01","alvo":"I · O que ela é","tipo":"bolinha","razao":18.24}
+{"rota":"/entrar","alvo":"email","tipo":"borda-campo","razao":19.92}
+{"rota":"/entrar","alvo":"senha","tipo":"borda-campo","razao":19.92}
+{"rota":"/admin","alvo":"busca-textos","tipo":"borda-campo","razao":19.92}
+{"rota":"/admin","alvo":"Feedback criar 17931","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Feedback publicar ch","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Feedback áudio chrom","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Orçamento publicar c","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O que ela éCapítulo ","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"ManhãsCapítulo 02","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"A cidadeCapítulo 03","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"A mentira silenciosa","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Entre o lilás e o ci","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O que a floresta gua","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O projeto do fim do ","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"A chuvaCapítulo 08","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O limiar como morada","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"A noite antesCapítul","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O que ela pagaCapítu","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"O retornoCapítulo 12","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"EpílogoEpílogo","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Amara · Conto de Ori","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Oruku · Conto de Ori","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Beku · Conto de Cont","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Obaru · Conto de Con","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Kemdi · Conto de Con","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Temi · Conto de Cont","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Orike · Conto Especi","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Temiku · Conto de Or","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Kairo · Conto de Ori","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"ManifestoBíblia","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Introdução · A Língu","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Física · A Natureza ","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Geografia · Ikwe e s","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Ecossistema · O Cicl","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Criaturas · Os Seres","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Personagens · Quem H","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Regras · Os 13 Acord","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Cultura · Como se Vi","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Linha do Tempo · As ","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Glossário de KorúBíb","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Glossário de Lugares","tipo":"bolinha","razao":19.92}
+{"rota":"/admin","alvo":"Orçamento agendar ch","tipo":"bolinha","razao":19.92}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"barra","tipo":"trilho","razao":15.01}
+{"rota":"/admin/leitoras","alvo":"O que ela é: 30 abri","tipo":"bolinha","razao":19.92}
+{"rota":"/admin/leitoras","alvo":"Amara: 14 abriram, 9","tipo":"bolinha","razao":19.92}
+{"rota":"/admin/leitoras","alvo":"Oruku: 6 abriram, 4 ","tipo":"bolinha","razao":19.92}
+{"rota":"/admin/texto/contos/amara","alvo":"titulo","tipo":"borda-campo","razao":19.92}
+{"rota":"/admin/texto/contos/amara","alvo":"Estilo do parágrafo","tipo":"borda-campo","razao":19.92}
+{"rota":"/livro/01","alvo":"TemikuCapítulo I","tipo":"bolinha","razao":19.92}
+{"rota":"/livro/01","alvo":"I · O que ela é","tipo":"bolinha","razao":18.24}

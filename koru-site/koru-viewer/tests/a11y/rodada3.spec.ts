@@ -20,7 +20,15 @@ function registrar(id: string, dados: Record<string, unknown>) {
 }
 
 async function abrir(page: Page, rota: string) {
-  await page.goto(rota, { waitUntil: "domcontentloaded" })
+  // Dev server compartilhado com HMR: recarga no meio do goto dá ERR_ABORTED/frame detached.
+  for (let tentativa = 1; ; tentativa++) {
+    try {
+      await page.goto(rota, { waitUntil: "domcontentloaded" })
+      break
+    } catch (e) {
+      if (tentativa >= 3 || !/ERR_ABORTED|detached|interrupted/i.test(String(e))) throw e
+    }
+  }
   await page.waitForLoadState("networkidle").catch(() => {})
 }
 

@@ -17,3 +17,44 @@
 {"tarefa":"4. abrir e fechar menu e painéis","ok":true}
 {"tarefa":"5. acionar Próximo","passos":25,"destino":"/livro/02"}
 {"tarefa":"6. fazer login","url":"/entrar"}
+{"tarefa":"1. abrir uma história pelo índice","passos":5,"destino":"/livro/01"}
+{"tarefa":"2. ir ao capítulo pelo sumário","passos":2,"destino":"#conteudo","item":"I · O que ela é"}
+{"tarefa":"4. abrir e fechar menu e painéis","menuPassos":2}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"3. tocar, pausar e avançar o áudio","passos":28,"depoisDeEnter":"Carregando o áudio","avancar":2}
+{"tarefa":"6. fazer login","url":"/entrar"}
+{"tarefa":"5. acionar Próximo","passos":25,"destino":"/livro/02"}
+{"tarefa":"8. ver o painel de leitoras","passos":4}
+{"tarefa":"7. publicar e despublicar um texto","texto":"/admin/texto/contos/amara","estados":["No ar","Rascunho","No ar"]}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/livro/01","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
+{"tarefa":"1. abrir uma história pelo índice","passos":5,"destino":"/livro/01"}
+{"tarefa":"2. ir ao capítulo pelo sumário","passos":2,"destino":"#conteudo","item":"I · O que ela é"}
+{"tarefa":"4. abrir e fechar menu e painéis","menuPassos":2}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"3. tocar, pausar e avançar o áudio","ok":false,"motivo":"sem botão Ouvir nesta rota"}
+{"tarefa":"1. abrir uma história pelo índice","passos":5,"destino":"/livro/01"}
+{"tarefa":"2. ir ao capítulo pelo sumário","passos":2,"destino":"#conteudo","item":"I · O que ela é"}
+{"tarefa":"3. tocar, pausar e avançar o áudio","passos":58,"depoisDeEnter":"Pausar (carregando o áudio)","avancar":2}
+{"tarefa":"4. abrir e fechar menu e painéis","menuPassos":2}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"5. acionar Próximo","passos":25,"destino":"/livro/02"}
+{"tarefa":"6. fazer login","url":"/entrar"}
+{"tarefa":"8. ver o painel de leitoras","passos":4}
+{"tarefa":"7. publicar e despublicar um texto","texto":"/admin/texto/contos/amara","estados":["No ar","Rascunho","No ar"]}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/livro/01","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
+{"tarefa":"1. abrir uma história pelo índice","passos":5,"destino":"/livro/01"}
+{"tarefa":"2. ir ao capítulo pelo sumário","passos":2,"destino":"#conteudo","item":"I · O que ela é"}
+{"tarefa":"3. tocar, pausar e avançar o áudio","passos":28,"depoisDeEnter":"Pausar (carregando o áudio)","avancar":2}
+{"tarefa":"4. abrir e fechar menu e painéis","menuPassos":2}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"5. acionar Próximo","passos":25,"destino":"/livro/02"}
+{"tarefa":"6. fazer login","url":"/entrar"}
+{"tarefa":"7. publicar e despublicar um texto","texto":"/admin/texto/contos/amara","estados":["No ar","Rascunho","No ar"]}
+{"tarefa":"8. ver o painel de leitoras","passos":4}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/livro/01","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
