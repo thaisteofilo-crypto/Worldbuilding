@@ -39,7 +39,7 @@ function CardObra({ obra }: { obra: Obra }) {
   const titulo = tituloCurto(obra)
   return (
     <Link href={obra.href} className="group block rounded-sm text-ink">
-      <div className="relative aspect-square overflow-hidden rounded-sm bg-dp-fundo">
+      <div className="relative aspect-square overflow-hidden rounded-sm bg-mist-100">
         <GrafismoDoppler chave={obra.slug} />
       </div>
       <h3 className="mt-2 font-serif text-obra">

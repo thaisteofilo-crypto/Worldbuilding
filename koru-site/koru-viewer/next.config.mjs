@@ -47,6 +47,9 @@ const csp = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Build isolado para medição (PERF-01): NEXT_DIST_DIR=.next/perf não colide
+  // com o .next do servidor de desenvolvimento compartilhado.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   compress: true,
   poweredByHeader: false,
   // Os textos são lidos do disco em tempo de execução (lib/content.ts); o

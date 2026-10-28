@@ -1,0 +1,20 @@
+✔ stub supabase
+✔ 20261027120000_base.sql
+✔ 20261027120100_conteudo.sql
+✔ 20261027120200_leitura_audio.sql
+✔ 20261027120300_analytics.sql
+✔ 20261027120400_storage.sql
+✔ 20261027120500_rotinas.sql
+✔ 20261028120000_saude_ia_agendados.sql
+✔ seed.sql
+✔ seed.sql (2ª vez)
+✔ seed-teste.sql
+✔ seed-teste.sql (2ª vez)
+✔ teste 00_estrutura.test.sql · 22 ok, 0 falhas
+✔ teste 01_papeis.test.sql · 92 ok, 0 falhas
+✔ teste 02_storage.test.sql · 27 ok, 0 falhas
+✔ teste 03_lgpd_eventos.test.sql · 24 ok, 0 falhas
+✔ teste 04_audio_publicacao.test.sql · 11 ok, 0 falhas
+✔ teste 05_painel.test.sql · 15 ok, 0 falhas
+
+tudo verde

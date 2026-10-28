@@ -1,14 +1,19 @@
 /*
- * Gerador procedural da Série Doppler (07-identidade-doppler.md, IDV-05).
+ * Gerador procedural do grafismo do Korú (07-identidade-doppler.md, emenda
+ * de 2026-10-28). Do Doppler fica SÓ a estrutura: as formas de listras dos
+ * 8 modelos. A cor é a da marca (Fundações): degradê linear do topo (cor A,
+ * a mais clara, porque a luz vem do teto) para a base (cor B), com o par de
+ * cada obra em lib/grafismo/mapa.ts (coresDe). Fundo sempre claro (mist-100),
+ * nunca preto.
  *
- * Os 16 SVGs oficiais (public/grafismos/doppler) são a referência visual e
- * o alvo do teste de fidelidade; aqui eles NÃO são lidos nem recortados.
- * Cada modelo é um campo escalar f(u, v) sobre o quadrado [-1, 1]² (u para
- * a direita, v para baixo): tinta onde f > 0. O contorno sai por marching
- * squares numa grade de passo 2 (grade de saída 400×400), vira laços
- * fechados simplificados e um único path "Listras" com fill-rule evenodd,
- * sobre fundo preto. Mesma construção dos oficiais (que também são
- * contornos de campo em grade fina), mas sem copiar geometria.
+ * Os 16 SVGs oficiais (public/grafismos/doppler) são só referência de
+ * forma e o alvo do teste de fidelidade; aqui eles NÃO são lidos.
+ * Cada modelo é um campo escalar f(u, v) (u para a direita, v para baixo):
+ * tinta onde f > 0. O lado curto do retângulo é [-1, 1]; o lado longo se
+ * estende na mesma escala (`proporcao`), então o desenho preenche a área
+ * útil do componente sem encolher num quadrado. O contorno sai por marching
+ * squares em grade de passo 2, vira laços fechados simplificados e um único
+ * path "Listras" com fill-rule evenodd.
  *
  * Variação: tudo determinístico, sem Math.random. A semente é o hash do
  * slug (mais uma semente alternativa opcional, a "outra variação" do
@@ -17,17 +22,21 @@
  *
  * Grão: o mesmo feTurbulence das capas switch-lit (05 §10: fractalNoise,
  * baseFrequency .9, 2 oitavas), em soft-light a .22 sobre as listras e
- * como poeira clara a .08 sobre o preto. Semente do grão também vem do slug.
+ * como poeira escura a .06 sobre o fundo claro. Semente do grão vem do slug.
  *
- * Arquivo de tokens: os hex abaixo espelham --color-dp-* de
- * app/globals.css (o SVG e o Satori não leem variáveis CSS).
+ * Hex: vêm de lib/social/cores.ts, gerado do @theme de app/globals.css
+ * (fonte única, IDV-08); o SVG e o Satori não leem variáveis CSS.
  *
- * Função pura, sem dependências: roda em Server Components, rotas e
- * `next/og`. Nada disto vai para o bundle do cliente.
+ * Função pura, sem dependências de runtime: roda em Server Components,
+ * rotas e `next/og`. Nada disto vai para o bundle do cliente.
  */
+
+import { HEX } from "../social/cores"
+import { coresDe, type TokenCor } from "./mapa"
 
 export type ModeloDoppler = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 
+/** @deprecated cores da série revogadas (emenda 2026-10-28); só nomeia a variante de forma. */
 export type CorDoppler =
   | "salmao-marrom"
   | "ocre"
@@ -50,41 +59,47 @@ export const MODELOS: Record<ModeloDoppler, { nome: string; arquivo: string; cor
   8: { nome: "Ondas deslocadas", arquivo: "08-ondas-deslocadas", cor: "rosa-ameixa" },
 }
 
-/*
- * Cores exatas da série (hex dos SVGs oficiais; tokens --color-dp-* em
- * app/globals.css). Gradientes com as 5 paradas dos oficiais (interpolação
- * OKLab feita no Figma, copiada parada a parada).
- */
-type Pintura =
-  | { tipo: "solida"; hex: string }
-  | { tipo: "linear" | "radial"; paradas: readonly string[] }
+/** Fundo do grafismo: claro, sempre (token mist-100; a classe bg-mist-100 no componente). */
+export const FUNDO: string = HEX["mist-100"]
 
-const PINTURAS: Record<CorDoppler, Pintura> = {
-  "salmao-marrom": { tipo: "radial", paradas: ["#DC625E", "#C6534F", "#B14341", "#9C3433", "#872526"] },
-  ocre: { tipo: "solida", hex: "#D6A461" },
-  amarelo: { tipo: "solida", hex: "#FBDD7A" },
-  coral: { tipo: "solida", hex: "#F87C56" },
-  "ocre-ceu": { tipo: "linear", paradas: ["#D6A461", "#D2B587", "#CDC5AA", "#C7D4CC", "#BFE3ED"] },
-  "salvia-floresta": { tipo: "radial", paradas: ["#79876D", "#6B7F69", "#5C7865", "#4D7060", "#3E695C"] },
-  rosa: { tipo: "solida", hex: "#F4C3CC" },
-  "rosa-ameixa": { tipo: "linear", paradas: ["#F4C3CC", "#DA9FAF", "#C07B94", "#A65879", "#8B355F"] },
-  branco: { tipo: "solida", hex: "#FFFFFF" },
+/* ─── Cor ─────────────────────────────────────────────────────────────── */
+
+function rgb(hex: string): [number, number, number] {
+  const h = hex.replace("#", "")
+  return [0, 2, 4].map((i) => Number.parseInt(h.slice(i, i + 2), 16)) as [number, number, number]
+}
+function lum(hex: string): number {
+  const c = rgb(hex).map((x) => {
+    const s = x / 255
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4
+  })
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+}
+/** Razão de contraste WCAG entre dois hex. */
+export function contraste(a: string, b: string): number {
+  const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m)
+  return (x + 0.05) / (y + 0.05)
+}
+function mistura(a: string, b: string, t: number): string {
+  const [ra, ga, ba] = rgb(a)
+  const [rb, gb, bb] = rgb(b)
+  const c = (x: number, y: number) => Math.round(x + (y - x) * t).toString(16).padStart(2, "0")
+  return `#${c(ra, rb)}${c(ga, gb)}${c(ba, bb)}`
 }
 
-/** Fundo do grafismo e do cartaz (token --color-dp-fundo). */
-export const FUNDO = "#000000"
+/** Contraste mínimo do topo das listras sobre o fundo claro (forma legível). */
+export const CONTRASTE_MIN_LISTRA = 1.25
 
-/** Cor de texto ≥7:1 sobre preto para cada cor da série (07, tabela de tokens). */
-export const TEXTO_SOBRE_PRETO: Record<CorDoppler, string> = {
-  "salmao-marrom": "#E17875",
-  ocre: "#D6A461",
-  amarelo: "#FBDD7A",
-  coral: "#F87C56",
-  "ocre-ceu": "#BFE3ED",
-  "salvia-floresta": "#8E9A84",
-  rosa: "#F4C3CC",
-  "rosa-ameixa": "#F4C3CC",
-  branco: "#FFFFFF",
+/**
+ * Par de hex do degradê [topo, base]. Quando a cor A é clara demais sobre o
+ * fundo (papel, amarelo, rosa-pálido), ela anda em direção à B até as
+ * listras ficarem legíveis (07, emenda: "escureça o fim do degradê").
+ */
+export function paradasDe(cores: readonly [TokenCor, TokenCor]): [string, string] {
+  let a: string = HEX[cores[0]]
+  const b: string = HEX[cores[1]]
+  for (let t = 0.1; contraste(a, FUNDO) < CONTRASTE_MIN_LISTRA && t <= 1; t += 0.1) a = mistura(HEX[cores[0]], b, t)
+  return [a, b]
 }
 
 /* ─── Semente ─────────────────────────────────────────────────────────── */
@@ -307,30 +322,42 @@ function campo(modelo: ModeloDoppler, p: Parametros): Campo {
 const LADO = 400
 const MARGEM = 14.5
 const PASSO = 2
-const CELULAS = Math.round((LADO - 2 * MARGEM) / PASSO) // 186
+const CELULAS = Math.round((LADO - 2 * MARGEM) / PASSO) // 186 no lado curto
 
-function contornos(f: Campo, p: Parametros): number[][] {
-  const N = CELULAS + 2 // uma célula de folga em volta, fora do quadrado
+/** Células [largura, altura] para a proporção largura/altura. */
+function celulas(proporcao: number): [number, number] {
+  return proporcao >= 1
+    ? [Math.round(CELULAS * proporcao), CELULAS]
+    : [CELULAS, Math.round(CELULAS / proporcao)]
+}
+
+function contornos(f: Campo, p: Parametros, cw: number, ch: number): number[][] {
+  const N = cw + 2 // uma célula de folga em volta, fora do retângulo
+  const M = ch + 2
   const P = N + 1
-  const val = new Float64Array(P * P)
+  const val = new Float64Array(P * (M + 1))
   const passoU = 2 / CELULAS
-  for (let j = 0; j < P; j++) {
+  const meiaU = cw / CELULAS
+  const meiaV = ch / CELULAS
+  for (let j = 0; j <= M; j++) {
     for (let i = 0; i < P; i++) {
       const gi = i - 1
       const gj = j - 1
       let x = 0
-      if (gi < 0 || gj < 0 || gi > CELULAS || gj > CELULAS) x = -1
+      if (gi < 0 || gj < 0 || gi > cw || gj > ch) x = -1
       else {
-        let u = -1 + gi * passoU
-        let v = -1 + gj * passoU
+        const u0 = -meiaU + gi * passoU
+        const v0 = -meiaV + gj * passoU
+        let u = u0
+        let v = v0
         if (p.espelhaU) u = -u
         if (p.espelhaV) v = -v
         if (p.gira) [u, v] = [v, -u]
         x = f(u, v)
         if (x === 0) x = 1e-9
-        // a tinta não encosta na borda do quadrado: fecha os laços
-        const borda = Math.min(1 - Math.abs(-1 + gi * passoU), 1 - Math.abs(-1 + gj * passoU))
-        if (borda <= 0) x = Math.min(x, -1e-9)
+        // a tinta não encosta na borda do retângulo: fecha os laços
+        const borda = Math.min(meiaU - Math.abs(u0), meiaV - Math.abs(v0))
+        if (borda <= 1e-9) x = Math.min(x, -1e-9)
       }
       val[j * P + i] = x
     }
@@ -363,7 +390,7 @@ function contornos(f: Campo, p: Parametros): number[][] {
   }
   const H = (i: number, j: number) => (j * P + i) * 2
   const V = (i: number, j: number) => (j * P + i) * 2 + 1
-  for (let j = 0; j < N; j++) {
+  for (let j = 0; j < M; j++) {
     for (let i = 0; i < N; i++) {
       const a = val[j * P + i]
       const b = val[j * P + i + 1]
@@ -478,20 +505,27 @@ function pathD(lacos: number[][]): string {
 /* ─── SVG ─────────────────────────────────────────────────────────────── */
 
 interface OpcoesDoppler {
-  /** Chave estável da obra/card; define a variação e o grão. */
+  /** Chave estável da obra/card; define a variação, o grão e o par de cores. */
   slug: string
   modelo: ModeloDoppler
-  cor: CorDoppler
+  /** @deprecated ignorada: a cor vem de coresDe(slug) (emenda 2026-10-28). */
+  cor?: CorDoppler
+  /** Par de tokens [topo, base] do degradê; padrão: coresDe(slug). */
+  cores?: readonly [TokenCor, TokenCor]
   /** Semente alternativa ("outra variação"); 0 ou ausente = a do slug. */
   semente?: number
   /** Parâmetros-base do oficial, sem variação (teste de fidelidade). */
   base?: boolean
   /** Grão switch-lit por cima (padrão: true). */
   grao?: boolean
-  /** Poeira clara sobre o preto (padrão: true). false quando o grafismo
-   *  flutua sobre um fundo preto liso maior (cartaz de feed, SOC-01), para
-   *  a borda do quadrado não aparecer como uma moldura de ruído. */
+  /** Poeira escura sobre o fundo claro (padrão: true). */
   poeira?: boolean
+  /** Largura/altura da área útil do componente (padrão 1, quadrado). */
+  proporcao?: number
+  /** Margem interna própria do SVG (padrão: true). false quando o
+   *  componente já dá a margem (padding da área útil), para o desenho
+   *  ocupar exatamente o espaço que sobra. */
+  margem?: boolean
 }
 
 interface GrafismoGerado {
@@ -501,17 +535,15 @@ interface GrafismoGerado {
   /** Hash do d (hex). */
   hash: string
   id: string
+  /** Paradas do degradê [topo, base] e fundo, para testes. */
+  paradas: [string, string]
+  fundo: string
 }
 
-function pintura(cor: CorDoppler, id: string): { fill: string; defs: string } {
-  const pt = PINTURAS[cor]
-  if (pt.tipo === "solida") return { fill: pt.hex, defs: "" }
-  const stops = pt.paradas.map((c, i) => `<stop offset="${i / 4}" stop-color="${c}"/>`).join("")
-  const defs =
-    pt.tipo === "linear"
-      ? `<linearGradient id="${id}p" x1="200" y1="${MARGEM}" x2="200" y2="${LADO - MARGEM}" gradientUnits="userSpaceOnUse">${stops}</linearGradient>`
-      : `<radialGradient id="${id}p" cx="200" cy="200" r="${(LADO - 2 * MARGEM) / 2}" gradientUnits="userSpaceOnUse">${stops}</radialGradient>`
-  return { fill: `url(#${id}p)`, defs }
+/** Proporção normalizada (0,5–4, passo 0,05): limita o cache e as URLs. */
+export function normalizaProporcao(r: number | undefined): number {
+  if (!r || !Number.isFinite(r)) return 1
+  return Math.round(Math.min(4, Math.max(0.5, r)) * 20) / 20
 }
 
 const cache = new Map<string, GrafismoGerado>()
@@ -519,17 +551,29 @@ const cache = new Map<string, GrafismoGerado>()
 export function gerarDoppler(op: OpcoesDoppler): GrafismoGerado {
   const grao = op.grao !== false
   const poeira = op.poeira !== false
-  const chave = `${op.slug}|${op.modelo}|${op.cor}|${op.semente ?? 0}|${op.base ? 1 : 0}|${grao ? 1 : 0}${poeira ? "" : "|sp"}`
+  const margem = op.margem !== false
+  const prop = normalizaProporcao(op.proporcao)
+  const cores = op.cores ?? coresDe(op.slug)
+  const chave = `${op.slug}|${op.modelo}|${cores.join(",")}|${op.semente ?? 0}|${op.base ? 1 : 0}|${grao ? 1 : 0}${poeira ? "" : "|sp"}|${prop}|${margem ? 1 : 0}`
   const pronto = cache.get(chave)
   if (pronto) return pronto
 
   const semente = op.base ? null : hashTexto(`${op.slug}#${op.semente ?? 0}`)
   const p = parametros(op.modelo, semente)
-  const d = pathD(contornos(campo(op.modelo, p), p))
+  const [cw, ch] = celulas(prop)
+  const d = pathD(contornos(campo(op.modelo, p), p, cw, ch))
   const hash = hashTexto(d).toString(16).padStart(8, "0")
   const id = `dp${hashTexto(chave).toString(36)}`
-  const { fill, defs } = pintura(op.cor, id)
+  const paradas = paradasDe(cores)
   const sGrao = hashTexto(op.slug) % 997
+  const W = cw * PASSO + 2 * MARGEM
+  const H = ch * PASSO + 2 * MARGEM
+  const vb = margem ? `0 0 ${W} ${H}` : `${MARGEM} ${MARGEM} ${W - 2 * MARGEM} ${H - 2 * MARGEM}`
+
+  // degradê na caixa das listras: topo claro (luz do teto) → base
+  const degrade =
+    `<linearGradient id="${id}p" x1="0" y1="0" x2="0" y2="1">` +
+    `<stop offset="0" stop-color="${paradas[0]}"/><stop offset="1" stop-color="${paradas[1]}"/></linearGradient>`
 
   const filtros = grao
     ? `<filter id="${id}g" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">` +
@@ -537,24 +581,24 @@ export function gerarDoppler(op: OpcoesDoppler): GrafismoGerado {
       `<feColorMatrix type="saturate" values="0"/></filter>` +
       `<filter id="${id}q" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">` +
       `<feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="${(sGrao * 7 + 3) % 997}" stitchTiles="stitch"/>` +
-      `<feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 9 -5.2"/></filter>` +
+      `<feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -5.2"/></filter>` +
       `<clipPath id="${id}c"><use href="#${id}l"/></clipPath>`
     : ""
 
   const camadaGrao = grao
-    ? (poeira ? `<rect width="${LADO}" height="${LADO}" filter="url(#${id}q)" opacity=".08"/>` : "") +
-      `<g clip-path="url(#${id}c)"><rect width="${LADO}" height="${LADO}" filter="url(#${id}g)" opacity=".22" style="mix-blend-mode:soft-light"/></g>`
+    ? (poeira ? `<rect width="${W}" height="${H}" filter="url(#${id}q)" opacity=".06"/>` : "") +
+      `<g clip-path="url(#${id}c)"><rect width="${W}" height="${H}" filter="url(#${id}g)" opacity=".22" style="mix-blend-mode:soft-light"/></g>`
     : ""
 
   const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${LADO} ${LADO}">` +
-    `<defs>${defs}${filtros}</defs>` +
-    `<rect width="${LADO}" height="${LADO}" fill="${FUNDO}"/>` +
-    `<path id="${id}l" d="${d}" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd"/>` +
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" preserveAspectRatio="xMidYMid slice">` +
+    `<defs>${degrade}${filtros}</defs>` +
+    `<rect width="${W}" height="${H}" fill="${FUNDO}"/>` +
+    `<path id="${id}l" d="${d}" fill="url(#${id}p)" fill-rule="evenodd" clip-rule="evenodd"/>` +
     camadaGrao +
     `</svg>`
 
-  const g = { svg, d, hash, id }
+  const g = { svg, d, hash, id, paradas, fundo: FUNDO }
   cache.set(chave, g)
   return g
 }

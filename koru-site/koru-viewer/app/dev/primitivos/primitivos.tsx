@@ -162,7 +162,7 @@ export function Primitivos() {
             const c = CORES_PERSONAGEM[slug]
             return (
               <li key={slug} className="flex flex-col gap-1.5">
-                <div className="relative aspect-square overflow-hidden rounded-sm bg-dp-fundo">
+                <div className="relative aspect-square overflow-hidden rounded-sm bg-mist-100">
                   <GrafismoDoppler chave={`contos/${slug}`} />
                 </div>
                 <CharacterDot label={c.rotulo} personagem={slug} mostrarNome className="text-ui" />

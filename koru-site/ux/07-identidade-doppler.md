@@ -1,5 +1,16 @@
 # Grafismo · Série Doppler no Korú
 
+> **EMENDA 2026-10-28 (decisão da autora, prevalece sobre tudo abaixo):** do Doppler fica **só a estrutura** (as formas de listras dos 8 modelos). As **cores voltam a ser as da marca**, as de "Fundações" no Figma (página `20:2`, frame `20:86`), e o grafismo agora tem **degradê**.
+>
+> - **Preenchimento:** um degradê linear nas listras, da cor A (a mais clara, no topo, porque a luz vem do teto) até a cor B do par `capa` da obra em `lib/characters.ts` (`CORES_PERSONAGEM[slug].capa`). As obras que não são personagem usam pares da paleta Korú/Ilustração de Fundações.
+> - **Fundo:** sempre **claro**, `paper #F9F9F7` ou `mist-50/100`. **Nunca fundo escuro ou preto.** Quando a cor A for clara demais sobre o papel, use fundo `mist-100` ou escureça o fim do degradê, mantendo as listras legíveis.
+> - **Ruído/grão do switch-lit:** continua por cima, como na regra (g).
+> - **Tamanho (ajuste 2026-10-28):** o grafismo **ocupa toda a área destinada a ele**, como faziam as capas anteriores, de ponta a ponta no espaço da capa do card, da abertura, do player ou do template. Use object-fit cover, sem moldura nem respiro interno, com o raio do componente. Quem define essa área são as margens dos componentes base.
+> - **Cores:** use **as mesmas combinações** de par A/B que as capas anteriores usavam (`capa` em `lib/characters.ts`). Não invente pares novos.
+> - **Variação única por card:** mantida.
+> - **Tokens `dp-*`:** saem da UI. A bolinha de personagem e os rótulos voltam às cores da marca. Para descobrir a cor original de cada bolinha antes do pacote A, consulte o histórico do git.
+> - As cores "da série" e o "bloco preto" descritos abaixo estão **revogados**. Os SVGs oficiais servem só como referência de forma.
+
 Decisão da autora em 2026-10-27: os grafismos do Korú usam **a mesma estrutura e as mesmas cores** da "R-F — Série Doppler" (Figma `NIqrlNgrPYfFQeNfPvuDJO`, node `25:60`). O site continua com a base switch-lit: papel claro, tinta preta, tipografia de `05`. O Doppler entra sempre como **bloco preto com listras na cor da série**.
 
 O grafismo Doppler substitui a capa granulada (IDV-05) em todos os lugares: cards, aberturas, player de áudio, OG e templates sociais.

@@ -64,13 +64,13 @@ export function Ilustracao({
       data-vazio={imagem ? undefined : "true"}
       className={cn(
         "relative mx-auto w-full max-w-[868px] overflow-hidden rounded-md border border-ink",
-        imagem || admin ? "bg-mist-100" : "bg-dp-fundo",
+        "bg-mist-100",
         className
       )}
       style={{ aspectRatio: String(proporcao) }}
       aria-hidden={imagem && alt ? undefined : true}
     >
-      {!imagem && !admin && <GrafismoDoppler chave={`slot-${nome}`} prioridade={prioridade} />}
+      {!imagem && !admin && <GrafismoDoppler chave={`slot-${nome}`} proporcao={proporcao} prioridade={prioridade} />}
       {!imagem && admin && (
         <span
           data-slot-marcador

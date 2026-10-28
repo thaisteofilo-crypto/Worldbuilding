@@ -9,7 +9,8 @@
   ],
   "ignoreDependencies": [
     "tailwindcss",
-    "shadcn"
+    "shadcn",
+    "dictionary-pt"
   ],
   "ignore": [
     "lib/supabase/database.types.ts",

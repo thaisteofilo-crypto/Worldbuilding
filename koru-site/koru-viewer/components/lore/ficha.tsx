@@ -54,7 +54,7 @@ function Capa({ ficha, imagem }: Pick<FichaProps, "ficha" | "imagem">) {
       />
     )
   }
-  return <GrafismoDoppler chave={`personagens/${ficha.slug}`} prioridade />
+  return <GrafismoDoppler chave={`personagens/${ficha.slug}`} proporcao={{ base: 1.5, lg: 0.66 }} prioridade />
 }
 
 function Detalhe({ rotulo, children }: { rotulo: string; children: ReactNode }) {

@@ -1,5 +1,5 @@
 # Critérios · versão compacta (para agentes)
-Aprovação: ≥69 de 70 com nota ≥9; o único abaixo de 9 precisa de nota ≥7 e não pode ser SEG-01..03, SUP-02, ANL-02 ou LEI-01. Detalhe completo de cada ID em CRITERIOS-DE-SUCESSO.md (use grep pelo ID). Emendas: ilustração → slot de imagem (IDV-06); Doppler + ruído + variação por card (IDV-05, ver 07-identidade-doppler.md); ícones só Phosphor; editor estilo Google Docs (ADM-05); admin sem jargão (ADM-06).
+Aprovação: ≥69 de 70 com nota ≥9; o único abaixo de 9 precisa de nota ≥7 e não pode ser SEG-01..03, SUP-02, ANL-02 ou LEI-01. Detalhe completo de cada ID em CRITERIOS-DE-SUCESSO.md (use grep pelo ID). Emendas: ilustração → slot de imagem (IDV-06); Doppler + ruído + variação por card (IDV-05, ver 07-identidade-doppler.md); ícones só Phosphor; editor estilo Google Docs (ADM-05); admin sem jargão (ADM-06). EMENDA 2026-10-28: grafismo = estrutura Doppler + DEGRADÊ nas cores da marca (Fundações, par capa A→B de lib/characters.ts), fundo CLARO (nunca escuro), grão mantido, ocupando TODA a área destinada (cover, como as capas anteriores), mesmas combinações de par A/B das capas anteriores; tokens dp-* saem da UI (ver topo do 07).
 
 | ID | Título | 9/10 exige |
 |---|---|---|

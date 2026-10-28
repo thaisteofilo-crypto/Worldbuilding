@@ -53,45 +53,32 @@
   --color-mist-50: #f0f3ee;   /* hover de linha, FAQ aberto */
   --color-mist-100: #edf0e9;  /* botão secundário, sumário, skeleton */
   --color-mist-200: #d2ddd2;  /* fio suave, hover do secundário */
-  --color-chip: #d0d3ce;
   --color-overlay: rgb(210 221 210 / 0.8); /* véu atrás de sheets */
   --color-tint: rgb(210 221 210 / 0.2);    /* item ativo, faixa de créditos */
   --color-white: #ffffff;
 
-  /* ─── Ilustração (extraídas do original) ─── */
+  /* ─── Ilustração (extraídas do original). Azul, rosa, petróleo, chip e
+     cinza saíram por não terem consumidor (IDV-01: 0 tokens sem uso). ─── */
   --color-coral: #e06861;
   --color-pinho: #578e80;
-  --color-azul: #5491c9;
   --color-amarelo: #f7eb8b;
-  --color-rosa: #da6580;
   --color-laranja: #e48365;
-  --color-petroleo: #67acb8;
   --color-rosa-palido: #edd3e0;
   --color-cinza-claro: #d6d6d6;
+  /* Voltaram pela emenda 2026-10-28: bolinhas de Temiku e Oruku (lib/characters.ts) */
+  --color-petroleo: #67acb8;
+  --color-azul: #5491c9;
 
   /* ─── Korú (luzes e estados do Bomi Veh) ─── */
   --color-oru: #e8b64c;       /* luz Oru, teto dourado */
   --color-temu: #b7a6e0;      /* luz Temu, lilás-frio */
   --color-bomi: #c9b8f2;      /* Bomi Veh vivo */
   --color-solido: #4a4458;    /* Bomi Veh solidificado / Onkweri */
-  --color-cinza: #a7a6a9;     /* cinza permanente */
   --color-azulfrio: #8fc3e6;  /* azul-frio (Amara, Temiku, rastro de Oruku) */
 
-  /* ─── Série Doppler (07-identidade-doppler.md, pacote A) ───
-     Cores exatas do grafismo: só pintam listras sobre preto puro, nunca
-     texto. O gerador (lib/grafismo/doppler.ts) espelha estes hex. */
-  --color-dp-fundo: #000000;
-  --color-dp-salmao: #dc625e;
-  --color-dp-ocre: #d6a461;
-  --color-dp-amarelo: #fbdd7a;
-  --color-dp-coral: #f87c56;
-  --color-dp-ceu: #bfe3ed;
-  --color-dp-salvia: #79876d;
-  --color-dp-rosa: #f4c3cc;
-  --color-dp-ameixa: #8b355f;
-  /* Marrom (#872526) e floresta (#3e695c) só existem nas paradas do gerador
-     (lib/grafismo/doppler.ts); as variantes de texto "sobre preto/papel"
-     saíram por não terem uso (IDV-01: 0 tokens sem uso). */
+  /* Série Doppler: os tokens dp-* saíram (emenda 2026-10-28 do 07). O
+     grafismo usa só a forma do Doppler; a cor é o par da marca acima em
+     degradê (lib/grafismo/mapa.ts, coresDe) sobre mist-100. */
 
   /* ─── Raios: 6 (botão, capa), 12 (painel), 24 (sheet) e pílula (rounded-full) ─── */
   --radius-sm: 6px;

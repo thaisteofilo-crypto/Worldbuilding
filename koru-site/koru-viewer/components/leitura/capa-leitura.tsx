@@ -30,12 +30,12 @@ export function CapaLeitura({
       <div
         data-slot="capa-leitura"
         data-nome={slot}
-        className="relative h-[28svh] max-h-[55svh] min-h-40 overflow-hidden bg-dp-fundo lg:h-[40svh] lg:rounded-sm"
+        className="relative h-[28svh] max-h-[55svh] min-h-40 overflow-hidden bg-mist-100 [--grafismo-margem:var(--gutter)] lg:h-[40svh] lg:rounded-sm lg:[--grafismo-margem:1rem]"
       >
         {imagem ? (
           <Image src={imagem.url} alt="" fill sizes="(min-width: 1024px) 1400px, 100vw" className="object-cover" priority />
         ) : (
-          <GrafismoDoppler chave={obra.slug} prioridade />
+          <GrafismoDoppler chave={obra.slug} proporcao={{ base: 1.75, lg: 3.6 }} prioridade />
         )}
       </div>
     </div>

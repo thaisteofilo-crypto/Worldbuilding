@@ -5,10 +5,10 @@
  * Este arquivo não guarda mais espécie nem descrição, para não haver duas
  * fontes divergentes.
  *
- * Pacote A (07 regra 4): a bolinha usa a cor da série Doppler do grafismo
- * do personagem (lib/grafismo/mapa.ts); Oruku, que só aparece em linha
- * branca, tem bolinha branca com o fio preto. `capa` é legado da capa
- * granulada (o admin ainda lê) e não pinta mais nada no leitor.
+ * EMENDA 2026-10-28 (07, topo): as cores voltam a ser as da marca
+ * (Fundações). A bolinha voltou à cor anterior ao pacote A (git 1ec1456^)
+ * e `capa` [A, B] é o degradê das listras do grafismo Doppler
+ * (lib/grafismo/mapa.ts). Nenhum token dp-* pinta a interface.
  *
  * Fonte única de cor por personagem (IDV-08). A mesma cor aparece na bolinha,
  * na capa granulada, no rótulo de capítulo, nos templates sociais e no admin.
@@ -29,15 +29,15 @@ interface CoresPersonagem {
 const cor = (token: string) => `var(--color-${token})`
 
 export const CORES_PERSONAGEM = {
-  temiku: { dot: cor("dp-salmao"), capa: [cor("azulfrio"), cor("bomi")], rotulo: "Temiku" },
-  amara: { dot: cor("dp-ceu"), capa: [cor("azulfrio"), cor("solido")], rotulo: "Amara", dissolucao: true },
-  oruku: { dot: cor("white"), capa: [cor("paper"), cor("azulfrio")], rotulo: "Oruku" },
-  beku: { dot: cor("dp-amarelo"), capa: [cor("amarelo"), cor("coral")], rotulo: "Beku" },
-  obaru: { dot: cor("dp-salvia"), capa: [cor("temu"), cor("solido")], rotulo: "Obaru" },
-  kemdi: { dot: cor("dp-rosa"), capa: [cor("bomi"), cor("pinho")], rotulo: "Kemdi" },
-  temi: { dot: cor("dp-ameixa"), capa: [cor("oru"), cor("pinho")], rotulo: "Temi" },
-  orike: { dot: cor("dp-ocre"), capa: [cor("bomi"), cor("oru")], rotulo: "Orike" },
-  kairo: { dot: cor("dp-coral"), capa: [cor("rosa-palido"), cor("coral")], rotulo: "Kairo" },
+  temiku: { dot: cor("petroleo"), capa: [cor("azulfrio"), cor("bomi")], rotulo: "Temiku" },
+  amara: { dot: cor("azulfrio"), capa: [cor("azulfrio"), cor("solido")], rotulo: "Amara", dissolucao: true },
+  oruku: { dot: cor("azul"), capa: [cor("paper"), cor("azulfrio")], rotulo: "Oruku" },
+  beku: { dot: cor("oru"), capa: [cor("amarelo"), cor("coral")], rotulo: "Beku" },
+  obaru: { dot: cor("solido"), capa: [cor("temu"), cor("solido")], rotulo: "Obaru" },
+  kemdi: { dot: cor("temu"), capa: [cor("bomi"), cor("pinho")], rotulo: "Kemdi" },
+  temi: { dot: cor("pinho"), capa: [cor("oru"), cor("pinho")], rotulo: "Temi" },
+  orike: { dot: cor("bomi"), capa: [cor("bomi"), cor("oru")], rotulo: "Orike" },
+  kairo: { dot: cor("coral"), capa: [cor("rosa-palido"), cor("coral")], rotulo: "Kairo" },
 } as const satisfies Record<string, CoresPersonagem>
 
 /** Cores das obras que não são de um personagem (livro, bíblia, Mundo). */

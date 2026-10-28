@@ -1,0 +1,7 @@
+
+Running 8 tests using 1 worker
+
+[1/8] [chromium-1440] › tests\e2e\dados\seguranca.spec.ts:11:5 › cabeçalhos de segurança
+[2/8] [chromium-1440] › tests\e2e\dados\seguranca.spec.ts:29:7 › 0 violações de CSP em /
+[3/8] [chromium-1440] › tests\e2e\dados\seguranca.spec.ts:29:7 › 0 violações de CSP em /contos/amara
+[4/8] [chromium-1440] › tests\e2e\dados\seguranca.spec.ts:29:7 › 0 violações de CSP em /livro/01
