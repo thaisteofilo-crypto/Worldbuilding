@@ -1,8 +1,7 @@
 "use client"
 
 /*
- * Carrossel do hero (HOME-01, pedido da autora de 2026-10-28): um slide por
- * obra, mesma tipografia do frame Figma 21:153.
+ * Carrossel do hero (HOME-01, pedido da autora de 2026-10-28): quatro slides (Mundo, Bíblia, Contos, Livro), frame Figma 55:150.
  * Acessibilidade (padrão APG "carousel", sem rotação automática):
  * - região com aria-roledescription="carrossel", cada slide um grupo
  *   rotulado "N de T: título";
@@ -17,13 +16,11 @@
 
 import * as React from "react"
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react"
 
-import type { ImagemObra, Obra } from "@/lib/contracts"
+import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
-import { CharacterDot } from "@/components/koru/character-dot"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import type { OfertaAudio } from "@/components/audio/audio-store"
 
@@ -31,26 +28,31 @@ import { Continuar } from "./continuar"
 import { OuvirObra } from "./ouvir-obra"
 
 export interface SlideHero {
-  /** Slug do catálogo: chave do grafismo e da lista. */
+  /** Chave do grafismo (slug do catálogo). */
   chave: string
+  /** "01 · Mundo". */
+  rotulo: string
   titulo: string
-  /** Linha curta abaixo do título (epígrafe do conto, primeira frase do livro). */
-  linha: string | null
-  /** Forma da obra ("O Livro", "Conto de origem"...). */
-  forma: string
-  /** Cor da bolinha (token). */
-  cor: string
+  descricao: string
   href: string
+  /** Texto do botão primário ("Começar pelo Mundo", "Ler"). */
+  cta: string
   /** Livro: a ação primária é o "Começar a ler / Continuar" com progresso, a partir desta obra. */
   continuar: Obra | null
   /** Faixa da obra; null quando não há áudio publicado. */
   oferta: OfertaAudio | null
-  rotuloOuvir: string
-  imagem: ImagemObra | null
+  /** Sem rótulo, o slide não tem botão "Ouvir". */
+  rotuloOuvir: string | null
 }
 
-/** Proporção do espaço de imagem do hero (Figma 21:153). */
-const PROPORCAO = 1200 / 560
+/** Proporção do grafismo: empilhado no celular, metade do card no desktop (Figma 55:150). */
+const PROPORCAO = { base: 1.8, lg: 1.2 }
+
+/** Distância entre o começo de dois slides vizinhos (largura do card + vão). */
+function passo(el: HTMLElement): number {
+  const [a, b] = [el.children[0] as HTMLElement | undefined, el.children[1] as HTMLElement | undefined]
+  return Math.max(1, a && b ? b.offsetLeft - a.offsetLeft : el.clientWidth)
+}
 
 function reduzMovimento(): boolean {
   return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -67,7 +69,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
     const el = trilho.current
     if (!el) return
     const medir = () => {
-      const i = Math.round(el.scrollLeft / Math.max(1, el.clientWidth))
+      const i = Math.round(el.scrollLeft / passo(el))
       setAtivo(Math.max(0, Math.min(total - 1, i)))
     }
     el.addEventListener("scroll", medir, { passive: true })
@@ -88,7 +90,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
       if (!el) return
       focarSlide.current = focar
       setAtivo(alvo)
-      el.scrollTo({ left: alvo * el.clientWidth, behavior: reduzMovimento() ? "auto" : "smooth" })
+      el.scrollTo({ left: alvo * passo(el), behavior: reduzMovimento() ? "auto" : "smooth" })
     },
     [total]
   )
@@ -111,11 +113,12 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
       aria-roledescription="carrossel"
       aria-label="Obras de Korú"
       onKeyDown={teclas}
-      className="mt-5 w-full md:mt-7"
+      className="mt-8 w-full [container-type:inline-size] md:mt-10"
     >
+      {/* Cada card é 3rem mais estreito que a coluna: o próximo espia à direita. */}
       <div
         ref={trilho}
-        className="scrollbar-hide flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain"
+        className="scrollbar-hide flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain after:block after:w-12 after:shrink-0 md:gap-6"
       >
         {slides.map((slide, i) => (
           <div
@@ -125,16 +128,18 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
             aria-roledescription="slide"
             aria-label={`${i + 1} de ${total}: ${slide.titulo}`}
             inert={i !== ativo}
-            className="flex w-full shrink-0 grow-0 basis-full snap-start snap-always flex-col items-start text-left"
+            className="w-[calc(100cqw-3rem)] shrink-0 grow-0 snap-start snap-always text-left"
           >
             <Slide slide={slide} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
           </div>
         ))}
       </div>
 
-      <div className="mt-6 flex items-center justify-start gap-1.5 md:mt-8 md:gap-2">
-        <Seta direcao={-1} desabilitada={ativo === 0} onClick={() => ir(ativo - 1)} />
-        <ol className="flex items-center justify-center" aria-label="Escolher obra">
+      <div className="mt-5 flex items-center justify-start gap-3 md:mt-6">
+        <p className="font-mono text-caption tabular-nums" aria-hidden="true">
+          {String(ativo + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
+        </p>
+        <ol className="flex items-center" aria-label="Escolher obra">
           {slides.map((slide, i) => (
             <li key={slide.chave}>
               <button
@@ -142,20 +147,23 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
                 onClick={() => ir(i)}
                 aria-label={`${slide.titulo} (${i + 1} de ${total})`}
                 aria-current={i === ativo ? "true" : undefined}
-                className="group inline-flex h-6 w-6 items-center justify-center rounded-full"
+                className="group inline-flex h-6 min-w-4 items-center justify-center px-0.5"
               >
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "block size-2 rounded-full border border-ink transition-colors duration-150",
-                    i === ativo ? "bg-ink" : "bg-paper group-hover:bg-mist-200"
+                    "block h-2 rounded-full transition-[width,background-color] duration-150",
+                    i === ativo ? "w-6 bg-ink" : "w-2 bg-mist-200 group-hover:bg-ink/40"
                   )}
                 />
               </button>
             </li>
           ))}
         </ol>
-        <Seta direcao={1} desabilitada={ativo === total - 1} onClick={() => ir(ativo + 1)} />
+        <div className="flex items-center gap-2">
+          <Seta direcao={-1} desabilitada={ativo === 0} onClick={() => ir(ativo - 1)} />
+          <Seta direcao={1} desabilitada={ativo === total - 1} onClick={() => ir(ativo + 1)} />
+        </div>
       </div>
 
       <p aria-live="polite" className="sr-only">
@@ -165,54 +173,35 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
   )
 }
 
-/* PERF-01: só o slide da vez e os vizinhos carregam imagem; o espaço (aspect-ratio) fica reservado nos demais. */
+/* PERF-01: só o slide da vez e os vizinhos carregam o grafismo; o espaço fica reservado nos demais. */
 function Slide({ slide, prioridade, montarImagem }: { slide: SlideHero; prioridade: boolean; montarImagem: boolean }) {
   return (
-    <>
-      <p className="flex items-center justify-start gap-1.5 text-caption uppercase">
-        <CharacterDot label={slide.forma} cor={slide.cor} decorativa />
-        <span>{slide.forma}</span>
-      </p>
-      <h2 className="mt-3 max-w-[760px] text-balance font-serif text-[1.75rem] font-medium leading-[1.05] md:text-title">
-        {slide.titulo}
-      </h2>
-      {slide.linha && (
-        <p className="mt-3 max-w-[40ch] text-balance font-serif text-obra">{slide.linha}</p>
-      )}
-      <div className="mt-6 flex flex-wrap items-center justify-start gap-4 md:mt-7">
-        {/* Figma (Botão Primário 21:16): bloco ink, raio 6, h48. */}
-        {slide.continuar ? (
-          <Continuar padrao={slide.continuar} className="rounded-sm" />
-        ) : (
-          <Button asChild className="rounded-sm">
-            <Link href={slide.href} data-acao="ler">
-              Ler
-              <span className="sr-only"> {slide.titulo}</span>
-            </Link>
-          </Button>
-        )}
-        <OuvirObra oferta={slide.oferta} rotulo={slide.rotuloOuvir} />
+    <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper lg:min-h-[485px] lg:flex-row">
+      <div className="flex flex-col items-start justify-center p-6 md:p-10 lg:w-1/2 lg:p-12">
+        <p className="font-sans text-caption">{slide.rotulo}</p>
+        <h2 className="mt-3 text-balance font-serif text-title font-medium lg:text-title-lg">{slide.titulo}</h2>
+        <p className="mt-4 max-w-[34ch] text-pretty font-serif text-obra">{slide.descricao}</p>
+        <div className="mt-6 flex flex-wrap items-center justify-start gap-3 md:mt-7">
+          {slide.continuar ? (
+            <Continuar padrao={slide.continuar} className="rounded-sm" />
+          ) : (
+            <Button asChild className="rounded-sm">
+              <Link href={slide.href} data-acao="ler">
+                {slide.cta}
+              </Link>
+            </Button>
+          )}
+          {slide.rotuloOuvir && <OuvirObra oferta={slide.oferta} rotulo={slide.rotuloOuvir} />}
+        </div>
       </div>
       <div
         data-slot="ilustracao"
-        className="relative mt-12 w-full max-w-[1200px] overflow-hidden rounded-md bg-mist-100 md:mt-16"
-        style={{ aspectRatio: String(PROPORCAO) }}
-        aria-hidden={slide.imagem?.alt ? undefined : true}
+        aria-hidden="true"
+        className="relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-1/2"
       >
-        {!montarImagem ? null : slide.imagem ? (
-          <Image
-            src={slide.imagem.url}
-            alt={slide.imagem.alt}
-            fill
-            sizes="(min-width: 1240px) 1200px, calc(100vw - 36px)"
-            className="object-cover"
-            priority={prioridade}
-          />
-        ) : (
-          <GrafismoDoppler chave={slide.chave} proporcao={PROPORCAO} prioridade={prioridade} />
-        )}
+        {montarImagem && <GrafismoDoppler chave={slide.chave} proporcao={PROPORCAO} prioridade={prioridade} />}
       </div>
-    </>
+    </div>
   )
 }
 
@@ -224,9 +213,9 @@ function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitad
       aria-disabled={desabilitada || undefined}
       aria-label={direcao === 1 ? "Próxima obra" : "Obra anterior"}
       className={cn(
-        "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-ink bg-mist-100 text-ink",
-        "transition-colors duration-150 ease-[ease] hover:bg-mist-200",
-        "aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:bg-paper aria-disabled:hover:bg-paper"
+        "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-paper text-ink",
+        "transition-colors duration-150 ease-[ease] hover:bg-mist-100",
+        "aria-disabled:cursor-default aria-disabled:opacity-40 aria-disabled:hover:bg-paper"
       )}
     >
       {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}

@@ -15,7 +15,7 @@ import type { Metadata } from "next"
 import type { Obra } from "@/lib/contracts"
 import { CATALOGO, MUNDO } from "@/lib/navigation"
 import { getCatalogo } from "@/lib/data/catalog"
-import { Hero } from "@/components/home"
+import { ComecePorAqui, Hero } from "@/components/home"
 import { SecoesDaHome } from "@/components/home/secoes"
 import { getSiteContent } from "@/lib/site-content"
 
@@ -39,6 +39,7 @@ export default async function HomePage() {
         contos={CATALOGO.contos.filter(publicada)}
         mundo={publicada(MUNDO) ? MUNDO : null}
       />
+      <ComecePorAqui />
       <SecoesDaHome
         biblia={CATALOGO.biblia.filter(publicada)}
         contos={CATALOGO.contos.filter(publicada)}

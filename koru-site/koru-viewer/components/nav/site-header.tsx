@@ -4,7 +4,7 @@
  * Cabeçalho do leitor (P4, NAV-01). Assinatura congelada: `SiteHeader({ modo })`.
  *
  * - "padrao" (Figma 21:153, Nav 21:52): marca "Korú" (Bricolage 800, caixa
- *   normal) à esquerda; Bíblia · Contos · Livro no centro; "Buscar"
+ *   normal) à esquerda, Bíblia · Contos · Livro logo ao lado da marca (Figma 55:150); "Buscar"
  *   e o botão preto "Entrar" à direita; fio de 1px ink embaixo. No celular
  *   as portas e a busca vão para o menu (sheet) e a marca fica no centro.
  * - "compacto" (leituras: livro, contos, bíblia): marca, menu e conta. Some
@@ -107,11 +107,12 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
       <div
         className={cn(
           "site-container grid h-[calc(var(--header-h)-1px)] items-center gap-3",
-          "grid-cols-[1fr_auto_1fr]"
+          "grid-cols-[1fr_auto_1fr]",
+          !compacto && "md:flex md:gap-8"
         )}
       >
         {/* Esquerda: menu (celular, ou sempre no compacto) + porta atual no compacto */}
-        <div className="col-start-1 row-start-1 flex items-center gap-3">
+        <div className={cn("col-start-1 row-start-1 flex items-center gap-3", !compacto && "md:hidden")}>
           <MenuTardio
             trigger={
               <button
@@ -134,13 +135,13 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
           atual={pathname === "/"}
           className={cn(
             "col-start-2 row-start-1 justify-self-center",
-            !compacto && "md:col-start-1 md:justify-self-start"
+            !compacto && "md:col-auto md:justify-self-start"
           )}
         />
 
         {/* Centro: as 3 portas (desktop, modo padrão) */}
         {!compacto && (
-          <nav aria-label="Principal" className="col-start-2 row-start-1 hidden justify-self-center md:block">
+          <nav aria-label="Principal" className="hidden md:block">
             <ul className="flex items-center gap-[23px]">
               {PORTAS.map((p) => {
                 const ativo = portaAtual(pathname, p.prefixo)
@@ -157,7 +158,7 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
         )}
 
         {/* Direita: Buscar (desktop) + 1 ação de conta */}
-        <div className="col-start-3 row-start-1 flex items-center justify-end gap-4">
+        <div className="col-start-3 row-start-1 flex items-center justify-end gap-4 md:ml-auto">
           {!compacto && (
             <button
               type="button"

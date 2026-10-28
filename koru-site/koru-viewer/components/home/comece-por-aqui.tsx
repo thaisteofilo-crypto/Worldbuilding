@@ -1,56 +1,37 @@
 /*
- * "Comece por aqui" (HOME-02): 4 a 5 obras em cards de capa granulada.
- * Card no padrão switch-lit (05 §9.4): capa 2:3 de raio 6px, título em
- * serifa que acende de 400 para 700 no hover, bolinha e a forma da obra.
- * Sem sombra, sem borda, sem zoom: o único sinal de hover é o peso.
+ * "Comece por aqui" (Figma 55:150): lista numerada em linhas, cada linha um
+ * link. Fio ink em cima, fios suaves entre as linhas; tudo à esquerda.
  */
 
 import Link from "next/link"
 
-import type { Obra } from "@/lib/contracts"
-import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
-import { CharacterDot } from "@/components/koru/character-dot"
+const LINHAS = [
+  { n: "01", titulo: "Mundo · as regras", nota: "Os acordos com o mundo", href: "/mundo" },
+  { n: "02", titulo: "Bíblia", nota: "Partes 00 a 08", href: "/biblia/parte-00" },
+  { n: "03", titulo: "Contos", nota: "Nove personagens", href: "/contos/temiku" },
+  { n: "04", titulo: "Livro", nota: "A História de Temiku · 12 capítulos e epílogo", href: "/livro/01" },
+] as const
 
-import { Carrossel } from "./carrossel"
-import { corDaBolinha, formaDe, tituloCurto } from "./rotulos"
-
-interface ComecePorAquiProps {
-  /** 4 a 5 obras em ordem de leitura. */
-  obras: readonly Obra[]
-}
-
-export function ComecePorAqui({ obras }: ComecePorAquiProps) {
-  if (obras.length === 0) return null
+export function ComecePorAqui() {
   return (
-    <Carrossel titulo="Comece por aqui" idTitulo="comece-titulo">
-      {obras.map((obra) => (
-        <li
-          key={obra.slug}
-          className="shrink-0 snap-start basis-[78%] sm:basis-[calc((100%-10px)/2)] md:basis-[calc((100%-20px)/3)] lg:basis-[calc((100%-30px)/4)]"
-        >
-          <CardObra obra={obra} />
-        </li>
-      ))}
-    </Carrossel>
-  )
-}
-
-function CardObra({ obra }: { obra: Obra }) {
-  const titulo = tituloCurto(obra)
-  return (
-    <Link href={obra.href} className="group block rounded-sm text-ink">
-      <div className="relative aspect-square overflow-hidden rounded-sm bg-mist-100">
-        <GrafismoDoppler chave={obra.slug} />
-      </div>
-      <h3 className="mt-2 font-serif text-obra">
-        <span className="wght-reserve" data-text={titulo}>
-          <span className="wght-hover">{titulo}</span>
-        </span>
-      </h3>
-      <p className="mt-1 flex items-center gap-1.5 text-caption uppercase">
-        <CharacterDot label={formaDe(obra)} cor={corDaBolinha(obra)} decorativa />
-        <span>{formaDe(obra)}</span>
-      </p>
-    </Link>
+    <section aria-labelledby="comece-titulo" className="site-container pb-12 md:pb-16">
+      <h2 id="comece-titulo" className="pb-3 text-ui font-bold">
+        Comece por aqui
+      </h2>
+      <ol className="border-t border-ink">
+        {LINHAS.map((l) => (
+          <li key={l.n} className="border-b border-mist-200">
+            <Link
+              href={l.href}
+              className="group flex flex-wrap items-baseline gap-x-6 gap-y-0.5 py-4 hover:bg-mist-50 md:py-[17px]"
+            >
+              <span className="w-6 font-mono text-caption tabular-nums">{l.n}</span>
+              <span className="font-serif text-obra">{l.titulo}</span>
+              <span className="text-ui">{l.nota}</span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </section>
   )
 }
