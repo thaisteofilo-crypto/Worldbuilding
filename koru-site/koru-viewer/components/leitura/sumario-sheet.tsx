@@ -8,10 +8,9 @@
  */
 
 import * as React from "react"
-import { ListBulletsIcon } from "@phosphor-icons/react"
 
 import type { Obra } from "@/lib/contracts"
-import { FloatingButton } from "@/components/ui/floating-button"
+import { BotaoSumario } from "@/components/leitura/botao-sumario"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { EVENTO_ESCOLHA } from "@/components/leitura/sumario"
 import { PainelLeitura } from "@/components/leitura/painel-leitura"
@@ -37,9 +36,7 @@ export function SumarioSheet({ obra, itens, extras, abertoInicial = false }: Sum
   return (
     <Sheet open={aberto} onOpenChange={setAberto}>
       <SheetTrigger asChild>
-        <FloatingButton label="Sumário" data-slot="abrir-sumario">
-          <ListBulletsIcon aria-hidden="true" />
-        </FloatingButton>
+        <BotaoSumario obra={obra} />
       </SheetTrigger>
       <SheetContent side="bottom" rotuloFechar="Fechar o sumário">
         <SheetHeader className="pb-1">

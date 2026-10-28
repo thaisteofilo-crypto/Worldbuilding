@@ -8,9 +8,7 @@
  */
 
 import * as React from "react"
-import { ListBulletsIcon } from "@phosphor-icons/react"
-
-import { FloatingButton } from "@/components/ui/floating-button"
+import { BotaoSumario } from "@/components/leitura/botao-sumario"
 import type { SumarioSheet as SumarioSheetTipo } from "@/components/leitura/sumario-sheet"
 
 type Sumario = typeof SumarioSheetTipo
@@ -29,9 +27,8 @@ export function SumarioTardio(props: Omit<React.ComponentProps<Sumario>, "aberto
   if (Sumario && pedido) return <Sumario {...props} abertoInicial />
 
   return (
-    <FloatingButton
-      label="Sumário"
-      data-slot="abrir-sumario"
+    <BotaoSumario
+      obra={props.obra}
       aria-haspopup="dialog"
       aria-expanded={false}
       onPointerEnter={preparar}
@@ -41,8 +38,6 @@ export function SumarioTardio(props: Omit<React.ComponentProps<Sumario>, "aberto
         preparar()
         setPedido(true)
       }}
-    >
-      <ListBulletsIcon aria-hidden="true" />
-    </FloatingButton>
+    />
   )
 }

@@ -20,6 +20,7 @@ import Link from "next/link"
 import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 import { CATALOGO } from "@/lib/navigation"
+import { corDaObra } from "@/lib/characters"
 import { useEstadoLeitura } from "@/lib/reading/observador-paragrafos"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { romano } from "@/components/koru/content-utils"
@@ -76,11 +77,13 @@ function Rotulo({ texto, atual }: { texto: string; atual: boolean }) {
   )
 }
 
-function Bolinha() {
-  return <CharacterDot label="" decorativa cor="var(--cor-obra, var(--color-paper))" className="ml-auto" />
+/* IDV-09: cor explícita da obra. No sheet (portal fora do <article>) a
+ * variável --cor-obra não chega, e a bolinha virava um anel vazio. */
+function Bolinha({ cor }: { cor: string }) {
+  return <CharacterDot label="" decorativa cor={cor} className="ml-auto" />
 }
 
-function ListaSecoes({ itens, ativo }: { itens: readonly ItemSumario[]; ativo: string | null }) {
+function ListaSecoes({ itens, ativo, cor }: { itens: readonly ItemSumario[]; ativo: string | null; cor: string }) {
   return (
     <ol className="flex flex-col">
       {itens.map((item) => {
@@ -97,7 +100,7 @@ function ListaSecoes({ itens, ativo }: { itens: readonly ItemSumario[]; ativo: s
               className={classeItem}
             >
               <Rotulo texto={item.titulo} atual={atual} />
-              {atual && <Bolinha />}
+              {atual && <Bolinha cor={cor} />}
             </a>
           </li>
         )
@@ -109,6 +112,7 @@ function ListaSecoes({ itens, ativo }: { itens: readonly ItemSumario[]; ativo: s
 export function Sumario({ itens, obra, titulo = "Sumário" }: SumarioProps) {
   const { secao } = useEstadoLeitura()
   const livro = obra.tipo === "capitulo" || obra.tipo === "epilogo"
+  const cor = corDaObra(obra)
   // A seção vem dos h2 (não dos parágrafos); sem ela, a primeira conta.
   const ativo = secao && itens.some((i) => i.id === secao) ? secao : (itens[0]?.id ?? null)
   if (!livro && itens.length === 0) return null
@@ -138,11 +142,11 @@ export function Sumario({ itens, obra, titulo = "Sumário" }: SumarioProps) {
                       className={classeItem}
                     >
                       <Rotulo texto={texto} atual />
-                      <Bolinha />
+                      <Bolinha cor={cor} />
                     </a>
                     {itens.length > 0 && (
                       <div className="pb-1 pl-4">
-                        <ListaSecoes itens={itens} ativo={ativo} />
+                        <ListaSecoes itens={itens} ativo={ativo} cor={cor} />
                       </div>
                     )}
                   </>
@@ -156,7 +160,7 @@ export function Sumario({ itens, obra, titulo = "Sumário" }: SumarioProps) {
           })}
         </ol>
       ) : (
-        <ListaSecoes itens={itens} ativo={ativo} />
+        <ListaSecoes itens={itens} ativo={ativo} cor={cor} />
       )}
     </nav>
   )

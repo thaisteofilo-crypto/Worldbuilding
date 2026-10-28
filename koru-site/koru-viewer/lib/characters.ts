@@ -72,3 +72,17 @@ export function isCharacterSlug(value: string): value is CharacterSlug {
 export function coresDoPersonagem(slug: string): CoresPersonagem | null {
   return isCharacterSlug(slug) ? CORES_PERSONAGEM[slug] : null
 }
+
+/**
+ * Cor da bolinha de uma obra (IDV-09): a do personagem dono da obra (o livro
+ * é a história de Temiku); sem personagem, a mais escura da capa. Usada onde
+ * a variável --cor-obra do LeituraShell não chega (sheets em portal).
+ */
+export function corDaObra(obra: {
+  personagem: string | null
+  tipo: string
+  cores: readonly [string, string]
+}): string {
+  const dono = obra.personagem ?? (obra.tipo === "capitulo" || obra.tipo === "epilogo" ? "temiku" : null)
+  return (dono ? coresDoPersonagem(dono)?.dot : undefined) ?? obra.cores[1]
+}

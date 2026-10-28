@@ -17,6 +17,13 @@ fs.mkdirSync(EV, { recursive: true })
 const D = { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }
 const M = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
 
+async function voltarUmPouco(p, y) {
+  await p.evaluate((y) => window.scrollTo(0, y), y)
+  await p.waitForTimeout(400)
+  await p.evaluate(() => window.scrollBy(0, -120))
+  await p.waitForTimeout(400)
+}
+
 const PARES = [
   { id: "home-desktop", ctx: D, url: "/", ref: "library-desktop.png" },
   { id: "home-mobile", ctx: M, url: "/", ref: "library-mobile.png" },
@@ -37,8 +44,11 @@ const PARES = [
       await c.hover()
     },
   },
-  { id: "leitura-desktop", ctx: D, url: "/contos/amara", ref: "story-desktop-reading.png", acao: async (p) => p.evaluate(() => window.scrollTo(0, 900)) },
-  { id: "leitura-mobile", ctx: M, url: "/contos/amara", ref: "story-mobile-reading.png", acao: async (p) => p.evaluate(() => window.scrollTo(0, 1200)) },
+  // Leitura: desce e volta um pouco, como a leitora faz (LEI-06: a interface
+  // some ao descer e volta com 1 gesto para cima). A referência mostra o
+  // cabeçalho à vista; comparar o estado de repouso, não o meio do gesto.
+  { id: "leitura-desktop", ctx: D, url: "/contos/amara", ref: "story-desktop-reading.png", acao: async (p) => voltarUmPouco(p, 1000) },
+  { id: "leitura-mobile", ctx: M, url: "/contos/amara", ref: "story-mobile-reading.png", acao: async (p) => voltarUmPouco(p, 1300) },
   {
     id: "sumario-mobile", ctx: M, url: "/contos/amara", ref: "story-mobile-toc-open.png",
     acao: async (p) => {
@@ -49,7 +59,8 @@ const PARES = [
     },
   },
   {
-    id: "menu-mobile", ctx: M, url: "/", ref: "nav-mobile-open.png",
+    // A referência abre o menu numa página do menu (Library): aqui, Contos.
+    id: "menu-mobile", ctx: M, url: "/contos/amara", ref: "nav-mobile-open.png",
     acao: async (p) => {
       await p.getByRole("button", { name: /menu/i }).first().click({ timeout: 30_000 })
       await p.getByRole("dialog").first().waitFor({ state: "visible", timeout: 30_000 })
