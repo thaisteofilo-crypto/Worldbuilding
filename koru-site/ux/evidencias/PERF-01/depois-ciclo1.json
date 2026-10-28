@@ -1,0 +1,338 @@
+{
+  "base": "http://localhost:3300",
+  "rodadas": 3,
+  "data": "2026-10-28T18:16:34.659Z",
+  "resultado": [
+    {
+      "rota": "/",
+      "perf": 0.58,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 3745.849,
+      "cls": 0,
+      "tbt": 1550.5,
+      "jsKB": 249.35,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": null,
+          "a11y": 1,
+          "bp": null,
+          "jsKB": 249.349609375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.58,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4413.5206,
+          "cls": 0,
+          "tbt": 1550.4999999999993,
+          "jsKB": 249.349609375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.59,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3745.8493500000004,
+          "cls": 0.00001705729129898827,
+          "tbt": 12795.1859,
+          "jsKB": 249.349609375,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/contos/amara",
+      "perf": 0.87,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 2814.169,
+      "cls": 0.001,
+      "tbt": 127,
+      "jsKB": 261.242,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.68,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 2814.1695,
+          "cls": 0.055144369334569406,
+          "tbt": 1901,
+          "jsKB": 268.2626953125,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.87,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3795.375900000001,
+          "cls": 0,
+          "tbt": 127,
+          "jsKB": 261.2421875,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.98,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 2202.4345000000003,
+          "cls": 0.0011209526192237655,
+          "tbt": 100.5,
+          "jsKB": 261.2421875,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/livro/01",
+      "perf": 0.83,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 3783.278,
+      "cls": 0.004,
+      "tbt": 471.568,
+      "jsKB": 260.932,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.88,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 1105.864,
+          "cls": 0.003783450548697943,
+          "tbt": 471.56799999999953,
+          "jsKB": 260.931640625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.65,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4643.871392399586,
+          "cls": 0,
+          "tbt": 762.0000000000009,
+          "jsKB": 260.931640625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.83,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3783.2778,
+          "cls": 0.003783450548697943,
+          "tbt": 196,
+          "jsKB": 260.931640625,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/biblia/parte-01",
+      "perf": 0.78,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 4337.421,
+      "cls": 0,
+      "tbt": 294,
+      "jsKB": 267.994,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.8,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4885.4310000000005,
+          "cls": 0.0007684542655390526,
+          "tbt": 152.99999999999955,
+          "jsKB": 267.994140625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.72,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4095.4765499999985,
+          "cls": 0.00007974104509049086,
+          "tbt": 569.6822999999995,
+          "jsKB": 267.994140625,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.78,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4337.421399999999,
+          "cls": 0,
+          "tbt": 294,
+          "jsKB": 267.994140625,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/personagens/amara",
+      "perf": 0.81,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 3638.619,
+      "cls": 0,
+      "tbt": 269.5,
+      "jsKB": 251.363,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.84,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3638.1748499999994,
+          "cls": 0,
+          "tbt": 269.49999999999955,
+          "jsKB": 251.36328125,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.8,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4448.611000000001,
+          "cls": 0,
+          "tbt": 224,
+          "jsKB": 251.36328125,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.81,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3638.6192999999994,
+          "cls": 0,
+          "tbt": 294.99999999999955,
+          "jsKB": 251.36328125,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/mundo",
+      "perf": 0.56,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 1228.204,
+      "cls": 0.018,
+      "tbt": 2311.296,
+      "jsKB": 262.562,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.56,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 4061.3975,
+          "cls": 0.01775946401231897,
+          "tbt": 7369.3012499999995,
+          "jsKB": 262.5615234375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.71,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 1228.204375,
+          "cls": 0.017764156559158473,
+          "tbt": 2311.2956249999993,
+          "jsKB": 262.5615234375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": null,
+          "a11y": 1,
+          "bp": null,
+          "jsKB": 262.5615234375,
+          "fontesExternas": 0
+        }
+      ]
+    },
+    {
+      "rota": "/entrar",
+      "perf": 0.78,
+      "a11y": 1,
+      "bp": 1,
+      "lcp": 2401.55,
+      "cls": 0,
+      "tbt": 970.5,
+      "jsKB": 213.374,
+      "fontesExternas": 0,
+      "proibidos": [],
+      "rodadas": [
+        {
+          "perf": 0.78,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 1372.0590000000002,
+          "cls": 0,
+          "tbt": 970.5000000000001,
+          "jsKB": 213.3740234375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.49,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 3762.29785,
+          "cls": 0,
+          "tbt": 4745.499999999999,
+          "jsKB": 213.3740234375,
+          "fontesExternas": 0
+        },
+        {
+          "perf": 0.96,
+          "a11y": 1,
+          "bp": 1,
+          "lcp": 2401.5498,
+          "cls": 0,
+          "tbt": 169.99999999999977,
+          "jsKB": 213.3740234375,
+          "fontesExternas": 0
+        }
+      ]
+    }
+  ],
+  "falhas": [
+    "/: perf 0.58",
+    "/: LCP 3746",
+    "/: TBT 1551",
+    "/: JS 249.3KB",
+    "/contos/amara: perf 0.87",
+    "/contos/amara: LCP 2814",
+    "/contos/amara: JS 261.2KB",
+    "/livro/01: perf 0.83",
+    "/livro/01: LCP 3783",
+    "/livro/01: TBT 472",
+    "/livro/01: JS 260.9KB",
+    "/biblia/parte-01: perf 0.78",
+    "/biblia/parte-01: LCP 4337",
+    "/biblia/parte-01: TBT 294",
+    "/biblia/parte-01: JS 268.0KB",
+    "/personagens/amara: perf 0.81",
+    "/personagens/amara: LCP 3639",
+    "/personagens/amara: TBT 270",
+    "/personagens/amara: JS 251.4KB",
+    "/mundo: perf 0.56",
+    "/mundo: TBT 2311",
+    "/mundo: JS 262.6KB",
+    "/entrar: perf 0.78",
+    "/entrar: LCP 2402",
+    "/entrar: TBT 971",
+    "/entrar: JS 213.4KB",
+    "só 0 rota(s) com perf ≥ 95 (meta 4)"
+  ]
+}

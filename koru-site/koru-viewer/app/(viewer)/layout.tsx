@@ -1,7 +1,7 @@
 import { SiteHeader } from "@/components/nav/site-header"
 import { SiteFooter } from "@/components/nav/site-footer"
 import { AudioRoot } from "@/components/audio/audio-root"
-import { AnalyticsRoot } from "@/lib/analytics/root"
+import { AnalyticsTardio } from "@/lib/analytics/root-tardio"
 
 /*
  * Moldura do leitor (P0): link de pular como primeiro focável, cabeçalho,
@@ -28,7 +28,7 @@ export default function ViewerLayout({ children }: { children: React.ReactNode }
       </main>
       <SiteFooter />
       <AudioRoot />
-      <AnalyticsRoot />
+      <AnalyticsTardio />
     </>
   )
 }

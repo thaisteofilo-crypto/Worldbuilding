@@ -28,6 +28,10 @@ const newsreader = localFont({
   style: "normal",
   display: "swap",
   adjustFontFallback: "Times New Roman",
+  // 130 KB: sem preload (PERF-02). O texto pinta na hora no fallback com
+  // métricas ajustadas e troca sem deslocar; o arquivo não disputa banda
+  // com o HTML, o CSS e as fontes da marca antes do LCP.
+  preload: false,
   variable: "--font-newsreader",
 })
 

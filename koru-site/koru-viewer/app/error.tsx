@@ -4,7 +4,7 @@ import { useEffect } from "react"
 import Link from "next/link"
 
 import { Button } from "@/components/ui/button"
-import { EstadoTela } from "@/components/nav/estado-tela"
+import { EstadoTelaTardio as EstadoTela } from "@/components/nav/estado-tela-tardio"
 
 /*
  * Erro fora do leitor (P4, HEU-02): 1 frase em português e "Tentar de novo".

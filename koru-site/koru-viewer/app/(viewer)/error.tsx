@@ -3,7 +3,7 @@
 import { useEffect } from "react"
 
 import { Button } from "@/components/ui/button"
-import { EstadoTela } from "@/components/nav/estado-tela"
+import { EstadoTelaTardio as EstadoTela } from "@/components/nav/estado-tela-tardio"
 
 /*
  * Erro dentro do leitor (P4, HEU-02). O cabeçalho e o rodapé do layout

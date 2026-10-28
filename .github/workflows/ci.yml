@@ -81,7 +81,9 @@ jobs:
         working-directory: .
         run: |
           base=$(git cat-file -e 73876f2 2>/dev/null && echo 73876f2 || git rev-list --max-parents=0 HEAD | tail -1)
-          n=$(git diff "$base"..HEAD -- koru-site/koru-viewer | grep -cE '^\+.*(@ts-ignore|@ts-expect-error|eslint-disable)' || true)
+          # Padrão montado em partes para que esta linha não conte a si mesma.
+          ts='@ts-'; es='eslint-'
+          n=$(git diff "$base"..HEAD -- koru-site/koru-viewer ':(exclude)*.md' | grep -cE "^\+.*(${ts}ignore|${ts}expect-error|${es}disable)" || true)
           echo "supressões novas: $n"
           test "$n" -eq 0
       - name: Build de produção

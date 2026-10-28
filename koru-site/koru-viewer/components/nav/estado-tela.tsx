@@ -28,7 +28,10 @@ export function EstadoTela({ ilustracao, imagem, frase, acao, children, classNam
       data-slot="estado-tela"
       className={cn("site-container flex flex-col items-start pb-20 pt-10 md:pb-32 md:pt-16", className)}
     >
-      <Ilustracao nome={ilustracao} alt="" imagem={imagem} proporcao={1.6} prioridade className="max-w-[min(520px,100%)]" />
+      {/* Sem `prioridade` (PERF-02): o not-found do leitor viaja no payload de
+          toda página, e um <img fetchPriority="high"> ali vira preload no
+          <head> de todas elas, disputando banda com o LCP de verdade. */}
+      <Ilustracao nome={ilustracao} alt="" imagem={imagem} proporcao={1.6} className="max-w-[min(520px,100%)]" />
       <h1 className="mt-8 max-w-[22ch] font-serif text-title font-medium md:mt-10 md:text-title-lg">{frase}</h1>
       {acao && <div className="mt-8 w-full max-w-sm md:w-auto">{acao}</div>}
       {children}
