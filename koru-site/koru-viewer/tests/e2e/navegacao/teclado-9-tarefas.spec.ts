@@ -95,7 +95,10 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
     await abrir(page, "/livro/01")
     let ouvir: Foco & { passos: number }
     try {
-      ouvir = await tabAte(page, (f) => f.tag === "button" && /^Ouvir /.test(f.nome), 80)
+      // O "Ouvir" depende da faixa carregada no cliente (useAudio): esperar a
+      // hidratação antes de tabular, senão o 390 corre na frente do botão.
+      await page.locator('button[aria-label^="Ouvir "]').first().waitFor({ state: "attached", timeout: 20_000 })
+      ouvir = await tabAte(page, (f) => f.tag === "button" && /^Ouvir /.test(f.nome), 150)
     } catch {
       log({ ok: false, motivo: "sem botão Ouvir nesta rota" })
       test.skip(true, "sem botão Ouvir")
@@ -160,7 +163,10 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
         { timeout: 15_000 },
       )
       .toBe(true)
-    log({ url: new URL(page.url()).pathname })
+    // Offline (KORU_OFFLINE=1) o envio termina na resposta anunciada; com Supabase, sai de /entrar.
+    const anuncio = (await page.locator('[role="alert"], [role="status"]').filter({ hasText: /\S/ }).first().textContent().catch(() => null))?.trim()
+    const foco = await focado(page)
+    log({ ok: true, url: new URL(page.url()).pathname, anuncio: anuncio ?? null, focoEm: `${foco.tag}:${foco.nome.slice(0, 30)}`, so: "keyboard.type/press" })
   })
 
   test("7. publicar e despublicar um texto", async ({ page }) => {
