@@ -1,9 +1,10 @@
 {
   "url": "/",
-  "total": 1,
+  "total": 3,
   "tuplas": {
-    "rgb(0, 0, 0)|0px|pilula|": "Ler"
+    "rgb(0, 0, 0)|0px|6px|": "Começar a ler",
+    "rgb(249, 249, 247)|1px|pilula|sombra": "Ouvir o capítulo I→"
   },
   "baixos": [],
-  "pretasNoViewport": 1
+  "pretasNoViewport": 0
 }
