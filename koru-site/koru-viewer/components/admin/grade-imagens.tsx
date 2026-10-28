@@ -28,7 +28,7 @@ interface ItemGrade {
 
 const ACEITA = "image/jpeg,image/png,image/webp,image/avif"
 
-async function chamar(metodo: "POST" | "DELETE" | "PATCH" | "PUT", corpo: FormData | object) {
+export async function chamar(metodo: "POST" | "DELETE" | "PATCH" | "PUT", corpo: FormData | object) {
   const res = await fetch("/api/admin/imagens", {
     method: metodo,
     body: corpo instanceof FormData ? corpo : JSON.stringify(corpo),
@@ -170,7 +170,7 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
 }
 
 /* Descrição (alt) do espaço de imagem: salva ao sair do campo ou com Enter (IDV-06). */
-function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: string; inicial: string }) {
+export function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: string; inicial: string }) {
   const [valor, setValor] = React.useState(inicial)
   const salvo = React.useRef(inicial)
   async function salvar() {
@@ -185,7 +185,7 @@ function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: string; inic
   }
   return (
     <label className="flex flex-col gap-1 text-caption text-ink-soft">
-      Descrição da imagem (alt)
+      Descrição da imagem
       <Input
         data-slot="alt-slot"
         value={valor}

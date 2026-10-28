@@ -81,7 +81,7 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
   test("navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26)", async ({ page }) => {
     await page.goto("/admin")
     const itens = page.getByRole("navigation", { name: "Admin" }).getByRole("link")
-    await expect(itens).toHaveText(["Escrever", "Leitoras", "Arquivo"])
+    await expect(itens).toHaveText(["Início", "Leitoras", "Arquivo"])
     // A ação de entrada é "Novo texto" (pílula sage); a única pílula preta,
     // quando há, é a dos primeiros passos (IDV-04). Nunca duas.
     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveCount(1)
