@@ -10,6 +10,8 @@ const ENV_FILE = path.resolve(process.cwd(), '.env.local')
 // Cache the .env.local presence check. POST invalidates it on save.
 const ENV_CHECK_TTL = 30 * 1000
 let envCheckCache: { fileHasKey: boolean; timestamp: number } | null = null
+// Linha anterior da chave, para o "Desfazer" do aviso (ADM-06). null = não havia.
+let linhaAnterior: string | null | undefined
 
 function checkEnvFileForKey(): boolean {
   const now = Date.now()
@@ -46,7 +48,19 @@ export async function POST(request: Request) {
   const blocked = blockInProduction()
   if (blocked) return blocked
   try {
-    const { apiKey } = await request.json()
+    const { apiKey, desfazer } = await request.json()
+
+    if (desfazer === true) {
+      if (linhaAnterior === undefined) return erroHumano('Não há troca para desfazer.')
+      let atual = fs.existsSync(ENV_FILE) ? fs.readFileSync(ENV_FILE, 'utf-8') : ''
+      atual = linhaAnterior === null
+        ? atual.replace(/^ANTHROPIC_API_KEY=.*(\r?\n)?/m, '')
+        : atual.replace(/ANTHROPIC_API_KEY=.*/g, linhaAnterior)
+      fs.writeFileSync(ENV_FILE, atual, 'utf-8')
+      linhaAnterior = undefined
+      envCheckCache = null
+      return NextResponse.json({ success: true, message: 'A chave anterior voltou.' })
+    }
 
     if (!apiKey || typeof apiKey !== 'string') {
       return erroHumano('Cole a chave da IA.')
@@ -63,6 +77,7 @@ export async function POST(request: Request) {
 
     // Replace existing key or append
     const keyLine = `ANTHROPIC_API_KEY=${apiKey}`
+    linhaAnterior = existingContent.match(/ANTHROPIC_API_KEY=.*/)?.[0] ?? null
     if (existingContent.includes('ANTHROPIC_API_KEY=')) {
       existingContent = existingContent.replace(/ANTHROPIC_API_KEY=.*/g, keyLine)
     } else {

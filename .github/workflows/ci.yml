@@ -73,6 +73,10 @@ jobs:
         run: npx eslint . --max-warnings=0
       - name: Código morto (knip)
         run: npx knip
+      - name: Variáveis de ambiente 1 para 1 com .env.example (SEG-01)
+        run: node scripts/check-env.mjs
+      - name: Ida e volta do editor sem perda (ADM-05)
+        run: node scripts/test-ida-e-volta.mjs
       - name: Sem supressões novas desde 73876f2
         working-directory: .
         run: |
@@ -160,6 +164,19 @@ jobs:
             koru-site/koru-viewer/playwright-report
             koru-site/koru-viewer/test-results
           retention-days: 7
+
+  segredos:
+    name: segredos
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # SEG-01: varre o histórico inteiro atrás de chaves vazadas.
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   lighthouse:
     name: lighthouse

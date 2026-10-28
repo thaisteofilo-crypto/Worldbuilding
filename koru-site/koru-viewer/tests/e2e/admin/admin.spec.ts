@@ -1,3 +1,6 @@
+import fs from "node:fs"
+import path from "node:path"
+
 import { expect, test, type Page } from "@playwright/test"
 
 import { esperarSemViolacoes } from "../_helpers/axe"
@@ -8,7 +11,7 @@ import { ehMobile } from "../_helpers/viewports"
 /*
  * P5 · Admin, manutenção e métricas. Roda contra KORU_OFFLINE=1 (o admin
  * abre sem login e grava na memória do processo, nunca em content/).
- * Critérios: ADM-01, ADM-02, ADM-03, ADM-04, AUD-04, ANL-03, HEU-03.
+ * Critérios: ADM-01, ADM-02, ADM-03, ADM-04, ADM-05, ADM-06, AUD-04, ANL-03, HEU-03.
  * Tarefas da §4: 16, 17, 18, 19, 21, 22, 23, 24, 25, 26.
  */
 
@@ -97,6 +100,43 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
     }
   })
 
+  test("rotas órfãs: tudo o que a navegação alcança abre, e toda tela do admin é alcançável", async ({ page }) => {
+    test.setTimeout(240_000)
+    const vistas = new Set<string>()
+    const fila = ["/admin"]
+    while (fila.length && vistas.size < 80) {
+      const rota = fila.shift()!
+      if (vistas.has(rota)) continue
+      vistas.add(rota)
+      const r = await page.goto(rota)
+      expect(r?.status(), rota).toBeLessThan(400)
+      const hrefs = await page
+        .locator("main a[href^='/admin'], nav a[href^='/admin']")
+        .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname))
+      for (const h of hrefs) {
+        // /admin/texto/<pasta>/<slug> são muitos: basta um por pasta para provar o caminho.
+        const pasta = h.startsWith("/admin/texto/") && h !== "/admin/texto/novo" ? h.split("/").slice(0, 4).join("/") + "/" : null
+        if (vistas.has(h) || fila.includes(h)) continue
+        if (pasta && [...vistas, ...fila].some((v) => v.startsWith(pasta))) continue
+        fila.push(h)
+      }
+    }
+    for (const rota of ROTAS_ADMIN.filter((r) => !r.includes("?") && !r.startsWith("/admin/texto/livro"))) {
+      expect([...vistas], `${rota} não é alcançável pela navegação`).toContain(rota)
+    }
+  })
+
+  test("lista com busca e filtro por tipo", async ({ page }) => {
+    await page.goto("/admin")
+    await page.getByLabel("Buscar texto pelo título").fill("amara")
+    const linhas = page.locator("[data-slot=lista-textos] li a")
+    await expect.poll(() => linhas.count()).toBeGreaterThan(0)
+    for (const t of await linhas.allInnerTexts()) expect(t.toLowerCase()).toContain("amara")
+    await page.getByLabel("Buscar texto pelo título").fill("")
+    await page.getByRole("group", { name: "Tipo de texto" }).getByRole("button", { name: "Bíblia" }).click()
+    for (const t of await linhas.allInnerTexts()) expect(t).toContain("Bíblia")
+  })
+
   test("axe sem violações graves nas telas do admin", async ({ page }) => {
     test.setTimeout(300_000)
     for (const rota of ROTAS_ADMIN) {
@@ -130,6 +170,30 @@ test.describe("ADM-02 · publicar, agendar e desfazer", () => {
     await expect(barra(page)).toContainText("Rascunho")
   })
 
+  test("publicar e tirar do ar direto na linha da lista: 1 toque cada, com Desfazer", async ({ page }, info) => {
+    const titulo = `Teste linha ${info.project.name} ${Date.now()}`
+    await criarRascunho(page, titulo)
+    await page.goto("/admin")
+    const publicar = await countTaps(page, async (t) => {
+      await t.tocar(page.getByRole("button", { name: `Publicar: ${titulo}` }))
+    })
+    expect(publicar.toques).toBe(1)
+    await expect(page.getByRole("button", { name: `Tirar do ar: ${titulo}` })).toBeVisible()
+    await page.getByRole("button", { name: "Desfazer" }).click()
+    await expect(page.getByRole("button", { name: `Publicar: ${titulo}` })).toBeVisible()
+  })
+
+  test("leitor não carrega Tiptap", async ({ page }) => {
+    const scripts: Promise<string>[] = []
+    page.on("response", (r) => {
+      if (r.request().resourceType() === "script") scripts.push(r.text().catch(() => ""))
+    })
+    await page.goto("/contos/amara")
+    await page.waitForLoadState("networkidle")
+    const corpos = await Promise.all(scripts)
+    expect(corpos.some((js) => /@tiptap|prosemirror-view/i.test(js))).toBe(false)
+  })
+
   test("agendar em até 5 toques (tarefa 17)", async ({ page }, info) => {
     const titulo = `Teste agendar ${info.project.name} ${Date.now()}`
     await criarRascunho(page, titulo)
@@ -149,6 +213,71 @@ test.describe("ADM-02 · publicar, agendar e desfazer", () => {
     await page.locator(".ProseMirror").fill("Kemdi encostou a testa na pedra.")
     await expect(page.locator("[data-slot=salvamento]")).toHaveText("Salvo", { timeout: 8000 })
     expect(await page.getByRole("button", { name: /^Salvar$/ }).count()).toBe(0)
+  })
+})
+
+test.describe("ADM-05 · editor padrão Google Docs", () => {
+  test("a barra de formatação aparece no documento (390 e desktop)", async ({ page }) => {
+    await page.goto("/admin/texto/livro/01")
+    const editor = page.locator("[data-slot=editor-docs]")
+    await expect(editor).toBeVisible()
+    await editor.evaluate((el) => el.scrollIntoView({ block: "end" }))
+    await expect(editor.getByRole("toolbar", { name: "Formatação" }).locator("visible=true")).toHaveCount(1)
+    await expect(editor.getByRole("button", { name: /Negrito/ }).locator("visible=true").first()).toBeInViewport()
+    expect(await excessoHorizontal(page)).toBe(0)
+  })
+
+  test("ida e volta sem perda nos textos de content/", async ({ page }) => {
+    test.setTimeout(180_000)
+    const raiz = path.join(process.cwd(), "content")
+    const arquivos = ["livro", "contos", "biblia"].flatMap((d) =>
+      fs
+        .readdirSync(path.join(raiz, d))
+        .filter((f) => f.endsWith(".md"))
+        .map((f) => path.join(raiz, d, f))
+    )
+    expect(arquivos.length).toBeGreaterThanOrEqual(21)
+    await page.goto("/admin/texto/livro/01")
+    await page.waitForFunction(() => Boolean((window as unknown as { __koruEditor?: unknown }).__koruEditor))
+    const perdas: string[] = []
+    for (const arq of arquivos) {
+      const md = fs.readFileSync(arq, "utf-8")
+      const volta = await page.evaluate(
+        (m) => (window as unknown as { __koruEditor: { idaEVolta: (x: string) => string } }).__koruEditor.idaEVolta(m),
+        md
+      )
+      if (volta !== md) perdas.push(path.relative(raiz, arq))
+    }
+    expect(perdas, "textos que mudaram na ida e volta").toEqual([])
+  })
+})
+
+test.describe("ADM-06 · primeiros passos", () => {
+  test("5 tarefas a no máximo 4 toques; esconder tem Desfazer", async ({ page }) => {
+    await page.goto("/admin")
+    await page.evaluate(() => localStorage.removeItem("koru.admin.primeiros-passos"))
+    await page.reload()
+    const painel = page.locator("[data-slot=primeiros-passos]")
+    await expect(painel.locator("li")).toHaveCount(5)
+    for (const [passo, destino] of [
+      ["Escrever um texto novo", "/admin/texto/novo"],
+      ["Trocar uma imagem", "/admin/arquivo/imagens/capa"],
+      ["Ver quem está lendo", "/admin/leitoras"],
+      ["Conferir a IA das perguntas", "/admin/arquivo/configuracoes"],
+    ] as const) {
+      await page.goto("/admin")
+      const { toques } = await countTaps(page, async (t) => {
+        await t.tocar(painel.getByRole("link", { name: new RegExp(passo) }))
+      })
+      expect(toques).toBeLessThanOrEqual(4)
+      await page.waitForURL((u) => u.pathname === destino)
+    }
+    await page.goto("/admin")
+    await expect(painel).toContainText("4 de 5")
+    await painel.getByRole("button", { name: "Esconder" }).click()
+    await expect(painel).toHaveCount(0)
+    await page.getByRole("button", { name: "Desfazer" }).click()
+    await expect(painel).toBeVisible()
   })
 })
 
@@ -299,8 +428,9 @@ test.describe("Moderação e saúde", () => {
       // O conteúdo chega por streaming (loading.tsx): espera ficar visível.
       await expect(linha).toBeVisible()
       await expect(linha).toHaveAttribute("data-ok", "false")
-      await expect(linha.locator("a[href]")).toHaveCount(1)
-      expect(await linha.innerText()).not.toMatch(/\d/)
+      // Estável: espera o link por papel, com poll, em vez de contar o DOM uma vez.
+      await expect.poll(() => linha.getByRole("link").count(), { timeout: 15_000 }).toBe(1)
+      await expect(linha).not.toHaveText(/\d/)
     }
     await page.goto("/admin")
     await expect(page.locator("[data-slot=linha-saude]")).toHaveText(/Tudo no ar/)

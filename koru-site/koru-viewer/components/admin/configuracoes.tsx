@@ -9,6 +9,7 @@ import { toast } from "@/components/ui/toast"
 
 /*
  * Configurações: só a chave da IA das perguntas ao mundo. Testar é 1 toque.
+ * Cada controle tem ajuda na própria tela e salvar a chave tem Desfazer (ADM-06).
  * Trocar a chave pela tela só existe no computador de edição; no site no ar
  * ela fica nas variáveis da hospedagem.
  */
@@ -43,7 +44,18 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
       return
     }
     setChave("")
-    toast.sucesso("Chave salva. Reinicie o servidor para usar a nova.")
+    toast.sucesso("Chave salva. Reinicie o servidor para usar a nova.", { desfazer: desfazerChave })
+  }
+
+  async function desfazerChave() {
+    const res = await fetch("/api/settings", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ desfazer: true }),
+    })
+    const dados = await res.json().catch(() => ({}))
+    if (res.ok) toast.aviso("A chave anterior voltou.")
+    else toast.erro(dados.error ?? "Não deu para desfazer. Tente de novo.")
   }
 
   return (
@@ -58,18 +70,25 @@ export function Configuracoes({ ligada, podeTrocar }: { ligada: boolean; podeTro
             IA das perguntas ao mundo: <span className="font-bold">{ligada ? "ligada" : "desligada"}</span>
           </span>
         </p>
-        <Button variant="secundaria" onClick={testar}>
+        <Button variant="secundaria" onClick={testar} aria-describedby="ajuda-testar">
           Testar agora
         </Button>
       </div>
+      <p id="ajuda-testar" className="-mt-6 text-caption">
+        A IA responde às perguntas que as leitoras fazem sobre o mundo. Testar não gasta nada visível para elas.
+      </p>
 
       {podeTrocar && (
         <form onSubmit={salvar} className="flex flex-col gap-3" noValidate>
           <Label htmlFor="chave-ia">Nova chave da IA</Label>
+          <p id="ajuda-chave" className="text-caption">
+            Cole a chave que começa com sk-ant-. Ao salvar, o aviso traz Desfazer, que devolve a chave anterior.
+          </p>
           <Input
             id="chave-ia"
             type="password"
             autoComplete="off"
+            aria-describedby="ajuda-chave"
             value={chave}
             onChange={(e) => setChave(e.target.value)}
             validar={validarChave}

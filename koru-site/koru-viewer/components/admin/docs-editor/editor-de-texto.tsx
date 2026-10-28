@@ -48,6 +48,8 @@ import {
   listarVersoes, guardarVersao, guardarRascunhoLocal, lerRascunhoLocal, apagarRascunhoLocal, type Versao,
 } from './versoes'
 import { publishKey, getPublishConfig, serializePublishConfig, type PublishConfig } from '@/lib/document-publish'
+import { Button } from '@/components/ui/button'
+import { Separator } from '@/components/ui/separator'
 import styles from './folha.module.css'
 
 type Estado = 'carregando' | 'salvo' | 'pendente' | 'salvando' | 'erro' | 'sem-conexao'
@@ -65,6 +67,13 @@ const FORMATOS_AUDIO = /^audio\//
 interface Props {
   caminho: string
   rotulo: string
+  /**
+   * Modo embutido na página do documento (ADM-05): o arquivo chega pronto e
+   * cada gravação sai por `onSalvar`. Título, publicação e "voltar" ficam
+   * com a página; aqui ficam só a folha, a barra e os painéis.
+   */
+  inicial?: string
+  onSalvar?: (raw: string) => Promise<boolean>
 }
 
 /* ── atalhos extras do Google Docs ───────────────────────────────────────── */
@@ -129,8 +138,8 @@ function Botao({
       aria-label={rotulo}
       aria-pressed={ativo ?? undefined}
       title={atalho ? `${rotulo} (${atalho})` : rotulo}
-      className={`inline-flex h-11 w-11 md:h-9 md:w-9 shrink-0 items-center justify-center rounded-md transition-colors disabled:opacity-40 ${
-        ativo ? 'bg-primary/15 text-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground'
+      className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md transition-colors disabled:opacity-40 ${
+        ativo ? 'bg-mist-200 text-ink' : 'text-ink-soft hover:bg-mist-100 hover:text-ink'
       }`}
     >
       {children}
@@ -139,10 +148,11 @@ function Botao({
 }
 
 function Divisor() {
-  return <span aria-hidden className="mx-1 h-6 w-px shrink-0 bg-border" />
+  return <Separator orientation="vertical" suave className="mx-1 !h-6 !self-center" />
 }
 
-export function EditorDeTexto({ caminho, rotulo }: Props) {
+export function EditorDeTexto({ caminho, rotulo, inicial, onSalvar }: Props) {
+  const embutido = inicial !== undefined
   const conversor = useMemo(() => new MarkdownSemPerda(criarExtensoes()), [])
   const arqRef = useRef<ArquivoMd | null>(null)
   const mapaRef = useRef<MapaOriginal | null>(null)
@@ -203,12 +213,16 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
     guardarRascunhoLocal(caminho, raw)
     const tarefa = (async () => {
       try {
-        const res = await fetch('/api/editor', {
-          method: 'PUT',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ path: caminho, content: raw }),
-        })
-        if (!res.ok) throw new Error(String(res.status))
+        if (onSalvar) {
+          if (!(await onSalvar(raw))) throw new Error('salvar')
+        } else {
+          const res = await fetch('/api/editor', {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ path: caminho, content: raw }),
+          })
+          if (!res.ok) throw new Error(String(res.status))
+        }
         salvoRef.current = raw
         // O que acabou de ser salvo vira a nova base da ida e volta.
         const arq = abrirArquivo(raw)
@@ -224,7 +238,7 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
     emVooRef.current = tarefa
     await tarefa
     emVooRef.current = null
-  }, [caminho, conversor, montarRaw])
+  }, [caminho, conversor, montarRaw, onSalvar])
 
   const agendarSalvar = useCallback((ed: Editor) => {
     setEstado('pendente')
@@ -274,7 +288,10 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
     immediatelyRender: false,
     editorProps: {
       attributes: {
-        class: 'focus:outline-none',
+        // Anel de 2px no próprio contenteditable (A11Y-03): a área de texto é
+        // o contêiner focável; o cursor de texto mostra o ponto, o anel mostra
+        // que o foco está no texto e não na barra de ferramentas.
+        class: 'rounded-sm outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink',
         'aria-label': 'Texto',
         'aria-multiline': 'true',
         role: 'textbox',
@@ -320,13 +337,15 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
     let cancelado = false
     ;(async () => {
       try {
-        const [resTexto, resSite] = await Promise.all([
-          fetch(`/api/editor?path=${encodeURIComponent(caminho)}`, { cache: 'no-store' }),
-          fetch('/api/site-content').catch(() => null),
-        ])
-        const data = await resTexto.json().catch(() => ({}))
+        const [resTexto, resSite]: [Response | null, Response | null] = inicial !== undefined
+          ? [null, null]
+          : await Promise.all([
+              fetch(`/api/editor?path=${encodeURIComponent(caminho)}`, { cache: 'no-store' }),
+              fetch('/api/site-content').catch(() => null),
+            ])
+        const data = resTexto ? await resTexto.json().catch(() => ({})) : { content: inicial }
         if (cancelado) return
-        if (!resTexto.ok && resTexto.status !== 404) throw new Error()
+        if (resTexto && !resTexto.ok && resTexto.status !== 404) throw new Error()
         const raw: string = typeof data.content === 'string' ? data.content : ''
         salvoRef.current = raw
         aplicarArquivo(editor, raw, false)
@@ -360,7 +379,7 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
       }
     })()
     return () => { cancelado = true }
-  }, [editor, caminho, aplicarArquivo, conversor, montarRaw])
+  }, [editor, caminho, inicial, aplicarArquivo, conversor, montarRaw])
 
   /* ── ações por atalho ── */
   acoesRef.current = {
@@ -531,7 +550,7 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
         id="estilo-paragrafo"
         value={estilo}
         onChange={(e) => mudarEstilo(e.target.value)}
-        className="h-11 md:h-9 shrink-0 rounded-md border border-border bg-background px-2 text-sm text-foreground"
+        className="h-11 md:h-9 shrink-0 rounded-md border border-ink bg-paper px-2 text-sm text-ink"
         title="Estilo do parágrafo (Ctrl+Alt+0 a 3)"
       >
         <option value="p">Texto normal</option>
@@ -588,41 +607,48 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
 
   if (erroCarregar) {
     return (
-      <div className="fixed inset-0 z-40 flex items-center justify-center bg-background p-6">
+      <div className="fixed inset-0 z-40 flex items-center justify-center bg-paper p-6">
         <div className="max-w-sm text-center space-y-4">
-          <p className="text-foreground">{erroCarregar}</p>
-          <button type="button" onClick={() => location.reload()} className="rounded-md bg-primary px-4 py-2 text-sm text-primary-foreground">
+          <p className="text-ink">{erroCarregar}</p>
+          <Button type="button" onClick={() => location.reload()}>
             Tentar de novo
-          </button>
-          <p><Link href="/admin/escrever" className="text-sm text-muted-foreground underline">Voltar para Textos</Link></p>
+          </Button>
+          <p><Link href="/admin" className="text-sm text-ink-soft underline">Voltar para Textos</Link></p>
         </div>
       </div>
     )
   }
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col bg-background">
+    <div
+      data-slot="editor-docs"
+      className={embutido
+        ? 'relative flex h-[80svh] flex-col overflow-hidden rounded-sm border border-ink bg-paper'
+        : 'fixed inset-0 z-40 flex flex-col bg-paper'}
+    >
       {/* ── cabeçalho: voltar · título · salvo · publicar ── */}
-      <header className="flex items-center gap-2 border-b border-border bg-card px-2 py-2 md:px-4">
+      <header className="flex items-center gap-2 border-b border-ink bg-paper px-2 py-2 md:px-4">
         <Link
-          href="/admin/escrever"
+          href="/admin"
+          hidden={embutido}
           aria-label="Voltar para Textos"
-          className="inline-flex h-11 w-11 md:h-9 md:w-9 shrink-0 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
         >
           <ArrowLeft size={18} />
         </Link>
-        <div className="min-w-0 flex-1">
+        {embutido && <span className="flex-1" />}
+        <div className="min-w-0 flex-1" hidden={embutido}>
           <label htmlFor="titulo-texto" className="sr-only">Título do texto</label>
           <input
             id="titulo-texto"
             value={titulo}
             onChange={(e) => mudarTitulo(e.target.value)}
-            className="w-full truncate rounded-md border border-transparent bg-transparent px-2 py-1 text-base md:text-lg text-foreground hover:border-border focus:border-primary focus:outline-none"
+            className="w-full truncate rounded-md border border-transparent bg-transparent px-2 py-1 text-base md:text-lg text-ink hover:border-ink focus:border-ink outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           />
           <p
             role="status"
             aria-live="polite"
-            className="flex items-center gap-1 overflow-hidden whitespace-nowrap px-2 text-xs text-muted-foreground"
+            className="flex items-center gap-1 overflow-hidden whitespace-nowrap px-2 text-xs text-ink-soft"
             data-estado={estado}
           >
             {textoEstado[estado]}
@@ -636,19 +662,19 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
             aria-label="Mais opções"
             aria-expanded={painel === 'menu'}
             onClick={() => setPainel((p) => (p === 'menu' ? null : 'menu'))}
-            className="inline-flex h-11 w-11 md:h-9 md:w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
           >
             <DotsThreeVertical size={20} />
           </button>
           {painel === 'menu' && (
-            <div role="menu" className="absolute right-0 top-full z-50 mt-1 w-64 rounded-md border border-border bg-popover p-1 shadow-lg">
-              <button role="menuitem" type="button" onClick={() => { setMostrarEstrutura((v) => !v); setPainel(null) }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-popover-foreground hover:bg-muted">
+            <div role="menu" className="absolute right-0 top-full z-50 mt-1 w-64 rounded-md border border-ink bg-paper p-1 shadow-float">
+              <button role="menuitem" type="button" onClick={() => { setMostrarEstrutura((v) => !v); setPainel(null) }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
                 <ListDashes size={16} aria-hidden /> {mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'}
               </button>
-              <button role="menuitem" type="button" onClick={() => setPainel('contagem')} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-popover-foreground hover:bg-muted">
-                <TextAa size={16} aria-hidden /> Contagem de palavras <span className="ml-auto text-xs text-muted-foreground">Ctrl+Shift+C</span>
+              <button role="menuitem" type="button" onClick={() => setPainel('contagem')} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
+                <TextAa size={16} aria-hidden /> Contagem de palavras <span className="ml-auto text-xs text-ink-soft">Ctrl+Shift+C</span>
               </button>
-              <button role="menuitem" type="button" onClick={() => { setVersoes(listarVersoes(caminho)); setPainel('historico') }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-popover-foreground hover:bg-muted">
+              <button role="menuitem" type="button" onClick={() => { setVersoes(listarVersoes(caminho)); setPainel('historico') }} className="flex w-full items-center gap-2 rounded px-3 py-2.5 text-left text-sm text-ink hover:bg-mist-100">
                 <ClockCounterClockwise size={16} aria-hidden /> Histórico de versões
               </button>
             </div>
@@ -659,23 +685,24 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
           aria-label="Histórico de versões"
           title="Histórico de versões"
           onClick={() => { setVersoes(listarVersoes(caminho)); setPainel((p) => (p === 'historico' ? null : 'historico')) }}
-          className="hidden md:inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground"
+          className="hidden md:inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100 hover:text-ink"
         >
           <ClockCounterClockwise size={18} />
         </button>
-        <button
+        <Button
           type="button"
+          size="compacto"
           onClick={publicar}
+          hidden={embutido}
           disabled={estado === 'carregando'}
-          className="h-11 md:h-9 shrink-0 rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground disabled:opacity-50"
         >
           <span className="md:hidden">Publicar</span>
           <span className="hidden md:inline">{noAr ? 'Publicar alterações' : 'Publicar'}</span>
-        </button>
+        </Button>
       </header>
 
       {/* ── barra de ferramentas: fixa no topo (desktop) ── */}
-      <div role="toolbar" aria-label="Formatação" className="hidden md:flex items-center gap-0.5 overflow-x-auto border-b border-border bg-card px-3 py-1">
+      <div role="toolbar" aria-label="Formatação" className="hidden md:flex items-center gap-0.5 overflow-x-auto border-b border-ink bg-paper px-3 py-1">
         <Botao rotulo={mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'} ativo={mostrarEstrutura} onClick={() => setMostrarEstrutura((v) => !v)}>
           <ListDashes size={18} />
         </Botao>
@@ -684,12 +711,12 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
       </div>
 
       {recuperar && (
-        <div className="flex flex-wrap items-center gap-3 border-b border-border bg-muted px-4 py-2 text-sm text-foreground">
+        <div className="flex flex-wrap items-center gap-3 border-b border-ink bg-mist-100 px-4 py-2 text-sm text-ink">
           <span>Há uma versão de {formatarData(recuperar.em)} que não chegou a ser salva neste aparelho.</span>
-          <button type="button" className="rounded-md bg-primary px-3 py-1.5 text-primary-foreground" onClick={() => { if (ed) { aplicarArquivo(ed, recuperar.raw, true) } setRecuperar(null) }}>
+          <Button type="button" size="compacto" onClick={() => { if (ed) { aplicarArquivo(ed, recuperar.raw, true) } setRecuperar(null) }}>
             Recuperar
-          </button>
-          <button type="button" className="text-muted-foreground underline" onClick={() => { apagarRascunhoLocal(caminho); setRecuperar(null) }}>
+          </Button>
+          <button type="button" className="text-ink-soft underline" onClick={() => { apagarRascunhoLocal(caminho); setRecuperar(null) }}>
             Descartar
           </button>
         </div>
@@ -698,15 +725,15 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
       <div className="relative flex min-h-0 flex-1">
         {/* ── estrutura (outline) ── */}
         {mostrarEstrutura && (
-          <nav aria-label="Estrutura do texto" className="absolute inset-y-0 left-0 z-30 w-72 max-w-[85vw] overflow-y-auto border-r border-border bg-card p-3 lg:static lg:z-auto">
+          <nav aria-label="Estrutura do texto" className="absolute inset-y-0 left-0 z-30 w-72 max-w-[85vw] overflow-y-auto border-r border-ink bg-paper p-3 lg:static lg:z-auto">
             <div className="mb-2 flex items-center justify-between">
-              <h2 className="text-sm font-medium text-foreground">Estrutura</h2>
-              <button type="button" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-muted">
+              <h2 className="text-sm font-medium text-ink">Estrutura</h2>
+              <button type="button" aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
                 <X size={16} />
               </button>
             </div>
             {estrutura.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Os títulos do texto aparecem aqui. Use “Título 1, 2 ou 3” para criar um.</p>
+              <p className="text-sm text-ink-soft">Os títulos do texto aparecem aqui. Use “Título 1, 2 ou 3” para criar um.</p>
             ) : (
               <ul className="space-y-0.5">
                 {estrutura.map((item, i) => (
@@ -715,7 +742,7 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
                       type="button"
                       onClick={() => irPara(item.pos)}
                       style={{ paddingLeft: `${(item.nivel - 1) * 12 + 8}px` }}
-                      className="block w-full truncate rounded py-1.5 pr-2 text-left text-sm text-muted-foreground hover:bg-muted hover:text-foreground"
+                      className="block w-full truncate rounded py-1.5 pr-2 text-left text-sm text-ink-soft hover:bg-mist-100 hover:text-ink"
                     >
                       {item.texto}
                     </button>
@@ -735,38 +762,38 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
           style={{ paddingBottom: `calc(${tecladoOffset}px + 6rem)` }}
         >
           <div className={`${styles.folha} ${arrastando ? styles.arrastando : ''} mx-auto my-0 min-h-full w-full max-w-[816px] px-5 py-8 md:my-6 md:min-h-[1056px] md:px-[72px] md:py-[72px]`}>
-            {estado === 'carregando' && <p className="text-sm text-[#6b6960]">Abrindo o texto…</p>}
+            {estado === 'carregando' && <p className="text-sm text-ink-soft">Abrindo o texto…</p>}
             <EditorContent editor={editor} />
           </div>
         </div>
 
         {/* ── histórico de versões ── */}
         {painel === 'historico' && (
-          <aside aria-label="Histórico de versões" className="absolute inset-y-0 right-0 z-30 flex w-80 max-w-[90vw] flex-col border-l border-border bg-card">
-            <div className="flex items-center justify-between border-b border-border p-3">
-              <h2 className="text-sm font-medium text-foreground">Histórico de versões</h2>
-              <button type="button" aria-label="Fechar histórico" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-muted">
+          <aside aria-label="Histórico de versões" className="absolute inset-y-0 right-0 z-30 flex w-80 max-w-[90vw] flex-col border-l border-ink bg-paper">
+            <div className="flex items-center justify-between border-b border-ink p-3">
+              <h2 className="text-sm font-medium text-ink">Histórico de versões</h2>
+              <button type="button" aria-label="Fechar histórico" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100">
                 <X size={16} />
               </button>
             </div>
-            <p className="px-3 pt-3 text-xs text-muted-foreground">
+            <p className="px-3 pt-3 text-xs text-ink-soft">
               Versões guardadas neste aparelho. Restaurar guarda antes a versão atual, então dá para voltar.
             </p>
             {versoes.length === 0 ? (
-              <p className="p-3 text-sm text-muted-foreground">Ainda não há versões. Elas aparecem enquanto você escreve.</p>
+              <p className="p-3 text-sm text-ink-soft">Ainda não há versões. Elas aparecem enquanto você escreve.</p>
             ) : (
               <ol className="flex-1 space-y-1 overflow-y-auto p-3">
                 {versoes.map((v, i) => (
-                  <li key={v.id} className="rounded-md border border-border p-3">
+                  <li key={v.id} className="rounded-md border border-ink p-3">
                     <div className="flex items-baseline justify-between gap-2">
-                      <span className="text-sm text-foreground">{formatarData(v.em)}</span>
-                      <span className="text-xs text-muted-foreground">{v.palavras} palavras</span>
+                      <span className="text-sm text-ink">{formatarData(v.em)}</span>
+                      <span className="text-xs text-ink-soft">{v.palavras} palavras</span>
                     </div>
-                    <p className="text-xs text-muted-foreground">{i === 0 ? 'Mais recente · ' : ''}{MOTIVO[v.motivo] ?? v.motivo}</p>
-                    <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{abrirArquivo(v.raw).corpo.replace(/[#*_>`-]/g, '').trim().slice(0, 140)}</p>
-                    <button type="button" onClick={() => restaurar(v)} className="mt-2 rounded-md border border-border px-3 py-1.5 text-sm text-foreground hover:bg-muted">
+                    <p className="text-xs text-ink-soft">{i === 0 ? 'Mais recente · ' : ''}{MOTIVO[v.motivo] ?? v.motivo}</p>
+                    <p className="mt-1 line-clamp-2 text-xs text-ink-soft">{abrirArquivo(v.raw).corpo.replace(/[#*_>`-]/g, '').trim().slice(0, 140)}</p>
+                    <Button type="button" variant="secundaria" size="compacto" onClick={() => restaurar(v)} className="mt-2">
                       Restaurar esta versão
-                    </button>
+                    </Button>
                   </li>
                 ))}
               </ol>
@@ -779,8 +806,8 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
       <div
         role="toolbar"
         aria-label="Formatação"
-        className={`${styles.barraMovel} fixed inset-x-0 z-50 flex items-center gap-0.5 overflow-x-auto border-t border-border bg-card px-2 py-1 md:hidden`}
-        style={{ bottom: tecladoOffset, paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
+        className={`${styles.barraMovel} ${embutido ? 'relative' : 'fixed inset-x-0 z-50'} flex items-center gap-0.5 overflow-x-auto border-t border-ink bg-paper px-2 py-1 md:hidden`}
+        style={embutido ? undefined : { bottom: tecladoOffset, paddingBottom: tecladoOffset ? undefined : 'max(0.25rem, env(safe-area-inset-bottom))' }}
       >
         <Botao rotulo={mostrarEstrutura ? 'Esconder estrutura' : 'Mostrar estrutura'} ativo={mostrarEstrutura} onClick={() => setMostrarEstrutura((v) => !v)}>
           <ListDashes size={18} />
@@ -794,16 +821,16 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
 
       {/* ── link ── */}
       {painel === 'link' && (
-        <div role="dialog" aria-label="Link" className="fixed left-1/2 top-28 z-50 w-[min(92vw,420px)] -translate-x-1/2 rounded-lg border border-border bg-popover p-3 shadow-xl">
+        <div role="dialog" aria-label="Link" className="fixed left-1/2 top-28 z-50 w-[min(92vw,420px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-3 shadow-sheet">
           <form onSubmit={(e) => { e.preventDefault(); aplicarLink() }} className="flex flex-col gap-2">
-            <label htmlFor="link-url" className="text-sm text-popover-foreground">Endereço do link</label>
-            <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-10 rounded-md border border-border bg-background px-3 text-sm text-foreground" onKeyDown={(e) => { if (e.key === 'Escape') setPainel(null) }} />
+            <label htmlFor="link-url" className="text-sm text-ink">Endereço do link</label>
+            <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-10 rounded-md border border-ink bg-paper px-3 text-sm text-ink" onKeyDown={(e) => { if (e.key === 'Escape') setPainel(null) }} />
             <div className="flex justify-end gap-2">
               {ed?.isActive('link') && (
-                <button type="button" onClick={() => { ed.chain().focus().extendMarkRange('link').unsetLink().run(); setPainel(null) }} className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted">Tirar link</button>
+                <button type="button" onClick={() => { ed.chain().focus().extendMarkRange('link').unsetLink().run(); setPainel(null) }} className="rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist-100">Tirar link</button>
               )}
-              <button type="button" onClick={() => setPainel(null)} className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted">Cancelar</button>
-              <button type="submit" className="rounded-md bg-primary px-3 py-2 text-sm text-primary-foreground">Aplicar</button>
+              <Button type="button" variant="secundaria" size="compacto" onClick={() => setPainel(null)}>Cancelar</Button>
+              <Button type="submit" size="compacto">Aplicar</Button>
             </div>
           </form>
         </div>
@@ -811,23 +838,23 @@ export function EditorDeTexto({ caminho, rotulo }: Props) {
 
       {/* ── contagem de palavras ── */}
       {painel === 'contagem' && (
-        <div role="dialog" aria-label="Contagem de palavras" className="fixed left-1/2 top-28 z-50 w-[min(92vw,360px)] -translate-x-1/2 rounded-lg border border-border bg-popover p-4 shadow-xl">
+        <div role="dialog" aria-label="Contagem de palavras" className="fixed left-1/2 top-28 z-50 w-[min(92vw,360px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-4 shadow-sheet">
           <div className="mb-3 flex items-center justify-between">
-            <h2 className="text-sm font-medium text-popover-foreground">Contagem de palavras</h2>
-            <button type="button" aria-label="Fechar contagem" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-muted"><X size={16} /></button>
+            <h2 className="text-sm font-medium text-ink">Contagem de palavras</h2>
+            <button type="button" aria-label="Fechar contagem" onClick={() => setPainel(null)} className="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-mist-100"><X size={16} /></button>
           </div>
           <dl className="grid grid-cols-2 gap-y-2 text-sm">
-            <dt className="text-muted-foreground">Palavras</dt><dd className="text-right text-popover-foreground">{palavras.toLocaleString('pt-BR')}</dd>
-            {selecao > 0 && (<><dt className="text-muted-foreground">Na seleção</dt><dd className="text-right text-popover-foreground">{selecao.toLocaleString('pt-BR')}</dd></>)}
-            <dt className="text-muted-foreground">Caracteres</dt><dd className="text-right text-popover-foreground">{(ed?.getText().length ?? 0).toLocaleString('pt-BR')}</dd>
-            <dt className="text-muted-foreground">Tempo de leitura</dt><dd className="text-right text-popover-foreground">{minutosDeLeitura(palavras)} min</dd>
+            <dt className="text-ink-soft">Palavras</dt><dd className="text-right text-ink">{palavras.toLocaleString('pt-BR')}</dd>
+            {selecao > 0 && (<><dt className="text-ink-soft">Na seleção</dt><dd className="text-right text-ink">{selecao.toLocaleString('pt-BR')}</dd></>)}
+            <dt className="text-ink-soft">Caracteres</dt><dd className="text-right text-ink">{(ed?.getText().length ?? 0).toLocaleString('pt-BR')}</dd>
+            <dt className="text-ink-soft">Tempo de leitura</dt><dd className="text-right text-ink">{minutosDeLeitura(palavras)} min</dd>
           </dl>
         </div>
       )}
 
       {/* ── avisos (com desfazer) ── */}
       {(aviso || enviando) && (
-        <div role="status" aria-live="polite" className="fixed left-1/2 z-50 flex max-w-[92vw] -translate-x-1/2 items-center gap-3 rounded-lg bg-foreground px-4 py-3 text-sm text-background shadow-xl" style={{ bottom: `calc(${tecladoOffset}px + 4.5rem)` }}>
+        <div role="status" aria-live="polite" className="fixed left-1/2 z-50 flex max-w-[92vw] -translate-x-1/2 items-center gap-3 rounded-lg bg-ink px-4 py-3 text-sm text-paper shadow-sheet" style={{ bottom: `calc(${tecladoOffset}px + 4.5rem)` }}>
           <span>{enviando ?? aviso?.texto}</span>
           {aviso?.desfazer && !enviando && (
             <button type="button" onClick={() => { aviso.desfazer?.(); setAviso(null) }} className="font-medium underline underline-offset-2">Desfazer</button>

@@ -13,13 +13,13 @@ const KBPS = 64
 const ALVO_LUFS = -18
 const PICO_MAX = 0.89 // ≈ -1 dBFS
 
-export interface ResultadoConversao {
+interface ResultadoConversao {
   arquivo: File
   duracao: number
   lufsOriginal: number
 }
 
-export async function aacDisponivel(): Promise<boolean> {
+async function aacDisponivel(): Promise<boolean> {
   if (typeof AudioEncoder === "undefined") return false
   try {
     const r = await AudioEncoder.isConfigSupported({

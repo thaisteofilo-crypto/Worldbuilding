@@ -4,6 +4,7 @@ import Link from "next/link"
 import { AtualizarSozinho } from "@/components/admin/atualizar-sozinho"
 import { LinhaSaude } from "@/components/admin/linha-saude"
 import { ListaTextos } from "@/components/admin/lista-textos"
+import { PrimeirosPassos } from "@/components/admin/primeiros-passos"
 import { Button } from "@/components/ui/button"
 import { saudeDoSite } from "../_lib/saude"
 import { listarTextos } from "../_lib/textos"
@@ -16,7 +17,8 @@ interface Props {
 
 /*
  * Entrada do admin = "Escrever" (ADM-01): 1 botão primário ("Novo texto"),
- * a linha de saúde logo abaixo (ADM-04) e a lista com rascunhos primeiro.
+ * a linha de saúde logo abaixo (ADM-04), os primeiros passos (ADM-06) e a
+ * lista com busca e rascunhos primeiro.
  */
 export default async function EscreverPage({ searchParams }: Props) {
   const { saude: simular } = await searchParams
@@ -33,6 +35,7 @@ export default async function EscreverPage({ searchParams }: Props) {
         </div>
         <LinhaSaude saude={saude} />
       </div>
+      <PrimeirosPassos />
       <ListaTextos textos={textos} />
       <AtualizarSozinho segundos={60} />
     </div>

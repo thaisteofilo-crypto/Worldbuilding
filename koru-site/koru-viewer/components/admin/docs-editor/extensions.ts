@@ -100,7 +100,7 @@ const Sublinhado = Underline.extend({
 })
 
 /** Áudio dentro do texto: uma linha `<audio src="…" controls></audio>`. */
-export const Audio = Node.create({
+const Audio = Node.create({
   name: 'audio',
   group: 'block',
   atom: true,

@@ -20,9 +20,10 @@ import { paragrafosDe } from "./paragrafos"
  * com o botão único de publicação.
  */
 
-const EditorTexto = dynamic(() => import("./editor-texto"), {
+/* Editor padrão Google Docs (ADM-05), só no admin: nenhum byte de Tiptap no leitor. */
+const EditorDeTexto = dynamic(() => import("./docs-editor/editor-de-texto").then((m) => m.EditorDeTexto), {
   ssr: false,
-  loading: () => <div aria-hidden="true" className="min-h-[50svh] rounded-sm border border-ink bg-mist-100" />,
+  loading: () => <div aria-hidden="true" className="h-[80svh] rounded-sm border border-ink bg-mist-100" />,
 })
 
 const ESPERA_MS = 2000
@@ -53,7 +54,6 @@ export function Documento(props: DocumentoProps) {
   const tituloRef = React.useRef(props.titulo)
   const timer = React.useRef<ReturnType<typeof setTimeout> | null>(null)
   const emVoo = React.useRef<Promise<boolean> | null>(null)
-  const rotuloEditor = React.useId()
   const paragrafos = React.useMemo(() => paragrafosDe(props.corpo), [props.corpo])
 
   const salvar = React.useCallback(async (): Promise<boolean> => {
@@ -128,15 +128,14 @@ export function Documento(props: DocumentoProps) {
       </div>
 
       <div className="mt-6 flex flex-col gap-1.5">
-        <span id={rotuloEditor} className="text-ui font-bold">
-          Texto
-        </span>
-        <EditorTexto
-          markdown={props.corpo}
-          rotuloId={rotuloEditor}
-          onMudar={(md) => {
+        <span className="text-ui font-bold">Texto</span>
+        <EditorDeTexto
+          caminho={slug}
+          rotulo={props.titulo}
+          inicial={props.corpo}
+          onSalvar={(md) => {
             corpoRef.current = md
-            agendarSalvar()
+            return salvar()
           }}
         />
       </div>

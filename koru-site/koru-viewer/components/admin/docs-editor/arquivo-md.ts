@@ -13,24 +13,39 @@ export interface ArquivoMd {
   cabecalho: string
   /** Corpo em LF, exatamente como o editor recebe. */
   corpo: string
+  /**
+   * Cabeçalho com as quebras de linha originais. Há arquivos com cabeçalho
+   * em LF e corpo em CRLF (gravados por ferramentas diferentes): sem isto a
+   * volta trocaria as quebras do cabeçalho.
+   */
+  cabecalhoBruto?: string
 }
 
 const CABECALHO = /^---\n[\s\S]*?\n---\n/
 
+const CABECALHO_BRUTO = /^---\r?\n[\s\S]*?\r?\n---\r?\n/
+
 export function abrirArquivo(raw: string): ArquivoMd {
   const bom = raw.charCodeAt(0) === 0xfeff
-  let s = bom ? raw.slice(1) : raw
-  const eol: ArquivoMd['eol'] = s.includes('\r\n') ? '\r\n' : '\n'
-  s = s.replace(/\r\n/g, '\n')
+  const bruto = bom ? raw.slice(1) : raw
+  const cabecalhoBruto = bruto.match(CABECALHO_BRUTO)?.[0] ?? ''
+  const corpoBruto = bruto.slice(cabecalhoBruto.length)
+  // A quebra de linha que vale é a do corpo (o cabeçalho volta como estava).
+  const eol: ArquivoMd['eol'] = (corpoBruto || bruto).includes('\r\n') ? '\r\n' : '\n'
+  const s = bruto.replace(/\r\n/g, '\n')
   const m = s.match(CABECALHO)
   const cabecalho = m ? m[0] : ''
-  return { bom, eol, cabecalho, corpo: m ? s.slice(m[0].length) : s }
+  return { bom, eol, cabecalho, cabecalhoBruto, corpo: m ? s.slice(m[0].length) : s }
+}
+
+function comEol(texto: string, eol: ArquivoMd['eol']): string {
+  return eol === '\r\n' ? texto.replace(/\n/g, '\r\n') : texto
 }
 
 export function fecharArquivo(arq: ArquivoMd, corpo: string, cabecalho = arq.cabecalho): string {
-  let s = cabecalho + corpo
-  if (arq.eol === '\r\n') s = s.replace(/\n/g, '\r\n')
-  return (arq.bom ? '﻿' : '') + s
+  const inalterado = arq.cabecalhoBruto && cabecalho === arq.cabecalho
+  const topo = inalterado ? arq.cabecalhoBruto! : comEol(cabecalho, arq.eol)
+  return (arq.bom ? '﻿' : '') + topo + comEol(corpo, arq.eol)
 }
 
 /**
