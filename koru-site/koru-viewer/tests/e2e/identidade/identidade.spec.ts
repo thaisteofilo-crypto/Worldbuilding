@@ -184,6 +184,10 @@ const TIPOS = [
   { tipo: "card", url: "/", sel: "#comece-titulo ~ * .wght-hover, section[aria-labelledby=comece-titulo] .wght-hover" },
   { tipo: "linha-indice", url: "/mundo", sel: "main a.group .wght-hover" },
   { tipo: "sumario", url: "/contos/amara", sel: "aside .wght-hover" },
+  { tipo: "sumario-livro", url: "/livro/01", sel: "aside .wght-hover" },
+  { tipo: "faq", url: "/perguntas-ao-mundo", sel: "main button .wght-hover" },
+  { tipo: "tabela-admin", url: "/admin/leitoras?periodo=7d", sel: "main .md\\:wght-hover" },
+  { tipo: "lista-admin", url: "/admin", sel: "main .md\\:wght-hover" },
 ]
 test.describe("IDV-07 por tipo de elemento", () => {
   for (const { tipo, url, sel } of TIPOS) {

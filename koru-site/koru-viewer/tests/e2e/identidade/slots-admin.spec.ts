@@ -21,8 +21,8 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
   test.setTimeout(120_000)
   await page.goto("/admin/arquivo/imagens", { timeout: 90_000 })
   const { toques } = await countTaps(page, async (t) => {
-    await t.tocar(page.getByRole("link", { name: "Home", exact: true }))
-    await page.waitForURL(/\/imagens\/home$/, { timeout: 90_000 })
+    await t.tocar(page.getByRole("link", { name: "Home do site" }).first())
+    await expect(page.locator('label[for="img-home-slot-livro"]')).toBeVisible({ timeout: 90_000 })
     const escolha = page.waitForEvent("filechooser")
     await t.tocar(page.locator('label[for="img-home-slot-livro"]'))
     // Escolher o arquivo no seletor do sistema conta como o 3º toque.
