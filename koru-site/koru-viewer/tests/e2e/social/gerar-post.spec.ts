@@ -13,6 +13,9 @@ import { dimensoes } from "./_png"
  * componente na página do documento do admin; o componente é o mesmo.
  */
 
+test.describe.configure({ mode: "serial" })
+test.use({ trace: "off" })
+
 const PREVIA = "/og/previa?obra=contos/amara"
 
 test("≤ 2 toques até a prévia dos 3 formatos, já preenchida, 0 campos obrigatórios", async ({ page }) => {

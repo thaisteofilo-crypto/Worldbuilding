@@ -16,7 +16,7 @@ import { chromium } from "@playwright/test"
 import pixelmatch from "pixelmatch"
 import { PNG } from "pngjs"
 
-import { gerarDoppler, MODELOS, type ModeloDoppler } from "../lib/grafismo/doppler.ts"
+import { FUNDO, gerarDoppler, MODELOS, type ModeloDoppler } from "../lib/grafismo/doppler.ts"
 import { CHAVES_GRAFISMO, grafismoDe } from "../lib/grafismo/mapa.ts"
 
 const raiz = path.resolve(import.meta.dirname, "..")
@@ -81,6 +81,23 @@ async function rasterizar(svg: string, lado: number): Promise<PNG> {
   )
   return PNG.sync.read(Buffer.from(b64, "base64"))
 }
+/*
+ * Emenda 2026-10-28: a cor da série foi revogada (degradê da marca sobre
+ * fundo claro), então a fidelidade mede só a FORMA. Cada render vira máscara
+ * binária (listra = branco, fundo = preto) antes do pixelmatch: no oficial,
+ * listra é o pixel claro sobre o fundo preto; no gerado, é o pixel que se
+ * afasta do fundo claro (mist-100).
+ */
+function mascara(png: PNG, fundo: [number, number, number]): PNG {
+  const out = new PNG({ width: png.width, height: png.height })
+  for (let i = 0; i < png.data.length; i += 4) {
+    const d = Math.abs(png.data[i] - fundo[0]) + Math.abs(png.data[i + 1] - fundo[1]) + Math.abs(png.data[i + 2] - fundo[2])
+    const v = d > 24 ? 255 : 0
+    out.data[i] = out.data[i + 1] = out.data[i + 2] = v
+    out.data[i + 3] = 255
+  }
+  return out
+}
 function diff(a: PNG, b: PNG): number {
   return pixelmatch(a.data, b.data, null, a.width, a.height, { threshold: 0.1 }) / (a.width * a.height)
 }
@@ -91,7 +108,8 @@ for (const m of [1, 2, 3, 4, 5, 6, 7, 8] as ModeloDoppler[]) {
   for (const variante of ["cor", "branco"] as const) {
     const oficial = fs.readFileSync(path.join(raiz, "public/grafismos/doppler", `${MODELOS[m].arquivo}-${variante}.svg`), "utf8")
     const gerado = gerarDoppler({ slug: `base-${m}`, modelo: m, cor: variante === "cor" ? MODELOS[m].cor : "branco", base: true, grao: false }).svg
-    const p256 = diff(await rasterizar(oficial, 256), await rasterizar(gerado, 256))
+    const fundoGerado = FUNDO.match(/[0-9a-f]{2}/gi)!.map((h) => Number.parseInt(h, 16)) as [number, number, number]
+    const p256 = diff(mascara(await rasterizar(oficial, 256), [0, 0, 0]), mascara(await rasterizar(gerado, 256), fundoGerado))
     linhas.push(`${MODELOS[m].arquivo}-${variante}: ${(p256 * 100).toFixed(1)}%`)
     if (p256 >= 0.1) erro(`fidelidade ${MODELOS[m].arquivo}-${variante}: ${(p256 * 100).toFixed(1)}% (limite 10%)`)
     if (variante === "cor") pares256.push(oficial, gerado)

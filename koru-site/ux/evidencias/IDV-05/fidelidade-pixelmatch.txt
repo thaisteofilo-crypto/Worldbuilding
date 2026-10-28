@@ -1,16 +1,20 @@
-01-esfera-dipolar-cor: 27.1%
-01-esfera-dipolar-branco: 22.2%
-02-lente-horizontal-cor: 12.3%
-02-lente-horizontal-branco: 12.4%
-03-losango-cor: 25.6%
-03-losango-branco: 25.6%
-04-x-xadrez-cor: 25.4%
-04-x-xadrez-branco: 25.6%
-05-funil-de-ondas-cor: 37.9%
-05-funil-de-ondas-branco: 26.7%
-06-ampulheta-cor: 32.9%
-06-ampulheta-branco: 32.1%
-07-ondulacao-central-cor: 17.9%
-07-ondulacao-central-branco: 17.9%
-08-ondas-deslocadas-cor: 30.6%
-08-ondas-deslocadas-branco: 27.2%
+# IDV-05 · fidelidade de FORMA (2026-10-28, ciclo 2 grafismo)
+# Método novo: com a emenda (degradê da marca sobre fundo claro) a cor da série foi revogada; o teste binariza listra/fundo nos dois renders e compara só a forma (pixelmatch, 256 px, threshold .1). scripts/teste-grafismo.mts.
+# Meta <10% NÃO atingida. Ajuste automático (busca coordenada sobre os parâmetros dos modelos 2, 7 e 8) parou em 24-34%: o campo procedural não reproduz a fase exata das listras oficiais. Pendente.
+unicidade: 44 grafismos, 44 hashes distintos, maior SVG 55.8 KB
+01-esfera-dipolar-cor: 32.5%
+01-esfera-dipolar-branco: 32.4%
+02-lente-horizontal-cor: 26.3%
+02-lente-horizontal-branco: 26.3%
+03-losango-cor: 40.0%
+03-losango-branco: 40.0%
+04-x-xadrez-cor: 39.7%
+04-x-xadrez-branco: 39.7%
+05-funil-de-ondas-cor: 39.2%
+05-funil-de-ondas-branco: 39.2%
+06-ampulheta-cor: 43.4%
+06-ampulheta-branco: 43.4%
+07-ondulacao-central-cor: 30.8%
+07-ondulacao-central-branco: 30.8%
+08-ondas-deslocadas-cor: 41.0%
+08-ondas-deslocadas-branco: 40.9%

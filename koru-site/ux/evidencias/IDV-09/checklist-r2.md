@@ -16,3 +16,5 @@ Os traços são: fundo, tinta, fio, tipografia, raio, tipo de botão, espaçamen
 | Fim de texto | korú-fim-desktop.png | story-end-desktop.png | |
 
 **A aprovação da autora está PENDENTE.** Ela precisa revisar os pares e registrar aqui a data e o resultado. Nenhuma aprovação foi registrada em nome dela.
+
+Ciclo 2 grafismo (2026-10-28): nova tentativa de capturar o sumário mobile a 390 em /contos/amara. O botão [data-slot=abrir-sumario] foi clicado, mas o diálogo não abriu dentro de 60s com o dev :3200 sobrecarregado por 8 frentes. Continua pendente, assim como o checklist de 10 traços por par e a aprovação da autora.
