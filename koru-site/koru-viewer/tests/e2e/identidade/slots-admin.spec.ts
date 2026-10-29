@@ -21,6 +21,19 @@ const PNG = Buffer.from(
   "base64"
 )
 
+// O selo "N" do next dev (nextjs-portal) cobre "Arquivo" no header a 390px; não existe em produção.
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    const css = () => {
+      const st = document.createElement("style")
+      st.textContent = "nextjs-portal{display:none!important}"
+      document.head.appendChild(st)
+    }
+    if (document.head) css()
+    else document.addEventListener("DOMContentLoaded", css)
+  })
+})
+
 test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, info) => {
   test.setTimeout(240_000)
   await page.goto("/admin", { timeout: 150_000 })
@@ -163,15 +176,20 @@ test("IDV-06 por espaço: placeholder, toques da troca a partir da entrada, imag
   const ler = async (alvo: string) => {
     const el = page.locator(alvo).first()
     const existe = (await el.count()) > 0
-    if (!existe) return { existe, imgs: 0, src: null as string | null, alt: null as string | null, proporcao: null as string | null }
-    const img = el.locator("img").first()
-    const imgs = await el.locator("img").count()
+    if (!existe) return { existe, placeholder: false, src: null as string | null, alt: null as string | null, caixa: null as string | null }
+    // Placeholder = só a capa granulada gerada (/grafismo/*.svg), sem imagem enviada.
+    const enviada = el.locator("img:not([src^='/grafismo/'])").first()
+    const temEnviada = (await el.locator("img:not([src^='/grafismo/'])").count()) > 0
     return {
       existe,
-      imgs,
-      src: imgs ? ((await img.getAttribute("src")) ?? "").slice(0, 22) : null,
-      alt: imgs ? await img.getAttribute("alt") : null,
-      proporcao: await el.evaluate((n) => getComputedStyle(n).aspectRatio),
+      placeholder: !temEnviada,
+      src: temEnviada ? ((await enviada.getAttribute("src")) ?? "").slice(0, 22) : null,
+      alt: temEnviada ? await enviada.getAttribute("alt") : null,
+      // Caixa reservada pelo CSS antes da imagem (proporção fixa, ou altura fixa na capa de leitura).
+      caixa: await el.evaluate((n) => {
+        const c = getComputedStyle(n)
+        return c.aspectRatio !== "auto" ? `aspect-ratio ${c.aspectRatio}` : `altura fixa ${c.height}`
+      }),
     }
   }
   const saida: Record<string, unknown>[] = []
@@ -217,15 +235,19 @@ test("IDV-06 por espaço: placeholder, toques da troca a partir da entrada, imag
       tela: e.tela,
       toquesDesdeAEntrada: toques + 1,
       espacoNaTela: antes.existe,
-      placeholderSemImagem: antes.existe && antes.imgs === 0,
+      placeholderSemImagem: antes.placeholder,
       imagemNoSite: depois.src?.startsWith("data:image/png") ?? false,
       altNoSite: depois.alt,
       altCorreto: depois.alt === ALT,
-      proporcao: depois.proporcao,
+      caixaReservada: depois.caixa,
       cls: Number(cls.toFixed(4)),
-      placeholderDepoisDeRemover: volta.existe && volta.imgs === 0,
+      placeholderDepoisDeRemover: volta.placeholder,
     })
     expect(toques + 1, e.chave).toBeLessThanOrEqual(3)
+    if (antes.existe) {
+      expect(antes.placeholder, `${e.chave} placeholder`).toBe(true)
+      expect(volta.placeholder, `${e.chave} placeholder de volta`).toBe(true)
+    }
   }
 
   const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")

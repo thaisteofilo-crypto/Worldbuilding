@@ -1,0 +1,111 @@
+{
+  "quando": "2026-10-29T14:49:19.877Z",
+  "modo": "KORU_OFFLINE=1 (memória do servidor no lugar do Storage)",
+  "caminho": "/admin → Arquivo → Trocar imagem do espaço → arquivo",
+  "espacos": [
+    {
+      "espaco": "slot-inicio",
+      "tela": "/",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": false,
+      "placeholderSemImagem": false,
+      "imagemNoSite": false,
+      "altNoSite": null,
+      "altCorreto": false,
+      "caixaReservada": null,
+      "cls": 0,
+      "placeholderDepoisDeRemover": false
+    },
+    {
+      "espaco": "slot-livro",
+      "tela": "/livro/01",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-livro",
+      "altCorreto": true,
+      "caixaReservada": "altura fixa 360px",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    },
+    {
+      "espaco": "slot-contos",
+      "tela": "/contos/amara",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-contos",
+      "altCorreto": true,
+      "caixaReservada": "altura fixa 360px",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    },
+    {
+      "espaco": "slot-mundo",
+      "tela": "/mundo",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-mundo",
+      "altCorreto": true,
+      "caixaReservada": "aspect-ratio 2.66 / 1",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    },
+    {
+      "espaco": "slot-vazio",
+      "tela": "/perguntas-ao-mundo",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": false,
+      "placeholderSemImagem": false,
+      "imagemNoSite": false,
+      "altNoSite": null,
+      "altCorreto": false,
+      "caixaReservada": null,
+      "cls": 0,
+      "placeholderDepoisDeRemover": false
+    },
+    {
+      "espaco": "slot-nao-encontrado",
+      "tela": "/livro/nao-existe-idv06",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-nao-encontrado",
+      "altCorreto": true,
+      "caixaReservada": "aspect-ratio 1.6 / 1",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    },
+    {
+      "espaco": "slot-manutencao",
+      "tela": "/manutencao",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-manutencao",
+      "altCorreto": true,
+      "caixaReservada": "aspect-ratio 1.6 / 1",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    },
+    {
+      "espaco": "slot-entrar",
+      "tela": "/entrar",
+      "toquesDesdeAEntrada": 3,
+      "espacoNaTela": true,
+      "placeholderSemImagem": true,
+      "imagemNoSite": true,
+      "altNoSite": "Teste IDV-06 slot-entrar",
+      "altCorreto": true,
+      "caixaReservada": "aspect-ratio 2 / 1",
+      "cls": 0,
+      "placeholderDepoisDeRemover": true
+    }
+  ]
+}

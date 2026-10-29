@@ -20,3 +20,8 @@ O 9 pede que a troca passe pelo Storage, e isso precisa de:
 4. Conferir no Storage que a imagem anterior foi para `.arquivo/` e que `revalidatePublicSite()` atualizou `/entrar` (a imagem chega com `?v=<updated_at>`).
 
 Esta frente não pode fazer isso: o Supabase não está vivo para ela e a regra proíbe mexer nos dados do site público sem a autora. Nota provável sem o Storage: 8,5 a 9, conforme o revisor aceite a memória do servidor como substituto do Storage.
+
+## Atualização 2026-10-29 (frente admin, ciclo 3)
+
+- Caminho reduzido para 3 toques a partir da entrada (`/admin` → Arquivo → Trocar → arquivo), medido nos 8 espaços: ver `admin-c3-notas.md`.
+- Nova tentativa de Supabase vivo: DNS do host de `NEXT_PUBLIC_SUPABASE_URL` = ENOTFOUND. Storage real segue sem verificação.

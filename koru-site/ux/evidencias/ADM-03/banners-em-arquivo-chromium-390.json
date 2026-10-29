@@ -1,4 +1,5 @@
 {
-  "caminho": "Arquivo → Banners → Trocar → arquivo",
-  "toques": 4
+  "inicio": "/admin (entrada)",
+  "caminho": "Arquivo → Trocar imagem → arquivo",
+  "toques": 3
 }

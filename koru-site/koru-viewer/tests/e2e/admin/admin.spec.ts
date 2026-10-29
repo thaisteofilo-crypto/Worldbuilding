@@ -71,6 +71,20 @@ async function criarRascunho(page: Page, titulo: string) {
 const barra = (page: Page) => page.locator("[data-slot=barra-publicar]")
 
 // ADM-06: sobras de execuções antigas ("Teste …") não poluem a entrada do admin.
+// O selo "N" do next dev (nextjs-portal) cobre "Arquivo" no header a 390px quando o
+// servidor sobe sem KORU_SEM_INDICADOR=1; não existe em produção.
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    const css = () => {
+      const st = document.createElement("style")
+      st.textContent = "nextjs-portal{display:none!important}"
+      document.head.appendChild(st)
+    }
+    if (document.head) css()
+    else document.addEventListener("DOMContentLoaded", css)
+  })
+})
+
 test.afterAll(async ({ request }) => {
   await request.delete("/api/admin/textos-teste").catch(() => undefined)
 })
@@ -829,6 +843,8 @@ test.describe("ANL-03 · Leitoras", () => {
       await page.setViewportSize({ width: largura, height: 844 })
       for (const rota of rotas) {
         await page.goto(rota)
+        // /admin/arquivo/banners redireciona para /admin/arquivo#banners: espera assentar antes do axe.
+        await page.waitForLoadState("networkidle").catch(() => {})
         const v = await varrerAxe(page, { excluir: ["nextjs-portal"] })
         const graves = v.filter((x) => x.impact === "critical" || x.impact === "serious").map((x) => `${x.id}: ${x.nodes.length}`)
         saida.push({ largura, rota, excesso: await excessoHorizontal(page), graves })
