@@ -1,0 +1,168 @@
+{
+  "data": "2026-10-28",
+  "commit_base": "88e3388",
+  "base_url": "http://localhost:3471",
+  "projeto": "webkit-390",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "regex_proibidos": "(^|[^\\p{L}])(m[ãa]os?|palmas?|antebra[çc]os?)(?![\\p{L}]) (flags iu) sobre o outerHTML de [data-slot=ficha]",
+  "regex_rotulos": "\\b(Especie|Conexoes)\\b no texto da ficha e em app/(viewer)/personagens/** e components/lore/**",
+  "arquivos_codigo_com_rotulo_sem_acento": [],
+  "resultado": {
+    "temiku": {
+      "nome": "Temiku",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "amara": {
+      "nome": "Amara",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "oruku": {
+      "nome": "Oruku",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 4,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 0,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "beku": {
+      "nome": "Beku",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "obaru": {
+      "nome": "Obaru",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "kemdi": {
+      "nome": "Kemdi",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "temi": {
+      "nome": "Temi",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 4,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "orike": {
+      "nome": "Orike",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 4,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    },
+    "kairo": {
+      "nome": "Kairo",
+      "blocos_primeira_dobra": 4,
+      "blocos": [
+        "ficha-capa",
+        "h1",
+        "p",
+        "button"
+      ],
+      "details_total": 5,
+      "details_abertos": 0,
+      "proibidos": 0,
+      "imgs": 3,
+      "rotulo_sem_acento": false,
+      "botao_ler_conto": true,
+      "topo_primeiro_details": 853
+    }
+  }
+}

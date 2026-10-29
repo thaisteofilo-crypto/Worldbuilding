@@ -81,9 +81,21 @@ const ORDEM_LEITURA = ["biblia/parte-01", "biblia/parte-03"] as const
 
 const LINK = "underline underline-offset-4"
 
+/**
+ * HEU-02: mock do estado vazio (nada publicado), só fora de produção. Usado
+ * por tests/e2e/mundo/heu02-vazio.spec.ts para capturar o EstadoVazio sem
+ * despublicar nada: KORU_MOCK_MUNDO_VAZIO=1 npx next dev.
+ */
+function mockVazio(): boolean {
+  return process.env.NODE_ENV !== "production" && process.env.KORU_MOCK_MUNDO_VAZIO === "1"
+}
+
 export default async function MundoPage() {
-  const [siteContent, publicados] = await Promise.all([getSiteContent(), getPublicados()])
-  const personagens = characterOrder.filter((slug) => isPublic(getPublishConfig(siteContent, `personagens/${slug}`)))
+  const [siteContent, publicadosReais] = await Promise.all([getSiteContent(), getPublicados()])
+  const publicados: ReadonlySet<string> = mockVazio() ? new Set() : publicadosReais
+  const personagens = mockVazio()
+    ? []
+    : characterOrder.filter((slug) => isPublic(getPublishConfig(siteContent, `personagens/${slug}`)))
   const biblia = CATALOGO.biblia.filter((o) => publicados.has(o.slug))
 
   const temRegras = publicados.has("biblia/parte-06")
@@ -95,8 +107,10 @@ export default async function MundoPage() {
   )
 
   const rotuloRegra = (r: Regra) => `${r.numero}. ${r.titulo}`
+  // HEU-02: nada publicado ainda (sem regras, personagens nem bíblia).
+  const vazio = regras.length === 0 && personagens.length === 0 && biblia.length === 0
   const sumario: ItemSumario[] = [
-    { id: slugify("Por onde começar"), titulo: "Por onde começar" },
+    ...(vazio ? [] : [{ id: slugify("Por onde começar"), titulo: "Por onde começar" }]),
     // MUN-03 (≤ 32 focáveis): as 13 regras viram 1 entrada só no sumário.
     ...(regras.length ? [{ id: "regras", titulo: "As 13 regras" }] : []),
     ...(personagens.length ? [{ id: "personagens", titulo: "Personagens" }] : []),
@@ -111,6 +125,7 @@ export default async function MundoPage() {
       sumario={sumario}
       capa={false}
       fim={
+        vazio ? undefined : (
         <section aria-labelledby="seguir-titulo" data-slot="fim-de-texto" className="mt-36">
           <div className="site-container">
             <div aria-hidden="true" className="mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
@@ -142,9 +157,23 @@ export default async function MundoPage() {
             </div>
           </div>
         </section>
+        )
       }
     >
       <MarcarMundoVisto />
+      {/* HEU-02: no vazio, só a ilustração em traço, 1 frase e 1 ação. */}
+      {vazio ? (
+        <EstadoVazio
+          className="items-start text-left"
+          frase="O mundo ainda está sendo escrito. Comece pelo Livro."
+          acao={
+            <Link href="/livro/01" className={`${LINK} inline-flex min-h-11 items-center font-sans text-ui`}>
+              Ler o Livro
+            </Link>
+          }
+        />
+      ) : (
+        <>
       <div className="mb-16 flex flex-col items-start gap-6">
         <IlustracaoSlot nome="mundo" alt="" prioridade className="max-w-[400px]" />
         <div className="w-full">
@@ -165,19 +194,6 @@ export default async function MundoPage() {
         ))}
         <li>{ordem.length + 2}. Depois, o Livro ou os Contos, no fim da página.</li>
       </ol>
-
-      {/* HEU-02: nada publicado ainda (sem regras, personagens nem bíblia). */}
-      {regras.length === 0 && personagens.length === 0 && biblia.length === 0 && (
-        <EstadoVazio
-          className="items-start text-left"
-          frase="O mundo ainda está sendo escrito. Comece pelo Livro."
-          acao={
-            <Link href="/livro/01" className={`${LINK} inline-flex min-h-11 items-center font-sans text-ui`}>
-              Ler o Livro
-            </Link>
-          }
-        />
-      )}
 
       {regras.length > 0 && (
         <div id="regras" className="scroll-mt-[calc(var(--header-h)+21px)] [&_h2]:mt-20">
@@ -238,6 +254,8 @@ export default async function MundoPage() {
               ))}
             </ol>
           </details>
+        </>
+      )}
         </>
       )}
     </LeituraShell>
