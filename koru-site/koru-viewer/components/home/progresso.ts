@@ -159,7 +159,3 @@ export function useProgressos(): readonly ProgressoSalvo[] {
   return useSyncExternalStore(assinar, lerTodos, () => VAZIO)
 }
 
-/** A obra está lida (≥ 95%)? */
-export function estaLida(progressos: readonly ProgressoSalvo[], slug: string): boolean {
-  return progressos.some((p) => p.slug === slug && p.pct >= LIMIAR_LIDO)
-}

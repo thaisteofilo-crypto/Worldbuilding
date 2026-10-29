@@ -8,21 +8,6 @@
 import { HEX } from "../social/cores"
 import type { TokenCor } from "./mapa"
 
-export type ModeloDoppler = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
-
-/** Só nomeia a variante de forma usada em mapa.ts e no alt sugerido. */
-export type CorDoppler =
-  | "salmao-marrom"
-  | "ocre"
-  | "amarelo"
-  | "coral"
-  | "ocre-ceu"
-  | "salvia-floresta"
-  | "rosa"
-  | "rosa-ameixa"
-  | "branco"
-
-
 /** Fundo do grafismo: claro, sempre (token mist-100; a classe bg-mist-100 no componente). */
 export const FUNDO: string = HEX["mist-100"]
 

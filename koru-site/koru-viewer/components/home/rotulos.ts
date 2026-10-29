@@ -10,29 +10,7 @@ export function tituloCurto(obra: Obra): string {
   return obra.tipo === "conto" ? obra.titulo.split(" · ")[0] : obra.titulo
 }
 
-/** Forma da obra: "O Livro", "Conto de origem", "Bíblia", "Personagens e bíblia". */
-export function formaDe(obra: Obra): string {
-  switch (obra.tipo) {
-    case "capitulo":
-    case "epilogo":
-      return "O Livro"
-    case "conto": {
-      const forma = obra.titulo.split(" · ")[1]
-      return forma ? forma.charAt(0) + forma.slice(1).toLowerCase() : "Conto"
-    }
-    case "biblia":
-      return "Bíblia"
-    case "mundo":
-      return "Personagens e bíblia"
-  }
-}
-
 /** Cor da bolinha da obra (token): a do personagem, ou a mais escura da capa. */
 export function corDaBolinha(obra: Obra): string {
   return obra.personagem ? CORES_PERSONAGEM[obra.personagem].dot : obra.cores[1]
-}
-
-/** Nome acessível da bolinha: o personagem ou a seção. */
-export function rotuloDaBolinha(obra: Obra): string {
-  return obra.personagem ? CORES_PERSONAGEM[obra.personagem].rotulo : formaDe(obra)
 }
