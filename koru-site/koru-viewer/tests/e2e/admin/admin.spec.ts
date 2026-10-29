@@ -81,10 +81,10 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
     await page.goto("/admin")
     const itens = page.getByRole("navigation", { name: "Admin" }).getByRole("link")
     await expect(itens).toHaveText(["Início", "Leitoras", "Arquivo"])
-    // A ação de entrada é "Novo texto" (pílula sage); a única pílula preta,
-    // quando há, é a dos primeiros passos (IDV-04). Nunca duas.
+    // A ação de entrada é "Novo texto": a única pílula preta da tela (IDV-04, ADMIN-UX).
     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveCount(1)
-    expect(await page.locator("main .bg-ink.text-paper:visible").count()).toBeLessThanOrEqual(1)
+    await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveClass(/bg-ink/)
+    expect(await page.locator("main .bg-ink.text-paper:visible").count()).toBe(1)
     await expect(page.locator("[data-slot=linha-saude]")).toBeVisible()
     expect(await page.locator("body").innerText()).not.toMatch(/Em construção|Lorem|dashboard|draft|published/i)
   })
@@ -362,7 +362,7 @@ test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
     const bloco = page.locator("[data-slot=seu-site-3-passos]")
     // Offline não há banco: o bloco aparece com o passo "banco" por fazer.
     await expect(bloco).toBeVisible()
-    await expect(bloco.locator("li[data-passo]")).toHaveText([/Conectar o banco/, /Publicar o primeiro texto/, /Subir o primeiro áudio/])
+    await expect(bloco.locator("li[data-passo]")).toHaveText([/Guardar o site na internet/, /Publicar o primeiro texto/, /Subir o primeiro áudio/])
     await expect(bloco.locator("li[data-passo=banco]")).toHaveAttribute("data-feito", "false")
     // Há textos no ar no catálogo: o passo 2 é calculado como feito.
     await expect(bloco.locator("li[data-passo=texto]")).toHaveAttribute("data-feito", "true")

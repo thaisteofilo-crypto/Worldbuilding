@@ -1,9 +1,8 @@
 {
-  "data": "2026-10-28T22:21:48.308Z",
-  "baseURL": "http://localhost:3310",
+  "data": "2026-10-29T01:26:11.669Z",
+  "baseURL": "http://localhost:3340",
   "controles": [
     "Menu",
-    "Contos",
     "Korú · início",
     "Entrar",
     "I. A escuta",
@@ -15,8 +14,9 @@
     "A− diminuir o texto",
     "A+ aumentar o texto",
     "Topo",
+    "Conversar sobre este texto",
     "Amara"
   ],
-  "cabecalho": 4,
+  "cabecalho": 3,
   "numeros": []
 }

@@ -1,7 +1,6 @@
 import "server-only"
 
-import { isOffline } from "@/lib/offline"
-import { SEGUNDOS_DEMO } from "@/lib/audio/faixa"
+import { SEGUNDOS_DEMO, demoDeAudio } from "@/lib/audio/faixa"
 
 /*
  * Áudio de demonstração do modo KORU_OFFLINE (nunca em produção: responde
@@ -52,7 +51,7 @@ function gerarWav(paragrafos: number): Buffer {
 const cache = new Map<number, Buffer>()
 
 export async function responderSomDemo(request: Request): Promise<Response> {
-  if (!isOffline()) return new Response("Não encontrado", { status: 404 })
+  if (!demoDeAudio()) return new Response("Não encontrado", { status: 404 })
 
   const n = Math.max(1, Math.min(400, Number(new URL(request.url).searchParams.get("n")) || 1))
   let wav = cache.get(n)

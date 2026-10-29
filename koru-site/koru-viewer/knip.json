@@ -15,10 +15,7 @@
     "pngjs"
   ],
   "ignore": [
-    "lib/supabase/database.types.ts",
-    "tests/_*.mjs",
-    "_*.mjs",
-    "*-tmp.mjs"
+    "lib/supabase/database.types.ts"
   ],
   "ignoreBinaries": [
     "jiti"

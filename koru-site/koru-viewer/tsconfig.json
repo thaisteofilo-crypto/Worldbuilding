@@ -54,7 +54,11 @@
     ".next/leitura-audio/types/**/*.ts",
     ".next/leitura-audio/dev/types/**/*.ts",
     ".next/a11ydev/types/**/*.ts",
-    ".next/a11ydev/dev/types/**/*.ts"
+    ".next/a11ydev/dev/types/**/*.ts",
+    ".next/mundo/types/**/*.ts",
+    ".next/mundo/dev/types/**/*.ts",
+    ".next/diagramacao/types/**/*.ts",
+    ".next/diagramacao/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

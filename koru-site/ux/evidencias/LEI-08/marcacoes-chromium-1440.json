@@ -1,0 +1,180 @@
+{
+  "data": "2026-10-29T01:27:33.964Z",
+  "baseURL": "http://localhost:3420",
+  "textos": 34,
+  "textosComMarcas": 32,
+  "marcasTotais": 614,
+  "textosComRepeticao": 0,
+  "detalhe": [
+    {
+      "href": "/livro/01",
+      "marcas": 19,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/02",
+      "marcas": 15,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/03",
+      "marcas": 19,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/04",
+      "marcas": 24,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/05",
+      "marcas": 17,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/06",
+      "marcas": 21,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/07",
+      "marcas": 25,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/08",
+      "marcas": 23,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/09",
+      "marcas": 21,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/10",
+      "marcas": 19,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/11",
+      "marcas": 25,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/12",
+      "marcas": 23,
+      "repetidos": []
+    },
+    {
+      "href": "/livro/epilogo",
+      "marcas": 10,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/amara",
+      "marcas": 17,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/oruku",
+      "marcas": 14,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/beku",
+      "marcas": 18,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/obaru",
+      "marcas": 21,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/kemdi",
+      "marcas": 15,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/temi",
+      "marcas": 15,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/orike",
+      "marcas": 18,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/temiku",
+      "marcas": 19,
+      "repetidos": []
+    },
+    {
+      "href": "/contos/kairo",
+      "marcas": 16,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/manifesto",
+      "marcas": 0,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-00",
+      "marcas": 1,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-01",
+      "marcas": 16,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-02",
+      "marcas": 32,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-03",
+      "marcas": 24,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-04",
+      "marcas": 17,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-05",
+      "marcas": 26,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-06",
+      "marcas": 13,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-07",
+      "marcas": 20,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/parte-08",
+      "marcas": 24,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/glossario-de-koru",
+      "marcas": 0,
+      "repetidos": []
+    },
+    {
+      "href": "/biblia/glossario-de-lugares",
+      "marcas": 27,
+      "repetidos": []
+    }
+  ]
+}

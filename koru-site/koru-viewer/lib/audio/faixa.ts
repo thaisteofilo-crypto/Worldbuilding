@@ -25,6 +25,18 @@ import { contarParagrafos, prepararTexto } from "@/components/koru/content-utils
  * servidor de revisão (tests/e2e/leitura/_comum.ts → SEM_AUDIO).
  */
 
+/**
+ * Faixa de demonstração ligada? Em `next dev` com KORU_OFFLINE=1, ou num
+ * build de MEDIÇÃO local (`next build` + `next start` na máquina, para os
+ * testes de AUD-01/AUD-02 rodarem em produção) com KORU_AUDIO_DEMO_E2E=1.
+ * Nunca na Vercel (VERCEL definido): no site publicado, sem narração real,
+ * aparece "Áudio em breve" e nenhum som é inventado.
+ */
+export function demoDeAudio(): boolean {
+  if (isOffline()) return true
+  return process.env.KORU_AUDIO_DEMO_E2E === "1" && !process.env.VERCEL
+}
+
 /** Obras (href) que ficam sem faixa de demonstração no modo offline. */
 export const DEMO_SEM_AUDIO = new Set(
   (process.env.KORU_DEMO_SEM_AUDIO ?? "/contos/beku").split(",").map((h) => h.trim()).filter(Boolean)
@@ -36,7 +48,7 @@ export const SEGUNDOS_DEMO = 5
 export async function obterFaixa(obra: Obra): Promise<FaixaAudio | null> {
   const faixa = await getFaixa(obra.slug)
   if (faixa) return faixa.publicada ? faixa : null
-  if (!isOffline() || process.env.KORU_SEM_AUDIO === "1" || !obra.caminho) return null
+  if (!demoDeAudio() || process.env.KORU_SEM_AUDIO === "1" || !obra.caminho) return null
   if (DEMO_SEM_AUDIO.has(obra.href)) return null
 
   const doc = await readMarkdownFresh(obra.caminho)

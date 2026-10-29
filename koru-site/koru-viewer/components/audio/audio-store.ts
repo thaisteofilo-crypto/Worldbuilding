@@ -58,6 +58,10 @@ interface SnapshotAudio {
   seguindo: boolean
   /** Faixa oferecida pela página de leitura aberta. */
   pagina: OfertaAudio | null
+  /** Há uma página de leitura aberta (com ou sem faixa): o mini-player do mobile funde-se ao Sumário (LEI-05). */
+  leitura: boolean
+  /** Lugar, dentro do mini-player, onde a página de leitura põe o botão "Sumário". */
+  alvoSumario: HTMLElement | null
 }
 
 export const VELOCIDADES = [0.75, 1, 1.25, 1.5, 2] as const
@@ -73,6 +77,8 @@ const INICIAL: SnapshotAudio = {
   imersivo: false,
   seguindo: false,
   pagina: null,
+  leitura: false,
+  alvoSumario: null,
 }
 
 let snap: SnapshotAudio = INICIAL
@@ -130,10 +136,34 @@ function aoTempo() {
   }
 }
 
-/** Chamado uma vez pelo AudioRoot com o elemento montado. Devolve a limpeza. */
-export function registrarElemento(audio: HTMLAudioElement, nav: (href: string) => void): () => void {
-  el = audio
+/**
+ * O único <audio> do site (AUD-01). Criado no primeiro uso (a página de
+ * leitura monta, ou o primeiro "Ouvir"), fora da árvore do React, e vive a
+ * sessão inteira: a navegação client-side não o desmonta. Antes ele vinha
+ * com o AudioRoot, que é baixado à parte (PERF-03); um toque em "Ouvir"
+ * antes de o AudioRoot chegar caía no vazio (botão "Ouvir" morto). Agora o
+ * próprio toque cria o elemento e chama play() no mesmo gesto (AUD-02).
+ */
+export function garantirElemento(): HTMLAudioElement | null {
+  if (el) return el
+  if (typeof document === "undefined") return null
+  const audio = document.createElement("audio")
+  audio.preload = "none"
+  audio.hidden = true
+  audio.setAttribute("data-slot", "audio")
+  // Sem legenda: a transcrição é o próprio texto da página.
+  document.body.appendChild(audio)
+  ligarElemento(audio)
+  return audio
+}
+
+/** O AudioRoot passa o router: "Próxima" da tela de bloqueio navega client-side. */
+export function definirNavegacao(nav: ((href: string) => void) | null) {
   navegar = nav
+}
+
+function ligarElemento(audio: HTMLAudioElement) {
+  el = audio
   try {
     const salva = Number(window.localStorage.getItem(CHAVE_VELOCIDADE))
     if ((VELOCIDADES as readonly number[]).includes(salva)) definir({ velocidade: salva })
@@ -174,10 +204,6 @@ export function registrarElemento(audio: HTMLAudioElement, nav: (href: string) =
     }],
   ]
   ev.forEach(([nome, f]) => audio.addEventListener(nome, f))
-  return () => {
-    ev.forEach(([nome, f]) => audio.removeEventListener(nome, f))
-    if (el === audio) el = null
-  }
 }
 
 function carregar(oferta: OfertaAudio, inicio: number) {
@@ -211,6 +237,7 @@ function carregar(oferta: OfertaAudio, inicio: number) {
  */
 export function tocar(oferta?: OfertaAudio | null, inicio?: number | null) {
   const alvo = oferta ?? snap.atual ?? snap.pagina
+  garantirElemento()
   if (!el || !alvo) return
   if (snap.atual?.faixa.id !== alvo.faixa.id) {
     carregar(alvo, inicio ?? retomadas.get(alvo.faixa.slug) ?? 0)
@@ -329,11 +356,22 @@ export function irParaAnterior() {
 
 /** A página de leitura aberta oferece (ou não) uma faixa. */
 export function definirPagina(oferta: OfertaAudio | null) {
+  if (oferta) garantirElemento()
   const parcial: Partial<SnapshotAudio> = { pagina: oferta }
   // Faixa carregada pela tela de bloqueio sem vizinhas: completa com as da página.
   if (oferta && snap.atual?.faixa.id === oferta.faixa.id) parcial.atual = oferta
   if (!oferta) parcial.seguindo = false
   definir(parcial)
+}
+
+/** A página de leitura monta (true) ou desmonta (false). */
+export function definirLeitura(ligada: boolean) {
+  if (snap.leitura !== ligada) definir({ leitura: ligada })
+}
+
+/** O mini-player do mobile oferece (ou retira) o lugar do "Sumário" (ref callback). */
+export function definirAlvoSumario(alvo: HTMLElement | null) {
+  if (snap.alvoSumario !== alvo) definir({ alvoSumario: alvo })
 }
 
 /** Posição de áudio salva (retomada): usada no primeiro "Ouvir" da faixa. */

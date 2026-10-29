@@ -1,0 +1,13 @@
+{
+  "data": "2026-10-29T01:19:54.911Z",
+  "baseURL": "http://localhost:3420",
+  "controles": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Pausar",
+    "Sumário"
+  ],
+  "cabecalho": 3,
+  "numeros": []
+}

@@ -1,0 +1,59 @@
+{
+  "data": "2026-10-29T01:27:53.727Z",
+  "baseURL": "http://localhost:3420",
+  "href": "/livro/01",
+  "navegacoes": 0,
+  "urlIgual": true,
+  "resultados": [
+    {
+      "termo": "Temiku",
+      "altura": 0.183,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Rimba Ngozi",
+      "altura": 0.181,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Bomi Veh",
+      "altura": 0.211,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Ariku",
+      "altura": 0.211,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Amara",
+      "altura": 0.183,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    }
+  ]
+}

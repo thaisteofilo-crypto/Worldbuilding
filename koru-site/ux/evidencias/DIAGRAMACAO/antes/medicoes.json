@@ -1,0 +1,236 @@
+[
+ {
+  "pagina": "mundo",
+  "viewport": "390",
+  "fontSize": 18,
+  "lineHeightPx": 27,
+  "entrelinha": 1.5,
+  "charsLinhaMedia": 46,
+  "p10": 43,
+  "p90": 50,
+  "nLinhas": 44,
+  "larguraCorpo": 354,
+  "pMarginBottom": "27px",
+  "textWrap": "wrap",
+  "hyphens": "auto",
+  "titulos": [
+   "H2:150px/32px",
+   "H2:0px/32px",
+   "H2:80px/32px",
+   "H2:80px/32px"
+  ],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 3,
+  "citacoes": 0,
+  "hrs": 0
+ },
+ {
+  "pagina": "conto-amara",
+  "viewport": "390",
+  "fontSize": 18,
+  "lineHeightPx": 27,
+  "entrelinha": 1.5,
+  "charsLinhaMedia": 47,
+  "p10": 44,
+  "p90": 49,
+  "nLinhas": 116,
+  "larguraCorpo": 354,
+  "pMarginBottom": "27px",
+  "textWrap": "wrap",
+  "hyphens": "auto",
+  "titulos": [
+   "H2:0px/32px",
+   "H2:150px/32px",
+   "H2:150px/32px",
+   "H2:150px/32px"
+  ],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 0,
+  "citacoes": 0,
+  "hrs": 9
+ },
+ {
+  "pagina": "livro-01",
+  "viewport": "390",
+  "fontSize": 18,
+  "lineHeightPx": 27,
+  "entrelinha": 1.5,
+  "charsLinhaMedia": 46,
+  "p10": 43,
+  "p90": 49,
+  "nLinhas": 81,
+  "larguraCorpo": 354,
+  "pMarginBottom": "27px",
+  "textWrap": "wrap",
+  "hyphens": "auto",
+  "titulos": [],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 0,
+  "citacoes": 0,
+  "hrs": 8
+ },
+ {
+  "pagina": "biblia-parte-03",
+  "viewport": "390",
+  "fontSize": 18,
+  "lineHeightPx": 27,
+  "entrelinha": 1.5,
+  "charsLinhaMedia": 46,
+  "p10": 43,
+  "p90": 49,
+  "nLinhas": 52,
+  "larguraCorpo": 354,
+  "pMarginBottom": "27px",
+  "textWrap": "wrap",
+  "hyphens": "auto",
+  "titulos": [
+   "H2:144px/24px",
+   "H2:144px/24px",
+   "H2:144px/24px",
+   "H2:144px/24px"
+  ],
+  "alinhamentos": [
+   "start",
+   "left",
+   "center"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 5,
+  "tabelasRolando": 3,
+  "listas": 11,
+  "citacoes": 0,
+  "hrs": 8
+ },
+ {
+  "pagina": "mundo",
+  "viewport": "1440",
+  "fontSize": 25,
+  "lineHeightPx": 34,
+  "entrelinha": 1.36,
+  "charsLinhaMedia": 69,
+  "p10": 64,
+  "p90": 73,
+  "nLinhas": 28,
+  "larguraCorpo": 750,
+  "pMarginBottom": "34px",
+  "textWrap": "wrap",
+  "hyphens": "manual",
+  "titulos": [
+   "H2:150px/32px",
+   "H2:0px/32px",
+   "H2:80px/32px",
+   "H2:80px/32px"
+  ],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 3,
+  "citacoes": 0,
+  "hrs": 0
+ },
+ {
+  "pagina": "conto-amara",
+  "viewport": "1440",
+  "fontSize": 25,
+  "lineHeightPx": 34,
+  "entrelinha": 1.36,
+  "charsLinhaMedia": 69,
+  "p10": 63,
+  "p90": 73,
+  "nLinhas": 78,
+  "larguraCorpo": 750,
+  "pMarginBottom": "34px",
+  "textWrap": "wrap",
+  "hyphens": "manual",
+  "titulos": [
+   "H2:0px/32px",
+   "H2:150px/32px",
+   "H2:150px/32px",
+   "H2:150px/32px"
+  ],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 0,
+  "citacoes": 0,
+  "hrs": 9
+ },
+ {
+  "pagina": "livro-01",
+  "viewport": "1440",
+  "fontSize": 25,
+  "lineHeightPx": 34,
+  "entrelinha": 1.36,
+  "charsLinhaMedia": 68,
+  "p10": 64,
+  "p90": 74,
+  "nLinhas": 54,
+  "larguraCorpo": 750,
+  "pMarginBottom": "34px",
+  "textWrap": "wrap",
+  "hyphens": "manual",
+  "titulos": [],
+  "alinhamentos": [
+   "start"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 0,
+  "tabelasRolando": 0,
+  "listas": 0,
+  "citacoes": 0,
+  "hrs": 8
+ },
+ {
+  "pagina": "biblia-parte-03",
+  "viewport": "1440",
+  "fontSize": 25,
+  "lineHeightPx": 34,
+  "entrelinha": 1.36,
+  "charsLinhaMedia": 68,
+  "p10": 64,
+  "p90": 73,
+  "nLinhas": 33,
+  "larguraCorpo": 750,
+  "pMarginBottom": "34px",
+  "textWrap": "wrap",
+  "hyphens": "manual",
+  "titulos": [
+   "H2:144px/24px",
+   "H2:144px/24px",
+   "H2:144px/24px",
+   "H2:144px/24px"
+  ],
+  "alinhamentos": [
+   "start",
+   "left",
+   "center"
+  ],
+  "rolagemHorizontalPagina": false,
+  "tabelas": 5,
+  "tabelasRolando": 1,
+  "listas": 11,
+  "citacoes": 0,
+  "hrs": 8
+ }
+]

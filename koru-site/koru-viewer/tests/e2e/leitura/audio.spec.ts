@@ -30,6 +30,15 @@ async function ouvir(page: Page) {
   else await page.locator("aside").getByRole("button", { name: /^Ouvir Amara/ }).click()
 }
 
+/**
+ * Mobile, na leitura: o mini-player é fundido ao Sumário (LEI-05); o player
+ * completo (trilho, ±15 s, velocidade, imersivo) mora no topo do sheet.
+ */
+async function abrirPlayerMobile(page: Page) {
+  await page.locator('[data-slot="mini-player"]').getByRole("button", { name: "Sumário" }).tap()
+  await expect(page.getByRole("dialog")).toBeVisible()
+}
+
 async function tocar(page: Page, alvo: ReturnType<Page["getByRole"]>) {
   if (ehMobile(page)) await alvo.tap()
   else await alvo.click()
@@ -156,14 +165,22 @@ test.describe("AUD-02 · player acessível", () => {
     await ouvir(page)
     await expect.poll(() => audioTocando(page)).toBe(true)
     if (ehMobile(page)) {
-      await page.getByRole("button", { name: "Mais opções do áudio" }).tap()
-      await expect(page.getByRole("dialog")).toBeVisible()
+      await abrirPlayerMobile(page)
     }
-    const escopo = ehMobile(page) ? page.getByRole("dialog") : page.locator("aside")
+    const escopo = ehMobile(page) ? page.getByRole("dialog").locator('[data-slot="player"]') : page.locator("aside")
     await expect(escopo.getByRole("button", { name: "Pausar" })).toBeVisible()
 
     // Tocando + expandido.
     violacoes = await varrerAxe(page, { incluir: ehMobile(page) ? '[role="dialog"]' : "aside" })
+    expect(violacoes.map((v) => v.id)).toEqual([])
+    // Tocando + recolhido (mini-player do mobile / painel do desktop).
+    if (ehMobile(page)) {
+      await page.keyboard.press("Escape")
+      await expect(page.getByRole("dialog")).toHaveCount(0)
+      violacoes = await varrerAxe(page, { incluir: '[data-slot="mini-player"]' })
+      expect(violacoes.map((v) => v.id)).toEqual([])
+      await abrirPlayerMobile(page)
+    }
     expect(violacoes.map((v) => v.id)).toEqual([])
 
     const trilho = escopo.getByRole("slider", { name: "Posição no áudio" })
@@ -235,7 +252,7 @@ test.describe("AUD-05 · texto e voz por parágrafo", () => {
     await ouvir(page)
     await expect.poll(() => audioTocando(page)).toBe(true)
     if (ehMobile(page)) {
-      await page.getByRole("button", { name: "Mais opções do áudio" }).tap()
+      await abrirPlayerMobile(page)
       await page.getByRole("dialog").getByRole("button", { name: "Modo imersivo" }).tap()
       await expect(page.getByRole("dialog")).toHaveCount(0)
     } else {
@@ -278,7 +295,7 @@ test.describe("AUD-05 · texto e voz por parágrafo", () => {
     await ouvir(page)
     await expect.poll(() => audioTocando(page)).toBe(true)
     if (ehMobile(page)) {
-      await page.getByRole("button", { name: "Mais opções do áudio" }).tap()
+      await abrirPlayerMobile(page)
       await page.getByRole("dialog").getByRole("button", { name: "Modo imersivo" }).tap()
     } else {
       await page.locator("aside").getByRole("button", { name: "Modo imersivo" }).click()

@@ -24,6 +24,47 @@ function headingId(children: ReactNode): string | undefined {
   return slug || undefined
 }
 
+type ComFilhos = { children?: ReactNode }
+
+function elementos(no: ReactNode): React.ReactElement<ComFilhos>[] {
+  return React.Children.toArray(no).filter((f): f is React.ReactElement<ComFilhos> => React.isValidElement(f))
+}
+
+/**
+ * DIAGRAMACAO: nomes das colunas (células da 1ª linha do thead) e o corpo
+ * da tabela com cada célula marcada com o nome da sua coluna (data-rotulo).
+ * No celular a tabela vira uma pilha de linhas, cada valor com o rótulo
+ * da coluna acima: nada de rolagem horizontal.
+ */
+export function rotularTabela(children: ReactNode): { nomes: string[]; filhos: ReactNode } {
+  const grupos = elementos(children)
+  const cabecalho = grupos[0] ? elementos(grupos[0].props.children)[0] : undefined
+  const nomes = cabecalho ? elementos(cabecalho.props.children).map((c) => extractText(c.props.children).trim()) : []
+  if (nomes.length === 0) return { nomes, filhos: children }
+  let grupo0 = true
+  const filhos = React.Children.map(children, (grupo) => {
+    if (!React.isValidElement<ComFilhos>(grupo)) return grupo
+    if (grupo0) {
+      grupo0 = false
+      return grupo
+    }
+    return React.cloneElement(grupo, {
+      children: React.Children.map(grupo.props.children, (linha) => {
+        if (!React.isValidElement<ComFilhos>(linha)) return linha
+        let i = 0
+        return React.cloneElement(linha, {
+          children: React.Children.map(linha.props.children, (celula) => {
+            if (!React.isValidElement(celula)) return celula
+            const rotulo = nomes[i++] ?? ""
+            return React.cloneElement(celula as React.ReactElement<{ "data-rotulo"?: string }>, { "data-rotulo": rotulo })
+          }),
+        })
+      }),
+    })
+  })
+  return { nomes, filhos }
+}
+
 function textoDoCabecalho(children: ReactNode): string {
   const nomes: string[] = []
   const visitar = (no: ReactNode) => {
@@ -152,7 +193,9 @@ export const mdxComponents: MDXComponents = {
   ul: ({ children }) => <ul className="mb-[1lh] list-disc space-y-1 pl-6">{children}</ul>,
   ol: ({ children }) => <ol className="mb-[1lh] list-decimal space-y-1 pl-6">{children}</ol>,
   li: ({ children }) => <li className="pl-1">{children}</li>,
-  hr: () => <hr aria-hidden="true" className="mx-auto my-[2lh] w-12 border-0 border-t border-ink" />,
+  // Quebra de cena: fio curto à esquerda, com 2 linhas de ar de cada lado.
+  // Antes de um rótulo de seção ele some (o rótulo já marca a quebra): CSS em leitura.module.css.
+  hr: () => <hr aria-hidden="true" className="my-[2lh] ml-0 mr-auto w-12 border-0 border-t-2 border-ink" />,
   code: ({ children }) => <code className="rounded-sm bg-mist-100 px-1.5 py-0.5 font-mono text-[0.85em]">{children}</code>,
   pre: ({ children }) => (
     <pre
@@ -163,35 +206,41 @@ export const mdxComponents: MDXComponents = {
     </pre>
   ),
   table: ({ children }) => {
-    const cabecalho = textoDoCabecalho(children)
+    const { nomes, filhos } = rotularTabela(children)
+    const cabecalho = textoDoCabecalho(children) || nomes.filter(Boolean).slice(0, 3).join(", ")
     return (
       <div
         role="region"
         aria-label={cabecalho ? `Tabela: ${cabecalho}` : "Tabela"}
         tabIndex={0}
+        data-tabela-empilhavel={nomes.length > 0 ? "" : undefined}
         className="my-[1.5lh] overflow-x-auto"
       >
-        <table className="w-full border-collapse font-sans text-ui">{children}</table>
+        {/* role explícito: no celular as células viram blocos (CSS), a semântica de tabela fica. */}
+        <table role="table" className="w-full border-collapse font-sans text-ui">
+          {filhos}
+        </table>
       </div>
     )
   },
-  thead: ({ children }) => <thead>{children}</thead>,
+  thead: ({ children }) => <thead role="rowgroup">{children}</thead>,
+  tbody: ({ children }) => <tbody role="rowgroup">{children}</tbody>,
   th: ({ children }) =>
     // Cabeçalho vazio (canto da tabela) vira célula comum: axe empty-table-header (MUN-03).
     extractText(children).trim() ? (
-      <th scope="col" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
+      <th scope="col" role="columnheader" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
         {children}
       </th>
     ) : (
       <td className="border-b-2 border-ink px-3 pb-1.5 pt-2" />
     ),
-  td: ({ children }) => (
+  td: ({ children, "data-rotulo": rotulo }: { children?: ReactNode; "data-rotulo"?: string }) => (
     // Links sozinhos na célula (ex.: "Parte 01") precisam de alvo ≥ 44px (A11Y-01).
-    <td className="border-b border-ink px-3 py-3 align-top leading-[1.45] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
+    <td role="cell" data-rotulo={rotulo || undefined} className="border-b border-ink px-3 py-3 align-top leading-[1.45] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
       {children}
     </td>
   ),
-  tr: ({ children }) => <tr className="transition-colors duration-150 ease-[ease] hover:bg-mist-50">{children}</tr>,
+  tr: ({ children }) => <tr role="row" className="transition-colors duration-150 ease-[ease] hover:bg-mist-50">{children}</tr>,
   a: ({ href, children }) => (
     <a href={resolverHref(href)} className="underline decoration-1 underline-offset-[3px]">
       {children}

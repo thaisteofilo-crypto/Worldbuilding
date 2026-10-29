@@ -12,16 +12,20 @@
  *   perdeu a voz por rolagem manual (e aí o "Ouvir" já virou mini-player).
  *   No fim do texto os flutuantes saem do caminho do "Próximo". Com a
  *   interface escondida, o "Sumário" fica à vista (LEI-07: 2 toques).
+ * - Com o mini-player aberto no mobile, o "Sumário" sai da pilha e entra
+ *   no mini-player (portal): play/pausa + Sumário, e o resto do player no
+ *   sheet. Assim a leitura com áudio fica em ≤ 5 controles (LEI-05).
  */
 
 import * as React from "react"
+import { createPortal } from "react-dom"
 
 import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 import { FloatingStack } from "@/components/ui/floating-button"
 import { observarParagrafos, useEstadoLeitura } from "@/lib/reading/observador-paragrafos"
 import { useMedicaoLeitura } from "@/lib/reading/medicao"
-import { definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
+import { definirLeitura, definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
 import { OuvirBotao } from "@/components/audio/ouvir-botao"
 import { SumarioTardio } from "@/components/leitura/sumario-tardio"
 import { Retomada } from "@/components/leitura/retomada"
@@ -69,6 +73,12 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
       raiz.removeAttribute("data-seguindo-voz")
     }
   }, [obra.slug])
+
+  // Página de leitura aberta: o mini-player do mobile abre lugar para o Sumário.
+  React.useEffect(() => {
+    definirLeitura(true)
+    return () => definirLeitura(false)
+  }, [])
 
   // A página oferece a faixa dela ao áudio global.
   React.useEffect(() => {
@@ -144,9 +154,14 @@ export function CromoLeitura({ obra, itens, oferta, extras }: CromoLeituraProps)
         data-oculto={noFim ? "" : undefined}
         className={cn(styles.flutuantes, "lg:hidden")}
       >
-        <SumarioTardio obra={obra} itens={itens} extras={extras} />
+        {!audio.alvoSumario && <SumarioTardio obra={obra} itens={itens} extras={extras} />}
         <OuvirBotao oferta={oferta} />
       </FloatingStack>
+      {audio.alvoSumario &&
+        createPortal(
+          <SumarioTardio obra={obra} itens={itens} extras={extras} classeBotao="shadow-none h-11" />,
+          audio.alvoSumario
+        )}
       {perdeuVoz && (
         <FloatingStack data-slot="voltar-a-voz" className="left-1/2 right-auto -translate-x-1/2 lg:hidden">
           <button

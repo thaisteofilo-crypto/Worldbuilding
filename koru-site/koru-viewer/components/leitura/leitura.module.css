@@ -17,7 +17,8 @@
   margin-inline: auto;
   font-family: var(--font-serif);
   font-size: calc(var(--text-read) * var(--escala));
-  line-height: 1.5;
+  /* DIAGRAMACAO: entrelinha 1,6 (18/28,8) no celular. */
+  line-height: 1.6;
   /* Sem tracking extra: no celular cada caractere conta para os 45 por linha. */
   letter-spacing: 0;
   overflow-wrap: break-word;
@@ -38,8 +39,85 @@
   .corpo {
     max-width: 30em;
     font-size: calc(var(--text-read-lg) * var(--escala));
-    line-height: 1.36;
+    /* DIAGRAMACAO: 25/38,75 = 1,55 (antes 1,36, apertado para 68 caracteres). */
+    line-height: 1.55;
     letter-spacing: 0.004em;
+  }
+}
+
+/* ─── Diagramação do corpo (DIAGRAMACAO) ─────────────────────────────
+   Ritmo vertical em `lh` (parágrafo 1lh, citação e quebra de cena 2lh,
+   tabela 1,5lh); títulos com mais ar acima que abaixo (nos componentes MDX).
+   Viúvas e órfãs: `pretty` no texto corrido, `balance` nos títulos. Tudo
+   à esquerda. */
+.corpo :global(:is(p, li, blockquote, td, dd)) {
+  text-wrap: pretty;
+}
+.corpo :global(:is(h2, h3, h4)) {
+  text-wrap: balance;
+}
+/* O fio de quebra de cena logo antes de um rótulo de seção é redundante
+   (o rótulo e os 150px de ar já marcam a quebra): some. Entre parágrafos
+   ele fica, como quebra de cena. Fica no fluxo sem margens (o respiro
+   antes do rótulo continua medido a partir dele, LEI-06). */
+.corpo :global(hr:has(+ :is(h2, h3))),
+.corpo :global(hr:last-child) {
+  visibility: hidden;
+  margin-block: 0;
+}
+
+/* Celular (< 48rem): nada rola na horizontal dentro do texto. Diagramas em
+   bloco de código quebram a linha; tabelas viram pilha de linhas, a 1ª
+   célula como título da linha e as outras com o nome da coluna acima. */
+@media (max-width: 47.99rem) {
+  .corpo :global(pre) {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .corpo :global([data-tabela-empilhavel]) {
+    overflow-x: visible;
+  }
+  .corpo :global([data-tabela-empilhavel] table),
+  .corpo :global([data-tabela-empilhavel] tbody) {
+    display: block;
+    min-width: 0;
+  }
+  .corpo :global([data-tabela-empilhavel] thead) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .corpo :global([data-tabela-empilhavel] tr) {
+    display: block;
+    padding-block: 0.75rem;
+    border-bottom: 1px solid var(--color-ink);
+  }
+  .corpo :global([data-tabela-empilhavel] tbody > tr:first-child) {
+    border-top: 2px solid var(--color-ink);
+  }
+  .corpo :global([data-tabela-empilhavel] td) {
+    display: block;
+    padding: 0.375rem 0 0;
+    border: 0;
+    line-height: 1.45;
+  }
+  .corpo :global([data-tabela-empilhavel] td:first-child) {
+    padding-top: 0;
+    font-weight: 700;
+  }
+  .corpo :global([data-tabela-empilhavel] td[data-rotulo]:not(:first-child))::before {
+    content: attr(data-rotulo);
+    display: block;
+    margin-bottom: 0.125rem;
+    font-family: var(--font-sans);
+    font-size: var(--text-caption);
+    line-height: var(--text-caption--line-height);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 700;
   }
 }
 

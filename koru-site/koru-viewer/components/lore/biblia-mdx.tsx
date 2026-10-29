@@ -11,6 +11,7 @@ import * as React from "react"
 import type { MDXComponents } from "mdx/types"
 
 import { GlossarioTermo } from "@/components/lore/glossario-termo"
+import { rotularTabela } from "@/components/koru/mdx-components"
 
 function texto(no: React.ReactNode): string {
   if (no == null || typeof no === "boolean") return ""
@@ -50,15 +51,21 @@ function criarTabela() {
     usados.set(base, n)
     const rotulo = n > 1 ? `${base} (${n})` : base
     const larga = nomes.length >= 3
+    // DIAGRAMACAO: no celular (< 48rem) a tabela vira pilha de linhas rotuladas
+    // (leitura.module.css); a largura mínima só vale do tablet para cima.
+    const { filhos } = rotularTabela(children)
     return (
       <div
         role="region"
         aria-label={rotulo}
         tabIndex={0}
         data-tabela-biblia=""
-        className="my-8 max-w-full overflow-x-auto overscroll-x-contain"
+        data-tabela-empilhavel=""
+        className="my-[1.5lh] max-w-full overflow-x-auto overscroll-x-contain"
       >
-        <table className={larga ? "w-full min-w-[40rem] border-collapse" : "w-full border-collapse"}>{children}</table>
+        <table role="table" className={larga ? "w-full border-collapse md:min-w-[40rem]" : "w-full border-collapse"}>
+          {filhos}
+        </table>
       </div>
     )
   }
@@ -70,24 +77,24 @@ export function criarBibliaMdx(): MDXComponents {
 }
 
 const bibliaBase: MDXComponents = {
-  thead: ({ children }) => <thead className="border-b-2 border-ink">{children}</thead>,
-  tbody: ({ children }) => <tbody>{children}</tbody>,
-  tr: ({ children }) => <tr className="border-b border-ink transition-colors duration-150 hover:bg-mist-50">{children}</tr>,
+  thead: ({ children }) => <thead role="rowgroup" className="border-b-2 border-ink">{children}</thead>,
+  tbody: ({ children }) => <tbody role="rowgroup">{children}</tbody>,
+  tr: ({ children }) => <tr role="row" className="border-b border-ink transition-colors duration-150 hover:bg-mist-50">{children}</tr>,
   th: ({ children }) =>
     // Canto vazio ganha nome só para leitor de tela: sem cabeçalho vazio
     // (empty-table-header, MUN-03) e a 1ª coluna continua com cabeçalho (td-has-header, A11Y-10).
     texto(children).trim() ? (
-      <th scope="col" className="px-3 pb-1.5 pt-0 text-left align-bottom font-bold">
+      <th scope="col" role="columnheader" className="px-3 pb-1.5 pt-0 text-left align-bottom font-bold">
         {children}
       </th>
     ) : (
-      <th scope="col" className="px-3 pb-1.5 pt-0">
+      <th scope="col" role="columnheader" className="px-3 pb-1.5 pt-0 text-left">
         <span className="sr-only">Aspecto</span>
       </th>
     ),
   // Links sozinhos na célula (ex.: "Parte 01") com alvo ≥ 44px (A11Y-01).
-  td: ({ children }) => (
-    <td className="px-3 py-3.5 align-top [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
+  td: ({ children, "data-rotulo": rotulo }: { children?: React.ReactNode; "data-rotulo"?: string }) => (
+    <td role="cell" data-rotulo={rotulo || undefined} className="px-3 py-3.5 align-top [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">{children}</td>
   ),
   GlossarioTermo,
 }

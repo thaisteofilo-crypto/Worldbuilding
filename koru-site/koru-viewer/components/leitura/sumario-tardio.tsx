@@ -29,6 +29,7 @@ export function SumarioTardio(props: Omit<React.ComponentProps<Sumario>, "aberto
   return (
     <BotaoSumario
       obra={props.obra}
+      className={props.classeBotao}
       aria-haspopup="dialog"
       aria-expanded={false}
       onPointerEnter={preparar}

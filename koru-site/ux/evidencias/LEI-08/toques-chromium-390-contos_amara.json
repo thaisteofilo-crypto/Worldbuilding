@@ -1,0 +1,59 @@
+{
+  "data": "2026-10-29T01:22:39.177Z",
+  "baseURL": "http://localhost:3420",
+  "href": "/contos/amara",
+  "navegacoes": 0,
+  "urlIgual": true,
+  "resultados": [
+    {
+      "termo": "Rimba Ngozi",
+      "altura": 0.203,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Ariku",
+      "altura": 0.235,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Amara",
+      "altura": 0.204,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Bomi Veh",
+      "altura": 0.235,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    },
+    {
+      "termo": "Oru",
+      "altura": 0.203,
+      "axe": [],
+      "atributos": true,
+      "focoDentro": true,
+      "focoPreso": true,
+      "escFecha": true,
+      "focoVolta": true
+    }
+  ]
+}

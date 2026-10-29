@@ -3,7 +3,9 @@
 /*
  * Raiz do áudio (AUD-01), montada uma vez em app/(viewer)/layout.tsx, fora
  * de `children`: o <audio> sobrevive à navegação entre textos.
- * - Um único <audio preload="none">: nada é baixado antes do primeiro toque.
+ * - Um único <audio preload="none">, criado pela store (garantirElemento) no
+ *   primeiro uso, mesmo antes deste chunk chegar: nada é baixado antes do
+ *   primeiro toque, e nenhum toque em "Ouvir" se perde.
  * - Media Session ligada à faixa carregada (tela de bloqueio, fones).
  * - O mini-player chega por import dinâmico e só existe com algo tocando
  *   ou pausado. No desktop, na página da própria faixa, quem controla é o
@@ -24,7 +26,8 @@ import {
   irParaProxima,
   pausar,
   pular,
-  registrarElemento,
+  definirNavegacao,
+  garantirElemento,
   tocar,
   useAudio,
 } from "@/components/audio/audio-store"
@@ -37,20 +40,18 @@ const MiniPlayer = dynamic(() => import("@/components/audio/mini-player").then((
 const ALTURA_PLAYER = 64
 
 export function AudioRoot() {
-  const ref = React.useRef<HTMLAudioElement>(null)
   const router = useRouter()
   const audio = useAudio()
   const desktop = useDesktop()
 
   React.useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    return registrarElemento(el, (href) => router.push(href))
+    definirNavegacao((href) => router.push(href))
+    return () => definirNavegacao(null)
   }, [router])
 
   const atual = audio.atual
   React.useEffect(() => {
-    const el = ref.current
+    const el = atual ? garantirElemento() : null
     if (!el || !atual) {
       limparMediaSession()
       return
@@ -78,8 +79,6 @@ export function AudioRoot() {
 
   return (
     <>
-      {/* Sem legenda: a transcrição é o próprio texto da página. */}
-      <audio ref={ref} preload="none" hidden />
       {visivel && (
         <>
           <div aria-hidden="true" className="h-[calc(64px+env(safe-area-inset-bottom))] bg-ink-soft" />

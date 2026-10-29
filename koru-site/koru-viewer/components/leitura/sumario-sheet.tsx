@@ -22,9 +22,11 @@ interface SumarioSheetProps {
   extras?: React.ReactNode
   /** Abre já montado (PERF-03: o sheet é baixado no primeiro toque, ver sumario-tardio). */
   abertoInicial?: boolean
+  /** Classe extra do botão (ex.: dentro do mini-player, sem sombra de flutuante). */
+  classeBotao?: string
 }
 
-export function SumarioSheet({ obra, itens, extras, abertoInicial = false }: SumarioSheetProps) {
+export function SumarioSheet({ obra, itens, extras, abertoInicial = false, classeBotao }: SumarioSheetProps) {
   const [aberto, setAberto] = React.useState(abertoInicial)
 
   React.useEffect(() => {
@@ -36,7 +38,7 @@ export function SumarioSheet({ obra, itens, extras, abertoInicial = false }: Sum
   return (
     <Sheet open={aberto} onOpenChange={setAberto}>
       <SheetTrigger asChild>
-        <BotaoSumario obra={obra} />
+        <BotaoSumario obra={obra} className={classeBotao} />
       </SheetTrigger>
       <SheetContent side="bottom" rotuloFechar="Fechar o sumário">
         <SheetHeader className="pb-1">

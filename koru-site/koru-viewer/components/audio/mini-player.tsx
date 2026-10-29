@@ -6,6 +6,12 @@
  * completo com velocidade), trilho de 1px preto no topo, título em sans.
  * Sem relógio e sem números (LEI-05). Carregamento e erro têm estado
  * próprio; no fim da faixa oferece o próximo texto sem tocar sozinho.
+ *
+ * Fundido ao Sumário na leitura do mobile (LEI-05: ≤ 5 controles fora do
+ * texto também com áudio): numa página de leitura, o mini-player fica com
+ * play/pausa e o botão "Sumário" (que a página põe no lugar marcado, via
+ * portal); −15 s, +15 s, velocidade e imersivo moram no player do topo do
+ * sheet do Sumário. Fora da leitura, os 4 controles de sempre.
  */
 
 import * as React from "react"
@@ -13,7 +19,8 @@ import Link from "next/link"
 import { DotsThreeIcon, XIcon } from "@phosphor-icons/react"
 
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
-import { fechar, tocar, useAudio } from "@/components/audio/audio-store"
+import { definirAlvoSumario, fechar, tocar, useAudio } from "@/components/audio/audio-store"
+import { useDesktop } from "@/components/audio/use-desktop"
 import { BotaoPlay, BotoesSalto, PlayerSumario } from "@/components/audio/player-sumario"
 import { consumirFocoPendente } from "@/components/audio/player-inicio"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
@@ -22,7 +29,9 @@ const redondo =
   "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 aria-expanded:bg-mist-200"
 
 export function MiniPlayer() {
-  const { atual, estado, t, duracao } = useAudio()
+  const { atual, estado, t, duracao, leitura } = useAudio()
+  const desktop = useDesktop()
+  const fundido = leitura && !desktop
   const [aberto, setAberto] = React.useState(false)
   const caixa = React.useRef<HTMLDivElement>(null)
 
@@ -34,7 +43,15 @@ export function MiniPlayer() {
     caixa.current?.querySelector<HTMLElement>("[data-slot=play-pausa]")?.focus()
   }, [])
 
+  // Ao desmontar (ou sair da leitura), devolve o "Sumário" ao flutuante.
+  React.useEffect(() => () => definirAlvoSumario(null), [])
+
   if (!atual) return null
+
+  // Lugar do "Sumário" da página (portal de CromoLeitura).
+  const lugarSumario = fundido ? (
+    <span key="sumario" ref={definirAlvoSumario} data-slot="sumario-no-player" className="contents" />
+  ) : null
 
   const fracao = duracao > 0 ? Math.min(1, t / duracao) : 0
   const proxima = atual.proxima
@@ -63,6 +80,7 @@ export function MiniPlayer() {
             >
               Tentar de novo
             </button>
+            {lugarSumario}
             <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
               <XIcon aria-hidden="true" className="size-5" />
             </button>
@@ -80,6 +98,7 @@ export function MiniPlayer() {
             ) : (
               <p className="min-w-0 flex-1 truncate text-ui font-medium">Fim do áudio</p>
             )}
+            {lugarSumario}
             <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
               <XIcon aria-hidden="true" className="size-5" />
             </button>
@@ -92,6 +111,10 @@ export function MiniPlayer() {
               <GrafismoDoppler chave={atual.obra.slug} ajuste="cobrir" />
             </span>
             <p className="min-w-0 flex-1 truncate text-ui font-medium">{atual.obra.titulo.split(" · ")[0]}</p>
+            {fundido ? (
+              lugarSumario
+            ) : (
+              <>
             <BotoesSalto />
             <Sheet open={aberto} onOpenChange={setAberto}>
               <SheetTrigger asChild>
@@ -111,6 +134,8 @@ export function MiniPlayer() {
                 </div>
               </SheetContent>
             </Sheet>
+              </>
+            )}
           </>
         )}
       </div>

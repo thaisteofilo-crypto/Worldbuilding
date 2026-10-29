@@ -1,8 +1,8 @@
 {
   "id": "MUN-01",
   "projeto": "chromium-390",
-  "base": "http://localhost:3460",
-  "em": "2026-10-28T22:54:33.361Z",
+  "base": "http://localhost:3340",
+  "em": "2026-10-29T01:25:47.620Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "limite": "desvio ≤ 1 parágrafo, ≤ 2 toques até a ficha",
   "aprovado": true,
@@ -12,15 +12,15 @@
       "ficha": "/personagens/amara?de=%2Fcontos%2Famara",
       "toquesAteFicha": 2,
       "lendo": {
-        "scrollY": 2122,
+        "scrollY": 2228,
         "paragrafo": 6
       },
       "antes": {
-        "scrollY": 2122,
+        "scrollY": 2228,
         "paragrafo": 6
       },
       "depois": {
-        "scrollY": 2039,
+        "scrollY": 2145,
         "paragrafo": 6
       },
       "desvioParagrafos": 0
@@ -30,15 +30,15 @@
       "ficha": "/personagens/temi?de=%2Fcontos%2Ftemi",
       "toquesAteFicha": 2,
       "lendo": {
-        "scrollY": 1931,
+        "scrollY": 2030,
         "paragrafo": 6
       },
       "antes": {
-        "scrollY": 1931,
+        "scrollY": 2030,
         "paragrafo": 6
       },
       "depois": {
-        "scrollY": 1931,
+        "scrollY": 2030,
         "paragrafo": 6
       },
       "desvioParagrafos": 0
@@ -48,15 +48,15 @@
       "ficha": "/personagens/temiku?de=%2Flivro%2F01",
       "toquesAteFicha": 2,
       "lendo": {
-        "scrollY": 1278,
+        "scrollY": 1342,
         "paragrafo": 6
       },
       "antes": {
-        "scrollY": 1278,
+        "scrollY": 1342,
         "paragrafo": 6
       },
       "depois": {
-        "scrollY": 1278,
+        "scrollY": 1342,
         "paragrafo": 6
       },
       "desvioParagrafos": 0

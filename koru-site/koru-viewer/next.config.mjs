@@ -158,10 +158,13 @@ const nextConfig = {
     if (!isServer && !dev && grupos) {
       grupos.koruBase = {
         name: "koru-base",
-        // Só módulos de entradas iniciais: com "all", módulos que só os
-        // chunks assíncronos usam (utilitários do roteador de pages, etc.)
-        // eram puxados para este chunk, que é baixado em toda primeira carga.
-        chunks: "initial",
+        // Só módulos de entradas iniciais do App Router: com "all", módulos
+        // que só os chunks assíncronos usam eram puxados para este chunk,
+        // que é baixado em toda primeira carga.
+        // A entrada "main" do roteador de pages (só /404 e /_error) também é
+        // inicial: sem este filtro, os utilitários de rota dela (~14 KB gzip)
+        // vinham para cá e eram baixados em toda rota do App Router.
+        chunks: (chunk) => chunk.canBeInitial() && !/^(main|pages\/|polyfills|react-refresh)/.test(chunk.name ?? ""),
         priority: 35,
         enforce: true,
         reuseExistingChunk: true,

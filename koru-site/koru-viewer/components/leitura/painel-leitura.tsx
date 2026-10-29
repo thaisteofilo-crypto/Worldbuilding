@@ -54,8 +54,16 @@ export function PainelLeitura({ obra, itens, extras, variante, oferta = null }: 
   const pagina = loja.pagina ?? oferta
   const carregada = Boolean(pagina && atual?.faixa.id === pagina.faixa.id && estado !== "parado")
   const fecharSheet = () => window.dispatchEvent(new CustomEvent(EVENTO_ESCOLHA))
+  // Mobile: o mini-player na leitura só tem play/pausa e Sumário (LEI-05).
+  // Se toca a faixa de outro texto, o player dela abre o sheet.
+  const outraTocando = variante === "sheet" && Boolean(atual) && estado !== "parado" && !carregada
   return (
     <div className="flex flex-col gap-5">
+      {outraTocando && (
+        <div className="pb-1">
+          <PlayerSumario variante="sheet" aoIrAoTexto={fecharSheet} />
+        </div>
+      )}
       {pagina && (
         <div className="pb-1">
           {carregada ? (
