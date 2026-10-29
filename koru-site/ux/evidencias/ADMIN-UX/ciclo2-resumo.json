@@ -1,0 +1,16 @@
+{
+  "data": "2026-10-29",
+  "ambiente": "next dev em :3217, KORU_OFFLINE=1, KORU_SEM_INDICADOR=1 (devIndicators:false), distDir .next/admin, chromium-390",
+  "correcoes": {
+    "foco_texto": "components/admin/docs-editor/folha.module.css: o anel de 2px (tinta, offset 4px) passou da folha para o próprio .ProseMirror (aria-label 'Texto'), que é o elemento focado. Antes o CSS module zerava o outline do elemento e o teste via 0px.",
+    "indicador_dev": "next.config.mjs: KORU_SEM_INDICADOR=1 desliga devIndicators; sem a variável nada muda."
+  },
+  "resultados": {
+    "a11y.spec -g admin (chromium-390)": "48 passed, 0 failed (inclui foco 2px em /admin/texto/livro/01)",
+    "admin.spec -g ADM-03 (chromium-390)": "3 passed (capa, personagem, Banners)",
+    "admin.spec completo (chromium-390)": "43 passed, 2 skipped, 0 failed"
+  },
+  "comando": "KORU_OFFLINE=1 KORU_SEM_INDICADOR=1 NEXT_DIST_DIR=.next/admin npx next dev -p 3217; E2E_BASE_URL=http://localhost:3217 npx playwright test tests/e2e/admin/admin.spec.ts --project=chromium-390 --workers=1",
+  "fora_da_frente": "Alvo do botão 'Oru' em /livro/01 é componente do leitor (frente leitura); não editado aqui. Na varredura a11y -g admin a 390 nesta rodada, 0 falhas.",
+  "estados_vazio_erro_sucesso": "Cobertos por admin.spec (ADM-04 falhas com 1 ação; mobile 390 inteiro), sem conferência visual manual nesta rodada."
+}

@@ -114,6 +114,9 @@ const nextConfig = {
   // Build isolado para medição (PERF-01): NEXT_DIST_DIR=.next/perf não colide
   // com o .next do servidor de desenvolvimento compartilhado.
   distDir: process.env.NEXT_DIST_DIR || ".next",
+  // E2E no next dev: KORU_SEM_INDICADOR=1 tira o indicador do canto, que
+  // cobre links no celular (ADM-03). Sem a variável, o padrão do Next fica.
+  ...(process.env.KORU_SEM_INDICADOR === "1" ? { devIndicators: false } : {}),
   compress: true,
   poweredByHeader: false,
   // Os textos são lidos do disco em tempo de execução (lib/content.ts); o

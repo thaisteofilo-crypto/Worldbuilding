@@ -23,12 +23,12 @@
   word-break: break-word;
 }
 
-/* A11Y-03: o texto editável tira o outline nativo, então a folha mostra
-   o foco no próprio contêiner (2px de tinta, fora do texto). */
-.folha:has(:global(.ProseMirror:focus-visible)),
-.folha:has(:global(.ProseMirror:focus)) {
+/* A11Y-03: o anel de 2px fica no próprio texto editável (o elemento que
+   recebe o foco), em tinta e com folga para não encostar nas letras. */
+.folha :global(.ProseMirror:focus-visible),
+.folha :global(.ProseMirror:focus) {
   outline: 2px solid var(--color-ink);
-  outline-offset: 2px;
+  outline-offset: 4px;
 }
 
 .folha :global(.ProseMirror > * + *) { margin-top: 1lh; }

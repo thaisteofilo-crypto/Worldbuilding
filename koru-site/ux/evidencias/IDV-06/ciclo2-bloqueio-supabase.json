@@ -1,0 +1,8 @@
+{
+  "data": "2026-10-29",
+  "criterio": "IDV-06",
+  "status": "bloqueado por recurso externo",
+  "verificacao": "GET <NEXT_PUBLIC_SUPABASE_URL>/auth/v1/health com curl -m 10: sem resposta (código 000). Host do Supabase inacessível desta máquina.",
+  "consequencia": "Não foi possível criar usuário admin de teste nem rodar slots-admin contra next start com Storage real (bucket banners, .arquivo/, revalidatePublicSite, ?v=updated_at). Nenhum usuário criado, nada a apagar.",
+  "para_desbloquear": "Com Supabase ativo: criar admin descartável via service role, next build + next start com NEXT_DIST_DIR=.next/idv06, E2E_BASE_URL=http://localhost:<porta> npx playwright test slots-admin --project=chromium-390 --workers=1, gravar aqui e apagar o usuário."
+}
