@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Arquivo" }
 
 /*
  * "Arquivo" (ADM-01): tudo o que é raro, numa grade de 4 cartões. Telas
- * irmãs ficam em abas atrás da porta (Imagens: capas/personagens/galeria;
+ * irmãs ficam em abas atrás da porta (Imagens: capas/personagens;
  * Perguntas e cadastros). ADM-03: porta → tipo → item → arquivo.
  */
 export default async function ArquivoPage() {

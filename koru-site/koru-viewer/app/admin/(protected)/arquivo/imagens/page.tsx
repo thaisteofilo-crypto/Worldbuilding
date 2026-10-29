@@ -8,10 +8,11 @@ import { Voltar } from "@/components/admin/voltar"
 
 export const metadata: Metadata = { title: "Imagens" }
 
-const USOS: UsoImagem[] = ["capa", "personagem", "galeria"]
+// A galeria saiu do site (decisão da autora): só capas e personagens aqui.
+const USOS: UsoImagem[] = ["capa", "personagem"]
 
 /*
- * Imagens (ADM-01/ADM-03): uma porta para capas, personagens e galeria. As
+ * Imagens (ADM-01/ADM-03): uma porta para capas e personagens. As
  * imagens de cada área do site são os Banners, um cartão próprio de Arquivo
  * (sem aba repetida aqui). As abas são âncoras na mesma página, então trocar
  * custa Arquivo → Imagens → item → arquivo (4 toques); rolar não conta.
@@ -39,14 +40,14 @@ export default async function ImagensIndice() {
       {grupos.map(({ uso, itens }) => (
         <section key={uso} id={`img-${uso}`} aria-labelledby={`img-${uso}-t`} className="flex scroll-mt-20 flex-col gap-4">
           <h2 id={`img-${uso}-t`} className="font-serif text-obra font-bold">
-            <Link href={`/admin/arquivo/imagens/${uso}`} className="underline-offset-4 hover:underline">
+            <Link href={`/admin/arquivo/imagens/${uso}`} className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
               {TITULO_USO[uso]}
             </Link>
           </h2>
-          {itens.length === 0 && uso !== "galeria" ? (
+          {itens.length === 0 ? (
             <p className="text-ui">Nada para mostrar aqui ainda.</p>
           ) : (
-            <GradeImagens uso={uso} itens={itens} permitirNova={uso === "galeria"} />
+            <GradeImagens uso={uso} itens={itens} />
           )}
         </section>
       ))}

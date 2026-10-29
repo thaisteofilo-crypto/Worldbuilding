@@ -61,8 +61,6 @@
     ".next/rev-mun02/dev/types/**/*.ts",
     ".next/revperf/types/**/*.ts",
     ".next/revperf/dev/types/**/*.ts",
-    ".next/admin/types/**/*.ts",
-    ".next/admin/dev/types/**/*.ts",
     ".next/rev-perf03/types/**/*.ts",
     ".next/rev-perf03/dev/types/**/*.ts"
   ],

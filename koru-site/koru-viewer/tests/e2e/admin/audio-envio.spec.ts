@@ -35,7 +35,8 @@ for (const caso of CASOS) {
     await expect(input).toHaveCount(1, { timeout: 60000 })
     // Antes da hidratação o onChange ainda não existe: escolhe de novo até o aviso.
     const alerta = page.getByRole("alert").filter({ hasText: NAO_E_AUDIO })
-    const reagiu = page.locator('[data-slot="estado-audio"], [role="alert"]')
+    // O anunciador de rota do Next também é role=alert (vazio): só conta reação com texto.
+    const reagiu = page.locator('[data-slot="estado-audio"], [role="alert"]').filter({ hasText: /\S/ })
     await expect(async () => {
       await input.setInputFiles(caso.arquivo)
       await expect(reagiu.first()).toBeVisible({ timeout: 4000 })

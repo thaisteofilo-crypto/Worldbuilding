@@ -38,11 +38,14 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
   const espacos = await page.locator('[data-slot="alt-slot"]').count()
   const campo = cartao.locator('[data-slot="alt-slot"]')
   await expect(campo).toBeVisible()
-  await campo.fill("Faixa de luz dourada vinda do teto do Akwu")
+  // Valor novo a cada execução: o servidor de dev guarda o alt anterior na memória e,
+  // sem mudança, o campo não salva (nem mostra "Descrição salva.").
+  const ALT = `Faixa de luz dourada vinda do teto do Akwu (${Date.now() % 100000})`
+  await campo.fill(ALT)
   await campo.press("Enter")
   await expect(page.getByText("Descrição salva.")).toBeVisible({ timeout: 60_000 })
   await page.reload({ timeout: 150_000 })
-  await expect(page.locator("li[data-banner='slot-livro'] [data-slot='alt-slot']")).toHaveValue("Faixa de luz dourada vinda do teto do Akwu", { timeout: 60_000 })
+  await expect(page.locator("li[data-banner='slot-livro'] [data-slot='alt-slot']")).toHaveValue(ALT, { timeout: 60_000 })
 
   const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")
   fs.mkdirSync(dir, { recursive: true })

@@ -21,6 +21,8 @@ export default async function ImagensPage({ params }: Props) {
   if (!ehUso(uso)) notFound()
   // As imagens da home são os Banners (um cartão de Arquivo, ADM-01).
   if (uso === "home") permanentRedirect("/admin/arquivo/banners")
+  // A galeria saiu do site (decisão da autora): nada a trocar aqui.
+  if (uso === "galeria") permanentRedirect("/admin/arquivo/imagens")
   const itens = await itensDe(uso)
 
   return (
@@ -31,10 +33,10 @@ export default async function ImagensPage({ params }: Props) {
         <h1 className="font-serif text-title font-medium md:text-title-lg">{TITULO_USO[uso]}</h1>
         <p className="mt-2 text-ui">Toque numa imagem para trocar. Sem imagem, o site usa a capa gerada.</p>
       </div>
-      {itens.length === 0 && uso !== "galeria" ? (
+      {itens.length === 0 ? (
         <p className="text-ui">Nada para mostrar aqui ainda.</p>
       ) : (
-        <GradeImagens uso={uso} itens={itens} permitirNova={uso === "galeria"} />
+        <GradeImagens uso={uso} itens={itens} />
       )}
     </div>
   )

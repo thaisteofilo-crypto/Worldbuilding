@@ -158,8 +158,8 @@ export function GradeImagens({ uso, itens, permitirNova = false }: { uso: UsoIma
             </label>
             {item.alt !== undefined && <CampoAlt uso={uso} chave={item.chave} inicial={item.alt} />}
             {previa && (
-              <Button variant="secundaria" size="compacto" className="self-start" onClick={() => tirar(item.chave)}>
-                Arquivar imagem
+              <Button variant="secundaria" size="compacto" className="max-w-full self-start" onClick={() => tirar(item.chave)}>
+                Remover
               </Button>
             )}
           </li>

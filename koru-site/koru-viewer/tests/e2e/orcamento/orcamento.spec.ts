@@ -522,7 +522,7 @@ test.describe("Admin", () => {
   for (const [uso, rotulo] of [
     ["capa", "Capas dos textos"],
     ["personagem", "Personagens"],
-    ["galeria", "Galeria"],
+    // Galeria: fora do site e do admin (decisão da autora).
     // "home" mora em Arquivo → Banners: medido em 4 toques no teste ADM-03
     // de tests/e2e/admin/admin.spec.ts ("imagem da home (Banners)").
   ] as const) {

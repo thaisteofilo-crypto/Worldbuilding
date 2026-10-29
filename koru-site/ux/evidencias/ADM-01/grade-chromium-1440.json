@@ -1,0 +1,30 @@
+{
+  "nav": [
+    "/admin",
+    "/admin/leitoras",
+    "/admin/arquivo"
+  ],
+  "atalhosNaEntrada": [],
+  "grade": [
+    {
+      "texto": "Imagens",
+      "href": "/admin/arquivo/imagens"
+    },
+    {
+      "texto": "Banners",
+      "href": "/admin/arquivo/banners"
+    },
+    {
+      "texto": "Perguntas e cadastros",
+      "href": "/admin/arquivo/conversas"
+    },
+    {
+      "texto": "Configurações",
+      "href": "/admin/arquivo/configuracoes"
+    }
+  ],
+  "repetidos": [],
+  "naNav": [],
+  "foraDeArquivo": [],
+  "bannersEmImagens": 0
+}

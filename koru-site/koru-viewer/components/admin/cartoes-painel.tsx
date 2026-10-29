@@ -14,7 +14,7 @@ export function CartoesArquivo({ perguntasPendentes }: { perguntasPendentes: num
       href: "/admin/arquivo/imagens",
       Icone: ImagesIcon,
       titulo: "Imagens",
-      legenda: "Capas dos textos, retratos dos personagens e galeria",
+      legenda: "Capas dos textos e retratos dos personagens",
     },
     {
       href: "/admin/arquivo/banners",

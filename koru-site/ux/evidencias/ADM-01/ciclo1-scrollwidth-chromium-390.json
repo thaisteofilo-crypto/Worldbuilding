@@ -1,6 +1,6 @@
 {
-  "base": "http://localhost:3461",
-  "telas": 30,
+  "base": "http://localhost:3297",
+  "telas": 28,
   "comRolagem": [],
   "medidas": [
     {
@@ -50,11 +50,6 @@
     },
     {
       "rota": "/admin/arquivo/imagens/personagem",
-      "largura": 320,
-      "excessoPx": 0
-    },
-    {
-      "rota": "/admin/arquivo/imagens/galeria",
       "largura": 320,
       "excessoPx": 0
     },
@@ -125,11 +120,6 @@
     },
     {
       "rota": "/admin/arquivo/imagens/personagem",
-      "largura": 390,
-      "excessoPx": 0
-    },
-    {
-      "rota": "/admin/arquivo/imagens/galeria",
       "largura": 390,
       "excessoPx": 0
     },

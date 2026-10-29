@@ -1,0 +1,19 @@
+{
+  "termos": "/\\b(slug|bucket|RLS|revalidate|token|site_content|supabase|cron|SQL|JSON|webhook|endpoint|deploy|cache|API|chave da IA|dashboard|draft|published|upload|settings)\\b\\b/i",
+  "achados": {
+    "/admin": [],
+    "/admin/texto/novo": [],
+    "/admin/texto/livro/01": [],
+    "/admin/leitoras": [],
+    "/admin/leitoras?periodo=hoje": [],
+    "/admin/leitoras/contos/amara?periodo=7d": [],
+    "/admin/arquivo": [],
+    "/admin/arquivo/imagens": [],
+    "/admin/arquivo/imagens/capa": [],
+    "/admin/arquivo/imagens/personagem": [],
+    "/admin/arquivo/banners": [],
+    "/admin/arquivo/conversas": [],
+    "/admin/arquivo/cadastros": [],
+    "/admin/arquivo/configuracoes": []
+  }
+}

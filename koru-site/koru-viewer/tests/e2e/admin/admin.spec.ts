@@ -26,7 +26,6 @@ const ROTAS_ADMIN = [
   "/admin/arquivo/imagens",
   "/admin/arquivo/imagens/capa",
   "/admin/arquivo/imagens/personagem",
-  "/admin/arquivo/imagens/galeria",
   "/admin/arquivo/banners",
   "/admin/arquivo/conversas",
   "/admin/arquivo/cadastros",
@@ -612,9 +611,9 @@ test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
       const item = page.locator(`li:has(input[id^="img-${uso}-"])`).nth(indice)
       await item.locator("input[type=file]").setInputFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
       await expect(page.getByText("Imagem trocada.")).toBeVisible({ timeout: 30_000 })
-      await item.getByRole("button", { name: "Arquivar imagem" }).click()
+      await item.getByRole("button", { name: "Remover" }).click()
       await expect(page.getByText("Imagem arquivada. Volta a capa gerada.")).toBeVisible()
-      await expect(item.getByRole("button", { name: "Arquivar imagem" })).toHaveCount(0)
+      await expect(item.getByRole("button", { name: "Remover" })).toHaveCount(0)
       await desfazerDoAviso(page, "Imagem arquivada").click()
       // Offline não há URL pública: a grade volta ao que o servidor diz.
       await expect(page.getByText("Desfeito.")).toBeVisible()
@@ -716,7 +715,7 @@ test.describe("ADM-03 · trocar imagem em até 4 toques", () => {
   for (const [uso, rotulo] of [
     ["capa", "Capas dos textos"],
     ["personagem", "Personagens"],
-    ["galeria", "Galeria"],
+    // Galeria: fora do site e do admin (decisão da autora).
   ] as const) {
     test(`${uso} (tarefa 21)`, async ({ page }) => {
       await page.goto("/admin")

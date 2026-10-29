@@ -52,7 +52,7 @@ const HOME = [
   { chave: "slot-contos", titulo: "Abertura dos Contos", cores: CORES_OBRA.mundo },
   { chave: "slot-mundo", titulo: "Abertura do Mundo", cores: CORES_OBRA.mundo },
   { chave: "slot-entrar", titulo: "Tela de entrar", cores: CORES_OBRA.biblia },
-  { chave: "slot-vazio", titulo: "Galeria vazia", cores: CORES_OBRA.biblia },
+  { chave: "slot-vazio", titulo: "Aviso de lista vazia", cores: CORES_OBRA.biblia },
   { chave: "slot-nao-encontrado", titulo: "Página não encontrada", cores: CORES_OBRA.biblia },
   { chave: "slot-manutencao", titulo: "Manutenção", cores: CORES_OBRA.biblia },
 ] as const
