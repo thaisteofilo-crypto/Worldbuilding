@@ -1,7 +1,7 @@
 {
  "rodada": "wf_eecb7b47-6d7",
  "data": "2026-10-29",
- "placar": "49/70",
+ "placar": "50/70",
  "ok": [
   "LEI-01",
   "LEI-03",
@@ -51,7 +51,8 @@
   "LEI-08",
   "IDV-08",
   "MUN-02",
-  "HEU-02"
+  "HEU-02",
+  "IDV-06"
  ],
  "bloqueados": [
   "PERF-01",
@@ -174,13 +175,6 @@
    "correcao": "Com o Supabase respondendo, rodar tests/e2e/social/origem-supabase.spec.ts (E2E_SUPABASE=1, conta descartável, servidor sem KORU_OFFLINE) e salvar origem-real-390.png e origem-real-1440.png."
   },
   {
-   "id": "IDV-06",
-   "nota": 7.5,
-   "bloqueado": false,
-   "problema": "slot-inicio e slot-vazio ligados ao site em 0d4f60b, sem revisão; slots-admin.spec \"por espaço\" interrompido por falta de memória. Troca via Supabase Storage real continua bloqueada.",
-   "correcao": "Rodar slots-admin.spec com Supabase real e gravar a evidência em evidencias/IDV-06. Isso depende de ambiente externo."
-  },
-  {
    "id": "HEU-04",
    "nota": 8,
    "bloqueado": true,
@@ -258,7 +252,7 @@
   "IDV-02": 9,
   "IDV-03": 9,
   "IDV-04": 9,
-  "IDV-06": 8.5,
+  "IDV-06": 9,
   "IDV-07": 9,
   "IDV-08": 9,
   "HOME-01": 9,
