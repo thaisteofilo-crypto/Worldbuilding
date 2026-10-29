@@ -1,0 +1,50 @@
+{
+  "quando": "2026-10-29T12:45:03.578Z",
+  "base": "http://localhost:3297",
+  "resultado": [
+    {
+      "componente": "marca",
+      "leitor": "/",
+      "admin": "/admin",
+      "limite": "< 0,1% de pixels",
+      "igual": true
+    },
+    {
+      "componente": "botao-primario",
+      "leitor": "/entrar",
+      "admin": "/admin/texto/novo",
+      "limite": "< 0,1% de pixels",
+      "igual": true
+    },
+    {
+      "componente": "botao-secundario",
+      "leitor": "/entrar",
+      "admin": "/admin/texto/livro/01",
+      "limite": "< 0,1% de pixels",
+      "igual": true
+    },
+    {
+      "componente": "campo",
+      "leitor": "/entrar",
+      "admin": "/admin/texto/novo",
+      "limite": "< 0,1% de pixels",
+      "igual": true
+    },
+    {
+      "componente": "barra-do-header",
+      "leitor": {
+        "altura": 56,
+        "fio": "1px solid rgb(0, 0, 0)",
+        "fundo": "rgb(249, 249, 247)",
+        "posicao": "sticky"
+      },
+      "admin": {
+        "altura": 56,
+        "fio": "1px solid rgb(0, 0, 0)",
+        "fundo": "rgb(249, 249, 247)",
+        "posicao": "sticky"
+      },
+      "igual": true
+    }
+  ]
+}

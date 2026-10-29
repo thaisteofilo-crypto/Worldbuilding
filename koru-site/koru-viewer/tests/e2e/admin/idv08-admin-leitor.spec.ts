@@ -65,6 +65,12 @@ async function amostra(alvo: Locator, o: { texto?: string; largura?: number; cam
   }, o)
 }
 
+/** Recorte no pixel inteiro (no celular, dpr 3, a caixa do elemento cai em fração de pixel). */
+async function recorte(alvo: Locator) {
+  const r = (await alvo.boundingBox())!
+  return { x: Math.round(r.x), y: Math.round(r.y), width: Math.round(r.width), height: Math.round(r.height) }
+}
+
 interface Par {
   nome: string
   leitor: { rota: string; alvo: (p: Page) => Locator }
@@ -133,13 +139,13 @@ test.describe("IDV-08 · leitor × admin: mesmo componente, mesmo pixel", () => 
       const ref = info.snapshotPath(arquivo, { kind: "screenshot" })
       fs.mkdirSync(path.dirname(ref), { recursive: true })
       // O leitor é a fonte: a referência é regravada a cada execução.
-      fs.writeFileSync(ref, await doLeitor.screenshot({ animations: "disabled", scale: "css" }))
+      fs.writeFileSync(ref, await page.screenshot({ animations: "disabled", scale: "css", clip: await recorte(doLeitor) }))
 
       await preparar(page, par.admin.rota)
       const doAdmin = par.admin.alvo(page)
       await expect(doAdmin).toBeVisible()
       await amostra(doAdmin, par.o)
-      await expect(doAdmin, `${par.nome}: admin × leitor`).toHaveScreenshot(arquivo, OPCOES)
+      await expect(page, `${par.nome}: admin × leitor`).toHaveScreenshot(arquivo, { ...OPCOES, clip: await recorte(doAdmin) })
       resultado.push({ componente: par.nome, leitor: par.leitor.rota, admin: par.admin.rota, limite: "< 0,1% de pixels", igual: true })
     }
 
