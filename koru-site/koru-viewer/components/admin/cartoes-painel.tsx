@@ -1,10 +1,10 @@
 import Link from "next/link"
-import { ChatsIcon, GearIcon, ImageSquareIcon, ImagesIcon } from "@phosphor-icons/react/dist/ssr"
+import { ChatsIcon, GearIcon, ImagesIcon } from "@phosphor-icons/react/dist/ssr"
 
 /*
  * Grade de cartões de Arquivo (ADM-01): tudo o que é raro mora aqui, uma
  * porta por área, sem repetir a navegação nem a entrada (Textos fica na
- * entrada). Banners é um cartão próprio e não aparece de novo em Imagens.
+ * entrada). Banners fica aberto logo abaixo da grade (IDV-06), sem cartão.
  * O cartão inteiro é o link (alvo ≥ 44px).
  */
 
@@ -15,12 +15,6 @@ export function CartoesArquivo({ perguntasPendentes }: { perguntasPendentes: num
       Icone: ImagesIcon,
       titulo: "Imagens",
       legenda: "Capas dos textos e retratos dos personagens",
-    },
-    {
-      href: "/admin/arquivo/banners",
-      Icone: ImageSquareIcon,
-      titulo: "Banners",
-      legenda: "A imagem de cada área do site, da página inicial às telas de aviso",
     },
     {
       href: "/admin/arquivo/conversas",
@@ -38,7 +32,7 @@ export function CartoesArquivo({ perguntasPendentes }: { perguntasPendentes: num
   ]
 
   return (
-    <ul className="grid grid-cols-1 gap-3 min-[480px]:grid-cols-2" aria-label="Seções do Arquivo">
+    <ul className="grid grid-cols-1 gap-3 min-[480px]:grid-cols-2 md:grid-cols-3" aria-label="Seções do Arquivo">
       {cartoes.map(({ href, Icone, titulo, legenda, nota }) => (
         <li key={titulo}>
           <Link

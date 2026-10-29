@@ -1,30 +1,30 @@
 {
-  "base": "http://localhost:3297",
-  "totalMs": 3627,
+  "base": "http://localhost:3298",
+  "totalMs": 3963,
   "linhas": {
     "banco_fora": {
       "texto": "O banco de dados não está respondendo. As leitoras estão vendo a página de manutenção.\n\nAbrir o painel do banco",
       "acao": "Abrir o painel do banco",
       "href": "https://supabase.com/dashboard/projects",
-      "ms": 815
+      "ms": 955
     },
     "keepalive_atrasado": {
       "texto": "O sinal diário que mantém o banco acordado não roda desde ontem. Ele pode pausar.\n\nVer o sinal diário",
       "acao": "Ver o sinal diário",
       "href": "https://github.com/thaisteofilo-crypto/Worldbuilding/actions",
-      "ms": 859
+      "ms": 646
     },
     "falha_audio": {
       "texto": "Um envio de áudio falhou desde ontem.\n\nEnviar de novo",
       "acao": "Enviar de novo",
       "href": "/admin",
-      "ms": 643
+      "ms": 938
     },
     "violacao_csp": {
       "texto": "O navegador bloqueou um recurso do site hoje.\n\nVer o que foi bloqueado",
       "acao": "Ver o que foi bloqueado",
       "href": "https://vercel.com/dashboard",
-      "ms": 775
+      "ms": 785
     }
   },
   "semFalhaSimulada": "Tudo no ar"

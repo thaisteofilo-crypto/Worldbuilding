@@ -523,13 +523,11 @@ test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
     await page.getByRole("button", { name: "Desfazer" }).click()
     await expect(page.getByText("Desfeito.")).toBeVisible()
 
-    // 4) Imagem da home: Arquivo → Banners → Trocar → escolher o arquivo (4º toque).
+    // 4) Imagem da home: Arquivo → Trocar (Banners fica aberto em Arquivo) → escolher o arquivo (3º toque).
     await page.goto("/admin")
     r = await countTaps(page, async (t) => {
       await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
       await page.waitForURL(/\/admin\/arquivo$/)
-      await t.tocar(page.getByRole("link", { name: /^Banners/ }))
-      await page.waitForURL(/\/admin\/arquivo\/banners$/)
       const escolha = page.waitForEvent("filechooser")
       await t.tocar(
         page.locator("li", { has: page.getByRole("heading", { name: "Cartão do Livro" }) }).getByRole("button", { name: /Trocar imagem|Enviar imagem/ })
@@ -601,7 +599,7 @@ const PROJETOS = ["chromium-390", "chromium-1440", "webkit-390", "webkit-1440"]
 
 test.describe("HEU-03 · arquivar → aviso → Desfazer em cada tipo", () => {
   // As imagens da home moraram para Arquivo → Banners: coberto pelo teste
-  // "ADM-03: imagem da home (Banners) em 4 toques ..., com Desfazer" deste arquivo.
+  // "ADM-03 / IDV-06: imagem da home (Banners) em 3 toques ..." deste arquivo.
   for (const uso of ["capa", "personagem"] as const) {
     test(`imagem (${uso}): Arquivar e Desfazer devolve`, async ({ page }, info) => {
       test.setTimeout(90_000)
@@ -767,7 +765,7 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
     const repetidos = hrefs.filter((h, i) => hrefs.indexOf(h) !== i)
     const naNav = hrefs.filter((h) => h !== "/admin" && nav.includes(h))
     const foraDeArquivo = hrefs.filter((h) => h.startsWith("/admin") && !h.startsWith("/admin/arquivo"))
-    // Banners é cartão de Arquivo e não reaparece como aba de Imagens.
+    // Banners fica aberto na própria tela de Arquivo e não reaparece em Imagens.
     await page.goto("/admin/arquivo/imagens")
     const bannersEmImagens = await page.locator("main a[href='/admin/arquivo/banners']").count()
     gravar("ADM-01", `grade-${info.project.name}.json`, { nav, atalhosNaEntrada, grade, repetidos, naNav, foraDeArquivo, bannersEmImagens })
@@ -778,18 +776,18 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
     expect(foraDeArquivo).toEqual([])
     // O endereço antigo leva para dentro de Arquivo.
     await page.goto("/admin/banners")
-    await page.waitForURL(/\/admin\/arquivo\/banners$/)
-    await expect(page.getByRole("heading", { name: "Banners", level: 1 })).toBeVisible()
+    await page.waitForURL(/\/admin\/arquivo#banners$/)
+    await expect(page.getByRole("heading", { name: "Banners", level: 2 })).toBeVisible()
+    await page.goto("/admin/arquivo/banners")
+    await page.waitForURL(/\/admin\/arquivo#banners$/)
   })
 
-  test("ADM-03: imagem da home (Banners) em 4 toques: Arquivo → Banners → Trocar → arquivo, com Desfazer", async ({ page }, info) => {
+  test("ADM-03 / IDV-06: imagem da home (Banners) em 3 toques a partir da entrada: Arquivo → Trocar → arquivo, com Desfazer", async ({ page }, info) => {
     await page.goto("/admin")
     const nav = page.getByRole("navigation", { name: "Admin" })
     const { toques: t0 } = await countTaps(page, async (t) => {
       await t.tocar(nav.getByRole("link", { name: "Arquivo" }))
       await page.waitForURL(/\/admin\/arquivo$/)
-      await t.tocar(page.getByRole("link", { name: /^Banners/ }))
-      await page.waitForURL(/\/admin\/arquivo\/banners$/)
       const escolha = page.waitForEvent("filechooser")
       await t.tocar(
         page.locator("li", { has: page.getByRole("heading", { name: "Cartão do Livro" }) }).getByRole("button", { name: /Trocar imagem|Enviar imagem/ })
@@ -797,13 +795,13 @@ test.describe("Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão", () =>
       await (await escolha).setFiles({ name: "nova.png", mimeType: "image/png", buffer: PNG })
     })
     const toques = t0 + 1 // escolher o arquivo no seletor do sistema
-    expect(toques).toBeLessThanOrEqual(4)
+    expect(toques).toBeLessThanOrEqual(3)
     // A aba "Ativa" de Arquivo continua acesa: é a mesma porta.
     await expect(nav.getByRole("link", { name: "Arquivo" })).toHaveAttribute("aria-current", "page")
     await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 30_000 })
     fs.mkdirSync(path.join(EVID, "ADM-03"), { recursive: true })
     await page.screenshot({ path: path.join(EVID, "ADM-03", `banners-em-arquivo-${info.project.name}.png`) })
-    gravar("ADM-03", `banners-em-arquivo-${info.project.name}.json`, { caminho: "Arquivo → Banners → Trocar → arquivo", toques })
+    gravar("ADM-03", `banners-em-arquivo-${info.project.name}.json`, { inicio: "/admin (entrada)", caminho: "Arquivo → Trocar imagem → arquivo", toques })
   })
 
   test("ADM-06: varredura de jargão técnico no texto visível de todas as telas do admin", async ({ page }, info) => {

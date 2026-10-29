@@ -1,6 +1,6 @@
 import { permanentRedirect } from "next/navigation"
 
-/* Banners mudou para dentro de Arquivo → Imagens (ADM-01/ADM-03). */
+/* Banners mudou para dentro de Arquivo (ADM-01, IDV-06). */
 export default function BannersAntigo() {
-  permanentRedirect("/admin/arquivo/banners")
+  permanentRedirect("/admin/arquivo#banners")
 }

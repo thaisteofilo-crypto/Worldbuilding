@@ -20,7 +20,7 @@ export default async function ImagensPage({ params }: Props) {
   const { uso } = await params
   if (!ehUso(uso)) notFound()
   // As imagens da home são os Banners (um cartão de Arquivo, ADM-01).
-  if (uso === "home") permanentRedirect("/admin/arquivo/banners")
+  if (uso === "home") permanentRedirect("/admin/arquivo#banners")
   // A galeria saiu do site (decisão da autora): nada a trocar aqui.
   if (uso === "galeria") permanentRedirect("/admin/arquivo/imagens")
   const itens = await itensDe(uso)

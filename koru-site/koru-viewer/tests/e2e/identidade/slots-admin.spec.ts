@@ -7,8 +7,9 @@ import { countTaps } from "../_helpers/count-taps"
 
 /*
  * IDV-06 (admin): a autora troca a imagem de um espaço `slot-*` em ≤3 toques
- * a partir de Arquivo (cartão Banners → "Trocar/Enviar imagem" do espaço →
- * arquivo) e edita o alt do espaço no mesmo cartão. Offline (KORU_OFFLINE=1,
+ * a partir da ENTRADA do admin (/admin): porta Arquivo → "Trocar/Enviar
+ * imagem" do espaço (Banners fica aberto na tela de Arquivo) → arquivo. E
+ * edita o alt do espaço no mesmo cartão. Offline (KORU_OFFLINE=1,
  * só em `next dev`): o admin abre sem sessão e grava só na memória, então
  * não precisa de usuário do Supabase.
  * Grava o resumo em ../ux/evidencias/IDV-06/<projeto>_admin-slot.json.
@@ -22,10 +23,10 @@ const PNG = Buffer.from(
 
 test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, info) => {
   test.setTimeout(240_000)
-  await page.goto("/admin/arquivo", { timeout: 150_000 })
+  await page.goto("/admin", { timeout: 150_000 })
   const cartao = page.locator("li[data-banner='slot-livro']")
   const { toques } = await countTaps(page, async (t) => {
-    await t.tocar(page.getByRole("link", { name: /Banners/ }).first())
+    await t.tocar(page.getByRole("navigation", { name: "Admin" }).getByRole("link", { name: "Arquivo" }))
     await expect(cartao).toBeVisible({ timeout: 150_000 })
     const escolha = page.waitForEvent("filechooser")
     await t.tocar(cartao.getByRole("button", { name: /(Trocar|Enviar) imagem/ }))
@@ -52,7 +53,7 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
   await page.screenshot({ path: path.join(dir, `ciclo1-${info.project.name}_admin-banners.png`) })
   fs.writeFileSync(
     path.join(dir, `${info.project.name}_admin-slot.json`),
-    JSON.stringify({ quando: new Date().toISOString(), tela: "/admin/arquivo → Banners", toques: total, espacosComAlt: espacos, altPersistido: true }, null, 2) + "\n"
+    JSON.stringify({ quando: new Date().toISOString(), tela: "/admin → Arquivo (Banners abertos) → Trocar → arquivo", toques: total, espacosComAlt: espacos, altPersistido: true }, null, 2) + "\n"
   )
   expect(total).toBeLessThanOrEqual(3)
   expect(espacos).toBe(8)
@@ -70,10 +71,10 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
 test("IDV-06 a troca no admin aparece no site (slot-entrar), com alt e CLS 0", async ({ page, request }, info) => {
   test.setTimeout(300_000)
   const ALT = "Luz dourada caindo do teto do Akwu"
-  await page.goto("/admin/arquivo", { timeout: 150_000 })
+  await page.goto("/admin", { timeout: 150_000 })
   const cartao = page.locator("li[data-banner='slot-entrar']")
   const { toques } = await countTaps(page, async (t) => {
-    await t.tocar(page.getByRole("link", { name: /Banners/ }).first())
+    await t.tocar(page.getByRole("navigation", { name: "Admin" }).getByRole("link", { name: "Arquivo" }))
     await expect(cartao).toBeVisible({ timeout: 150_000 })
     const escolha = page.waitForEvent("filechooser")
     await t.tocar(cartao.getByRole("button", { name: /(Trocar|Enviar) imagem/ }))
@@ -123,4 +124,123 @@ test("IDV-06 a troca no admin aparece no site (slot-entrar), com alt e CLS 0", a
   }
   await page.goto("/entrar", { timeout: 150_000 })
   await expect(page.locator("[data-slot='ilustracao'][data-nome='entrar']")).toHaveAttribute("data-vazio", "true")
+})
+
+/*
+ * IDV-06 por espaço (frente admin, ciclo 3): para cada espaço listado na
+ * rubrica, (1) o site sem imagem mostra o placeholder (sem <img>), (2) a
+ * troca a partir da entrada do admin conta os toques (Arquivo → Trocar →
+ * arquivo), (3) o site mostra a imagem nova com o alt do espaço, proporção
+ * fixa e CLS 0, (4) a imagem sai e o placeholder volta. O espaço que ainda
+ * não tem leitor no site (ou que não lê a imagem) fica registrado como tal,
+ * sem falhar o teste: é dado para a frente dona da tela.
+ * Grava ../ux/evidencias/IDV-06/admin-c3-<projeto>_por-espaco.json.
+ */
+const ESPACOS = [
+  { chave: "slot-inicio", tela: "/", alvo: "[data-slot='ilustracao'][data-nome='inicio'], [data-slot-banner='slot-inicio']" },
+  { chave: "slot-livro", tela: "/livro/01", alvo: "[data-slot='capa-leitura'][data-nome='livro']" },
+  { chave: "slot-contos", tela: "/contos/amara", alvo: "[data-slot='capa-leitura'][data-nome='contos']" },
+  { chave: "slot-mundo", tela: "/mundo", alvo: "[data-slot='ilustracao'][data-nome='mundo']" },
+  { chave: "slot-vazio", tela: "/perguntas-ao-mundo", alvo: "[data-slot='ilustracao'][data-nome='vazio']" },
+  { chave: "slot-nao-encontrado", tela: "/livro/nao-existe-idv06", alvo: "[data-slot='ilustracao'][data-nome='nao-encontrado']" },
+  { chave: "slot-manutencao", tela: "/manutencao", alvo: "[data-slot='ilustracao'][data-nome='manutencao']" },
+  { chave: "slot-entrar", tela: "/entrar", alvo: "[data-slot='ilustracao'][data-nome='entrar']" },
+] as const
+
+test("IDV-06 por espaço: placeholder, toques da troca a partir da entrada, imagem no site com alt e CLS", async ({ page, request }, info) => {
+  test.setTimeout(1_200_000)
+  await page.addInitScript(() => {
+    const w = window as unknown as { __cls: number }
+    w.__cls = 0
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries() as unknown as { value: number; hadRecentInput: boolean }[]) if (!e.hadRecentInput) w.__cls += e.value
+    }).observe({ type: "layout-shift", buffered: true })
+  })
+  const limpar = async (chave: string) => {
+    await request.delete("/api/admin/imagens", { data: { uso: "home", chave } }).catch(() => undefined)
+    await request.put("/api/admin/imagens", { data: { uso: "home", chave, alt: "" } }).catch(() => undefined)
+  }
+  const ler = async (alvo: string) => {
+    const el = page.locator(alvo).first()
+    const existe = (await el.count()) > 0
+    if (!existe) return { existe, imgs: 0, src: null as string | null, alt: null as string | null, proporcao: null as string | null }
+    const img = el.locator("img").first()
+    const imgs = await el.locator("img").count()
+    return {
+      existe,
+      imgs,
+      src: imgs ? ((await img.getAttribute("src")) ?? "").slice(0, 22) : null,
+      alt: imgs ? await img.getAttribute("alt") : null,
+      proporcao: await el.evaluate((n) => getComputedStyle(n).aspectRatio),
+    }
+  }
+  const saida: Record<string, unknown>[] = []
+  for (const e of ESPACOS) {
+    await limpar(e.chave)
+    await page.goto(e.tela, { timeout: 150_000 })
+    await page.waitForLoadState("load")
+    const antes = await ler(e.alvo)
+
+    await page.goto("/admin", { timeout: 150_000 })
+    const cartao = page.locator(`li[data-banner='${e.chave}']`)
+    const { toques } = await countTaps(page, async (t) => {
+      await t.tocar(page.getByRole("navigation", { name: "Admin" }).getByRole("link", { name: "Arquivo" }))
+      await expect(cartao).toBeVisible({ timeout: 150_000 })
+      const escolha = page.waitForEvent("filechooser")
+      await t.tocar(cartao.getByRole("button", { name: /(Trocar|Enviar) imagem/ }))
+      ;(await escolha).setFiles({ name: `${e.chave}.png`, mimeType: "image/png", buffer: PNG })
+    })
+    await expect(page.getByText("Banner trocado.").last()).toBeVisible({ timeout: 60_000 })
+    const ALT = `Teste IDV-06 ${e.chave}`
+    const campo = cartao.locator('[data-slot="alt-slot"]')
+    await campo.fill(ALT)
+    await campo.press("Enter")
+    await expect(page.getByText("Descrição salva.").last()).toBeVisible({ timeout: 60_000 })
+
+    let depois: Awaited<ReturnType<typeof ler>>
+    let cls = 0
+    try {
+      await page.goto(e.tela, { timeout: 150_000 })
+      await page.waitForLoadState("load")
+      await page.locator(e.alvo).first().locator("img[src^='data:image/png']").waitFor({ timeout: 15_000 }).catch(() => undefined)
+      await page.waitForTimeout(1200)
+      depois = await ler(e.alvo)
+      cls = await page.evaluate(() => (window as unknown as { __cls: number }).__cls)
+    } finally {
+      await limpar(e.chave)
+    }
+    await page.goto(e.tela, { timeout: 150_000 })
+    const volta = await ler(e.alvo)
+
+    saida.push({
+      espaco: e.chave,
+      tela: e.tela,
+      toquesDesdeAEntrada: toques + 1,
+      espacoNaTela: antes.existe,
+      placeholderSemImagem: antes.existe && antes.imgs === 0,
+      imagemNoSite: depois.src?.startsWith("data:image/png") ?? false,
+      altNoSite: depois.alt,
+      altCorreto: depois.alt === ALT,
+      proporcao: depois.proporcao,
+      cls: Number(cls.toFixed(4)),
+      placeholderDepoisDeRemover: volta.existe && volta.imgs === 0,
+    })
+    expect(toques + 1, e.chave).toBeLessThanOrEqual(3)
+  }
+
+  const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")
+  fs.mkdirSync(dir, { recursive: true })
+  fs.writeFileSync(
+    path.join(dir, `admin-c3-${info.project.name}_por-espaco.json`),
+    JSON.stringify(
+      {
+        quando: new Date().toISOString(),
+        modo: "KORU_OFFLINE=1 (memória do servidor no lugar do Storage)",
+        caminho: "/admin → Arquivo → Trocar imagem do espaço → arquivo",
+        espacos: saida,
+      },
+      null,
+      2
+    ) + "\n"
+  )
 })
