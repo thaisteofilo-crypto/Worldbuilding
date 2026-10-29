@@ -13,6 +13,7 @@
     "test:e2e": "playwright test",
     "test:db": "supabase test db",
     "test:grafismo": "jiti scripts/teste-grafismo.mts && jiti scripts/relatorio-delta-e.mts",
+    "test:cn": "jiti scripts/teste-cn.mts",
     "analyze": "ANALYZE=true next build --webpack",
     "knip": "knip",
     "cores": "node scripts/gerar-cores.mjs",

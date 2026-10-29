@@ -18,6 +18,7 @@
  */
 
 import * as React from "react"
+import dynamic from "next/dynamic"
 import { createPortal } from "react-dom"
 
 import type { Obra } from "@/lib/contracts"
@@ -28,10 +29,13 @@ import { useMedicaoLeitura } from "@/lib/reading/medicao"
 import { definirLeitura, definirPagina, lerAudio, useAudio, voltarAVoz, type OfertaAudio } from "@/components/audio/audio-store"
 import { OuvirBotao } from "@/components/audio/ouvir-botao"
 import { SumarioTardio } from "@/components/leitura/sumario-tardio"
-import { Retomada } from "@/components/leitura/retomada"
 import { Imersivo, rolagemProgramada } from "@/components/leitura/imersivo"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
 import styles from "@/components/leitura/leitura.module.css"
+
+/* PERF-03: a retomada só lê o aparelho/conta depois da hidratação e não tem
+ * marcação inicial (o aviso nasce oculto); baixa à parte, em paralelo. */
+const Retomada = dynamic(() => import("@/components/leitura/retomada").then((m) => m.Retomada), { ssr: false })
 
 /* PERF-03: o painel de conversa (Sheet, streaming) baixa à parte, fora do JS da primeira carga. */
 

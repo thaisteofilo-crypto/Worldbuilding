@@ -51,7 +51,7 @@ const BASE_COMPARTILHADA = new RegExp(
   [
     "/components/ui/button\\.tsx$",
     "/koru-viewer/lib/utils\\.ts$",
-    "/node_modules/(@radix-ui/react-(slot|compose-refs)|class-variance-authority|tailwind-merge|clsx)/",
+    "/node_modules/(@radix-ui/react-(slot|compose-refs)|class-variance-authority|clsx)/",
     "/node_modules/@phosphor-icons/react/dist/lib/",
     "/node_modules/next/dist/(shared/lib/(lazy-dynamic|app-dynamic|router/utils|utils\\.js)|api/app-dynamic|client/(app-dir/link|use-merged-ref)|server/app-render/(async-local-storage|work-async-storage))",
   ].join("|")
@@ -154,6 +154,12 @@ const nextConfig = {
    */
   webpack(config, { isServer, dev }) {
     if (!isServer && process.platform === "win32") config.plugins.push(new ManifestoDeFontes())
+    // PERF-03: só os pesos de ícone que o site usa (scripts/phosphor-pesos-loader.cjs).
+    config.module.rules.push({
+      test: /[\\/]@phosphor-icons[\\/]react[\\/]dist[\\/]defs[\\/][^\\/]+\.js$/,
+      enforce: "pre",
+      use: [path.join(__dirname, "scripts", "phosphor-pesos-loader.cjs")],
+    })
     const grupos = config.optimization?.splitChunks?.cacheGroups
     if (!isServer && !dev && grupos) {
       grupos.koruBase = {

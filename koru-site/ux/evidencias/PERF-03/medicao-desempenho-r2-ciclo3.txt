@@ -1,0 +1,27 @@
+/                    perf 96 a11y 100 bp 100 LCP 2668ms CLS 0 TBT 92ms JS 192.6KB 
+/contos/amara        perf 93 a11y 100 bp 100 LCP 3058ms CLS 0 TBT 135ms JS 222.9KB 
+/livro/01            perf 92 a11y 100 bp 100 LCP 3074ms CLS 0 TBT 152ms JS 222.9KB 
+/biblia/parte-01     perf 94 a11y 100 bp 100 LCP 2875ms CLS 0 TBT 112ms JS 215.4KB 
+/personagens/amara   perf 96 a11y 100 bp 100 LCP 2742ms CLS 0 TBT 63ms JS 217.2KB 
+/mundo               perf 96 a11y 100 bp 100 LCP 2663ms CLS 0 TBT 89ms JS 192.6KB 
+/entrar              perf 96 a11y 100 bp 100 LCP 2632ms CLS 0 TBT 70ms JS 192.6KB 
+/perguntas-ao-mundo  perf 97 a11y 100 bp 100 LCP 2615ms CLS 0 TBT 52ms JS 192.6KB 
+
+FALHAS:
+- /: LCP 2668
+- /: JS 192.6KB
+- /contos/amara: LCP 3058
+- /contos/amara: JS 222.9KB
+- /livro/01: LCP 3074
+- /livro/01: TBT 152
+- /livro/01: JS 222.9KB
+- /biblia/parte-01: LCP 2875
+- /biblia/parte-01: JS 215.4KB
+- /personagens/amara: LCP 2742
+- /personagens/amara: JS 217.2KB
+- /mundo: LCP 2663
+- /mundo: JS 192.6KB
+- /entrar: LCP 2632
+- /entrar: JS 192.6KB
+- /perguntas-ao-mundo: LCP 2615
+- /perguntas-ao-mundo: JS 192.6KB

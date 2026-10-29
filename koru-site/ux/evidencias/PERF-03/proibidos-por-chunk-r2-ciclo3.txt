@@ -1,0 +1,5 @@
+static/chunks/9622.8150813b3d679467.js 99.6KB [@tiptap,prosemirror] rotas que referenciam: nenhuma (chunk dinamico) | fora de /admin e /dev: nenhuma
+static/chunks/70e0d97a.bbb0ec05083da54f.js 29.7KB [prosemirror] rotas que referenciam: nenhuma (chunk dinamico) | fora de /admin e /dev: nenhuma
+static/chunks/54a60aa6.7e8a82bb5c5437ec.js 26.6KB [@tiptap] rotas que referenciam: nenhuma (chunk dinamico) | fora de /admin e /dev: nenhuma
+static/chunks/199.86ec0821182dd9bd.js 11.9KB [@tiptap] rotas que referenciam: nenhuma (chunk dinamico) | fora de /admin e /dev: nenhuma
+4 chunks com pacote proibido; total de chunks 132
