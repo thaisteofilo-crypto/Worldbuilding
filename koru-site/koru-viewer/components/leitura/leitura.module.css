@@ -56,6 +56,27 @@
 .corpo :global(:is(h2, h3, h4)) {
   text-wrap: balance;
 }
+/* Títulos presos ao texto que abrem: o vão abaixo é sempre curto (1,5rem
+   no h2, 0,75rem no h3/h4), então o respiro acima (80 a 150px nos
+   rótulos, 48px no h3/h4) fica sempre ≥ 3x o de baixo, sem depender de
+   wrapper. O 1º título da coluna não tem vão acima (é o topo do texto). */
+.corpo :global(h2) {
+  margin-block-end: 1.5rem;
+}
+.corpo :global(:is(h3, h4)) {
+  margin-block-end: 0.75rem;
+}
+/* O bloco logo depois do título não soma margem própria (a tabela da
+   bíblia tem 1,5lh): o vão abaixo é sempre o do título. */
+.corpo :global(:is(h2, h3, h4) + *) {
+  margin-block-start: 0;
+}
+/* Título que abre um grupo (ex.: as 13 regras em /mundo) é o 1º filho do
+   grupo e perde o vão de cima (first:mt-0); se há texto antes do grupo,
+   o vão volta (80px, ≥ 3x o de baixo). */
+.corpo :global(:is(p, ol, ul, blockquote, pre) + * > h2:first-child) {
+  margin-block-start: 5rem;
+}
 /* O fio de quebra de cena logo antes de um rótulo de seção é redundante
    (o rótulo e os 150px de ar já marcam a quebra): some. Entre parágrafos
    ele fica, como quebra de cena. Fica no fluxo sem margens (o respiro
@@ -67,13 +88,42 @@
 }
 
 /* Celular (< 48rem): nada rola na horizontal dentro do texto. Diagramas em
-   bloco de código quebram a linha; tabelas viram pilha de linhas, a 1ª
-   célula como título da linha e as outras com o nome da coluna acima. */
+   bloco de código quebram a linha. */
 @media (max-width: 47.99rem) {
   .corpo :global(pre) {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
   }
+}
+
+/* Desktop (≥ 62rem): a tabela cabe na coluna. Sem largura mínima e com as
+   palavras longas hifenizadas (ou partidas) dentro da célula, a largura
+   mínima de cada coluna cai e a tabela nunca passa da coluna de texto
+   (bíblia parte-03: 7 colunas em 750px). */
+@media (min-width: 62rem) {
+  .corpo :global([data-tabela-empilhavel] table) {
+    min-width: 0;
+  }
+  /* Tabela de muitas colunas (bíblia): a letra da tabela é a de leitura
+     do celular (token --text-read), não a de 25px da prosa. */
+  .corpo :global([data-tabela-biblia] table) {
+    font-size: calc(var(--text-read) * var(--escala));
+    line-height: 1.45;
+  }
+  .corpo :global([data-tabela-empilhavel] :is(th, td)) {
+    hyphens: auto;
+    overflow-wrap: anywhere;
+    padding-inline: 0.5rem;
+  }
+  .corpo :global([data-tabela-empilhavel] :is(th, td):first-child) {
+    padding-inline-start: 0;
+  }
+}
+
+/* Celular e tablet (< 62rem): tabelas viram pilha de linhas, a 1ª célula
+   como título da linha e as outras com o nome da coluna acima. Na coluna
+   de 504px do tablet uma tabela de 7 colunas também não cabe. */
+@media (max-width: 61.99rem) {
   .corpo :global([data-tabela-empilhavel]) {
     overflow-x: visible;
   }

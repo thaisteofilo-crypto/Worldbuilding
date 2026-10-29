@@ -1,0 +1,383 @@
+[
+ {
+  "w": 390,
+  "r": "/mundo",
+  "status": 200,
+  "caracteres": 43,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "auto",
+  "headings": 16,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 390,
+  "r": "/contos/amara",
+  "status": 200,
+  "caracteres": 43,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "auto",
+  "headings": 6,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 0,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 390,
+  "r": "/livro/01",
+  "status": 200,
+  "caracteres": 43,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "auto",
+  "headings": 0,
+  "primeirosHeads": [],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 390,
+  "r": "/biblia/parte-03",
+  "status": 200,
+  "caracteres": 43,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "auto",
+  "headings": 8,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 5,
+  "tabelasOver": 0,
+  "tabela1": {
+   "tw": 354,
+   "wrap": 354,
+   "wrapScroll": 354,
+   "over": false
+  },
+  "docOver": false
+ },
+ {
+  "w": 800,
+  "r": "/mundo",
+  "status": 200,
+  "caracteres": 61,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 16,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 800,
+  "r": "/contos/amara",
+  "status": 200,
+  "caracteres": 61,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 6,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 0,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 800,
+  "r": "/livro/01",
+  "status": 200,
+  "caracteres": 61,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 0,
+  "primeirosHeads": [],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 800,
+  "r": "/biblia/parte-03",
+  "status": 200,
+  "caracteres": 61,
+  "lh": 1.6,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 8,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 5,
+  "tabelasOver": 0,
+  "tabela1": {
+   "tw": 504,
+   "wrap": 504,
+   "wrapScroll": 504,
+   "over": false
+  },
+  "docOver": false
+ },
+ {
+  "w": 1440,
+  "r": "/mundo",
+  "status": 200,
+  "caracteres": 65,
+  "lh": 1.55,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 16,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 80,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 1440,
+  "r": "/contos/amara",
+  "status": 200,
+  "caracteres": 65,
+  "lh": 1.55,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 6,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 0,
+    "mb": 24,
+    "first": true
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 150,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 1440,
+  "r": "/livro/01",
+  "status": 200,
+  "caracteres": 65,
+  "lh": 1.55,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 0,
+  "primeirosHeads": [],
+  "violacoesHeading": 0,
+  "tabelas": 0,
+  "tabelasOver": 0,
+  "docOver": false
+ },
+ {
+  "w": 1440,
+  "r": "/biblia/parte-03",
+  "status": 200,
+  "caracteres": 65,
+  "lh": 1.55,
+  "align": "start",
+  "wrap": "pretty",
+  "hyph": "manual",
+  "headings": 8,
+  "primeirosHeads": [
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   },
+   {
+    "tag": "H2",
+    "mt": 144,
+    "mb": 24,
+    "first": false
+   }
+  ],
+  "violacoesHeading": 0,
+  "tabelas": 5,
+  "tabelasOver": 0,
+  "tabela1": {
+   "tw": 750,
+   "wrap": 750,
+   "wrapScroll": 750,
+   "over": false
+  },
+  "docOver": false
+ }
+]
