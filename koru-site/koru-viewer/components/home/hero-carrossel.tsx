@@ -21,10 +21,11 @@ import * as React from "react"
 import Link from "next/link"
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react"
 
-import type { Obra } from "@/lib/contracts"
+import type { ImagemObra, Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
+import { Imagem } from "@/components/ui/imagem"
 import type { OfertaAudio } from "@/components/audio/audio-store"
 
 import { Continuar } from "./continuar"
@@ -47,6 +48,8 @@ export interface SlideHero {
   oferta: OfertaAudio | null
   /** Sem rótulo, o slide não tem botão "Ouvir". */
   rotuloOuvir: string | null
+  /** Imagem enviada pela autora (slot-inicio, só no 1º slide); sem ela, o grafismo. */
+  imagem?: ImagemObra | null
 }
 
 /** Proporção do grafismo: empilhado no celular, metade do card no desktop (Figma 55:150). */
@@ -226,10 +229,21 @@ function Slide({
       </div>
       <div
         data-slot="ilustracao"
-        aria-hidden="true"
+        data-nome={prioridade ? "inicio" : undefined}
+        aria-hidden={slide.imagem?.alt ? undefined : true}
         className="relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-1/2"
       >
-        {montarImagem && <GrafismoDoppler chave={slide.chave} proporcao={PROPORCAO} prioridade={prioridade} />}
+        {montarImagem && slide.imagem && (
+          <Imagem
+            src={slide.imagem.url}
+            alt={slide.imagem.alt}
+            fill
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-cover"
+            priority={prioridade}
+          />
+        )}
+        {montarImagem && !slide.imagem && <GrafismoDoppler chave={slide.chave} proporcao={PROPORCAO} prioridade={prioridade} />}
       </div>
     </div>
   )

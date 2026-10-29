@@ -7,6 +7,7 @@ import { SectionHeader } from "@/components/koru/section-header"
 import { getPerguntasPublicas } from "@/components/perguntas/dados"
 import { Pergunte } from "@/components/perguntas/pergunte"
 import { EstadoVazio } from "@/components/ui/estado-vazio"
+import { getImagem } from "@/lib/data/images"
 import { Button } from "@/components/ui/button"
 import { Skeleton } from "@/components/ui/skeleton"
 
@@ -66,11 +67,12 @@ async function ListaPerguntas({ pagina }: { pagina: number }) {
   // lista mostra o erro, com 1 ação (HEU-02), em vez da página inteira cair.
   const lido = await getPerguntasPublicas(pagina).catch(() => null)
   const { itens, temMais } = lido ?? { itens: [], temMais: false }
+  const imagemVazio = !lido || itens.length === 0 ? await getImagem("slot-vazio", "home") : null
 
   return (
     <>
           {!lido ? (
-            <EstadoVazio
+            <EstadoVazio imagem={imagemVazio}
               frase="As perguntas não abriram agora. Tente de novo em instantes."
               acao={
                 <Button asChild variant="secundaria" className="w-full md:w-auto">
@@ -80,9 +82,9 @@ async function ListaPerguntas({ pagina }: { pagina: number }) {
             />
           ) : itens.length === 0 ? (
             pagina === 1 ? (
-              <EstadoVazio frase="O Bomi Veh ainda não recebeu perguntas." />
+              <EstadoVazio imagem={imagemVazio} frase="O Bomi Veh ainda não recebeu perguntas." />
             ) : (
-              <EstadoVazio
+              <EstadoVazio imagem={imagemVazio}
                 frase="Não há mais perguntas por aqui."
                 acao={
                   <Button asChild variant="secundaria" className="w-full md:w-auto">

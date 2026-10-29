@@ -16,6 +16,7 @@
 import type { Obra } from "@/lib/contracts"
 import { CATALOGO } from "@/lib/navigation"
 import { obterFaixa } from "@/lib/audio/faixa"
+import { getImagem } from "@/lib/data/images"
 import type { OfertaAudio } from "@/components/audio/audio-store"
 
 import { HeroCarrossel, type SlideHero } from "./hero-carrossel"
@@ -40,7 +41,7 @@ async function ofertaDe(obra: Obra | undefined): Promise<OfertaAudio | null> {
 
 export async function Hero({ primeira, contos, mundo, frase = "Um mundo cuja física é feita de memória." }: HeroProps) {
   const manifesto = CATALOGO.biblia.find((o) => o.slug === "biblia/manifesto")
-  const oferta = await ofertaDe(manifesto)
+  const [oferta, imagemInicio] = await Promise.all([ofertaDe(manifesto), getImagem("slot-inicio", "home")])
   const parte0 = CATALOGO.biblia.find((o) => o.slug === "biblia/parte-00")
   const conto0 = contos.find((o) => o.slug === "contos/temiku") ?? contos[0]
 
@@ -93,6 +94,9 @@ export async function Hero({ primeira, contos, mundo, frase = "Um mundo cuja fí
       rotuloOuvir: null,
     }
   )
+
+  /* IDV-06: a imagem de "Abertura da home" (slot-inicio) entra no 1º slide; sem ela, o grafismo. */
+  if (imagemInicio && slides[0]) slides[0] = { ...slides[0], imagem: imagemInicio }
 
   return (
     <section

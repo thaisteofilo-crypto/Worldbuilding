@@ -17,6 +17,7 @@ import { LeituraShell, type ItemSumario } from "@/components/leitura"
 import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
 import { FICHAS } from "@/components/lore/fichas"
 import { EstadoVazio } from "@/components/ui/estado-vazio"
+import { getImagem } from "@/lib/data/images"
 import { MarcarMundoVisto } from "@/components/mundo/dica-mundo"
 
 /*
@@ -109,6 +110,7 @@ export default async function MundoPage() {
   const rotuloRegra = (r: Regra) => `${r.numero}. ${r.titulo}`
   // HEU-02: nada publicado ainda (sem regras, personagens nem bíblia).
   const vazio = regras.length === 0 && personagens.length === 0 && biblia.length === 0
+  const imagemVazio = vazio ? await getImagem("slot-vazio", "home") : null
   const sumario: ItemSumario[] = [
     ...(vazio ? [] : [{ id: slugify("Por onde começar"), titulo: "Por onde começar" }]),
     // MUN-03 (≤ 32 focáveis): as 13 regras viram 1 entrada só no sumário.
@@ -163,7 +165,7 @@ export default async function MundoPage() {
       <MarcarMundoVisto />
       {/* HEU-02: no vazio, só a ilustração em traço, 1 frase e 1 ação. */}
       {vazio ? (
-        <EstadoVazio
+        <EstadoVazio imagem={imagemVazio}
           className="items-start text-left"
           frase="O mundo ainda está sendo escrito. Comece pelo Livro."
           acao={
