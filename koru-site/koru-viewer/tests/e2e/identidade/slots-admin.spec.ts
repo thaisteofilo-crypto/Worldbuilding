@@ -154,7 +154,7 @@ const ESPACOS = [
   { chave: "slot-livro", tela: "/livro/01", alvo: "[data-slot='capa-leitura'][data-nome='livro']" },
   { chave: "slot-contos", tela: "/contos/amara", alvo: "[data-slot='capa-leitura'][data-nome='contos']" },
   { chave: "slot-mundo", tela: "/mundo", alvo: "[data-slot='ilustracao'][data-nome='mundo']" },
-  { chave: "slot-vazio", tela: "/perguntas-ao-mundo", alvo: "[data-slot='ilustracao'][data-nome='vazio']" },
+  { chave: "slot-vazio", tela: "/perguntas-ao-mundo?pagina=999", alvo: "[data-slot='ilustracao'][data-nome='vazio']" },
   { chave: "slot-nao-encontrado", tela: "/livro/nao-existe-idv06", alvo: "[data-slot='ilustracao'][data-nome='nao-encontrado']" },
   { chave: "slot-manutencao", tela: "/manutencao", alvo: "[data-slot='ilustracao'][data-nome='manutencao']" },
   { chave: "slot-entrar", tela: "/entrar", alvo: "[data-slot='ilustracao'][data-nome='entrar']" },
@@ -244,10 +244,12 @@ test("IDV-06 por espaço: placeholder, toques da troca a partir da entrada, imag
       placeholderDepoisDeRemover: volta.placeholder,
     })
     expect(toques + 1, e.chave).toBeLessThanOrEqual(3)
-    if (antes.existe) {
-      expect(antes.placeholder, `${e.chave} placeholder`).toBe(true)
-      expect(volta.placeholder, `${e.chave} placeholder de volta`).toBe(true)
-    }
+    // Todo espaço listado no admin precisa existir no site e mostrar a troca.
+    expect(antes.existe, `${e.chave} na tela`).toBe(true)
+    expect(antes.placeholder, `${e.chave} placeholder`).toBe(true)
+    expect(depois.src?.startsWith("data:image/png"), `${e.chave} imagem no site`).toBe(true)
+    expect(depois.alt, `${e.chave} alt`).toBe(ALT)
+    expect(volta.placeholder, `${e.chave} placeholder de volta`).toBe(true)
   }
 
   const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")
