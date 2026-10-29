@@ -236,7 +236,12 @@ test.describe("LEI-06 · a interface some e a leitura respira", () => {
       for (let y = 300; y < innerHeight - 150; y += 6) {
         for (let x = 30; x < innerWidth - 30; x += 15) {
           const el = document.elementFromPoint(x, y)
-          if (el?.tagName === "P" && el.closest('[data-slot="leitura-corpo"]')) return { x, y }
+          if (!(el?.tagName === "P" && el.closest('[data-slot="leitura-corpo"]'))) continue
+          // O toque do Chromium móvel "puxa" para um alvo vizinho: longe ≥ 32px de botões e links.
+          const perto = [-32, 0, 32].some((dx) =>
+            [-32, 0, 32].some((dy) => document.elementFromPoint(x + dx, y + dy)?.closest("a, button, [data-glossario-termo]"))
+          )
+          if (!perto) return { x, y }
         }
       }
       return { x: 195, y: 430 }
