@@ -1,0 +1,36 @@
+/                    perf 88 a11y 100 bp 100 LCP 3480ms CLS 0 TBT 194ms JS 228.1KB 
+/contos/amara        perf 79 a11y 100 bp 100 LCP 3240ms CLS 0 TBT 529ms JS 228.5KB 
+/livro/01            perf 90 a11y 100 bp 100 LCP 2598ms CLS 0 TBT 302ms JS 228.5KB 
+/biblia/parte-01     perf 89 a11y 100 bp 100 LCP 3158ms CLS 0 TBT 252ms JS 220.6KB 
+/personagens/amara   perf 98 a11y 100 bp 100 LCP 2269ms CLS 0 TBT 75ms JS 226.4KB 
+/mundo               perf 96 a11y 100 bp 100 LCP 2724ms CLS 0 TBT 82ms JS 224.1KB 
+/entrar              perf 97 a11y 100 bp 100 LCP 2595ms CLS 0 TBT 62ms JS 197.3KB 
+/perguntas-ao-mundo  perf 85 a11y 100 bp 100 LCP 3441ms CLS 0 TBT 296ms JS 219.6KB 
+
+FALHAS:
+- /: perf 0.88
+- /: LCP 3480
+- /: TBT 194
+- /: JS 228.1KB
+- /contos/amara: perf 0.79
+- /contos/amara: LCP 3240
+- /contos/amara: TBT 529
+- /contos/amara: JS 228.5KB
+- /livro/01: LCP 2598
+- /livro/01: TBT 302
+- /livro/01: JS 228.5KB
+- /biblia/parte-01: perf 0.89
+- /biblia/parte-01: LCP 3158
+- /biblia/parte-01: TBT 252
+- /biblia/parte-01: JS 220.6KB
+- /personagens/amara: LCP 2269
+- /personagens/amara: JS 226.4KB
+- /mundo: LCP 2724
+- /mundo: JS 224.1KB
+- /entrar: LCP 2595
+- /entrar: JS 197.3KB
+- /perguntas-ao-mundo: perf 0.85
+- /perguntas-ao-mundo: LCP 3441
+- /perguntas-ao-mundo: TBT 296
+- /perguntas-ao-mundo: JS 219.6KB
+- só 3 rota(s) com perf ≥ 95 (meta 4)

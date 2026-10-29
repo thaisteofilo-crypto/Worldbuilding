@@ -1,0 +1,1 @@
+npx knip (2026-10-28, rodada 2 ciclo 2): saída vazia, exit 0
