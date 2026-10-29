@@ -67,14 +67,32 @@ export function FonteLeituraTardia({ familia, fallback }: { familia: string; fal
         })
         .catch(() => {})
     }
-    const depois = () => {
+    // PERF-02 (ciclo 2): o load do laboratório acontece antes do LCP
+    // observado; pedir os 130 KB logo depois dele punha o arquivo no grafo
+    // do LCP simulado (4G lento). Agora a carga espera o primeiro gesto da
+    // leitora ou 4 s depois do load, o que vier antes, e então o idle.
+    const GESTOS = ["pointerdown", "keydown", "scroll", "touchstart"] as const
+    let timer = 0
+    let disparou = false
+    const idle = () => {
+      if (disparou) return
+      disparou = true
+      window.clearTimeout(timer)
+      for (const g of GESTOS) window.removeEventListener(g, idle)
       if (typeof window.requestIdleCallback === "function") window.requestIdleCallback(carregar, { timeout: 3000 })
       else window.setTimeout(carregar, 500)
+    }
+    const depois = () => {
+      timer = window.setTimeout(idle, 4000)
+      for (const g of GESTOS) window.addEventListener(g, idle, { once: true, passive: true })
     }
     if (document.readyState === "complete") depois()
     else window.addEventListener("load", depois, { once: true })
     return () => {
       vivo = false
+      disparou = true
+      window.clearTimeout(timer)
+      for (const g of GESTOS) window.removeEventListener(g, idle)
       window.removeEventListener("load", depois)
     }
   }, [familia])

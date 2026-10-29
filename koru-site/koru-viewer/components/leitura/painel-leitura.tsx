@@ -18,13 +18,10 @@ import { PlayerInicio } from "@/components/audio/player-inicio"
 import { AjusteTexto } from "@/components/leitura/ajuste-texto"
 import { EVENTO_ESCOLHA, Sumario, irPara } from "@/components/leitura/sumario"
 import type { ItemSumario } from "@/components/leitura/leitura-shell"
-
 // "Conversar sobre este texto" mora no painel (LEI-05: nenhum chat
-// flutuante); o código do chat só baixa no cliente, fora do first-load.
-const ChatLeitura = dynamic(() => import("@/components/chat/chat-leitura").then((m) => m.ChatLeitura), {
-  ssr: false,
-  loading: () => <div className="min-h-11" aria-hidden="true" />,
-})
+// flutuante); o código do chat (Sheet do Radix) só baixa na intenção.
+import { ChatTardio as ChatLeitura } from "@/components/chat/chat-tardio"
+
 
 // O player completo chega por import dinâmico só depois do primeiro
 // "Ouvir" (AUD-01: fora do first-load JS); antes, o PlayerInicio leve.

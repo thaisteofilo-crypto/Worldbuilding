@@ -33,6 +33,8 @@ interface ChatLeituraProps {
    * "flutuante": o círculo da pilha flutuante.
    */
   gatilho?: "painel" | "flutuante"
+  /** Já nasce aberto (PERF-03: o gatilho leve de chat-tardio.tsx foi tocado). */
+  abertoInicial?: boolean
 }
 
 const INDISPONIVEL = "A conversa volta em instantes."
@@ -92,9 +94,9 @@ async function lerStream(res: Response, aoReceber: (t: string) => void): Promise
   return recebeu
 }
 
-export function ChatLeitura({ slug, titulo, secao, gatilho = "painel" }: ChatLeituraProps) {
+export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoInicial = false }: ChatLeituraProps) {
   const desktop = useDesktop()
-  const [aberto, setAberto] = React.useState(false)
+  const [aberto, setAberto] = React.useState(abertoInicial)
   const [conversa, setConversa] = React.useState<Mensagem[]>([])
   const [texto, setTexto] = React.useState("")
   const [enviando, setEnviando] = React.useState(false)
@@ -106,6 +108,12 @@ export function ChatLeitura({ slug, titulo, secao, gatilho = "painel" }: ChatLei
     if (v) trecho.current = capturarTrecho()
     setAberto(v)
   }
+
+  React.useEffect(() => {
+    if (abertoInicial) trecho.current = capturarTrecho()
+    // Só na montagem: aberto pelo gatilho leve antes de este módulo chegar.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   React.useEffect(() => {
     fim.current?.scrollIntoView({ block: "end" })

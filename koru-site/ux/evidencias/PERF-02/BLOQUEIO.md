@@ -1,5 +1,6 @@
-# PERF-02, dados de campo
+# PERF-02, o que falta e por quê (ciclo 2)
 
-A meta de campo (p75 de LCP, INP e CLS sobre 28 dias, ≥ 100 amostras por rota) depende de tráfego real em produção. O envio está provado: `tests/e2e/orcamento/primeira-dobra.spec.ts` ("web_vital chega a /api/e") captura o lote do sendBeacon com `web_vital` FCP/TTFB/LCP.
+Laboratório (`../PERF/resultado-desempenho-ciclo2.md`): CLS 0 em todas as rotas, TBT 55 a 116 ms, 0 fontes externas, 0 woff2 itálico, FCP 0,9 a 1,4 s. LCP simulado de 2,7 a 3,2 s (meta: 2,0 s).
 
-Laboratório no fim do ciclo 1 (ver `../PERF/resultado-desempenho-ciclo1.md`): CLS ≤ 0,006, TBT ≤ 138 ms, 0 fontes externas; LCP simulado 2,2 a 2,9 s na rodada boa e 3,3 a 3,8 s na final, acima da meta de 2,0 s. O que ainda pesa antes do LCP no grafo do Lighthouse é ~170 KB de JS (124 KB de framework) + 52 KB das fontes da marca.
+- **LCP ≤ 2,0 s.** O grafo pessimista do Lighthouse conta todo request iniciado antes do LCP observado, e o HTML pede os scripts (~60 ms) antes da primeira pintura (150 a 250 ms). Só o piso do framework (react-dom 61 KB + runtime do Next 57 KB) já custa ~0,6 s em 4G lento. Para ficar abaixo disso, as páginas de leitura teriam de rodar sem React no cliente, o que está fora do escopo e das decisões travadas.
+- **Campo p75 (28 dias, ≥ 100 amostras por rota).** Depende de tráfego real em produção. O envio está provado em `tests/e2e/orcamento/primeira-dobra.spec.ts` ("web_vital chega a /api/e"). **Externo.**

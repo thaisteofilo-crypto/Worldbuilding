@@ -57,6 +57,58 @@ const BASE_COMPARTILHADA = new RegExp(
   ].join("|")
 )
 
+/*
+ * PERF-01/PERF-02: o NextFontManifestPlugin do Next procura o loader de
+ * fontes por "/next-font-loader/index.js?", com barra normal. No Windows o
+ * caminho vem com "\\" e o manifesto sai vazio: nenhuma fonte da marca
+ * ganha <link rel="preload"> e o texto espera o CSS para pedir os woff2.
+ * Este plugin refaz o manifesto com o caminho normalizado, só quando o
+ * original saiu vazio (no Linux/Vercel ele não faz nada).
+ */
+class ManifestoDeFontes {
+  apply(compiler) {
+    const { Compilation, sources } = compiler.webpack
+    compiler.hooks.make.tap("koru-manifesto-fontes", (compilation) => {
+      compilation.hooks.processAssets.tap(
+        { name: "koru-manifesto-fontes", stage: Compilation.PROCESS_ASSETS_STAGE_ADDITIONS + 1 },
+        () => {
+          const nome = "server/next-font-manifest.json"
+          const atual = compilation.getAsset(nome)
+          if (!atual) return
+          const m = JSON.parse(atual.source.source().toString())
+          if (Object.keys(m.app).length) return
+          const base = path.dirname(path.join(__dirname, "app")) + path.sep
+          const visitar = (mod, grupo) => {
+            const req = (mod?.request ?? "").replace(/\\/g, "/")
+            if (!req.includes("/next-font-loader/index.js?") || !mod.buildInfo?.assets) return
+            const fontes = Object.keys(mod.buildInfo.assets).filter((f) => /\.(woff2?|eot|ttf|otf)$/.test(f))
+            if (!fontes.length) return
+            if (fontes.some((f) => f.includes("-s"))) m.appUsingSizeAdjust = true
+            const chave = (base + grupo.name).replace(/[\\/]/g, path.sep)
+            const lista = (m.app[chave] ??= [])
+            for (const f of fontes) if (/\.p\.(woff2?|eot|ttf|otf)$/.test(f) && !lista.includes(f)) lista.push(f)
+          }
+          for (const grupo of compilation.chunkGroups) {
+            if (!grupo.name?.startsWith("app/")) continue
+            for (const chunk of grupo.chunks) {
+              for (const mod of compilation.chunkGraph.getChunkModulesIterable(chunk)) {
+                visitar(mod, grupo)
+                for (const sub of mod.modules ?? []) visitar(sub, grupo)
+              }
+            }
+          }
+          const json = JSON.stringify(m)
+          compilation.updateAsset(nome, new sources.RawSource(json))
+          const edge = "server/next-font-manifest.js"
+          if (compilation.getAsset(edge)) {
+            compilation.updateAsset(edge, new sources.RawSource(`self.__NEXT_FONT_MANIFEST=${JSON.stringify(json)}`))
+          }
+        },
+      )
+    })
+  }
+}
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Build isolado para medição (PERF-01): NEXT_DIST_DIR=.next/perf não colide
@@ -101,11 +153,15 @@ const nextConfig = {
    * Aqui vão para um chunk só, baixado uma vez. Só no cliente de produção.
    */
   webpack(config, { isServer, dev }) {
+    if (!isServer && process.platform === "win32") config.plugins.push(new ManifestoDeFontes())
     const grupos = config.optimization?.splitChunks?.cacheGroups
     if (!isServer && !dev && grupos) {
       grupos.koruBase = {
         name: "koru-base",
-        chunks: "all",
+        // Só módulos de entradas iniciais: com "all", módulos que só os
+        // chunks assíncronos usam (utilitários do roteador de pages, etc.)
+        // eram puxados para este chunk, que é baixado em toda primeira carga.
+        chunks: "initial",
         priority: 35,
         enforce: true,
         reuseExistingChunk: true,

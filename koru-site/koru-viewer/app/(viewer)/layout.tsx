@@ -1,6 +1,6 @@
 import { SiteHeader } from "@/components/nav/site-header"
 import { SiteFooter } from "@/components/nav/site-footer"
-import { AudioRoot } from "@/components/audio/audio-root"
+import { AudioTardio } from "@/components/audio/audio-tardio"
 import { AnalyticsTardio } from "@/lib/analytics/root-tardio"
 
 /*
@@ -27,7 +27,7 @@ export default function ViewerLayout({ children }: { children: React.ReactNode }
         {children}
       </main>
       <SiteFooter />
-      <AudioRoot />
+      <AudioTardio />
       <AnalyticsTardio />
     </>
   )

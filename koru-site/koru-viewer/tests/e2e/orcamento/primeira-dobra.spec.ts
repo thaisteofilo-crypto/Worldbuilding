@@ -13,6 +13,15 @@ import { expect, test } from "@playwright/test"
  *    fallback ajustado e o woff2 de 130 KB só é pedido depois do evento
  *    load (fora da disputa com o LCP).
  * 4. web_vital chega a /api/e (campo de PERF-02).
+ *
+ * Ciclo 2:
+ * 5. As fontes da marca (Instrument Sans, Bricolage) têm <link rel=preload>
+ *    no HTML (no Windows o manifesto do next/font saía vazio; ver
+ *    ManifestoDeFontes em next.config.mjs) e a Newsreader não.
+ * 6. A lista do glossário não vai no JS da primeira carga (o termo é
+ *    resolvido no servidor, components/lore/glossario-termo.tsx).
+ * 7. A raiz do áudio monta depois da hidratação (components/audio/
+ *    audio-tardio.tsx): o <audio> não vem no HTML e aparece em seguida.
  */
 
 const LEITURA = ["/livro/01", "/contos/amara"]
@@ -42,7 +51,8 @@ test("Newsreader (130 KB) só é pedida depois do load", async ({ page, request 
   })
   page.on("load", () => eventos.push("load"))
   await page.goto("/livro/01", { waitUntil: "load" })
-  await page.waitForTimeout(4000)
+  // Ciclo 2: a carga espera o 1º gesto ou 4 s depois do load, e o idle.
+  await page.waitForTimeout(8000)
   // O woff2 da Newsreader é o único acima de 100 KB em app/fonts.
   const tamanhos = await page.evaluate(() =>
     performance.getEntriesByType("resource").filter((e) => /\.woff2/.test(e.name)).map((e) => ({ url: e.name, kb: (e as PerformanceResourceTiming).decodedBodySize / 1024 }))
@@ -76,4 +86,54 @@ test("web_vital chega a /api/e", async ({ page }) => {
   const ler = () => page.evaluate(async () => (await Promise.all((window as unknown as { __beacons: Promise<string>[] }).__beacons)).join(" "))
   await expect.poll(ler, { timeout: 10_000 }).toContain("web_vital")
   expect(await ler()).toMatch(/"(FCP|TTFB|LCP)"/)
+})
+
+test("fontes da marca com preload; Newsreader sem", async ({ request }) => {
+  const html = await (await request.get("/livro/01")).text()
+  const preloads = [...html.matchAll(/<link rel="preload"[^>]*as="font"[^>]*>/g)].map((m) => m[0])
+  expect(preloads.length).toBe(2)
+  for (const p of preloads) expect(p).toMatch(/\.p\.woff2/)
+  const css = [...html.matchAll(/href="(\/_next\/static\/css\/[^"]+)"/g)].map((m) => m[1])
+  let newsreader = ""
+  for (const href of css) {
+    const txt = await (await request.get(href)).text()
+    const m = txt.match(/font-family:newsreader;[^}]*src:url\(([^)]+)\)/)
+    if (m) newsreader = m[1].split("/").pop()!
+  }
+  expect(newsreader).not.toBe("")
+  expect(html).not.toContain(newsreader)
+})
+
+test("glossário fora do JS da primeira carga", async ({ request }) => {
+  for (const rota of ["/livro/01", "/biblia/parte-01"]) {
+    const html = await (await request.get(rota)).text()
+    expect(html, "a página tem termos marcados").toContain("data-glossario-termo")
+    const srcs = [...new Set([...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map((m) => m[1]))]
+    for (const s of srcs) {
+      const js = await (await request.get(s)).text()
+      expect(js, s).not.toContain("Frequência emitida pelos Azuri")
+    }
+  }
+})
+
+test("raiz do áudio monta depois da hidratação", async ({ page, request }) => {
+  const html = await (await request.get("/livro/01")).text()
+  expect(html).not.toContain("<audio")
+  await page.goto("/livro/01")
+  await expect(page.locator("audio")).toHaveCount(1, { timeout: 10_000 })
+})
+
+test("chat: fora da primeira carga e o primeiro toque abre o painel", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 })
+  const scripts: string[] = []
+  page.on("response", (r) => {
+    if (r.request().resourceType() === "script") scripts.push(r.url())
+  })
+  await page.goto("/livro/01", { waitUntil: "networkidle" })
+  const corpos = await Promise.all(scripts.map((u) => page.request.get(u).then((r) => r.text())))
+  expect(corpos.some((t) => t.includes("/api/koru-chat")), "chat no JS da carga").toBe(false)
+  const gatilho = page.locator('[data-slot="abrir-chat"]:visible').first()
+  await expect(gatilho).toHaveAttribute("aria-haspopup", "dialog")
+  await gatilho.click()
+  await expect(page.getByRole("dialog", { name: "Conversar" })).toBeVisible()
 })

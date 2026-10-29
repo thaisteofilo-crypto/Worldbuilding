@@ -33,7 +33,15 @@
           "accessibility",
           "best-practices"
         ],
-        "chromeFlags": "--no-sandbox --headless=new"
+        "chromeFlags": "--no-sandbox --headless=new",
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage",
+          "local_storage",
+          "indexeddb"
+        ]
       }
     },
     "assert": {

@@ -48,6 +48,11 @@ const opcoes = {
   logLevel: "error",
   formFactor: "mobile",
   onlyCategories: ["performance", "accessibility", "best-practices"],
+  // Visita fria de verdade: o Lighthouse limpa o cache HTTP mas, por padrão,
+  // não o localStorage. A marca "koru:fonte-leitura" (gravada na visita
+  // anterior) dizia "a Newsreader já está em cache" quando ela não estava,
+  // e os 130 KB entravam no caminho do LCP: era o "modo lento" do ciclo 1.
+  clearStorageTypes: ["file_systems", "shader_cache", "service_workers", "cache_storage", "local_storage", "indexeddb"],
 }
 try {
   // Aquecimento: a 1ª navegação de um Chrome novo costuma falhar com
