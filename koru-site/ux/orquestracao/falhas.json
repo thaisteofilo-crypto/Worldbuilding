@@ -1,7 +1,7 @@
 {
- "rodada": "wf_a4195367-1b8",
- "data": "2026-10-28",
- "placar": "42/70",
+ "rodada": "wf_eecb7b47-6d7",
+ "data": "2026-10-29",
+ "placar": "49/70",
  "ok": [
   "LEI-01",
   "LEI-03",
@@ -44,7 +44,14 @@
   "A11Y-09",
   "SUP-04",
   "SEG-01",
-  "SEG-02"
+  "SEG-02",
+  "AUD-01",
+  "AUD-02",
+  "LEI-05",
+  "LEI-08",
+  "IDV-08",
+  "MUN-02",
+  "HEU-02"
  ],
  "bloqueados": [
   "PERF-01",
@@ -84,9 +91,9 @@
   },
   {
    "id": "PERF-03",
-   "nota": 6,
+   "nota": 6.5,
    "bloqueado": false,
-   "problema": "O JS inicial está 35 a 54 KB acima de 120 KB. O knip aponta 1 arquivo morto e 3 exports sem uso, e a rubrica pede 0.",
+   "problema": "Limpeza feita (knip 0). JS inicial ~220-227 KB gzip por rota contra teto de 120 KB; piso React+Next ~100 KB. Decisão da autora: aceitar 150 KB ou trocar de framework.",
    "correcao": "Apagar selo-lido.tsx e os exports grafismoDe, rotuloDaBolinha e estaLida. Reduzir tailwind-merge (8 KB) e o cromo do leitor. Se o piso do framework impedir de fato, decidir com a autora entre aceitar a meta de 150 KB ou mudar de framework."
   },
   {
@@ -102,34 +109,6 @@
    "bloqueado": true,
    "problema": "Supabase vivo e narração real indisponíveis.",
    "correcao": "Rodar tests/e2e/leitura/lei02-entre-aparelhos.spec.ts com Supabase acessível e leitora descartável. Com isso o critério chega a 9+."
-  },
-  {
-   "id": "LEI-05",
-   "nota": 8.5,
-   "bloqueado": false,
-   "problema": "O cabeçalho compacto tem 4 controles (a rubrica pede ≤3 no desktop). Com áudio publicado o mobile passa de 5.",
-   "correcao": "Em components/nav/site-header.tsx, no modo compacto, trocar a porta atual por um span com aria-current. Fundir o mini-player e o Sumário para manter ≤5 controles com áudio."
-  },
-  {
-   "id": "LEI-08",
-   "nota": 8.5,
-   "bloqueado": false,
-   "problema": "A pasta só tem capturas, sem log de teste automatizado nem axe para ≤1 marcação por termo e 0 navegações. Também faltam as 5 verificações de diálogo da A11Y-05.",
-   "correcao": "Gravar em LEI-08 o resultado do teste (1 marcação por termo em todos os textos, 0 navegações, sheet ≤40% da altura) e o do axe."
-  },
-  {
-   "id": "AUD-01",
-   "nota": 8,
-   "bloqueado": false,
-   "problema": "O teste principal (1 toque, mini-player ≤64px, áudio segue no Próximo) não tem execução verde final em chromium-390 em produção. Só há a faixa de demonstração.",
-   "correcao": "Reexecutar audio.spec.ts:37 em chromium-390 e chromium-1440 com next start. Se o worker travar, isolar o teste e gravar o log verde."
-  },
-  {
-   "id": "AUD-02",
-   "nota": 8,
-   "bloqueado": false,
-   "problema": "O último log de AUD-02 está vermelho no teste de play() sem gesto. Não há evidência de que passou depois.",
-   "correcao": "Corrigir ou reexecutar audio.spec.ts:335 e gravar o log verde. Incluir axe nos 3 estados."
   },
   {
    "id": "AUD-03",
@@ -196,31 +175,10 @@
   },
   {
    "id": "IDV-06",
-   "nota": 8.5,
+   "nota": 7.5,
    "bloqueado": false,
-   "problema": "Troca ponta a ponta com Supabase Storage nunca provada; só memória offline.",
+   "problema": "slot-inicio e slot-vazio ligados ao site em 0d4f60b, sem revisão; slots-admin.spec \"por espaço\" interrompido por falta de memória. Troca via Supabase Storage real continua bloqueada.",
    "correcao": "Rodar slots-admin.spec com Supabase real e gravar a evidência em evidencias/IDV-06. Isso depende de ambiente externo."
-  },
-  {
-   "id": "IDV-08",
-   "nota": 8.5,
-   "bloqueado": false,
-   "problema": "Screenshot de componente leitor x admin não feito (exige sessão admin do Supabase); comparação só de rodapé.",
-   "correcao": "Adicionar toHaveScreenshot de header, botão e campo entre /admin e leitor, com sessão ou modo offline."
-  },
-  {
-   "id": "MUN-02",
-   "nota": 8.5,
-   "bloqueado": false,
-   "problema": "A verificação das 9 fichas não foi refeita sobre o código atual da stage.",
-   "correcao": "Rodar de novo a regex e a contagem de blocos e imgs nas 9 fichas na stage e gravar o JSON datado de hoje."
-  },
-  {
-   "id": "HEU-02",
-   "nota": 8.5,
-   "bloqueado": false,
-   "problema": "O estado vazio de /mundo não foi capturado. Com /mundo estático o SkeletonMundo não aparece na navegação. A matriz de manutenção das 3 rotas precisa de confirmação.",
-   "correcao": "Capturar o vazio com um mock e confirmar com um teste que a manutenção serve 3 rotas legíveis."
   },
   {
    "id": "HEU-04",
@@ -274,12 +232,12 @@
   "LEI-02": 8.5,
   "LEI-03": 9,
   "LEI-04": 9,
-  "LEI-05": 8.5,
+  "LEI-05": 9,
   "LEI-06": 9,
   "LEI-07": 9,
-  "LEI-08": 8.5,
-  "AUD-01": 8,
-  "AUD-02": 8,
+  "LEI-08": 9,
+  "AUD-01": 9,
+  "AUD-02": 9,
   "AUD-03": 6,
   "AUD-04": 7,
   "AUD-05": 7.5,
@@ -302,20 +260,20 @@
   "IDV-04": 9,
   "IDV-06": 8.5,
   "IDV-07": 9,
-  "IDV-08": 8.5,
+  "IDV-08": 9,
   "HOME-01": 9,
   "HOME-02": 9,
   "MOB-01": 9,
   "MOB-02": 9,
   "MUN-01": 9,
-  "MUN-02": 8.5,
+  "MUN-02": 9,
   "MUN-03": 9,
   "MUN-04": 9,
   "MUN-05": 9,
   "MUN-06": 9,
   "NAV-01": 9,
   "HEU-01": 9,
-  "HEU-02": 8.5,
+  "HEU-02": 9,
   "HEU-03": 9,
   "HEU-04": 8,
   "HEU-05": 9,
