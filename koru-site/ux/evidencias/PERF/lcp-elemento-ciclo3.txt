@@ -1,0 +1,32 @@
+== / perf 0.89 FCP 1367 LCP 3762 SI 1367 TBT 63
+LCP el: div.relative > span.absolute > picture.block > img.block div.relative > span.absolute > picture.block > img.block
+fases: TTFB=455 Load Delay=0 Load Time=0 Render Delay=3306
+observed LCP 490 FCP 490 DCL 164
+== /contos/amara perf 0.93 FCP 1060 LCP 3183 SI 1060 TBT 56
+LCP el: div.relative > span.absolute > picture.block > img.block div.relative > span.absolute > picture.block > img.block
+fases: TTFB=455 Load Delay=37 Load Time=86 Render Delay=2603
+observed LCP 175 FCP 175 DCL 108
+== /livro/01 perf 0.93 FCP 1059 LCP 3191 SI 1059 TBT 61
+LCP el: div.relative > span.absolute > picture.block > img.block div.relative > span.absolute > picture.block > img.block
+fases: TTFB=454 Load Delay=194 Load Time=181 Render Delay=2360
+observed LCP 144 FCP 144 DCL 126
+== /biblia/parte-01 perf 0.94 FCP 1058 LCP 3023 SI 1058 TBT 108
+LCP el: O Akwu é uma câmara fechada que não foi criada por entidade, ntainer > div.leitura_corpo__8GAoW > div.mdx-article > p#p-2
+fases: TTFB=454 Load Delay=0 Load Time=0 Render Delay=2568
+observed LCP 163 FCP 163 DCL 144
+== /mundo perf 0.95 FCP 1058 LCP 2714 SI 1058 TBT 111
+LCP el: div.mb-16 > div.relative > span.absolute > img.block div.mb-16 > div.relative > span.absolute > img.block
+fases: TTFB=454 Load Delay=60 Load Time=90 Render Delay=2109
+observed LCP 135 FCP 135 DCL 128
+== /personagens/amara perf 0.95 FCP 908 LCP 2733 SI 908 TBT 111
+LCP el: div.relative > span.absolute > picture.block > img.block div.relative > span.absolute > picture.block > img.block
+fases: TTFB=454 Load Delay=239 Load Time=115 Render Delay=1923
+observed LCP 101 FCP 101 DCL 52
+== /entrar perf 0.96 FCP 910 LCP 2728 SI 910 TBT 55
+LCP el: div.mx-auto > div.relative > span.absolute > img.block div.mx-auto > div.relative > span.absolute > img.block
+fases: TTFB=455 Load Delay=206 Load Time=109 Render Delay=1957
+observed LCP 99 FCP 99 DCL 54
+== /perguntas-ao-mundo perf 0.89 FCP 937 LCP 3594 SI 2899 TBT 114
+LCP el: div.flex > div.relative > span.absolute > img.block div.flex > div.relative > span.absolute > img.block
+fases: TTFB=452 Load Delay=3123 Load Time=1 Render Delay=15
+observed LCP 7076 FCP 87 DCL 7031
