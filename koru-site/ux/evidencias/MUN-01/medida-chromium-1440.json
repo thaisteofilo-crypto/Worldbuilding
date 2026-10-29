@@ -2,7 +2,7 @@
   "id": "MUN-01",
   "projeto": "chromium-1440",
   "base": "http://localhost:3340",
-  "em": "2026-10-29T01:26:44.361Z",
+  "em": "2026-10-29T01:31:41.417Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "limite": "desvio ≤ 1 parágrafo, ≤ 2 toques até a ficha",
   "aprovado": true,
@@ -39,9 +39,9 @@
       },
       "depois": {
         "scrollY": 2275,
-        "paragrafo": 7
+        "paragrafo": 6
       },
-      "desvioParagrafos": 1
+      "desvioParagrafos": 0
     },
     {
       "texto": "/livro/01",
@@ -49,7 +49,7 @@
       "toquesAteFicha": 1,
       "lendo": {
         "scrollY": 1730,
-        "paragrafo": 6
+        "paragrafo": 7
       },
       "antes": {
         "scrollY": 1136,

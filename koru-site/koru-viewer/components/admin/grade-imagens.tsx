@@ -199,13 +199,13 @@ export function CampoAlt({ uso, chave, inicial }: { uso: UsoImagem; chave: strin
   return (
     <label className="flex flex-col gap-1 text-caption text-ink-soft">
       Descrição da imagem
-      <span id={ajuda}>Uma frase sobre o que a imagem mostra, para quem não vê. Salva sozinha ao sair do campo.</span>
+      <span id={ajuda}>Uma frase sobre o que a imagem mostra, para quem não vê. Se ela for só enfeite, deixe em branco. Salva sozinha ao sair do campo.</span>
       <Input
         aria-describedby={ajuda}
         data-slot="alt-slot"
         value={valor}
         maxLength={200}
-        placeholder="Vazio: imagem decorativa"
+        placeholder="Ex.: luz dourada caindo do teto da floresta"
         onChange={(e) => setValor(e.target.value)}
         onBlur={() => void salvar()}
         onKeyDown={(e) => {

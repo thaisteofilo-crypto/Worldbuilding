@@ -2,7 +2,6 @@
 
 import * as React from "react"
 import dynamic from "next/dynamic"
-import Link from "next/link"
 
 import type { EstadoEditorial, Obra } from "@/lib/contracts"
 import { acaoSalvar } from "@/app/admin/_lib/acoes"
@@ -14,6 +13,7 @@ import { AreaAudio, type AreaAudioProps } from "./area-audio"
 import { PublicarControle } from "./publicar-controle"
 import { ROTULO_TIPO } from "./estado"
 import { paragrafosDe } from "./paragrafos"
+import { Voltar } from "@/components/admin/voltar"
 
 /*
  * Página do documento (ADM-02, AUD-04, SOC-02): título, texto com autosave
@@ -93,9 +93,7 @@ export function Documento(props: DocumentoProps) {
   return (
     <article className="flex flex-col">
       <div className="flex items-center gap-3">
-        <Link href="/admin" className="inline-flex h-11 items-center text-ui underline underline-offset-4">
-          ← Escrever
-        </Link>
+        <Voltar href="/admin">Início</Voltar>
         <p className="ml-auto text-ui" aria-live="polite" data-slot="salvamento">
           {salvamento === "salvo" && "Salvo"}
           {salvamento === "pendente" && "Editando…"}

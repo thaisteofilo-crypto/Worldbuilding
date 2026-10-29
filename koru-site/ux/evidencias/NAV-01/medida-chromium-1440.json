@@ -2,7 +2,7 @@
   "id": "NAV-01",
   "projeto": "chromium-1440",
   "base": "http://localhost:3340",
-  "em": "2026-10-29T01:27:07.888Z",
+  "em": "2026-10-29T01:31:56.694Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "proibidas": [
     {

@@ -7,3 +7,10 @@
 {"tarefa":"abrir ficha de personagem","rota":"/mundo","ok":true}
 {"tarefa":"perguntas ao mundo","rota":"/perguntas-ao-mundo","ok":true}
 {"tarefa":"editor e publicar (admin)","rota":"/admin/texto/livro/01","ok":true}
+{"tarefa":"pular para o conteúdo","rota":"/","ok":true}
+{"tarefa":"buscar e abrir resultado","rota":"/","ok":true}
+{"tarefa":"ler capítulo e chegar ao fim","rota":"/livro/01","ok":true}
+{"tarefa":"abrir busca (Ctrl+K) e fechar (Esc)","rota":"/","ok":true}
+{"tarefa":"cadastro: preencher e enviar","rota":"/entrar","ok":true}
+{"tarefa":"abrir ficha de personagem","rota":"/mundo","ok":true}
+{"tarefa":"perguntas ao mundo","rota":"/perguntas-ao-mundo","ok":true}

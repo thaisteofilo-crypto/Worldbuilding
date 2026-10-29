@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { TabelaEquivalente } from "@/components/admin/leitoras"
@@ -8,6 +7,7 @@ import { SectionHeader } from "@/components/koru/section-header"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { abandonoDe, periodoValido, resumoLeitoras } from "../../../_lib/leitoras"
 import { lerTexto } from "../../../_lib/textos"
+import { Voltar } from "@/components/admin/voltar"
 
 interface Props {
   params: Promise<{ slug: string[] }>
@@ -47,12 +47,7 @@ export default async function LeitorasHistoriaPage({ params, searchParams }: Pro
 
   return (
     <div className="flex flex-col gap-8">
-      <Link
-        href={`/admin/leitoras?periodo=${periodo}`}
-        className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4"
-      >
-        ← Leitoras
-      </Link>
+      <Voltar href={`/admin/leitoras?periodo=${periodo}`}>Leitoras</Voltar>
       <div>
         <h1 className="font-serif text-title font-medium md:text-title-lg">{texto.titulo}</h1>
         <p className="mt-2 text-ui">Leituras {NOME_PERIODO[periodo]}.</p>

@@ -14,6 +14,7 @@ import "server-only"
 import { unstable_cache } from "next/cache"
 import type { ImagemObra, UsoImagem } from "@/lib/contracts"
 import { isOffline } from "@/lib/offline"
+import { altOffline, lerImagemOffline } from "./imagens-offline"
 import { createAdminDb, supabaseConfigurado } from "@/lib/supabase/admin"
 import { getObra } from "./catalog"
 
@@ -88,8 +89,18 @@ const buscarAlt = unstable_cache(
   { revalidate: 86400, tags: ["imagens"] }
 )
 
+/* Sem banco (só `next dev` com KORU_OFFLINE=1): a imagem enviada pelo admin nesta sessão (IDV-06). */
+function imagemOffline(slug: string, uso: UsoImagem): ImagemObra | null {
+  const img = lerImagemOffline(uso, uso === "capa" ? slug.replace("/", "-") : slug)
+  if (!img) return null
+  const d = dimensoes(img.bytes)
+  const url = `data:${img.tipo};base64,${Buffer.from(img.bytes).toString("base64")}`
+  return { url, alt: slug.startsWith("slot-") ? altOffline(slug) : "", largura: d?.largura ?? 1200, altura: d?.altura ?? 1600 }
+}
+
 export async function getImagem(slug: string, uso: UsoImagem): Promise<ImagemObra | null> {
-  if (isOffline() || !supabaseConfigurado() || !SEGURO.test(slug) || slug.includes("..")) return null
+  if (isOffline()) return imagemOffline(slug, uso)
+  if (!supabaseConfigurado() || !SEGURO.test(slug) || slug.includes("..")) return null
   try {
     const achada = await buscar(BUCKET[uso], caminhoBase(slug, uso))
     if (!achada) return null

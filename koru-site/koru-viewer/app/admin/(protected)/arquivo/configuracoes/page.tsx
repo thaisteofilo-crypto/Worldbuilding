@@ -1,11 +1,11 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 
 import { Configuracoes, type CampoConfig, type SecaoConfig } from "@/components/admin/configuracoes"
 import { CHAVE_TITULO, lerConfigSite } from "@/lib/config-site"
 import { iaLigada } from "@/lib/ia/chave"
 import { get, getSiteContent } from "@/lib/site-content"
 import { itensDe } from "../../../_lib/imagens"
+import { Voltar } from "@/components/admin/voltar"
 
 export const metadata: Metadata = { title: "Configurações" }
 
@@ -38,9 +38,7 @@ export default async function ConfiguracoesPage({ searchParams }: Props) {
 
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
-        ← Arquivo
-      </Link>
+      <Voltar href="/admin/arquivo">Arquivo</Voltar>
       <div>
         <h1 className="font-serif text-title font-medium md:text-title-lg">Configurações</h1>
         <p className="mt-2 text-ui">Abra uma seção e mude o que quiser. Tudo salva sozinho e o aviso traz Desfazer.</p>

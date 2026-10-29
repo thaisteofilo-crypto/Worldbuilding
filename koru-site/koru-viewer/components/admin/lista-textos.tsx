@@ -2,11 +2,14 @@
 
 import * as React from "react"
 import Link from "next/link"
+import { CaretDownIcon } from "@phosphor-icons/react"
 
 import type { EstadoEditorial, TipoObra } from "@/lib/contracts"
 import type { TextoAdmin } from "@/app/admin/_lib/textos"
 import { CharacterDot } from "@/components/koru/character-dot"
 import { SectionHeader } from "@/components/koru/section-header"
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
 import { ROTULO_TIPO, dataCurta } from "./estado"
 import { PublicarRapido } from "./publicar-controle"
 
@@ -82,26 +85,28 @@ export function ListaTextos({ textos }: { textos: TextoAdmin[] }) {
         <label htmlFor="busca-textos" className="sr-only">
           Buscar texto pelo título
         </label>
-        <input
+        {/* Mesmo campo e mesmo botão segmentado do leitor (IDV-08): nada de estilo só do admin. */}
+        <Input
           id="busca-textos"
           type="search"
           value={busca}
           onChange={(e) => setBusca(e.target.value)}
           placeholder="Buscar pelo título"
           autoComplete="off"
-          className="h-11 w-full rounded-sm border border-ink bg-paper px-3 text-base sm:max-w-xs"
+          className="sm:max-w-xs"
         />
         <div role="group" aria-label="Tipo de texto" className="flex flex-wrap gap-2">
           {FILTROS.map((f) => (
-            <button
+            <Button
               key={f.valor}
               type="button"
+              variant="segmentado"
+              size="compacto"
               aria-pressed={tipo === f.valor}
               onClick={() => setTipo(f.valor)}
-              className="h-11 rounded-sm border border-ink px-3 text-ui aria-pressed:bg-ink aria-pressed:text-paper"
             >
               {f.rotulo}
-            </button>
+            </Button>
           ))}
         </div>
       </div>
@@ -133,9 +138,7 @@ export function ListaTextos({ textos }: { textos: TextoAdmin[] }) {
         <details className="group/arq">
           <summary className="flex h-11 cursor-pointer list-none items-center border-b border-ink text-ui font-bold">
             Arquivados ({arquivados.length})
-            <span aria-hidden="true" className="ml-auto transition-transform duration-150 group-open/arq:rotate-180">
-              ▾
-            </span>
+            <CaretDownIcon size={16} aria-hidden="true" className="ml-auto transition-transform duration-150 group-open/arq:rotate-180" />
           </summary>
           <ul>
             {arquivados.map((t) => (

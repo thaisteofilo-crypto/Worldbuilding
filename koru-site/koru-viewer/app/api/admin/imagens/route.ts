@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from "next/server"
 import { BUCKET, LIMITE_ALT, PASTA_ARQUIVO, altsOffline, baseArquivo, ehUso, nomeAlt } from "@/app/admin/_lib/imagens"
 import { chaveImagem, memoria } from "@/app/admin/_lib/memoria"
 import type { UsoImagem } from "@/lib/contracts"
+import { guardarImagemOffline, restaurarImagemOffline, tirarImagemOffline } from "@/lib/data/imagens-offline"
 import { isOffline } from "@/lib/offline"
 import { erroHumano, exigirAdmin } from "@/lib/production-guard"
 import { revalidatePublicSite } from "@/lib/revalidate"
@@ -55,6 +56,8 @@ export async function POST(req: NextRequest) {
     const k = chaveImagem(uso, chave)
     const anterior = memoria().imagens.get(k)
     memoria().imagens.set(k, { nome: arquivo.name, arquivada: false, em: new Date().toISOString() })
+    // Os bytes ficam na memória do servidor e o leitor os mostra (IDV-06, ponta a ponta sem banco).
+    guardarImagemOffline(uso, chave, { tipo: arquivo.type, bytes: new Uint8Array(await arquivo.arrayBuffer()) })
     return NextResponse.json({ ok: true, arquivada: anterior && !anterior.arquivada ? `teste:${anterior.nome}` : null })
   }
 
@@ -89,6 +92,7 @@ export async function DELETE(req: NextRequest) {
     const k = chaveImagem(uso, chave)
     const m = memoria().imagens.get(k)
     if (m) memoria().imagens.set(k, { ...m, arquivada: true })
+    tirarImagemOffline(uso, chave)
     return NextResponse.json({ ok: true, arquivada: m ? `teste:${m.nome}` : null })
   }
 
@@ -118,6 +122,7 @@ export async function PATCH(req: NextRequest) {
     } else {
       memoria().imagens.delete(k)
     }
+    restaurarImagemOffline(uso, chave)
     return NextResponse.json({ ok: true })
   }
 

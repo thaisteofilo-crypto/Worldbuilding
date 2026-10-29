@@ -4,6 +4,7 @@ import type { UsoImagem } from "@/lib/contracts"
 import { CORES_OBRA, characterOrder, coresDoPersonagem } from "@/lib/characters"
 import { FICHAS } from "@/components/lore/fichas"
 import { CATALOGO } from "@/lib/navigation"
+import { imagensOfflineDe } from "@/lib/data/imagens-offline"
 import { isOffline } from "@/lib/offline"
 import { createAdminDb } from "@/lib/supabase/admin"
 import { memoria } from "./memoria"
@@ -93,7 +94,13 @@ export function baseArquivo(uso: UsoImagem, chave: string) {
 
 async function arquivosNoBucket(uso: UsoImagem): Promise<Map<string, string>> {
   const mapa = new Map<string, string>()
-  if (isOffline()) return mapa
+  if (isOffline()) {
+    // Sem banco: o que foi enviado nesta sessão (mesma memória que o leitor lê, IDV-06).
+    for (const [chave, img] of imagensOfflineDe(uso)) {
+      mapa.set(baseArquivo(uso, chave), `data:${img.tipo};base64,${Buffer.from(img.bytes).toString("base64")}`)
+    }
+    return mapa
+  }
   try {
     const admin = createAdminDb()
     const { data } = await admin.storage.from(BUCKET[uso]).list("", { limit: 1000 })

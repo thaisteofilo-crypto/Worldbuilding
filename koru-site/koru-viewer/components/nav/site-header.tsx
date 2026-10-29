@@ -24,6 +24,7 @@ import { ListIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { ItemMenu } from "@/components/nav/item-menu"
+import { Marca } from "@/components/nav/marca"
 import { MenuTardio } from "@/components/nav/menu-tardio"
 import { useConta } from "@/components/nav/use-conta"
 import { BuscaGlobal, abrirBusca } from "@/components/busca/busca-sheet"
@@ -209,21 +210,5 @@ function PortaCompacta({ pathname }: { pathname: string }) {
     >
       {porta.rotulo}
     </span>
-  )
-}
-
-function Marca({ className, atual }: { className?: string; atual?: boolean }) {
-  return (
-    <Link
-      href="/"
-      aria-current={atual ? "page" : undefined}
-      className={cn(
-        "inline-flex min-h-11 items-center font-display text-marca font-extrabold",
-        className
-      )}
-    >
-      Korú
-      <span className="sr-only"> · início</span>
-    </Link>
   )
 }

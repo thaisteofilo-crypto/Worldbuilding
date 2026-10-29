@@ -34,10 +34,10 @@ export async function passosDoSite(textos: TextoAdmin[], saude: EstadoSaude): Pr
   return [
     {
       id: "banco",
-      rotulo: "Conectar o banco",
+      rotulo: "Guardar o site na internet",
       ajuda: banco
-        ? "Conectado: o que você publica fica guardado e aparece para as leitoras."
-        : "Peça a quem cuida do site para ligar o banco na hospedagem. Sem ele, as mudanças ficam só neste computador.",
+        ? "Pronto: o que você publica fica guardado e aparece para as leitoras."
+        : "Peça a quem cuida do site para fazer essa ligação. Até lá, o que você muda fica só neste computador.",
       feito: banco,
     },
     {

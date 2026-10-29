@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { PlusIcon } from "@phosphor-icons/react/dist/ssr"
 
 import { AtualizarSozinho } from "@/components/admin/atualizar-sozinho"
 import { LinhaSaude } from "@/components/admin/linha-saude"
@@ -17,7 +18,8 @@ interface Props {
 }
 
 /*
- * Entrada do admin = "Escrever" (ADM-01): 1 ação primária ("Novo texto"),
+ * Entrada do admin = "Escrever" (ADM-01): 1 ação primária ("Novo texto",
+ * a única pílula preta da tela, ADMIN-UX),
  * a linha de saúde logo abaixo (ADM-04), o "Seu site em 3 passos" enquanto
  * falta algum (ADM-06) e a lista de textos. Imagens, banners, perguntas e
  * configurações moram só em Arquivo (sem atalho repetido aqui).
@@ -38,8 +40,11 @@ export default async function EscreverPage({ searchParams }: Props) {
             <h1 className="font-serif text-title font-medium md:text-title-lg">{saudacao}, Thais.</h1>
             <p className="mt-2 text-ui">Escreva, publique e acompanhe seus textos. Para começar um, toque em Novo texto.</p>
           </div>
-          <Button asChild variant="secundaria">
-            <Link href="/admin/texto/novo">Novo texto</Link>
+          <Button asChild>
+            <Link href="/admin/texto/novo">
+              <PlusIcon aria-hidden="true" />
+              Novo texto
+            </Link>
           </Button>
         </div>
         <LinhaSaude saude={saude} />

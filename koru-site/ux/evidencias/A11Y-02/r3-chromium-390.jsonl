@@ -419,3 +419,5 @@
 {"rota":"/admin/texto/contos/amara","alvo":"titulo","tipo":"borda-campo","razao":19.92}
 {"rota":"/admin/texto/contos/amara","alvo":"Estilo do parágrafo","tipo":"borda-campo","razao":19.92}
 {"rota":"/livro/01","alvo":"TemikuCapítulo I","tipo":"bolinha","razao":19.92}
+{"rota":"/entrar","alvo":"email","tipo":"borda-campo","razao":19.92}
+{"rota":"/entrar","alvo":"senha","tipo":"borda-campo","razao":19.92}

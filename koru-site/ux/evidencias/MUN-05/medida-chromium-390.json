@@ -2,7 +2,7 @@
   "id": "MUN-05",
   "projeto": "chromium-390",
   "base": "http://localhost:3340",
-  "em": "2026-10-29T01:25:40.926Z",
+  "em": "2026-10-29T01:30:52.034Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "conversar": {
     "status": 308,

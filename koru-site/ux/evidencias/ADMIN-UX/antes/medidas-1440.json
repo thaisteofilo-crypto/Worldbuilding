@@ -1,0 +1,234 @@
+[
+  {
+    "r": "/admin",
+    "w": 1440,
+    "st": "erro",
+    "url": "/admin",
+    "sw": 0,
+    "h1": [],
+    "peq": [],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/texto/novo",
+    "w": 1440,
+    "st": "erro",
+    "url": "/admin/texto/novo",
+    "sw": 0,
+    "h1": [
+      "Novo texto"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 1,
+    "axe": []
+  },
+  {
+    "r": "/admin/texto/livro/01",
+    "w": 1440,
+    "st": "erro",
+    "url": "/",
+    "sw": 0,
+    "h1": [],
+    "peq": [],
+    "prim": 0,
+    "axe": [
+      "document-title(1)",
+      "html-has-lang(1)"
+    ]
+  },
+  {
+    "r": "/admin/leitoras",
+    "w": 1440,
+    "st": "erro",
+    "url": "/",
+    "sw": 0,
+    "h1": [],
+    "peq": [],
+    "prim": 0,
+    "axe": [
+      "document-title(1)",
+      "html-has-lang(1)"
+    ]
+  },
+  {
+    "r": "/admin/leitoras/livro/01",
+    "w": 1440,
+    "st": "erro",
+    "url": "/",
+    "sw": 0,
+    "h1": [],
+    "peq": [],
+    "prim": 0,
+    "axe": [
+      "document-title(1)",
+      "html-has-lang(1)"
+    ]
+  },
+  {
+    "r": "/admin/arquivo",
+    "w": 1440,
+    "st": "erro",
+    "url": "/",
+    "sw": 0,
+    "h1": [],
+    "peq": [],
+    "prim": 0,
+    "axe": [
+      "document-title(1)",
+      "html-has-lang(1)"
+    ]
+  },
+  {
+    "r": "/admin/arquivo/banners",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/banners",
+    "sw": 0,
+    "h1": [
+      "Banners"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Escolher imagem: Abertura da h:1x1",
+      "Escolher imagem: Cartão do Liv:1x1",
+      "Escolher imagem: Cartão dos Co:1x1",
+      "Escolher imagem: Cartão do Mun:1x1",
+      "Escolher imagem: Abertura do L:1x1",
+      "Escolher imagem: Abertura dos :1x1",
+      "Escolher imagem: Abertura do M:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/home",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/configuracoes",
+    "sw": 0,
+    "h1": [
+      "Configurações"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Escolher imagem: Imagem do top:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/imagens",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/imagens",
+    "sw": 0,
+    "h1": [
+      "Imagens"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Capas dos textos:152x20",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/imagens/capa",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/imagens/capa",
+    "sw": 0,
+    "h1": [
+      "Capas dos textos"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1",
+      "INPUT:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/cadastros",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/cadastros",
+    "sw": 0,
+    "h1": [
+      "Cadastros"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/conversas",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/conversas",
+    "sw": 0,
+    "h1": [
+      "Perguntas ao mundo"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo/configuracoes",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/configuracoes",
+    "sw": 0,
+    "h1": [
+      "Configurações"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Escolher imagem: Imagem do top:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/banners",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo/banners",
+    "sw": 0,
+    "h1": [
+      "Banners"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Escolher imagem: Abertura da h:1x1",
+      "Escolher imagem: Cartão do Liv:1x1",
+      "Escolher imagem: Cartão dos Co:1x1",
+      "Escolher imagem: Cartão do Mun:1x1",
+      "Escolher imagem: Abertura do L:1x1",
+      "Escolher imagem: Abertura dos :1x1",
+      "Escolher imagem: Abertura do M:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "r": "/admin",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin",
+    "sw": 0,
+    "h1": [
+      "Boa noite, Thais."
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/texto/novo",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/texto/novo",
+    "sw": 0,
+    "h1": [
+      "Novo texto"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 1,
+    "axe": []
+  },
+  {
+    "r": "/admin/texto/livro/01",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/texto/livro/01",
+    "sw": 0,
+    "h1": [
+      "O que ela é"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1",
+      "Enviar arquivo de áudio:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/leitoras",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/leitoras",
+    "sw": 0,
+    "h1": [
+      "Leitoras"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/leitoras/livro/01",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/leitoras/livro/01",
+    "sw": 0,
+    "h1": [
+      "O que ela é"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  },
+  {
+    "r": "/admin/arquivo",
+    "w": 1440,
+    "st": 200,
+    "url": "/admin/arquivo",
+    "sw": 0,
+    "h1": [
+      "Arquivo"
+    ],
+    "peq": [
+      "Pular para o conteúdo:1x1"
+    ],
+    "prim": 0,
+    "axe": []
+  }
+]

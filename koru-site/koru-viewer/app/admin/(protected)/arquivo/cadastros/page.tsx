@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 
 import { ABAS_LEITORAS, Abas } from "@/components/admin/abas"
 
@@ -8,6 +7,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { requireAdmin } from "@/lib/auth/require-admin"
 import { isOffline } from "@/lib/offline"
 import { createAdminDb } from "@/lib/supabase/admin"
+import { Voltar } from "@/components/admin/voltar"
 
 export const metadata: Metadata = { title: "Cadastros" }
 
@@ -42,9 +42,7 @@ export default async function CadastrosPage() {
   const cadastros = await listarCadastros()
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
-        ← Arquivo
-      </Link>
+      <Voltar href="/admin/arquivo">Arquivo</Voltar>
       <Abas rotulo="Perguntas e cadastros" itens={ABAS_LEITORAS} atual="/admin/arquivo/cadastros" />
       <h1 className="font-serif text-title font-medium md:text-title-lg">Cadastros</h1>
       {cadastros === null ? (

@@ -2,7 +2,7 @@
   "id": "MUN-03",
   "projeto": "chromium-390",
   "base": "http://localhost:3340",
-  "em": "2026-10-29T01:25:42.676Z",
+  "em": "2026-10-29T01:30:50.996Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "limite": "≤ 32 focáveis, 100% tabelas rotuladas, th[scope], 0px rolagem lateral",
   "aprovado": true,

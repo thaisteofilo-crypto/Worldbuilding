@@ -4,6 +4,7 @@ import Link from "next/link"
 import { GradeImagens } from "@/components/admin/grade-imagens"
 import type { UsoImagem } from "@/lib/contracts"
 import { TITULO_USO, itensDe } from "../../../_lib/imagens"
+import { Voltar } from "@/components/admin/voltar"
 
 export const metadata: Metadata = { title: "Imagens" }
 
@@ -19,9 +20,7 @@ export default async function ImagensIndice() {
   const grupos = await Promise.all(USOS.map(async (uso) => ({ uso, itens: await itensDe(uso) })))
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
-        ← Arquivo
-      </Link>
+      <Voltar href="/admin/arquivo">Arquivo</Voltar>
       <div>
         <h1 className="font-serif text-title font-medium md:text-title-lg">Imagens</h1>
         <p className="mt-2 text-ui">Toque numa imagem para trocar. Sem imagem, o site usa a capa gerada.</p>

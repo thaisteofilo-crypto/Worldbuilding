@@ -54,3 +54,70 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
   expect(total).toBeLessThanOrEqual(3)
   expect(espacos).toBe(8)
 })
+
+/*
+ * IDV-06 ponta a ponta sem banco: a imagem enviada no admin aparece no site.
+ * Offline, a rota /api/admin/imagens guarda os bytes na memória do servidor
+ * (lib/data/imagens-offline.ts) e getImagem() lê da mesma memória, fazendo o
+ * papel do Storage. Prova: 3 toques no admin → /entrar mostra a imagem nova
+ * no espaço `slot-entrar`, com o alt escrito pela autora, proporção fixa e
+ * CLS 0. Depois tira a imagem (o site volta ao placeholder).
+ * O que falta para a nota cheia (Storage real) está em ../ux/evidencias/IDV-06/BLOQUEIO.md.
+ */
+test("IDV-06 a troca no admin aparece no site (slot-entrar), com alt e CLS 0", async ({ page, request }, info) => {
+  test.setTimeout(300_000)
+  const ALT = "Luz dourada caindo do teto do Akwu"
+  await page.goto("/admin/arquivo", { timeout: 150_000 })
+  const cartao = page.locator("li[data-banner='slot-entrar']")
+  const { toques } = await countTaps(page, async (t) => {
+    await t.tocar(page.getByRole("link", { name: /Banners/ }).first())
+    await expect(cartao).toBeVisible({ timeout: 150_000 })
+    const escolha = page.waitForEvent("filechooser")
+    await t.tocar(cartao.getByRole("button", { name: /(Trocar|Enviar) imagem/ }))
+    ;(await escolha).setFiles({ name: "entrar.png", mimeType: "image/png", buffer: PNG })
+  })
+  await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 60_000 })
+  const campo = cartao.locator('[data-slot="alt-slot"]')
+  await campo.fill(ALT)
+  await campo.press("Enter")
+  await expect(page.getByText("Descrição salva.")).toBeVisible({ timeout: 60_000 })
+
+  try {
+    await page.addInitScript(() => {
+      const w = window as unknown as { __cls: number }
+      w.__cls = 0
+      new PerformanceObserver((l) => {
+        for (const e of l.getEntries() as unknown as { value: number; hadRecentInput: boolean }[]) if (!e.hadRecentInput) w.__cls += e.value
+      }).observe({ type: "layout-shift", buffered: true })
+    })
+    await page.goto("/entrar", { timeout: 150_000 })
+    const slot = page.locator("[data-slot='ilustracao'][data-nome='entrar']")
+    const img = slot.locator("img")
+    await expect(img).toHaveAttribute("src", /^data:image\/png;base64,/, { timeout: 60_000 })
+    await expect(img).toHaveAttribute("alt", ALT)
+    await expect(slot).not.toHaveAttribute("data-vazio", "true")
+    const proporcao = await slot.evaluate((el) => getComputedStyle(el).aspectRatio)
+    await page.waitForTimeout(1500)
+    const cls = await page.evaluate(() => (window as unknown as { __cls: number }).__cls)
+
+    const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")
+    fs.mkdirSync(dir, { recursive: true })
+    await slot.screenshot({ path: path.join(dir, `ciclo4-${info.project.name}_entrar-com-imagem.png`) })
+    fs.writeFileSync(
+      path.join(dir, `ciclo4-${info.project.name}_ponta-a-ponta.json`),
+      JSON.stringify(
+        { quando: new Date().toISOString(), modo: "KORU_OFFLINE=1 (memória do servidor no lugar do Storage)", toquesNoAdmin: toques + 1, tela: "/entrar", espaco: "slot-entrar", imagemNoSite: true, alt: ALT, proporcao, cls },
+        null,
+        2
+      ) + "\n"
+    )
+    expect(toques + 1).toBeLessThanOrEqual(3)
+    expect(cls).toBe(0)
+  } finally {
+    // Limpa: tira a imagem e o alt (a memória é do servidor de desenvolvimento, compartilhado).
+    await request.delete("/api/admin/imagens", { data: { uso: "home", chave: "slot-entrar" } }).catch(() => undefined)
+    await request.put("/api/admin/imagens", { data: { uso: "home", chave: "slot-entrar", alt: "" } }).catch(() => undefined)
+  }
+  await page.goto("/entrar", { timeout: 150_000 })
+  await expect(page.locator("[data-slot='ilustracao'][data-nome='entrar']")).toHaveAttribute("data-vazio", "true")
+})

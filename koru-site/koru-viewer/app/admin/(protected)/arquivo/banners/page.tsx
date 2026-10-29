@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 
 import { Banners, type BannerItem } from "@/components/admin/banners"
 import { itensDe } from "../../../_lib/imagens"
+import { Voltar } from "@/components/admin/voltar"
 
 export const metadata: Metadata = { title: "Banners" }
 
@@ -30,9 +30,7 @@ export default async function BannersPage() {
   const todos = await itensDe("home")
   return (
     <div className="flex flex-col gap-10">
-      <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
-        ← Arquivo
-      </Link>
+      <Voltar href="/admin/arquivo">Arquivo</Voltar>
       <div>
         <h1 className="font-serif text-title font-medium md:text-title-lg">Banners</h1>
         <p className="mt-2 text-ui">

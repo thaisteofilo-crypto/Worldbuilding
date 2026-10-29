@@ -1,3 +1,5 @@
 {"caso":"erros-campo","r":[{"id":"email","invalido":true,"alerta":true},{"id":"senha","invalido":true,"alerta":true}]}
 {"caso":"colagem-senha","aceitou":true,"autocomplete":"current-password"}
 {"caso":"toast","live":"polite","focoMantido":true,"visivelApos7s":true,"ms":7069}
+{"caso":"erros-campo","r":[{"id":"email","invalido":true,"alerta":true},{"id":"senha","invalido":true,"alerta":true}]}
+{"caso":"colagem-senha","aceitou":true,"autocomplete":"current-password"}

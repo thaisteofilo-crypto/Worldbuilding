@@ -13,3 +13,4 @@
 {"rota":"/admin","grupos":["Rascunhos (3)","No ar (35)"],"barras":0,"barrasSemRotulo":0,"tabelas":0,"bolinhasSemRotulo":0,"bomi":false,"captura":"r3-chromium-390-_admin.png"}
 {"rota":"/admin/leitoras","grupos":[],"barras":17,"barrasSemRotulo":0,"tabelas":2,"bolinhasSemRotulo":0,"bomi":false,"captura":"r3-chromium-390-_admin_leitoras.png"}
 {"rota":"/mundo#biblia","grupos":[],"barras":0,"barrasSemRotulo":0,"tabelas":0,"bolinhasSemRotulo":0,"bomi":false,"captura":"r3-chromium-390-_mundo_biblia.png"}
+{"rota":"/mundo#biblia","grupos":[],"barras":0,"barrasSemRotulo":0,"tabelas":0,"bolinhasSemRotulo":0,"bomi":true,"captura":"r3-chromium-390-_mundo_biblia.png"}

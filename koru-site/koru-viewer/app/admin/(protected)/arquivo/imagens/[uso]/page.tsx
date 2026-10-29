@@ -1,11 +1,11 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 
 import { ABAS_IMAGENS, Abas } from "@/components/admin/abas"
 import { notFound, permanentRedirect } from "next/navigation"
 
 import { GradeImagens } from "@/components/admin/grade-imagens"
 import { TITULO_USO, ehUso, itensDe } from "../../../../_lib/imagens"
+import { Voltar } from "@/components/admin/voltar"
 
 interface Props {
   params: Promise<{ uso: string }>
@@ -25,9 +25,7 @@ export default async function ImagensPage({ params }: Props) {
 
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/admin/arquivo" className="inline-flex h-11 items-center self-start text-ui underline underline-offset-4">
-        ← Arquivo
-      </Link>
+      <Voltar href="/admin/arquivo">Arquivo</Voltar>
       <Abas rotulo="Tipos de imagem" itens={ABAS_IMAGENS} atual={`/admin/arquivo/imagens/${uso}`} />
       <div>
         <h1 className="font-serif text-title font-medium md:text-title-lg">{TITULO_USO[uso]}</h1>

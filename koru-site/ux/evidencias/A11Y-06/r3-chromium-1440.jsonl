@@ -5,3 +5,5 @@
 {"rota":"/livro/01","niveis":[1]}
 {"rota":"/admin/leitoras","tabelas":2,"violacoes":[]}
 {"rota":"/admin","tabelas":0,"violacoes":[]}
+{"rota":"/livro/01","niveis":[1,2]}
+{"rota":"/contos/amara","niveis":[1,2,2,2,2,2,2,2]}

@@ -1,8 +1,8 @@
 {
   "id": "MUN-06",
   "projeto": "chromium-390",
-  "base": "http://localhost:3460",
-  "em": "2026-10-28T22:54:31.452Z",
+  "base": "http://localhost:3340",
+  "em": "2026-10-29T01:30:52.077Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "navegador": "chromium",
   "tecladoSimuladoPx": 380,
