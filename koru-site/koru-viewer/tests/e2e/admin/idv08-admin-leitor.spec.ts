@@ -55,7 +55,13 @@ async function amostra(alvo: Locator, o: { texto?: string; largura?: number; cam
     const r = h.getBoundingClientRect()
     const fx = r.left % 1
     const fy = r.top % 1
-    if (fx || fy) h.style.transform = `translate(${-fx}px, ${-fy}px)`
+    // Deslocamento de layout (não transform): o recorte cai no pixel inteiro
+    // mesmo dentro de barras fixas compostas em camada própria.
+    if (fx || fy) {
+      if (getComputedStyle(h).position === "static") h.style.position = "relative"
+      h.style.left = `${-fx}px`
+      h.style.top = `${-fy}px`
+    }
   }, o)
 }
 
