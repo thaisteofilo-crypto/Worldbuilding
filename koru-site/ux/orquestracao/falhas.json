@@ -1,1 +1,340 @@
-{"ok":["IDV-03","A11Y-08","MOB-01","MOB-02","HOME-01","HOME-02","MUN-01","MUN-02","MUN-03","MUN-04","MUN-06","NAV-01","LEI-01","LEI-03","LEI-04","LEI-05","LEI-08","SUP-04","SEG-02","ADM-01","ADM-04","ADM-05","ANL-01","HEU-02","HEU-05","MUN-05","A11Y-01","A11Y-02","A11Y-03","A11Y-04","A11Y-05","A11Y-06","A11Y-07","A11Y-09","IDV-02","IDV-04","LEI-02","LEI-06","LEI-07","AUD-01","AUD-02","AUD-05"],"falhas":[{"id":"SUP-01","nota":8.5,"problema":"Check 4 da rubrica (grep 'create table|alter table|create policy' scripts/ = 0) dá 6 ocorrências (testar-banco-pglite.mjs, supabase-setup.mjs). supabase db reset/db diff --linked e o keep-alive no projeto novo não podem ser verificados sem CLI e Supabase real.","correcao":"Mover o DDL de stubs de auth/storage/cron do pglite para um arquivo fora de scripts/ (ex.: supabase/tests/_stubs.sql ou tests/pglite/) e montar a string schema_migrations sem os literais 'create table' (ou SQL em arquivo .sql separado fora de scripts/). Assim o grep dá 0."},{"id":"SUP-02","nota":8.5,"problema":"Advisors (Security/Performance) e `supabase test db` real e `select count(*) ... not rowsecurity`=0 no banco real não podem ser rodados (sem CLI nem Supabase). A cobertura é pglite, não Postgres real.","correcao":"Rodar `supabase test db` e os Advisors no projeto novo quando houver acesso e registrar a saída em ux/evidencias/SUP-02. Sem mudança de código."},{"id":"SUP-03","nota":8,"problema":"`tsc --noEmit` não está limpo: 1 erro em tests/e2e/identidade/nucleo.spec.ts:39 (test.skip com callback de 1 argumento). A rubrica exige tsc strict verde. O diff de tipos contra o banco linkado não pôde ser rodado localmente.","correcao":"Em tests/e2e/identidade/nucleo.spec.ts:39 trocar o callback do test.skip por `({ browserName }, info) => ...` (2 args) ou `test.skip(cond, 'motivo')`; rodar `npx tsc --noEmit` até exit 0."},{"id":"SEG-01","nota":8.5,"problema":"Check 4 (.env.example 1:1 com process.env): sobram SITE_URL, KORU_ADMIN_EMAIL e SUPABASE_DB_URL no exemplo sem match no grep de process.env em app/components/lib (SITE_URL é usado em app/layout.tsx e lib/social, KORU_ADMIN_EMAIL e SUPABASE_DB_URL só em scripts). Não há gitleaks nem `next build` rodados aqui. .claude/settings.local.json guarda JWTs/chave do projeto antigo em texto claro (ignorado pelo git, mas deve ser revogado/documentado).","correcao":"Documentar em .env.example (comentário) que SITE_URL/KORU_ADMIN_EMAIL/SUPABASE_DB_URL são de scripts, ou fazer o check cobrir scripts/ e app/layout.tsx; revogar as chaves antigas e limpar as linhas de settings.local.json; rodar `next build` + grep em .next/static e gitleaks e salvar a saída."},{"id":"SEG-03","nota":8.5,"problema":"O host antigo aaegowtthdgvbidmggct aparece em koru-site/koru-viewer/.env.local (gitignored) e em test-results/ (artefatos de trace); a rubrica pede 0 referências. Observatory e verificação de 0 violações de CSP nas 6 rotas com áudio tocando não foram feitos nesta revisão, e o Set-Cookie sem cache em CDN não foi verificado.","correcao":"Atualizar .env.local para o projeto novo (ou remover a URL antiga), apagar test-results/ e .claude/settings.local.json do histórico local; rodar o Playwright de CSP nas 6 rotas com áudio e salvar a saída em ux/evidencias/SEG-03; rodar Observatory no preview."},{"id":"ADM-02","nota":8,"problema":"A medição publicado->leitor em ≤10 s e o agendamento em ≤11 min não foram medidos de verdade (só por leitura de código/cron); o log verde completo de ciclo 2 não foi regravado (servidor caiu). Agendar leva 4 toques no total, o que cabe em 3+2.","correcao":"Regravar o admin.spec.ts completo em servidor estável, com o teste publicado->leitor medido em preview com banco, e anexar o log verde."},{"id":"ADM-03","nota":8.5,"problema":"Evidência só do pacote P5 (27/10), sem repetição no ciclo 2 e sem confirmação ao vivo de que a imagem nova aparece no leitor, pois o servidor está em 500.","correcao":"Rodar de novo o teste de troca das 4 imagens após subir o servidor e registrar a imagem nova no leitor."},{"id":"ADM-06","nota":8.5,"problema":"A varredura de jargão (0 ocorrências da lista proibida no DOM de todas as telas) não consta no log de ciclo 2, e não pude conferir o DOM ao vivo (500).","correcao":"Gravar a saída de uma varredura do DOM de todas as rotas do admin contra a lista proibida (slug, bucket, RLS, revalidate, token, site_content) e anexar."},{"id":"ANL-02","nota":8,"problema":"O critério pede pgTAP em Postgres real; PGlite não executa o pg_cron e simula auth.*. Os checks de salt de 24 h e de cascata ao apagar a conta não aparecem explícitos no log, e o aviso de até 2 frases em /entrar não foi visto ao vivo (500).","correcao":"Rodar npm run test:db com o stack do Supabase CLI, ou listar no log os 5 checks pgTAP com resultado ok. Verificar o aviso em /entrar e no perfil."},{"id":"ANL-03","nota":8,"problema":"Não há comparação número a número com query SQL independente, nem medidas de LCP ≤2,0 s em 4G, axe e scrollWidth em 320/390 para esta tela no ciclo 2, nem teste de MVs negadas para anon.","correcao":"Adicionar teste de seed determinístico comparando cada número da tela com SQL, medir Lighthouse mobile 4G e axe na tela Leitoras, e testar MVs negadas para anon e authenticated."},{"id":"IDV-05","nota":5,"problema":"A condição (c) da emenda 3 (fidelidade <10% aos SVGs oficiais) falha em todos os 8 modelos. A revisão lado a lado com a autora não foi registrada.","correcao":"Reajustar lib/grafismo/doppler.ts modelo a modelo (geometria, proporção e posição das faixas) até o pixelmatch contra public/grafismos/doppler ficar <10%. Regerar fidelidade-pixelmatch.txt. Registrar a aprovação da autora com data."},{"id":"IDV-09","nota":4,"problema":"Faltam 8/8 pares com ≥9 de 10 traços conferidos e a aprovação datada da autora. Há 1 par sem captura e a revisão lado a lado não foi feita.","correcao":"Capturar o sumário mobile a 390 em /contos/amara com o dev descarregado. Preencher o checklist de 10 traços para os 8 pares comparando com ux/switch-lit-shots. Corrigir os desvios fora da lista de decisões. Registrar a aprovação da autora com data."},{"id":"SOC-01","nota":6,"problema":"A suíte de peças não passa. O teste de tokens quebra porque globals.css não declara --color-white. O p95 a frio ≤1,5s não foi medido em build de produção. Faltam os validadores externos e a aprovação da autora.","correcao":"Restaurar o token --color-white em globals.css, ou atualizar o teste para o novo nome do token. Medir o p95 a frio com next build && next start e anexar o resultado. Rodar pecas.spec.ts inteira em servidor descarregado até passar 100%. Registrar a validação dos cards em URL de preview e a aprovação da autora."},{"id":"SOC-02","nota":7,"problema":"Não consegui confirmar o fluxo de ponta a ponta (≤2 toques, UTM, alt copiado, origem no painel) com testes verdes. A edição da frase não atualiza as prévias de forma verificável, ou é lenta demais no dev.","correcao":"Reexecutar gerar-post.spec.ts e origem-admin.spec.ts a 390 e a 1440 com o dev descarregado. Se 'editar a frase atualiza as prévias' continuar falhando, corrigir o debounce ou a atualização da prévia no gerador e anexar o log verde em ux/evidencias/SOC-02."},{"id":"HEU-01","nota":8.5,"problema":"Falta confirmar 'perguntar ao mundo' e 'publicar' em 1440 com o servidor livre. O envio de áudio não foi exercitado de verdade no teste (skip), só por código.","correcao":"Rodar feedback.spec.ts em chromium-1440 com workers=1 e confirmar verde. Dar ao envio de áudio um fallback sem AAC (arquivo já em m4a) para o teste não pular."},{"id":"HEU-03","nota":7.5,"problema":"O teste que prova arquivar, desfazer e diálogo nominal está vermelho por seletor ambíguo. A rubrica exige teste Playwright por ação destrutiva, e a suíte versionada não passa. O teste só cobre texto; imagem, áudio e conversa têm Desfazer no código (grade-imagens, area-audio, lista-conversas), mas sem teste de arquivamento dedicado.","correcao":"Em prevencao.spec.ts, trocar o seletor por page.locator('[data-slot=toast]').getByRole('button',{name:'Desfazer'}) ou { exact:true, description } do toast, e fazer o mesmo no trecho posterior. Acrescentar um teste curto de arquivar e desfazer para imagem e conversa."},{"id":"HEU-04","nota":8,"problema":"Não consegui confirmar a suíte inteira verde nos 2 viewports agora. A tarefa 15 (login) não foi medida (precisa de Supabase real, tratada como ambiente indisponível). O relatório medido vem de uma execução anterior.","correcao":"Reexecutar orcamento.spec.ts com workers=1 em 390 e 1440 contra o servidor sem carga (ou next start) e regravar o orcamento.md. Investigar se a tarefa 4 em 1440 (falhou em 8s) é flaky ou estourou o limite real."},{"id":"A11Y-10","nota":7,"problema":"A rubrica exige o relatório do CI com Lighthouse em 100% das rotas (medido só em dev, 12 rotas), o fluxo 4/4 em NVDA e VoiceOver e 6/6 tarefas em iPhone e Android. Nada disso foi executado. É inevitável no ambiente, mas o CI não rodou e as rotas do admin podem não ter Lighthouse.","correcao":"Mesclar ci.yml no main e anexar o artefato do Lighthouse. Medir Lighthouse também nas rotas do admin em 390 e 1440. Executar e assinar o checklist de roteiro-aparelhos.md com data e versões."},{"id":"IDV-01","nota":8.5,"problema":"lib/social/cores.ts diverge do @theme (gerar-cores.mjs --check falha), então a fonte única de cor está dessincronizada.","correcao":"Rodar `npm run cores` em koru-viewer e commitar lib/social/cores.ts."},{"id":"IDV-06","nota":7.5,"problema":"CLS não é 0 nas aberturas de livro e contos; alt é sempre \"\" nos usos (alt obrigatório/editável não demonstrado); troca em ≤3 toques sem teste.","correcao":"Reservar altura/proporção na capa-leitura (e fonte/skeleton) para eliminar o shift e medir CLS=0; expor campo alt no admin de imagens do slot; adicionar teste de toques."},{"id":"IDV-07","nota":8.5,"problema":"Não confirmei FAQ, sumário, tabelas do admin nem hover sem salto em /contos/amara, /livro/01, /biblia/parte-03 (falhas por instabilidade do servidor).","correcao":"Reexecutar identidade.spec.ts -g 'IDV-07' com next start e cobrir FAQ/sumário/tabelas do admin."},{"id":"IDV-08","nota":8.5,"problema":"lib/social/cores.ts fora de sincronia com @theme quebra a 'fonte única de cor por personagem'.","correcao":"Rodar `npm run cores` e commitar; reexecutar o teste IDV-08."},{"id":"PERF-01","nota":5,"problema":"Meta de Performance >= 90 em todas as 8 rotas (4 delas >= 95) não atingida; o LCP de cerca de 4 s derruba o score. Não há rodada do CI no GitHub que comprove o gate verde.","correcao":"Resolver o LCP: o hero espera o Suspense de app/(viewer)/loading.tsx revelar o conteúdo ($RC). Tirar o loading.tsx das rotas SSG do leitor, ou mover o Suspense só para o trecho dinâmico, e reduzir o JS. Depois re-medir com lhci até a mediana ficar >= 0,90."},{"id":"PERF-02","nota":4,"problema":"LCP (4 s contra 2 s) e TBT fora da meta nas rotas do leitor. O elemento LCP é o grafismo hero, não o título ou o primeiro parágrafo no HTML inicial.","correcao":"Entregar o título ou o primeiro parágrafo no HTML inicial sem esperar o boundary do Suspense: remover app/(viewer)/loading.tsx das rotas SSG de leitura e manter só a parte dinâmica (progresso, player) em Suspense. Tornar o grafismo hero não-LCP (decorativo, sem fetchpriority). Reduzir o JS para baixar o TBT."},{"id":"PERF-03","nota":5,"problema":"First-load JS é de 158 a 181 KB gzip, acima de 120 KB e até de 150 KB em / (170), contos (181), livro (181) e biblia (181). A meta de 9/10 não foi atingida. Falta também prova das 6.000 linhas removidas desde 73876f2.","correcao":"Cortar cerca de 60 KB gzip: lazy-load do player de áudio e dos componentes cliente fora do caminho de leitura, trocar o Button/cva/Slot usados em páginas só de leitura por elementos nativos, auditar com @next/bundle-analyzer as 3 maiores dependências no chunk compartilhado. Registrar em evidência o git diff --shortstat 73876f2..HEAD com a redução líquida de linhas."},{"id":"PERF-04","nota":6,"problema":"Portão definido, mas inoperante: proteção de branch não comprovada, 0 execuções verdes registradas, e o job lighthouse vai falhar enquanto PERF-01 a PERF-03 não forem corrigidos. Também não há evidência do auto-publish passando pelo CI.","correcao":"Aplicar a proteção com o comando gh api do cabeçalho do ci.yml em stage e main e guardar a saída em ux/evidencias/PERF-04. Corrigir PERF-01 a PERF-03 para o job lighthouse ficar verde. Acumular 10 execuções verdes seguidas, com o tempo total medido (<= 12 min). Fazer o hook de auto-publish subir por PR ou checar o CI antes do push."},{"id":"AUD-03","nota":8,"problema":"A pasta evidencias/AUD-03 está vazia. Os 7 checks não têm registro, nem os que dão para fazer localmente (pgTAP, ls public/media, 64 kbps/mono/LUFS do arquivo gerado). O cache usa unstable_cache em vez de 'use cache' com cacheLife de 5 h, o que o comentário do código justifica. A conversão no navegador não foi medida com ffprobe.","correcao":"Criar ux/evidencias/AUD-03/checks.txt com: a saída do pgTAP de supabase/tests/04_audio_publicacao.test.sql, 'ls public/media' vazio, o 'Range' esperado (206) e 400/403 anotados como pendentes de Supabase real, e a medição de bitrate/canais/LUFS de um M4A gerado pelo converter (decodificar em Node ou ffprobe via npx). Registrar a decisão unstable_cache vs 'use cache' no mesmo arquivo."},{"id":"AUD-04","nota":7.5,"problema":"O fluxo exige codificar AAC no navegador. Nos navegadores testados ele cai na mensagem 'Este navegador não converte áudio', então a autora no celular pode ficar sem enviar. A mensagem manda abrir 'Chrome ou Safari', e nos testes nenhum dos dois codifica. A primeira fase mostrada é 'Convertendo', e não 'Enviando N%' como a rubrica pede.","correcao":"Em components/admin/area-audio.tsx, quando converterParaM4a devolver null, enviar o arquivo original (m4a/mp3/wav) em vez de recusar e deixar a normalização para uma rotina no servidor (acaoAudioEnviado). Se isso não for possível, trocar a mensagem por uma que nomeie os navegadores onde a conversão funciona, com base na evidência. Mostrar o rótulo inicial como 'Enviando N%', com 'Convertendo' dentro dessa fase ou antes dela, sem criar um quinto estado."}]}
+{
+ "rodada": "wf_a4195367-1b8",
+ "data": "2026-10-28",
+ "placar": "42/70",
+ "ok": [
+  "LEI-01",
+  "LEI-03",
+  "LEI-04",
+  "LEI-06",
+  "LEI-07",
+  "ADM-01",
+  "ADM-03",
+  "ADM-04",
+  "ADM-05",
+  "ADM-06",
+  "ANL-01",
+  "ANL-02",
+  "IDV-01",
+  "IDV-02",
+  "IDV-03",
+  "IDV-04",
+  "IDV-07",
+  "HOME-01",
+  "HOME-02",
+  "MOB-01",
+  "MOB-02",
+  "MUN-01",
+  "MUN-03",
+  "MUN-04",
+  "MUN-05",
+  "MUN-06",
+  "NAV-01",
+  "HEU-01",
+  "HEU-03",
+  "HEU-05",
+  "A11Y-01",
+  "A11Y-02",
+  "A11Y-03",
+  "A11Y-04",
+  "A11Y-05",
+  "A11Y-06",
+  "A11Y-07",
+  "A11Y-08",
+  "A11Y-09",
+  "SUP-04",
+  "SEG-01",
+  "SEG-02"
+ ],
+ "bloqueados": [
+  "PERF-01",
+  "PERF-02",
+  "PERF-04",
+  "LEI-02",
+  "AUD-03",
+  "AUD-04",
+  "AUD-05",
+  "ADM-02",
+  "ANL-03",
+  "IDV-05",
+  "IDV-09",
+  "SOC-01",
+  "SOC-02",
+  "HEU-04",
+  "A11Y-10",
+  "SUP-01",
+  "SUP-02",
+  "SUP-03",
+  "SEG-03"
+ ],
+ "falhas": [
+  {
+   "id": "PERF-01",
+   "nota": 7,
+   "bloqueado": true,
+   "problema": "Admin só mede com Supabase vivo e cookie de conta de teste; o CI (lhci) nunca rodou, pois o push está proibido.",
+   "correcao": "Levar o LCP simulado das rotas com 93 a 94 para perto de 2,0 s para chegar a 4 rotas ≥ 95. Medir /perguntas-ao-mundo com o banco vivo. Rodar o lhci no CI com o cookie de teste para medir o admin."
+  },
+  {
+   "id": "PERF-02",
+   "nota": 5,
+   "bloqueado": true,
+   "problema": "Os dados de campo p75 (28 dias, ≥ 100 amostras por rota) dependem de produção e de tráfego real. O banco vivo também falta para /perguntas-ao-mundo.",
+   "correcao": "Tirar o grafismo do caminho do LCP (SVG inline ou fetchpriority/preload, ou fora do LCP) e reduzir o JS inicial que o Lantern conta antes da pintura. Depois, coletar web_vital em produção."
+  },
+  {
+   "id": "PERF-03",
+   "nota": 6,
+   "bloqueado": false,
+   "problema": "O JS inicial está 35 a 54 KB acima de 120 KB. O knip aponta 1 arquivo morto e 3 exports sem uso, e a rubrica pede 0.",
+   "correcao": "Apagar selo-lido.tsx e os exports grafismoDe, rotuloDaBolinha e estaLida. Reduzir tailwind-merge (8 KB) e o cromo do leitor. Se o piso do framework impedir de fato, decidir com a autora entre aceitar a meta de 150 KB ou mudar de framework."
+  },
+  {
+   "id": "PERF-04",
+   "nota": 3,
+   "bloqueado": true,
+   "problema": "Exige histórico de 10 execuções verdes na Action e proteção de branch no GitHub, e a regra proíbe push, então o CI nunca rodou.",
+   "correcao": "Remover as 6 supressões (ou justificá-las). Fazer o push e comprovar 10 execuções verdes, ativar a proteção de branch em main e stage com os checks obrigatórios, medir o pipeline em ≤ 12 min e fazer o auto-publish passar pelo CI."
+  },
+  {
+   "id": "LEI-02",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "Supabase vivo e narração real indisponíveis.",
+   "correcao": "Rodar tests/e2e/leitura/lei02-entre-aparelhos.spec.ts com Supabase acessível e leitora descartável. Com isso o critério chega a 9+."
+  },
+  {
+   "id": "LEI-05",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "O cabeçalho compacto tem 4 controles (a rubrica pede ≤3 no desktop). Com áudio publicado o mobile passa de 5.",
+   "correcao": "Em components/nav/site-header.tsx, no modo compacto, trocar a porta atual por um span com aria-current. Fundir o mini-player e o Sumário para manter ≤5 controles com áudio."
+  },
+  {
+   "id": "LEI-08",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "A pasta só tem capturas, sem log de teste automatizado nem axe para ≤1 marcação por termo e 0 navegações. Também faltam as 5 verificações de diálogo da A11Y-05.",
+   "correcao": "Gravar em LEI-08 o resultado do teste (1 marcação por termo em todos os textos, 0 navegações, sheet ≤40% da altura) e o do axe."
+  },
+  {
+   "id": "AUD-01",
+   "nota": 8,
+   "bloqueado": false,
+   "problema": "O teste principal (1 toque, mini-player ≤64px, áudio segue no Próximo) não tem execução verde final em chromium-390 em produção. Só há a faixa de demonstração.",
+   "correcao": "Reexecutar audio.spec.ts:37 em chromium-390 e chromium-1440 com next start. Se o worker travar, isolar o teste e gravar o log verde."
+  },
+  {
+   "id": "AUD-02",
+   "nota": 8,
+   "bloqueado": false,
+   "problema": "O último log de AUD-02 está vermelho no teste de play() sem gesto. Não há evidência de que passou depois.",
+   "correcao": "Corrigir ou reexecutar audio.spec.ts:335 e gravar o log verde. Incluir axe nos 3 estados."
+  },
+  {
+   "id": "AUD-03",
+   "nota": 6,
+   "bloqueado": true,
+   "problema": "Docker Desktop não inicia e o host do Supabase não resolve.",
+   "correcao": "Com Supabase acessível, rodar check-supabase-real.mjs e 'npx supabase test db', e gravar a saída."
+  },
+  {
+   "id": "AUD-04",
+   "nota": 7,
+   "bloqueado": true,
+   "problema": "Produção, Supabase vivo e aparelho físico indisponíveis.",
+   "correcao": "Rodar o e2e do admin contra produção ou preview com Supabase vivo e um upload real de áudio."
+  },
+  {
+   "id": "AUD-05",
+   "nota": 7.5,
+   "bloqueado": true,
+   "problema": "Nenhuma obra tem narração real (decisão travada: 'Áudio em breve').",
+   "correcao": "Publicar narração real e medir 20 instantes em um build de produção."
+  },
+  {
+   "id": "ADM-02",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "Supabase vivo indisponível (DNS do host não resolve).",
+   "correcao": "Reativar o projeto e rodar o e2e com E2E_BASE_URL em preview com banco; confirmar o job koru-agendados."
+  },
+  {
+   "id": "ANL-03",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "Supabase vivo e sessão de admin em produção indisponíveis.",
+   "correcao": "Com o banco no ar e um admin real, rodar o Lighthouse mobile em /admin/leitoras e repetir views-anon-rest."
+  },
+  {
+   "id": "IDV-05",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "O 9 exige revisão lado a lado aprovada pela autora (pendente; prancha folha-catalogo-ciclo1.png pronta). Esse item é externo e não pode ser simulado.",
+   "correcao": "A autora olha ux/evidencias/IDV-05/folha-catalogo-ciclo1.png e registra data e 'aprovado' em notas-ciclo1.md."
+  },
+  {
+   "id": "IDV-09",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "O 9 exige aprovação da autora registrada com data (BLOQUEIO.md). Ela não pode ser simulada.",
+   "correcao": "Remover o flutuante de conversa da leitura, rodar node scripts/capturar-idv09.mjs <base> e pedir à autora que registre data e aprovação no fim de checklist-ciclo1.md."
+  },
+  {
+   "id": "SOC-01",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "O 9 exige validação no Sharing Debugger e no LinkedIn Post Inspector, que pedem URL pública de preview, e aprovação da autora. Os dois são externos.",
+   "correcao": "Publicar uma URL de preview e validar nos dois validadores. A autora aprova as pranchas. Depois, com o servidor de pé, confirmar og:image:alt em 100% das rotas."
+  },
+  {
+   "id": "SOC-02",
+   "nota": 8.5,
+   "bloqueado": true,
+   "problema": "A origem de ponta a ponta com Supabase real não pôde ser provada. O host de NEXT_PUBLIC_SUPABASE_URL não resolveu no DNS (NXDOMAIN em 28/10 às ~14:45) e a etapa 'De onde vieram' no painel depende do banco vivo.",
+   "correcao": "Com o Supabase respondendo, rodar tests/e2e/social/origem-supabase.spec.ts (E2E_SUPABASE=1, conta descartável, servidor sem KORU_OFFLINE) e salvar origem-real-390.png e origem-real-1440.png."
+  },
+  {
+   "id": "IDV-06",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "Troca ponta a ponta com Supabase Storage nunca provada; só memória offline.",
+   "correcao": "Rodar slots-admin.spec com Supabase real e gravar a evidência em evidencias/IDV-06. Isso depende de ambiente externo."
+  },
+  {
+   "id": "IDV-08",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "Screenshot de componente leitor x admin não feito (exige sessão admin do Supabase); comparação só de rodapé.",
+   "correcao": "Adicionar toHaveScreenshot de header, botão e campo entre /admin e leitor, com sessão ou modo offline."
+  },
+  {
+   "id": "MUN-02",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "A verificação das 9 fichas não foi refeita sobre o código atual da stage.",
+   "correcao": "Rodar de novo a regex e a contagem de blocos e imgs nas 9 fichas na stage e gravar o JSON datado de hoje."
+  },
+  {
+   "id": "HEU-02",
+   "nota": 8.5,
+   "bloqueado": false,
+   "problema": "O estado vazio de /mundo não foi capturado. Com /mundo estático o SkeletonMundo não aparece na navegação. A matriz de manutenção das 3 rotas precisa de confirmação.",
+   "correcao": "Capturar o vazio com um mock e confirmar com um teste que a manutenção serve 3 rotas legíveis."
+  },
+  {
+   "id": "HEU-04",
+   "nota": 8,
+   "bloqueado": true,
+   "problema": "Falta uma execução verde do GitHub Actions, que depende de push (proibido nesta rodada).",
+   "correcao": "Fazer o push e obter 1 execução verde do job no stage."
+  },
+  {
+   "id": "A11Y-10",
+   "nota": 6.5,
+   "bloqueado": true,
+   "problema": "Falta fluxo 4/4 em NVDA e VoiceOver, 6/6 em iPhone e Android com registro, e Lighthouse de produção em CI (workflow ainda não está no main).",
+   "correcao": "Preencher o roteiro assinado nos aparelhos reais e rodar o job CI / lighthouse após o merge no main."
+  },
+  {
+   "id": "SUP-01",
+   "nota": 8,
+   "bloqueado": true,
+   "problema": "Docker Desktop não sobe: 'supabase db reset' e 'db diff --linked' não rodam; keep-alive verde no projeto novo e db push ao projeto vivo não verificáveis. Equivalente local: Postgres 17 real.",
+   "correcao": "Com Docker ativo: supabase db reset (exit 0), supabase db diff --linked (0 linhas), disparar o keep-alive e anexar o log."
+  },
+  {
+   "id": "SUP-02",
+   "nota": 8,
+   "bloqueado": true,
+   "problema": "Security e Performance Advisors vivos precisam do projeto Supabase real; 'supabase test db' exige Docker.",
+   "correcao": "Rodar get_advisors security e performance no projeto novo e anexar o resultado; rodar supabase test db com Docker."
+  },
+  {
+   "id": "SUP-03",
+   "nota": 8,
+   "bloqueado": true,
+   "problema": "'supabase gen types --linked' e '10 execuções seguidas do CI' exigem projeto vivo e histórico de Actions.",
+   "correcao": "Gerar tipos com --linked e diffar; acumular 10 runs verdes do CI em stage."
+  },
+  {
+   "id": "SEG-03",
+   "nota": 8,
+   "bloqueado": true,
+   "problema": "Mozilla Observatory precisa de URL pública de preview/produção; indisponível localmente.",
+   "correcao": "Rodar o Observatory na URL de preview e anexar o resultado; repetir o coletor de securitypolicyviolation nas 6 rotas."
+  }
+ ],
+ "notas": {
+  "PERF-01": 7,
+  "PERF-02": 5,
+  "PERF-03": 6,
+  "PERF-04": 3,
+  "LEI-01": 9.5,
+  "LEI-02": 8.5,
+  "LEI-03": 9,
+  "LEI-04": 9,
+  "LEI-05": 8.5,
+  "LEI-06": 9,
+  "LEI-07": 9,
+  "LEI-08": 8.5,
+  "AUD-01": 8,
+  "AUD-02": 8,
+  "AUD-03": 6,
+  "AUD-04": 7,
+  "AUD-05": 7.5,
+  "ADM-01": 9,
+  "ADM-02": 8.5,
+  "ADM-03": 9,
+  "ADM-04": 9,
+  "ADM-05": 9,
+  "ADM-06": 9,
+  "ANL-01": 9,
+  "ANL-02": 9,
+  "ANL-03": 8.5,
+  "IDV-05": 8.5,
+  "IDV-09": 8.5,
+  "SOC-01": 8.5,
+  "SOC-02": 8.5,
+  "IDV-01": 9,
+  "IDV-02": 9,
+  "IDV-03": 9,
+  "IDV-04": 9,
+  "IDV-06": 8.5,
+  "IDV-07": 9,
+  "IDV-08": 8.5,
+  "HOME-01": 9,
+  "HOME-02": 9,
+  "MOB-01": 9,
+  "MOB-02": 9,
+  "MUN-01": 9,
+  "MUN-02": 8.5,
+  "MUN-03": 9,
+  "MUN-04": 9,
+  "MUN-05": 9,
+  "MUN-06": 9,
+  "NAV-01": 9,
+  "HEU-01": 9,
+  "HEU-02": 8.5,
+  "HEU-03": 9,
+  "HEU-04": 8,
+  "HEU-05": 9,
+  "A11Y-01": 9,
+  "A11Y-02": 9,
+  "A11Y-03": 9,
+  "A11Y-04": 9,
+  "A11Y-05": 9,
+  "A11Y-06": 9,
+  "A11Y-07": 9,
+  "A11Y-08": 9,
+  "A11Y-09": 9,
+  "A11Y-10": 6.5,
+  "SUP-01": 8,
+  "SUP-02": 8,
+  "SUP-03": 8,
+  "SUP-04": 9,
+  "SEG-01": 9,
+  "SEG-02": 9,
+  "SEG-03": 8
+ }
+}

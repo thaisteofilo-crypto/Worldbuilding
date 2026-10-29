@@ -1,4 +1,4 @@
-AUD-05 · mapa p-N na publicação · 2026-10-28T18:53:47.305Z
+AUD-05 · mapa p-N na publicação · 2026-10-28T22:38:22.924Z
 livro/01	157 parágrafos	p-1..p-157	ok
 livro/02	84 parágrafos	p-1..p-84	ok
 livro/03	95 parágrafos	p-1..p-95	ok

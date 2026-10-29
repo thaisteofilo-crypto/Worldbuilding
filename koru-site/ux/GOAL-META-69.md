@@ -68,3 +68,38 @@ Prioridades: desempenho (o maior buraco) → áudio/leitura → admin (ADM-06) �
 - Atualizar `ux/orquestracao/falhas.json` e o placar oficial.
 - Link http://localhost:3200.
 - Respostas curtas.
+
+## Placar oficial — rodada wf_a4195367-1b8 (2026-10-28)
+
+**42/70 com nota ≥9.** 19 dos que faltam estão bloqueados por algo externo; detalhe em `ux/orquestracao/falhas.json`.
+
+| ID | Nota | Bloqueado | Motivo |
+|---|---|---|---|
+| PERF-01 | 7 | sim | Admin só mede com Supabase vivo e cookie de conta de teste; o CI (lhci) nunca rodou, pois o push está proibido. |
+| PERF-02 | 5 | sim | Os dados de campo p75 (28 dias, ≥ 100 amostras por rota) dependem de produção e de tráfego real. O banco vivo também falta para /perguntas-ao-mundo. |
+| PERF-03 | 6 | não | O JS inicial está 35 a 54 KB acima de 120 KB. O knip aponta 1 arquivo morto e 3 exports sem uso, e a rubrica pede 0. |
+| PERF-04 | 3 | sim | Exige histórico de 10 execuções verdes na Action e proteção de branch no GitHub, e a regra proíbe push, então o CI nunca rodou. |
+| LEI-02 | 8,5 | sim | Supabase vivo e narração real indisponíveis. |
+| LEI-05 | 8,5 | não | O cabeçalho compacto tem 4 controles (a rubrica pede ≤3 no desktop). Com áudio publicado o mobile passa de 5. |
+| LEI-08 | 8,5 | não | A pasta só tem capturas, sem log de teste automatizado nem axe para ≤1 marcação por termo e 0 navegações. Também faltam as 5 verificações de diálogo da A11Y-05. |
+| AUD-01 | 8 | não | O teste principal (1 toque, mini-player ≤64px, áudio segue no Próximo) não tem execução verde final em chromium-390 em produção. Só há a faixa de demonstração. |
+| AUD-02 | 8 | não | O último log de AUD-02 está vermelho no teste de play() sem gesto. Não há evidência de que passou depois. |
+| AUD-03 | 6 | sim | Docker Desktop não inicia e o host do Supabase não resolve. |
+| AUD-04 | 7 | sim | Produção, Supabase vivo e aparelho físico indisponíveis. |
+| AUD-05 | 7,5 | sim | Nenhuma obra tem narração real (decisão travada: 'Áudio em breve'). |
+| ADM-02 | 8,5 | sim | Supabase vivo indisponível (DNS do host não resolve). |
+| ANL-03 | 8,5 | sim | Supabase vivo e sessão de admin em produção indisponíveis. |
+| IDV-05 | 8,5 | sim | O 9 exige revisão lado a lado aprovada pela autora (pendente; prancha folha-catalogo-ciclo1.png pronta). Esse item é externo e não pode ser simulado. |
+| IDV-09 | 8,5 | sim | O 9 exige aprovação da autora registrada com data (BLOQUEIO.md). Ela não pode ser simulada. |
+| SOC-01 | 8,5 | sim | O 9 exige validação no Sharing Debugger e no LinkedIn Post Inspector, que pedem URL pública de preview, e aprovação da autora. Os dois são externos. |
+| SOC-02 | 8,5 | sim | A origem de ponta a ponta com Supabase real não pôde ser provada. O host de NEXT_PUBLIC_SUPABASE_URL não resolveu no DNS (NXDOMAIN em 28/10 às ~14:45) e a etapa 'De onde vieram' no painel depende do banco vivo. |
+| IDV-06 | 8,5 | não | Troca ponta a ponta com Supabase Storage nunca provada; só memória offline. |
+| IDV-08 | 8,5 | não | Screenshot de componente leitor x admin não feito (exige sessão admin do Supabase); comparação só de rodapé. |
+| MUN-02 | 8,5 | não | A verificação das 9 fichas não foi refeita sobre o código atual da stage. |
+| HEU-02 | 8,5 | não | O estado vazio de /mundo não foi capturado. Com /mundo estático o SkeletonMundo não aparece na navegação. A matriz de manutenção das 3 rotas precisa de confirmação. |
+| HEU-04 | 8 | sim | Falta uma execução verde do GitHub Actions, que depende de push (proibido nesta rodada). |
+| A11Y-10 | 6,5 | sim | Falta fluxo 4/4 em NVDA e VoiceOver, 6/6 em iPhone e Android com registro, e Lighthouse de produção em CI (workflow ainda não está no main). |
+| SUP-01 | 8 | sim | Docker Desktop não sobe: 'supabase db reset' e 'db diff --linked' não rodam; keep-alive verde no projeto novo e db push ao projeto vivo não verificáveis. Equivalente local: Postgres 17 real. |
+| SUP-02 | 8 | sim | Security e Performance Advisors vivos precisam do projeto Supabase real; 'supabase test db' exige Docker. |
+| SUP-03 | 8 | sim | 'supabase gen types --linked' e '10 execuções seguidas do CI' exigem projeto vivo e histórico de Actions. |
+| SEG-03 | 8 | sim | Mozilla Observatory precisa de URL pública de preview/produção; indisponível localmente. |
