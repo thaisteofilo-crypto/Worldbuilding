@@ -2,7 +2,16 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite"
 import { expect, userEvent, waitFor, within } from "storybook/test"
 
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetDescription,
+  SheetFooter,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet"
 
 type Args = React.ComponentProps<typeof SheetContent> & { defaultOpen?: boolean }
 
@@ -74,4 +83,31 @@ export const AbreEFechaEscura: Story = {
   name: "Teclado (escura): abre, Esc fecha, foco volta",
   args: { defaultOpen: false, superficie: "escura" },
   play: playAbreEFecha(),
+}
+
+/* SheetFooter fixa a linha de ações no fim do painel; SheetClose fecha. */
+export const ComRodape: Story = {
+  name: "Com rodapé de ações",
+  args: { side: "right" },
+  render: ({ defaultOpen, ...args }: Args) => (
+    <Sheet defaultOpen={defaultOpen}>
+      <SheetTrigger asChild>
+        <Button variant="secundaria">Filtrar contos</Button>
+      </SheetTrigger>
+      <SheetContent {...args}>
+        <SheetHeader>
+          <SheetTitle>Filtros</SheetTitle>
+          <SheetDescription>Escolha os personagens que aparecem na lista.</SheetDescription>
+        </SheetHeader>
+        <SheetFooter>
+          <SheetClose asChild>
+            <Button variant="secundaria">Cancelar</Button>
+          </SheetClose>
+          <SheetClose asChild>
+            <Button>Aplicar</Button>
+          </SheetClose>
+        </SheetFooter>
+      </SheetContent>
+    </Sheet>
+  ),
 }

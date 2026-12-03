@@ -5,6 +5,7 @@ import { Dialog as DialogPrimitive } from "radix-ui"
 import { XIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
+import { Button } from "@/components/ui/button"
 import { useInertBackground } from "@/components/ui/use-inert-background"
 
 /*
@@ -17,6 +18,9 @@ import { useInertBackground } from "@/components/ui/use-inert-background"
  * Chega de scale(0.96) + opacidade em 200ms ease-out e sai em 150ms pelo
  * mesmo caminho; transição interrompível (@starting-style em app/globals.css).
  * Sob reduced-motion, só opacidade em 150ms.
+ * Estrutura do @overlens/legacy-components/core/dialog: DialogBody (miolo
+ * que rola) e DialogFooter com `showCloseButton` (botão Fechar secundário);
+ * cores, raios e movimento são do Korú.
  */
 
 function Dialog(props: React.ComponentProps<typeof DialogPrimitive.Root>) {
@@ -93,13 +97,41 @@ function DialogHeader({ className, ...props }: React.ComponentProps<"div">) {
   return <div data-slot="dialog-header" className={cn("flex flex-col gap-2 pr-10", className)} {...props} />
 }
 
-function DialogFooter({ className, ...props }: React.ComponentProps<"div">) {
+/* Miolo que rola sozinho quando o conteúdo passa da altura do painel. */
+function DialogBody({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="dialog-body"
+      className={cn("flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto", className)}
+      {...props}
+    />
+  )
+}
+
+function DialogFooter({
+  className,
+  children,
+  showCloseButton = false,
+  rotuloFechar = "Fechar",
+  ...props
+}: React.ComponentProps<"div"> & {
+  /** Acrescenta um botão secundário que fecha o diálogo. */
+  showCloseButton?: boolean
+  rotuloFechar?: string
+}) {
   return (
     <div
       data-slot="dialog-footer"
       className={cn("flex flex-col-reverse gap-2.5 sm:flex-row sm:justify-end", className)}
       {...props}
-    />
+    >
+      {children}
+      {showCloseButton && (
+        <DialogPrimitive.Close asChild>
+          <Button variant="secundaria">{rotuloFechar}</Button>
+        </DialogPrimitive.Close>
+      )}
+    </div>
   )
 }
 
@@ -119,6 +151,7 @@ function DialogDescription({ className, ...props }: React.ComponentProps<typeof 
 
 export {
   Dialog,
+  DialogBody,
   DialogClose,
   DialogContent,
   DialogDescription,

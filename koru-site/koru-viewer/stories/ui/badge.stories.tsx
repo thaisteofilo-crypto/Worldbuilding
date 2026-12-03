@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge"
  * variantes legadas (destructive, success, warning, ghost, link) caem num
  * dos visuais de papel/areia; nenhuma usa cor para dizer o estado (A11Y-07).
  */
-const VARIANTES = ["default", "secondary", "outline", "destructive", "success", "warning", "ghost", "link"] as const
+const VARIANTES = ["default", "primary", "info", "secondary", "outline", "destructive", "success", "warning", "ghost", "link"] as const
 
 const meta = {
   title: "UI/Badge",
@@ -23,6 +23,8 @@ type Story = StoryObj<typeof meta>
 
 export const Padrao: Story = {}
 export const Secundario: Story = { args: { variant: "secondary", children: "Lido" } }
+export const Primario: Story = { args: { variant: "primary", children: "Novo" } }
+export const Informacao: Story = { args: { variant: "info", children: "Em revisão" } }
 export const Contorno: Story = { args: { variant: "outline", children: "Rascunho" } }
 export const ComIcone: Story = {
   args: {

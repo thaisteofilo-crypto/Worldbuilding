@@ -14,3 +14,7 @@ type Story = StoryObj<typeof meta>
 export const Desmarcada: Story = {}
 export const Marcada: Story = { args: { defaultChecked: true } }
 export const Desabilitada: Story = { args: { disabled: true } }
+export const Indeterminada: Story = { args: { indeterminate: true, rotulo: "Marcar todas as memórias" } }
+export const Invalida: Story = { args: { "aria-invalid": true, rotulo: "Aceito a política de leitura" } }
+/* Sem `rotulo`, só a caixa: compõe com Field e Label (ver UI/Field). */
+export const SoACaixa: Story = { args: { rotulo: undefined, "aria-label": "Marcar memória" } }

@@ -129,3 +129,6 @@ export const Estreita: Story = {
     await expect(regiao.scrollWidth).toBeGreaterThan(regiao.clientWidth)
   },
 }
+
+/* `size="compacto"` aperta o respiro vertical das células (14px para 8px). */
+export const Compacta: Story = { args: { size: "compacto" } }

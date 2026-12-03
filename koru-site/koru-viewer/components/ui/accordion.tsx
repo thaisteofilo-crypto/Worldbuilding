@@ -26,6 +26,9 @@ import { cn } from "@/lib/utils"
  * sobem e descem, Home/End vão ao primeiro e ao último. Item desabilitado:
  * fio tracejado (como o Input desabilitado), cursor de bloqueio e o peso
  * não acende (sem opacidade, IDV-03).
+ * Estrutura do @overlens/legacy-components/core/accordion (Root, Item,
+ * Trigger, Content); o caret gira 180° (não o ícone à direita do legacy) e o
+ * Root é sempre `multiple`, API do Korú mantida.
  */
 type AccordionProps = Omit<React.ComponentProps<typeof AccordionPrimitive.Root>, "type" | "defaultValue" | "value" | "onValueChange"> & {
   defaultValue?: string[]

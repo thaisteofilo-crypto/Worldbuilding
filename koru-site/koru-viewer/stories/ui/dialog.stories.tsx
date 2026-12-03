@@ -4,6 +4,7 @@ import { expect, userEvent, waitFor, within } from "storybook/test"
 import { Button } from "@/components/ui/button"
 import {
   Dialog,
+  DialogBody,
   DialogClose,
   DialogContent,
   DialogDescription,
@@ -67,4 +68,31 @@ export const AbreEFechaComEsc: Story = {
     await expect(document.querySelectorAll("[inert]").length).toBe(0)
     await waitFor(() => expect(document.activeElement).toBe(gatilho))
   },
+}
+
+/* DialogBody rola sozinho quando o texto passa de 85% da altura da tela; o
+   DialogFooter com `showCloseButton` acrescenta o botão Fechar. */
+export const ComCorpoRolavel: Story = {
+  name: "Corpo rolável com Fechar",
+  render: (args) => (
+    <Dialog {...args}>
+      <DialogTrigger asChild>
+        <Button variant="secundaria">Ler nota</Button>
+      </DialogTrigger>
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>Nota sobre o Bomi Veh</DialogTitle>
+          <DialogDescription>Cinco estados, um só ciclo.</DialogDescription>
+        </DialogHeader>
+        <DialogBody>
+          {Array.from({ length: 12 }, (_, i) => (
+            <p key={i}>
+              O estado vivo processa memória em lilás. O solidificado é denso e escuro, e os Onkweri são este estado.
+            </p>
+          ))}
+        </DialogBody>
+        <DialogFooter showCloseButton />
+      </DialogContent>
+    </Dialog>
+  ),
 }

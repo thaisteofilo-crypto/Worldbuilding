@@ -2,6 +2,8 @@
 
 import * as React from "react"
 
+import { cn } from "@/lib/utils"
+
 /*
  * Erro de campo (A11Y-09, HEU-03): valida ao sair do campo, liga a mensagem
  * por aria-describedby e anuncia com role="alert". Usado por Input e Textarea.
@@ -54,9 +56,17 @@ export function useFieldError<E extends HTMLInputElement | HTMLTextAreaElement>(
   }
 }
 
-export function FieldErrorMessage({ id, children }: { id: string; children: React.ReactNode }) {
+/** Visual único do erro de campo: FieldErrorMessage (Input/Textarea) e FieldError (field.tsx) usam o mesmo. */
+export const CLASSE_ERRO_CAMPO = "mt-1.5 text-ui font-medium text-destaque"
+
+export function FieldErrorMessage({
+  id,
+  className,
+  children,
+  ...props
+}: { id?: string } & Omit<React.ComponentProps<"p">, "id">) {
   return (
-    <p id={id} data-slot="field-error" role="alert" className="mt-1.5 text-ui font-medium text-destaque">
+    <p id={id} data-slot="field-error" role="alert" className={cn(CLASSE_ERRO_CAMPO, className)} {...props}>
       {children}
     </p>
   )

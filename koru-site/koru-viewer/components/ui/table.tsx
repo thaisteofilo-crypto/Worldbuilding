@@ -13,14 +13,20 @@ import { cn } from "@/lib/utils"
  * de tela) e TableFooter (total, fio de 2px em cima, como o cabeçalho).
  * O texto quebra linha (sem whitespace-nowrap): a 390px a tabela rola só
  * quando a palavra não cabe.
+ * Estrutura do @overlens/legacy-components/core/table: `size` (aqui
+ * "padrao" | "compacto", via data-size) que aperta o respiro das células. O
+ * modo skeleton do legacy não veio: o Korú tem skeletons.tsx próprio.
  */
 function Table({
   className,
   rotulo = "Tabela",
+  size = "padrao",
   ...props
 }: React.ComponentProps<"table"> & {
   /** Nome acessível do contêiner rolável. */
   rotulo?: string
+  /** "compacto" aperta o respiro vertical das células. */
+  size?: "padrao" | "compacto"
 }) {
   return (
     <div
@@ -32,7 +38,8 @@ function Table({
     >
       <table
         data-slot="table"
-        className={cn("w-full caption-bottom border-collapse font-sans text-ui", className)}
+        data-size={size}
+        className={cn("group/tabela w-full caption-bottom border-collapse font-sans text-ui", className)}
         {...props}
       />
     </div>
@@ -77,7 +84,7 @@ function TableHead({ className, scope = "col", ...props }: React.ComponentProps<
       scope={scope}
       className={cn(
         "px-2 text-left text-ui",
-        scope === "row" ? "py-3.5 align-middle [font-weight:inherit]" : "h-11 pb-1.5 align-bottom font-bold",
+        scope === "row" ? "py-3.5 align-middle [font-weight:inherit] group-data-[size=compacto]/tabela:py-2" : "h-11 pb-1.5 align-bottom font-bold",
         className
       )}
       {...props}
@@ -86,7 +93,7 @@ function TableHead({ className, scope = "col", ...props }: React.ComponentProps<
 }
 
 function TableCell({ className, ...props }: React.ComponentProps<"td">) {
-  return <td data-slot="table-cell" className={cn("px-2 py-3.5 align-middle", className)} {...props} />
+  return <td data-slot="table-cell" className={cn("px-2 py-3.5 align-middle group-data-[size=compacto]/tabela:py-2", className)} {...props} />
 }
 
 function TableCaption({ className, ...props }: React.ComponentProps<"caption">) {

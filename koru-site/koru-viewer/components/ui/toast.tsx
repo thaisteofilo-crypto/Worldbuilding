@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import { Spinner } from "@/components/ui/spinner"
 import { Toaster as Sonner, toast as sonnerToast, type ExternalToast } from "sonner"
 
 /*
@@ -15,6 +16,10 @@ import { Toaster as Sonner, toast as sonnerToast, type ExternalToast } from "son
  * pausa o tempo no hover e no toque, mas não no foco. Quem chega pelo
  * teclado (Alt+T leva aos avisos) também precisa de tempo: com o foco dentro
  * do toast ele não fecha, e ao sair o relógio recomeça dos 8 s.
+ *
+ * Estrutura do Toaster do @overlens/legacy-components (ícone de
+ * "carregando" próprio, no lugar do giro do Sonner): o Spinner do Korú, que
+ * respeita reduced-motion. Mudo (aria-hidden): o aviso já é o live region.
  *
  * Hover dos botões inverte (papel com tinta): ink-soft e ink têm o mesmo
  * valor, então escurecer não daria retorno.
@@ -58,6 +63,7 @@ export function Toaster() {
         offset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
         mobileOffset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
         containerAriaLabel="Avisos"
+        icons={{ loading: <Spinner role={undefined} aria-label={undefined} aria-hidden="true" /> }}
         toastOptions={{
           unstyled: true,
           classNames: {

@@ -8,6 +8,8 @@ import { cn } from "@/lib/utils"
  * direita), conteúdo e rodapé; `size="sm"` aperta o respiro.
  * O título é Hanken (text-obra), como título de obra em card e FAQ; o
  * Inter Tight 300 fica para títulos de página e seção.
+ * Estrutura do @overlens/legacy-components/core/card (Card, Header, Title,
+ * Description, Content, Footer) mantida; CardAction e `size` vêm do shadcn.
  */
 function Card({ className, size = "default", ...props }: React.ComponentProps<"div"> & { size?: "default" | "sm" }) {
   return (

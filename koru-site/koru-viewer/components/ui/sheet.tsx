@@ -21,6 +21,8 @@ import { useInertBackground } from "@/components/ui/use-inert-background"
  * com a curva de gaveta e sai em 200ms ease-out pelo mesmo lado (base, topo,
  * direita ou esquerda); transição interrompível com @starting-style. Sob
  * reduced-motion vira fade de 150ms. Arredonda só os cantos livres (FORM-02).
+ * Estrutura do @overlens/legacy-components/core/sheet: SheetClose e
+ * SheetFooter (linha de ações) somados; cores, raios e movimento do Korú.
  */
 
 function Sheet(props: React.ComponentProps<typeof SheetPrimitive.Root>) {
@@ -29,6 +31,10 @@ function Sheet(props: React.ComponentProps<typeof SheetPrimitive.Root>) {
 
 function SheetTrigger(props: React.ComponentProps<typeof SheetPrimitive.Trigger>) {
   return <SheetPrimitive.Trigger data-slot="sheet-trigger" {...props} />
+}
+
+function SheetClose(props: React.ComponentProps<typeof SheetPrimitive.Close>) {
+  return <SheetPrimitive.Close data-slot="sheet-close" {...props} />
 }
 
 function SheetPortal(props: React.ComponentProps<typeof SheetPrimitive.Portal>) {
@@ -115,6 +121,16 @@ function SheetHeader({ className, ...props }: React.ComponentProps<"div">) {
   return <div data-slot="sheet-header" className={cn("flex flex-col gap-1 px-[18px] pt-5 pr-16", className)} {...props} />
 }
 
+function SheetFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="sheet-footer"
+      className={cn("mt-auto flex flex-col-reverse gap-2.5 px-[18px] sm:flex-row sm:justify-end", className)}
+      {...props}
+    />
+  )
+}
+
 function SheetTitle({ className, ...props }: React.ComponentProps<typeof SheetPrimitive.Title>) {
   return (
     <SheetPrimitive.Title
@@ -129,4 +145,4 @@ function SheetDescription({ className, ...props }: React.ComponentProps<typeof S
   return <SheetPrimitive.Description data-slot="sheet-description" className={cn("text-ui", className)} {...props} />
 }
 
-export { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle, SheetDescription }
+export { Sheet, SheetTrigger, SheetClose, SheetContent, SheetHeader, SheetFooter, SheetTitle, SheetDescription }
