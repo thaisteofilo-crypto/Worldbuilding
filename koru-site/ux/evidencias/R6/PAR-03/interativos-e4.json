@@ -1,0 +1,538 @@
+{
+  "data": "2026-11-24T18:18:21.073Z",
+  "rodada": "R6 rodada 1 (E4)",
+  "limite": 12,
+  "telas": {
+    "/admin @390": {
+      "interativosMax": 8,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo12 partes · todos no ar",
+        "2 · Contos9 contos · todos no ar",
+        "3 · Livro13 capítulos · todos no ar"
+      ],
+      "porTela": [
+        8,
+        8
+      ],
+      "primarias": [
+        "Novo texto"
+      ]
+    },
+    "/admin/texto/novo @390": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "INPUT",
+        "Bíblia",
+        "Conto",
+        "Capítulo",
+        "Criar rascunho",
+        "[toolbar] Formatação"
+      ],
+      "porTela": [
+        10,
+        9
+      ],
+      "primarias": [
+        "Criar rascunho"
+      ]
+    },
+    "/admin/texto/contos/amara @390": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Amara · Conto de Origem",
+        "[toolbar] Formatação"
+      ],
+      "porTela": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/texto/contos/amara?parte=audio @390": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ],
+      "porTela": [
+        9,
+        9
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/texto/contos/amara?parte=divulgar @390": {
+      "interativosMax": 11,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack",
+        "Ver as leituras desta obra"
+      ],
+      "porTela": [
+        10,
+        11
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/arquivo @390": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "porTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/imagens @390": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "porTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/imagens/personagem @390": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "porTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/configuracoes @390": {
+      "interativosMax": 12,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Site",
+        "Abertura",
+        "Chamadas da página inicial",
+        "Perguntas ao mundo",
+        "Ver a página inicial"
+      ],
+      "porTela": [
+        12,
+        12
+      ],
+      "primarias": [
+        "Ver a página inicial"
+      ]
+    },
+    "/admin/arquivo/conversas @390": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Aprovar: Moderação chromium- mwvaebfo: o que guard",
+        "Deixar oculta e ver a próxima"
+      ],
+      "porTela": [
+        9,
+        9
+      ],
+      "primarias": [
+        "Aprovar"
+      ]
+    },
+    "/admin/arquivo/ao-vivo @390": {
+      "interativosMax": 12,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Home",
+        "Livro",
+        "Contos",
+        "Mundo",
+        "OutrasOutras telas"
+      ],
+      "porTela": [
+        12,
+        10,
+        10,
+        10,
+        9,
+        10,
+        10
+      ],
+      "primarias": [
+        "Trocar imagem"
+      ]
+    },
+    "/admin @1440": {
+      "interativosMax": 8,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo12 partes · todos no ar",
+        "2 · Contos9 contos · todos no ar",
+        "3 · Livro13 capítulos · todos no ar"
+      ],
+      "porTela": [
+        8,
+        8
+      ],
+      "primarias": [
+        "Novo texto"
+      ]
+    },
+    "/admin/texto/novo @1440": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "INPUT",
+        "Bíblia",
+        "Conto",
+        "Capítulo",
+        "Criar rascunho",
+        "[toolbar] Formatação"
+      ],
+      "porTela": [
+        10,
+        9
+      ],
+      "primarias": [
+        "Criar rascunho"
+      ]
+    },
+    "/admin/texto/contos/amara @1440": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Amara · Conto de Origem",
+        "[toolbar] Formatação"
+      ],
+      "porTela": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/texto/contos/amara?parte=audio @1440": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ],
+      "porTela": [
+        9,
+        9
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/texto/contos/amara?parte=divulgar @1440": {
+      "interativosMax": 11,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack",
+        "Ver as leituras desta obra"
+      ],
+      "porTela": [
+        10,
+        11
+      ],
+      "primarias": [
+        "Opções"
+      ]
+    },
+    "/admin/arquivo @1440": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "porTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/imagens @1440": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "porTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/imagens/personagem @1440": {
+      "interativosMax": 10,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "porTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "primarias": [
+        "Enviar imagem"
+      ]
+    },
+    "/admin/arquivo/configuracoes @1440": {
+      "interativosMax": 12,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Site",
+        "Abertura",
+        "Chamadas da página inicial",
+        "Perguntas ao mundo",
+        "Ver a página inicial"
+      ],
+      "porTela": [
+        12,
+        12
+      ],
+      "primarias": [
+        "Ver a página inicial"
+      ]
+    },
+    "/admin/arquivo/conversas @1440": {
+      "interativosMax": 9,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Aprovar: Moderação chromium- mwvaebfo: o que guard",
+        "Deixar oculta e ver a próxima"
+      ],
+      "porTela": [
+        9,
+        9
+      ],
+      "primarias": [
+        "Aprovar"
+      ]
+    },
+    "/admin/arquivo/ao-vivo @1440": {
+      "interativosMax": 12,
+      "itens": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Home",
+        "Livro",
+        "Contos",
+        "Mundo",
+        "OutrasOutras telas"
+      ],
+      "porTela": [
+        12,
+        11,
+        10,
+        10,
+        9,
+        10,
+        9
+      ],
+      "primarias": [
+        "Trocar imagem"
+      ]
+    }
+  }
+}

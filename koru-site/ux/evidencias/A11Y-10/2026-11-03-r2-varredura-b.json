@@ -1,0 +1,1004 @@
+[
+ {
+  "rota": "C:/Program Files/Git/biblia/glossario-de-koru",
+  "w": 390,
+  "erro": "Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200C:/Program Files/Git/biblia/glossario-de-koru\", waiting until \"lo"
+ },
+ {
+  "rota": "/mundo",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Mundo"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o texto",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "P",
+     "role": "status",
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    },
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 33,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o texto",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 43,
+   "fixos": 2,
+   "primeiro": "Menu",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [
+    "BUTTON:Sumário",
+    "NEXTJS-PORTAL:",
+    "BUTTON:Sumário",
+    "NEXTJS-PORTAL:"
+   ],
+   "cobertoParcial": 2
+  },
+  "campos": [
+   {
+    "n": "_r_0_-campo",
+    "fs": 16,
+    "ac": "off",
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/perguntas-ao-mundo",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Perguntas ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Perguntas ao mundo"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o texto",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 10,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o texto",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 1,
+   "primeiro": "Menu",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 6
+  },
+  "campos": [
+   {
+    "n": "_R_2inebn5mrkndlb_",
+    "fs": 16,
+    "ac": "off",
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/perguntas-ao-mundo/exemplo-luz",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Uma pergunta ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Uma pergunta ao mundo"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o texto",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 6,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o texto",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 40,
+   "fixos": 1,
+   "primeiro": "Menu",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 16
+  },
+  "campos": []
+ },
+ {
+  "rota": "/entrar",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Entrar · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Entrar"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 11,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 1,
+   "primeiro": "Menu",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [
+    "NEXTJS-PORTAL:"
+   ],
+   "cobertoParcial": 6
+  },
+  "campos": [
+   {
+    "n": "email",
+    "fs": 16,
+    "ac": "email",
+    "label": true
+   },
+   {
+    "n": "senha",
+    "fs": 16,
+    "ac": "current-password",
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/manutencao",
+  "w": 390,
+  "status": 200,
+  "axe": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "n": 1,
+    "alvo": [
+     ".h-\\[var\\(--header-h\\)\\]"
+    ],
+    "resumo": "Fix any of the following:\n  Some page content is not contained by landmarks"
+   }
+  ],
+  "sem": {
+   "title": "Em manutenção · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O Korú está em manutenção por alguns minutos."
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 12,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 0,
+   "primeiro": "O LivroDo começo",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [
+    "NEXTJS-PORTAL:",
+    "NEXTJS-PORTAL:",
+    "NEXTJS-PORTAL:"
+   ],
+   "cobertoParcial": 8
+  },
+  "campos": []
+ },
+ {
+  "rota": "/nao-existe",
+  "w": 390,
+  "status": 404,
+  "axe": [],
+  "sem": {
+   "title": "Página não encontrada · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Este caminho não existe no Korú."
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 6,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 40,
+   "fixos": 1,
+   "primeiro": "Menu",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 10
+  },
+  "campos": []
+ },
+ {
+  "rota": "/admin",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Escrever · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Bom dia, Thais."
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 82,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 45,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 2
+  },
+  "campos": [
+   {
+    "n": "busca-textos",
+    "fs": 16,
+    "ac": "off",
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/admin/texto/novo",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Novo texto · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Novo texto"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 11,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 41,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 8
+  },
+  "campos": [
+   {
+    "n": "novo-titulo",
+    "fs": 16,
+    "ac": "off",
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/admin/texto/livro/01",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "O que ela é · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O que ela é"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "P",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": "Estado: No ar"
+    },
+    {
+     "tag": "P",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": "Salvo"
+    },
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 13,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 2,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 6
+  },
+  "campos": [
+   {
+    "n": "titulo",
+    "fs": 20,
+    "ac": "off",
+    "label": true
+   },
+   {
+    "n": "arquivo-audio",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   }
+  ]
+ },
+ {
+  "rota": "/admin/leitoras",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Leitoras · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Leitoras"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 15,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 6
+  },
+  "campos": []
+ },
+ {
+  "rota": "/admin/arquivo",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Arquivo · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Arquivo"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 35,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 44,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 2
+  },
+  "campos": [
+   {
+    "n": "_R_dkhjaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_6q9laatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_6qalaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_6qblaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_dkhnaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_dkinaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_dkjnaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   },
+   {
+    "n": "_R_dkknaatpev9esndlb_",
+    "fs": 16,
+    "ac": null,
+    "label": true
+   },
+   {
+    "n": "file",
+    "fs": 16,
+    "ac": null,
+    "label": false
+   }
+  ]
+ },
+ {
+  "rota": "/admin/arquivo/imagens/capa",
+  "w": 390,
+  "status": 200,
+  "erro": "Error: page.addScriptTag: Execution context was destroyed, most likely because of a navigation"
+ },
+ {
+  "rota": "/admin/arquivo/home",
+  "w": 390,
+  "status": 200,
+  "erro": "Error: page.addScriptTag: Execution context was destroyed, most likely because of a navigation"
+ },
+ {
+  "rota": "/admin/arquivo/conversas",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Perguntas ao mundo · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Perguntas ao mundo"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SECTION",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 14,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 43,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 4
+  },
+  "campos": []
+ },
+ {
+  "rota": "/admin/arquivo/cadastros",
+  "w": 390,
+  "status": 200,
+  "axe": [],
+  "sem": {
+   "title": "Cadastros · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Cadastros"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 8,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 41,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 8
+  },
+  "campos": []
+ },
+ {
+  "rota": "/admin/arquivo/configuracoes",
+  "w": 390,
+  "status": 200,
+  "axe": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "n": 1,
+    "alvo": [
+     "#cfg-site > h3"
+    ],
+    "resumo": "Fix any of the following:\n  Heading order invalid"
+   }
+  ],
+  "sem": {
+   "title": "Configurações · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Configurações"
+   ],
+   "h1Total": 1,
+   "main": 1,
+   "primeiroFocavel": "Pular para o conteúdo",
+   "avatarSemNome": 0,
+   "progresso": [
+    {
+     "tag": "SPAN",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    },
+    {
+     "tag": "SPAN",
+     "role": null,
+     "live": "polite",
+     "hidden": 0,
+     "txt": ""
+    }
+   ],
+   "clicaveisNaoFocaveis": []
+  },
+  "alvos": {
+   "total": 13,
+   "pequenos": [
+    {
+     "tag": "A",
+     "nome": "Pular para o conteúdo",
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "pares": [],
+   "nPares": 0
+  },
+  "foco": {
+   "n": 42,
+   "fixos": 1,
+   "primeiro": "Korú · início",
+   "skip": false,
+   "semContorno": [
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined",
+    "NEXTJS-PORTAL:|ow=3 none ring=undefined"
+   ],
+   "baixoContraste": [],
+   "cobertoTotal": [],
+   "cobertoParcial": 6
+  },
+  "campos": [
+   {
+    "n": "cfg-home-titulo_site",
+    "fs": 16,
+    "ac": "off",
+    "label": true
+   },
+   {
+    "n": "cfg-hero-tagline",
+    "fs": 18,
+    "ac": null,
+    "label": true
+   }
+  ]
+ }
+]

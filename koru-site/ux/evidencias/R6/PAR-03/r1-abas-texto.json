@@ -1,0 +1,120 @@
+{
+  "data": "2026-11-24T19:10:19.270Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "out": [
+    {
+      "largura": 390,
+      "tela": "texto/livro/01 aba Áudio",
+      "n": 9,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ]
+    },
+    {
+      "largura": 390,
+      "tela": "texto/livro/01 aba Divulgar",
+      "n": 10,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack"
+      ]
+    },
+    {
+      "largura": 390,
+      "tela": "/admin com etapa Livro aberta",
+      "n": 14,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo 12 partes · todos no",
+        "A",
+        "A",
+        "A",
+        "2 · Contos 9 contos · todos no ar",
+        "A",
+        "A",
+        "3 · Livro 13 capítulos · todos no ar",
+        "O que ela é Capítulo 01 No ar"
+      ]
+    },
+    {
+      "largura": 1440,
+      "tela": "texto/livro/01 aba Áudio",
+      "n": 9,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ]
+    },
+    {
+      "largura": 1440,
+      "tela": "texto/livro/01 aba Divulgar",
+      "n": 10,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack"
+      ]
+    },
+    {
+      "largura": 1440,
+      "tela": "/admin com etapa Livro aberta",
+      "n": 14,
+      "prim": 1,
+      "nomes": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo 12 partes · todos no",
+        "A",
+        "A",
+        "A",
+        "2 · Contos 9 contos · todos no ar",
+        "A",
+        "A",
+        "3 · Livro 13 capítulos · todos no ar",
+        "O que ela é Capítulo 01 No ar"
+      ]
+    }
+  ]
+}

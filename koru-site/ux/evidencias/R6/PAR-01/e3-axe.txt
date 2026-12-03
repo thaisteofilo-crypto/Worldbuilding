@@ -1,0 +1,12 @@
+390 / 0 serious/critical
+390 /perguntas-ao-mundo 0 serious/critical
+390 /entrar 0 serious/critical
+390 /rota-que-nao-existe 0 serious/critical
+390 /manutencao 0 serious/critical
+390 / (menu aberto) 0 serious/critical
+1440 / 0 serious/critical
+1440 /perguntas-ao-mundo 0 serious/critical
+1440 /entrar 0 serious/critical
+1440 /rota-que-nao-existe 0 serious/critical
+1440 /manutencao 0 serious/critical
+total 0

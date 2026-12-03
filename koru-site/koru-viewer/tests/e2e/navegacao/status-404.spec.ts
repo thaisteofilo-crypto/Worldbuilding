@@ -6,7 +6,7 @@ import { expect, test } from "@playwright/test"
  * saía 200 com o corpo da página de não encontrado (404 falso).
  */
 
-const INEXISTENTES = ["/livro/99", "/contos/xyz", "/personagens/xyz", "/biblia/xx"]
+const INEXISTENTES = ["/livro/99", "/contos/xyz", "/personagens/xyz", "/biblia/xx", "/perguntas-ao-mundo/nao-existe-xyz"]
 const EXISTENTES = ["/livro/01", "/contos/amara", "/personagens/amara", "/biblia/parte-01"]
 
 test.describe("HEU-02 · status 404 nas rotas dinâmicas", () => {

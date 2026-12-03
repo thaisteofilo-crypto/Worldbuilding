@@ -2,14 +2,10 @@
   "url": "/biblia/parte-03",
   "medidos": 40,
   "cls": 0,
-  "fontesDeShiftNaPagina": [
-    "li.border-t border-mist-200 first:border-t-0",
-    "span.wght-reserve min-w-0",
-    "div.flex items-center gap-2 border-t border-mist-200 pt-3"
-  ],
+  "fontesDeShiftNaPagina": [],
   "duracoes": [
-    "0s",
-    "0.15s"
+    "0.15s",
+    "0s"
   ],
   "problemas": []
 }

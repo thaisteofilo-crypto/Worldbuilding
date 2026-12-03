@@ -1,0 +1,348 @@
+[
+ {
+  "id": "/",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter",
+   "inter Fallback"
+  ],
+  "cantos": [
+   "div[ilustracao].relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-aut 304x169 raio 0/0/0/0",
+   "img.block size-full object-cover 304x169 raio 0/0/0/0",
+   "img.block size-full object-cover absolute inset-0 mix-blend-soft-light 304x169 raio 0/0/0/0",
+   "img.block size-full object-cover absolute inset-0 304x169 raio 0/0/0/0",
+   "div[ilustracao].relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-aut 304x169 raio 0/0/0/0",
+   "img.block size-full object-cover 304x169 raio 0/0/0/0",
+   "div[ilustracao].relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-aut 304x169 raio 0/0/0/0",
+   "div[ilustracao].relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-aut 304x169 raio 0/0/0/0"
+  ],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 8,
+   "pretas": [
+    "Começar pelo Mundo"
+   ],
+   "numeros": 1,
+   "numerosAmostra": [
+    "Partes 00 a 08: a língua, a fí"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/livro/01",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 7,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/livro/07",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 11,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/livro/epilogo",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/contos/amara",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/contos/kairo",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 7,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/biblia/parte-01",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter",
+   "inter Fallback"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 8,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/biblia/glossario-de-koru",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter",
+   "inter Fallback"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/mundo",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 12,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/personagens/temiku",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 3,
+   "pretas": [
+    "Ler o conto de Temiku"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/personagens/oruku",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 3,
+   "pretas": [
+    "Ler o conto de Oruku"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/perguntas-ao-mundo",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 7,
+   "pretas": [
+    "Enviar"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/perguntas-ao-mundo/exemplo-luz",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 2,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/entrar",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 4,
+   "pretas": [
+    "Entrar"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/manutencao",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "/nao-existe",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [
+   "inter"
+  ],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 3,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ }
+]

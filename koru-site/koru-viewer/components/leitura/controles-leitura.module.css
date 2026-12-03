@@ -1,0 +1,87 @@
+/* Caixa de controles da leitura (R6: CTL-01, PAR-05). Ver controles-leitura.tsx.
+   Posição: fixa na base, centrada na coluna de texto (--controles-x, medido
+   no cliente; sem JS, o centro da tela), acima do mini-player (--player-h)
+   e da safe-area. A mesma em 390 e 1440. */
+.caixa {
+  position: fixed;
+  z-index: 40;
+  left: var(--controles-x, 50%);
+  bottom: calc(18px + env(safe-area-inset-bottom) + var(--player-h, 0px));
+  translate: -50% 0;
+  max-width: calc(100vw - 16px);
+  transition:
+    transform var(--duration-base) var(--ease-drawer),
+    opacity var(--duration-fast) var(--ease-out);
+}
+
+/* Recolhe ao rolar para baixo (html[data-cromo-oculto], da CromoLeitura) e
+   no fim do texto; o foco de teclado traz de volta. */
+.caixa[data-oculto]:not(:has(:focus-visible)),
+:global(html[data-cromo-oculto]) .caixa:not(:has(:focus-visible)) {
+  transform: translateY(calc(100% + 36px + env(safe-area-inset-bottom)));
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caixa {
+    transition: opacity var(--duration-fast) var(--ease-out);
+  }
+  .caixa[data-oculto]:not(:has(:focus-visible)),
+  :global(html[data-cromo-oculto]) .caixa:not(:has(:focus-visible)) {
+    transform: none;
+  }
+}
+
+/* Abaixo de 360px (320 incluso) os 3 controles cabem numa linha: menos
+   respiro e sem o ícone de apoio do Ouvir e do Sumário (o rótulo fica; o
+   DOM é o mesmo). */
+@media (max-width: 22.4999rem) {
+  .botao {
+    padding-inline: 0.75rem;
+  }
+  .icone {
+    display: none;
+  }
+}
+
+/* Popover do "Aa": entra por opacidade e 4px (só opacidade sob reduce). */
+.popover {
+  transition:
+    opacity var(--duration-fast) var(--ease-out),
+    translate var(--duration-fast) var(--ease-out);
+  @starting-style {
+    opacity: 0;
+    translate: 0 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .popover {
+    transition: opacity var(--duration-fast) var(--ease-out);
+    @starting-style {
+      opacity: 0;
+      translate: none;
+    }
+  }
+}
+
+/* Transição: o <aside> do antigo painel lateral ficou vazio (o sumário e os
+   controles moram na caixa). Enquanto leitura-shell.tsx ainda o monta, ele
+   não aparece. A classe vai no <html> pela CromoLeitura. */
+.semPainel :global(aside[aria-label="Sumário e áudio"]) {
+  display: none;
+}
+
+/* CTL-01: rótulos do "Ouvir" empilhados na mesma célula; a largura é a do
+   mais longo ("Áudio em breve") e só o do estado atual aparece. */
+.rotulos {
+  display: inline-grid;
+  justify-items: center;
+}
+.rotulos > span {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.rotulos > span[data-ativo] {
+  visibility: visible;
+}

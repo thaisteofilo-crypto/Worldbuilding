@@ -419,7 +419,8 @@ export async function POST(req: Request) {
     // do processo. Só vira pública depois de aprovada no admin (MUN-05).
     if (isOffline()) {
       const pergunta = [...messages].reverse().find((m) => m.role === "user")?.content ?? ""
-      const reply = "Resposta de teste do modo de desenvolvimento: a IA não está ligada neste servidor."
+      // HEU-05: nada de texto técnico visível, nem em dev.
+      const reply = "O mundo está em silêncio agora; sua pergunta ficou guardada."
       const id = `offline-${randomUUID()}`
       memoria().conversasNovas.set(id, { pergunta, resposta: reply, em: new Date().toISOString() })
       return new Response(JSON.stringify({ reply, id }), { status: 200, headers: { "Content-Type": "application/json" } })

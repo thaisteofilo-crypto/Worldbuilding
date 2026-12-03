@@ -1,0 +1,18 @@
+Revisor admin r2 · next dev offline (KORU_OFFLINE=1) em http://localhost:3200 · 2026-11-04T10:04:09.487Z
+[390] Criar rascunho | ok | indicador nullms (contexto perdido) | requests após 2 cliques: 0 | final: null | blur valida: false | url /admin/texto/novo
+[390] ADM-05 barra: []
+[390] ADM-06 atalho Áudio no topo do documento: {"top":206,"vh":844}
+[390] documento frase: "Escreva; salva sozinho. Publique pelo botão no alto."
+[390] ERRO editor locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for locator('.ProseMirror').first()[22m
+
+[1440] Criar rascunho | ok | indicador 20ms (aria-busy) | requests após 2 cliques: 1 | final: "Estado:\nRascunho\n\nSalvo\n\nPublicar" | blur valida: true | url /admin/texto/contos/teste-r2rev-editor-1793786998357
+[1440] ADM-05 barra: []
+[1440] ADM-06 atalho Áudio no topo do documento: {"top":203,"vh":900}
+[1440] documento frase: "Escreva; salva sozinho. Publique pelo botão no alto."
+[1440] autosave: 333ms até "Salvo" | sequência ["Salvo"] | botão Salvar visível: 0
+[1440] barra x cursor: {"cursor":[363,384],"barras":[[211,264]],"cobre":false,"vh":900}
+[1440] colagem Google Docs: {"h":["H2:Título colado"],"strong":["negrito"],"li":["item um","item dois"],"estilos":0}
+[1440] Ctrl+Shift+C abre contagem: true
+[1440] autosave em falha: ["Não salvou.Tentar de novo"] | toasts []

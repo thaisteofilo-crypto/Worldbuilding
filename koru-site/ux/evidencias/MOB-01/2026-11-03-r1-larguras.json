@@ -1,0 +1,2059 @@
+[
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 320,
+  "zoom": 1,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 360,
+  "zoom": 1,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/obaru",
+  "erro": "page.goto: Timeout 120000ms exceeded.\nCall log:\n\u001b[2m  - navi"
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 768,
+  "zoom": 1,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1024,
+  "zoom": 1,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1920,
+  "zoom": 1,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/",
+  "ov": 0,
+  "cut": 2
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/perguntas-ao-mundo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/entrar",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/manutencao",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/nao-existe",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/09",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/10",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/11",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/12",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/livro/epilogo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/contos/temiku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/manifesto",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-00",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-01",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-02",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-03",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-04",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-05",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-06",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-07",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/parte-08",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/glossario-de-koru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/biblia/glossario-de-lugares",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/amara",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/oruku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/beku",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/obaru",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/kemdi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/temi",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/orike",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/kairo",
+  "ov": 0,
+  "cut": 1
+ },
+ {
+  "w": 1280,
+  "zoom": 2,
+  "u": "/personagens/temiku",
+  "ov": 0,
+  "cut": 1
+ }
+]

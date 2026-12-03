@@ -1,0 +1,528 @@
+{
+ "medidoEm": "2026-11-04T10:38:12.855Z",
+ "ambiente": "next dev offline :3200",
+ "T10-390:ERRO": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.",
+ "T9-390:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "T11-390": {
+  "url": "/contos/amara",
+  "toques": 1,
+  "p": true
+ },
+ "T12-390/:ERRO": "locator.waitFor: Timeout 30000ms exceeded.",
+ "T12-390/contos/amara": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "(campo já focado)",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "T12-390/mundo": {
+  "toques": 2,
+  "passos": [
+   "campo",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "T12-390/personagens/temiku": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "(campo já focado)",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "NAV-menu-390/": {
+  "links": [
+   "Bíblia",
+   "Contos",
+   "Livro",
+   "Personagens",
+   "Perguntas ao mundo",
+   "Entrar"
+  ],
+  "grupos": 3,
+  "busca": true,
+  "bg": "rgb(28, 28, 28)",
+  "raio": "24px",
+  "h": 710,
+  "current": [],
+  "ital": 0
+ },
+ "NAV-menu-390/contos/amara": {
+  "links": [
+   "Bíblia",
+   "Contos",
+   "Livro",
+   "Personagens",
+   "Perguntas ao mundo",
+   "Entrar"
+  ],
+  "grupos": 3,
+  "busca": true,
+  "bg": "rgb(28, 28, 28)",
+  "raio": "24px",
+  "h": 710,
+  "current": [
+   "page:Contos"
+  ],
+  "ital": 0
+ },
+ "NAV-menu-390/mundo": {
+  "links": [
+   "Bíblia",
+   "Contos",
+   "Livro",
+   "Personagens",
+   "Perguntas ao mundo",
+   "Entrar"
+  ],
+  "grupos": 3,
+  "busca": true,
+  "bg": "rgb(28, 28, 28)",
+  "raio": "24px",
+  "h": 710,
+  "current": [
+   "page:Bíblia"
+  ],
+  "ital": 0
+ },
+ "MUNDO-foc-390": [
+  "Pular para o texto",
+  "Menu",
+  "Korú · início",
+  "Entrar",
+  "INPUT",
+  "Temiku",
+  "Amara",
+  "Oruku",
+  "Beku",
+  "Obaru",
+  "Kemdi",
+  "Temi",
+  "Orike",
+  "Kairo",
+  "Ler a parte completa, ",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "Ler o Livro",
+  "Ler os Contos",
+  "Perguntas ao mundo",
+  "Sumário",
+  "Korú"
+ ],
+ "HOME-02-390": {
+  "focaveis": 65,
+  "lista": [
+   "Pular para o texto",
+   "Menu",
+   "Korú · início",
+   "Entrar",
+   "Ir direto ao Livro",
+   "Começar pelo Mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temi",
+   "Obra anterior",
+   "Próxima obra",
+   "Mundo · as regras",
+   "Bíblia",
+   "Personagens e cont",
+   "Livro",
+   "Próximos",
+   "Manifesto BÍBLIA",
+   "Introdução · A Lín",
+   "Física · A Naturez",
+   "Geografia · Ikwe e",
+   "Ecossistema · O Ci",
+   "Criaturas · Os Ser",
+   "Personagens · Quem",
+   "Regras · Os 13 Aco",
+   "Cultura · Como se ",
+   "Linha do Tempo · A",
+   "Glossário de Korú ",
+   "Glossário de Lugar",
+   "Próximos",
+   "Temiku PERSONAGEM",
+   "Amara PERSONAGEM",
+   "Oruku PERSONAGEM",
+   "Beku PERSONAGEM",
+   "Obaru PERSONAGEM",
+   "Kemdi PERSONAGEM",
+   "Temi PERSONAGEM",
+   "Orike PERSONAGEM",
+   "Kairo PERSONAGEM",
+   "Próximos",
+   "Amara CONTO DE ORI",
+   "Oruku CONTO DE ORI",
+   "Beku CONTO DE CONT",
+   "Obaru CONTO DE CON",
+   "Kemdi CONTO DE CON",
+   "Temi CONTO DE CONT",
+   "Orike CONTO ESPECI",
+   "Temiku CONTO DE OR",
+   "Kairo CONTO DE ORI",
+   "Próximos",
+   "O que ela é CAPÍTU",
+   "Manhãs CAPÍTULO 02",
+   "A cidade CAPÍTULO ",
+   "A mentira silencio",
+   "Entre o lilás e o ",
+   "O que a floresta g",
+   "O projeto do fim d",
+   "A chuva CAPÍTULO 0",
+   "O limiar como mora",
+   "A noite antes CAPÍ",
+   "O que ela paga CAP",
+   "O retorno CAPÍTULO",
+   "Epílogo EPÍLOGO",
+   "Korú"
+  ],
+  "clones": 0,
+  "linhas": [
+   {
+    "aW": 370,
+    "liW": 354,
+    "vis": [
+     "Mundo · as regras"
+    ]
+   },
+   {
+    "aW": 370,
+    "liW": 354,
+    "vis": [
+     "Bíblia"
+    ]
+   },
+   {
+    "aW": 370,
+    "liW": 354,
+    "vis": [
+     "Personagens e cont",
+     ", com Temiku e Ama"
+    ]
+   },
+   {
+    "aW": 370,
+    "liW": 354,
+    "vis": [
+     "Livro"
+    ]
+   }
+  ],
+  "trilhos": [
+   {
+    "sl": 0,
+    "right": 372
+   },
+   {
+    "sl": 0,
+    "right": 390
+   },
+   {
+    "sl": 0,
+    "right": 390
+   },
+   {
+    "sl": 0,
+    "right": 390
+   },
+   {
+    "sl": 0,
+    "right": 390
+   }
+  ],
+  "ov": 0,
+  "trilhosDepois10s": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "LEI-07-390/contos/amara": {
+  "toques": 2,
+  "itens": 6,
+  "lista": [
+   "I. A escuta",
+   "II. O que se acumu",
+   "III. A presença qu",
+   "IV. O que chegou p",
+   "V. O dia em que o ",
+   "VI"
+  ],
+  "current": [
+   "location:III. A presença que "
+  ],
+  "href": "#vi",
+  "onde": 56,
+  "fecharDiff": 0
+ },
+ "LEI-07-390/biblia/parte-01": {
+  "toques": 2,
+  "itens": 4,
+  "lista": [
+   "A Natureza do Akwu",
+   "Sistema de Luz",
+   "Ngurui, o Pulso",
+   "Zoeji, o Tempo Esp"
+  ],
+  "current": [
+   "location:Sistema de Luz"
+  ],
+  "href": "#zoeji-o-tempo-espiral",
+  "onde": 56,
+  "fecharDiff": 0
+ },
+ "LEI-07-390/livro/03": {
+  "toques": 2,
+  "itens": 13,
+  "lista": [
+   "I · O que ela é",
+   "II · Manhãs",
+   "III · A cidade",
+   "IV · A mentira sil",
+   "V · Entre o lilás ",
+   "VI · O que a flore",
+   "VII · O projeto do",
+   "VIII · A chuva",
+   "IX · O limiar como",
+   "X · A noite antes",
+   "XI · O que ela pag",
+   "XII · O retorno",
+   "Epílogo"
+  ],
+  "current": [
+   "location:III · A cidade"
+  ],
+  "href": "/livro/epilogo",
+  "onde": "/livro/03",
+  "fecharDiff": 0
+ },
+ "T10-1440": {
+  "kemdi": {
+   "toques": 2,
+   "passos": [
+    "03 Personagens e contos Nove p",
+    "kemdi"
+   ],
+   "url": "/personagens/kemdi"
+  },
+  "temiku": {
+   "toques": 2,
+   "passos": [
+    "03 Personagens e contos Nove p",
+    "temiku"
+   ],
+   "url": "/personagens/temiku"
+  }
+ },
+ "T9-1440": {
+  "toques": 1,
+  "rotulo": "Amara",
+  "urlFicha": "/personagens/amara?de=%2Fcontos%2Famara",
+  "voltar": "Voltar ao texto",
+  "antes": 32,
+  "depois": {
+   "i": 32,
+   "url": "/contos/amara"
+  },
+  "desvio": 0
+ },
+ "T11-1440": {
+  "url": "/contos/amara",
+  "toques": 1,
+  "p": true
+ },
+ "T12-1440/:ERRO": "locator.waitFor: Timeout 30000ms exceeded.",
+ "T12-1440/contos/amara": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "(campo já focado)",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "T12-1440/mundo": {
+  "toques": 2,
+  "passos": [
+   "campo",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "T12-1440/personagens/temiku": {
+  "toques": 2,
+  "passos": [
+   "buscar",
+   "(campo já focado)",
+   "resultado"
+  ],
+  "url": "/biblia/glossario-de-koru"
+ },
+ "NAV-menu-1440:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "MUNDO-foc-1440": [
+  "Pular para o texto",
+  "Korú · início",
+  "Bíblia",
+  "Contos",
+  "Livro",
+  "Buscar",
+  "Entrar",
+  "INPUT",
+  "Temiku",
+  "Amara",
+  "Oruku",
+  "Beku",
+  "Obaru",
+  "Kemdi",
+  "Temi",
+  "Orike",
+  "Kairo",
+  "Ler a parte completa, ",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A− diminuir o texto",
+  "A+ aumentar o texto",
+  "Mais opções da leitura",
+  "Personagens",
+  "Por onde começar",
+  "As 13 regras",
+  "Bíblia",
+  "Ler o Livro",
+  "Ler os Contos",
+  "Perguntas ao mundo",
+  "Korú"
+ ],
+ "HOME-02-1440:ERRO": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+ "LEI-07-1440/contos/amara": {
+  "toques": 1,
+  "itens": 6,
+  "lista": [
+   "I. A escuta",
+   "II. O que se acumu",
+   "III. A presença qu",
+   "IV. O que chegou p",
+   "V. O dia em que o ",
+   "VI"
+  ],
+  "current": [
+   "location:III. A presença que "
+  ],
+  "href": "#vi",
+  "onde": 56,
+  "fecharDiff": null
+ },
+ "LEI-07-1440/biblia/parte-01": {
+  "toques": 1,
+  "itens": 4,
+  "lista": [
+   "A Natureza do Akwu",
+   "Sistema de Luz",
+   "Ngurui, o Pulso",
+   "Zoeji, o Tempo Esp"
+  ],
+  "current": [
+   "location:Sistema de Luz"
+  ],
+  "href": "#zoeji-o-tempo-espiral",
+  "onde": 56,
+  "fecharDiff": null
+ },
+ "LEI-07-1440/livro/03": {
+  "toques": 1,
+  "itens": 13,
+  "lista": [
+   "I · O que ela é",
+   "II · Manhãs",
+   "III · A cidade",
+   "IV · A mentira sil",
+   "V · Entre o lilás ",
+   "VI · O que a flore",
+   "VII · O projeto do",
+   "VIII · A chuva",
+   "IX · O limiar como",
+   "X · A noite antes",
+   "XI · O que ela pag",
+   "XII · O retorno",
+   "Epílogo"
+  ],
+  "current": [
+   "location:III · A cidade"
+  ],
+  "href": "/livro/epilogo",
+  "onde": "/livro/03",
+  "fecharDiff": null
+ },
+ "IDV-07b": {
+  "tabela": [
+   {
+    "bg": "rgb(240, 243, 238) 0.15s ease",
+    "desl": 0
+   },
+   {
+    "bg": "rgb(240, 243, 238) 0.15s ease",
+    "desl": 0
+   },
+   {
+    "bg": "rgb(240, 243, 238) 0.15s ease",
+    "desl": 0
+   },
+   {
+    "deslMax": 0,
+    "n": 10
+   }
+  ],
+  "nav": [
+   {
+    "t": "Bíblia",
+    "span": "matrix(1, 0, -0.140541, 1, 0, 0) 0.2s cubic-bezier(0.23, 1, 0.32, 1)",
+    "cur": "page",
+    "fw": "500/none/normal",
+    "desl": 0
+   },
+   {
+    "t": "Contos",
+    "span": "matrix(1, 0, -0.140541, 1, 0, 0) 0.2s cubic-bezier(0.23, 1, 0.32, 1)",
+    "cur": null,
+    "fw": "400/none/normal",
+    "desl": 0
+   },
+   {
+    "t": "Livro",
+    "span": "matrix(1, 0, -0.140541, 1, 0, 0) 0.2s cubic-bezier(0.23, 1, 0.32, 1)",
+    "cur": null,
+    "fw": "400/none/normal",
+    "desl": 0
+   }
+  ],
+  "primariaHover": "none 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-be"
+ }
+}

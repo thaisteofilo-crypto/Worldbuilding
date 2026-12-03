@@ -1,0 +1,19 @@
+{
+  "quando": "2026-11-04T05:31:53.513Z",
+  "base": "http://localhost:6006",
+  "larguras": [
+    390,
+    1440
+  ],
+  "alvos": 354,
+  "relatorio": {
+    "erros": [
+      {
+        "item": "WebSocket connection to 'ws://localhost:6006/storybook-server-channel?token=0844d3a0-2e6a-43cc-b237-f46d41f34cfe&page=preview' failed: Error in connection establishment: net::ERR_NO_BUFFER_SPACE",
+        "onde": [
+          "busca-buscacampo--rotulo-do-mundo@390"
+        ]
+      }
+    ]
+  }
+}

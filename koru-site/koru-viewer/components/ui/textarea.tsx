@@ -1,32 +1,47 @@
-﻿"use client"
+"use client"
 
 import * as React from "react"
 
 import { cn } from "@/lib/utils"
 import { FieldErrorMessage, useFieldError } from "@/components/ui/field-error"
 
-/* Área de texto: fonte 16px, fio preto, raio 6px, erro por aria-describedby. */ interface TextareaProps extends React.ComponentProps<"textarea"> {
+/* Área de texto: fonte 16px, fio preto, raio 6px, erro por aria-describedby.
+ * Erro, fio e desabilitado trocam em 150ms ease, como o Input (MOV-01).
+ * Altura mínima de 112px e redimensionável só na vertical (resize-y): não
+ * cresce sozinha com o texto, para não empurrar o botão de enviar. */
+interface TextareaProps extends React.ComponentProps<"textarea"> {
   erro?: string | null
   validar?: (valor: string) => string | null | undefined
 }
 
-function Textarea({ className, id, erro, validar, onBlur, "aria-describedby": describedBy, ...props }: TextareaProps) {
-  const campo = useFieldError<HTMLTextAreaElement>({ id, erro, validar, onBlur, describedBy })
+function Textarea({
+  className,
+  id,
+  erro,
+  validar,
+  onBlur,
+  onChange,
+  "aria-describedby": describedBy,
+  "aria-invalid": ariaInvalid,
+  ...props
+}: TextareaProps) {
+  const campo = useFieldError<HTMLTextAreaElement>({ id, erro, validar, onBlur, onChange, describedBy, ariaInvalid })
   return (
     <>
       <textarea
         id={campo.campoId}
         data-slot="textarea"
-        aria-invalid={campo.mensagem ? true : props["aria-invalid"]}
+        {...props}
+        aria-invalid={campo.ariaInvalid}
         aria-describedby={campo.ariaDescribedBy}
         onBlur={campo.handleBlur}
+        onChange={campo.handleChange}
         className={cn(
-          "flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 font-sans text-base text-ink",
-          "placeholder:text-ink aria-invalid:shadow-[inset_0_0_0_1px_var(--color-ink)]",
-          "disabled:cursor-not-allowed disabled:border-dashed disabled:bg-mist-100",
+          "flex min-h-28 w-full min-w-0 resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 font-sans text-base text-ink transition-[box-shadow,border-color,background-color] duration-150 ease-suave",
+          "placeholder:text-ink-muted aria-invalid:border-destaque aria-invalid:shadow-erro",
+          "disabled:cursor-not-allowed disabled:resize-none disabled:border-dashed disabled:bg-mist-100",
           className
         )}
-        {...props}
       />
       {campo.mensagem && <FieldErrorMessage id={campo.erroId}>{campo.mensagem}</FieldErrorMessage>}
     </>
@@ -34,3 +49,4 @@ function Textarea({ className, id, erro, validar, onBlur, "aria-describedby": de
 }
 
 export { Textarea }
+export type { TextareaProps }

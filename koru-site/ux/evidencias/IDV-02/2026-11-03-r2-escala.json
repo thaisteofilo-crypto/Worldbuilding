@@ -1,0 +1,532 @@
+{
+ "medidoEm": "2026-11-04T10:32:14.347Z",
+ "out": [
+  {
+   "w": 320,
+   "rota": "/contos/amara",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    30,
+    28,
+    29,
+    29,
+    28,
+    30,
+    28,
+    28,
+    31,
+    33
+   ],
+   "cplMin": 28,
+   "cplMax": 33,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 320,
+   "rota": "/livro/01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    29,
+    33,
+    28,
+    31,
+    31,
+    29,
+    28,
+    33,
+    32,
+    29
+   ],
+   "cplMin": 28,
+   "cplMax": 33,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900"
+   ]
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    33,
+    30,
+    43,
+    46
+   ],
+   "cplMin": 30,
+   "cplMax": 46,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 390,
+   "rota": "/contos/amara",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    40,
+    38,
+    37,
+    35,
+    38,
+    38,
+    37,
+    37,
+    40,
+    42
+   ],
+   "cplMin": 35,
+   "cplMax": 42,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal"
+   ]
+  },
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    37,
+    43,
+    36,
+    41,
+    41,
+    37,
+    39,
+    42,
+    41,
+    39
+   ],
+   "cplMin": 36,
+   "cplMax": 43,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    38,
+    42,
+    56,
+    56
+   ],
+   "cplMin": 38,
+   "cplMax": 56,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 768,
+   "rota": "/contos/amara",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    50,
+    56,
+    48,
+    48,
+    46,
+    52,
+    49,
+    54,
+    56,
+    50
+   ],
+   "cplMin": 46,
+   "cplMax": 56,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal"
+   ]
+  },
+  {
+   "w": 768,
+   "rota": "/livro/01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    51,
+    56,
+    54,
+    57,
+    57,
+    54,
+    52,
+    56,
+    58,
+    57
+   ],
+   "cplMin": 51,
+   "cplMax": 58,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-01",
+   "corpo": {
+    "fs": "18px",
+    "lh": "28.8px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    55,
+    57,
+    78,
+    72
+   ],
+   "cplMin": 55,
+   "cplMax": 78,
+   "h1": {
+    "fs": "38px",
+    "fw": "500",
+    "lh": "36px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/amara",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    50,
+    56,
+    54,
+    48,
+    55,
+    52,
+    49,
+    58,
+    56,
+    62
+   ],
+   "cplMin": 48,
+   "cplMax": 62,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal"
+   ]
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/01",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    58,
+    56,
+    54,
+    59,
+    61,
+    54,
+    55,
+    56,
+    60,
+    57
+   ],
+   "cplMin": 54,
+   "cplMax": 61,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900"
+   ]
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-01",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    60,
+    57,
+    110,
+    111
+   ],
+   "cplMin": 57,
+   "cplMax": 111,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal"
+   ]
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/amara",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    50,
+    56,
+    54,
+    48,
+    57,
+    52,
+    58,
+    58,
+    59,
+    62
+   ],
+   "cplMin": 48,
+   "cplMax": 62,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal",
+    "__nextjs-Geist normal 400 600"
+   ]
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    58,
+    64,
+    54,
+    59,
+    61,
+    58,
+    55,
+    56,
+    60,
+    63
+   ],
+   "cplMin": 54,
+   "cplMax": 64,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900"
+   ]
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-01",
+   "corpo": {
+    "fs": "25px",
+    "lh": "38.75px",
+    "fam": "inter, \"inter Fallback\", syste",
+    "cor": "rgb(0, 0, 0)"
+   },
+   "cpl": [
+    60,
+    62,
+    114,
+    116
+   ],
+   "cplMin": 60,
+   "cplMax": 116,
+   "h1": {
+    "fs": "63px",
+    "fw": "500",
+    "lh": "60px"
+   },
+   "ui": {
+    "fs": "15px",
+    "ls": "0.6px"
+   },
+   "fontes": [
+    "inter normal 100 900",
+    "inter Fallback normal normal"
+   ]
+  }
+ ]
+}

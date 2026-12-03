@@ -17,7 +17,10 @@
     "analyze": "ANALYZE=true next build --webpack",
     "knip": "knip",
     "cores": "node scripts/gerar-cores.mjs",
-    "lhci": "lhci autorun"
+    "lhci": "lhci autorun",
+    "storybook": "storybook dev -p 6006 --no-open",
+    "build-storybook": "storybook build -o storybook-static",
+    "deploy-storybook": "npm run build-storybook && node -e \"require('fs').copyFileSync('.storybook/vercel.json','storybook-static/vercel.json')\" && npx vercel deploy storybook-static --prod --yes --project koru-storybook"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.88.0",
@@ -57,6 +60,7 @@
     "@lhci/cli": "^0.15.1",
     "@next/bundle-analyzer": "^16.2.3",
     "@playwright/test": "^1.55.0",
+    "@storybook/nextjs-vite": "^10.6.5",
     "@tailwindcss/postcss": "^4.2.1",
     "@types/mdx": "^2.0.13",
     "@types/node": "^25.5.0",
@@ -77,9 +81,11 @@
     "prettier-plugin-tailwindcss": "^0.7.2",
     "shadcn": "^4.2.0",
     "sharp": "^0.34.5",
+    "storybook": "^10.6.5",
     "supabase": "^2.48.3",
     "tailwindcss": "^4.2.1",
     "tesseract.js": "^6.0.1",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vite": "^7.3.7"
   }
 }

@@ -2,19 +2,38 @@
 
 /*
  * "Conversar sobre este texto": flutuante + painel de conversa na leitura.
- * Mobile: sheet da base. Desktop (≥ 992px): painel lateral. Foco preso, Esc
- * fecha e devolve o foco (Radix Dialog), respostas em aria-live.
+ * Estreito (< 768px): sheet da base. Largo (≥ 768px): janela flutuante de
+ * cantos de 24px, que a leitora arrasta pelo cabeçalho para onde quiser
+ * (posição no localStorage; "Mover" + setas e "Voltar ao canto" pelo
+ * teclado). Foco preso, Esc fecha e devolve o foco (Radix Dialog),
+ * respostas em aria-live.
  * Envia a pergunta, a obra e o trecho (seleção, ou o que está na tela) para
  * /api/koru-chat, que responde em streaming com base na bíblia e no trecho.
  * A pilha flutuante já sobe acima do mini-player (--player-h).
+ *
+ * Modo global (sem `titulo`): o mesmo painel vira "Conversar com a
+ * história" nas telas fora da leitura (components/chat/chat-global.tsx).
+ * Não manda contexto: /api/koru-chat responde pela bíblia. Com a conversa
+ * vazia mostra até 3 sugestões em pílulas; `persistir` guarda a conversa no
+ * sessionStorage para ela seguir a leitora entre as páginas da aba.
+ *
+ * R6 (UI-02, TIP-01): botões são o Button de components/ui (secundaria
+ * compacto para Mover, Voltar ao canto e as sugestões; segmentado em
+ * círculo para enviar), o campo é o Input, e os títulos usam o token de
+ * rótulo (text-leitura-rotulo), como os outros sheets.
  */
 
 import * as React from "react"
-import { ChatCircleTextIcon, PaperPlaneRightIcon } from "@phosphor-icons/react"
+import { Dialog as DialogPrimitive } from "radix-ui"
+import { ArrowsOutCardinalIcon, ChatCircleTextIcon, PaperPlaneRightIcon, XIcon } from "@phosphor-icons/react"
 
+import { Button } from "@/components/ui/button"
 import { FloatingButton } from "@/components/ui/floating-button"
+import { Input } from "@/components/ui/input"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
-import { useDesktop } from "@/components/audio/use-desktop"
+import { useInertBackground } from "@/components/ui/use-inert-background"
+import { useArrastar } from "@/components/chat/use-arrastar"
+import { Reticencias } from "@/components/leitura/reticencias"
 import { cn } from "@/lib/utils"
 
 interface Mensagem {
@@ -23,24 +42,68 @@ interface Mensagem {
 }
 
 interface ChatLeituraProps {
-  slug: string
-  titulo: string
+  /** Obra aberta. Sem `titulo`, modo global: conversa sem contexto de leitura. */
+  slug?: string
+  titulo?: string
   /** Tipo da obra: livro, contos ou biblia. */
-  secao: string
+  secao?: string
+  /** Descrição do painel no modo global. */
+  descricao?: string
+  /** Perguntas prontas (pílulas) enquanto a conversa está vazia; no máximo 3. */
+  sugestoes?: readonly string[]
+  /** Chave do sessionStorage: a conversa sobrevive à navegação e ao recarregar. */
+  persistir?: string
   /**
    * Onde mora o gatilho. "painel" (padrão na leitura): botão de texto dentro
    * do painel do Sumário, como A−/A+ e Topo (LEI-05: 0 chats flutuantes).
    * "flutuante": o círculo da pilha flutuante.
    */
-  gatilho?: "painel" | "flutuante"
+  gatilho?: "painel" | "flutuante" | "nenhum"
+  /** Sem gatilho próprio (R6, CTL-01: aberto por "Conversar sobre este texto" da caixa de controles). */
+  aoFechar?: () => void
+  /** Para onde o foco volta ao fechar quando não há gatilho (ex.: o botão da caixa de controles). */
+  focoAoFechar?: () => HTMLElement | null
+  /** O gatilho flutuante foi arrastado (chat global): mostra "Voltar ao canto". */
+  gatilhoMovido?: boolean
+  /** "Voltar ao canto" também devolve o gatilho ao canto. */
+  aoVoltarAoCanto?: () => void
   /** Já nasce aberto (PERF-03: o gatilho leve de chat-tardio.tsx foi tocado). */
   abertoInicial?: boolean
 }
 
-const INDISPONIVEL = "A conversa volta em instantes."
-const FALHOU = "O mundo não respondeu agora. Tente de novo em instantes."
+const INDISPONIVEL = "A conversa está fora do ar agora. Sua pergunta continua no campo: envie de novo em instantes."
+const FALHOU = "Não foi possível responder agora. Sua pergunta continua no campo: envie de novo."
 const TEMPO_LIMITE_MS = 30_000
 const MAX_TRECHO = 3000
+const PASSO = 24
+const LARGO = "(min-width: 48rem)"
+
+function assinarLargo(f: () => void) {
+  const mq = window.matchMedia(LARGO)
+  mq.addEventListener("change", f)
+  return () => mq.removeEventListener("change", f)
+}
+
+/** ≥ 768px: a conversa abre em janela móvel; abaixo, sheet da base. */
+function useLargo(): boolean {
+  return React.useSyncExternalStore(assinarLargo, () => window.matchMedia(LARGO).matches, () => false)
+}
+const TITULO_GLOBAL = "Conversar com a história"
+const DESCRICAO_GLOBAL = "Pergunte sobre Korú, seus lugares e personagens."
+
+function lerGuardada(chave?: string): Mensagem[] {
+  if (!chave || typeof window === "undefined") return []
+  try {
+    const v = JSON.parse(window.sessionStorage.getItem(chave) ?? "[]") as unknown
+    if (!Array.isArray(v)) return []
+    return v.filter(
+      (m): m is Mensagem =>
+        !!m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content !== ""
+    )
+  } catch {
+    return []
+  }
+}
 
 /** Seleção dentro do texto; sem seleção, os parágrafos visíveis na tela. */
 function capturarTrecho(): string {
@@ -94,10 +157,47 @@ async function lerStream(res: Response, aoReceber: (t: string) => void): Promise
   return recebeu
 }
 
-export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoInicial = false }: ChatLeituraProps) {
-  const desktop = useDesktop()
+export function ChatLeitura({
+  slug,
+  titulo,
+  secao,
+  descricao = DESCRICAO_GLOBAL,
+  sugestoes = [],
+  persistir,
+  gatilho = "painel",
+  gatilhoMovido = false,
+  aoVoltarAoCanto,
+  abertoInicial = false,
+  aoFechar,
+  focoAoFechar,
+}: ChatLeituraProps) {
+  const global = !titulo
+  const janelaLarga = useLargo()
   const [aberto, setAberto] = React.useState(abertoInicial)
-  const [conversa, setConversa] = React.useState<Mensagem[]>([])
+  const [movendo, setMovendo] = React.useState(false)
+  const { ref: refArrasto, ...janela } = useArrastar<HTMLDivElement>("janela", aberto && janelaLarga)
+  const refJanela = useInertBackground<HTMLDivElement>(refArrasto)
+
+  /** Modo "Mover": setas andam 24px (Shift: 96px); Enter termina. */
+  function teclasDeMover(e: React.KeyboardEvent) {
+    if (!movendo) return
+    const passo = e.shiftKey ? PASSO * 4 : PASSO
+    const d: Record<string, [number, number]> = {
+      ArrowLeft: [-passo, 0],
+      ArrowRight: [passo, 0],
+      ArrowUp: [0, -passo],
+      ArrowDown: [0, passo],
+    }
+    if (d[e.key]) {
+      e.preventDefault()
+      e.stopPropagation()
+      janela.mover(...d[e.key])
+    } else if (e.key === "Enter" && (e.target as HTMLElement).tagName !== "INPUT") {
+      e.preventDefault()
+      setMovendo(false)
+    }
+  }
+  const [conversa, setConversa] = React.useState<Mensagem[]>(() => lerGuardada(persistir))
   const [texto, setTexto] = React.useState("")
   const [enviando, setEnviando] = React.useState(false)
   const [aviso, setAviso] = React.useState<string | null>(null)
@@ -105,12 +205,24 @@ export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoIni
   const fim = React.useRef<HTMLDivElement>(null)
 
   function aoMudar(v: boolean) {
-    if (v) trecho.current = capturarTrecho()
+    if (v && !global) trecho.current = capturarTrecho()
+    if (!v) setMovendo(false)
     setAberto(v)
+    if (!v) aoFechar?.()
   }
 
+  // Sem gatilho, o Radix não tem para onde devolver o foco: devolve a quem abriu.
+  const devolverFoco = focoAoFechar
+    ? (e: Event) => {
+        const alvo = focoAoFechar()
+        if (!alvo) return
+        e.preventDefault()
+        alvo.focus()
+      }
+    : undefined
+
   React.useEffect(() => {
-    if (abertoInicial) trecho.current = capturarTrecho()
+    if (abertoInicial && !global) trecho.current = capturarTrecho()
     // Só na montagem: aberto pelo gatilho leve antes de este módulo chegar.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
@@ -119,9 +231,17 @@ export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoIni
     fim.current?.scrollIntoView({ block: "end" })
   }, [conversa])
 
-  async function enviar(e: React.FormEvent) {
-    e.preventDefault()
-    const pergunta = texto.trim()
+  React.useEffect(() => {
+    if (!persistir || enviando) return
+    try {
+      window.sessionStorage.setItem(persistir, JSON.stringify(conversa.filter((m) => m.content)))
+    } catch {
+      /* aba privada ou cota cheia: a conversa só vive na memória */
+    }
+  }, [persistir, conversa, enviando])
+
+  async function enviar(entrada: string) {
+    const pergunta = entrada.trim()
     if (!pergunta || enviando) return
     const historico: Mensagem[] = [...conversa, { role: "user", content: pergunta }]
     setConversa(historico)
@@ -134,7 +254,11 @@ export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoIni
       const res = await fetch("/api/koru-chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: historico, contexto: { slug, titulo, secao, trecho: trecho.current } }),
+        body: JSON.stringify(
+          global
+            ? { messages: historico }
+            : { messages: historico, contexto: { slug, titulo, secao, trecho: trecho.current } }
+        ),
         signal: controle.signal,
       })
       if (res.status === 503) throw new Error(INDISPONIVEL)
@@ -166,93 +290,228 @@ export function ChatLeitura({ slug, titulo, secao, gatilho = "painel", abertoIni
     }
   }
 
+  const espera = global ? "Procurando na história" : "Procurando no texto"
+  const voltarAoCanto = (janelaLarga && !!janela.pos) || gatilhoMovido
+
+  const titulos = global ? (
+    <>
+      <SheetTitle className="text-leitura-rotulo">{TITULO_GLOBAL}</SheetTitle>
+      <SheetDescription>{descricao}</SheetDescription>
+    </>
+  ) : (
+    <>
+      <SheetTitle className="text-leitura-rotulo">Conversar</SheetTitle>
+      <SheetDescription className="truncate">Sobre: {titulo}</SheetDescription>
+    </>
+  )
+
+  // Mover e Voltar ao canto: a alternativa de teclado ao arrasto.
+  const ferramentas = (janelaLarga || voltarAoCanto) && (
+    <div className="flex flex-wrap gap-2 pt-2" data-nao-arrasta="">
+      {janelaLarga && (
+        <Button variant="segmentado" size="compacto" aria-pressed={movendo} onClick={() => setMovendo((v) => !v)}>
+          <ArrowsOutCardinalIcon aria-hidden="true" className="size-4" />
+          Mover
+        </Button>
+      )}
+      {voltarAoCanto && (
+        <Button
+          variant="secundaria"
+          size="compacto"
+          onClick={() => {
+            janela.resetar()
+            aoVoltarAoCanto?.()
+            setMovendo(false)
+          }}
+        >
+          Voltar ao canto
+        </Button>
+      )}
+      {movendo && (
+        <p className="basis-full font-sans text-ui" aria-live="polite">
+          Use as setas para mover. Enter ou Esc termina.
+        </p>
+      )}
+    </div>
+  )
+
+  const conteudo = (
+    <>
+          <div
+            role="log"
+            aria-live="polite"
+            aria-label="Conversa"
+            className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-[18px] py-3"
+          >
+            {conversa.length === 0 && !global && (
+              <p className="font-serif text-read">
+                Pergunte sobre o que está lendo. Se você selecionar um trecho antes de abrir, a conversa parte dele.
+              </p>
+            )}
+            {conversa.length === 0 && global && sugestoes.length > 0 && (
+              <ul aria-label="Sugestões de pergunta" data-slot="sugestoes-chat" className="flex flex-col items-start gap-2">
+                {sugestoes.slice(0, 3).map((s) => (
+                  <li key={s} className="max-w-full">
+                    <Button
+                      variant="secundaria"
+                      size="compacto"
+                      disabled={enviando}
+                      onClick={() => void enviar(s)}
+                      className="h-auto min-h-11 max-w-full whitespace-normal py-2 text-left leading-snug"
+                    >
+                      {s}
+                    </Button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {conversa.map((m, i) =>
+              m.role === "user" ? (
+                <p key={i} className="font-serif text-obra font-medium">
+                  {m.content}
+                </p>
+              ) : (
+                <div key={i} className="flex flex-col gap-3 font-serif text-read">
+                  {m.content ? (
+                    m.content
+                      .split(/\n{2,}/)
+                      .filter(Boolean)
+                      .map((p, j) => <p key={j}>{p.replace(/\*\*([^*]+)\*\*/g, "$1")}</p>)
+                  ) : (
+                    <p className="font-sans text-ui">
+                      {espera}
+                      <Reticencias />
+                    </p>
+                  )}
+                </div>
+              )
+            )}
+            {/* HEU-02, IDV-03: antes do 1º pedaço, a espera dita em palavras; só as reticências ondulam. */}
+            {enviando && conversa[conversa.length - 1]?.role === "user" && (
+              <p role="status" className="font-sans text-ui">
+                {espera}
+                <Reticencias />
+              </p>
+            )}
+            <div ref={fim} />
+          </div>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault()
+              void enviar(texto)
+            }}
+            className="flex flex-col gap-2 border-t border-mist-200 px-[18px] pb-1 pt-3">
+            {aviso && (
+              <p role="alert" className="font-sans text-ui">
+                {aviso}
+              </p>
+            )}
+            <div className="flex gap-2">
+              <Input
+                value={texto}
+                onChange={(e) => setTexto(e.target.value)}
+                aria-label="Sua pergunta"
+                placeholder={global ? "Pergunte sobre Korú" : "Pergunte sobre este texto"}
+                autoComplete="off"
+                enterKeyHint="send"
+                maxLength={500}
+                disabled={enviando}
+                className="min-w-0 flex-1"
+              />
+              <Button
+                type="submit"
+                variant="segmentado"
+                size="icone"
+                disabled={enviando || !texto.trim()}
+                aria-label="Enviar pergunta"
+                className="size-12"
+              >
+                <PaperPlaneRightIcon aria-hidden="true" className="size-5" />
+              </Button>
+            </div>
+          </form>
+    </>
+  )
+
   return (
     <Sheet open={aberto} onOpenChange={aoMudar}>
+      {gatilho !== "nenhum" && (
       <SheetTrigger asChild>
         {gatilho === "flutuante" ? (
-          <FloatingButton label="Conversar sobre este texto" data-slot="abrir-chat">
+          <FloatingButton
+            label={global ? TITULO_GLOBAL : "Conversar sobre este texto"}
+            data-slot="abrir-chat"
+            className="touch-none"
+          >
             <ChatCircleTextIcon aria-hidden="true" />
           </FloatingButton>
         ) : (
-          <button
-            type="button"
-            data-slot="abrir-chat"
-            className="inline-flex min-h-11 items-center gap-2 px-1 text-left font-sans text-ui underline underline-offset-4"
-          >
+          <Button variant="secundaria" size="compacto" data-slot="abrir-chat">
             <ChatCircleTextIcon aria-hidden="true" className="size-5 shrink-0" />
             Conversar sobre este texto
-          </button>
+          </Button>
         )}
       </SheetTrigger>
-      <SheetContent
-        side={desktop ? "right" : "bottom"}
-        rotuloFechar="Fechar a conversa"
-        className={cn("gap-0 p-0", desktop ? "w-[min(90vw,26rem)]" : "h-[80dvh]")}
-      >
-        <SheetHeader className="pb-3">
-          <SheetTitle className="font-serif text-[1.125rem] leading-[1.1875rem] tracking-[0.22em]">Conversar</SheetTitle>
-          <SheetDescription className="truncate">Sobre: {titulo}</SheetDescription>
-        </SheetHeader>
-        <div
-          role="log"
-          aria-live="polite"
-          aria-label="Conversa"
-          className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-[18px] py-3"
-        >
-          {conversa.length === 0 && (
-            <p className="font-serif text-read">
-              Pergunte sobre o que está lendo. Se você selecionar um trecho antes de abrir, a conversa parte dele.
-            </p>
-          )}
-          {conversa.map((m, i) =>
-            m.role === "user" ? (
-              <p key={i} className="font-serif text-obra font-medium">
-                {m.content}
-              </p>
-            ) : (
-              <div key={i} className="flex flex-col gap-3 font-serif text-read">
-                {m.content ? (
-                  m.content
-                    .split(/\n{2,}/)
-                    .filter(Boolean)
-                    .map((p, j) => <p key={j}>{p.replace(/\*\*([^*]+)\*\*/g, "$1")}</p>)
-                ) : (
-                  <p className="font-sans text-ui">Procurando no texto…</p>
-                )}
-              </div>
-            )
-          )}
-          <div ref={fim} />
-        </div>
-        <form onSubmit={enviar} className="flex flex-col gap-2 border-t border-mist-200 px-[18px] pb-1 pt-3">
-          {aviso && (
-            <p role="alert" className="font-sans text-ui">
-              {aviso}
-            </p>
-          )}
-          <div className="flex gap-2">
-            <input
-              value={texto}
-              onChange={(e) => setTexto(e.target.value)}
-              aria-label="Sua pergunta"
-              placeholder="Pergunte sobre este texto"
-              autoComplete="off"
-              enterKeyHint="send"
-              maxLength={500}
-              disabled={enviando}
-              className="h-12 min-w-0 flex-1 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink disabled:border-dashed disabled:bg-mist-100"
-            />
-            <button
-              type="submit"
-              disabled={enviando || !texto.trim()}
-              aria-label="Enviar pergunta"
-              className="inline-flex size-12 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 disabled:cursor-default disabled:border-dashed disabled:bg-paper disabled:hover:bg-paper"
+      )}
+      {janelaLarga ? (
+        // >= 768px: janela flutuante que a leitora arrasta pelo cabeçalho.
+        <DialogPrimitive.Portal>
+          <DialogPrimitive.Content
+            ref={refJanela}
+            aria-modal="true"
+            data-koru-dialog=""
+            data-slot="janela-chat"
+            data-arrastando={janela.arrastando ? "" : undefined}
+            style={janela.estilo}
+            onKeyDown={teclasDeMover}
+            onCloseAutoFocus={devolverFoco}
+            onEscapeKeyDown={(e) => {
+              if (!movendo) return
+              e.preventDefault()
+              setMovendo(false)
+            }}
+            className={cn(
+              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-lg border border-ink bg-paper text-ink shadow-sheet",
+              "right-[max(18px,env(safe-area-inset-right))] bottom-[calc(18px+env(safe-area-inset-bottom)+var(--player-h))]",
+              "h-[min(36rem,calc(100dvh-36px-env(safe-area-inset-top)-env(safe-area-inset-bottom)-var(--player-h)))] w-[min(26rem,calc(100vw-36px))]"
+            )}
+          >
+            <div
+              data-slot="alca-chat"
+              {...janela.alca}
+              onClickCapture={janela.onClickCapture}
+              className={cn(
+                "relative flex touch-none select-none flex-col gap-1 px-[18px] pb-3 pr-16 pt-5",
+                janela.arrastando ? "cursor-grabbing" : "cursor-grab"
+              )}
             >
-              <PaperPlaneRightIcon aria-hidden="true" className="size-5" />
-            </button>
-          </div>
-        </form>
-      </SheetContent>
+              {titulos}
+              {ferramentas}
+              <DialogPrimitive.Close
+                data-nao-arrasta=""
+                className="press absolute right-2.5 top-2.5 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink hover:bg-mist-100"
+              >
+                <XIcon aria-hidden="true" className="size-5" />
+                <span className="sr-only">Fechar a conversa</span>
+              </DialogPrimitive.Close>
+            </div>
+            {conteudo}
+          </DialogPrimitive.Content>
+        </DialogPrimitive.Portal>
+      ) : (
+        <SheetContent
+          side="bottom"
+          rotuloFechar="Fechar a conversa"
+          className="h-[80dvh] gap-0 p-0"
+          onCloseAutoFocus={devolverFoco}
+        >
+          <SheetHeader className="pb-3">
+            {titulos}
+            {ferramentas}
+          </SheetHeader>
+          {conteudo}
+        </SheetContent>
+      )}
     </Sheet>
   )
 }

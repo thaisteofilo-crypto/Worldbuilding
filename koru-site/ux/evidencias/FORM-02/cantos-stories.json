@@ -1,0 +1,27 @@
+{
+  "quando": "2026-11-04T03:24:08.113Z",
+  "base": "http://localhost:6006",
+  "larguras": [
+    390,
+    1440
+  ],
+  "alvos": 352,
+  "relatorio": {
+    "cantos": [
+      {
+        "item": "falha ao medir: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "onde": [
+          "leitura-fimdetexto--capitulo@390",
+          "ui-card--pequeno@390",
+          "leitura-proximolink--mobile@390"
+        ]
+      },
+      {
+        "item": "falha ao medir: page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll')\n    at medir (eval at evaluate (:3",
+        "onde": [
+          "nav-siteheader--pela-rota@390"
+        ]
+      }
+    ]
+  }
+}

@@ -11,10 +11,9 @@ import { clsx, type ClassValue } from "clsx"
  * o nome aqui (TAMANHOS/SOMBRAS).
  */
 const TAMANHOS =
-  "xs|sm|base|lg|xl|[2-9]xl|caps|caps-lg|caption|hero|marca|nav|nav-sheet|obra|read|read-lg|section|section-lg|title|title-lg|ui"
-const SOMBRAS = "2xs|xs|sm|md|lg|xl|2xl|none|inner|float|pill|pill-hover|sheet"
+  "xs|sm|base|lg|xl|[2-9]xl|caps|caps-lg|caption|hero|marca|nav|nav-sheet|obra|read|read-lg|section|section-lg|title|title-lg|ui|leitura|leitura-rotulo|leitura-nota|leitura-lede|leitura-sub|leitura-secao|leitura-titulo"
+const SOMBRAS = "2xs|xs|sm|md|lg|xl|2xl|none|inner|float|pill|pill-hover|sheet|marcado|erro"
 const LADOS = "t|r|b|l|s|e|x|y|tl|tr|br|bl|ss|se|es|ee"
-const COMPRIMENTO = /^\[(\d|\.|calc|var|min|max|clamp|length:)/
 
 // [padrão da utilidade sem variante, grupo]. O primeiro que casa decide.
 const REGRAS: [RegExp, string][] = [
@@ -45,7 +44,8 @@ const REGRAS: [RegExp, string][] = [
   [/^border-(collapse|separate)$/, "border-collapse"],
   [/^border-spacing-([xy]-)?/, "border-spacing-$1"],
   [/^(z|order|basis|grow|shrink|leading|tracking|opacity|duration|delay|ease|aspect|whitespace|break|line-clamp|cursor|select|pointer-events|origin|animate|fill|stroke|outline-offset|underline-offset|decoration|columns|object|list|accent|caret|content|will-change|touch|scroll|appearance|mix-blend|isolation|backdrop-blur|blur)-/, "$1"],
-  [/^(grow|shrink|isolate|outline)$/, "$1"],
+  [/^outline$/, "outline-w"],
+  [/^(grow|shrink|isolate)$/, "$1"],
   [/^resize(-.+)?$/, "resize"],
   [/^(col|row)-span-/, "$1-span"],
   [/^(col|row)-(start|end)-/, "$1-$2"],
@@ -80,6 +80,7 @@ const REGRAS: [RegExp, string][] = [
   [new RegExp(`^rounded-(${LADOS})(-.+)?$`), "rounded-$1"],
   [/^rounded(-.+)?$/, "rounded"],
   [new RegExp(`^shadow(-(${SOMBRAS}))?$`), "shadow"],
+  [/^shadow-\[\d/, "shadow"],
   [/^shadow-/, "shadow-color"],
   [/^ring-offset-(\d+|\[\d.*\])$/, "ring-offset-w"],
   [/^ring-offset-/, "ring-offset-color"],
@@ -144,8 +145,13 @@ function partes(classe: string): [string, string] {
   const variantes = corte < 0 ? "" : classe.slice(0, corte).split(":").sort().join(":")
   let base = classe.slice(corte + 1)
   let imp = ""
-  if (base.startsWith("!")) (imp = "!"), (base = base.slice(1))
-  else if (base.endsWith("!")) (imp = "!"), (base = base.slice(0, -1))
+  if (base.startsWith("!")) {
+    imp = "!"
+    base = base.slice(1)
+  } else if (base.endsWith("!")) {
+    imp = "!"
+    base = base.slice(0, -1)
+  }
   return [variantes + imp, base]
 }
 

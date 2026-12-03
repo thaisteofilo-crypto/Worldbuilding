@@ -1,0 +1,346 @@
+{
+ "data": "2026-11-04T11:21:33.528Z",
+ "modo": "reducedMotion: reduce",
+ "casos": [
+  {
+   "w": 390,
+   "nome": "diálogo",
+   "id": "ui-dialog--fechado",
+   "abrir": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   },
+   "fechar": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "outline-color",
+      "alvo": "dialog-close",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     },
+     {
+      "nome": "koru-espera",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": []
+     },
+     {
+      "nome": "koru-espera",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": []
+     },
+     {
+      "nome": "outline-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   }
+  },
+  {
+   "w": 390,
+   "nome": "busca (sheet/diálogo)",
+   "erro": "page.waitForSelector: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#storybook-root button')\u001b[22m\n"
+  },
+  {
+   "w": 390,
+   "nome": "toast",
+   "id": "ui-toast--padrao",
+   "abrir": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "button",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "LI",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   },
+   "fechar": {
+    "animacoes": [
+     {
+      "nome": "outline-color",
+      "alvo": "button",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   }
+  },
+  {
+   "w": 390,
+   "nome": "reticências",
+   "pontos": [
+    {
+     "anim": 0,
+     "nome": "none"
+    },
+    {
+     "anim": 0,
+     "nome": "none"
+    },
+    {
+     "anim": 0,
+     "nome": "none"
+    }
+   ]
+  },
+  {
+   "w": 1440,
+   "nome": "diálogo",
+   "id": "ui-dialog--fechado",
+   "abrir": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   },
+   "fechar": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     },
+     {
+      "nome": "outline-color",
+      "alvo": "dialog-close",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     },
+     {
+      "nome": "koru-espera",
+      "alvo": "dialog-overlay",
+      "dur": 150,
+      "iter": 1,
+      "props": []
+     },
+     {
+      "nome": "koru-espera",
+      "alvo": "dialog-content",
+      "dur": 150,
+      "iter": 1,
+      "props": []
+     },
+     {
+      "nome": "outline-color",
+      "alvo": "dialog-trigger",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   }
+  },
+  {
+   "w": 1440,
+   "nome": "busca (sheet/diálogo)",
+   "erro": "page.waitForSelector: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#storybook-root button')\u001b[22m\n"
+  },
+  {
+   "w": 1440,
+   "nome": "toast",
+   "id": "ui-toast--padrao",
+   "abrir": {
+    "animacoes": [
+     {
+      "nome": "background-color",
+      "alvo": "button",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "backgroundColor"
+      ]
+     },
+     {
+      "nome": "opacity",
+      "alvo": "LI",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "opacity"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   },
+   "fechar": {
+    "animacoes": [
+     {
+      "nome": "outline-color",
+      "alvo": "button",
+      "dur": 150,
+      "iter": 1,
+      "props": [
+       "outlineColor"
+      ]
+     }
+    ],
+    "maxDur": 150,
+    "movem": []
+   }
+  },
+  {
+   "w": 1440,
+   "nome": "reticências",
+   "pontos": [
+    {
+     "anim": 0,
+     "nome": "none"
+    },
+    {
+     "anim": 0,
+     "nome": "none"
+    },
+    {
+     "anim": 0,
+     "nome": "none"
+    }
+   ]
+  }
+ ]
+}

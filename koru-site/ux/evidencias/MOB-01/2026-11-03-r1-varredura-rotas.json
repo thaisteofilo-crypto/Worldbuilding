@@ -1,0 +1,5834 @@
+[
+ {
+  "w": 390,
+  "url": "/",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Korú · início:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 4,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 5,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 2,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 4,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 4
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 65,
+  "title": "Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 57
+ },
+ {
+  "w": 390,
+  "url": "/mundo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 3,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(249, 249, 247)|1px rgb(210, 221, 210)|3.35544e+07px|15px": 9,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 2%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 32,
+  "title": "Mundo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 103
+ },
+ {
+  "w": 390,
+  "url": "/perguntas-ao-mundo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|20px": 3
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 10,
+  "title": "Perguntas ao mundo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/entrar",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Entrar:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "18px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Entrar · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 1
+ },
+ {
+  "w": 390,
+  "url": "/manutencao",
+  "status": 200,
+  "overflow": 0,
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 12,
+  "title": "Em manutenção · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/nao-existe",
+  "status": 404,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 6,
+  "title": "Página não encontrada · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/livro/01",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 19,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 28,
+  "title": "O que ela é, capítulo i · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/02",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 15,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 24,
+  "title": "Manhãs, capítulo ii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/03",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 19,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 28,
+  "title": "A cidade, capítulo iii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/04",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 24,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 33,
+  "title": "A mentira silenciosa, capítulo iv · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/05",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 17,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 26,
+  "title": "Entre o lilás e o cinza, capítulo v · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/06",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 21,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 30,
+  "title": "O que a floresta guarda, capítulo vi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/07",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 25,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 34,
+  "title": "O projeto do fim do luto, capítulo vii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/08",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 23,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 32,
+  "title": "A chuva, capítulo viii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 390,
+  "url": "/livro/09",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 21,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 30,
+  "title": "O limiar como morada, capítulo ix · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/10",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 19,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 28,
+  "title": "A noite antes, capítulo x · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/11",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 25,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 34,
+  "title": "O que ela paga, capítulo xi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/12",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 23,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 32,
+  "title": "O retorno, capítulo xii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 390,
+  "url": "/livro/epilogo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 10,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 19,
+  "title": "Epílogo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 390,
+  "url": "/contos/amara",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 17,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 26,
+  "title": "Amara · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 390,
+  "url": "/contos/oruku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 14,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 23,
+  "title": "Oruku · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 16
+ },
+ {
+  "w": 390,
+  "url": "/contos/beku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 18,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 2%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 26,
+  "title": "Beku · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 12
+ },
+ {
+  "w": 390,
+  "url": "/contos/obaru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 21,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 30,
+  "title": "Obaru · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 9
+ },
+ {
+  "w": 390,
+  "url": "/contos/kemdi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 15,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 24,
+  "title": "Kemdi · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 8
+ },
+ {
+  "w": 390,
+  "url": "/contos/temi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 15,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 24,
+  "title": "Temi · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 10
+ },
+ {
+  "w": 390,
+  "url": "/contos/orike",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 18,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 27,
+  "title": "Orike · Conto Especial · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 10
+ },
+ {
+  "w": 390,
+  "url": "/contos/kairo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 16,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 25,
+  "title": "Kairo · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 390,
+  "url": "/contos/temiku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 19,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 28,
+  "title": "Temiku · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 10
+ },
+ {
+  "w": 390,
+  "url": "/biblia/manifesto",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 9,
+  "title": "Manifesto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 1
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-00",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 13,
+  "title": "Introdução · A Língua de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-01",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 16,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 39,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 11
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-02",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 27,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 54,
+  "title": "Geografia · Ikwe e seus Lugares · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 65
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-03",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 22,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 2,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 43,
+  "title": "Ecossistema · O Ciclo da Memória · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 38
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-04",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 12,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 35,
+  "title": "Criaturas · Os Seres de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 9
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-05",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 26,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 51,
+  "title": "Personagens · Quem Habita · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 39
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-06",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 13,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 26,
+  "title": "Regras · Os 13 Acordos · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 112
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-07",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 20,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 35,
+  "title": "Cultura · Como se Vive · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 9
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-08",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 24,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 53,
+  "title": "Linha do Tempo · As Seis Eras · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 25
+ },
+ {
+  "w": 390,
+  "url": "/biblia/glossario-de-koru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 70,
+  "title": "Glossário de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 390,
+  "url": "/biblia/glossario-de-lugares",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 26,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 7%",
+   "DIV.flutuantes-leitura 4%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 159,
+  "title": "Glossário de Lugares · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 52
+ },
+ {
+  "w": 390,
+  "url": "/personagens/amara",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 9,
+  "title": "Amara · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/oruku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 10,
+  "title": "Oruku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/beku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 8,
+  "title": "Beku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/obaru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 9,
+  "title": "Obaru · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/kemdi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 8,
+  "title": "Kemdi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/temi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 8,
+  "title": "Temi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/orike",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 9,
+  "title": "Orike · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/kairo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 8,
+  "title": "Kairo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 390,
+  "url": "/personagens/temiku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Menu"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "18px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 7%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Temiku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Korú · início:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 5,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 3,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 2,
+   "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 4,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 4
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 68,
+  "title": "Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 57
+ },
+ {
+  "w": 1440,
+  "url": "/mundo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(249, 249, 247)|1px rgb(210, 221, 210)|3.35544e+07px|15px": 9,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 4,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 7%",
+   "DIV.painel-topo 2%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 41,
+  "title": "Mundo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 104
+ },
+ {
+  "w": 1440,
+  "url": "/perguntas-ao-mundo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|20px": 3
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 13,
+  "title": "Perguntas ao mundo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/entrar",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Entrar:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "20px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 14,
+  "title": "Entrar · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 1
+ },
+ {
+  "w": 1440,
+  "url": "/manutencao",
+  "status": 200,
+  "overflow": 0,
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 12,
+  "title": "Em manutenção · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/nao-existe",
+  "status": 404,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 9,
+  "title": "Página não encontrada · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/livro/01",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 19,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 50,
+  "title": "O que ela é, capítulo i · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/02",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 15,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 45,
+  "title": "Manhãs, capítulo ii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 6
+ },
+ {
+  "w": 1440,
+  "url": "/livro/03",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 19,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 49,
+  "title": "A cidade, capítulo iii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/04",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 24,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 57,
+  "title": "A mentira silenciosa, capítulo iv · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/05",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 17,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 47,
+  "title": "Entre o lilás e o cinza, capítulo v · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/06",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 21,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 53,
+  "title": "O que a floresta guarda, capítulo vi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/07",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 25,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 57,
+  "title": "O projeto do fim do luto, capítulo vii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/08",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 23,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 56,
+  "title": "A chuva, capítulo viii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 7
+ },
+ {
+  "w": 1440,
+  "url": "/livro/09",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 21,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 55,
+  "title": "O limiar como morada, capítulo ix · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/10",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 19,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 52,
+  "title": "A noite antes, capítulo x · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/11",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 25,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 60,
+  "title": "O que ela paga, capítulo xi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 2
+ },
+ {
+  "w": 1440,
+  "url": "/livro/12",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 23,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 57,
+  "title": "O retorno, capítulo xii · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 1440,
+  "url": "/livro/epilogo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Livro:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 10,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 41,
+  "title": "Epílogo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 7
+ },
+ {
+  "w": 1440,
+  "url": "/contos/amara",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 17,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 14%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 39,
+  "title": "Amara · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 1440,
+  "url": "/contos/oruku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 14,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 17%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 40,
+  "title": "Oruku · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 16
+ },
+ {
+  "w": 1440,
+  "url": "/contos/beku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 18,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 3,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 11%",
+   "DIV.painel-topo 2%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 37,
+  "title": "Beku · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 15
+ },
+ {
+  "w": 1440,
+  "url": "/contos/obaru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 21,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 13%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 43,
+  "title": "Obaru · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 9
+ },
+ {
+  "w": 1440,
+  "url": "/contos/kemdi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 15,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 12%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 36,
+  "title": "Kemdi · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 11
+ },
+ {
+  "w": 1440,
+  "url": "/contos/temi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 15,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 12%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 36,
+  "title": "Temi · Conto de Contexto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 1440,
+  "url": "/contos/orike",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 18,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 13%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 40,
+  "title": "Orike · Conto Especial · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 1440,
+  "url": "/contos/kairo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 16,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 13%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 38,
+  "title": "Kairo · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 16
+ },
+ {
+  "w": 1440,
+  "url": "/contos/temiku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Contos:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 19,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 12%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 40,
+  "title": "Temiku · Conto de Origem · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 13
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/manifesto",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 3%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 15,
+  "title": "Manifesto · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 1
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-00",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 7%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 21,
+  "title": "Introdução · A Língua de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 4
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-01",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 16,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 9%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 49,
+  "title": "Física · A Natureza do Akwu · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 20
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-02",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 27,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 5,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 10%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 65,
+  "title": "Geografia · Ikwe e seus Lugares · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 76
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-03",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 22,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 2,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 13%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 57,
+  "title": "Ecossistema · O Ciclo da Memória · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 60
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-04",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 12,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 5,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 11%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 47,
+  "title": "Criaturas · Os Seres de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 18
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-05",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 26,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 14%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 66,
+  "title": "Personagens · Quem Habita · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 49
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-06",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 13,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 18%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 45,
+  "title": "Regras · Os 13 Acordos · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 126
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-07",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 20,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 11%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 47,
+  "title": "Cultura · Como se Vive · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 18
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-08",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 24,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 13%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 65,
+  "title": "Linha do Tempo · As Seis Eras · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 50
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/glossario-de-koru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 10%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 81,
+  "title": "Glossário de Korú · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 3
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/glossario-de-lugares",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 26,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 1,
+   "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 5,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 0,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.painel-leitura 9%",
+   "DIV.painel-topo 3%"
+  ],
+  "interFixos": [
+   "DIV.painel-leitura x DIV.painel-topo"
+  ],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 169,
+  "title": "Glossário de Lugares · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 52
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/amara",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 12,
+  "title": "Amara · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/oruku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 13,
+  "title": "Oruku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/beku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Beku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/obaru",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 12,
+  "title": "Obaru · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/kemdi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Kemdi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/temi",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Temi · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/orike",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 12,
+  "title": "Orike · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/kairo",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 11,
+  "title": "Kairo · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ },
+ {
+  "w": 1440,
+  "url": "/personagens/temiku",
+  "status": 200,
+  "overflow": 0,
+  "header": {
+   "h": 56,
+   "bb": "1px",
+   "bg": "rgb(249, 249, 247)",
+   "links": [
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Entrar"
+   ],
+   "current": [
+    "Bíblia:page"
+   ],
+   "buttons": [
+    "Buscar"
+   ]
+  },
+  "body": {
+   "bg": "rgb(249, 249, 247)",
+   "color": "rgb(0, 0, 0)"
+  },
+  "mainPad": "0px",
+  "container": {
+   "pl": "20px",
+   "max": "1440px"
+  },
+  "pequenos": [],
+  "nPequenos": 0,
+  "italicos": [],
+  "cores": [],
+  "nOpac": 0,
+  "opac": [],
+  "tuplas": {
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 1,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 2,
+   "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 1,
+   "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 1
+  },
+  "baixos": [],
+  "pretas": 1,
+  "fixos": [
+   "HEADER.site-header 6%",
+   "DIV.ficha-capa 33%"
+  ],
+  "interFixos": [],
+  "dialogs": 0,
+  "video": 0,
+  "focaveis": 14,
+  "title": "Temiku · Korú",
+  "proibidos": [],
+  "semAcento": [],
+  "caixaAlta": 0
+ }
+]

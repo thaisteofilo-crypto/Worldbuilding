@@ -1,0 +1,665 @@
+
+## 390 /livro/01 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Temiku"  @main y249
+    (texto) button "Rimba Ngozi"  @main y306
+    (texto) button "Bomi Veh"  @main y306
+    (texto) button "Ariku"  @main y786
+    button[segmentado] "Ouvir O que ela é"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /livro/epilogo 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Ariku"  @main y204
+    (texto) button "Akwu"  @main y479
+    (texto) button "Rimba Ngozi"  @main y565
+    (texto) button "Temiku"  @main y610
+    button[segmentado] "Ouvir Epílogo"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /contos/amara 200 total 9 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Rimba Ngozi"  @main y357
+    (texto) button "Ariku"  @main y357
+    (texto) button "Amara"  @main y632
+    button[segmentado] "Ouvir Amara · Conto de Origem"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /contos/kairo 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Ariku"  @main y358
+    (texto) button "Kairo"  @main y358
+    (texto) button "Oru"  @main y547
+    (texto) button "Onkweri"  @main y691
+    button[segmentado] "Ouvir Kairo · Conto de Origem"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /biblia/parte-00 200 total 8 fora 7 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Akwu"  @main y529
+    div "Tabela: Não é, Porque"  @main y818
+    button[segmentado] "Ouvir Introdução · A Língua de Korú"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /biblia/parte-06 200 total 6 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    button[segmentado] "Ouvir Regras · Os 13 Acordos"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /biblia/glossario-de-koru 200 total 6 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    button[segmentado] "Ouvir Glossário de Korú"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 /mundo 200 total 10 fora 6 primPag ["Começar: Manifesto"] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) a[primaria] "Começar: Manifesto" /biblia/manifesto @main y539
+    (texto) a "Introdução · A Língua de Korú" /biblia/parte-00 @main y599
+    (texto) a "Física · A Natureza do Akwu" /biblia/parte-01 @main y647
+    (texto) a "Ecossistema · O Ciclo da Memória" /biblia/parte-03 @main y826
+    button[segmentado] "Áudio em breve: este texto ainda não tem narração"  @main y777
+    button[segmentado] "Tamanho da letra e outras ações"  @main y777
+    button[segmentado] "Sumário"  @main y777
+
+## 390 / 200 total 6 fora 5 primPag ["Começar pela Bíblia"] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) a[primaria] "Começar pela Bíblia" /mundo @main y498
+    button[secundaria] "Ouvir as regras"  @main y558
+    button "Conversar com a história"  @outro y778
+
+## 390 /personagens/amara 200 total 5 fora 5 primPag ["Ler o conto de Amara"] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    a[primaria] "Ler o conto de Amara" /contos/amara @main y749
+    button "Conversar com a história"  @outro y778
+
+## 390 /perguntas-ao-mundo 200 total 9 fora 9 primPag ["Enviar pergunta"] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    input "Do que é feito o Bomi Veh?"  @main y321
+    button[primaria] "Enviar pergunta"  @main y379
+    button "De onde vem a luz no Akwu?"  @main y520
+    button "Como os Azuri tocam alguém?"  @main y578
+    button "O que acontece quando alguém se dissolve no Bomi Veh?"  @main y635
+    button "Conversar com a história"  @outro y778
+
+## 390 /entrar 200 total 7 fora 6 primPag ["Entrar"] dup {}
+    button[secundaria] "Menu"  @header y6
+    a "Korú · início" / @header y6
+    input ""  @main y270
+    input ""  @main y369
+    button[primaria] "Entrar"  @main y437
+    a[secundaria] "Continuar com Google" /api/auth/google @main y497
+    (texto) a "Criar conta" /entrar?criar=1 @main y569
+
+## 390 /manutencao 200 total 3 fora 0 primPag [] dup {}
+    (texto) a "Bíblia do Mundo Comece pelo Manifesto" /biblia/manifesto @main y391
+    (texto) a "Contos Comece por Amara" /contos/amara @main y448
+    (texto) a "Livro Do capítulo 1" /livro/01 @main y505
+
+## 390 /rota-que-nao-existe 404 total 5 fora 5 primPag ["Voltar ao início"] dup {}
+    button[secundaria] "Menu"  @header y6
+    a "Korú · início" / @header y6
+    a "Entrar" /entrar @header y6
+    a[primaria] "Voltar ao início" / @main y305
+    a "Korú" / @footer y742
+
+## 390 /admin 200 total 13 fora 4 primPag ["Novo texto"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    a[primaria] "Novo texto" /admin/texto/novo @header y199
+    summary "1 · Bíblia do Mundo 12 partes · todos no ar"  @main y563
+    (texto) a "" /admin/texto/biblia/parte-00 @main y732
+    (texto) a "" /admin/texto/biblia/parte-01 @main y808
+    summary "2 · Contos 9 contos · todos no ar"  @main y639
+    (texto) a "" /admin/texto/contos/amara @main y743
+    (texto) a "" /admin/texto/contos/oruku @main y818
+    summary "3 · Livro 13 capítulos · todos no ar"  @main y715
+    (texto) a "" /admin/texto/livro/01 @main y818
+
+## 390 /admin/texto/novo 200 total 17 fora 13 primPag ["Criar rascunho"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    input ""  @main y264
+    button "Bíblia"  @main y363
+    button "Conto"  @main y363
+    button "Capítulo"  @main y363
+    button[primaria] "Criar rascunho"  @main y431
+    div "Texto"  @main y511
+    button "Desfazer"  @main y796
+    button "Título"  @main y796
+    button "Negrito"  @main y796
+    button "Citação"  @main y796
+    button "Lista"  @main y796
+    button "Quebra de cena"  @main y796
+    button "Mais ferramentas"  @main y796
+
+## 390 /admin/texto/livro/01 200 total 17 fora 13 primPag ["Opções"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button[segmentado] "Texto"  @main y88
+    button[segmentado] "Áudio"  @main y88
+    button[segmentado] "Divulgar"  @main y88
+    button[primaria] "Opções"  @main y140
+    textarea "Título"  @main y258
+    div "Texto"  @main y353
+    button "Desfazer"  @main y796
+    button "Título"  @main y796
+    button "Negrito"  @main y796
+    button "Citação"  @main y796
+    button "Lista"  @main y796
+    button "Quebra de cena"  @main y796
+    button "Mais ferramentas"  @main y796
+
+## 390 /admin/arquivo 200 total 8 fora 1 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    button[primaria] "Enviar imagem: Abertura da home"  @main y608
+
+## 390 /admin/arquivo/banners 200 total 8 fora 1 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    button[primaria] "Enviar imagem: Abertura da home"  @main y608
+
+## 390 /admin/arquivo/cadastros 200 total 7 fora 0 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+
+## 390 /admin/arquivo/configuracoes 200 total 12 fora 5 primPag ["Ver a página inicial"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    button "Site"  @main y407
+    button "Abertura"  @main y465
+    button "Chamadas da página inicial"  @main y523
+    button "Perguntas ao mundo"  @main y581
+    a[primaria] "Ver a página inicial" / @main y661
+
+## 390 /admin/arquivo/imagens 200 total 10 fora 6 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button[secundaria] "Enviar imagem: Manutenção"  @main y182
+    summary "Capas dos textos 34 capas · uma por parte da Bíblia, conto e capítulo"  @main y303
+    summary "Retratos das personagens 9 retratos · o que aparece na ficha de cada p"  @main y393
+    summary "Descrições das imagens"  @main y639
+    input "Ex.: luz dourada caindo do teto da floresta"  @main y844
+    a "Ver as imagens no site, como a leitora vê" /admin/arquivo/ao-vivo @main y704
+
+## 390 /admin/arquivo/conversas 200 total 9 fora 2 primPag ["Aprovar: Moderação chromium- mwvaebfo: o que guard"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    button[primaria] "Aprovar: Moderação chromium- mwvaebfo: o que guarda o Bomi Veh?"  @main y644
+    button[secundaria] "Deixar oculta e ver a próxima"  @main y704
+
+## 390 /admin/arquivo/ao-vivo 200 total 12 fora 0 primPag ["Começar pela Bíblia","Trocar imagem de Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    (texto) a "Home" /admin/arquivo/ao-vivo @nav y393
+    (texto) a "Livro" /admin/arquivo/ao-vivo?pagina=livro @nav y393
+    (texto) a "Contos" /admin/arquivo/ao-vivo?pagina=contos @nav y393
+    (texto) a "Mundo" /admin/arquivo/ao-vivo?pagina=mundo @nav y393
+    (texto) a "Outras" /admin/arquivo/ao-vivo?pagina=outras @nav y393
+
+## 390 /admin/leitoras 200 total 13 fora 6 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button "Hoje"  @main y149
+    button "7 dias"  @main y149
+    button "30 dias"  @main y149
+    button "Taxa de fim"  @main y601
+    button "Abertas"  @main y601
+    button "Ordem do site"  @main y601
+    (texto) a "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abrira" /admin/leitoras/contos/temiku?periodo=7d @main y657
+    (texto) a "Manifesto Bíblia · 19 de 38 que abriram 50% chegaram ao fim. Ver onde " /admin/leitoras/biblia/manifesto?periodo=7d @main y764
+    (texto) a "Amara · Conto de Origem Conto · 6 de 14 que abriram 43% chegaram ao fi" /admin/leitoras/contos/amara?periodo=7d @main y843
+
+## 390 /admin/leitoras/livro/01 200 total 5 fora 1 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    a "Leitoras" /admin/leitoras?periodo=7d @main y80
+
+## 390 /admin/conexoes 200 total 8 fora 4 primPag ["Copiar peça"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    summary "Instagram Você posta; o site gera a peça pronta e o link marcado. Manu"  @main y323
+    summary "Substack Você cola; o site prepara o texto limpo e o link marcado. Man"  @main y405
+    summary "Newsletter própria Não existe hoje. O Substack já faz o papel de newsl"  @main y486
+    summary "WhatsApp e outros links Você compartilha; a prévia com a capa aparece "  @main y568
+
+## 390 /admin/banners 200 total 8 fora 1 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y199
+    (texto) a "Textos" /admin/arquivo/configuracoes @nav y199
+    (texto) a "Perguntas 11 esperando" /admin/arquivo/conversas @nav y199
+    button[primaria] "Enviar imagem: Abertura da home"  @main y608
+
+## 1440 /livro/01 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Temiku"  @main y349
+    (texto) button "Rimba Ngozi"  @main y382
+    (texto) button "Bomi Veh"  @main y382
+    (texto) button "Ariku"  @main y778
+    button[segmentado] "Ouvir O que ela é"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /livro/epilogo 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Ariku"  @main y295
+    (texto) button "Akwu"  @main y483
+    (texto) button "Rimba Ngozi"  @main y550
+    (texto) button "Temiku"  @main y604
+    button[segmentado] "Ouvir Epílogo"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /contos/amara 200 total 9 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Rimba Ngozi"  @main y463
+    (texto) button "Ariku"  @main y463
+    (texto) button "Amara"  @main y685
+    button[segmentado] "Ouvir Amara · Conto de Origem"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /contos/kairo 200 total 10 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Ariku"  @main y463
+    (texto) button "Kairo"  @main y463
+    (texto) button "Oru"  @main y617
+    (texto) button "Onkweri"  @main y718
+    button[segmentado] "Ouvir Kairo · Conto de Origem"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /biblia/parte-00 200 total 7 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Akwu"  @main y563
+    button[segmentado] "Ouvir Introdução · A Língua de Korú"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /biblia/parte-06 200 total 8 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    (texto) button "Onkweri"  @main y822
+    (texto) button "Bomi Veh"  @main y856
+    button[segmentado] "Ouvir Regras · Os 13 Acordos"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /biblia/glossario-de-koru ERRO page.goto: Timeout 120000ms exceeded.
+Call log:
+[2m  - navi total 6 fora 6 primPag [] dup {}
+    button[secundaria] "Menu"  @header y12
+    a "Korú · início" / @header y12
+    a "Entrar" /entrar @header y12
+    button[segmentado] "Ouvir Glossário de Korú"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 /mundo 200 total 12 fora 5 primPag ["Começar: Manifesto"] dup {}
+    a "Korú · início" / @header y12
+    (texto) a "Bíblia" /mundo @header y12
+    (texto) a "Contos" /contos/amara @header y12
+    (texto) a "Livro" /livro/01 @header y12
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y12
+    a "Entrar" /entrar @header y12
+    (texto) a[primaria] "Começar: Manifesto" /biblia/manifesto @main y652
+    (texto) a "Introdução · A Língua de Korú" /biblia/parte-00 @main y712
+    (texto) a "Física · A Natureza do Akwu" /biblia/parte-01 @main y760
+    button[segmentado] "Áudio em breve: este texto ainda não tem narração"  @main y833
+    button[segmentado] "Tamanho da letra e outras ações"  @main y833
+    button[segmentado] "Sumário"  @main y833
+
+## 1440 / 200 total 10 fora 4 primPag ["Começar pela Bíblia"] dup {}
+    a "Korú · início" / @header y12
+    (texto) a "Bíblia" /mundo @header y12
+    (texto) a "Contos" /contos/amara @header y12
+    (texto) a "Livro" /livro/01 @header y12
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y12
+    a "Entrar" /entrar @header y12
+    (texto) a[primaria] "Começar pela Bíblia" /mundo @main y730
+    button[secundaria] "Ouvir as regras"  @main y790
+    (texto) a[secundaria] "Ler o primeiro conto" /contos/amara @main y595
+    button "Conversar com a história"  @outro y834
+
+## 1440 /personagens/amara 200 total 16 fora 10 primPag ["Ler o conto de Amara"] dup {}
+    a "Korú · início" / @header y12
+    (texto) a "Bíblia" /mundo @header y12
+    (texto) a "Contos" /contos/amara @header y12
+    (texto) a "Livro" /livro/01 @header y12
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y12
+    a "Entrar" /entrar @header y12
+    a[primaria] "Ler o conto de Amara" /contos/amara @main y347
+    summary "Espécie"  @main y444
+    summary "Corpo"  @main y507
+    summary "Marcas"  @main y570
+    summary "Estado"  @main y632
+    summary "Conexões"  @main y695
+    (texto) a "Temiku, Origem: a dissolução dela formou Temiku" /personagens/temiku @main y756
+    (texto) a "Oruku, Presença que permaneceu durante a dissolução" /personagens/oruku @main y801
+    a "Todos os personagens" /mundo#personagens @main y781
+    button "Conversar com a história"  @outro y834
+
+## 1440 /perguntas-ao-mundo 200 total 12 fora 8 primPag ["Enviar pergunta"] dup {}
+    a "Korú · início" / @header y12
+    (texto) a "Bíblia" /mundo @header y12
+    (texto) a "Contos" /contos/amara @header y12
+    (texto) a "Livro" /livro/01 @header y12
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y12
+    a "Entrar" /entrar @header y12
+    input "Do que é feito o Bomi Veh?"  @main y375
+    button[primaria] "Enviar pergunta"  @main y375
+    button "De onde vem a luz no Akwu?"  @main y537
+    button "Como os Azuri tocam alguém?"  @main y600
+    button "O que acontece quando alguém se dissolve no Bomi Veh?"  @main y663
+    button "Conversar com a história"  @outro y834
+
+## 1440 /entrar 200 total 11 fora 6 primPag ["Entrar"] dup {}
+    a "Korú · início" / @header y6
+    (texto) a "Bíblia" /mundo @header y6
+    (texto) a "Contos" /contos/amara @header y6
+    (texto) a "Livro" /livro/01 @header y6
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y6
+    input ""  @main y306
+    input ""  @main y404
+    button[primaria] "Entrar"  @main y472
+    a[secundaria] "Continuar com Google" /api/auth/google @main y532
+    (texto) a "Criar conta" /entrar?criar=1 @main y604
+    input "on"  @main y832
+
+## 1440 /manutencao 200 total 4 fora 1 primPag [] dup {}
+    (texto) a "Bíblia do Mundo Comece pelo Manifesto" /biblia/manifesto @main y514
+    (texto) a "Contos Comece por Amara" /contos/amara @main y576
+    (texto) a "Livro Do capítulo 1" /livro/01 @main y639
+    a "Korú" / @footer y869
+
+## 1440 /rota-que-nao-existe 404 total 8 fora 4 primPag ["Voltar ao início"] dup {}
+    a "Korú · início" / @header y6
+    (texto) a "Bíblia" /mundo @header y6
+    (texto) a "Contos" /contos/amara @header y6
+    (texto) a "Livro" /livro/01 @header y6
+    (texto) a "Perguntas" /perguntas-ao-mundo @header y6
+    a "Entrar" /entrar @header y6
+    a[primaria] "Voltar ao início" / @main y392
+    a "Korú" / @footer y816
+
+## 1440 /admin 200 total 13 fora 4 primPag ["Novo texto"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    a[primaria] "Novo texto" /admin/texto/novo @header y180
+    summary "1 · Bíblia do Mundo 12 partes · todos no ar"  @main y581
+    (texto) a "" /admin/texto/biblia/parte-00 @main y758
+    (texto) a "" /admin/texto/biblia/parte-01 @main y841
+    summary "2 · Contos 9 contos · todos no ar"  @main y664
+    (texto) a "" /admin/texto/contos/amara @main y776
+    (texto) a "" /admin/texto/contos/oruku @main y858
+    summary "3 · Livro 13 capítulos · todos no ar"  @main y746
+    (texto) a "" /admin/texto/livro/01 @main y858
+
+## 1440 /admin/texto/novo 200 total 22 fora 18 primPag ["Criar rascunho"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    input ""  @main y304
+    button "Bíblia"  @main y404
+    button "Conto"  @main y404
+    button "Capítulo"  @main y404
+    button[primaria] "Criar rascunho"  @main y472
+    button "Desfazer"  @main y581
+    button "Refazer"  @main y581
+    button "Título"  @main y581
+    button "Subtítulo"  @main y581
+    button "Negrito"  @main y581
+    button "Link"  @main y581
+    button "Citação"  @main y581
+    button "Lista"  @main y581
+    button "Quebra de cena"  @main y581
+    button "Prévia: como a leitora vê"  @main y581
+    button "Modo foco"  @main y581
+    button "Mais ferramentas"  @main y581
+    div "Texto"  @main y650
+
+## 1440 /admin/texto/livro/01 200 total 22 fora 18 primPag ["Opções"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button[segmentado] "Texto"  @main y106
+    button[segmentado] "Áudio"  @main y106
+    button[segmentado] "Divulgar"  @main y106
+    button[primaria] "Opções"  @main y104
+    textarea "Título"  @main y239
+    button "Desfazer"  @main y373
+    button "Refazer"  @main y373
+    button "Título"  @main y373
+    button "Subtítulo"  @main y373
+    button "Negrito"  @main y373
+    button "Link"  @main y373
+    button "Citação"  @main y373
+    button "Lista"  @main y373
+    button "Quebra de cena"  @main y373
+    button "Prévia: como a leitora vê"  @main y373
+    button "Modo foco"  @main y373
+    button "Mais ferramentas"  @main y373
+    div "Texto"  @main y442
+
+## 1440 /admin/arquivo 200 total 10 fora 3 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    button[primaria] "Enviar imagem: Abertura da home"  @main y463
+    button[secundaria] "Enviar imagem: Cartão do Livro"  @main y675
+    button[secundaria] "Enviar imagem: Cartão dos Contos"  @main y887
+
+## 1440 /admin/arquivo/banners 200 total 10 fora 3 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    button[primaria] "Enviar imagem: Abertura da home"  @main y463
+    button[secundaria] "Enviar imagem: Cartão do Livro"  @main y675
+    button[secundaria] "Enviar imagem: Cartão dos Contos"  @main y887
+
+## 1440 /admin/arquivo/cadastros 200 total 7 fora 0 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+
+## 1440 /admin/arquivo/configuracoes 200 total 12 fora 5 primPag ["Ver a página inicial"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    button "Site"  @main y456
+    button "Abertura"  @main y519
+    button "Chamadas da página inicial"  @main y582
+    button "Perguntas ao mundo"  @main y645
+    a[primaria] "Ver a página inicial" / @main y732
+
+## 1440 /admin/arquivo/imagens 200 total 10 fora 6 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button[secundaria] "Enviar imagem: Manutenção"  @main y179
+    summary "Capas dos textos 34 capas · uma por parte da Bíblia, conto e capítulo"  @main y393
+    summary "Retratos das personagens 9 retratos · o que aparece na ficha de cada p"  @main y464
+    summary "Descrições das imagens"  @main y695
+    input "Ex.: luz dourada caindo do teto da floresta"  @main y885
+    a "Ver as imagens no site, como a leitora vê" /admin/arquivo/ao-vivo @main y760
+
+## 1440 /admin/arquivo/conversas 200 total 9 fora 2 primPag ["Aprovar: Moderação chromium- mwvaebfo: o que guard"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    button[primaria] "Aprovar: Moderação chromium- mwvaebfo: o que guarda o Bomi Veh?"  @main y635
+    button[secundaria] "Deixar oculta e ver a próxima"  @main y635
+
+## 1440 /admin/arquivo/ao-vivo 200 total 12 fora 0 primPag ["Começar pela Bíblia","Trocar imagem de Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    (texto) a "Home" /admin/arquivo/ao-vivo @nav y463
+    (texto) a "Livro" /admin/arquivo/ao-vivo?pagina=livro @nav y463
+    (texto) a "Contos" /admin/arquivo/ao-vivo?pagina=contos @nav y463
+    (texto) a "Mundo" /admin/arquivo/ao-vivo?pagina=mundo @nav y463
+    (texto) a "Outras telas" /admin/arquivo/ao-vivo?pagina=outras @nav y463
+
+## 1440 /admin/leitoras 200 total 15 fora 6 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    button "Hoje"  @main y131
+    button "7 dias"  @main y131
+    button "30 dias"  @main y131
+    button "Taxa de fim"  @main y517
+    button "Abertas"  @main y517
+    button "Ordem do site"  @main y517
+    (texto) a "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abrira" /admin/leitoras/contos/temiku?periodo=7d @main y573
+    (texto) a "Manifesto Bíblia · 19 de 38 que abriram 50% chegaram ao fim. Ver onde " /admin/leitoras/biblia/manifesto?periodo=7d @main y643
+    (texto) a "Amara · Conto de Origem Conto · 6 de 14 que abriram 43% chegaram ao fi" /admin/leitoras/contos/amara?periodo=7d @main y710
+    (texto) a "Introdução · A Língua de Korú Bíblia · 9 de 22 que abriram 41% chegara" /admin/leitoras/biblia/parte-00?periodo=7d @main y778
+    (texto) a "O que ela é Livro · capítulo 1 · 9 de 30 que abriram 30% chegaram ao f" /admin/leitoras/livro/01?periodo=7d @main y845
+
+## 1440 /admin/leitoras/livro/01 200 total 5 fora 1 primPag [] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    a "Leitoras" /admin/leitoras?periodo=7d @main y96
+
+## 1440 /admin/conexoes 200 total 10 fora 6 primPag ["Copiar peça"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    summary "Instagram Você posta; o site gera a peça pronta e o link marcado. Manu"  @main y374
+    summary "Substack Você cola; o site prepara o texto limpo e o link marcado. Man"  @main y442
+    summary "Newsletter própria Não existe hoje. O Substack já faz o papel de newsl"  @main y510
+    summary "WhatsApp e outros links Você compartilha; a prévia com a capa aparece "  @main y577
+    button[primaria] "Copiar peça"  @main y835
+    button[secundaria] "Baixar feed, story e link"  @main y835
+
+## 1440 /admin/banners 200 total 10 fora 3 primPag ["Enviar imagem: Abertura da home"] dup {}
+    (texto) a "Escrever" /admin @header y6
+    (texto) a "Leitoras" /admin/leitoras @header y6
+    (texto) a "Conexões" /admin/conexoes @header y6
+    (texto) a "Site" /admin/arquivo @header y6
+    (texto) a "Imagens" /admin/arquivo @nav y244
+    (texto) a "Textos do site" /admin/arquivo/configuracoes @nav y244
+    (texto) a "Perguntas ao mundo 11 esperando" /admin/arquivo/conversas @nav y244
+    button[primaria] "Enviar imagem: Abertura da home"  @main y463
+    button[secundaria] "Enviar imagem: Cartão do Livro"  @main y675
+    button[secundaria] "Enviar imagem: Cartão dos Contos"  @main y887

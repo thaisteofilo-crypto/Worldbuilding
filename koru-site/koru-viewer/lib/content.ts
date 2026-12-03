@@ -90,7 +90,9 @@ export function readMarkdown(relativePath: string): DocContent {
       frontmatter: {},
     }
   }
-  const { data, content } = matter(raw)
+  // O arquivo pode abrir com linhas em branco antes do "---" (ex.: parte-02,
+  // CRLF): sem o trimStart o gray-matter não acha o bloco e ele vira texto.
+  const { data, content } = matter(raw.trimStart())
 
   const title =
     typeof data.title === "string"
@@ -113,7 +115,7 @@ export async function readMarkdownFresh(relativePath: string): Promise<DocConten
     try {
       const gh = await readContentFile(relativePath)
       if (gh) {
-        const { data, content } = matter(gh.content)
+        const { data, content } = matter(gh.content.trimStart())
         const title =
           typeof data.title === "string"
             ? data.title

@@ -1,28 +1,46 @@
 import type { Metadata } from "next"
 
-import { ABAS_LEITORAS, Abas } from "@/components/admin/abas"
+import { ArrowSquareOutIcon } from "@phosphor-icons/react/dist/ssr"
 
 import { ListaConversas } from "@/components/admin/lista-conversas"
+import { Button } from "@/components/ui/button"
 import { listarConversas } from "../../../_lib/conversas"
-import { Voltar } from "@/components/admin/voltar"
 
-export const metadata: Metadata = { title: "Perguntas ao mundo" }
+export const metadata: Metadata = { title: "Perguntas · Site" }
 
+/*
+ * Site → Perguntas ao mundo (R6: HIE-03, HEU-11). O contador das que
+ * esperam fica na própria aba; aqui, uma frase do que fazer e a lista.
+ */
 export default async function ConversasPage() {
   const conversas = await listarConversas()
+  const esperando = conversas.filter((c) => c.oculta).length
   return (
-    <div className="flex flex-col gap-6">
-      <Voltar href="/admin/arquivo">Arquivo</Voltar>
-      <Abas rotulo="Perguntas e cadastros" itens={ABAS_LEITORAS} atual="/admin/arquivo/conversas" />
-      <div>
-        <h1 className="font-serif text-title font-medium md:text-title-lg">Perguntas ao mundo</h1>
-        <p className="mt-2 text-ui">Toda pergunta chega oculta. Aprove as que podem aparecer no site.</p>
+    <section aria-labelledby="perguntas-titulo" className="flex flex-col gap-6">
+      <div className="flex flex-col gap-1">
+        <h2 id="perguntas-titulo" className="font-serif text-obra font-bold">
+          Perguntas ao mundo
+        </h2>
+        <p className="max-w-[56ch] text-ui">
+          {esperando > 0
+            ? `${esperando === 1 ? "1 pergunta espera" : `${esperando} perguntas esperam`} sua aprovação. Toda pergunta chega oculta; aprove as que podem aparecer no site.`
+            : "Toda pergunta chega oculta; aprove as que podem aparecer no site. Nenhuma espera agora."}
+        </p>
       </div>
       {conversas.length ? (
         <ListaConversas conversas={conversas} />
       ) : (
-        <p className="font-serif text-obra">Nenhuma pergunta chegou ainda.</p>
+        // HEU-11: vazio com a próxima ação (a única primária da tela): ver onde as leitoras perguntam.
+        <div className="flex flex-col items-start gap-4">
+          <p className="max-w-[56ch] text-ui">Nenhuma pergunta chegou ainda. Quando a primeira chegar, ela aparece aqui para você aprovar.</p>
+          <Button asChild>
+            <a href="/perguntas-ao-mundo" target="_blank" rel="noopener">
+              <ArrowSquareOutIcon aria-hidden="true" />
+              Ver a página de perguntas
+            </a>
+          </Button>
+        </div>
       )}
-    </div>
+    </section>
   )
 }

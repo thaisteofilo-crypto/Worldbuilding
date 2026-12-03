@@ -1,0 +1,310 @@
+{
+ "data": "2026-11-24T18:38:26.726Z",
+ "rodada": "R6 revisor R3 r1",
+ "larguras": {
+  "390": {
+   "linhas": [
+    {
+     "texto": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+     "topo": 657,
+     "base": 764,
+     "lider": true
+    },
+    {
+     "texto": "Manifesto Bíblia · 19 de 38 que abriram 50% chegaram ao fim. Ver onde param",
+     "topo": 764,
+     "base": 843,
+     "lider": false
+    },
+    {
+     "texto": "Amara · Conto de Origem Conto · 6 de 14 que abriram 43% chegaram ao fim. Ver onde param",
+     "topo": 843,
+     "base": 921,
+     "lider": false
+    },
+    {
+     "texto": "Introdução · A Língua de Korú Bíblia · 9 de 22 que abriram 41% chegaram ao fim. Ver onde param",
+     "topo": 921,
+     "base": 1000,
+     "lider": false
+    },
+    {
+     "texto": "O que ela é Livro · capítulo 1 · 9 de 30 que abriram 30% chegaram ao fim. Ver onde param",
+     "topo": 1000,
+     "base": 1079,
+     "lider": false
+    },
+    {
+     "texto": "Manhãs Livro · capítulo 2 · 3 de 11 que abriram 27% chegaram ao fim. Ver onde param",
+     "topo": 1079,
+     "base": 1158,
+     "lider": false
+    },
+    {
+     "texto": "Física · A Natureza do Akwu Bíblia · 4 de 17 que abriram 24% chegaram ao fim. Ver onde param",
+     "topo": 1158,
+     "base": 1237,
+     "lider": false
+    },
+    {
+     "texto": "Geografia · Ikwe e seus Lugares Bíblia · 2 de 9 que abriram 22% chegaram ao fim. Ver onde param",
+     "topo": 1237,
+     "base": 1315,
+     "lider": false
+    },
+    {
+     "texto": "Oruku · Conto de Origem Conto · 0 de 6 que abriram 0% chegaram ao fim. Ver onde param",
+     "topo": 1315,
+     "base": 1394,
+     "lider": false
+    },
+    {
+     "texto": "Beku · Conto de Contexto Conto · 3 de 3 que abriram · poucas leituras 100% chegaram ao fim. Ver onde param",
+     "topo": 1394,
+     "base": 1473,
+     "lider": false
+    }
+   ],
+   "P1": {
+    "pergunta": "Qual obra tem a maior taxa de leitura até o fim?",
+    "respostaLidaNaTela": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+    "inteiraNoPrimeiroViewport": true,
+    "conferencia": {
+     "maiorCalculada": "Temiku ·",
+     "pctsConsistentes": true
+    }
+   },
+   "P2": {
+    "pergunta": "Quantas leitoras abriram 'Amara' e quantas chegaram ao fim?",
+    "resposta": {
+     "titulo": "Amara ·",
+     "terminaram": 6,
+     "abriram": 14,
+     "pctTela": 43
+    },
+    "linhaVisivelSemRolar": false
+   },
+   "P3": {
+    "pergunta": "De onde veio a maior parte das visitas e qual a proporção?",
+    "origens": [
+     "Instagram : 42%, 53 visitas 42% 53",
+     "Direto : 23%, 29 visitas 23% 29",
+     "Substack : 16%, 20 visitas 16% 20",
+     "Google : 10%, 13 visitas 10% 13",
+     "Outros : 9%, 11 visitas 9% 11"
+    ],
+    "resposta": "Instagram : 42%, 53 visitas 42% 53",
+    "topoDaSecao": 1623,
+    "precisaRolar": true
+   },
+   "ordenarAbertasMs": 100,
+   "ordenacaoAbertasOk": true,
+   "porAbertas": [
+    38,
+    30,
+    22,
+    21,
+    17,
+    14,
+    11,
+    9,
+    6,
+    3
+   ],
+   "periodo30": {
+    "url": "/admin/leitoras?periodo=30d",
+    "primeiraMarca30": {
+     "t": 45,
+     "busy": true,
+     "marcado": "30 dias"
+    },
+    "primeiroBusy": {
+     "t": 45,
+     "busy": true,
+     "marcado": "30 dias"
+    },
+    "linhasAntes": 10,
+    "linhasDepois": 12
+   },
+   "vazio": {
+    "texto": "Ninguém passou por aqui hoje ainda. Ver os últimos 7 dias",
+    "acao": [
+     "Ver os últimos 7 dias -> /admin/leitoras?periodo=7d"
+    ]
+   },
+   "erro": {
+    "texto": "Os números das leitoras não carregaram agora. Os textos continuam no ar; só esta tela não conseguiu ler os dados. Tente de novo em instantes. Tentar de novo Voltar ao painel",
+    "saidas": [
+     "Tentar de novo",
+     "Voltar ao painel"
+    ]
+   },
+   "siglas": [],
+   "alturaTela": 2364,
+   "blocosReais": [
+    113,
+    257,
+    1252,
+    422,
+    17
+   ],
+   "blocosEsqueleto": [
+    108,
+    180,
+    464
+   ]
+  },
+  "1440": {
+   "linhas": [
+    {
+     "texto": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+     "topo": 573,
+     "base": 643,
+     "lider": true
+    },
+    {
+     "texto": "Manifesto Bíblia · 19 de 38 que abriram 50% chegaram ao fim. Ver onde param",
+     "topo": 643,
+     "base": 710,
+     "lider": false
+    },
+    {
+     "texto": "Amara · Conto de Origem Conto · 6 de 14 que abriram 43% chegaram ao fim. Ver onde param",
+     "topo": 710,
+     "base": 778,
+     "lider": false
+    },
+    {
+     "texto": "Introdução · A Língua de Korú Bíblia · 9 de 22 que abriram 41% chegaram ao fim. Ver onde param",
+     "topo": 778,
+     "base": 845,
+     "lider": false
+    },
+    {
+     "texto": "O que ela é Livro · capítulo 1 · 9 de 30 que abriram 30% chegaram ao fim. Ver onde param",
+     "topo": 845,
+     "base": 913,
+     "lider": false
+    },
+    {
+     "texto": "Manhãs Livro · capítulo 2 · 3 de 11 que abriram 27% chegaram ao fim. Ver onde param",
+     "topo": 913,
+     "base": 980,
+     "lider": false
+    },
+    {
+     "texto": "Física · A Natureza do Akwu Bíblia · 4 de 17 que abriram 24% chegaram ao fim. Ver onde param",
+     "topo": 980,
+     "base": 1048,
+     "lider": false
+    },
+    {
+     "texto": "Geografia · Ikwe e seus Lugares Bíblia · 2 de 9 que abriram 22% chegaram ao fim. Ver onde param",
+     "topo": 1048,
+     "base": 1116,
+     "lider": false
+    },
+    {
+     "texto": "Oruku · Conto de Origem Conto · 0 de 6 que abriram 0% chegaram ao fim. Ver onde param",
+     "topo": 1116,
+     "base": 1183,
+     "lider": false
+    },
+    {
+     "texto": "Beku · Conto de Contexto Conto · 3 de 3 que abriram · poucas leituras 100% chegaram ao fim. Ver onde param",
+     "topo": 1183,
+     "base": 1251,
+     "lider": false
+    }
+   ],
+   "P1": {
+    "pergunta": "Qual obra tem a maior taxa de leitura até o fim?",
+    "respostaLidaNaTela": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+    "inteiraNoPrimeiroViewport": true,
+    "conferencia": {
+     "maiorCalculada": "Temiku ·",
+     "pctsConsistentes": true
+    }
+   },
+   "P2": {
+    "pergunta": "Quantas leitoras abriram 'Amara' e quantas chegaram ao fim?",
+    "resposta": {
+     "titulo": "Amara ·",
+     "terminaram": 6,
+     "abriram": 14,
+     "pctTela": 43
+    },
+    "linhaVisivelSemRolar": true
+   },
+   "P3": {
+    "pergunta": "De onde veio a maior parte das visitas e qual a proporção?",
+    "origens": [
+     "Instagram : 42%, 53 visitas 42% 53",
+     "Direto : 23%, 29 visitas 23% 29",
+     "Substack : 16%, 20 visitas 16% 20",
+     "Google : 10%, 13 visitas 10% 13",
+     "Outros : 9%, 11 visitas 9% 11"
+    ],
+    "resposta": "Instagram : 42%, 53 visitas 42% 53",
+    "topoDaSecao": 1403,
+    "precisaRolar": true
+   },
+   "ordenarAbertasMs": 183,
+   "ordenacaoAbertasOk": true,
+   "porAbertas": [
+    38,
+    30,
+    22,
+    21,
+    17,
+    14,
+    11,
+    9,
+    6,
+    3
+   ],
+   "periodo30": {
+    "url": "/admin/leitoras?periodo=30d",
+    "primeiraMarca30": {
+     "t": 46,
+     "busy": true,
+     "marcado": "30 dias"
+    },
+    "primeiroBusy": {
+     "t": 46,
+     "busy": true,
+     "marcado": "30 dias"
+    },
+    "linhasAntes": 10,
+    "linhasDepois": 12
+   },
+   "vazio": {
+    "texto": "Ninguém passou por aqui hoje ainda. Ver os últimos 7 dias",
+    "acao": [
+     "Ver os últimos 7 dias -> /admin/leitoras?periodo=7d"
+    ]
+   },
+   "erro": {
+    "texto": "Os números das leitoras não carregaram agora. Os textos continuam no ar; só esta tela não conseguiu ler os dados. Tente de novo em instantes. Tentar de novo Voltar ao painel",
+    "saidas": [
+     "Tentar de novo",
+     "Voltar ao painel"
+    ]
+   },
+   "siglas": [],
+   "alturaTela": 2125,
+   "blocosReais": [
+    79,
+    196,
+    1023,
+    424,
+    18
+   ],
+   "blocosEsqueleto": [
+    77,
+    180,
+    464
+   ]
+  }
+ }
+}

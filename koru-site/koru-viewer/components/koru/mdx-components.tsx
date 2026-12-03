@@ -4,25 +4,27 @@ import type { ReactNode } from "react"
 import React from "react"
 
 import { GlossarioTermo } from "@/components/lore/glossario-termo"
-import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
-import { extractText, slugify } from "@/components/koru/content-utils"
+import { RotuloCapitulo, SubtituloSecao } from "@/components/leitura/rotulo-capitulo"
+import leitura from "@/components/leitura/leitura.module.css"
+import { extractText } from "@/components/koru/content-utils"
 
 /*
- * Componentes MDX da leitura (P2), na identidade switch-lit.
- * - O tamanho da letra vem da coluna (LeituraShell): aqui só ritmo e forma.
+ * Mapa MDX ÚNICO da leitura (R6, TIP-05): livro, contos e bíblia usam o
+ * mesmo (`criarMdx()`; `mdxComponents` é a versão sem contador de tabelas).
+ * - Tamanho e ritmo vêm da coluna e dos tokens (leitura.module.css): aqui
+ *   só a estrutura. Nenhum tamanho arbitrário (TIP-01).
  * - <p> recebe o id estável p-N de lib/mdx-options.ts (retomada, áudio).
- * - h1 do conteúdo vira rótulo de seção (um único h1 por página, o do
- *   layout); h2 é o rótulo de capítulo/seção em caixa alta sublinhada.
+ * - h1 e h2 do conteúdo viram o h2 de seção (um único h1 por página, o do
+ *   layout); h3 e h4 viram o título interno (SubtituloSecao). Títulos em
+ *   CAIXA ALTA no arquivo aparecem em caixa de frase.
+ * - Remissões ("→ Ver…") e fonte canônica: degrau do corpo, cor de apoio.
+ * - Código em linha e diagramas (```): letra de nota (token, nunca em em).
+ *   O diagrama não quebra linha: rola dentro de uma região rotulada.
  * - Tabelas rolam dentro de um contêiner rotulado (role=region, tabindex=0),
- *   nunca a página; cabeçalhos com scope.
+ *   nunca a página; cabeçalhos com scope; no celular viram pilha.
  * - <audio> cru é proibido no texto (o áudio é o player do site).
  * - Sem itálico e sem opacidade em lugar algum.
  */
-
-function headingId(children: ReactNode): string | undefined {
-  const slug = slugify(extractText(children))
-  return slug || undefined
-}
 
 type ComFilhos = { children?: ReactNode }
 
@@ -65,22 +67,34 @@ export function rotularTabela(children: ReactNode): { nomes: string[]; filhos: R
   return { nomes, filhos }
 }
 
-function textoDoCabecalho(children: ReactNode): string {
-  const nomes: string[] = []
-  const visitar = (no: ReactNode) => {
-    React.Children.forEach(no, (filho) => {
-      if (!React.isValidElement<{ children?: ReactNode }>(filho)) return
-      const tipo = typeof filho.type === "string" ? filho.type : ""
-      if (tipo === "th") {
-        const t = extractText(filho.props.children).trim()
-        if (t) nomes.push(t)
-        return
-      }
-      visitar(filho.props.children)
-    })
+/**
+ * Tabela rolável como landmark region. O rótulo vem dos cabeçalhos; quando
+ * duas tabelas da mesma página repetem os cabeçalhos, a segunda ganha
+ * " (2)", a terceira " (3)"... (landmark-unique). Crie uma por página.
+ */
+function criarTabela() {
+  const usados = new Map<string, number>()
+  return function Tabela({ children }: { children?: ReactNode }) {
+    const { nomes, filhos } = rotularTabela(children)
+    const visiveis = nomes.filter(Boolean)
+    const base = visiveis.length ? `Tabela: ${visiveis.slice(0, 3).join(", ")}` : "Tabela"
+    const n = (usados.get(base) ?? 0) + 1
+    usados.set(base, n)
+    return (
+      <div
+        role="region"
+        aria-label={n > 1 ? `${base} (${n})` : base}
+        tabIndex={0}
+        data-tabela-empilhavel={nomes.length > 0 ? "" : undefined}
+        className="max-w-full overflow-x-auto"
+      >
+        {/* role explícito: no celular as células viram blocos (CSS), a semântica de tabela fica. */}
+        <table role="table" className={visiveis.length >= 3 ? "w-full border-collapse md:min-w-[40rem]" : "w-full border-collapse"}>
+          {filhos}
+        </table>
+      </div>
+    )
   }
-  visitar(children)
-  return nomes.slice(0, 3).join(", ")
 }
 
 function MDXWrapper({ children }: { children: ReactNode }) {
@@ -98,26 +112,14 @@ function resolverHref(href: string | undefined): string {
   return destino
 }
 
-const classeH3 =
-  "mb-6 mt-36 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
-const classeH4 = "mb-3 mt-12 font-sans text-ui font-bold"
-
 /**
  * Quando o texto não tem # nem ## depois do título (ex.: bíblia parte-03),
- * os ### viram <h2> e os #### viram <h3>, com a mesma aparência: nada de
- * pular do h1 da página para um h3 (MUN-03, axe heading-order).
+ * os ### viram <h2> (seção) e os #### viram <h3>: nada de pular do h1 da
+ * página para um h3 (MUN-03, axe heading-order).
  */
 export const niveisSubidos: MDXComponents = {
-  h3: ({ children }) => (
-    <h2 id={headingId(children)} className={classeH3}>
-      {children}
-    </h2>
-  ),
-  h4: ({ children }) => (
-    <h3 id={headingId(children)} className={classeH4}>
-      {children}
-    </h3>
-  ),
+  h3: ({ children }) => <RotuloCapitulo>{children}</RotuloCapitulo>,
+  h4: ({ children }) => <SubtituloSecao>{children}</SubtituloSecao>,
 }
 
 /** O texto MDX pula de nível (sem # ou ## fora de blocos de código)? */
@@ -144,103 +146,77 @@ export function subtitulosSemNivel(conteudo: string): string {
   return linhas.join("\n")
 }
 
-export const mdxComponents: MDXComponents = {
+function ehReferencia(children: ReactNode): boolean {
+  const primeiro = React.Children.toArray(children)[0]
+  const textoInicial =
+    typeof primeiro === "string"
+      ? primeiro
+      : React.isValidElement<{ children?: unknown }>(primeiro) && typeof primeiro.props.children === "string"
+        ? primeiro.props.children
+        : ""
+  return (
+    textoInicial.trimStart().startsWith("→") ||
+    textoInicial.startsWith("Fonte canônica") ||
+    textoInicial.startsWith("Regra de acesso")
+  )
+}
+
+const base: MDXComponents = {
   wrapper: MDXWrapper,
   GlossarioTermo,
   h1: ({ children }) => <RotuloCapitulo>{children}</RotuloCapitulo>,
   h2: ({ children }) => <RotuloCapitulo>{children}</RotuloCapitulo>,
-  h3: ({ children }) => (
-    <h3
-      id={headingId(children)}
-      className="mb-6 mt-20 font-sans text-ui font-bold uppercase tracking-[0.06em] lg:text-[1.125rem] lg:leading-6"
-    >
-      {children}
-    </h3>
-  ),
-  h4: ({ children }) => (
-    <h4 id={headingId(children)} className="mb-3 mt-12 font-sans text-ui font-bold">
-      {children}
-    </h4>
-  ),
-  p: ({ children, id }: { children?: ReactNode; id?: string }) => {
-    const primeiro = React.Children.toArray(children)[0]
-    const textoInicial =
-      typeof primeiro === "string"
-        ? primeiro
-        : React.isValidElement<{ children?: unknown }>(primeiro) && typeof primeiro.props.children === "string"
-          ? primeiro.props.children
-          : ""
-    const referencia =
-      textoInicial.trimStart().startsWith("→") ||
-      textoInicial.startsWith("Fonte canônica") ||
-      textoInicial.startsWith("Regra de acesso")
-    if (referencia) {
-      return (
-        <p id={id} className="mb-[1lh] font-sans text-caption tracking-[0.04em]">
-          {children}
-        </p>
-      )
-    }
-    return (
-      <p id={id} className="mb-[1lh]">
+  h3: ({ children }) => <SubtituloSecao>{children}</SubtituloSecao>,
+  h4: ({ children }) => <SubtituloSecao nivel={4}>{children}</SubtituloSecao>,
+  p: ({ children, id }: { children?: ReactNode; id?: string }) =>
+    ehReferencia(children) ? (
+      <p id={id} className={leitura.nota}>
         {children}
       </p>
-    )
-  },
+    ) : (
+      <p id={id}>{children}</p>
+    ),
   strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
   em: ({ children }) => <em>{children}</em>,
-  blockquote: ({ children }) => <blockquote className="my-[2lh] border-l border-ink pl-5">{children}</blockquote>,
-  ul: ({ children }) => <ul className="mb-[1lh] list-disc space-y-1 pl-6">{children}</ul>,
-  ol: ({ children }) => <ol className="mb-[1lh] list-decimal space-y-1 pl-6">{children}</ol>,
+  blockquote: ({ children }) => <blockquote>{children}</blockquote>,
+  ul: ({ children }) => <ul className="list-disc pl-6">{children}</ul>,
+  ol: ({ children }) => <ol className="list-decimal pl-6">{children}</ol>,
   li: ({ children }) => <li className="pl-1">{children}</li>,
-  // Quebra de cena: fio curto à esquerda, com 2 linhas de ar de cada lado.
-  // Antes de um rótulo de seção ele some (o rótulo já marca a quebra): CSS em leitura.module.css.
-  hr: () => <hr aria-hidden="true" className="my-[2lh] ml-0 mr-auto w-12 border-0 border-t-2 border-ink" />,
-  code: ({ children }) => <code className="rounded-sm bg-mist-100 px-1.5 py-0.5 font-mono text-[0.85em]">{children}</code>,
+  // Quebra de cena: três pontos no eixo da coluna (desenho e ar em leitura.module.css).
+  hr: () => <hr aria-hidden="true" />,
+  // Código em linha: letra de nota do token (TIP-01: nenhum tamanho fora da escala).
+  code: ({ children }) => <code className={leitura.codigo}>{children}</code>,
+  // Diagrama em texto: a região rola por dentro (teclado incluso), o desenho não quebra.
   pre: ({ children }) => (
-    <pre
-      tabIndex={0}
-      className="my-[1lh] overflow-x-auto rounded-sm border border-mist-200 bg-mist-100 p-4 font-mono text-[0.85em]"
-    >
-      {children}
-    </pre>
+    <div role="region" aria-label="Diagrama" tabIndex={0} data-diagrama="" className={leitura.letraNota}>
+      <pre>{children}</pre>
+    </div>
   ),
-  table: ({ children }) => {
-    const { nomes, filhos } = rotularTabela(children)
-    const cabecalho = textoDoCabecalho(children) || nomes.filter(Boolean).slice(0, 3).join(", ")
-    return (
-      <div
-        role="region"
-        aria-label={cabecalho ? `Tabela: ${cabecalho}` : "Tabela"}
-        tabIndex={0}
-        data-tabela-empilhavel={nomes.length > 0 ? "" : undefined}
-        className="my-[1.5lh] overflow-x-auto"
-      >
-        {/* role explícito: no celular as células viram blocos (CSS), a semântica de tabela fica. */}
-        <table role="table" className="w-full border-collapse font-sans text-ui">
-          {filhos}
-        </table>
-      </div>
-    )
-  },
   thead: ({ children }) => <thead role="rowgroup">{children}</thead>,
   tbody: ({ children }) => <tbody role="rowgroup">{children}</tbody>,
   th: ({ children }) =>
-    // Cabeçalho vazio (canto da tabela) vira célula comum: axe empty-table-header (MUN-03).
+    // Canto vazio ganha nome só para leitor de tela: sem cabeçalho vazio
+    // (empty-table-header) e a 1ª coluna continua com cabeçalho (td-has-header).
     extractText(children).trim() ? (
-      <th scope="col" role="columnheader" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold tracking-[0.04em]">
+      <th scope="col" role="columnheader" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left align-bottom font-bold">
         {children}
       </th>
     ) : (
-      <td className="border-b-2 border-ink px-3 pb-1.5 pt-2" />
+      <th scope="col" role="columnheader" className="border-b-2 border-ink px-3 pb-1.5 pt-2 text-left">
+        <span className="sr-only">Aspecto</span>
+      </th>
     ),
   td: ({ children, "data-rotulo": rotulo }: { children?: ReactNode; "data-rotulo"?: string }) => (
     // Links sozinhos na célula (ex.: "Parte 01") precisam de alvo ≥ 44px (A11Y-01).
-    <td role="cell" data-rotulo={rotulo || undefined} className="border-b border-ink px-3 py-3 align-top leading-[1.45] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
+    <td
+      role="cell"
+      data-rotulo={rotulo || undefined}
+      className="border-b border-ink px-3 py-3 align-top [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center"
+    >
       {children}
     </td>
   ),
-  tr: ({ children }) => <tr role="row" className="transition-colors duration-150 ease-[ease] hover:bg-mist-50">{children}</tr>,
+  tr: ({ children }) => <tr role="row" className="transition-colors duration-150 ease-suave hover:bg-mist-50">{children}</tr>,
   a: ({ href, children }) => (
     <a href={resolverHref(href)} className="underline decoration-1 underline-offset-[3px]">
       {children}
@@ -257,7 +233,7 @@ export const mdxComponents: MDXComponents = {
         height={0}
         sizes="(min-width: 768px) 680px, 100vw"
         unoptimized
-        className="my-[1lh] h-auto w-full rounded-sm"
+        className="mb-[var(--leitura-paragrafo)] h-auto w-full rounded-sm"
       />
     ) : null,
   video: (props: React.ComponentProps<"video">) => (
@@ -267,8 +243,19 @@ export const mdxComponents: MDXComponents = {
       controls
       preload="none"
       playsInline
-      className="my-[1lh] h-auto w-full rounded-sm"
+      className="mb-[var(--leitura-paragrafo)] h-auto w-full rounded-sm"
     />
   ),
   audio: () => null,
+}
+
+/** Mapa completo para UMA página (o contador de rótulos das tabelas é por página). */
+export function criarMdx(): MDXComponents {
+  return { ...base, table: criarTabela() }
+}
+
+/** Mapa sem estado (stories, testes): tabelas com rótulo, sem contador compartilhado entre páginas. */
+export const mdxComponents: MDXComponents = {
+  ...base,
+  table: (props: { children?: ReactNode }) => criarTabela()(props),
 }

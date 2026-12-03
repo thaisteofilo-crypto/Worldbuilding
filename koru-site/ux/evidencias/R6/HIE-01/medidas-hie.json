@@ -1,0 +1,6260 @@
+{
+ "data": "2026-11-24T18:32:08.829Z",
+ "rodada": "R6-1",
+ "base": "http://localhost:3000",
+ "telas": {
+  "home-390": {
+   "rota": "/",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Korú",
+    "fs": 68,
+    "top": 94,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Korú",
+     "fs": 68,
+     "top": 94,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Korú",
+    "fs": 68,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 94,
+    "left": 18,
+    "w": 128,
+    "h": 83,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "68px",
+    "40px",
+    "20px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    68,
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [
+    {
+     "l": "ul.scrollbar-hide.flex.snap-x",
+     "n": 9,
+     "rotulo": ""
+    }
+   ],
+   "genericos": [],
+   "titulo": "Korú",
+   "alturaPagina": 2508,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t68\tM\tKorú",
+    "185\t20\tM\tUm mundo cuja física é feita de memória.",
+    "297\t12bC\tM\t1 · : Comece por aqui",
+    "297\t12bC\tM\t1",
+    "326\t40\tM\tBíblia do Mundo",
+    "391\t20\tM\tComo Korú funciona: a física da memória, os lugares, as criaturas e os",
+    "498\t15\tM\tComeçar pela Bíblia",
+    "558\t15\tM\tOuvir as regras",
+    "826\t12bC\tM\t2 · : Em seguida",
+    "826\t12bC\tM\t2"
+   ]
+  },
+  "mundo-390": {
+   "rota": "/mundo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Mundo",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Mundo",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Mundo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "21px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    21,
+    18,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 313,
+     "nGrupos": 3,
+     "minEntre": 96,
+     "maxDentro": 48,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Mundo · Korú",
+   "alturaPagina": 9338,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tMundo",
+    "189\t20\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "314\t28\tM\tPor onde começar",
+    "365\t18\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "500\t21b\tM\tFundamentos",
+    "539\t15\tM\tComeçar: Manifesto",
+    "599\t18\tM\tIntrodução · A Língua de Korú",
+    "647\t18\tM\tFísica · A Natureza do Akwu",
+    "739\t21b\tM\tO mundo e quem o habita",
+    "778\t18\tM\tGeografia · Ikwe e seus Lugares",
+    "826\t18\tM\tEcossistema · O Ciclo da Memória",
+    "792\t15\tMF\tÁudio em breve",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-00-390": {
+   "rota": "/biblia/parte-00",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 3229,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tIntrodução · A Língua de Korú",
+    "263\t18\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "509\t18\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "529\t18b\tM\tAkwu",
+    "750\t28\tM\tO que Korú não é",
+    "838\t15b\tM\tNão é",
+    "838\t15b\tM\tPorque",
+    "838\t15b\tM\tPós-apocalíptico",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-01-390": {
+   "rota": "/biblia/parte-01",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Física · A Natureza do Akwu",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Física · A Natureza do Akwu · Korú",
+   "alturaPagina": 5187,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tFísica · A Natureza do Akwu",
+    "264\t28\tM\tA natureza do Akwu",
+    "315\t18\tM\tAkwu (Igbo: aquilo que sustenta, a palma aberta que carrega)",
+    "306\t18b\tM\tAkwu",
+    "389\t18\tM\tO Akwu é uma câmara fechada que não foi criada por entidade, aconteceu",
+    "520\t18\tM\tCampo de frequência (Ngurui, o pulso-gravidade)",
+    "511\t18\tM\tNgurui",
+    "582\t18\tM\tSistema de luz (teto interno + Ariku)",
+    "573\t18\tM\tAriku",
+    "614\t18\tM\tTempo (espiral, Zoeji)",
+    "605\t18\tM\tZoeji",
+    "647\t18\tM\tCiclo de energia (memória)",
+    "692\t18\tM\tA questão de \"o que há fora do Akwu\" não existe na cultura de Korú. O ",
+    "794\t18\tM\tNota da Era VI, A Costura: no encerramento da Era V, o teto do Akwu so",
+    "796\t18b\tM\tNota da Era VI, A Costura:",
+    "843\t18\tM\tRimba Ngozi",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-06-390": {
+   "rota": "/biblia/parte-06",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Regras · Os 13 Acordos",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px/b",
+    "18px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15,
+    12
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Regras · Os 13 Acordos · Korú",
+   "alturaPagina": 10160,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tRegras · Os 13 Acordos",
+    "265\t18b\tM\tEm Korú, as regras não são proibições, são acordos com o mundo. Quebra",
+    "474\t12bC\tM\tRegra 01",
+    "504\t28\tM\tDeclare sua intenção antes de agir.",
+    "592\t18\tM\tFundamento: o mundo lê intenção como frequência. Agir sem declarar é e",
+    "594\t18b\tM\tFundamento:",
+    "752\t18\tM\tConsequência de quebrar: o ambiente responde à frequência registrada (",
+    "754\t18b\tM\tConsequência de quebrar:",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "biblia_glossario-de-koru-390": {
+   "rota": "/biblia/glossario-de-koru",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Glossário de Korú",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Korú",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Korú",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Korú · Korú",
+   "alturaPagina": 20664,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tGlossário de Korú",
+    "213\t18\tM\tKorú carrega em seu som duas raízes. Ko, fragmento presente em várias ",
+    "215\t18b\tM\tKorú",
+    "215\t18b\tM\tKo",
+    "301\t18b\tM\tRú",
+    "388\t18b\tM\taquilo que carrega o que levanta",
+    "713\t28\tM\tReferência rápida",
+    "764\t18\tM\tEste glossário reúne todos os termos nomeados da bíblia de Korú em ord",
+    "766\t18b\tM\ttodos os termos nomeados",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "biblia_manifesto-390": {
+   "rota": "/biblia/manifesto",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Manifesto",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Manifesto",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Manifesto",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Manifesto · Korú",
+   "alturaPagina": 1941,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tBíblia do Mundo",
+    "123\t40\tc\tManifesto",
+    "213\t18\tM\tDiferencial de Korú: único mundo onde memória tem consequência materia",
+    "215\t18b\tM\tDiferencial de Korú:",
+    "344\t18\tM\tSomos o que carregamos.",
+    "389\t18\tM\tNão o que conseguimos contar quando alguém pergunta. O outro tipo de m",
+    "635\t18\tM\tKorú nasceu de uma pergunta: e se a memória tivesse peso físico?",
+    "709\t18\tM\tE se o chão lembrasse de quem pisou. Se amar alguém mudasse a cor do s",
+    "840\t18\tM\tÉ a tradução. É dar forma visível ao que, no nosso mundo, é invisível ",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "contos_amara-390": {
+   "rota": "/contos/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15,
+    12
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Conto de Origem · Korú",
+   "alturaPagina": 18883,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tConto de Origem",
+    "123\t40\tc\tAmara",
+    "189\t20\tc\tA graça de receber o que ninguém ensinou",
+    "285\t12bC\tM\tI",
+    "315\t28\tM\tA escuta",
+    "366\t18\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "357\t18\tM\tRimba Ngozi",
+    "357\t18\tM\tAriku",
+    "641\t18\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "632\t18\tM\tAmara",
+    "715\t18\tM\tChegava sem intenção específica, o caminho passava pela Ariku, e o dia",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "contos_oruku-390": {
+   "rota": "/contos/oruku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15,
+    12
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Conto de Origem · Korú",
+   "alturaPagina": 19969,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tConto de Origem",
+    "123\t40\tc\tOruku",
+    "189\t20\tc\tA passagem que descobriu onde",
+    "257\t12bC\tM\tI",
+    "287\t28\tM\tTraduzir",
+    "338\t18\tM\tA tradução terminou e ele ainda estava ali.",
+    "383\t18\tM\tNão era a primeira vez que traduzia naquele ponto do Rimba Ngozi. A fu",
+    "403\t18\tM\tRimba Ngozi",
+    "518\t18\tM\tAriku",
+    "518\t18\tM\tBomi Veh",
+    "547\t18\tM\tOruku",
+    "604\t18\tM\tLuz Limiar",
+    "744\t18\tM\tNão havia pausa entre traduzir e seguir. Para um Azuri, as duas coisas",
+    "764\t18\tM\tAzuri",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "contos_temiku-390": {
+   "rota": "/contos/temiku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15,
+    12
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Conto de Origem · Korú",
+   "alturaPagina": 15189,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tConto de Origem",
+    "123\t40\tc\tTemiku",
+    "189\t20\tc\tO que coagulou e o que ficou",
+    "257\t12bC\tM\tI",
+    "287\t28\tM\tO que ficou antes dela",
+    "338\t18\tM\tO Asa Temu havia chegado quando Amara se dissolveu.",
+    "329\t18\tM\tTemu",
+    "329\t18\tM\tAmara",
+    "412\t18\tM\tA luz do teto do Akwu descia em lilás-frio pelo dossel do Rimba Ngozi,",
+    "403\t18\tM\tAkwu",
+    "431\t18\tM\tRimba Ngozi",
+    "489\t18\tM\tAriku",
+    "518\t18\tM\tBomi Veh",
+    "802\t18\tM\tAmara estava encostada no tronco de uma Ariku de porte médio, com rach",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "livro_01-390": {
+   "rota": "/livro/01",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "O que ela é",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O que ela é",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O que ela é",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O que ela é, capítulo i · Korú",
+   "alturaPagina": 25438,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tCapítulo I",
+    "123\t40\tc\tO que ela é",
+    "213\t18\tM\tO círculo não tem nome. Nunca precisou.",
+    "258\t18\tM\tEstá lá desde que Temiku tem memória de olhar para baixo, um ponto no ",
+    "249\t18\tM\tTemiku",
+    "306\t18\tM\tRimba Ngozi",
+    "306\t18\tM\tBomi Veh",
+    "562\t18\tM\tTodo mundo sabe o que é. Ela sabe. Não foi preciso ensinar.",
+    "635\t18\tM\tÉ o lugar onde sua mãe se dissolveu. É a única prova física de que seu",
+    "709\t18\tM\tEla olha para o círculo toda vez que passa perto. Não é hábito, é veri",
+    "786\t18\tM\tAriku",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "livro_12-390": {
+   "rota": "/livro/12",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "O retorno",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O retorno",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O retorno",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O retorno, capítulo xii · Korú",
+   "alturaPagina": 18036,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tCapítulo XII",
+    "123\t40\tc\tO retorno",
+    "213\t18\tM\tO caminho do Rimba Ngozi recebeu seus cascos com a paciência de coisa ",
+    "204\t18\tM\tRimba Ngozi",
+    "315\t18\tM\tTemiku caminhava no ritmo que o corpo permitia, o ritmo de criatura qu",
+    "306\t18\tM\tTemiku",
+    "393\t18\tM\tOnkweri",
+    "508\t18\tM\tBomi Veh",
+    "565\t18\tM\tOru",
+    "623\t18\tM\tTemu",
+    "792\t18\tM\t(O solo a estava recebendo de volta com menos hesitação. Ela sabia, se",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "livro_epilogo-390": {
+   "rota": "/livro/epilogo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Epílogo",
+    "fs": 40.0006,
+    "top": 123,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Epílogo",
+     "fs": 40.0006,
+     "top": 123,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Epílogo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 123,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Epílogo · Korú",
+   "alturaPagina": 5650,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t12bC\tc\tA história de Temiku",
+    "123\t40\tc\tEpílogo",
+    "213\t18\tM\tA Ariku jovem da clareira tinha rachaduras novas.",
+    "204\t18\tM\tAriku",
+    "286\t18\tM\tDuas, talvez três, na altura onde a casca já não conseguia manter a in",
+    "479\t18\tM\tAkwu",
+    "565\t18\tM\tRimba Ngozi",
+    "619\t18\tM\tTemiku havia vindo a pé.",
+    "610\t18\tM\tTemiku",
+    "664\t18\tM\t(Não havia razão específica. Havia o costume que um corpo desenvolve q",
+    "792\t15\tMF\tOuvir",
+    "792\t15\tMF\tSumário"
+   ]
+  },
+  "personagens_amara-390": {
+   "rota": "/personagens/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara",
+    "fs": 40.0006,
+    "top": 583,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 40.0006,
+     "top": 583,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 583,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 4,
+   "acimaDoH1": [
+    "Personagem (12px CAPS)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Korú",
+   "alturaPagina": 1489,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "550\t12bC\tM\tPersonagem",
+    "583\t40\tM\tAmara",
+    "649\t20\tM\tOnkweri que se dissolveu no Rimba Ngozi; o círculo azul-frio do Bomi V",
+    "749\t15\tM\tLer o conto de Amara"
+   ]
+  },
+  "personagens_temiku-390": {
+   "rota": "/personagens/temiku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 40.0006,
+    "top": 576,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 40.0006,
+     "top": 576,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 576,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 4,
+   "acimaDoH1": [
+    "Personagem (12px CAPS)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Korú",
+   "alturaPagina": 1489,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "543\t12bC\tM\tPersonagem",
+    "576\t40\tM\tTemiku",
+    "642\t20\tM\tNão nasceu: emergiu do Bomi Veh saturado ao mesmo tempo pela dissoluçã",
+    "770\t15\tM\tLer o conto de Temiku"
+   ]
+  },
+  "perguntas-ao-mundo-390": {
+   "rota": "/perguntas-ao-mundo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Perguntas ao mundo",
+    "fs": 40.0006,
+    "top": 102,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Perguntas ao mundo",
+     "fs": 40.0006,
+     "top": 102,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Perguntas ao mundo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 102,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "20px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 5,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Perguntas ao mundo · Korú",
+   "alturaPagina": 1083,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "102\t40\tc\tPerguntas ao mundo",
+    "164\t20\tc\tPergunte qualquer coisa sobre Korú. O mundo responde com o que está na",
+    "296\t12bC\tM\tPergunte ao mundo",
+    "379\t15\tM\tEnviar pergunta",
+    "483\t15b\tc\tO que já perguntaram",
+    "534\t20\tM\tDe onde vem a luz no Akwu?",
+    "592\t20\tM\tComo os Azuri tocam alguém?",
+    "649\t20\tM\tO que acontece quando alguém se dissolve no Bomi Veh?"
+   ]
+  },
+  "entrar-390": {
+   "rota": "/entrar",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Entrar",
+    "fs": 40,
+    "top": 88,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Entrar",
+     "fs": 40,
+     "top": 88,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Entrar",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 88,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "16px/b",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    16,
+    15,
+    12
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Entrar · Korú",
+   "alturaPagina": 1308,
+   "textos": [
+    "6\t21\tcF\tKorú · início",
+    "88\t40\tM\tEntrar",
+    "153\t20\tM\tÉ opcional: serve para guardar onde você parou, em qualquer aparelho.",
+    "240\t16b\tM\tE-mail",
+    "338\t16b\tM\tSenha",
+    "437\t15\tM\tEntrar",
+    "497\t15\tM\tContinuar com Google",
+    "569\t15\tM\tCriar conta",
+    "682\t12bC\tM\tSobre a medição",
+    "707\t15\tM\tContamos as leituras sem guardar quem você é, só para saber quais hist",
+    "782\t15\tM\tNão contar minhas leituras"
+   ]
+  },
+  "rota-que-nao-existe-390": {
+   "rota": "/rota-que-nao-existe",
+   "largura": 390,
+   "status": 404,
+   "consoleErros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Este caminho não existe no Korú.",
+    "fs": 40,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Este caminho não existe no Korú.",
+     "fs": 40,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Este caminho não existe no Korú.",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 18,
+    "w": 354,
+    "h": 105,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 3,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Página não encontrada · Korú",
+   "alturaPagina": 871,
+   "textos": [
+    "6\t21\tcF\tKorú · início",
+    "96\t40\tM\tEste caminho não existe no Korú.",
+    "217\t20\tM\tO endereço pode ter mudado. No início você escolhe por onde ler.",
+    "305\t15\tM\tVoltar ao início",
+    "742\t21\tc\tKorú",
+    "802\t15\tc\tUm mundo cuja física é baseada em memória."
+   ]
+  },
+  "manutencao-390": {
+   "rota": "/manutencao",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "O Korú está em manutenção por alguns minutos.",
+    "fs": 40,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O Korú está em manutenção por alguns minutos.",
+     "fs": 40,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O Korú está em manutenção por alguns minutos.",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 18,
+    "w": 354,
+    "h": 158,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Em manutenção · Korú",
+   "alturaPagina": 1080,
+   "textos": [
+    "13\t21\t-\tKorú",
+    "96\t40\tM\tO Korú está em manutenção por alguns minutos.",
+    "270\t20\tM\tEnquanto isso, estes textos continuam abertos para leitura.",
+    "365\t12bC\tM\tContinuam abertos",
+    "405\t20\tM\tBíblia do Mundo",
+    "408\t15\tM\tComece pelo Manifesto",
+    "462\t20\tM\tContos",
+    "465\t15\tM\tComece por Amara",
+    "519\t20\tM\tLivro",
+    "522\t15\tM\tDo capítulo 1"
+   ]
+  },
+  "admin-390": {
+   "rota": "/admin",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Escrever",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Escrever",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Escrever",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "20px",
+    "20px/b",
+    "15px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    20,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "section#textos.flex.scroll-mt-20.flex-col",
+     "top": 451,
+     "nGrupos": 2,
+     "minEntre": 16,
+     "maxDentro": 4,
+     "razao": 4,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Escrever · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15b\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "80\t40\tc\tEscrever",
+    "141\t15\tc\tBoa tarde, Thais. Escreva, publique e acompanhe o plano de lançamento.",
+    "199\t15\tc\tNovo texto",
+    "300\t15b\tM\tPróximo passo",
+    "325\t20\tM\tGravar o primeiro áudio",
+    "356\t15\tM\tAbra um texto no plano abaixo e use a aba Áudio. A leitora passa a pod",
+    "451\t20b\tM\tPlano de lançamento",
+    "483\t15\tM\tPrimeiro a Bíblia do Mundo, depois os contos, depois o livro. Toque nu",
+    "575\t20b\tM\t1 · Bíblia do Mundo",
+    "605\t15\tM\t12 partes · todos no ar",
+    "651\t20b\tM\t2 · Contos",
+    "681\t15\tM\t9 contos · todos no ar",
+    "727\t20b\tM\t3 · Livro",
+    "756\t15\tM\t13 capítulos · todos no ar"
+   ]
+  },
+  "admin_texto_novo-390": {
+   "rota": "/admin/texto/novo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Novo texto",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Novo texto",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Novo texto",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "16px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    16,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Novo texto · Admin · Korú",
+   "alturaPagina": 1173,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15b\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "80\t40\tM\tNovo texto",
+    "141\t15\tM\tDê um título, escolha o tipo e comece a escrever logo abaixo. Ele nasc",
+    "236\t16b\tM\tTítulo",
+    "336\t15b\tM\tTipo de texto",
+    "363\t15\tM\tBíblia",
+    "363\t15\tM\tConto",
+    "363\t15\tM\tCapítulo",
+    "431\t15\tM\tCriar rascunho",
+    "771\t15\tMF\t0 palavras",
+    "771\t15\tMF\tSalvo"
+   ]
+  },
+  "admin_texto_contos_amara-390": {
+   "rota": "/admin/texto/contos/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Conto: Amara",
+    "fs": 12.0001,
+    "top": 556,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 228,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 12.0001,
+     "top": 556,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "textarea",
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 258,
+    "left": 18,
+    "w": 354,
+    "h": 123,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "18px",
+    "18px/b",
+    "15px",
+    "15px/b",
+    "12px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    18,
+    15,
+    12
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [
+    "Título do conto (15px)",
+    "Amara · Conto de Origem (40px)",
+    "Novo bloco formatado. (18px)",
+    "Novo bloco (18px)",
+    "CONN teste. (18px)",
+    "CONN (18px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "article.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 20412,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15b\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "88\t15\tMF\tTexto",
+    "88\t15\tMF\tÁudio",
+    "88\t15\tMF\tDivulgar",
+    "154\t15b\tMF\tNo ar",
+    "140\t15\tMF\tOpções",
+    "229\t15b\tM\tTítulo do conto",
+    "258\t40\tM\tAmara · Conto de Origem",
+    "405\t18\tM\tNovo bloco formatado.",
+    "407\t18b\tM\tNovo bloco",
+    "463\t18\tM\tCONN teste.",
+    "465\t18b\tM\tCONN",
+    "556\t12bC\tM\tConto: Amara",
+    "610\t18b\tM\tKorú, A graça de receber o que ninguém ensinou",
+    "789\t12bC\tM\tI. A escuta",
+    "841\t18\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "771\t15\tMF\t3.543 palavras",
+    "771\t15\tMF\tSalvo"
+   ]
+  },
+  "admin_texto_contos_amara_parte_audio-390": {
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "top": 229,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 12.0001,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 40,
+     "top": 229,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 229,
+    "left": 18,
+    "w": 354,
+    "h": 105,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "article.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 64,
+     "razao": 0.5,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15b\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "88\t15\tMF\tTexto",
+    "88\t15\tMF\tÁudio",
+    "88\t15\tMF\tDivulgar",
+    "154\t15b\tMF\tNo ar",
+    "140\t15\tMF\tOpções",
+    "229\t40\tM\tAmara · Conto de Origem",
+    "398\t15b\tM\tÁudio",
+    "461\t15\tM\tGrave no celular ou escolha um arquivo WAV, MP3 ou M4A.",
+    "515\t15\tM\tEscolher áudio"
+   ]
+  },
+  "admin_texto_contos_amara_parte_divulgar-390": {
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "top": 229,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 12.0001,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 40,
+     "top": 229,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 229,
+    "left": 18,
+    "w": 354,
+    "h": 105,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 14,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "article.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 1052,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15b\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "88\t15\tMF\tTexto",
+    "88\t15\tMF\tÁudio",
+    "88\t15\tMF\tDivulgar",
+    "154\t15b\tMF\tNo ar",
+    "140\t15\tMF\tOpções",
+    "229\t40\tM\tAmara · Conto de Origem",
+    "366\t20b\tM\tPeça para o Instagram",
+    "398\t15\tM\tFeed, story e prévia de link, prontos para baixar, com o link marcado ",
+    "477\t15\tM\tGerar post",
+    "553\t20b\tM\tLevar para o Substack",
+    "585\t15\tM\tO texto vai pronto, com o link para ler no site no fim. Cole num post ",
+    "685\t15\tM\tCopiar texto para o Substack",
+    "749\t15\tM\tPara abrir o Substack daqui, informe o endereço dele em Conexões, no m",
+    "823\t20b\tM\tQuem leu"
+   ]
+  },
+  "admin_arquivo-390": {
+   "rota": "/admin/arquivo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 288,
+     "nGrupos": 5,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    },
+    {
+     "cont": "ul.flex.flex-col.gap-8",
+     "top": 331,
+     "nGrupos": 4,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 4910,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15b\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tPágina inicial",
+    "546\t15b\tM\tAbertura da home",
+    "571\t15\tM\tA imagem grande no topo da página inicial.",
+    "608\t15\tM\tEnviar imagem"
+   ]
+  },
+  "admin_arquivo_banners-390": {
+   "rota": "/admin/arquivo/banners",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 288,
+     "nGrupos": 5,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    },
+    {
+     "cont": "ul.flex.flex-col.gap-8",
+     "top": 331,
+     "nGrupos": 4,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 4910,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15b\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tPágina inicial",
+    "546\t15b\tM\tAbertura da home",
+    "571\t15\tM\tA imagem grande no topo da página inicial.",
+    "608\t15\tM\tEnviar imagem"
+   ]
+  },
+  "admin_arquivo_cadastros-390": {
+   "rota": "/admin/arquivo/cadastros",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 5,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Cadastros · Admin · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tContas",
+    "319\t15\tM\tQuem criou conta no site, do mais recente ao mais antigo. Aqui só se c",
+    "385\t15\tM\tNinguém criou conta ainda. Quando alguém criar, aparece aqui."
+   ]
+  },
+  "admin_arquivo_configuracoes-390": {
+   "rota": "/admin/arquivo/configuracoes",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "20px",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Textos do site · Site · Admin · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15\tc\tImagens",
+    "212\t15b\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tTextos do site",
+    "319\t15\tM\tAs frases que a leitora vê fora dos textos e os ajustes das perguntas ",
+    "421\t20\tM\tSite",
+    "479\t20\tM\tAbertura",
+    "537\t20\tM\tChamadas da página inicial",
+    "595\t20\tM\tPerguntas ao mundo",
+    "661\t15\tM\tVer a página inicial"
+   ]
+  },
+  "admin_arquivo_imagens-390": {
+   "rota": "/admin/arquivo/imagens",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": null,
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": -3986,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "span",
+    "txt": "Korú · admin",
+    "fs": 21,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 6,
+    "left": 18,
+    "w": 39,
+    "h": 44,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": true
+   },
+   "niveis": [
+    "20px/b",
+    "15px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    20,
+    15
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": -3986,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": -3778,
+     "nGrupos": 5,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    },
+    {
+     "cont": "ul.flex.flex-col.gap-8",
+     "top": -1175,
+     "nGrupos": 4,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 4910,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "120\t15b\tM\tManutenção",
+    "145\t15\tM\tA tela de quando o site está em manutenção.",
+    "182\t15\tM\tEnviar imagem",
+    "258\t20b\tM\tCapas e retratos",
+    "315\t15b\tM\tCapas dos textos",
+    "338\t15\tM\t34 capas · uma por parte da Bíblia, conto e capítulo",
+    "405\t15b\tM\tRetratos das personagens",
+    "428\t15\tM\t9 retratos · o que aparece na ficha de cada personagem",
+    "515\t20b\tM\tDescrições e prévia",
+    "559\t15\tM\tA descrição de cada imagem é lida para quem não enxerga. A prévia most",
+    "639\t15b\tM\tDescrições das imagens",
+    "704\t15\tM\tVer as imagens no site, como a leitora vê"
+   ]
+  },
+  "admin_arquivo_imagens_personagem-390": {
+   "rota": "/admin/arquivo/imagens/personagem",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": null,
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": -3986,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "span",
+    "txt": "Korú · admin",
+    "fs": 21,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 6,
+    "left": 18,
+    "w": 39,
+    "h": 44,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": true
+   },
+   "niveis": [
+    "20px/b",
+    "15px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    20,
+    15
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": -3986,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": -3778,
+     "nGrupos": 5,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    },
+    {
+     "cont": "ul.flex.flex-col.gap-8",
+     "top": -1175,
+     "nGrupos": 4,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 4910,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "120\t15b\tM\tManutenção",
+    "145\t15\tM\tA tela de quando o site está em manutenção.",
+    "182\t15\tM\tEnviar imagem",
+    "258\t20b\tM\tCapas e retratos",
+    "315\t15b\tM\tCapas dos textos",
+    "338\t15\tM\t34 capas · uma por parte da Bíblia, conto e capítulo",
+    "405\t15b\tM\tRetratos das personagens",
+    "428\t15\tM\t9 retratos · o que aparece na ficha de cada personagem",
+    "515\t20b\tM\tDescrições e prévia",
+    "559\t15\tM\tA descrição de cada imagem é lida para quem não enxerga. A prévia most",
+    "639\t15b\tM\tDescrições das imagens",
+    "704\t15\tM\tVer as imagens no site, como a leitora vê"
+   ]
+  },
+  "admin_arquivo_conversas-390": {
+   "rota": "/admin/arquivo/conversas",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "20px",
+    "18px",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 0
+    },
+    {
+     "cont": "section.flex.flex-col.gap-4",
+     "top": 406,
+     "nGrupos": 3,
+     "minEntre": 16,
+     "maxDentro": 12,
+     "razao": 1.33,
+     "semRotulo": 2
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Perguntas ao mundo · Site · Admin · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15b\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tPerguntas ao mundo",
+    "319\t15\tM\t11 perguntas esperam sua aprovação. Toda pergunta chega oculta; aprove",
+    "427\t20\tM\tModeração chromium- mwvaebfo: o que guarda o Bomi Veh?",
+    "487\t15\tM\t1 de 11 esperando · chegou em 24 de nov., 15:09",
+    "545\t15b\tM\tResposta do mundo",
+    "570\t18\tM\tO mundo está em silêncio agora; sua pergunta ficou guardada.",
+    "644\t15\tM\tAprovar",
+    "704\t15\tM\tDeixar oculta e ver a próxima"
+   ]
+  },
+  "admin_arquivo_ao-vivo-390": {
+   "rota": "/admin/arquivo/ao-vivo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    },
+    {
+     "txt": "Korú",
+     "fs": 68,
+     "top": 507,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 4,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "No site · Imagens · Site · Admin · Korú",
+   "alturaPagina": 5158,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15b\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tAs imagens no site",
+    "319\t15\tM\tO site como a leitora vê. Toque em Trocar imagem sobre o espaço que qu",
+    "393\t15b\tcF\tHome",
+    "393\t15\tcF\tLivro",
+    "393\t15\tcF\tContos",
+    "393\t15\tcF\tMundo",
+    "407\t15\tcF\tOutras"
+   ]
+  },
+  "admin_leitoras-390": {
+   "rota": "/admin/leitoras",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Leitoras",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Leitoras",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Leitoras",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px",
+    "15px/b",
+    "12px",
+    "12px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 26,
+   "acimaDoH1": [],
+   "inversoes": [
+    "\"começaram uma história\"(y282) → \"43%\"(y238)",
+    "\"27 de 54 que começaram\"(y349) → \"voltaram (só contas)\"(y282)",
+    "\"voltaram (só contas)\"(y282) → \"9\"(y238)",
+    "\"Conto · 12 de 21 que abriram\"(y720) → \"57% chegaram ao fim. Ver onde \"(y689)"
+   ],
+   "nInversoes": 4,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [
+    {
+     "l": "ol.flex.flex-col",
+     "n": 10,
+     "rotulo": "Obras"
+    }
+   ],
+   "genericos": [],
+   "titulo": "Leitoras · Admin · Korú",
+   "alturaPagina": 2190,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15b\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "80\t40\tM\tLeitoras",
+    "149\t15\tM\tHoje",
+    "149\t15\tM\t7 dias",
+    "149\t15\tM\t30 dias",
+    "282\t15b\tM\tcomeçaram uma história",
+    "238\t40\tM\t43%",
+    "328\t12\tM\t54 de 126 que entraram no site",
+    "282\t15b\tM\tde quem começou terminou",
+    "238\t40\tM\t50%",
+    "349\t12\tM\t27 de 54 que começaram",
+    "282\t15b\tM\tvoltaram (só contas)",
+    "238\t40\tM\t9",
+    "328\t12\tM\tvieram em mais de um dia",
+    "394\t12\tM\tSobre quem lê sem conta: por privacidade, elas recebem um código novo ",
+    "404\t12b\tM\tSobre quem lê sem conta:",
+    "521\t15b\tc\tQuem chegou ao fim, por obra",
+    "559\t12\tM\tBarra: de 0 a 100% de quem abriu. Toque numa obra para ver onde param.",
+    "601\t15\tM\tTaxa de fim",
+    "601\t15\tM\tAbertas",
+    "601\t15\tM\tOrdem do site",
+    "669\t15b\tM\tTemiku · Conto de Origem",
+    "694\t12\tM\tMaior taxa de fim",
+    "720\t12\tM\tConto · 12 de 21 que abriram",
+    "689\t20\tM\t57% chegaram ao fim. Ver onde param",
+    "776\t15b\tM\tManifesto",
+    "799\t12\tM\tBíblia · 19 de 38 que abriram",
+    "782\t20\tM\t50% chegaram ao fim. Ver onde param"
+   ]
+  },
+  "admin_leitoras_contos_amara-390": {
+   "rota": "/admin/leitoras/contos/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "top": 136,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 40,
+     "top": 136,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 136,
+    "left": 18,
+    "w": 354,
+    "h": 105,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "15px",
+    "15px/b",
+    "12px"
+   ],
+   "tamanhos": [
+    40,
+    15,
+    12
+   ],
+   "nTextosMain": 23,
+   "acimaDoH1": [
+    "Leitoras (15px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 3,
+     "minEntre": 32,
+     "maxDentro": 12,
+     "razao": 2.67,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Onde as leitoras param · Admin · Korú",
+   "alturaPagina": 1406,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15b\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "80\t15\tM\tLeitoras",
+    "136\t40\tM\tAmara · Conto de Origem",
+    "253\t15\tM\tLeituras nos últimos 7 dias.",
+    "314\t15b\tc\tDo começo ao fim",
+    "352\t12\tM\tPorcentagem de quem abriu a obra. A barra vai de 0 a 100%.",
+    "394\t15\tM\tAbriram",
+    "394\t15b\tM\t100%",
+    "397\t12\tM\t(14)",
+    "442\t15\tM\tComeçaram",
+    "442\t15b\tM\t79%",
+    "445\t12\tM\t(11)",
+    "490\t15\tM\tChegaram à metade",
+    "490\t15b\tM\t50%",
+    "493\t12\tM\t(7)",
+    "538\t15\tM\tTerminaram",
+    "538\t15b\tM\t43%",
+    "541\t12\tM\t(6)",
+    "586\t15\tM\tOuviram",
+    "586\t15b\tM\t14%",
+    "589\t12\tM\t(2)",
+    "661\t15b\tc\tOnde param",
+    "699\t12\tM\tOs 5 parágrafos onde mais leitoras pararam de ler, do maior para o men",
+    "757\t12\tM\tParágrafo 5 de 82",
+    "777\t15\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "757\t15b\tM\t2 pararam"
+   ]
+  },
+  "admin_banners-390": {
+   "rota": "/admin/banners",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Site",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 2,
+     "minEntre": 32,
+     "maxDentro": 32,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 288,
+     "nGrupos": 5,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    },
+    {
+     "cont": "ul.flex.flex-col.gap-8",
+     "top": 331,
+     "nGrupos": 4,
+     "minEntre": 32,
+     "maxDentro": 16,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 4910,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15\tcF\tConexões",
+    "17\t15b\tcF\tSite",
+    "80\t40\tM\tSite",
+    "141\t15\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "199\t15b\tc\tImagens",
+    "212\t15\tc\tTextos",
+    "212\t15\tc\tPerguntas",
+    "211\t15b\tc\t11 esperando",
+    "288\t20b\tM\tPágina inicial",
+    "546\t15b\tM\tAbertura da home",
+    "571\t15\tM\tA imagem grande no topo da página inicial.",
+    "608\t15\tM\tEnviar imagem"
+   ]
+  },
+  "admin_conexoes-390": {
+   "rota": "/admin/conexoes",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Conexões",
+    "fs": 40,
+    "top": 80,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Conexões",
+     "fs": 40,
+     "top": 80,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Conexões",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 80,
+    "left": 18,
+    "w": 354,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "15px",
+    "15px/b",
+    "12px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    15,
+    12
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 80,
+     "nGrupos": 3,
+     "minEntre": 32,
+     "maxDentro": 24,
+     "razao": 1.33,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div.grid.gap-5.sm:grid-cols-[minmax(0,12rem)_minmax(0,1fr)]",
+     "top": 812,
+     "nGrupos": 2,
+     "minEntre": 20,
+     "maxDentro": 16,
+     "razao": 1.25,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 12,
+     "rotulo": ""
+    },
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 9,
+     "rotulo": ""
+    },
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 13,
+     "rotulo": ""
+    }
+   ],
+   "genericos": [],
+   "titulo": "Conexões · Admin · Korú",
+   "alturaPagina": 2971,
+   "textos": [
+    "6\t21\tcF\tKorú · admin",
+    "17\t15\tcF\tEscrever",
+    "17\t15\tcF\tLeitoras",
+    "17\t15b\tcF\tConexões",
+    "17\t15\tcF\tSite",
+    "80\t40\tM\tConexões",
+    "141\t15\tM\tPor onde o Korú sai do site: o estado de cada canal e o que dá para fa",
+    "223\t15b\tc\tEstado dos canais",
+    "261\t12\tM\tLigado: funciona sozinho. Manual: o site prepara, você posta. Não liga",
+    "335\t15b\tM\tInstagram",
+    "358\t12\tM\tVocê posta; o site gera a peça pronta e o link marcado.",
+    "351\t12\tM\tManual",
+    "417\t15b\tM\tSubstack",
+    "440\t12\tM\tVocê cola; o site prepara o texto limpo e o link marcado.",
+    "433\t12\tM\tManual",
+    "498\t15b\tM\tNewsletter própria",
+    "521\t12\tM\tNão existe hoje. O Substack já faz o papel de newsletter.",
+    "515\t12\tM\tNão ligado",
+    "580\t15b\tM\tWhatsApp e outros links",
+    "603\t12\tM\tVocê compartilha; a prévia com a capa aparece sozinha.",
+    "596\t12\tM\tManual",
+    "689\t15b\tc\tDivulgar uma obra",
+    "739\t12\tM\tManifesto",
+    "760\t20\tM\tManifesto"
+   ]
+  },
+  "home-1440": {
+   "rota": "/",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Korú",
+    "fs": 160,
+    "top": 126,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Korú",
+     "fs": 160,
+     "top": 126,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Korú",
+    "fs": 160,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 126,
+    "left": 20,
+    "w": 301,
+    "h": 144,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "160px",
+    "40px",
+    "24px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    160,
+    40,
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [
+    {
+     "l": "ul.scrollbar-hide.flex.snap-x",
+     "n": 9,
+     "rotulo": ""
+    }
+   ],
+   "genericos": [],
+   "titulo": "Korú",
+   "alturaPagina": 2178,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "22\t16\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "18\t16\tcF\tEntrar",
+    "126\t160\tM\tKorú",
+    "282\t24\tM\tUm mundo cuja física é feita de memória.",
+    "512\t13bC\tM\t1 · : Comece por aqui",
+    "512\t13bC\tM\t1",
+    "542\t40\tM\tBíblia do Mundo",
+    "607\t24\tM\tComo Korú funciona: a física da memória, os lugares, as criaturas e os",
+    "730\t16\tM\tComeçar pela Bíblia",
+    "790\t16\tM\tOuvir as regras",
+    "388\t13bC\tM\t2 · : Em seguida",
+    "388\t13bC\tM\t2",
+    "418\t40\tM\tContos",
+    "483\t24\tM\t9 personagens, um conto para cada. Comece por Amara e siga na ordem.",
+    "595\t16\tM\tLer o primeiro conto",
+    "741\t13bC\tM\t3 · : Depois dos contos",
+    "741\t13bC\tM\t3",
+    "771\t40\tM\tA História de Temiku",
+    "836\t24\tM\tDoze capítulos e um epílogo, todos publicados."
+   ]
+  },
+  "mundo-1440": {
+   "rota": "/mundo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Mundo",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Mundo",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Mundo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "26px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    26,
+    21,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 395,
+     "nGrupos": 3,
+     "minEntre": 128,
+     "maxDentro": 64,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Mundo · Korú",
+   "alturaPagina": 8764,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tMundo",
+    "264\t24\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "396\t40\tM\tPor onde começar",
+    "471\t21\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "602\t26b\tM\tFundamentos",
+    "652\t16\tM\tComeçar: Manifesto",
+    "712\t21\tM\tIntrodução · A Língua de Korú",
+    "760\t21\tM\tFísica · A Natureza do Akwu",
+    "867\t26b\tM\tO mundo e quem o habita",
+    "847\t16\tMF\tÁudio em breve",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-00-1440": {
+   "rota": "/biblia/parte-00",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 2811,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tIntrodução · A Língua de Korú",
+    "384\t21\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "572\t21\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "563\t21b\tM\tAkwu",
+    "802\t40\tM\tO que Korú não é",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-01-1440": {
+   "rota": "/biblia/parte-01",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Física · A Natureza do Akwu",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 16,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Física · A Natureza do Akwu · Korú",
+   "alturaPagina": 5046,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tFísica · A Natureza do Akwu",
+    "385\t40\tM\tA natureza do Akwu",
+    "460\t21\tM\tAkwu (Igbo: aquilo que sustenta, a palma aberta que carrega)",
+    "451\t21b\tM\tAkwu",
+    "514\t21\tM\tO Akwu é uma câmara fechada que não foi criada por entidade, aconteceu",
+    "635\t21\tM\tCampo de frequência (Ngurui, o pulso-gravidade)",
+    "626\t21\tM\tNgurui",
+    "672\t21\tM\tSistema de luz (teto interno + Ariku)",
+    "663\t21\tM\tAriku",
+    "710\t21\tM\tTempo (espiral, Zoeji)",
+    "701\t21\tM\tZoeji",
+    "747\t21\tM\tCiclo de energia (memória)",
+    "801\t21\tM\tA questão de \"o que há fora do Akwu\" não existe na cultura de Korú. O ",
+    "888\t21\tM\tNota da Era VI, A Costura: no encerramento da Era V, o teto do Akwu so",
+    "891\t21b\tM\tNota da Era VI, A Costura:",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "biblia_parte-06-1440": {
+   "rota": "/biblia/parte-06",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Regras · Os 13 Acordos",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px/b",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Regras · Os 13 Acordos · Korú",
+   "alturaPagina": 9794,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tRegras · Os 13 Acordos",
+    "307\t21b\tM\tEm Korú, as regras não são proibições, são acordos com o mundo. Quebra",
+    "533\t13bC\tM\tRegra 01",
+    "568\t40\tM\tDeclare sua intenção antes de agir.",
+    "643\t21\tM\tFundamento: o mundo lê intenção como frequência. Agir sem declarar é e",
+    "646\t21b\tM\tFundamento:",
+    "764\t21\tM\tConsequência de quebrar: o ambiente responde à frequência registrada (",
+    "767\t21b\tM\tConsequência de quebrar:",
+    "822\t21\tM\tOnkweri",
+    "856\t21\tM\tBomi Veh",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "biblia_glossario-de-koru-1440": {
+   "rota": "/biblia/glossario-de-koru",
+   "largura": 1440,
+   "status": "timeout",
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Glossário de Korú",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Korú",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Korú",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Korú · Korú",
+   "alturaPagina": 13295,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tGlossário de Korú",
+    "304\t21\tM\tKorú carrega em seu som duas raízes. Ko, fragmento presente em várias ",
+    "307\t21b\tM\tKorú",
+    "307\t21b\tM\tKo",
+    "374\t21b\tM\tRú",
+    "408\t21b\tM\taquilo que carrega o que levanta",
+    "736\t40\tM\tReferência rápida",
+    "811\t21\tM\tEste glossário reúne todos os termos nomeados da bíblia de Korú em ord",
+    "814\t21b\tM\ttodos os termos nomeados",
+    "898\t21\tM\tPara navegação geográfica específica, ver Glossário de Lugares.",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "biblia_manifesto-1440": {
+   "rota": "/biblia/manifesto",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Manifesto",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Manifesto",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Manifesto",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Manifesto · Korú",
+   "alturaPagina": 1861,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tBíblia do Mundo",
+    "160\t64\tc\tManifesto",
+    "304\t21\tM\tDiferencial de Korú: único mundo onde memória tem consequência materia",
+    "307\t21b\tM\tDiferencial de Korú:",
+    "425\t21\tM\tSomos o que carregamos.",
+    "479\t21\tM\tNão o que conseguimos contar quando alguém pergunta. O outro tipo de m",
+    "667\t21\tM\tKorú nasceu de uma pergunta: e se a memória tivesse peso físico?",
+    "720\t21\tM\tE se o chão lembrasse de quem pisou. Se amar alguém mudasse a cor do s",
+    "807\t21\tM\tÉ a tradução. É dar forma visível ao que, no nosso mundo, é invisível ",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "contos_amara-1440": {
+   "rota": "/contos/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Conto de Origem · Korú",
+   "alturaPagina": 15594,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tConto de Origem",
+    "160\t64\tc\tAmara",
+    "264\t24\tc\tA graça de receber o que ninguém ensinou",
+    "362\t13bC\tM\tI",
+    "397\t40\tM\tA escuta",
+    "472\t21\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "463\t21\tM\tRimba Ngozi",
+    "463\t21\tM\tAriku",
+    "694\t21\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "685\t21\tM\tAmara",
+    "781\t21\tM\tChegava sem intenção específica, o caminho passava pela Ariku, e o dia",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "contos_oruku-1440": {
+   "rota": "/contos/oruku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Conto de Origem · Korú",
+   "alturaPagina": 16956,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tConto de Origem",
+    "160\t64\tc\tOruku",
+    "264\t24\tc\tA passagem que descobriu onde",
+    "362\t13bC\tM\tI",
+    "397\t40\tM\tTraduzir",
+    "472\t21\tM\tA tradução terminou e ele ainda estava ali.",
+    "526\t21\tM\tNão era a primeira vez que traduzia naquele ponto do Rimba Ngozi. A fu",
+    "517\t21\tM\tRimba Ngozi",
+    "617\t21\tM\tAriku",
+    "617\t21\tM\tBomi Veh",
+    "651\t21\tM\tOruku",
+    "685\t21\tM\tLuz Limiar",
+    "814\t21\tM\tNão havia pausa entre traduzir e seguir. Para um Azuri, as duas coisas",
+    "805\t21\tM\tAzuri",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "contos_temiku-1440": {
+   "rota": "/contos/temiku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Conto de Origem · Korú",
+   "alturaPagina": 12369,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tConto de Origem",
+    "160\t64\tc\tTemiku",
+    "264\t24\tc\tO que coagulou e o que ficou",
+    "362\t13bC\tM\tI",
+    "397\t40\tM\tO que ficou antes dela",
+    "472\t21\tM\tO Asa Temu havia chegado quando Amara se dissolveu.",
+    "463\t21\tM\tTemu",
+    "463\t21\tM\tAmara",
+    "526\t21\tM\tA luz do teto do Akwu descia em lilás-frio pelo dossel do Rimba Ngozi,",
+    "517\t21\tM\tAkwu",
+    "517\t21\tM\tRimba Ngozi",
+    "550\t21\tM\tAriku",
+    "584\t21\tM\tBomi Veh",
+    "814\t21\tM\tAmara estava encostada no tronco de uma Ariku de porte médio, com rach",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "livro_01-1440": {
+   "rota": "/livro/01",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "O que ela é",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O que ela é",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O que ela é",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O que ela é, capítulo i · Korú",
+   "alturaPagina": 21091,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tCapítulo I",
+    "160\t64\tc\tO que ela é",
+    "304\t21\tM\tO círculo não tem nome. Nunca precisou.",
+    "358\t21\tM\tEstá lá desde que Temiku tem memória de olhar para baixo, um ponto no ",
+    "349\t21\tM\tTemiku",
+    "382\t21\tM\tRimba Ngozi",
+    "382\t21\tM\tBomi Veh",
+    "579\t21\tM\tTodo mundo sabe o que é. Ela sabe. Não foi preciso ensinar.",
+    "633\t21\tM\tÉ o lugar onde sua mãe se dissolveu. É a única prova física de que seu",
+    "720\t21\tM\tEla olha para o círculo toda vez que passa perto. Não é hábito, é veri",
+    "778\t21\tM\tAriku",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "livro_12-1440": {
+   "rota": "/livro/12",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "O retorno",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O retorno",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O retorno",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O retorno, capítulo xii · Korú",
+   "alturaPagina": 15138,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tCapítulo XII",
+    "160\t64\tc\tO retorno",
+    "304\t21\tM\tO caminho do Rimba Ngozi recebeu seus cascos com a paciência de coisa ",
+    "295\t21\tM\tRimba Ngozi",
+    "391\t21\tM\tTemiku caminhava no ritmo que o corpo permitia, o ritmo de criatura qu",
+    "382\t21\tM\tTemiku",
+    "450\t21\tM\tOnkweri",
+    "517\t21\tM\tBomi Veh",
+    "550\t21\tM\tOru",
+    "618\t21\tM\tTemu",
+    "747\t21\tM\t(O solo a estava recebendo de volta com menos hesitação. Ela sabia, se",
+    "806\t21\tM\tOruku",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "livro_epilogo-1440": {
+   "rota": "/livro/epilogo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Epílogo",
+    "fs": 64,
+    "top": 160,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Epílogo",
+     "fs": 64,
+     "top": 160,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Epílogo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 160,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Epílogo · Korú",
+   "alturaPagina": 4903,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "18\t16\tcF\tEntrar",
+    "126\t13bC\tc\tA história de Temiku",
+    "160\t64\tc\tEpílogo",
+    "304\t21\tM\tA Ariku jovem da clareira tinha rachaduras novas.",
+    "295\t21\tM\tAriku",
+    "358\t21\tM\tDuas, talvez três, na altura onde a casca já não conseguia manter a in",
+    "483\t21\tM\tAkwu",
+    "550\t21\tM\tRimba Ngozi",
+    "613\t21\tM\tTemiku havia vindo a pé.",
+    "604\t21\tM\tTemiku",
+    "667\t21\tM\t(Não havia razão específica. Havia o costume que um corpo desenvolve q",
+    "855\t21\tM\tA pedra continuava fria.",
+    "847\t16\tMF\tOuvir",
+    "847\t16\tMF\tSumário"
+   ]
+  },
+  "personagens_amara-1440": {
+   "rota": "/personagens/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara",
+    "fs": 64,
+    "top": 168,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 64,
+     "top": 168,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 168,
+    "left": 725,
+    "w": 695,
+    "h": 80,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [
+    "Personagem (13px CAPS)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Korú",
+   "alturaPagina": 1164,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "18\t16\tcF\tEntrar",
+    "134\t13bC\tM\tPersonagem",
+    "168\t64\tM\tAmara",
+    "264\t24\tM\tOnkweri que se dissolveu no Rimba Ngozi; o círculo azul-frio do Bomi V",
+    "347\t16\tM\tLer o conto de Amara",
+    "458\t21\tM\tEspécie",
+    "521\t21\tM\tCorpo",
+    "584\t21\tM\tMarcas",
+    "646\t21\tM\tEstado",
+    "709\t21\tM\tConexões",
+    "781\t16\tM\tTodos os personagens"
+   ]
+  },
+  "personagens_temiku-1440": {
+   "rota": "/personagens/temiku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 64,
+    "top": 168,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 64,
+     "top": 168,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 168,
+    "left": 725,
+    "w": 695,
+    "h": 80,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "21px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16,
+    13
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [
+    "Personagem (13px CAPS)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Korú",
+   "alturaPagina": 1164,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "18\t16\tcF\tEntrar",
+    "134\t13bC\tM\tPersonagem",
+    "168\t64\tM\tTemiku",
+    "264\t24\tM\tNão nasceu: emergiu do Bomi Veh saturado ao mesmo tempo pela dissoluçã",
+    "347\t16\tM\tLer o conto de Temiku",
+    "458\t21\tM\tEspécie",
+    "521\t21\tM\tCorpo",
+    "584\t21\tM\tMarcas",
+    "646\t21\tM\tEstado",
+    "709\t21\tM\tConexões",
+    "781\t16\tM\tTodos os personagens"
+   ]
+  },
+  "perguntas-ao-mundo-1440": {
+   "rota": "/perguntas-ao-mundo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Perguntas ao mundo",
+    "fs": 64,
+    "top": 126,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Perguntas ao mundo",
+     "fs": 64,
+     "top": 126,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Perguntas ao mundo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 126,
+    "left": 384,
+    "w": 672,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "24px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 5,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Perguntas ao mundo · Korú",
+   "alturaPagina": 1086,
+   "textos": [
+    "12\t26\tcF\tKorú · início",
+    "22\t16\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16b\tcF\tPerguntas",
+    "18\t16\tcF\tEntrar",
+    "126\t64\tc\tPerguntas ao mundo",
+    "218\t24\tc\tPergunte qualquer coisa sobre Korú. O mundo responde com o que está na",
+    "349\t13bC\tM\tPergunte ao mundo",
+    "375\t16\tM\tEnviar pergunta",
+    "495\t16b\tc\tO que já perguntaram",
+    "551\t24\tM\tDe onde vem a luz no Akwu?",
+    "614\t24\tM\tComo os Azuri tocam alguém?",
+    "677\t24\tM\tO que acontece quando alguém se dissolve no Bomi Veh?"
+   ]
+  },
+  "entrar-1440": {
+   "rota": "/entrar",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Entrar",
+    "fs": 40,
+    "top": 112,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Entrar",
+     "fs": 40,
+     "top": 112,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Entrar",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 112,
+    "left": 240,
+    "w": 420,
+    "h": 53,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "24px",
+    "16px/b",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    40,
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Entrar · Korú",
+   "alturaPagina": 1118,
+   "textos": [
+    "6\t26\tcF\tKorú · início",
+    "16\t16\tcF\tBíblia",
+    "16\t16\tcF\tContos",
+    "16\t16\tcF\tLivro",
+    "16\t16\tcF\tPerguntas",
+    "112\t40\tM\tEntrar",
+    "177\t24\tM\tÉ opcional: serve para guardar onde você parou, em qualquer aparelho.",
+    "275\t16b\tM\tE-mail",
+    "374\t16b\tM\tSenha",
+    "472\t16\tM\tEntrar",
+    "532\t16\tM\tContinuar com Google",
+    "604\t16\tM\tCriar conta",
+    "717\t13bC\tM\tSobre a medição",
+    "743\t16\tM\tContamos as leituras sem guardar quem você é, só para saber quais hist",
+    "822\t16\tM\tNão contar minhas leituras"
+   ]
+  },
+  "rota-que-nao-existe-1440": {
+   "rota": "/rota-que-nao-existe",
+   "largura": 1440,
+   "status": 404,
+   "consoleErros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Este caminho não existe no Korú.",
+    "fs": 64,
+    "top": 120,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Este caminho não existe no Korú.",
+     "fs": 64,
+     "top": 120,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Este caminho não existe no Korú.",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 120,
+    "left": 20,
+    "w": 742,
+    "h": 158,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 3,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Página não encontrada · Korú",
+   "alturaPagina": 900,
+   "textos": [
+    "6\t26\tcF\tKorú · início",
+    "16\t16\tcF\tBíblia",
+    "16\t16\tcF\tContos",
+    "16\t16\tcF\tLivro",
+    "16\t16\tcF\tPerguntas",
+    "12\t16\tcF\tEntrar",
+    "120\t64\tM\tEste caminho não existe no Korú.",
+    "294\t24\tM\tO endereço pode ter mudado. No início você escolhe por onde ler.",
+    "392\t16\tM\tVoltar ao início",
+    "816\t26\tc\tKorú",
+    "827\t16\tc\tUm mundo cuja física é baseada em memória."
+   ]
+  },
+  "manutencao-1440": {
+   "rota": "/manutencao",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "O Korú está em manutenção por alguns minutos.",
+    "fs": 64,
+    "top": 120,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O Korú está em manutenção por alguns minutos.",
+     "fs": 64,
+     "top": 120,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O Korú está em manutenção por alguns minutos.",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 120,
+    "left": 20,
+    "w": 742,
+    "h": 237,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "16px",
+    "13px/b/CAPS"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Em manutenção · Korú",
+   "alturaPagina": 953,
+   "textos": [
+    "10\t26\t-\tKorú",
+    "120\t64\tM\tO Korú está em manutenção por alguns minutos.",
+    "373\t24\tM\tEnquanto isso, estes textos continuam abertos para leitura.",
+    "487\t13bC\tM\tContinuam abertos",
+    "528\t24\tM\tBíblia do Mundo",
+    "534\t16\tM\tComece pelo Manifesto",
+    "590\t24\tM\tContos",
+    "596\t16\tM\tComece por Amara",
+    "653\t24\tM\tLivro",
+    "658\t16\tM\tDo capítulo 1",
+    "869\t26\tc\tKorú",
+    "880\t16\tc\tUm mundo cuja física é baseada em memória."
+   ]
+  },
+  "admin-1440": {
+   "rota": "/admin",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Escrever",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Escrever",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Escrever",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 501,
+    "h": 79,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "24px",
+    "24px/b",
+    "16px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    24,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "section#textos.flex.scroll-mt-20.flex-col",
+     "top": 482,
+     "nGrupos": 2,
+     "minEntre": 16,
+     "maxDentro": 4,
+     "razao": 4,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Escrever · Korú",
+   "alturaPagina": 956,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16b\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "96\t64\tc\tEscrever",
+    "183\t16\tc\tBoa tarde, Thais. Escreva, publique e acompanhe o plano de lançamento.",
+    "180\t16\tc\tNovo texto",
+    "301\t16b\tM\tPróximo passo",
+    "327\t24\tM\tGravar o primeiro áudio",
+    "364\t16\tM\tAbra um texto no plano abaixo e use a aba Áudio. A leitora passa a pod",
+    "482\t24b\tM\tPlano de lançamento",
+    "519\t16\tM\tPrimeiro a Bíblia do Mundo, depois os contos, depois o livro. Toque nu",
+    "593\t24b\tM\t1 · Bíblia do Mundo",
+    "628\t16\tM\t12 partes · todos no ar",
+    "676\t24b\tM\t2 · Contos",
+    "711\t16\tM\t9 contos · todos no ar",
+    "758\t24b\tM\t3 · Livro",
+    "794\t16\tM\t13 capítulos · todos no ar"
+   ]
+  },
+  "admin_texto_novo-1440": {
+   "rota": "/admin/texto/novo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Novo texto",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Novo texto",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Novo texto",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 1
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Novo texto · Admin · Korú",
+   "alturaPagina": 1306,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16b\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "96\t64\tM\tNovo texto",
+    "183\t16\tM\tDê um título, escolha o tipo e comece a escrever logo abaixo. Ele nasc",
+    "276\t16b\tM\tTítulo",
+    "376\t16b\tM\tTipo de texto",
+    "404\t16\tM\tBíblia",
+    "404\t16\tM\tConto",
+    "404\t16\tM\tCapítulo",
+    "472\t16\tM\tCriar rascunho",
+    "857\t16\tMF\t0 palavras",
+    "857\t16\tMF\tSalvo"
+   ]
+  },
+  "admin_texto_contos_amara-1440": {
+   "rota": "/admin/texto/contos/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Conto: Amara",
+    "fs": 15.9997,
+    "top": 604,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 208,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 15.9997,
+     "top": 604,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "textarea",
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 239,
+    "left": 272,
+    "w": 896,
+    "h": 97,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "21px",
+    "21px/b",
+    "16px",
+    "16px/b",
+    "16px/b/CAPS"
+   ],
+   "tamanhos": [
+    64,
+    21,
+    16
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [
+    "Título do conto (16px)",
+    "Amara · Conto de Origem (64px)",
+    "Novo bloco formatado. (21px)",
+    "Novo bloco (21px)",
+    "CONN teste. (21px)",
+    "CONN (21px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 15892,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16b\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "106\t16\tMF\tTexto",
+    "106\t16\tMF\tÁudio",
+    "106\t16\tMF\tDivulgar",
+    "117\t16b\tMF\tNo ar",
+    "104\t16\tMF\tOpções",
+    "209\t16b\tM\tTítulo do conto",
+    "239\t64\tM\tAmara · Conto de Origem",
+    "442\t21\tM\tNovo bloco formatado.",
+    "444\t21b\tM\tNovo bloco",
+    "507\t21\tM\tCONN teste.",
+    "509\t21b\tM\tCONN",
+    "604\t16bC\tM\tConto: Amara",
+    "658\t21b\tM\tKorú, A graça de receber o que ninguém ensinou",
+    "821\t16bC\tM\tI. A escuta",
+    "873\t21\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "857\t16\tMF\t3.543 palavras · 18 min",
+    "857\t16\tMF\tSalvo"
+   ]
+  },
+  "admin_texto_contos_amara_parte_audio-1440": {
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "top": 209,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 15.9997,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 64,
+     "top": 209,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 209,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 956,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16b\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "106\t16\tMF\tTexto",
+    "106\t16\tMF\tÁudio",
+    "106\t16\tMF\tDivulgar",
+    "117\t16b\tMF\tNo ar",
+    "104\t16\tMF\tOpções",
+    "209\t64\tM\tAmara · Conto de Origem",
+    "352\t16b\tM\tÁudio",
+    "429\t16\tM\tGrave no celular ou escolha um arquivo WAV, MP3 ou M4A.",
+    "416\t16\tM\tEscolher áudio"
+   ]
+  },
+  "admin_texto_contos_amara_parte_divulgar-1440": {
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "top": 209,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 16,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Conto: Amara",
+     "fs": 15.9997,
+     "top": 0,
+     "visivel": false
+    },
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 64,
+     "top": 209,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 209,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 15,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [
+    {
+     "txt": "Opções",
+     "al": ""
+    }
+   ],
+   "titulo": "Amara · Conto de Origem · Admin · Korú",
+   "alturaPagina": 1041,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16b\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "106\t16\tMF\tTexto",
+    "106\t16\tMF\tÁudio",
+    "106\t16\tMF\tDivulgar",
+    "117\t16b\tMF\tNo ar",
+    "104\t16\tMF\tOpções",
+    "209\t64\tM\tAmara · Conto de Origem",
+    "336\t24b\tM\tPeça para o Instagram",
+    "373\t16\tM\tFeed, story e prévia de link, prontos para baixar, com o link marcado ",
+    "434\t16\tM\tGerar post",
+    "526\t24b\tM\tLevar para o Substack",
+    "563\t16\tM\tO texto vai pronto, com o link para ler no site no fim. Cole num post ",
+    "646\t16\tM\tCopiar texto para o Substack",
+    "710\t16\tM\tPara abrir o Substack daqui, informe o endereço dele em Conexões, no m",
+    "803\t24b\tM\tQuem leu",
+    "840\t16\tM\tDepois de divulgar, veja quantas leitoras abriram, chegaram ao fim e o"
+   ]
+  },
+  "admin_arquivo-1440": {
+   "rota": "/admin/arquivo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 349,
+     "nGrupos": 5,
+     "minEntre": 48,
+     "maxDentro": 16,
+     "razao": 3,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 3434,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16b\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tPágina inicial",
+    "398\t16b\tM\tAbertura da home",
+    "424\t16\tM\tA imagem grande no topo da página inicial.",
+    "463\t16\tM\tEnviar imagem",
+    "610\t16b\tM\tCartão do Livro",
+    "636\t16\tM\tO cartão do Livro, na página inicial.",
+    "675\t16\tM\tEnviar imagem",
+    "822\t16b\tM\tCartão dos Contos",
+    "848\t16\tM\tO cartão dos Contos, na página inicial.",
+    "887\t16\tM\tEnviar imagem"
+   ]
+  },
+  "admin_arquivo_banners-1440": {
+   "rota": "/admin/arquivo/banners",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 349,
+     "nGrupos": 5,
+     "minEntre": 48,
+     "maxDentro": 16,
+     "razao": 3,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 3434,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16b\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tPágina inicial",
+    "398\t16b\tM\tAbertura da home",
+    "424\t16\tM\tA imagem grande no topo da página inicial.",
+    "463\t16\tM\tEnviar imagem",
+    "610\t16b\tM\tCartão do Livro",
+    "636\t16\tM\tO cartão do Livro, na página inicial.",
+    "675\t16\tM\tEnviar imagem",
+    "822\t16b\tM\tCartão dos Contos",
+    "848\t16\tM\tO cartão dos Contos, na página inicial.",
+    "887\t16\tM\tEnviar imagem"
+   ]
+  },
+  "admin_arquivo_cadastros-1440": {
+   "rota": "/admin/arquivo/cadastros",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 5,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 24,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Cadastros · Admin · Korú",
+   "alturaPagina": 956,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tContas",
+    "386\t16\tM\tQuem criou conta no site, do mais recente ao mais antigo. Aqui só se c",
+    "455\t16\tM\tNinguém criou conta ainda. Quando alguém criar, aparece aqui."
+   ]
+  },
+  "admin_arquivo_configuracoes-1440": {
+   "rota": "/admin/arquivo/configuracoes",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "24px",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 24,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Textos do site · Site · Admin · Korú",
+   "alturaPagina": 956,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16\tc\tImagens",
+    "256\t16b\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tTextos do site",
+    "386\t16\tM\tAs frases que a leitora vê fora dos textos e os ajustes das perguntas ",
+    "470\t24\tM\tSite",
+    "533\t24\tM\tAbertura",
+    "596\t24\tM\tChamadas da página inicial",
+    "659\t24\tM\tPerguntas ao mundo",
+    "732\t16\tM\tVer a página inicial"
+   ]
+  },
+  "admin_arquivo_imagens-1440": {
+   "rota": "/admin/arquivo/imagens",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": null,
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": -2438,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "span",
+    "txt": "Korú · admin",
+    "fs": 26,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 6,
+    "left": 260,
+    "w": 49,
+    "h": 44,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": true
+   },
+   "niveis": [
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    24,
+    16
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": -2438,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": -2185,
+     "nGrupos": 5,
+     "minEntre": 48,
+     "maxDentro": 16,
+     "razao": 3,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 3434,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "-33\t16\tM\tEnviar imagem",
+    "114\t16b\tM\tManutenção",
+    "141\t16\tM\tA tela de quando o site está em manutenção.",
+    "179\t16\tM\tEnviar imagem",
+    "342\t24b\tM\tCapas e retratos",
+    "405\t16b\tM\tCapas dos textos",
+    "429\t16\tM\t34 capas · uma por parte da Bíblia, conto e capítulo",
+    "476\t16b\tM\tRetratos das personagens",
+    "501\t16\tM\t9 retratos · o que aparece na ficha de cada personagem",
+    "584\t24b\tM\tDescrições e prévia",
+    "633\t16\tM\tA descrição de cada imagem é lida para quem não enxerga. A prévia most",
+    "695\t16b\tM\tDescrições das imagens",
+    "760\t16\tM\tVer as imagens no site, como a leitora vê"
+   ]
+  },
+  "admin_arquivo_imagens_personagem-1440": {
+   "rota": "/admin/arquivo/imagens/personagem",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": null,
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": -2438,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "span",
+    "txt": "Korú · admin",
+    "fs": 26,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 6,
+    "left": 260,
+    "w": 49,
+    "h": 44,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": true
+   },
+   "niveis": [
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    24,
+    16
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": -2438,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": -2185,
+     "nGrupos": 5,
+     "minEntre": 48,
+     "maxDentro": 16,
+     "razao": 3,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 3434,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "-33\t16\tM\tEnviar imagem",
+    "114\t16b\tM\tManutenção",
+    "141\t16\tM\tA tela de quando o site está em manutenção.",
+    "179\t16\tM\tEnviar imagem",
+    "342\t24b\tM\tCapas e retratos",
+    "405\t16b\tM\tCapas dos textos",
+    "429\t16\tM\t34 capas · uma por parte da Bíblia, conto e capítulo",
+    "476\t16b\tM\tRetratos das personagens",
+    "501\t16\tM\t9 retratos · o que aparece na ficha de cada personagem",
+    "584\t24b\tM\tDescrições e prévia",
+    "633\t16\tM\tA descrição de cada imagem é lida para quem não enxerga. A prévia most",
+    "695\t16b\tM\tDescrições das imagens",
+    "760\t16\tM\tVer as imagens no site, como a leitora vê"
+   ]
+  },
+  "admin_arquivo_conversas-1440": {
+   "rota": "/admin/arquivo/conversas",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "24px",
+    "21px",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 24,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Perguntas ao mundo · Site · Admin · Korú",
+   "alturaPagina": 956,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16b\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tPerguntas ao mundo",
+    "386\t16\tM\t11 perguntas esperam sua aprovação. Toda pergunta chega oculta; aprove",
+    "480\t24\tM\tModeração chromium- mwvaebfo: o que guarda o Bomi Veh?",
+    "517\t16\tM\t1 de 11 esperando · chegou em 24 de nov., 15:09",
+    "555\t16b\tM\tResposta do mundo",
+    "582\t21\tM\tO mundo está em silêncio agora; sua pergunta ficou guardada.",
+    "635\t16\tM\tAprovar",
+    "635\t16\tM\tDeixar oculta e ver a próxima"
+   ]
+  },
+  "admin_arquivo_ao-vivo-1440": {
+   "rota": "/admin/arquivo/ao-vivo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    },
+    {
+     "txt": "Korú",
+     "fs": 160,
+     "top": 609,
+     "visivel": false
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 4,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 24,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "No site · Imagens · Site · Admin · Korú",
+   "alturaPagina": 5652,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16b\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tAs imagens no site",
+    "386\t16\tM\tO site como a leitora vê. Toque em Trocar imagem sobre o espaço que qu",
+    "463\t16b\tcF\tHome",
+    "463\t16\tcF\tLivro",
+    "463\t16\tcF\tContos",
+    "463\t16\tcF\tMundo",
+    "475\t16\tcF\tOutras telas"
+   ]
+  },
+  "admin_leitoras-1440": {
+   "rota": "/admin/leitoras",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Leitoras",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Leitoras",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Leitoras",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 208,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "48px",
+    "24px",
+    "16px",
+    "16px/b",
+    "13px",
+    "13px/b"
+   ],
+   "tamanhos": [
+    64,
+    48,
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 35,
+   "acimaDoH1": [],
+   "inversoes": [
+    "\"começaram uma história\"(y288) → \"43%\"(y236)",
+    "\"54 de 126 que entraram no site\"(y314) → \"de quem começou terminou\"(y288)",
+    "\"de quem começou terminou\"(y288) → \"50%\"(y236)",
+    "\"27 de 54 que começaram\"(y314) → \"voltaram (só contas)\"(y288)",
+    "\"voltaram (só contas)\"(y288) → \"9\"(y236)"
+   ],
+   "nInversoes": 5,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [
+    {
+     "l": "ol.flex.flex-col",
+     "n": 10,
+     "rotulo": "Obras"
+    }
+   ],
+   "genericos": [],
+   "titulo": "Leitoras · Admin · Korú",
+   "alturaPagina": 1990,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16b\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "96\t64\tM\tLeitoras",
+    "131\t16\tM\tHoje",
+    "131\t16\tM\t7 dias",
+    "131\t16\tM\t30 dias",
+    "288\t16b\tM\tcomeçaram uma história",
+    "236\t48\tM\t43%",
+    "314\t13\tM\t54 de 126 que entraram no site",
+    "288\t16b\tM\tde quem começou terminou",
+    "236\t48\tM\t50%",
+    "314\t13\tM\t27 de 54 que começaram",
+    "288\t16b\tM\tvoltaram (só contas)",
+    "236\t48\tM\t9",
+    "314\t13\tM\tvieram em mais de um dia",
+    "344\t13\tM\tSobre quem lê sem conta: por privacidade, elas recebem um código novo ",
+    "354\t13b\tM\tSobre quem lê sem conta:",
+    "475\t16b\tc\tQuem chegou ao fim, por obra",
+    "521\t13\tM\tBarra: de 0 a 100% de quem abriu. Toque numa obra para ver onde param.",
+    "517\t16\tM\tTaxa de fim",
+    "517\t16\tM\tAbertas",
+    "517\t16\tM\tOrdem do site",
+    "586\t16b\tM\tTemiku · Conto de Origem",
+    "585\t13\tM\tMaior taxa de fim",
+    "611\t13\tM\tConto · 12 de 21 que abriram",
+    "591\t24\tM\t57% chegaram ao fim. Ver onde param",
+    "655\t16b\tM\tManifesto",
+    "679\t13\tM\tBíblia · 19 de 38 que abriram",
+    "659\t24\tM\t50% chegaram ao fim. Ver onde param",
+    "722\t16b\tM\tAmara · Conto de Origem",
+    "747\t13\tM\tConto · 6 de 14 que abriram",
+    "727\t24\tM\t43% chegaram ao fim. Ver onde param",
+    "790\t16b\tM\tIntrodução · A Língua de Korú",
+    "814\t13\tM\tBíblia · 9 de 22 que abriram",
+    "794\t24\tM\t41% chegaram ao fim. Ver onde param",
+    "857\t16b\tM\tO que ela é",
+    "882\t13\tM\tLivro · capítulo 1 · 9 de 30 que abriram",
+    "862\t24\tM\t30% chegaram ao fim. Ver onde param"
+   ]
+  },
+  "admin_leitoras_contos_amara-1440": {
+   "rota": "/admin/leitoras/contos/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "top": 152,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara · Conto de Origem",
+     "fs": 64,
+     "top": 152,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara · Conto de Origem",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 152,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "16px",
+    "16px/b",
+    "13px"
+   ],
+   "tamanhos": [
+    64,
+    16,
+    13
+   ],
+   "nTextosMain": 26,
+   "acimaDoH1": [
+    "Leitoras (16px)"
+   ],
+   "inversoes": [
+    "\"Amara havia encostado a testa \"(y797) → \"2 pararam\"(y774)"
+   ],
+   "nInversoes": 1,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 3,
+     "minEntre": 48,
+     "maxDentro": 12,
+     "razao": 4,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Onde as leitoras param · Admin · Korú",
+   "alturaPagina": 1355,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16b\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "96\t16\tM\tLeitoras",
+    "152\t64\tM\tAmara · Conto de Origem",
+    "243\t16\tM\tLeituras nos últimos 7 dias.",
+    "321\t16b\tc\tDo começo ao fim",
+    "364\t13\tM\tPorcentagem de quem abriu a obra. A barra vai de 0 a 100%.",
+    "406\t16\tM\tAbriram",
+    "406\t16b\tM\t100%",
+    "409\t13\tM\t(14)",
+    "454\t16\tM\tComeçaram",
+    "454\t16b\tM\t79%",
+    "457\t13\tM\t(11)",
+    "502\t16\tM\tChegaram à metade",
+    "502\t16b\tM\t50%",
+    "505\t13\tM\t(7)",
+    "550\t16\tM\tTerminaram",
+    "550\t16b\tM\t43%",
+    "553\t13\tM\t(6)",
+    "598\t16\tM\tOuviram",
+    "598\t16b\tM\t14%",
+    "601\t13\tM\t(2)",
+    "690\t16b\tc\tOnde param",
+    "732\t13\tM\tOs 5 parágrafos onde mais leitoras pararam de ler, do maior para o men",
+    "774\t13\tM\tParágrafo 5 de 82",
+    "797\t16\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "774\t16b\tM\t2 pararam",
+    "858\t13\tM\tParágrafo 37 de 82",
+    "880\t16\tM\t(Para Amara, que havia passado a vida sendo alguém que recebia sem que",
+    "858\t16b\tM\t2 pararam"
+   ]
+  },
+  "admin_banners-1440": {
+   "rota": "/admin/banners",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Site",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Site",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Site",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 2,
+     "minEntre": 48,
+     "maxDentro": 48,
+     "razao": 1,
+     "semRotulo": 0
+    },
+    {
+     "cont": "div#banners.flex.scroll-mt-20.flex-col",
+     "top": 349,
+     "nGrupos": 5,
+     "minEntre": 48,
+     "maxDentro": 16,
+     "razao": 3,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Imagens · Site · Admin · Korú",
+   "alturaPagina": 3434,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16\tcF\tConexões",
+    "16\t16b\tcF\tSite",
+    "96\t64\tM\tSite",
+    "183\t16\tM\tO que a leitora vê além dos textos: as imagens, as frases do site e as",
+    "244\t16b\tc\tImagens",
+    "256\t16\tc\tTextos do site",
+    "256\t16\tc\tPerguntas ao mundo",
+    "255\t16b\tc\t11 esperando",
+    "349\t24b\tM\tPágina inicial",
+    "398\t16b\tM\tAbertura da home",
+    "424\t16\tM\tA imagem grande no topo da página inicial.",
+    "463\t16\tM\tEnviar imagem",
+    "610\t16b\tM\tCartão do Livro",
+    "636\t16\tM\tO cartão do Livro, na página inicial.",
+    "675\t16\tM\tEnviar imagem",
+    "822\t16b\tM\tCartão dos Contos",
+    "848\t16\tM\tO cartão dos Contos, na página inicial.",
+    "887\t16\tM\tEnviar imagem"
+   ]
+  },
+  "admin_conexoes-1440": {
+   "rota": "/admin/conexoes",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Conexões",
+    "fs": 64,
+    "top": 96,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Conexões",
+     "fs": 64,
+     "top": 96,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Conexões",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 96,
+    "left": 260,
+    "w": 920,
+    "h": 79,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "16px",
+    "16px/b",
+    "13px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    16,
+    13
+   ],
+   "nTextosMain": 19,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.flex.flex-col.gap-8",
+     "top": 96,
+     "nGrupos": 3,
+     "minEntre": 48,
+     "maxDentro": 24,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 12,
+     "rotulo": ""
+    },
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 9,
+     "rotulo": ""
+    },
+    {
+     "l": "ul.grid.grid-cols-2.gap-x-3",
+     "n": 13,
+     "rotulo": ""
+    }
+   ],
+   "genericos": [],
+   "titulo": "Conexões · Admin · Korú",
+   "alturaPagina": 2120,
+   "textos": [
+    "6\t26\tcF\tKorú · admin",
+    "16\t16\tcF\tEscrever",
+    "16\t16\tcF\tLeitoras",
+    "16\t16b\tcF\tConexões",
+    "16\t16\tcF\tSite",
+    "96\t64\tM\tConexões",
+    "183\t16\tM\tPor onde o Korú sai do site: o estado de cada canal e o que dá para fa",
+    "284\t16b\tc\tEstado dos canais",
+    "326\t13\tM\tLigado: funciona sozinho. Manual: o site prepara, você posta. Não liga",
+    "386\t16b\tM\tInstagram",
+    "411\t13\tM\tVocê posta; o site gera a peça pronta e o link marcado.",
+    "396\t13\tM\tManual",
+    "454\t16b\tM\tSubstack",
+    "478\t13\tM\tVocê cola; o site prepara o texto limpo e o link marcado.",
+    "463\t13\tM\tManual",
+    "522\t16b\tM\tNewsletter própria",
+    "546\t13\tM\tNão existe hoje. O Substack já faz o papel de newsletter.",
+    "531\t13\tM\tNão ligado",
+    "589\t16b\tM\tWhatsApp e outros links",
+    "614\t13\tM\tVocê compartilha; a prévia com a capa aparece sozinha.",
+    "598\t13\tM\tManual",
+    "701\t16b\tc\tDivulgar uma obra",
+    "755\t13\tM\tManifesto",
+    "777\t24\tM\tManifesto",
+    "835\t16\tM\tCopiar peça",
+    "835\t16\tM\tBaixar feed, story e link"
+   ]
+  }
+ }
+}

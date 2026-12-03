@@ -1,0 +1,690 @@
+{
+ "data": "2026-11-24T19:10:04.873Z",
+ "rodada": "R6 revisor R4",
+ "res": [
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "cpl": [
+    35,
+    36,
+    35,
+    35,
+    40,
+    39,
+    42,
+    45,
+    42,
+    40
+   ],
+   "cplMin": 35,
+   "cplMax": 45,
+   "colW": 354,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 154,
+    "colX": [
+     18,
+     372
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.0001,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 390,
+   "rota": "/contos/amara",
+   "cpl": [
+    36,
+    41,
+    34,
+    37,
+    43,
+    43,
+    38,
+    35,
+    39,
+    39
+   ],
+   "cplMin": 34,
+   "cplMax": 43,
+   "colW": 354,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 154,
+    "colX": [
+     18,
+     372
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.0001,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    30,
+    42,
+    46,
+    49
+   ],
+   "cplMin": 30,
+   "cplMax": 49,
+   "colW": 354,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 154,
+    "colX": [
+     18,
+     372
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.0001,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 390,
+   "rota": "/mundo",
+   "cpl": [
+    40,
+    40,
+    46,
+    37,
+    38,
+    45,
+    43,
+    42,
+    38,
+    37
+   ],
+   "cplMin": 37,
+   "cplMax": 46,
+   "colW": 354,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 188,
+    "colX": [
+     18,
+     372
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.0001,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 768,
+   "rota": "/livro/01",
+   "cpl": [
+    53,
+    64,
+    57,
+    67,
+    71,
+    83,
+    69,
+    80,
+    79,
+    76
+   ],
+   "cplMin": 53,
+   "cplMax": 83,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 342,
+    "colX": [
+     48,
+     720
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.3599,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 768,
+   "rota": "/contos/amara",
+   "cpl": [
+    61,
+    70,
+    63,
+    62,
+    66,
+    74,
+    64,
+    61,
+    83,
+    65
+   ],
+   "cplMin": 61,
+   "cplMax": 83,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 342,
+    "colX": [
+     48,
+     720
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.3599,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    49,
+    65,
+    68,
+    63
+   ],
+   "cplMin": 49,
+   "cplMax": 68,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 342,
+    "colX": [
+     48,
+     720
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.3599,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 768,
+   "rota": "/mundo",
+   "cpl": [
+    74,
+    63,
+    73,
+    69,
+    84,
+    80,
+    72,
+    65,
+    84,
+    69
+   ],
+   "cplMin": 63,
+   "cplMax": 84,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 378,
+    "colX": [
+     48,
+     720
+    ],
+    "ctrlY": 777
+   },
+   "minFs": 12.3599,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/01",
+   "cpl": [
+    53,
+    64,
+    57,
+    57,
+    71,
+    64,
+    69,
+    80,
+    65,
+    76
+   ],
+   "cplMin": 53,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 470,
+    "colX": [
+     176,
+     848
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.6036,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/amara",
+   "cpl": [
+    61,
+    70,
+    53,
+    62,
+    66,
+    74,
+    64,
+    55,
+    64,
+    65
+   ],
+   "cplMin": 53,
+   "cplMax": 74,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 470,
+    "colX": [
+     176,
+     848
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.6036,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    49,
+    65,
+    68,
+    63
+   ],
+   "cplMin": 49,
+   "cplMax": 68,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 470,
+    "colX": [
+     176,
+     848
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.6036,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1024,
+   "rota": "/mundo",
+   "cpl": [
+    74,
+    63,
+    73,
+    69,
+    84,
+    80,
+    72,
+    65,
+    84,
+    69
+   ],
+   "cplMin": 63,
+   "cplMax": 84,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 506,
+    "colX": [
+     176,
+     848
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.6036,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1280,
+   "rota": "/livro/01",
+   "cpl": [
+    53,
+    56,
+    52,
+    57,
+    71,
+    64,
+    69,
+    80,
+    65,
+    76
+   ],
+   "cplMin": 52,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 598,
+    "colX": [
+     304,
+     976
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.8474,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 1280,
+   "rota": "/contos/amara",
+   "cpl": [
+    52,
+    70,
+    58,
+    62,
+    66,
+    63,
+    58,
+    55,
+    64,
+    60
+   ],
+   "cplMin": 52,
+   "cplMax": 70,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 598,
+    "colX": [
+     304,
+     976
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.8474,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 1280,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    49,
+    65,
+    68,
+    63
+   ],
+   "cplMin": 49,
+   "cplMax": 68,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 598,
+    "colX": [
+     304,
+     976
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.8474,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1280,
+   "rota": "/mundo",
+   "cpl": [
+    74,
+    63,
+    73,
+    69,
+    60,
+    80,
+    72,
+    65,
+    60,
+    69
+   ],
+   "cplMin": 60,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 635,
+    "colX": [
+     304,
+     976
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.8474,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "cpl": [
+    53,
+    56,
+    52,
+    57,
+    71,
+    64,
+    69,
+    80,
+    65,
+    76
+   ],
+   "cplMin": 52,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 678,
+    "colX": [
+     384,
+     1056
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.9997,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/amara",
+   "cpl": [
+    52,
+    70,
+    53,
+    55,
+    66,
+    63,
+    58,
+    55,
+    64,
+    60
+   ],
+   "cplMin": 52,
+   "cplMax": 70,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 678,
+    "colX": [
+     384,
+     1056
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.9997,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    45,
+    65,
+    68,
+    63
+   ],
+   "cplMin": 45,
+   "cplMax": 68,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 678,
+    "colX": [
+     384,
+     1056
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.9997,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1440,
+   "rota": "/mundo",
+   "cpl": [
+    58,
+    63,
+    73,
+    69,
+    60,
+    80,
+    72,
+    65,
+    60,
+    69
+   ],
+   "cplMin": 58,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 715,
+    "colX": [
+     384,
+     1056
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 12.9997,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1920,
+   "rota": "/livro/01",
+   "cpl": [
+    53,
+    56,
+    52,
+    57,
+    71,
+    64,
+    69,
+    80,
+    65,
+    76
+   ],
+   "cplMin": 52,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 918,
+    "colX": [
+     624,
+     1296
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 13,
+   "minEl": "SPAN Capítulo I"
+  },
+  {
+   "w": 1920,
+   "rota": "/contos/amara",
+   "cpl": [
+    52,
+    70,
+    53,
+    55,
+    66,
+    63,
+    58,
+    55,
+    64,
+    60
+   ],
+   "cplMin": 52,
+   "cplMax": 70,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 918,
+    "colX": [
+     624,
+     1296
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 13,
+   "minEl": "SPAN Conto de Origem"
+  },
+  {
+   "w": 1920,
+   "rota": "/biblia/parte-01",
+   "cpl": [
+    45,
+    65,
+    68,
+    63
+   ],
+   "cplMin": 45,
+   "cplMax": 68,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 918,
+    "colX": [
+     624,
+     1296
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 13,
+   "minEl": "SPAN Bíblia do Mundo"
+  },
+  {
+   "w": 1920,
+   "rota": "/mundo",
+   "cpl": [
+    58,
+    63,
+    73,
+    69,
+    60,
+    80,
+    72,
+    65,
+    60,
+    69
+   ],
+   "cplMin": 58,
+   "cplMax": 80,
+   "colW": 672,
+   "dist": {
+    "dx": 0,
+    "ctrlX": 955,
+    "colX": [
+     624,
+     1296
+    ],
+    "ctrlY": 833
+   },
+   "minFs": 13,
+   "minEl": "SPAN Bíblia do Mundo"
+  }
+ ]
+}

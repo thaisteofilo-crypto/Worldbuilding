@@ -1,6 +1,6 @@
 import { permanentRedirect } from "next/navigation"
 
-/* Banners agora mora na própria tela de Arquivo (IDV-06: troca em 3 toques). */
-export default function BannersPage() {
-  permanentRedirect("/admin/arquivo#banners")
+/* Os banners moram na aba Imagens de Site (R6: um só lugar para trocar imagens). */
+export default function BannersAntigo() {
+  permanentRedirect("/admin/arquivo/imagens")
 }

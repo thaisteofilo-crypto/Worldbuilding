@@ -33,6 +33,8 @@ export interface TextoAdmin {
   cores: readonly [string, string]
   /** Faz parte do catálogo canônico (livro, contos, bíblia em content/). */
   canonico: boolean
+  /** Posição na ordem canônica da seção (plano de lançamento); criados no admin vão para o fim. */
+  ordem?: number
 }
 
 export type Resultado<T = undefined> = { ok: true; valor: T } | { ok: false; erro: string }
@@ -67,6 +69,7 @@ function deObra(o: Obra & { estado: EstadoEditorial; publicarEm: string | null }
     caminho: o.caminho,
     cores: o.cores,
     canonico: true,
+    ordem: o.ordem,
   }
 }
 
@@ -86,6 +89,7 @@ function deCriado(slug: string): TextoAdmin | null {
     caminho: caminhoNovo(c.tipo, nome),
     cores: c.tipo === "biblia" ? CORES_OBRA.biblia : c.tipo === "conto" ? CORES_OBRA.mundo : CORES_OBRA.livro,
     canonico: false,
+    ordem: 1000,
   }
 }
 

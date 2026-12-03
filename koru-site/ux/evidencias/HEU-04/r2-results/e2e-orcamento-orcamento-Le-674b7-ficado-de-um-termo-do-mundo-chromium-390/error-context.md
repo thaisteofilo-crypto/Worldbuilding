@@ -1,0 +1,683 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: e2e\orcamento\orcamento.spec.ts >> Leitora >> 8 · significado de um termo do mundo
+- Location: tests\e2e\orcamento\orcamento.spec.ts:235:7
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic:
+  - link [aria-hidden]:
+    - /url: "#conteudo"
+    - text: Pular para o texto
+  - banner [aria-hidden]:
+    - generic:
+      - generic:
+        - button:
+          - generic: Menu
+      - link:
+        - /url: /
+        - text: Korú
+        - generic: · início
+      - generic:
+        - link:
+          - /url: /entrar
+          - generic: Entrar
+  - main [aria-hidden]:
+    - generic:
+      - article:
+        - generic:
+          - paragraph:
+            - generic: Bíblia
+          - heading [level=1]: Personagens · Quem Habita
+          - paragraph: Bíblia do Mundo
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph:
+                  - emphasis:
+                    - text: Fichas das instâncias nomeadas do elenco. Morfologia geral por espécie (
+                    - button [expanded]: Azuri
+                    - text: ","
+                    - button: Onkweri
+                    - text: ","
+                    - button: Ariku
+                    - text: ","
+                    - button: Ubomi-chi
+                    - text: ) está em
+                    - link:
+                      - /url: /biblia/parte-04
+                      - text: Parte 4, Criaturas
+                    - text: . Aqui, apenas traços específicos de cada personagem.
+                - heading [level=2]: TEMIKU
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Swahili/Korú,
+                  - button: Temi
+                  - text: = meu, que me pertence + ku = estado permanente.
+                  - emphasis: Aquela que finalmente se pertence.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Híbrida (Azuri + Onkweri). Única de seu tipo.
+                - paragraph:
+                  - strong: "Estrutura base:"
+                  - text: Onkweri (baixa, densa, escura) com veias de luz Azuri (azul-fria, responsiva à emoção).
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "ORIGEM:"
+                - paragraph:
+                  - button: Temiku
+                  - text: não nasceu biologicamente. Não tem pais no sentido que qualquer criatura de Korú entenderia.
+                - paragraph:
+                  - button: Amara
+                  - text: se dissolveu no
+                  - button: Rimba Ngozi
+                  - text: . Enquanto a memória Onkweri descia ao
+                  - button: Bomi Veh
+                  - text: pelo processo padrão,
+                  - button: Oruku
+                  - text: permanecia presente, sua
+                  - button: Luz Limiar
+                  - text: "saturara aquele ponto do solo por ciclos. O solo recebeu as duas frequências ao mesmo tempo: memória solidificada de Onkweri em dissolução + frequência de Luz Limiar de Azuri. Combinação sem precedente no sistema."
+                - paragraph: Em vez de arquivar, o Bomi Veh coagulou com a frequência Azuri já embutida. Temiku emergiu após a dissolução completa de Amara, no exato momento em que o limiar expulsou Oruku.
+                - paragraph:
+                  - strong: "Implicações físicas:"
+                - list:
+                  - listitem: Ela não tem origem de lugar da forma que Onkweri têm. Tem origem de evento.
+                  - listitem: O círculo azul-frio no Bomi Veh onde Amara se dissolveu é o excesso de material que não coagulou em Temiku. É a única marca física de Oruku no mundo.
+                  - listitem: A luz azul-fria nas suas veias é a frequência de Oruku, não herança emocional. Frequência física, herdada de como ela emergiu.
+                  - listitem: Se Oruku nunca tivesse permanecido, Amara teria se dissolvido normalmente. Temiku não existiria.
+                - paragraph:
+                  - emphasis:
+                    - text: "Mecânica ecológica do Bomi Veh e da saturação de frequência mista: → Ver"
+                    - link:
+                      - /url: /biblia/parte-03
+                      - text: Parte 3, Ecossistema
+                    - text: .
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Tamanho
+                        - cell: Descrição Alta para padrões Onkweri, menor que Azuri adulto
+                      - row:
+                        - cell: Corpo
+                        - cell: "Descrição Estrutura Onkweri: compacto, denso, perto do chão"
+                      - row:
+                        - cell: Textura base
+                        - cell: Descrição Marrom-carvão com textura de terra estratificada (herança Onkweri)
+                      - row:
+                        - cell: Veias
+                        - cell: Descrição Azul-gelo, ramificadas, visíveis sob a pele, acendem com intensidade emocional
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Pequenos, ainda crescendo, menores que Azuri adulto, mais finos que Onkweri médio
+                      - row:
+                        - cell: Marcas de Isilo-Ori
+                        - cell: Descrição Não tem, não foi eleita. Mas tem a luz nas veias por herança
+                - paragraph:
+                  - strong: "Paleta:"
+                - list:
+                  - listitem: "Base: marrom-carvão"
+                  - listitem: "Veias em repouso: invisíveis ou tênues"
+                  - listitem: "Veias ativadas: azul-gelo intenso"
+                  - listitem: "Estado emocional máximo: branco-frio (luz Azuri acesa ao máximo)"
+                - paragraph:
+                  - strong: "Por que a luz é azul-fria, não dourada:"
+                  - text: ela carrega a frequência de Oruku, um Azuri em estado de "passagem presa". A cor não é herança sentimental. É herança física de frequência.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "FÍSICA ESPECÍFICA, O EQUILÍBRIO INSTÁVEL:"
+                - paragraph: Temiku é metade Onkweri. A Luz Limiar que a constitui como Azuri dissolve lentamente a parte Onkweri, o mesmo processo que matou Amara, mas em escala autocontida.
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Estado da luz
+                        - columnheader: Efeito na parte Onkweri
+                        - columnheader: Efeito na parte Azuri
+                    - rowgroup:
+                      - row:
+                        - cell: Apagada/baixa
+                        - cell: Efeito na parte Onkweri Dissolução quase nula
+                        - cell: Efeito na parte Azuri Parte Onkweri endurece, perde flexibilidade, fica mais densa
+                      - row:
+                        - cell: Baixa por tempo longo
+                        - cell: Efeito na parte Onkweri Endurecimento progressivo
+                        - cell: Efeito na parte Azuri Capacidade de tradução reduzida
+                      - row:
+                        - cell: Acesa com intensidade
+                        - cell: Efeito na parte Onkweri Dissolução acelera
+                        - cell: Efeito na parte Azuri Perde fragmentos de memória (mais recentes primeiro)
+                      - row:
+                        - cell: Máxima intensidade
+                        - cell: Efeito na parte Onkweri Dissolução rápida, fragmentos físicos perdidos
+                        - cell: Efeito na parte Azuri Capacidade máxima de tradução
+                - paragraph:
+                  - strong: "Implicação de comportamento:"
+                  - text: o que o mundo lê como frieza é sobrevivência. Ela aprendeu a manter a intensidade da luz no mínimo viável. Desde pequena sente formigamento nas partes Onkweri do corpo quando a luz acende involuntariamente.
+                - paragraph:
+                  - strong: "Evento do Capítulo VI:"
+                  - text: "ao oferecer memórias emocionais intensas para os Ubomi-chi, Temiku deliberadamente acendeu a luz ao máximo, acelerando a auto-dissolução para liberar memória-energia. A perda não é apenas emocional: ela perdeu fragmento físico da parte Onkweri de si mesma."
+                - heading [level=2]: AMARA
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Igbo, graça imortal.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Onkweri. Dissolvida.
+                - paragraph:
+                  - strong: "Aparece em:"
+                  - text: flashbacks, referências. Nunca presente no tempo narrativo.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Postura
+                        - cell: Descrição Sempre levemente inclinada para a frente, como se estivesse escutando
+                      - row:
+                        - cell: Corpo
+                        - cell: Descrição Onkweri padrão, marrom-terra rica, textura densa
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Médios, densos, sem curvatura extrema
+                      - row:
+                        - cell: Textura
+                        - cell: Descrição Verde-musgo visível nas bordas, Onkweri que passou muito tempo próxima de Ariku
+                      - row:
+                        - cell: Luz própria
+                        - cell: Descrição Ausente, o que a tornava visualmente receptiva, como superfície que absorve
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: marrom-terra rico, verde-musgo, ausência de luz própria.
+                - paragraph:
+                  - strong: "Estado no Bomi Veh:"
+                  - text: o círculo azul-frio onde se dissolveu é a única marca física da existência de Oruku. O Bomi Veh ali não sabe onde arquivar a frequência mista (Onkweri + Azuri). Ficou azul, esperando.
+                - heading [level=2]: ORUKU
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Yoruba,
+                  - button: Oru
+                  - text: = luz/calor + ku = permanência.
+                  - emphasis: A luz que decidiu ficar.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: "Azuri. Estado atual: exílio, \"passagem presa\"."
+                - paragraph:
+                  - strong: "Aparece em:"
+                  - text: nunca visualmente. Está em tudo como ausência.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "Estado físico atual:"
+                - paragraph:
+                  - text: Oruku não é um Azuri funcional. É uma frequência sem receptor, expulso do limiar por ter escolhido um lado, sem conseguir traduzir (função Azuri) ou ter memória solidificada (natureza Onkweri). Existe como anomalia no
+                  - button: Akwu
+                  - text: . As Ariku mais velhas (
+                  - button: Orike
+                  - text: ) sentem sua frequência mas não conseguem localizá-la.
+                - paragraph:
+                  - strong: "Para ilustrações:"
+                  - text: Oruku nunca aparece. O que aparece é o rastro, a cor azul-fria que persiste onde ele esteve. O Bomi Veh do círculo onde Amara se dissolveu. A frequência nas veias de Temiku.
+                - paragraph:
+                  - emphasis: "Nota de design:"
+                  - text: "se Oruku for representado visualmente em material de referência (não na narrativa), a proposta é um Azuri cujos contornos são indefinidos, como se o halo que define os Azuri estivesse se fragmentando, perdendo coesão. Paleta: azul-frio ao invés do branco-amarelado dos Azuri funcionais."
+                - heading [level=2]: OBARU
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Igbo, Oba = soberano + ru = que pondera.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Onkweri.
+                  - button: Ima-Kwe
+                  - text: . Aliado relutante.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Tamanho
+                        - cell: Descrição Grande para Onkweri, meia vida, muito acumulado
+                      - row:
+                        - cell: Corpo
+                        - cell: Descrição Denso, pesado, estratificação de memória visível como geologia, camadas múltiplas
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Largos e pesados, curvados com peso, não crescem mais, chegaram ao ponto máximo
+                      - row:
+                        - cell: Postura
+                        - cell: Descrição Fechada, ombros levemente contraídos, cabeça baixa mas não submissa. Postura de quem analisa antes de se abrir
+                      - row:
+                        - cell: Textura
+                        - cell: Descrição Carvão-escuro denso, sem variação de cor, nenhuma herança de lugar específico visível
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: carvão-escuro, marrom-antigo, sem luz. A densidade visual é a caracterização.
+                - heading [level=2]: KEMDI
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Igbo, o meu que existe.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Onkweri.
+                  - button: Isilo-Ori
+                  - text: jovem. Aliada.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Tamanho
+                        - cell: Descrição Jovem, 16 ciclos
+                      - row:
+                        - cell: Corpo
+                        - cell: Descrição Onkweri jovem, pouca estratificação ainda, poucas camadas acumuladas
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Finos, em crescimento ativo, mais eretos que curvados
+                      - row:
+                        - cell: Marcas de eleição
+                        - cell:
+                          - text: Descrição Luz fria na
+                          - strong: testa
+                          - text: e nas
+                          - strong: bordas dos olhos
+                          - text: ", resultado do toque de eleição fronte a fronte"
+                      - row:
+                        - cell: Textura
+                        - cell: Descrição Marrom-jovem, menos densa que Onkweri adultos
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: marrom-jovem + lilás-frio nas marcas de eleição (testa e bordas dos olhos).
+                - paragraph:
+                  - strong:
+                    - text: Nota sobre o toque de eleição de
+                    - button: Kemdi
+                    - text: ":"
+                  - text: o evento ocorreu fronte a fronte, com as duas declarações. As marcas lilás-frias na testa e nas bordas dos olhos são o registro constitutivo.
+                  - emphasis:
+                    - text: Mecânica completa em
+                    - link:
+                      - /url: /biblia/parte-06
+                      - text: Parte 6, Regra 10
+                    - text: .
+                - heading [level=2]: BEKU
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Edo (Nigéria), aquele que separa.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Onkweri.
+                  - button: Orime
+                  - text: de
+                  - button: Orunjó
+                  - text: . Antagonista.
+                - paragraph:
+                  - strong: "Projeto que lidera:"
+                  - text: tentativa de forçar o teto do Akwu ao estado Oru permanente (
+                  - strong:
+                    - button: Mwanga-ji
+                  - text: ). A mecânica, consequências ecológicas e contraste com a extração sustentável estão em
+                  - link:
+                    - /url: /biblia/parte-03
+                    - text: Parte 3, Ecossistema
+                  - text: .
+                  - button: Beku
+                  - text: não é vilão por natureza; é a encarnação política de querer conter o custo do ciclo.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Tamanho
+                        - cell: Descrição Grande, o mais velho do elenco ativo
+                      - row:
+                        - cell: Corpo
+                        - cell: Descrição Máxima densidade, décadas de liderança acumuladas
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Monumentais, largos, com peso visível, os maiores do elenco
+                      - row:
+                        - cell: Postura
+                        - cell: Descrição Fechada e arquitetônica, como estrutura projetada para não ceder
+                      - row:
+                        - cell: Textura
+                        - cell: Descrição Carvão-denso, sem variação de cor
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: carvão-denso, sem luz, formas que parecem paredes, porque são, metaforicamente.
+                - paragraph:
+                  - strong: "A ferida de design:"
+                  - text: Kemi (sua filha) entrou nas
+                  - button: Jobi-Koro
+                  - text: durante o Asa
+                  - button: Temu
+                  - text: sem mediação. A ressonância das ruínas sobrescreveu parte da memória constitutiva. Kemi voltou viva mas sem reconhecer o pai. Memória sobrescrita em Onkweri não volta. Beku cuidou dela por quinze ciclos. Ela nunca voltou.
+                - paragraph:
+                  - strong: "Nota:"
+                  - text: Beku sabe que o ambiente respondeu com a lógica do que foi violado. Nunca chamou de punição. Chamou de crueldade de design.
+                - heading [level=2]: TEMI
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Yoruba, aquilo que é meu, dito como afirmação de existência.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Onkweri. Nômade. Apoio.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Corpo
+                        - cell: Descrição Onkweri com substância levemente mais dispersa, nomadismo distribui memória por muitos lugares
+                      - row:
+                        - cell: Textura
+                        - cell: Descrição Menos estratificação que Onkweri de cidade, memória mais distribuída, menos concentrada
+                      - row:
+                        - cell: Chifres
+                        - cell: Descrição Menores e mais flexíveis que a média Onkweri, menos formais
+                      - row:
+                        - cell: Postura
+                        - cell: Descrição Fluida para um Onkweri, movimento mais leve que o padrão
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: marrom-terra mais claro, tons de campo aberto, menos estratificação concentrada, mais mistura de lugares.
+                - heading [level=2]: ORIKE
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: Yoruba Ori = destino + Igbo Kwe = que abre.
+                  - emphasis: O destino que abre caminho.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: Ariku. A mais antiga do Rimba Ngozi.
+                - paragraph:
+                  - strong: Não é ilustrada como personagem, é ilustrada como lugar habitado.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Tamanho
+                        - cell: Descrição A maior coluna do Rimba Ngozi, proporções que não correspondem a nenhuma medida disponível
+                      - row:
+                        - cell: Tronco
+                        - cell: Descrição Carvão-denso, quase negro. Casca com camadas de séculos acumuladas, rachaduras profundas
+                      - row:
+                        - cell: Interior
+                        - cell: Descrição Vermelho-sangue visível nos galhos mais velhos que racham com o peso dos ciclos
+                      - row:
+                        - cell: Raízes
+                        - cell: Descrição Emergem como estrutura arquitetônica, raízes superficiais com extensão de metros
+                      - row:
+                        - cell: Galhos superiores
+                        - cell: Descrição Retorcidos, geométricos, densos, a cobertura de Orike cria seu próprio microclima
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: carvão-negro, vermelho-escuro intenso nas rachaduras, verde-musgo denso nas raízes.
+                - paragraph:
+                  - strong: "Para ilustrações:"
+                  - text: Orike é o fundo de cena, não o sujeito. A câmera olha para Orike a partir das criaturas que se aproximam. Ela nunca cabe inteira no frame, há sempre mais dela fora do quadro.
+                - paragraph:
+                  - emphasis: "Características de design:"
+                - list:
+                  - listitem:
+                    - strong: As rachaduras são mais profundas que em outras Ariku
+                    - text: ", o vermelho interno é mais visível e mais intenso."
+                  - listitem:
+                    - strong: As raízes superficiais
+                    - text: criam um labirinto no nível do chão, Temiku encosta a testa numa dessas raízes, não no tronco principal.
+                  - listitem:
+                    - strong: O Bomi Veh ao redor
+                    - text: é o mais rico da floresta, Ubomi-chi de Orike têm memória da Era I.
+                  - listitem:
+                    - strong:
+                      - text: O
+                      - button: Zoeji
+                      - text: é mais denso aqui
+                    - text: ", vazamentos acontecem sem contato físico no raio de Orike."
+                - heading [level=2]: KAIRO
+                - paragraph:
+                  - strong: "Etimologia:"
+                  - text: nome registrado como ocorrência, não como composição de raízes Korú.
+                  - button: Kairo
+                  - text: não foi nomeada pelo mundo. Não há radical Yoruba, Igbo, Swahili ou Bambara associado.
+                - paragraph:
+                  - strong: "Espécie:"
+                  - text: humana. Biológica (carbono, água, respiração). Bípede.
+                - paragraph:
+                  - strong: "Era de ocorrência:"
+                  - text: Era VI. Primeira instância documentada de ser humano em Korú.
+                - paragraph:
+                  - strong: "Status:"
+                  - text: viva, localizável. Vagueia pelo Rimba Ngozi. Sem destinatário para a memória que deposita.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "ORIGEM:"
+                - paragraph: Kairo não emergiu do Bomi Veh nem foi gerada por acordo fundador. Atravessou o teto do Akwu pela fratura que marcou o fim da Era V e o início da Era VI (costura solta sobre o Rimba Ngozi, gerada pela reverberação cosmológica da restauração do Bomi Veh por Temiku). Matéria externa entrou sem declaração; o sistema não registrou frequência de entrada.
+                - paragraph:
+                  - strong: "Implicações do modo de entrada:"
+                - list:
+                  - listitem:
+                    - text: É a primeira criatura viva em Korú cuja origem está
+                    - strong: fora do Akwu
+                    - text: .
+                  - listitem: Tem origem de passagem, não de lugar (como Onkweri) nem de evento (como Temiku).
+                  - listitem: O acordo fundador não prevê entrada externa. Kairo existe como instância para a qual o mundo não tem protocolo.
+                - paragraph:
+                  - emphasis:
+                    - text: Ver
+                    - link:
+                      - /url: /biblia/parte-08
+                      - text: Parte 8, Era VI
+                    - text: para o evento cosmológico da ruptura.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "MORFOLOGIA DETALHADA:"
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Atributo
+                        - columnheader: Descrição
+                    - rowgroup:
+                      - row:
+                        - cell: Postura
+                        - cell: Descrição Bípede, ereta
+                      - row:
+                        - cell: Membros superiores
+                        - cell:
+                          - text: Descrição Braços com mãos de cinco dedos. Palmas com linhas.
+                          - strong: Única criatura do elenco com palmas.
+                      - row:
+                        - cell: Pele
+                        - cell: Descrição Lisa, sem chifres, sem cascos, sem estratificação. Suscetível à luz Oru pleno sem mediação das Ariku (queimadura direta)
+                      - row:
+                        - cell: Fronte
+                        - cell: Descrição Sem chifres, sem marca de Isilo-Ori possível. Fronte lisa, não funcional para contato de transmissão
+                      - row:
+                        - cell: Locomoção
+                        - cell: Descrição Dois pés com pressão concentrada em superfície pequena, contato com o solo distinto do casco distribuído
+                      - row:
+                        - cell: Luz própria
+                        - cell: Descrição Ausente. Sem Luz Limiar, sem fosforescência, sem herança de frequência
+                - paragraph:
+                  - strong: "Paleta:"
+                  - text: "pele em tons que não correspondem a nenhuma paleta do Akwu. Referência de contraste: próxima ao bege-areia seca, sem a densidade de carvão dos Onkweri nem o branco-lilás translúcido dos Azuri."
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "PROPRIEDADE COSMOLÓGICA ÚNICA:"
+                - paragraph:
+                  - text: Kairo é
+                  - strong: não-leitura pelo sistema.
+                  - text: O Akwu não tem protocolo para processar sua presença.
+                - region:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Interação
+                        - columnheader: Resposta do sistema
+                    - rowgroup:
+                      - row:
+                        - cell: Rastro no Bomi Veh ao pisar
+                        - cell:
+                          - text: Resposta do sistema Lilás volta ao padrão habitual em minutos.
+                          - strong: Não deixa pegadas duradouras.
+                      - row:
+                        - cell: Contato de palma com o solo
+                        - cell:
+                          - text: Resposta do sistema Bomi Veh fica
+                          - strong: cinza neutro
+                          - text: no formato exato da palma. Não é preto (Ubomi-chi não morreu) nem saturado sem rota (ciclo não travou). É
+                          - strong: "não-categoria:"
+                          - text: solo que tentou ler e não conseguiu.
+                      - row:
+                        - cell: Emissão de Zoeji
+                        - cell: Resposta do sistema Nenhuma. O tempo espiral não a registra.
+                      - row:
+                        - cell: Contato com Ariku pela testa
+                        - cell: Resposta do sistema Impossível. Fronte sem frequência compatível. Ariku não recebe.
+                      - row:
+                        - cell: Contato com Azuri
+                        - cell: Resposta do sistema Não dissolve (Regra 08 inoperante). Sem substrato reconhecível, o mecanismo de dissolução não inicia.
+                      - row:
+                        - cell: Toque de eleição
+                        - cell: Resposta do sistema Impossível (Regra 10 inoperante). Sem frequência emissiva a ajustar.
+                      - row:
+                        - cell: Comunicação possível
+                        - cell:
+                          - text: Resposta do sistema Apenas via
+                          - strong: Fala-Fora
+                          - text: com Azuri (voz atravessando o ar, sem transmissão pela testa).
+                      - row:
+                        - cell: Memória
+                        - cell:
+                          - text: Resposta do sistema
+                          - strong: Esquece.
+                          - text: Memória humana apaga com o tempo. Única criatura de Korú que perde registro por atrito temporal, não por dissolução nem sobrescrição.
+                      - row:
+                        - cell: Morte (quando ocorrer)
+                        - cell: Resposta do sistema Nada será processado nem registrado. Sem Bomi Veh que digira, sem Ariku que arquive, sem Azuri que traduza. Dissolução de sentido, não de matéria.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "SUSTENTO:"
+                - paragraph:
+                  - text: Kairo sobrevive de
+                  - button: Kanda
+                  - text: cru (frutos e raízes que podem ser ingeridos sem preparo) encontrados no Rimba Ngozi. Não absorve frequência do Bomi Veh como os Onkweri; depende de matéria biológica convencional.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "RELAÇÕES:"
+                - list:
+                  - listitem:
+                    - strong: "Com Temiku:"
+                    - text: contraponto simétrico. Temiku = excesso de memória (dissolve por acúmulo de Luz Limiar sobre base Onkweri). Kairo = ausência de memória (passa sem marcar). As duas existem como evidência de que o acordo tem bordas.
+                  - listitem:
+                    - strong: "Com o Akwu:"
+                    - text: o sistema não a rejeita (não tem protocolo para rejeitar o que não lê) nem a sustenta no tempo longo. Permanência temporária por física, não por decisão.
+                  - listitem:
+                    - strong: "Com os Azuri:"
+                    - text: único canal de comunicação possível é Fala-Fora. Sem troca por testa, sem eleição.
+                - separator [aria-hidden]
+                - paragraph:
+                  - strong: "FUNÇÃO NARRATIVA:"
+                - paragraph: Kairo é o primeiro sinal da Era VI. Símbolo da chegada do que o mundo ainda não aprendeu a integrar. Onde Temiku prova que o acordo tem buracos processáveis, Kairo prova que há entradas que o acordo sequer tenta processar.
+                - paragraph:
+                  - emphasis:
+                    - text: Para o caso do 6º estado do Bomi Veh (Saturado sem rota, categoria geral reconhecida após a restauração da Era V), ver
+                    - link:
+                      - /url: /biblia/parte-03
+                      - text: Parte 3
+                    - text: ". O cinza neutro sob a palma de Kairo é estado distinto: não-categoria, não instância de 4º/5º estado."
+          - region:
+            - generic:
+              - generic:
+                - paragraph: Fim desta parte.
+                - link:
+                  - /url: /biblia/parte-06
+                  - text: "Próximo: Regras · Os 13 Acordos"
+                - link:
+                  - /url: /mundo#biblia
+                  - text: Voltar ao índice
+          - generic:
+            - button:
+              - generic: Sumário
+            - button
+  - contentinfo [aria-hidden]:
+    - generic:
+      - link:
+        - /url: /
+        - text: Korú
+      - paragraph: Um mundo cuja física é baseada em memória.
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - generic [ref=e9]:
+      - text: Compiling
+      - generic [ref=e10]:
+        - generic [ref=e11]: .
+        - generic [ref=e12]: .
+        - generic [ref=e13]: .
+  - alert
+  - dialog [active] [ref=e15]:
+    - heading "Azuri" [level=2] [ref=e17]
+    - generic [ref=e19]:
+      - paragraph [ref=e20]: Tradutores de limiar. Quadrúpedes cervídeos com chifres que emitem Luz Limiar; o contato é pela testa ou pelo focinho.
+      - link "Ver no glossário" [ref=e21] [cursor=pointer]:
+        - /url: /biblia/glossario-de-koru#a-c
+  - generic:
+    - region "Avisos alt+T"
+```

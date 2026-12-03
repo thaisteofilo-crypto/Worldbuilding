@@ -1,0 +1,24 @@
+home-390	200	níveis 3 (40 | 21/20 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+mundo-390	200	níveis 3 (40 | 21/20/18 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+personagens_amara-390	200	níveis 3 (40 | 20/18 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+perguntas-ao-mundo-390	200	níveis 3 (40 | 21/20 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+perguntas-ao-mundo_exemplo-luz-390	200	níveis 3 (28 | 20/18 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+entrar-390	200	níveis 3 (40 | 20 | 15)	cab 2 [Menu, Korú · início]	rep {}	peq []	erros 0
+rota-que-nao-existe-390	404	níveis 3 (40 | 20 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 1
+personagens_nao-existe-390	404	níveis 3 (40 | 20 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 1
+perguntas-ao-mundo_nao-existe-390	200	níveis 3 (40 | 20 | 15)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+manutencao-390	200	níveis 3 (40 | 20 | 15)	cab 0 []	rep {}	peq []	erros 0
+contos_amara-390	200	níveis 3 (40 | 28 | 20/18)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+livro_01-390	200	níveis 2 (40 | 18)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+home-1440	200	níveis 3 (64 | 24 | 16)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+mundo-1440	200	níveis 3 (64 | 24/21 | 16)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+personagens_amara-1440	200	níveis 3 (64 | 24/21 | 16)	cab 6 [Korú · início, Bíblia, Contos, Livro, Perguntas, Entrar]	rep {}	peq []	erros 0
+perguntas-ao-mundo-1440	200	níveis 3 (64 | 24 | 16)	cab 6 [Korú · início, Bíblia, Contos, Livro, Perguntas, Entrar]	rep {}	peq []	erros 0
+perguntas-ao-mundo_exemplo-luz-1440	200	níveis 3 (40 | 24/21 | 16)	cab 6 [Korú · início, Bíblia, Contos, Livro, Perguntas, Entrar]	rep {}	peq []	erros 0
+entrar-1440	200	níveis 3 (64 | 24 | 16)	cab 5 [Korú · início, Bíblia, Contos, Livro, Perguntas]	rep {}	peq []	erros 0
+rota-que-nao-existe-1440	404	níveis 3 (64 | 24 | 16)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 1
+personagens_nao-existe-1440	404	níveis 3 (64 | 24 | 16)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 1
+perguntas-ao-mundo_nao-existe-1440	200	níveis 3 (64 | 24 | 16)	cab 6 [Korú · início, Bíblia, Contos, Livro, Perguntas, Entrar]	rep {}	peq []	erros 0
+manutencao-1440	200	níveis 3 (64 | 24 | 16)	cab 0 []	rep {}	peq []	erros 0
+contos_amara-1440	200	níveis 3 (64 | 40 | 24/21)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0
+livro_01-1440	200	níveis 2 (64 | 21)	cab 3 [Menu, Korú · início, Entrar]	rep {}	peq []	erros 0

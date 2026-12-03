@@ -1,0 +1,449 @@
+{
+ "data": "2026-11-24T18:43:53.519Z",
+ "rodada": "R6 revisor R4",
+ "res": [
+  {
+   "vp": 390,
+   "rota": "/",
+   "gatilho": "Menu",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "A",
+    "nome": "Bíblia",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 8,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "gatilho": "Menu",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "A",
+    "nome": "Livro",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 8,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 17,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "gatilho": "Tamanho da letra e outras ações",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Diminuir a letra",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 4,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "gatilho": "termo:Temiku",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "DIV",
+    "nome": "TemikuHíbrida Azuri e Onkweri,",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 1,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 390,
+   "rota": "/contos/amara",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 8,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/contos/amara",
+   "gatilho": "Tamanho da letra e outras ações",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Diminuir a letra",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 4,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/biblia/parte-01",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/biblia/parte-01",
+   "gatilho": "Tamanho da letra e outras ações",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Diminuir a letra",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 4,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/mundo",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 4,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/personagens/temiku",
+   "gatilho": "Conversar com a história",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "De onde Temiku emergiu?",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 390,
+   "rota": "/perguntas-ao-mundo",
+   "gatilho": "Conversar com a história",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "O que são os acordos com o mun",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/texto/livro/01",
+   "gatilho": "Opções",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Agendar",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/texto/livro/01",
+   "gatilho": "Mais ferramentas",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "DIV",
+    "nome": "Subtítulo",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 1,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "gatilho": "Conversar com a história",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Mover",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 6,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "gatilho": "Menu",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "A",
+    "nome": "Livro",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 8,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 17,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "gatilho": "Tamanho da letra e outras ações",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Diminuir a letra",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 4,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "gatilho": "termo:Temiku",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "DIV",
+    "nome": "TemikuHíbrida Azuri e Onkweri,",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 1,
+   "fechou": true,
+   "focoDevolvido": false
+  },
+  {
+   "vp": 1440,
+   "rota": "/biblia/parte-01",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 1440,
+   "rota": "/contos/amara",
+   "gatilho": "Sumário",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Fechar o sumário",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 8,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 1440,
+   "rota": "/mundo",
+   "gatilho": "Menu",
+   "erro": "gatilho não visível"
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/texto/livro/01",
+   "gatilho": "Opções",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "BUTTON",
+    "nome": "Agendar",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 5,
+   "fechou": true,
+   "focoDevolvido": true
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/texto/livro/01",
+   "gatilho": "Mais ferramentas",
+   "focoVisivelGatilho": true,
+   "abriu": 1,
+   "axe": [],
+   "focoInicial": {
+    "dentro": true,
+    "tag": "DIV",
+    "nome": "Sublinhado",
+    "visivel": true
+   },
+   "fugas": [],
+   "semFocoVisivel": [],
+   "paradasUnicas": 1,
+   "fechou": true,
+   "focoDevolvido": false
+  }
+ ]
+}

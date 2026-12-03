@@ -1,0 +1,9 @@
+{
+  "quando": "2026-11-04T08:13:18.850Z",
+  "viewport": "1440x900",
+  "linhas": 34,
+  "destaque": {
+    "sombra": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 2px inset",
+    "fundo": "rgb(237, 240, 233)"
+  }
+}

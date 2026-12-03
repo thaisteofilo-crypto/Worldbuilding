@@ -28,6 +28,8 @@ import { LIMIAR_INICIO, LIMIAR_LIDO, useProgressos, type ProgressoSalvo } from "
 interface ContinuarProps {
   /** Obra mostrada quando não há progresso salvo. */
   padrao: Obra
+  /** Rótulo sem progresso salvo (padrão "Começar a ler"). */
+  rotuloPadrao?: string
   className?: string
   /** IDV-04: fora do slide da vez o botão não é preto (1 pílula preta por viewport). */
   secundario?: boolean
@@ -39,8 +41,8 @@ interface Destino {
   retomada: boolean
 }
 
-function destinoDe(registro: ProgressoSalvo | null, padrao: Obra): Destino {
-  const ler: Destino = { rotulo: "Começar a ler", href: padrao.href, retomada: false }
+function destinoDe(registro: ProgressoSalvo | null, padrao: Obra, rotuloPadrao = "Começar a ler"): Destino {
+  const ler: Destino = { rotulo: rotuloPadrao, href: padrao.href, retomada: false }
   if (!registro) return ler
   const obra = obraPorSlug(registro.slug)
   if (!obra) return ler
@@ -69,7 +71,11 @@ function deRemoto(p: ProgressoLeitura): ProgressoSalvo {
   return { slug: p.slug, paragrafo: p.paragrafo, pct: p.pct, em: Date.parse(p.atualizadoEm) || 0 }
 }
 
-export function Continuar({ padrao, className, secundario = false }: ContinuarProps) {
+/**
+ * Destino da retomada: o registro mais recente entre o aparelho e a conta.
+ * Também usado pela faixa "Continuar" da home (retomar.tsx).
+ */
+export function useRetomada(padrao: Obra, rotuloPadrao?: string): Destino {
   const locais = useProgressos()
   const local = locais[0] ?? null
   const [remoto, setRemoto] = React.useState<ProgressoSalvo | null>(null)
@@ -90,7 +96,11 @@ export function Continuar({ padrao, className, secundario = false }: ContinuarPr
   }, [])
 
   const registro = remoto && (!local || remoto.em > local.em) ? remoto : local
-  const destino = destinoDe(registro, padrao)
+  return destinoDe(registro, padrao, rotuloPadrao)
+}
+
+export function Continuar({ padrao, rotuloPadrao, className, secundario = false }: ContinuarProps) {
+  const destino = useRetomada(padrao, rotuloPadrao)
 
   return (
     <Button
@@ -98,7 +108,7 @@ export function Continuar({ padrao, className, secundario = false }: ContinuarPr
       variant={secundario ? "secundaria" : "primaria"}
       className={cn("h-auto min-h-12 max-w-full whitespace-normal py-3 text-center leading-[1.2]", className)}
     >
-      <Link href={destino.href} data-acao={destino.retomada ? "continuar" : "ler"} prefetch>
+      <Link href={destino.href} data-acao={destino.retomada ? "continuar" : "ler"} prefetch suppressHydrationWarning>
         {destino.rotulo}
       </Link>
     </Button>

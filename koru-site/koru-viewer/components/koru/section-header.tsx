@@ -4,9 +4,10 @@ import { cn } from "@/lib/utils"
 
 /*
  * Cabeçalho de seção com fio de 1px embaixo (05 §9.6).
- * - "pequeno": Instrument Sans 15px bold (índices, carrossel, sumário).
- * - "grande": Bricolage 800, 48 → 68px (seções da home).
+ * - "pequeno": Inter 15px bold (índices, carrossel, sumário).
+ * - "grande": Inter 800, 48 → 68px (seções da home).
  * `acoes` fica à direita (ex.: setas do carrossel, só ≥ 768px).
+ * Quebra de linha permitida (MOB-01: texto a 200% sem rolagem lateral).
  */
 interface SectionHeaderProps extends Omit<React.ComponentProps<"header">, "title"> {
   titulo: React.ReactNode
@@ -34,7 +35,8 @@ export function SectionHeader({
     <header
       data-slot="section-header"
       className={cn(
-        "flex items-end gap-4 border-b border-ink",
+        // MOB-01: com texto a 200% título e setas quebram de linha em vez de estourar.
+        "flex flex-wrap items-end gap-x-4 gap-y-2 border-b border-ink",
         tamanho === "grande" ? "pb-3 sm:pb-5" : "mb-2.5 pb-3 sm:pb-[15px]",
         className
       )}
@@ -44,7 +46,7 @@ export function SectionHeader({
         id={id}
         className={cn(
           tamanho === "grande"
-            ? "font-display text-section font-extrabold tracking-[-0.1px] md:text-section-lg"
+            ? "min-w-0 break-words hyphens-auto font-display text-section font-light md:text-section-lg"
             : "relative -bottom-2 font-sans text-ui font-bold"
         )}
       >

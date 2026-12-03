@@ -1,5 +1,8 @@
 // Utilitários puros compartilhados entre server (páginas, mdx-components)
-// e client. Sem dependências externas.
+// e client. Sem dependências externas (só dados puros de lib/).
+
+import { GLOSSARY } from "@/lib/glossary"
+import { CORES_PERSONAGEM } from "@/lib/characters"
 
 interface TocHeading {
   id: string
@@ -164,7 +167,7 @@ export function itensDoSumario(corpo: string): { id: string; titulo: string }[] 
   const todos = extractHeadings(corpo)
   const h2 = todos.filter((h) => h.level === 2)
   const escolhidos = h2.length >= 2 ? h2 : todos.filter((h) => h.level === 3).length >= 2 ? todos : h2
-  return escolhidos.map((h) => ({ id: h.id, titulo: limparRotulo(h.text) }))
+  return escolhidos.map((h) => ({ id: h.id, titulo: caixaDeFrase(limparRotulo(h.text)) }))
 }
 
 function limparRotulo(titulo: string): string {
@@ -172,20 +175,95 @@ function limparRotulo(titulo: string): string {
   return so ? so[1] : titulo
 }
 
+/* ─── Caixa de frase (R6, TIP-02) ────────────────────────────────────
+   Os arquivos da bíblia trazem títulos em CAIXA ALTA ("A NATUREZA DO
+   AKWU"). Na tela eles viram caixa de frase ("A natureza do Akwu"), como
+   os títulos dos contos: só a 1ª letra maiúscula, os nomes próprios de
+   Korú (glossário e personagens) na grafia canônica e os algarismos
+   romanos intactos. Título que não está todo em caixa alta não muda. */
+const NOMES_PROPRIOS: readonly string[] = [
+  ...new Set([
+    "Korú",
+    ...GLOSSARY.flatMap((g) => [g.term, ...(g.aliases ?? [])]),
+    ...Object.values(CORES_PERSONAGEM).map((c) => c.rotulo),
+  ]),
+].sort((a, b) => b.length - a.length)
+
+const LETRA = "\\p{L}"
+const PADRAO_NOMES = new RegExp(
+  `(?<![${LETRA}-])(${NOMES_PROPRIOS.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![${LETRA}-])`,
+  "giu"
+)
+const CANONICO = new Map(NOMES_PROPRIOS.map((n) => [n.toLocaleLowerCase("pt-BR"), n]))
+const ROMANO_SOLTO = /(?<![\p{L}])([ivxlc]+)(?=[\s.,:;)]|$)/gu
+
+export function caixaDeFrase(texto: string): string {
+  const palavras = texto.match(/[\p{L}]+/gu) ?? []
+  // Índice de letras ("A, C") e títulos sem palavra longa em caixa alta: não mexe.
+  if (palavras.every((p) => p.length < 2)) return texto
+  const altas = palavras.filter((p) => p.length >= 2 && p === p.toLocaleUpperCase("pt-BR"))
+  const longas = palavras.filter((p) => p.length >= 2)
+  // Caixa alta = pelo menos 2/3 das palavras inteiras em maiúsculas (aceita "(Rimba Ngozi)").
+  if (altas.length === 0 || altas.length * 3 < longas.length * 2) return texto
+  // Só as palavras em caixa alta descem; as que já têm caixa mista ficam.
+  let saida = texto.replace(/[\p{L}]+/gu, (p) => (p === p.toLocaleUpperCase("pt-BR") ? p.toLocaleLowerCase("pt-BR") : p))
+  // Algarismos romanos que vinham em maiúsculas (ERA I, ERA VI): voltam.
+  saida = saida.replace(ROMANO_SOLTO, (m, _r, pos: number) => {
+    const original = texto.slice(pos, pos + m.length)
+    return /^[IVXLC]+$/.test(original) && (m.length > 1 || /\b(era|parte|regra|asa)\s+$/i.test(texto.slice(0, pos))) ? original : m
+  })
+  saida = saida.replace(PADRAO_NOMES, (m) => CANONICO.get(m.toLocaleLowerCase("pt-BR")) ?? m)
+  const i = saida.search(/\p{L}/u)
+  return i < 0 ? saida : saida.slice(0, i) + saida.charAt(i).toLocaleUpperCase("pt-BR") + saida.slice(i + 1)
+}
+
 interface RotuloSecao {
-  /** Numeral do rótulo ("I", "12"); null quando não há. */
+  /** Numeral do rótulo ("I", "12", "Regra 01", "Era IV"); null quando não há. */
   numeral: string | null
   /** Texto do rótulo sem o numeral (pode ser vazio: "VI."). */
   texto: string
 }
 
-/** Separa "I. A escuta" em numeral "I" e texto "A escuta". */
+/**
+ * Separa o numeral do título da seção, que vira legenda acima dele:
+ * "I. A escuta" → "I" + "A escuta"; "REGRA 01, Declare…" → "Regra 01" +
+ * "Declare…"; "ERA IV, O GRANDE SILÊNCIO: …" → "Era IV" + "O grande
+ * silêncio: …"; "PARTE 3, ECOSSISTEMA" → "Parte 3" + "Ecossistema".
+ * O texto sai em caixa de frase (caixaDeFrase).
+ */
 export function separarRotulo(titulo: string): RotuloSecao {
-  const m = titulo.trim().match(/^([IVXLCDM]+|\d+)(?:[.,:)]|\s+[·—–-])\s*(.*)$/)
-  if (m) return { numeral: m[1], texto: m[2].trim() }
-  const so = titulo.trim().match(/^([IVXLCDM]+|\d+)\.?$/)
+  const limpo = titulo.trim()
+  const nomeado = limpo.match(/^(regra|parte|era)\s+(\d+|[IVXLC]+)\s*(?:[.,:)]|\s[·—–-])\s*(.*)$/i)
+  if (nomeado) {
+    const palavra = nomeado[1].charAt(0).toUpperCase() + nomeado[1].slice(1).toLowerCase()
+    return { numeral: `${palavra} ${nomeado[2]}`, texto: caixaDeFrase(nomeado[3].trim()) }
+  }
+  const m = limpo.match(/^([IVXLCDM]+|\d+)(?:[.,:)]|\s+[·—–-])\s*(.*)$/)
+  if (m) return { numeral: m[1], texto: caixaDeFrase(m[2].trim()) }
+  const so = limpo.match(/^([IVXLCDM]+|\d+)\.?$/)
   if (so) return { numeral: so[1], texto: "" }
-  return { numeral: null, texto: titulo.trim() }
+  return { numeral: null, texto: caixaDeFrase(limpo) }
+}
+
+/**
+ * Remissões da Bíblia com a mesma numeração (HEU-14): o arquivo mistura
+ * "Parte 03" e "Parte 5"; na tela sai sempre com 2 dígitos ("Parte 05"),
+ * como no menu e nos títulos. Só a palavra com maiúscula ("Parte", "PARTE"),
+ * fora de blocos de código. Não altera o arquivo em content/.
+ */
+export function normalizarPartes(markdown: string): string {
+  let emCodigo = false
+  return markdown
+    .split("\n")
+    .map((linha) => {
+      if (/^\s*(```|~~~)/.test(linha)) {
+        emCodigo = !emCodigo
+        return linha
+      }
+      if (emCodigo) return linha
+      return linha.replace(/\b(Parte|PARTE)(\s+)(\d)(?!\d)/g, "$1$20$3")
+    })
+    .join("\n")
 }
 
 /** Numeral romano de 1 a 39 (capítulos do livro). */

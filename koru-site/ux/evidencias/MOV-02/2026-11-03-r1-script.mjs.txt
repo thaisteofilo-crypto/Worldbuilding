@@ -1,0 +1,57 @@
+// MOV-02: entrada, saída e interrupção (abrir e fechar 50ms depois), amostragem por quadro.
+import { chromium } from "@playwright/test"
+import { writeFileSync } from "node:fs"
+const saida = process.argv[2]
+const casos = [
+  { tipo: "sheet-direita", id: "ui-sheet--fechado", alvo: "[data-koru-sheet],[data-slot=sheet-content]", fechar: "esc" },
+  { tipo: "dialogo", id: "ui-dialog--fechado", alvo: "[data-koru-dialog],[data-slot=dialog-content]", fechar: "esc" },
+  { tipo: "acordeao", id: "ui-accordion--todos-fechados", alvo: "[data-slot=accordion-content]", fechar: "reclick", gatilho: "[data-slot=accordion-trigger]" },
+  { tipo: "menu", id: "admin-menuopcoes--linha", alvo: "[role=menu]", fechar: "esc" },
+  { tipo: "toast", id: "ui-toast--padrao", alvo: "[data-sonner-toast]", fechar: "none" },
+  { tipo: "busca-sheet", id: "busca-buscasheet--fechado", alvo: "[role=dialog]", fechar: "esc" },
+  { tipo: "sumario-sheet", id: "leitura-sumariosheet--fechado", alvo: "[role=dialog]", fechar: "esc" },
+  { tipo: "menu-sheet", id: "nav-menusheet--fechado", alvo: "[role=dialog]", fechar: "esc" },
+]
+const idx = await (await fetch("http://localhost:6006/index.json")).json()
+const ids = Object.values(idx.entries).filter((e) => e.type === "story").map((e) => e.id)
+const browser = await chromium.launch()
+const out = []
+for (const largura of [390, 1440]) {
+  const page = await browser.newPage({ viewport: { width: largura, height: largura < 800 ? 844 : 900 } })
+  for (const c of casos) {
+    const id = ids.includes(c.id) ? c.id : ids.find((x) => x.startsWith(c.id.split("--")[0] + "--"))
+    if (!id) { out.push({ ...c, largura, erro: "story não encontrada" }); continue }
+    const r = { tipo: c.tipo, id, largura }
+    const url = `http://localhost:6006/iframe.html?id=${id}&viewMode=story`
+    const amostrar = (ms) => page.evaluate(({ sel, ms }) => new Promise((ok) => {
+      const s = [], t0 = performance.now()
+      const f = () => { const el = [...document.querySelectorAll(sel)].pop(); const cs = el && getComputedStyle(el); s.push(el ? { t: Math.round(performance.now() - t0), o: +(+cs.opacity).toFixed(3), tr: cs.translate, sc: cs.scale, tf: cs.transform === "none" ? "" : cs.transform.slice(0, 40), h: Math.round(el.getBoundingClientRect().height), tt: cs.transitionTimingFunction.slice(0, 40), td: cs.transitionDuration, an: el.getAnimations().map((a) => a.animationName || a.transitionProperty).join("|") } : { t: Math.round(performance.now() - t0), ausente: true }); if (performance.now() - t0 < ms) requestAnimationFrame(f); else ok(s) }
+      requestAnimationFrame(f)
+    }), { sel: c.alvo, ms })
+    const abrir = async () => {
+      const g = c.gatilho ? page.locator(c.gatilho).first() : page.locator("#storybook-root button").first()
+      await g.click({ timeout: 4000 })
+    }
+    const fechar = async () => { if (c.fechar === "esc") await page.keyboard.press("Escape"); else if (c.fechar === "reclick") await page.locator(c.gatilho).first().click() }
+    try {
+      await page.goto(url, { waitUntil: "load" }); await page.waitForFunction(() => document.body.classList.contains("sb-show-main"), null, { timeout: 90000 }); await page.waitForTimeout(800)
+      // entrada completa
+      const p1 = amostrar(600); await abrir(); r.entrada = await p1
+      await page.waitForTimeout(200)
+      if (c.fechar !== "none") { const p2 = amostrar(500); await fechar(); r.saida = await p2 }
+      // interrupção
+      await page.goto(url, { waitUntil: "load" }); await page.waitForFunction(() => document.body.classList.contains("sb-show-main"), null, { timeout: 90000 }); await page.waitForTimeout(800)
+      if (c.fechar !== "none") { const p3 = amostrar(700); await abrir(); await page.waitForTimeout(50); await fechar(); r.interrupcao = await p3 }
+    } catch (e) { r.erro = String(e.message).slice(0, 160) }
+    // resumo
+    const dur = (s) => { if (!s) return null; const ch = s.filter((x, i) => i && JSON.stringify({ ...x, t: 0, an: 0 }) !== JSON.stringify({ ...s[i - 1], t: 0, an: 0 })); return ch.length ? { primeira: ch[0].t, ultima: ch[ch.length - 1].t, quadros: ch.length } : { quadros: 0 } }
+    r.resumo = { entrada: dur(r.entrada), saida: dur(r.saida), interrupcao: dur(r.interrupcao) }
+    // interrupção: maior opacidade atingida e se houve salto (delta opacidade > 0.5 em 1 quadro)
+    if (r.interrupcao) { const os = r.interrupcao.filter((x) => !x.ausente).map((x) => x.o); r.resumo.interMaxOpac = Math.max(0, ...os); r.resumo.saltoOpac = os.some((o, i) => i && Math.abs(o - os[i - 1]) > 0.5); const hs = r.interrupcao.filter((x) => !x.ausente).map((x) => x.h); r.resumo.interMaxH = Math.max(0, ...hs); r.resumo.saltoH = hs.some((h, i) => i && Math.abs(h - hs[i - 1]) > 60) }
+    out.push(r)
+    console.log(largura, c.tipo, id, r.erro || "", JSON.stringify(r.resumo))
+  }
+  await page.close()
+}
+await browser.close()
+writeFileSync(saida, JSON.stringify(out, null, 1))

@@ -1,0 +1,82 @@
+dy=8.3 dx=51.8 354x49 "Ler o conto de Temi" slot=button [390/personagens/temi 1440/personagens/temi] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=8.3 dx=51.3 354x49 "Ler o conto de Beku" slot=button [390/personagens/beku 1440/personagens/beku] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=8.0 dx=49.3 354x49 "Ler o conto de Oruku" slot=button [390/personagens/oruku 1440/personagens/oruku] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=8.0 dx=49.0 354x49 "Ler o conto de Obaru" slot=button [390/personagens/obaru 1440/personagens/obaru] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=8.3 dx=48.5 354x49 "Ler o conto de Amara" slot=button [390/personagens/amara 1440/personagens/amara] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=6.8 dx=-10.3 148x49 "Ler o capítulo 1" slot=button [390/ 1440/] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=3.0 dx=6.0 354x48 "Ler o conto de Temiku" slot=button [390/personagens/temiku 1440/personagens/temiku] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=7.8 dx=0.0 74x48 "Temiku" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 115x47 "Rimba Ngozi" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 59x47 "Ariku" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 70x47 "Amara" slot= [390/livro/01 390/livro/02 390/livro/04] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 85x48 "Ima-Kwe" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 59x48 "Azuri" slot= [390/livro/01 390/livro/03 390/livro/04] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 60x48 "Temu" slot= [390/livro/01 390/livro/03 390/livro/04] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 61x47 "Akwu" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 98x48 "Ubomi-chi" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 62x48 "Rimbi" slot= [390/livro/02 390/livro/03 390/livro/04] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 84x48 "Mwanga" slot= [390/livro/02 390/livro/07 390/contos/obaru] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 67x48 "Kemdi" slot= [390/livro/03 390/livro/08 390/livro/11] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 69x48 "Ngurui" slot= [390/livro/03 390/livro/04 390/livro/06] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 97x48 "Jobi-Koro" slot= [390/livro/04 390/livro/05 390/livro/07] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 56x48 "Beku" slot= [390/livro/04 390/livro/07 390/livro/09] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.8 dx=0.0 98x48 "Mwanga-ji" slot= [390/livro/07 390/livro/11 390/livro/12] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 84x48 "Onkweri" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 73x48 "Chi-Oa" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 68x48 "Oruku" slot= [390/livro/01 390/livro/04 390/livro/09] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 72x47 "Orunjó" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 80x47 "Isilo-Ori" slot= [390/livro/03 390/livro/04 390/livro/09] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 60x48 "Orike" slot= [390/livro/06 390/livro/07 390/livro/08] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.5 dx=0.0 60x48 "Kairo" slot= [390/livro/12 390/contos/kairo 390/biblia/parte-01] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 92x47 "Bomi Veh" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 63x48 "Ima-ri" slot= [390/livro/01 390/livro/03 390/livro/05] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 100x48 "Nguvu-Chi" slot= [390/livro/02 390/livro/07 390/biblia/parte-03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 99x47 "Jobi-Ariku" slot= [390/livro/03 390/livro/04 390/livro/07] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 68x47 "Kanda" slot= [390/livro/08 390/livro/12 390/contos/kairo] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 61x48 "Nkosi" slot= [390/contos/obaru 390/biblia/parte-01 390/biblia/parte-02] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 87x48 "Njia-Kwe" slot= [390/contos/orike 390/biblia/parte-02 390/biblia/parte-08] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.3 dx=0.0 93x48 "Nyame-jo" slot= [390/biblia/parte-07 390/biblia/parte-08 1440/biblia/parte-07] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.0 dx=0.0 73x47 "Oa-Chi" slot= [390/livro/01 390/livro/04 390/livro/06] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=7.0 dx=0.0 152x48 "Círculo Azul-Frio" slot= [390/biblia/parte-08 1440/biblia/parte-08] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.3 dx=0.0 98x48 "Luz Limiar" slot= [390/livro/01 390/livro/11 390/livro/12] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.3 dx=0.0 86x47 "Nkosi-ha" slot= [390/livro/01 390/livro/04 390/livro/05] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.3 dx=0.0 55x48 "Ikwe" slot= [390/contos/orike 390/contos/temi 390/biblia/parte-02] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.3 dx=0.0 88x48 "Omi-Kwe" slot= [390/biblia/parte-02 390/biblia/glossario-de-lugares 1440/biblia/parte-02] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.0 dx=0.0 48x48 "Oru" slot= [390/livro/01 390/livro/02 390/livro/03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-5.0 dx=0.0 92x48 "Onkweris" slot= [390/biblia/parte-01 390/biblia/parte-03 1440/biblia/parte-01] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-4.8 dx=0.0 99x48 "Bomi-Weh" slot= [390/contos/temi 390/biblia/parte-02 390/biblia/parte-07] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-4.8 dx=0.0 80x48 "Nzu-Chi" slot= [390/biblia/parte-02 390/biblia/glossario-de-lugares 1440/biblia/parte-02] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-4.5 dx=0.0 68x47 "Obaru" slot= [390/livro/04 390/livro/05 390/livro/06] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=-4.5 dx=0.0 67x48 "Azuris" slot= [390/biblia/parte-01 390/biblia/parte-02 390/biblia/parte-03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=1.3 dx=-2.0 32x32 "Open Next.js Dev Tools" slot= [390/ 390/mundo 390/perguntas-ao-mundo] 
+dy=3.3 dx=0.0 55x47 "Zoeji" slot= [390/livro/09 390/contos/orike 390/biblia/parte-01] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=3.3 dx=0.0 55x48 "Temi" slot= [390/contos/temi 390/biblia/parte-02 390/biblia/parte-05] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=3.3 dx=0.0 95x48 "Nkosi-has" slot= [390/biblia/parte-03 1440/biblia/parte-03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=3.0 dx=0.0 67x48 "Orime" slot= [390/livro/07 390/contos/beku 390/biblia/parte-02] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=2.8 dx=0.0 106x47 "Ubomi-chis" slot= [390/biblia/parte-03 1440/biblia/parte-03] relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 
+dy=2.0 dx=0.0 352x57 "Como os Azuri tocam alguém?" slot=accordion-trigger [390/perguntas-ao-mundo 1440/perguntas-ao-mundo] press-grande group flex min-h-11 flex-1 items-center justify-between gap-4 rounded-md px-3 py-3.5 text-left fo
+dy=1.8 dx=0.0 181x49 "Ler o primeiro conto" slot=button [390/ 1440/] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=1.5 dx=0.3 354x49 "Próximo: Orike · Conto Especial" slot=proximo [390/contos/temi 1440/contos/temi] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=1.5 dx=0.0 190x49 "Ouvir as regras" slot=button [390/ 1440/] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 font-sans text-ui font-mediu
+dy=1.5 dx=0.0 354x49 "Continuar com Google" slot=button [390/entrar 1440/entrar] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=1.5 dx=0.0 354x49 "Próximo: O que ela paga" slot=proximo [390/livro/10 1440/livro/10] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=1.5 dx=0.0 354x49 "Próximo: Personagens · Quem Habita" slot=proximo [390/biblia/parte-04 1440/biblia/parte-04] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Próximo: Manifesto" slot=proximo [390/mundo 1440/mundo] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=1.0 dx=0.3 354x49 "Enviar pergunta" slot=button [390/perguntas-ao-mundo 1440/perguntas-ao-mundo] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=-1.0 dx=-0.3 354x49 "Voltar ao início" slot=button [390/perguntas-ao-mundo/inexistente 390/rota-que-nao-existe 1440/perguntas-ao-mundo/inexistente] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=-1.0 dx=0.3 354x49 "Próximo: Manhãs" slot=proximo [390/livro/01 1440/livro/01] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Próximo: A cidade" slot=proximo [390/livro/02 1440/livro/02] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=-0.3 354x49 "Próximo: A mentira silenciosa" slot=proximo [390/livro/03 1440/livro/03] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=-0.3 354x49 "Próximo: O limiar como morada" slot=proximo [390/livro/08 1440/livro/08] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Próximo: O retorno" slot=proximo [390/livro/11 1440/livro/11] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=1.0 dx=0.3 354x49 "Próximo: Epílogo" slot=proximo [390/livro/12 1440/livro/12] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Próximo: Obaru · Conto de Contexto" slot=proximo [390/contos/beku 1440/contos/beku] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Ler o conto de Kairo" slot=button [390/personagens/kairo 1440/personagens/kairo] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=-1.0 dx=0.3 354x49 "Próximo: Temi · Conto de Contexto" slot=proximo [390/contos/kemdi 1440/contos/kemdi] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Ler o conto de Kemdi" slot=button [390/personagens/kemdi 1440/personagens/kemdi] press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans 
+dy=-1.0 dx=0.3 354x49 "Próximo: Física · A Natureza do Akwu" slot=proximo [390/biblia/parte-00 1440/biblia/parte-00] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.3 354x49 "Próximo: Cultura · Como se Vive" slot=proximo [390/biblia/parte-06 1440/biblia/parte-06] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.0 354x49 "Próximo: Entre o lilás e o cinza" slot=proximo [390/livro/04 1440/livro/04] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=-1.0 dx=0.0 354x49 "Próximo: Glossário de Korú" slot=proximo [390/biblia/parte-08 1440/biblia/parte-08] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+dy=1.0 dx=0.0 354x49 "Próximo: Introdução · A Língua de Korú" slot=proximo [390/biblia/manifesto 1440/biblia/manifesto] inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 py-3 text-center font-sans te
+medidos 119, fora do centro 81

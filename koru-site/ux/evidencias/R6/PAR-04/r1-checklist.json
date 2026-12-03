@@ -1,0 +1,17 @@
+{
+  "data": "2026-11-24",
+  "rodada": "R6 rodada 1 · revisor R1 (parcimônia)",
+  "fonte": "PAR-02/r1-interativos.json (inventário por tela, 390 e 1440) + PAR-04/r1-duplicados-destino.json + prints PAR-02/r1-*.png e PAR-03/r1-*.png",
+  "regra": "0 ações repetidas (mesmo destino/efeito em 2 lugares visíveis ao mesmo tempo); 0 metadados sem uso",
+  "telas": [
+    {"tela": "/ (home)", "390": "ok", "1440": "FALHA: 'Bíblia' (menu) e 'Começar pela Bíblia' -> /mundo; 'Contos' (menu) e 'Ler o primeiro conto' -> /contos/amara, visíveis juntos", "dono": "E3"},
+    {"tela": "/personagens/amara", "390": "ok", "1440": "FALHA: 'Contos' (menu) e 'Ler o conto de Amara' -> /contos/amara", "dono": "E3 (menu) / E1 (ficha)"},
+    {"tela": "404", "390": "FALHA: logo, 'Voltar ao início' e 'Korú' do rodapé -> / (3x)", "1440": "FALHA: idem", "dono": "E3"},
+    {"tela": "/admin/arquivo, /banners, /cadastros, /configuracoes, /conversas, /ao-vivo", "390": "FALHA: 'Site' (menu) e aba 'Imagens' -> /admin/arquivo", "1440": "FALHA: idem", "dono": "E4"},
+    {"tela": "/admin/leitoras/[obra]", "390": "FALHA: 'Leitoras' (menu) e voltar 'Leitoras' -> /admin/leitoras", "1440": "FALHA: idem", "dono": "E5"},
+    {"tela": "/admin/arquivo/conversas", "390": "metadado sem uso: pergunta de teste 'Moderação chromium- mwvaebfo…' no rótulo do botão primário (dado de e2e no armazenamento offline)", "1440": "idem", "dono": "E4"},
+    {"tela": "leituras (livro, contos, bíblia, mundo)", "390": "ok (sem contagens/IDs/datas técnicas)", "1440": "ok", "dono": "-"},
+    {"tela": "/admin, /admin/texto/*, /admin/leitoras, /admin/conexoes, /perguntas-ao-mundo, /entrar, /manutencao", "390": "ok", "1440": "ok", "dono": "-"}
+  ],
+  "assinatura": "Revisor R1, R6 rodada 1"
+}

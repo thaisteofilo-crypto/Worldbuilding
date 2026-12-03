@@ -10,7 +10,9 @@ import { sanitizeForMdx } from "@/lib/sanitize-md"
 import { CORES_PERSONAGEM, type CharacterSlug } from "@/lib/characters"
 import { itensDoSumario, personagensCitados, prepararTexto } from "@/components/koru/content-utils"
 import { rotuloDaObra } from "@/components/leitura/rotulo-capitulo"
-import { FimDeTexto, LeituraShell, mdxComponents } from "@/components/leitura"
+import { FimDeTexto, LeituraShell } from "@/components/leitura"
+import { criarMdx } from "@/components/koru/mdx-components"
+import { lerLinksCanais } from "@/lib/social/canais"
 import { NesteConto } from "@/components/lore/neste-conto"
 
 /** MUN-01: personagens citados no capítulo, a 1 toque da ficha no painel. */
@@ -37,8 +39,9 @@ async function carregar(capitulo: string) {
 }
 
 /*
- * HEU-02: slug fora do catálogo responde 404 de verdade. Sem isto o
- * loading.tsx faz stream do shell (200) antes do notFound() da página.
+ * HEU-02: slug fora do catálogo responde 404 de verdade.
+ * A11Y-10: sem loading.tsx nesta rota (nem acima): sem limite de Suspense,
+ * o SSR entrega o texto dentro do <main> e antes do rodapé (leitura sem JS).
  */
 export const dynamicParams = false
 
@@ -65,19 +68,20 @@ export default async function CapituloPage({ params }: Props) {
   if (doc.title === "Documento não encontrado" || doc.title === "Acesso negado") notFound()
 
   const { corpo, epigrafe } = prepararTexto(doc.content)
-  const publicados = await getPublicados()
+  // FLX-02: o convite do fim usa o endereço do admin (ou da variável de ambiente).
+  const [publicados, { substack }] = await Promise.all([getPublicados(), lerLinksCanais()])
   const citados = personagensCitados(corpo, NOMES)
 
   return (
     <LeituraShell
       obra={obra}
       titulo={obra.titulo}
-      subtitulo={epigrafe ?? undefined}
+      lede={epigrafe}
       sumario={itensDoSumario(corpo)}
-      extras={citados.length > 0 ? <NesteConto personagens={citados} titulo="Neste capítulo" /> : undefined}
-      fim={<FimDeTexto obra={obra} publicados={publicados} />}
+      extras={citados.length > 0 ? <NesteConto personagens={citados} titulo="Neste capítulo" origem={obra.href} /> : undefined}
+      fim={<FimDeTexto obra={obra} publicados={publicados} substack={substack} />}
     >
-      <MDXRemote source={sanitizeForMdx(corpo)} components={mdxComponents} options={mdxOptions} />
+      <MDXRemote source={sanitizeForMdx(corpo)} components={criarMdx()} options={mdxOptions} />
     </LeituraShell>
   )
 }

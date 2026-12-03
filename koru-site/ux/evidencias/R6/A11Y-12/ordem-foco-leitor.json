@@ -1,0 +1,398 @@
+{
+ "data": "2026-11-24T18:52:07.052Z",
+ "rodada": "R6 revisor R4",
+ "res": [
+  {
+   "vp": 390,
+   "rota": "/",
+   "n": 60,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Conversar com a história@2357 -> Pular para o texto@1589",
+    "Pular para o texto@1589 -> Menu@1163",
+    "Menu@1163 -> Korú · início@741",
+    "Korú · início@741 -> EntrarEntrar@319",
+    "Conversar com a história@2357 -> Pular para o texto@1589",
+    "Pular para o texto@1589 -> Menu@1163"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Começar pela Bíblia",
+    "Ouvir as regras",
+    "Ler o primeiro conto",
+    "Ler o capítulo 1"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "n": 66,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@25309 -> Pular para o texto@24604",
+    "Pular para o texto@24604 -> Menu@24093",
+    "Menu@24093 -> Korú · início@23711",
+    "Korú · início@23711 -> EntrarEntrar@23330",
+    "EntrarEntrar@23330 -> Temiku@249",
+    "Korú@25309 -> Pular para o texto@24604"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Ariku"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/biblia/parte-00",
+   "n": 61,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@3100 -> Pular para o texto@2395",
+    "Pular para o texto@2395 -> Menu@1889",
+    "Menu@1889 -> Korú · início@1507",
+    "Korú · início@1507 -> EntrarEntrar@1126",
+    "EntrarEntrar@1126 -> Akwu@529",
+    "Korú@3100 -> Pular para o texto@2395"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Akwu",
+    "Tabela: Não é, Porque",
+    "Tabela: Língua, Aplicação em Kor",
+    "Glossário de Korú"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/mundo",
+   "n": 66,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@9209 -> Pular para o texto@8504",
+    "Pular para o texto@8504 -> Menu@8058",
+    "Menu@8058 -> Korú · início@7676",
+    "Korú · início@7676 -> EntrarEntrar@7295",
+    "EntrarEntrar@7295 -> Começar: Manifesto@539",
+    "Korú@9209 -> Pular para o texto@8504"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Começar: Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/personagens/temiku",
+   "n": 62,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [
+    "Ler o conto de Temiku (11%)"
+   ],
+   "saltos": [
+    "Conversar com a história@1423 -> Pular para o texto@655",
+    "Pular para o texto@655 -> Menu@229",
+    "Menu@229 -> Korú · início@12",
+    "Conversar com a história@1423 -> Pular para o texto@655",
+    "Pular para o texto@655 -> Menu@229",
+    "Menu@229 -> Korú · início@12"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Ler o conto de Temiku",
+    "Espécie",
+    "Corpo",
+    "Marcas"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/perguntas-ao-mundo",
+   "n": 61,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Conversar com a história@1017 -> Pular para o texto@249",
+    "Pular para o texto@249 -> Menu@12",
+    "Conversar com a história@1017 -> Pular para o texto@249",
+    "Pular para o texto@249 -> Menu@12",
+    "Conversar com a história@1017 -> Pular para o texto@249",
+    "Pular para o texto@249 -> Menu@12"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "",
+    "Enviar pergunta",
+    "De onde vem a luz no Akwu?",
+    "Como os Azuri tocam alguém?"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/entrar",
+   "n": 60,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@1249 -> Pular para o conteúdo@459",
+    "Pular para o conteúdo@459 -> Menu@33",
+    "Korú@1249 -> Pular para o conteúdo@459",
+    "Pular para o conteúdo@459 -> Menu@33",
+    "Korú@1249 -> Pular para o conteúdo@459",
+    "Pular para o conteúdo@459 -> Menu@33"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Menu",
+    "Korú · início",
+    "",
+    "",
+    "Entrar",
+    "Continuar com Google",
+    "Criar conta"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "n": 62,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Conversar com a história@2112 -> Pular para o texto@1288",
+    "Pular para o texto@1288 -> Korú · início@834",
+    "Korú · início@834 -> Bíblia@384",
+    "Bíblia@384 -> Contos@12",
+    "Conversar com a história@2112 -> Pular para o texto@1288",
+    "Pular para o texto@1288 -> Korú · início@834"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Começar pela Bíblia"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "n": 66,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@21007 -> Pular para o texto@20201",
+    "Pular para o texto@20201 -> Menu@19667",
+    "Menu@19667 -> Korú · início@19257",
+    "Korú · início@19257 -> EntrarEntrar@18848",
+    "EntrarEntrar@18848 -> Temiku@349",
+    "Korú@21007 -> Pular para o texto@20201"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Ariku"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/biblia/parte-00",
+   "n": 61,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@2727 -> Pular para o texto@1921",
+    "Pular para o texto@1921 -> Menu@1382",
+    "Menu@1382 -> Korú · início@978",
+    "Korú · início@978 -> EntrarEntrar@569",
+    "Korú@2727 -> Pular para o texto@1921",
+    "Pular para o texto@1921 -> Menu@1382"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Menu",
+    "Korú · início",
+    "EntrarEntrar",
+    "Akwu",
+    "Tabela: Não é, Porque",
+    "Tabela: Língua, Aplicação em Kor",
+    "Glossário de Korú"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/mundo",
+   "n": 66,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@8680 -> Pular para o texto@7874",
+    "Pular para o texto@7874 -> Korú · início@7398",
+    "Korú · início@7398 -> Bíblia@6988",
+    "Bíblia@6988 -> Contos@6579",
+    "Contos@6579 -> Livro@6170",
+    "Livro@6170 -> Perguntas@5761"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Começar: Manifesto"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/personagens/temiku",
+   "n": 64,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Conversar com a história@1098 -> Pular para o texto@274",
+    "Pular para o texto@274 -> Korú · início@12",
+    "Conversar com a história@1098 -> Pular para o texto@274",
+    "Pular para o texto@274 -> Korú · início@12",
+    "Conversar com a história@1098 -> Pular para o texto@274",
+    "Pular para o texto@274 -> Korú · início@12"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Ler o conto de Temiku"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/perguntas-ao-mundo",
+   "n": 62,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o texto (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Conversar com a história@1020 -> Pular para o texto@196",
+    "Conversar com a história@1020 -> Pular para o texto@196",
+    "Conversar com a história@1020 -> Pular para o texto@196",
+    "Conversar com a história@1020 -> Pular para o texto@196"
+   ],
+   "primeiras": [
+    "Pular para o texto",
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    ""
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/entrar",
+   "n": 62,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Korú@1107 -> Pular para o conteúdo@301",
+    "Pular para o conteúdo@301 -> Korú · início@6",
+    "Korú@1107 -> Pular para o conteúdo@301",
+    "Pular para o conteúdo@301 -> Korú · início@6",
+    "Korú@1107 -> Pular para o conteúdo@301",
+    "Pular para o conteúdo@301 -> Korú · início@6"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Korú · início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "",
+    ""
+   ]
+  }
+ ]
+}

@@ -1,36 +1,33 @@
 /*
- * Página de leitura switch-lit (LEI-04, LEI-06, LEI-07, AUD-01). Contrato P0:
- * `LeituraShell(props: LeituraShellProps)`. Também usada pela P3 na bíblia.
+ * Página de leitura ÚNICA (R6, TIP-05): livro, contos, bíblia e Mundo.
+ * `LeituraShell(props: LeituraShellProps)`.
  *
- * Capa → rótulo, título e epígrafe → texto, em sequência, sem botão "Ler":
- * a primeira linha do corpo aparece na primeira tela (390×844 e 320×568).
+ * Rótulo → título → (lede) → texto → fim, em sequência, sem imagem, capa
+ * ou ilustração acima do título e sem botão "Ler": a primeira linha do
+ * corpo aparece na primeira tela (390×844).
  * A página rola pelo documento (nada de ScrollArea nem altura de tela fixa).
- * Desktop (≥ 992px): coluna de 60–75 caracteres e, ao lado, o painel sage
- * fixo com o player (se houver áudio), o sumário com a linha de progresso,
- * A−/A+ e os extras. Mobile: o mesmo painel num sheet, atrás de 2
- * flutuantes ("Sumário" e "Ouvir").
+ * Uma coluna centrada (~42rem) em qualquer largura; os controles (ouvir,
+ * tamanho da letra, sumário) são a caixa da CromoLeitura, a mesma nos 4 tipos.
  *
  * Server Component assíncrono: busca a faixa publicada da obra (contrato
  * P6) e a das vizinhas, para "Ouvir" e para próxima/anterior na tela de
  * bloqueio. Texto sem áudio não mostra nada de áudio.
  */
 
-import { PainelFixo } from "@/components/leitura/painel-fixo"
 import * as React from "react"
 
 import type { Obra } from "@/lib/contracts"
 import { CATALOGO, proximoDe } from "@/lib/navigation"
-import { coresDoPersonagem } from "@/lib/characters"
+import { coresDoPersonagem, corDaObra } from "@/lib/characters"
+import { romano } from "@/components/koru/content-utils"
 import { getPublicados } from "@/lib/data/catalog"
 import { obterFaixa } from "@/lib/audio/faixa"
 import type { ObraAudio, OfertaAudio, VizinhaAudio } from "@/components/audio/audio-store"
-import { CapaLeitura } from "@/components/leitura/capa-leitura"
-import { getImagem } from "@/lib/data/images"
-import { RotuloObra, personagemDaObra } from "@/components/leitura/rotulo-capitulo"
-import { PainelLeitura } from "@/components/leitura/painel-leitura"
-import { DicaMundo } from "@/components/mundo/dica-mundo"
+import { personagemDaObra } from "@/components/leitura/rotulo-capitulo"
+import { CabecalhoLeitura, GRADE_LEITURA } from "@/components/leitura/cabecalho-leitura"
 import { CromoLeitura } from "@/components/leitura/cromo-leitura"
 import { CorpoAdiado } from "@/components/ui/corpo-adiado"
+import { ProvedorNavegacao, type NavegacaoLeitura } from "@/components/leitura/navegacao-leitura"
 import styles from "@/components/leitura/leitura.module.css"
 
 export interface ItemSumario {
@@ -43,12 +40,10 @@ interface LeituraShellProps {
   obra: Obra
   /** Título exibido no h1. */
   titulo: string
-  /** Linha curta junto do título (ex.: a epígrafe do conto). */
-  subtitulo?: string
+  /** No máximo 1 linha de apoio sob o título (ex.: a epígrafe do conto). */
+  lede?: string | null
   /** Itens do sumário, na ordem do texto. */
   sumario: readonly ItemSumario[]
-  /** Capa granulada no topo (false na bíblia, que é técnica). */
-  capa?: boolean
   /** Conteúdo extra do painel (ex.: <NesteConto/> da P3). */
   extras?: React.ReactNode
   /** Bloco final (normalmente <FimDeTexto/>). */
@@ -73,9 +68,8 @@ function anteriorDe(obra: Obra, publicados: ReadonlySet<string>): Obra | null {
 export async function LeituraShell({
   obra,
   titulo,
-  subtitulo,
+  lede,
   sumario,
-  capa = true,
   extras,
   fim,
   children,
@@ -91,12 +85,24 @@ export async function LeituraShell({
     oferta = { faixa, obra: paraAudio(obra), proxima, anterior }
   }
 
-  // Abertura do Livro e dos Contos (mesmos destinos do header): slot de imagem (IDV-06).
-  const slot = obra.href === "/livro/01" ? "livro" : obra.href === "/contos/amara" ? "contos" : undefined
-  const imagemSlot = capa && slot ? await getImagem(`slot-${slot}`, "home") : null
+  // Prosa (livro e contos) x técnico (bíblia, Mundo): só marca o tipo (testes, áudio); o desenho é o mesmo.
+  const prosa = obra.tipo === "capitulo" || obra.tipo === "epilogo" || obra.tipo === "conto"
 
   const personagem = personagemDaObra(obra)
   const cor = personagem ? coresDoPersonagem(personagem)?.dot : undefined
+
+  // Sumário: capítulos e cor resolvidos aqui, fora do JS do leitor (PERF-03).
+  const livro = obra.tipo === "capitulo" || obra.tipo === "epilogo"
+  const navegacao: NavegacaoLeitura = {
+    cor: corDaObra(obra),
+    capitulos: livro
+      ? CATALOGO.livro.map((cap) => ({
+          slug: cap.slug,
+          href: cap.href,
+          texto: cap.tipo === "epilogo" ? cap.titulo : `${romano(cap.ordem + 1)} · ${cap.titulo}`,
+        }))
+      : [],
+  }
 
   return (
     <article
@@ -104,35 +110,28 @@ export async function LeituraShell({
       data-obra={obra.slug}
       style={cor ? ({ "--cor-obra": cor } as React.CSSProperties) : undefined}
     >
-      {capa && <CapaLeitura obra={obra} slot={slot} imagem={imagemSlot} />}
+      {/* DIAG-01: cabeçalho e corpo na mesma grade (GRADE_LEITURA) e na mesma
+          coluna (.coluna): rótulo, h1, subtítulo e texto no mesmo eixo esquerdo. */}
+      <CabecalhoLeitura obra={obra} titulo={titulo} lede={lede} />
 
-      <header className="site-container pb-9 pt-7 lg:pb-16 lg:pt-14">
-        {obra.tipo !== "biblia" && obra.tipo !== "mundo" && <DicaMundo />}
-        <RotuloObra obra={obra} />
-        <h1 className="mt-3 max-w-[18ch] text-balance font-serif text-title font-medium lg:mt-5 lg:text-title-lg">
-          {titulo}
-        </h1>
-        {subtitulo && (
-          <p className="mt-4 max-w-[32ch] text-balance font-serif text-obra lg:mt-6">{subtitulo}</p>
-        )}
-      </header>
-
-      {/* PERF-02: corpo e flutuantes num boundary próprio; capa e título vão no HTML inicial. */}
+      {/* PERF-02: corpo e flutuantes num boundary próprio; o título vai no HTML inicial. */}
       <CorpoAdiado>
-        <div className="site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-12">
-          <div data-slot="leitura-corpo" className={styles.corpo}>
-            {children}
+        <ProvedorNavegacao valor={navegacao}>
+          {/* MOV-02, HEU-02: o fade de entrada do corpo (`.chega`) vem do CorpoAdiado. */}
+          <div className={GRADE_LEITURA}>
+            <div
+              data-slot="leitura-corpo"
+              data-prosa={prosa ? "" : undefined}
+              className={`${styles.coluna} ${styles.corpo}`}
+            >
+              {children}
+            </div>
           </div>
-          <aside aria-label="Sumário e áudio" className="hidden lg:block">
-            <PainelFixo>
-              <PainelLeitura obra={obra} itens={sumario} extras={extras} variante="lateral" oferta={oferta} />
-            </PainelFixo>
-          </aside>
-        </div>
 
-        {fim}
+          {fim}
 
-        <CromoLeitura obra={obra} itens={sumario} oferta={oferta} extras={extras} />
+          <CromoLeitura obra={obra} itens={sumario} oferta={oferta} extras={extras} />
+        </ProvedorNavegacao>
       </CorpoAdiado>
     </article>
   )

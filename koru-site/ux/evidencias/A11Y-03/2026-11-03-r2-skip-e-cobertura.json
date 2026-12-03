@@ -1,0 +1,544 @@
+[
+ {
+  "w": 390,
+  "rota": "/",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/livro/01",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": [
+   {
+    "nome": "Sumário",
+    "y": 722,
+    "fora": 0,
+    "coberto": 5,
+    "por": "DIV.site-container flex flex-col items-start",
+    "vis": true,
+    "ow": "2px"
+   },
+   {
+    "nome": "Ouvir O que ela é",
+    "y": 778,
+    "fora": 0,
+    "coberto": 5,
+    "por": "DIV.site-container flex flex-col items-start",
+    "vis": true,
+    "ow": "2px"
+   }
+  ]
+ },
+ {
+  "w": 390,
+  "rota": "/contos/amara",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": [
+   {
+    "nome": "Sumário",
+    "y": 722,
+    "fora": 0,
+    "coberto": 5,
+    "por": "DIV.site-container flex flex-col items-start",
+    "vis": true,
+    "ow": "2px"
+   },
+   {
+    "nome": "Ouvir Amara · Conto de Origem",
+    "y": 778,
+    "fora": 0,
+    "coberto": 5,
+    "por": "DIV.site-container flex flex-col items-start",
+    "vis": true,
+    "ow": "2px"
+   }
+  ]
+ },
+ {
+  "w": 390,
+  "rota": "/biblia/parte-01",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/mundo",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": [
+   {
+    "nome": "Sumário",
+    "y": 779,
+    "fora": 0,
+    "coberto": 5,
+    "por": "DIV.site-container flex flex-col items-start",
+    "vis": true,
+    "ow": "2px"
+   }
+  ]
+ },
+ {
+  "w": 390,
+  "rota": "/personagens/temiku",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/perguntas-ao-mundo",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/entrar",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#conteudo",
+   "w": 202,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/nao-existe",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#conteudo",
+   "w": 202,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/admin/texto/livro/01",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/admin/leitoras",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 390,
+  "rota": "/admin/arquivo",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/livro/01",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/contos/amara",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/biblia/parte-01",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/mundo",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/personagens/temiku",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/perguntas-ao-mundo",
+  "primeiroTab": {
+   "txt": "Pular para o texto",
+   "href": "#conteudo",
+   "w": 169,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/entrar",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#conteudo",
+   "w": 202,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/nao-existe",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#conteudo",
+   "w": 202,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "MAIN",
+   "id": "conteudo",
+   "hash": "#conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/admin/texto/livro/01",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/admin/leitoras",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ },
+ {
+  "w": 1440,
+  "rota": "/admin/arquivo",
+  "primeiroTab": {
+   "txt": "Pular para o conteúdo",
+   "href": "#admin-conteudo",
+   "w": 191,
+   "h": 44,
+   "ow": "2px",
+   "os": "solid",
+   "oc": "rgb(0, 0, 0)"
+  },
+  "skipAlvo": {
+   "tag": "BODY",
+   "id": "",
+   "hash": "#admin-conteudo"
+  },
+  "focosInvisiveisOuCobertos": []
+ }
+]

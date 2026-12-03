@@ -1,71 +1,181 @@
-/* Folha do editor (ADM-05): página centrada, como no Google Docs.
-   Só tokens da identidade (IDV-01/08): papel, tinta e mist; tipografia
-   igual à do leitor (--text-read). Sem cor literal, sem azul. */
+/* Área de escrita (ADM-05, revisão 2026-11): sem folha nem caixa com rolagem
+   própria. O texto corre na página, numa coluna larga e centrada, com a
+   mesma letra da leitura (Inter, --text-read no celular, --text-read-lg a
+   partir de 992px). Só tokens; sem cor literal, sem itálico (IDV-01/02). */
 
-.mesa {
-  background: var(--color-mist-100);
-}
-
-.folha {
-  background: var(--color-paper);
-  color: var(--color-ink);
-  box-shadow: var(--shadow-float);
-}
-
-.folha :global(.ProseMirror) {
-  outline: none;
+/* ─── Coluna de escrita ─────────────────────────────────────────────
+   R6 (ADM-11): 32em, a mesma medida da leitura (≤ 75 caracteres por
+   linha; a 36em passava de 77). No celular, a largura toda. */
+.coluna {
+  width: 100%;
+  max-width: 32em;
+  margin-inline: auto;
   font-family: var(--font-serif);
   font-size: var(--text-read);
-  line-height: var(--text-read--line-height);
-  letter-spacing: var(--text-read--letter-spacing);
-  min-height: 60vh;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: var(--color-ink);
+}
+@media (min-width: 62rem) {
+  .coluna {
+    font-size: var(--text-read-lg);
+    line-height: 1.55;
+    letter-spacing: -0.005em;
+  }
+}
+
+/* Prévia: a coluna recebe a classe .corpo da leitura (largura e letra
+   exatas); aqui só some o cursor e o anel de foco. */
+.previa :global(.ProseMirror) {
+  caret-color: transparent;
+  cursor: default;
+}
+
+/* ─── Texto editável ─── */
+.texto :global(.ProseMirror) {
+  outline: none;
+  min-height: 55vh;
   caret-color: var(--color-ink);
-  word-break: break-word;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-sm);
 }
-
-/* A11Y-03: o anel de 2px fica no próprio texto editável (o elemento que
-   recebe o foco), em tinta e com folga para não encostar nas letras. */
-.folha :global(.ProseMirror:focus-visible),
-.folha :global(.ProseMirror:focus) {
+/* A11Y-03: anel de 2px no próprio texto quando se chega a ele pelo Tab
+   (data-anel). Clicar ou começar a digitar tira o anel: o cursor já mostra
+   onde está o foco, e uma caixa em volta do texto inteiro pesa na escrita. */
+[data-anel="true"] .texto :global(.ProseMirror:focus) {
   outline: 2px solid var(--color-ink);
-  outline-offset: 4px;
+  outline-offset: 8px;
+}
+.foco .texto :global(.ProseMirror:focus-visible),
+.previa :global(.ProseMirror:focus-visible) {
+  outline: none;
 }
 
-.folha :global(.ProseMirror > * + *) { margin-top: 1lh; }
-.folha :global(.ProseMirror h1),
-.folha :global(.ProseMirror h2) { font-size: var(--text-read-lg); line-height: var(--text-read-lg--line-height); font-weight: 500; margin-top: 1.5lh; }
-.folha :global(.ProseMirror h3),
-.folha :global(.ProseMirror h4),
-.folha :global(.ProseMirror h5),
-.folha :global(.ProseMirror h6) { font-size: var(--text-read); font-weight: 600; margin-top: 1.5lh; }
-.folha :global(.ProseMirror > :first-child) { margin-top: 0; }
-.folha :global(.ProseMirror ul) { list-style: disc; padding-left: 1.6em; }
-.folha :global(.ProseMirror ol) { list-style: decimal; padding-left: 1.6em; }
-.folha :global(.ProseMirror li > p) { margin: 0; }
-.folha :global(.ProseMirror blockquote) { border-left: var(--line); padding-left: 1em; }
-.folha :global(.ProseMirror a) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.folha :global(.ProseMirror hr) { border: 0; border-top: var(--line-soft); margin: 2lh 0; }
-.folha :global(.ProseMirror img) { max-width: 100%; height: auto; display: block; margin-inline: auto; }
-.folha :global(.ProseMirror audio) { width: 100%; }
-.folha :global(.ProseMirror code) { font-family: var(--font-mono); font-size: 0.85em; background: var(--color-mist-100); padding: 0 0.25em; border-radius: var(--radius-sm); }
-.folha :global(.ProseMirror table) { border-collapse: collapse; width: 100%; font-family: var(--font-sans); font-size: var(--text-ui); }
-.folha :global(.ProseMirror th),
-.folha :global(.ProseMirror td) { border-bottom: var(--line-soft); padding: 0.5em 0.6em; vertical-align: top; text-align: left; }
-.folha :global(.ProseMirror th) { border-bottom: var(--line); font-weight: 600; }
-.folha :global(.ProseMirror .ProseMirror-selectednode) { outline: 2px solid var(--color-ink); outline-offset: 2px; }
-.folha :global(.ProseMirror p.vazio:first-child::before) {
-  content: attr(data-placeholder);
-  color: var(--color-ink-soft);
+/* Ritmo igual ao da leitura: parágrafo 1lh, citação e cena 2lh. */
+.texto :global(.ProseMirror > *) { margin-block: 0 1lh; }
+.texto :global(.ProseMirror :is(p, li, blockquote)) { text-wrap: pretty; }
+
+/* Títulos como a leitora vê: # e ## viram rótulo de seção (caixa alta,
+   sublinhado fino); ### rótulo menor; #### linha em negrito. R6 (HIE-01):
+   no DOM cada título desce um nível (o h1 da página é o campo de título),
+   então o estilo segue o nível do markdown, guardado em data-nivel. */
+.texto :global(.ProseMirror :is([data-nivel="1"], [data-nivel="2"])) {
+  margin-block: 4rem 2rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  line-height: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  text-wrap: balance;
+}
+.texto :global(.ProseMirror [data-nivel="3"]) {
+  margin-block: 3rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  line-height: var(--text-ui--line-height);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.texto :global(.ProseMirror :is([data-nivel="4"], [data-nivel="5"], [data-nivel="6"])) {
+  margin-block: 2.5rem 0.75rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  line-height: var(--text-ui--line-height);
+  font-weight: 700;
+}
+@media (min-width: 62rem) {
+  .texto :global(.ProseMirror :is([data-nivel="1"], [data-nivel="2"])) {
+    font-size: var(--text-ui);
+    letter-spacing: 0.15em;
+  }
+  .texto :global(.ProseMirror [data-nivel="3"]) {
+    font-size: var(--text-read);
+    line-height: 1.5rem;
+  }
+}
+.texto :global(.ProseMirror > :first-child) { margin-top: 0; }
+
+.texto :global(.ProseMirror strong) { font-weight: 600; }
+.texto :global(.ProseMirror a) { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.texto :global(.ProseMirror blockquote) { margin-block: 2lh; border-left: var(--line); padding-left: 1.25rem; }
+.texto :global(.ProseMirror blockquote > :last-child) { margin-bottom: 0; }
+.texto :global(.ProseMirror ul) { list-style: disc; padding-left: 1.5rem; }
+.texto :global(.ProseMirror ol) { list-style: decimal; padding-left: 1.5rem; }
+.texto :global(.ProseMirror li) { padding-left: 0.25rem; }
+.texto :global(.ProseMirror li + li) { margin-top: 0.25rem; }
+.texto :global(.ProseMirror li > p) { margin: 0; }
+/* Quebra de cena: fio curto à esquerda, 2 linhas de ar (igual à leitura). */
+.texto :global(.ProseMirror hr) {
+  width: 3rem;
+  margin: 2lh auto 2lh 0;
+  border: 0;
+  border-top: 2px solid var(--color-ink);
+  border-radius: 999px;
+}
+.texto :global(.ProseMirror img) { max-width: 100%; height: auto; display: block; margin-inline: auto; border-radius: var(--radius-md); }
+.texto :global(.ProseMirror audio) { width: 100%; }
+.texto :global(.ProseMirror code) { font-family: var(--font-mono); font-size: 0.85em; background: var(--color-mist-100); padding: 0 0.25em; border-radius: var(--radius-sm); }
+.texto :global(.ProseMirror table) { border-collapse: collapse; width: 100%; font-family: var(--font-sans); font-size: var(--text-ui); }
+.texto :global(.ProseMirror th),
+.texto :global(.ProseMirror td) { border-bottom: var(--line-soft); padding: 0.5em 0.6em; vertical-align: top; text-align: left; }
+.texto :global(.ProseMirror th) { border-bottom: var(--line); font-weight: 600; }
+.texto :global(.ProseMirror .ProseMirror-selectednode) { outline: 2px solid var(--color-ink); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+/* Texto vazio: convite discreto na primeira linha. */
+.texto :global(.ProseMirror > p:only-child:has(> br.ProseMirror-trailingBreak:only-child)::before) {
+  content: "Comece a escrever. ## faz um título, > uma citação, --- uma quebra de cena.";
   float: left;
   height: 0;
+  color: var(--color-ink-soft);
   pointer-events: none;
 }
 
-.arrastando { outline: 2px dashed var(--color-ink); outline-offset: 6px; }
+.arrastando { outline: 2px dashed var(--color-ink); outline-offset: 12px; border-radius: var(--radius-md); }
 
-/* Barra no celular: linha rolável colada acima do teclado. */
+/* ─── Barra de cima (desktop): some enquanto se digita ───
+   iA Writer/Ulysses: digitou, a barra se recolhe (opacidade); mexeu o
+   mouse, passou por cima ou deu Tab, ela volta. */
+.barraTopo {
+  transition: opacity var(--duration-slow) var(--ease-suave);
+}
+[data-digitando="true"] .barraTopo:not(:hover, :focus-within) {
+  opacity: 0;
+}
+[data-digitando="true"] .status:not(:hover, :focus-within) {
+  opacity: 0.6;
+}
+.status {
+  transition: opacity var(--duration-slow) var(--ease-suave);
+}
+@media (prefers-reduced-motion: reduce) {
+  .barraTopo,
+  .status {
+    transition-duration: var(--duration-fast);
+  }
+}
+
+/* Barra no celular: linha rolável colada na base (ou acima do teclado). */
 .barraMovel {
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
 .barraMovel::-webkit-scrollbar { display: none; }
+
+/* ─── Modo foco: só o texto ─── */
+.foco {
+  padding-block: 14vh 40vh;
+}
+.sairFoco {
+  opacity: 0.35;
+  transition: opacity var(--duration-base) var(--ease-suave);
+}
+.sairFoco:hover,
+.sairFoco:focus-visible {
+  opacity: 1;
+}

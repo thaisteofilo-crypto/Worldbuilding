@@ -1,0 +1,132 @@
+{
+  "390": {
+    "arquivo": {
+      "title": "Arquivo · Admin · Korú",
+      "banners": 11,
+      "botoes": [
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        },
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        },
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        }
+      ],
+      "miniRaio": "12px",
+      "scrollW": 390,
+      "proposito": "O que muda pouco: imagens, banners, perguntas e configurações.",
+      "nav": [
+        "Escrever",
+        "Leitoras",
+        "Arquivo"
+      ]
+    },
+    "filechooser": true,
+    "config": {
+      "title": "Configurações · Admin · Korú",
+      "temBannerCard": false,
+      "skant": false
+    },
+    "titlePersonagem": "Personagens · Imagens · Admin · Korú",
+    "titleImagens": "Capas · Imagens · Admin · Korú",
+    "doc": {
+      "publicar": {
+        "x": 279,
+        "y": 88,
+        "right": 372,
+        "w": 390
+      },
+      "folhaRaio": "12px",
+      "caixaRaio": "12px",
+      "caixaH": 716,
+      "proposito": "Escreva; salva sozinho. Publique pelo botão no alto.",
+      "toolbarMovel": {
+        "top": 838,
+        "bottom": 891,
+        "vh": 844
+      }
+    },
+    "entrada": {
+      "title": "Escrever · Korú",
+      "proposito": "Escreva, publique e acompanhe seus textos. Comece por um novo ou abra um da lista."
+    },
+    "menu": {
+      "itens": [
+        "Agendar",
+        "Abrir o texto"
+      ],
+      "destaque": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset"
+    }
+  },
+  "1440": {
+    "arquivo": {
+      "title": "Arquivo · Admin · Korú",
+      "banners": 11,
+      "botoes": [
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        },
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        },
+        {
+          "txt": "Enviar imagem",
+          "raio": "3.35544e+07px",
+          "h": 44
+        }
+      ],
+      "miniRaio": "12px",
+      "scrollW": 1440,
+      "proposito": "O que muda pouco: imagens, banners, perguntas e configurações.",
+      "nav": [
+        "Escrever",
+        "Leitoras",
+        "Arquivo"
+      ]
+    },
+    "filechooser": true,
+    "config": {
+      "title": "Configurações · Admin · Korú",
+      "temBannerCard": false,
+      "skant": false
+    },
+    "titlePersonagem": "Personagens · Imagens · Admin · Korú",
+    "titleImagens": "Capas · Imagens · Admin · Korú",
+    "doc": {
+      "publicar": {
+        "x": 1087,
+        "y": 104,
+        "right": 1180,
+        "w": 1440
+      },
+      "folhaRaio": "12px",
+      "caixaRaio": "12px",
+      "caixaH": 720,
+      "proposito": "Escreva; salva sozinho. Publique pelo botão no alto."
+    },
+    "entrada": {
+      "title": "Escrever · Korú",
+      "proposito": "Escreva, publique e acompanhe seus textos. Comece por um novo ou abra um da lista."
+    },
+    "menu": {
+      "itens": [
+        "Agendar",
+        "Abrir o texto"
+      ],
+      "destaque": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset"
+    }
+  },
+  "quando": "2026-11-04T07:50:47.639Z"
+}

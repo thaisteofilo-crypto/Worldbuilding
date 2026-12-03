@@ -2,14 +2,14 @@
   "url": "/mundo",
   "medidas": [
     {
-      "nome": "As 13 regras",
+      "nome": "Por onde começar",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Personagens",
+      "nome": "As 13 regras",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,

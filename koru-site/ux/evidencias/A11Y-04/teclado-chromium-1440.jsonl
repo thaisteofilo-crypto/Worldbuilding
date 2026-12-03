@@ -31,3 +31,24 @@
 {"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
 {"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
 {"tarefa":"7. publicar e despublicar um texto","texto":"/admin/texto/contos/amara","estados":["No ar","Rascunho","No ar"]}
+{"tarefa":"2. ir ao capítulo pelo sumário","passos":30,"destino":"#conteudo","item":"I · O que ela é"}
+{"tarefa":"3. tocar, pausar e avançar o áudio","passos":25,"depoisDeEnter":"Pausar (carregando o áudio)","avancar":2}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"1. abrir uma história pelo índice","passos":4,"destino":"/contos/amara"}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"5. acionar Próximo","passos":24,"destino":"/livro/02"}
+{"tarefa":"6. fazer login","ok":true,"url":"/entrar","anuncio":"E-mail ou senha não conferem. Confira e tente de novo.","focoEm":"input:","so":"keyboard.type/press"}
+{"tarefa":"8. ver o painel de leitoras","passos":3}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/livro/01","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
+{"tarefa":"1. abrir uma história pelo índice","passos":4,"destino":"/contos/amara"}
+{"tarefa":"3. tocar, pausar e avançar o áudio","ok":false,"motivo":"sem botão Ouvir nesta rota"}
+{"tarefa":"4. abrir e fechar menu e painéis","ok":true}
+{"tarefa":"5. acionar Próximo","passos":24,"destino":"/livro/02"}
+{"tarefa":"6. fazer login","ok":true,"url":"/entrar","anuncio":"E-mail ou senha não conferem. Confira e tente de novo.","focoEm":"input:","so":"keyboard.type/press"}
+{"tarefa":"8. ver o painel de leitoras","passos":3}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/livro/01","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/contos/amara","primeiro":"Pular para o texto"}
+{"tarefa":"9. pular para o texto é o primeiro focável (leitor e admin)","rota":"/admin","primeiro":"Pular para o conteúdo"}
+{"tarefa":"7. publicar e despublicar um texto","texto":"/admin/texto/contos/amara","estados":["No ar","Rascunho","No ar"]}

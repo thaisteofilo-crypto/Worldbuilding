@@ -1,0 +1,672 @@
+{
+  "data": "2026-11-24T18:12:50.348Z",
+  "rodada": "R6",
+  "base": "http://localhost:3000",
+  "viewports": {
+    "390": {
+      "livro": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 39,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 44,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir O que ela é",
+            "w": 100,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 139,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 40.0006,
+          "h1Depois": 40.0006,
+          "pAntes": 18.0006,
+          "pDepois": 19.8007
+        },
+        "persisteRecarga": true,
+        "itensSumario": 16,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/livro/02"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "conto": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 39,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 44,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir Amara · Conto de Origem",
+            "w": 100,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 139,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 40.0006,
+          "h1Depois": 40.0006,
+          "pAntes": 18.0006,
+          "pDepois": 19.8007
+        },
+        "persisteRecarga": true,
+        "itensSumario": 7,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/contos/amara"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "biblia": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 39,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 44,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir Física · A Natureza do Akwu",
+            "w": 100,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 139,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 40.0006,
+          "h1Depois": 40.0006,
+          "pAntes": 18.0006,
+          "pDepois": 19.8007
+        },
+        "persisteRecarga": true,
+        "itensSumario": 4,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/biblia/parte-01"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "mundo": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 39,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 44,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Áudio em breve: este texto ainda não tem",
+            "w": 170,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 139,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Áudio em breve",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 40.0006,
+          "h1Depois": 40.0006,
+          "pAntes": 18.0006,
+          "pDepois": 19.8007
+        },
+        "persisteRecarga": true,
+        "itensSumario": 3,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/mundo"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "entrePaginas": {
+        "escalaConto": "1.2"
+      },
+      "reducedMotionTransicao": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke",
+      "diffEstrutural": {
+        "livro": 0,
+        "conto": 0,
+        "biblia": 0,
+        "mundo": 0
+      },
+      "assinaturaLivro": "div[role=group,data-slot=controles-leitura]\n  button[data-slot=button,data-controle=ouvir,type=button]\n    svg[]\n      path[]\n    span[]\n  span[role=status,data-slot=estado-audio]\n  button[data-slot=button,data-controle=tamanho,aria-haspopup=dialog,type=button]\n    svg[]\n      path[]\n  button[data-slot=sheet-trigger,data-controle=sumario,aria-haspopup=dialog,type=button]\n    svg[]\n      path[]\n    span[]\n    span[data-slot=character-dot]\n      span[]\n",
+      "errosConsole": {
+        "meus": [],
+        "outros": [
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu"
+        ]
+      }
+    },
+    "1440": {
+      "livro": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 49,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 82,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir O que ela é",
+            "w": 102,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 143,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 64,
+          "h1Depois": 64,
+          "pAntes": 21,
+          "pDepois": 23.1
+        },
+        "persisteRecarga": true,
+        "itensSumario": 16,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/livro/02"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "conto": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 49,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 82,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir Amara · Conto de Origem",
+            "w": 102,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 143,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 64,
+          "h1Depois": 64,
+          "pAntes": 21,
+          "pDepois": 23.1
+        },
+        "persisteRecarga": true,
+        "itensSumario": 7,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/contos/amara"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "biblia": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Menu",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Korú · início",
+            "w": 49,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 82,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Ouvir Física · A Natureza do Akwu",
+            "w": 102,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 143,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 6,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Ouvir",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 64,
+          "h1Depois": 64,
+          "pAntes": 21,
+          "pDepois": 23.1
+        },
+        "persisteRecarga": true,
+        "itensSumario": 4,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/biblia/parte-01"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "mundo": {
+        "caixas": 1,
+        "interativos": [
+          {
+            "nome": "Korú · início",
+            "w": 49,
+            "h": 44,
+            "slot": "marca"
+          },
+          {
+            "nome": "Bíblia",
+            "w": 49,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Contos",
+            "w": 60,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Livro",
+            "w": 44,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Perguntas",
+            "w": 80,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "EntrarEntrar",
+            "w": 82,
+            "h": 44,
+            "slot": "site-header"
+          },
+          {
+            "nome": "Áudio em breve: este texto ainda não tem",
+            "w": 177,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Tamanho da letra e outras ações",
+            "w": 44,
+            "h": 44,
+            "slot": "button"
+          },
+          {
+            "nome": "Sumário",
+            "w": 143,
+            "h": 44,
+            "slot": "sheet-trigger"
+          }
+        ],
+        "nInterativos": 9,
+        "ordem": [
+          "ouvir",
+          "tamanho",
+          "sumario"
+        ],
+        "ouvir": {
+          "texto": "Áudio em breve",
+          "visivel": true
+        },
+        "t5Toques": 2,
+        "anuncioTamanho": [
+          "Letra em 110%"
+        ],
+        "escala": {
+          "h1Antes": 64,
+          "h1Depois": 64,
+          "pAntes": 21,
+          "pDepois": 23.1
+        },
+        "persisteRecarga": true,
+        "itensSumario": 3,
+        "t7": {
+          "toques": 2,
+          "moveu": true,
+          "destino": "/mundo"
+        },
+        "rolandoParaBaixo": {
+          "ocupado": 0,
+          "fracaoTexto": 1,
+          "oculto": true
+        },
+        "voltaAoSubir": true
+      },
+      "entrePaginas": {
+        "escalaConto": "1.2"
+      },
+      "reducedMotionTransicao": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke",
+      "diffEstrutural": {
+        "livro": 0,
+        "conto": 0,
+        "biblia": 0,
+        "mundo": 0
+      },
+      "assinaturaLivro": "div[role=group,data-slot=controles-leitura]\n  button[data-slot=button,data-controle=ouvir,type=button]\n    svg[]\n      path[]\n    span[]\n  span[role=status,data-slot=estado-audio]\n  button[data-slot=button,data-controle=tamanho,aria-haspopup=dialog,type=button]\n    svg[]\n      path[]\n  button[data-slot=sheet-trigger,data-controle=sumario,aria-haspopup=dialog,type=button]\n    svg[]\n      path[]\n    span[]\n    span[data-slot=character-dot]\n      span[]\n",
+      "errosConsole": {
+        "meus": [],
+        "outros": [
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu",
+          "http://localhost:3000/mundo :: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable inpu"
+        ]
+      }
+    }
+  },
+  "falhas": [
+    "390 livro: h1 não escalou (40.0006 -> 40.0006)",
+    "390 conto: h1 não escalou (40.0006 -> 40.0006)",
+    "390 biblia: h1 não escalou (40.0006 -> 40.0006)",
+    "390 mundo: h1 não escalou (40.0006 -> 40.0006)",
+    "1440 livro: h1 não escalou (64 -> 64)",
+    "1440 conto: h1 não escalou (64 -> 64)",
+    "1440 biblia: h1 não escalou (64 -> 64)",
+    "1440 mundo: 9 interativos no 1º viewport (> 6)",
+    "1440 mundo: h1 não escalou (64 -> 64)"
+  ]
+}

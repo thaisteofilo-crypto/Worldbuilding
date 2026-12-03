@@ -9,9 +9,18 @@ import { cn } from "@/lib/utils"
  * sage, com fio preto: a cor nunca carrega o significado sozinha (A11Y-07).
  * Variantes legadas do shadcn (destructive, success, warning, ghost, link)
  * caem num dos visuais abaixo; a P8 remove os aliases.
+ *
+ * É selo, não controle: 24px de altura, fora da regra de 44px. Com asChild
+ * virando link, quem chama garante o alvo de toque (A11Y-01); o hover só
+ * aparece quando o selo é <a> ([a&]:), como no shadcn.
  */
 const badgeVariants = cva(
-  "inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-ink px-2.5 font-sans text-caption font-medium text-ink [&>svg]:pointer-events-none [&>svg]:size-3",
+  [
+    "inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 overflow-hidden whitespace-nowrap",
+    "rounded-full border border-ink px-2.5 font-sans text-caption font-medium text-ink",
+    "[a&]:transition-colors [a&]:hover:bg-mist-200",
+    "[&>svg]:pointer-events-none [&>svg]:shrink-0 [&>svg]:size-3",
+  ].join(" "),
   {
     variants: {
       variant: {
@@ -41,7 +50,14 @@ function Badge({
     children: React.ReactNode
   }) {
   const Comp = asChild ? Slot.Root : "span"
-  return <Comp data-slot="badge" className={cn(badgeVariants({ variant }), className)} {...props} />
+  return (
+    <Comp
+      data-slot="badge"
+      data-variant={variant ?? "default"}
+      className={cn(badgeVariants({ variant }), className)}
+      {...props}
+    />
+  )
 }
 
-export { Badge,  }
+export { Badge, badgeVariants }

@@ -6,14 +6,17 @@
  *   sumário (mobile). Antes do primeiro toque mostra só "Ouvir" e
  *   "Ouvir daqui"; depois, trilho, ±15 s, play/pausa e velocidade.
  * - variante "sheet": o player expandido do mini-player, com relógio.
- * O relógio nunca tem aria-live; o trilho é um range nativo com
- * aria-valuetext por extenso e passo de 5 s nas setas.
+ * O relógio nunca tem aria-live; o trilho é o Slider do Radix (role
+ * "slider") com aria-valuetext por extenso e passo de 5 s nas setas.
  * Espaço alterna play/pausa só com o foco dentro do player.
+ * UI-02: todo botão é o Button de components/ui (play = primaria em círculo;
+ * ±15 s = segmentado em círculo; "Fechar o player" = secundaria).
  */
 
 import * as React from "react"
 import Link from "next/link"
-import { ArrowClockwiseIcon, ArrowCounterClockwiseIcon, CircleNotchIcon, HeadphonesIcon, PauseIcon, PlayIcon } from "@phosphor-icons/react"
+import { Slider } from "radix-ui"
+import { ArrowClockwiseIcon, ArrowCounterClockwiseIcon, HeadphonesIcon, PauseIcon, PlayIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -22,7 +25,6 @@ import { tempoCurto, tempoPorExtenso } from "@/lib/audio/sincronia"
 import {
   alternar,
   buscar,
-  definirImersivo,
   fechar,
   ouvirDaqui,
   pular,
@@ -33,11 +35,9 @@ import {
 import { Velocidade } from "@/components/audio/velocidade"
 import { consumirFocoPendente } from "@/components/audio/player-inicio"
 import styles from "@/components/audio/audio.module.css"
+import { Reticencias } from "@/components/leitura/reticencias"
 
 const SALTO = 15
-
-const iconeRedondo =
-  "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-mist-100 text-ink hover:bg-mist-200 disabled:border-dashed"
 
 export function BotaoPlay({ grande = false, className }: { grande?: boolean; className?: string }) {
   const { estado, atual, pagina } = useAudio()
@@ -47,59 +47,62 @@ export function BotaoPlay({ grande = false, className }: { grande?: boolean; cla
   // Carregando já é "tocando" para quem aperta: o rótulo diz a ação (pausar), o estado vai junto (AUD-02).
   const rotulo = carregando ? "Pausar (carregando o áudio)" : tocando ? "Pausar" : `Ouvir ${titulo}`
   return (
-    <button
-      type="button"
-      onClick={alternar}
+    <Button
+      variant="primaria"
+      size="icone"
+      onClick={() => alternar()}
       aria-label={rotulo}
       aria-busy={carregando || undefined}
       data-slot="play-pausa"
-      className={cn(
-        "inline-flex shrink-0 items-center justify-center rounded-full bg-ink text-paper",
-        grande ? "size-12" : "size-11",
-        className
-      )}
+      className={cn(grande && "size-12", className)}
     >
       {carregando ? (
-        <CircleNotchIcon aria-hidden="true" className={cn("size-5", styles.girando)} />
+        // IDV-03: carregando por forma (pontos em onda), sem apagar o ícone.
+        <Reticencias className="m-0 text-read" />
       ) : tocando ? (
         <PauseIcon aria-hidden="true" className="size-5" />
       ) : (
         <PlayIcon aria-hidden="true" className="ml-0.5 size-5" />
       )}
-    </button>
+    </Button>
   )
 }
 
 export function BotoesSalto() {
   return (
     <>
-      <button type="button" onClick={() => pular(-SALTO)} aria-label="Voltar 15 segundos" className={iconeRedondo}>
+      <Button variant="segmentado" size="icone" onClick={() => pular(-SALTO)} aria-label="Voltar 15 segundos">
         <ArrowCounterClockwiseIcon aria-hidden="true" className="size-5" />
-      </button>
-      <button type="button" onClick={() => pular(SALTO)} aria-label="Avançar 15 segundos" className={iconeRedondo}>
+      </Button>
+      <Button variant="segmentado" size="icone" onClick={() => pular(SALTO)} aria-label="Avançar 15 segundos">
         <ArrowClockwiseIcon aria-hidden="true" className="size-5" />
-      </button>
+      </Button>
     </>
   )
 }
 
 function Trilho() {
   const { t, duracao } = useAudio()
-  const d = Math.max(duracao, 1)
-  const pct = `${Math.min(100, (t / d) * 100)}%`
+  const d = Math.max(Math.round(duracao), 1)
   return (
-    <input
-      type="range"
+    <Slider.Root
       min={0}
-      max={Math.round(d)}
+      max={d}
       step={5}
-      value={Math.min(Math.round(t), Math.round(d))}
-      onChange={(e) => buscar(Number(e.currentTarget.value))}
-      aria-label="Posição no áudio"
-      aria-valuetext={`${tempoPorExtenso(t)} de ${tempoPorExtenso(d)}`}
+      value={[Math.min(Math.round(t), d)]}
+      onValueChange={([v]) => buscar(v)}
       className={styles.trilho}
-      style={{ "--pct": pct } as React.CSSProperties}
-    />
+    >
+      <Slider.Track className={styles.fio}>
+        <Slider.Range className={styles.feito} />
+      </Slider.Track>
+      <Slider.Thumb
+        data-slot="trilho"
+        aria-label="Posição no áudio"
+        aria-valuetext={`${tempoPorExtenso(t)} de ${tempoPorExtenso(duracao)}`}
+        className={styles.marcador}
+      />
+    </Slider.Root>
   )
 }
 
@@ -137,7 +140,7 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
   }
 
   const aoTeclar = (e: React.KeyboardEvent) => {
-    if (e.key === " " && (e.target as HTMLElement).tagName === "INPUT") {
+    if (e.key === " " && (e.target as HTMLElement).getAttribute("role") === "slider") {
       e.preventDefault()
       alternar()
     }
@@ -220,17 +223,6 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
           >
             Ouvir daqui
           </Button>
-          <Button
-            variant="segmentado"
-            size="compacto"
-            aria-pressed={imersivo}
-            onClick={() => {
-              definirImersivo(!imersivo)
-              aoIrAoTexto?.()
-            }}
-          >
-            Modo imersivo
-          </Button>
           {imersivo && !seguindo && (
             <Button variant="secundaria" size="compacto" onClick={() => { voltarAVoz(); aoIrAoTexto?.() }}>
               Voltar à voz
@@ -244,21 +236,21 @@ export function PlayerSumario({ variante = "painel", aoIrAoTexto }: PlayerSumari
             <Link
               href={paragrafo ? `${atual.obra.href}#${paragrafo}` : atual.obra.href}
               onClick={aoIrAoTexto}
-              className="inline-flex min-h-11 items-center text-ui underline underline-offset-4"
+              className="press inline-flex min-h-11 items-center rounded-full px-3 text-ui underline underline-offset-4 hover:bg-mist-200"
             >
               Ir ao texto
             </Link>
           )}
-          <button
-            type="button"
+          <Button
+            variant="secundaria"
+            size="compacto"
             onClick={() => {
               fechar()
               aoIrAoTexto?.()
             }}
-            className="inline-flex min-h-11 items-center text-ui underline underline-offset-4"
           >
             Fechar o player
-          </button>
+          </Button>
         </div>
       )}
     </div>

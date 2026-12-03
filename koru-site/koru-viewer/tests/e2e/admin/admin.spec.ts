@@ -93,7 +93,7 @@ test.describe("ADM-01 · 3 portas e entrada com 1 ação", () => {
   test("navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26)", async ({ page }) => {
     await page.goto("/admin")
     const itens = page.getByRole("navigation", { name: "Admin" }).getByRole("link")
-    await expect(itens).toHaveText(["Início", "Leitoras", "Arquivo"])
+    await expect(itens).toHaveText(["Escrever", "Leitoras", "Arquivo"])
     // A ação de entrada é "Novo texto": a única pílula preta da tela (IDV-04, ADMIN-UX).
     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveCount(1)
     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveClass(/bg-ink/)
@@ -386,16 +386,17 @@ test.describe("ADM-06 · seu site em 3 passos e configurações", () => {
     await bloco.screenshot({ path: path.join(EVID6, `seu-site-3-passos-${info.project.name}.png`) })
   })
 
-  test("Configurações numa página: sanfona com 4 seções, cada controle com ajuda e salvamento automático", async ({ page }, info) => {
+  test("Configurações numa página: sanfona com 3 seções, cada controle com ajuda e salvamento automático", async ({ page }, info) => {
     await page.goto("/admin/arquivo/configuracoes")
     const gatilhos = page.locator("[data-slot=configuracoes] [data-slot=accordion-trigger]")
-    await expect(gatilhos).toHaveText(["Site", "Abertura", "Chamadas da página inicial", "Perguntas ao mundo"])
+    // R6 rodada 2: só os textos que o site mostra hoje (home = abertura + Personagens).
+    await expect(gatilhos).toHaveText(["Página inicial", "Nome do site e rodapé", "Perguntas ao mundo"])
     for (const g of await gatilhos.all()) {
       await expect(g).toHaveAttribute("aria-expanded", /true|false/)
       if ((await g.getAttribute("aria-expanded")) === "false") await g.click()
     }
     const controles = page.locator("[data-slot=configuracoes] :is(input, textarea, [role=switch])")
-    expect(await controles.count()).toBeGreaterThanOrEqual(7)
+    expect(await controles.count()).toBeGreaterThanOrEqual(5)
     const semAjuda: string[] = []
     for (const c of await controles.all()) {
       const ids = ((await c.getAttribute("aria-describedby")) ?? "").split(/\s+/).filter(Boolean)
@@ -586,7 +587,7 @@ test.describe("HEU-03 · arquivar com desfazer e exclusão nominal", () => {
 
     await barra(page).getByRole("button", { name: "Publicar" }).click()
     await page.getByRole("dialog").getByRole("button", { name: "Arquivar" }).click()
-    await barra(page).getByRole("button", { name: "Opções" }).click()
+    await barra(page).getByRole("button", { name: "Mudar estado" }).click()
     await page.getByRole("dialog").getByRole("button", { name: "Excluir para sempre" }).click()
     const dialogo = page.getByRole("alertdialog")
     await expect(dialogo).toContainText(titulo)

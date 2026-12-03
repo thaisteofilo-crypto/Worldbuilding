@@ -1,0 +1,13 @@
+390 dobra {"pretas":["Começar pela Bíblia"],"passos":["biblia","contos","livro"],"h1":"Korú"}
+390 T1 toques=1/2 OK /contos/amara
+390 T2 toques=1/1 OK /contos/amara#p-40 · pílulas pretas na dobra: ["Continuar: Amara"]
+390 T6 toques=2/2 OK "Rimba Ngozi Floresta sagrada: dossel de Ariku entre o teto " · rolagem 0→0 · foco volta em Rimba Ngozi
+390 T8 toques=3/3 OK POST /api/koru-chat enviado
+390 T9 toques=1/2 OK /personagens/temiku
+1440 dobra {"pretas":["Começar pela Bíblia"],"passos":["biblia","contos","livro"],"h1":"Korú"}
+1440 T1 toques=1/2 OK /contos/amara
+1440 T2 toques=1/1 OK /contos/amara#p-40 · pílulas pretas na dobra: ["Continuar: Amara"]
+1440 T6 toques=2/2 OK "Rimba Ngozi Floresta sagrada: dossel de Ariku entre o teto " · rolagem 0→0 · foco volta em BODY
+1440 T8 toques=2/3 OK POST /api/koru-chat enviado
+1440 T9 toques=1/2 OK /personagens/temiku
+todas as tarefas dentro do limite

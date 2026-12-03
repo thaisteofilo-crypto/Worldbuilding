@@ -38,7 +38,7 @@ const SLUG = /^(livro|contos|biblia)\/[a-z0-9-]+$/
 const LIMITE_AUDIO_BYTES = 200 * 1024 * 1024
 
 function ehIdParagrafo(v: unknown): v is IdParagrafo {
-  return typeof v === "string" && /^p-d+$/.test(v)
+  return typeof v === "string" && /^p-\d+$/.test(v)
 }
 
 /** Parse tipado do jsonb `mapa` (AUD-05): devolve null se algum trecho vier fora do contrato. */

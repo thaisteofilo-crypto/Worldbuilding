@@ -1,114 +1,309 @@
 /*
- * Leitura (P2). Estilos que não cabem em utilitário: a escala do A−/A+,
- * o marcador da voz no modo imersivo e a interface que some ao rolar.
- * Só tokens (var(--…)); nenhuma cor literal (IDV-01).
+ * Leitura (R6). Página ÚNICA de livro, contos, bíblia e Mundo: coluna,
+ * cabeçalho, corpo MDX e fim. Tamanhos só dos tokens --text-leitura-*
+ * (app/globals.css) e ritmo só dos tokens --leitura-* (múltiplos de 4px).
+ * Também guarda o marcador da voz, a interface que some ao rolar e o
+ * "Mais" do painel. Nenhuma cor literal (IDV-01).
  */
 
-/* ─── Coluna de leitura (IDV-02, LEI-04) ─────────────────────────────
-   Serifa 18/27 no mobile e 25/34 a partir de 992px. --escala vem do
-   ajuste de texto (5 passos). A largura em `em` acompanha a escala, então
-   a linha fica entre 45 e 75 caracteres em qualquer tamanho. */
-.corpo {
-  --escala: 1;
-  max-width: 31em;
-  /* Nunca mais largo que a coluna (texto a 200%, tabelas largas: MOB-01). */
+/* ─── Coluna única (TIP-04, TIP-05) ──────────────────────────────────
+   Rótulo, título, lede, corpo e fim dividem ESTA coluna: mesma largura,
+   mesmo eixo esquerdo, centrada na 1ª trilha da grade (GRADE_LEITURA).
+   42rem a 21px dá ~65 caracteres; no celular a coluna é a tela menos o
+   respiro lateral. Em rem (não em em): o A−/A+ muda a letra sem mexer no
+   eixo. --sangria: quanto tabelas e blocos de código saem da coluna para
+   o texto deles ficar no eixo do parágrafo. */
+.coluna {
+  --sangria: 0.5rem;
   width: 100%;
   min-width: 0;
+  max-width: var(--leitura-coluna);
   margin-inline: auto;
-  font-family: var(--font-serif);
-  font-size: calc(var(--text-read) * var(--escala));
-  /* DIAGRAMACAO: entrelinha 1,6 (18/28,8) no celular. */
-  line-height: 1.6;
-  /* Sem tracking extra: no celular cada caractere conta para os 45 por linha. */
-  letter-spacing: 0;
-  overflow-wrap: break-word;
-  /* No celular (coluna de 284 a 354px) a 18px a linha média fica em ~45
-     caracteres; hifenizar (lang pt-BR) e apertar o espaço entre palavras
-     tira as linhas curtas que a quebra de palavra longa deixava (IDV-02). */
-  hyphens: auto;
-  word-spacing: -0.04em;
 }
-@media (min-width: 48rem) {
-  .corpo {
-    max-width: 28em;
-    hyphens: manual;
-    word-spacing: normal;
+@media (min-width: 36rem) {
+  .coluna {
+    --sangria: 0.75rem;
   }
 }
-@media (min-width: 62rem) {
-  .corpo {
-    max-width: 30em;
-    font-size: calc(var(--text-read-lg) * var(--escala));
-    /* DIAGRAMACAO: 25/38,75 = 1,55 (antes 1,36, apertado para 68 caracteres). */
-    line-height: 1.55;
-    letter-spacing: 0.004em;
+/* Grade da leitura (GRADE_LEITURA): o site-container com respiro lateral
+   próprio no celular (TIP-04: cada pixel da linha conta a 390). Dois
+   seletores de classe para vencer o .site-container da camada components. */
+@media (max-width: 35.99rem) {
+  :global(.site-container).grade {
+    padding-inline: var(--leitura-respiro);
   }
 }
 
-/* ─── Diagramação do corpo (DIAGRAMACAO) ─────────────────────────────
-   Ritmo vertical em `lh` (parágrafo 1lh, citação e quebra de cena 2lh,
-   tabela 1,5lh); títulos com mais ar acima que abaixo (nos componentes MDX).
-   Viúvas e órfãs: `pretty` no texto corrido, `balance` nos títulos. Tudo
-   à esquerda. */
+/* ─── Cabeçalho: rótulo → h1 → lede (TIP-02, TIP-06, HIE-01) ─────────
+   Três degraus de ênfase na 1ª tela (HIE-01): o h1 (título), o h2 da 1ª
+   seção, e o texto (rótulo, lede e corpo no mesmo degrau, separados por
+   cor e posição, não por tamanho). Título e lede seguem o A−/A+ (--escala,
+   gravada no <article> pela caixa de controles), como o corpo (TIP-02,
+   CTL-02): a proporção entre os níveis não muda com a escala. */
+.cabecalho {
+  padding-block: var(--leitura-topo) var(--leitura-cabecalho-corpo);
+}
+/* Onde estou (HIE-03): ponto da cor da obra + rótulo, no degrau do corpo,
+   em cor de apoio. O mesmo nos 4 tipos (TIP-05). */
+.rotuloObra {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura) * var(--escala, 1));
+  line-height: 1.4;
+  letter-spacing: var(--text-leitura--letter-spacing);
+  color: var(--color-ink-muted);
+}
+.titulo {
+  margin-block-start: var(--leitura-rotulo-titulo);
+  font-family: var(--font-display);
+  font-size: calc(var(--text-leitura-titulo) * var(--escala, 1));
+  line-height: var(--text-leitura-titulo--line-height);
+  letter-spacing: var(--text-leitura-titulo--letter-spacing);
+  font-weight: 300;
+  text-wrap: balance;
+}
+.lede,
+.subtitulo {
+  max-width: 34em;
+  margin-block-start: var(--leitura-titulo-lede);
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura-lede) * var(--escala, 1));
+  line-height: var(--text-leitura-lede--line-height);
+  letter-spacing: var(--text-leitura-lede--letter-spacing);
+  text-wrap: balance;
+}
+
+/* ─── Corpo (TIP-03) ─────────────────────────────────────────────────
+   --escala vem do ajuste de texto (A−/A+); a 1 (padrão) todo vão é
+   múltiplo de 4px. */
+.corpo {
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura) * var(--escala, 1));
+  line-height: var(--text-leitura--line-height);
+  letter-spacing: var(--text-leitura--letter-spacing);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
 .corpo :global(:is(p, li, blockquote, td, dd)) {
   text-wrap: pretty;
 }
+@media (max-width: 47.99rem) {
+  /* No celular cada caractere conta para a medida (TIP-04: 45+ por linha
+     com o corpo no mínimo de 18px): letra e espaço entre palavras mais
+     justos, e a linha enche até o fim (sem o "pretty", que encurta linhas
+     para evitar viúva). */
+  .corpo {
+    letter-spacing: -0.025em;
+    word-spacing: -0.1em;
+  }
+  .corpo :global(:is(p, li, blockquote, td, dd)) {
+    text-wrap: wrap;
+  }
+  /* Botões dentro do texto (ex.: "Começar" no Mundo) ficam com o espaço da interface. */
+  .corpo :global([data-slot="button"]) {
+    word-spacing: normal;
+  }
+}
 .corpo :global(:is(h2, h3, h4)) {
   text-wrap: balance;
+  hyphens: manual;
 }
-/* Títulos presos ao texto que abrem: o vão abaixo é sempre curto (1,5rem
-   no h2, 0,75rem no h3/h4), então o respiro acima (80 a 150px nos
-   rótulos, 48px no h3/h4) fica sempre ≥ 3x o de baixo, sem depender de
-   wrapper. O 1º título da coluna não tem vão acima (é o topo do texto). */
-.corpo :global(h2) {
-  margin-block-end: 1.5rem;
+
+/* Parágrafo: um vão só (≥ 0,75em e ≤ 0,75lh), nunca recuo junto. */
+.corpo :global(:is(p, ul, ol)) {
+  margin-block: 0 calc(var(--leitura-paragrafo) * var(--escala, 1));
 }
-.corpo :global(:is(h3, h4)) {
-  margin-block-end: 0.75rem;
+.corpo :global(li + li) {
+  margin-block-start: 0.25rem;
 }
-/* O bloco logo depois do título não soma margem própria (a tabela da
-   bíblia tem 1,5lh): o vão abaixo é sempre o do título. */
+
+/* Remissão da bíblia ("→ Ver Parte 03…"), fonte canônica: apoio. No degrau
+   do corpo, em cor de apoio (HIE-01: nada de um 4º tamanho na 1ª tela). */
+.nota {
+  max-width: 34em;
+  color: var(--color-ink-muted);
+}
+/* Letra de nota (tabelas, blocos de código, código em linha): TIP-01. */
+.letraNota {
+  font-size: calc(var(--text-leitura-nota) * var(--escala, 1));
+  line-height: var(--text-leitura-nota--line-height);
+  letter-spacing: var(--text-leitura-nota--letter-spacing);
+}
+.codigo {
+  border-radius: var(--radius-sm);
+  background: var(--color-mist-100);
+  padding: 0.125rem 0.375rem;
+  font-family: var(--font-mono);
+  font-size: calc(var(--text-leitura-nota) * var(--escala, 1));
+}
+/* Dentro de um bloco de código, o código herda a letra e o fundo do bloco. */
+.corpo :global(pre) .codigo {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ─── Títulos internos (TIP-02) ──────────────────────────────────────
+   h2: Inter Tight 300 (--text-leitura-secao). h3/h4: Hanken 600
+   (--text-leitura-sub), maior que o negrito do corpo. O numeral da seção
+   ("I", "Regra 01", "Era IV") vira rótulo acima do título. */
+.secao {
+  margin-block: var(--leitura-antes-secao) var(--leitura-depois-secao);
+  font-family: var(--font-display);
+  font-size: calc(var(--text-leitura-secao) * var(--escala, 1));
+  line-height: var(--text-leitura-secao--line-height);
+  letter-spacing: var(--text-leitura-secao--letter-spacing);
+  font-weight: 300;
+  text-wrap: balance;
+}
+/* Numeral da seção ("I", "Regra 01", "Era IV"): linha de apoio acima do
+   título, como o rótulo da obra acima do h1 (mesmo degrau, mesma cor). */
+.numeral {
+  display: block;
+  margin-block-end: var(--leitura-rotulo-titulo);
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura) * var(--escala, 1));
+  line-height: 1.4;
+  letter-spacing: var(--text-leitura--letter-spacing);
+  font-weight: 400;
+  color: var(--color-ink-muted);
+}
+.secaoPonto {
+  margin-inline-start: 0.35em;
+  vertical-align: 0.2em;
+}
+.sub {
+  margin-block: var(--leitura-antes-sub) var(--leitura-depois-sub);
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura-sub) * var(--escala, 1));
+  line-height: var(--text-leitura-sub--line-height);
+  letter-spacing: var(--text-leitura-sub--letter-spacing);
+  font-weight: 600;
+  text-wrap: balance;
+}
+.sub .numeral {
+  margin-block-end: 0.25rem;
+}
+
+/* O bloco logo depois de um título não soma margem própria. */
 .corpo :global(:is(h2, h3, h4) + *) {
   margin-block-start: 0;
 }
-/* Título que abre um grupo (ex.: as 13 regras em /mundo) é o 1º filho do
-   grupo e perde o vão de cima (first:mt-0); se há texto antes do grupo,
-   o vão volta (80px, ≥ 3x o de baixo). */
-.corpo :global(:is(p, ol, ul, blockquote, pre) + * > h2:first-child) {
-  margin-block-start: 5rem;
+/* O 1º bloco do texto encosta no cabeçalho (o vão é o do cabeçalho). */
+.corpo :global(.mdx-article) > :first-child,
+.corpo :global(.mdx-article > hr:first-child + *),
+.corpo > :first-child,
+.corpo > :global(:is(script, [hidden])) + *,
+.corpo > :global(section:first-of-type) > :first-child {
+  margin-block-start: 0;
 }
-/* O fio de quebra de cena logo antes de um rótulo de seção é redundante
-   (o rótulo e os 150px de ar já marcam a quebra): some. Entre parágrafos
-   ele fica, como quebra de cena. Fica no fluxo sem margens (o respiro
-   antes do rótulo continua medido a partir dele, LEI-06). */
+/* Fio de quebra no topo do texto (bíblia: "---" logo depois do título
+   do arquivo) não separa nada: sai do fluxo. */
+.corpo :global(.mdx-article > hr:first-child) {
+  display: none;
+}
+/* Fio de quebra logo antes de um título é redundante (o título já marca a
+   quebra): some sem ocupar espaço. */
 .corpo :global(hr:has(+ :is(h2, h3))),
 .corpo :global(hr:last-child) {
-  visibility: hidden;
-  margin-block: 0;
+  display: none;
 }
 
-/* Celular (< 48rem): nada rola na horizontal dentro do texto. Diagramas em
-   bloco de código quebram a linha. */
-@media (max-width: 47.99rem) {
-  .corpo :global(pre) {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-  }
+/* ─── Abertura: sem capitular (R6) ────────────────────────────────────
+   A capitular encurtava as 2 primeiras linhas (54 caracteres na medida de
+   60–75, TIP-04) e era a única diferença entre a prosa e a bíblia (TIP-05).
+   O 1º parágrafo abre como os outros, nos 4 tipos de leitura. */
+
+/* ─── Quebra de cena: três pontos no eixo da coluna ───────────────── */
+.corpo :global(hr) {
+  width: 2.25rem;
+  height: 0.3125rem;
+  margin-block: var(--leitura-bloco);
+  margin-inline: 0 auto;
+  border: 0;
+  background: radial-gradient(circle, var(--color-ink) 2px, transparent 2.5px) -0.375rem 50% / 1rem 100% repeat-x;
 }
 
-/* Desktop (≥ 62rem): a tabela cabe na coluna. Sem largura mínima e com as
-   palavras longas hifenizadas (ou partidas) dentro da célula, a largura
-   mínima de cada coluna cai e a tabela nunca passa da coluna de texto
-   (bíblia parte-03: 7 colunas em 750px). */
+/* Citação: fio de 2px com pontas redondas no eixo, texto recuado. */
+.corpo :global(blockquote) {
+  position: relative;
+  margin-block: var(--leitura-bloco);
+  border-inline-start: 0;
+  padding-inline-start: 1.25rem;
+}
+.corpo :global(blockquote > :last-child) {
+  margin-block-end: 0;
+}
+.corpo :global(blockquote)::before {
+  content: "";
+  position: absolute;
+  inset-block: 0.3em;
+  inset-inline-start: 0;
+  width: 2px;
+  border-radius: 999px;
+  background: var(--color-ink);
+}
+
+/* ─── Tabelas e blocos de código ─────────────────────────────────────
+   Cartão arredondado que sangra --sangria para os dois lados; o texto de
+   dentro fica no eixo da coluna. Tabela na letra do corpo; diagrama na de
+   nota (--text-leitura-nota). Rola na horizontal por dentro se não couber. */
+.corpo :global([data-tabela-empilhavel]),
+.corpo :global([data-diagrama]) {
+  margin-block: var(--leitura-bloco);
+  margin-inline: calc(-1 * var(--sangria));
+  padding-inline: var(--sangria);
+  border-radius: var(--radius-md);
+  background: var(--color-mist-100);
+  overscroll-behavior-x: contain;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+}
+.corpo :global([data-tabela-empilhavel]) {
+  padding-block: 0.5rem;
+}
+/* Tabela no degrau do corpo (HIE-01: a tabela é conteúdo, não nota; nada
+   de um 4º tamanho na 1ª tela), entrelinha um pouco mais justa. */
+.corpo :global([data-tabela-empilhavel] table) {
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura) * var(--escala, 1));
+  line-height: 1.5;
+}
+.corpo :global([data-tabela-empilhavel] tbody > tr:last-child),
+.corpo :global([data-tabela-empilhavel] tbody > tr:last-child > td) {
+  border-bottom: 0;
+}
+.corpo :global([data-tabela-empilhavel] tr:hover) {
+  background: var(--color-paper);
+}
+
+/* Diagrama (bloco de código da bíblia, desenho em texto): a linha NUNCA
+   quebra, senão o desenho desmancha (TIP-05). Letra de largura fixa
+   (--font-diagrama) para as colunas do desenho alinharem; o que não cabe
+   rola por dentro do cartão (região rotulada e focável), nunca a página. */
+.corpo :global([data-diagrama]) {
+  overflow-x: auto;
+}
+.corpo :global([data-diagrama] pre) {
+  margin: 0;
+  padding-block: 1rem;
+  font-family: var(--font-diagrama);
+  letter-spacing: 0;
+  word-spacing: 0;
+  white-space: pre;
+  overflow-wrap: normal;
+  hyphens: manual;
+}
+
+/* Desktop (≥ 62rem): a tabela cabe na coluna. */
 @media (min-width: 62rem) {
   .corpo :global([data-tabela-empilhavel] table) {
     min-width: 0;
-  }
-  /* Tabela de muitas colunas (bíblia): a letra da tabela é a de leitura
-     do celular (token --text-read), não a de 25px da prosa. */
-  .corpo :global([data-tabela-biblia] table) {
-    font-size: calc(var(--text-read) * var(--escala));
-    line-height: 1.45;
   }
   .corpo :global([data-tabela-empilhavel] :is(th, td)) {
     hyphens: auto;
@@ -121,8 +316,7 @@
 }
 
 /* Celular e tablet (< 62rem): tabelas viram pilha de linhas, a 1ª célula
-   como título da linha e as outras com o nome da coluna acima. Na coluna
-   de 504px do tablet uma tabela de 7 colunas também não cabe. */
+   como título da linha e as outras com o nome da coluna acima. */
 @media (max-width: 61.99rem) {
   .corpo :global([data-tabela-empilhavel]) {
     overflow-x: visible;
@@ -145,14 +339,10 @@
     padding-block: 0.75rem;
     border-bottom: 1px solid var(--color-ink);
   }
-  .corpo :global([data-tabela-empilhavel] tbody > tr:first-child) {
-    border-top: 2px solid var(--color-ink);
-  }
   .corpo :global([data-tabela-empilhavel] td) {
     display: block;
-    padding: 0.375rem 0 0;
+    padding: 0.25rem 0 0;
     border: 0;
-    line-height: 1.45;
   }
   .corpo :global([data-tabela-empilhavel] td:first-child) {
     padding-top: 0;
@@ -163,12 +353,30 @@
     display: block;
     margin-bottom: 0.125rem;
     font-family: var(--font-sans);
-    font-size: var(--text-caption);
-    line-height: var(--text-caption--line-height);
-    letter-spacing: 0.06em;
+    font-size: var(--text-leitura-rotulo);
+    line-height: var(--text-leitura-rotulo--line-height);
+    letter-spacing: var(--text-leitura-rotulo--letter-spacing);
     text-transform: uppercase;
     font-weight: 700;
   }
+}
+
+/* ─── Fim do texto (TIP-06, FLX-01) ───────────────────────────────── */
+.fim {
+  margin-block-start: var(--leitura-antes-fim);
+}
+.fimBloco {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--leitura-fim-dentro);
+}
+.fimFrase {
+  font-family: var(--font-sans);
+  font-size: calc(var(--text-leitura-lede) * var(--escala, 1));
+  line-height: var(--text-leitura-lede--line-height);
+  letter-spacing: var(--text-leitura-lede--letter-spacing);
+  text-wrap: balance;
 }
 
 /* Marcador da voz (AUD-05): fio preto de 2px na margem, sem tocar na
@@ -196,10 +404,14 @@
    O cabeçalho (P4) é localizado pelo data-slot do contrato. Com foco de
    teclado dentro dele, ele volta (nunca há controle escondido com foco);
    o foco devolvido a um botão depois de um toque não prende a interface. */
+/* MOV-01, LEI-06: uma só definição para o cabeçalho e os flutuantes, a
+   mesma do cabeçalho fora da leitura: 200ms (--duration-base) na curva de
+   gaveta (--ease-drawer) no deslocamento, opacidade em 150ms ease-out. */
 .cromo :global([data-slot="site-header"]) {
   transition:
-    transform var(--duration-base) ease,
-    opacity var(--duration-fast) ease;
+    transform var(--duration-base) var(--ease-drawer),
+    translate var(--duration-base) var(--ease-drawer),
+    opacity var(--duration-fast) var(--ease-out);
 }
 .cromo[data-cromo-oculto] :global([data-slot="site-header"]:not(:has(:focus-visible))) {
   transform: translateY(-100%);
@@ -213,12 +425,17 @@
   .cromo {
     --flutuantes-h: 124px;
   }
+  /* A11Y-01: o scroll-padding-bottom mora no <html>, que não herda a
+     variável do .cromo; sem isto o termo focado parava sob o "Sumário". */
+  :global(html):has(.cromo) {
+    --flutuantes-h: 124px;
+  }
 }
 
 .flutuantes {
   transition:
-    transform var(--duration-base) ease,
-    opacity var(--duration-fast) ease;
+    transform var(--duration-base) var(--ease-drawer),
+    opacity var(--duration-fast) var(--ease-out);
 }
 .flutuantes[data-oculto]:not(:has(:focus-visible)),
 .cromo[data-cromo-oculto] .flutuantes:not(:has(:focus-visible)) {
@@ -241,7 +458,50 @@
 
 /* "Você parou aqui": some sozinho em 3 s, só por opacidade. */
 .aviso {
-  transition: opacity var(--duration-fast) ease;
+  transition: opacity var(--duration-fast) var(--ease-out);
+}
+
+/* "Mais" do painel (MOV-02): abre e fecha por transição, nunca por
+   `hidden`. A altura anda pela grade (0fr ↔ 1fr), a opacidade e 4px de
+   descida acompanham. Abrir 200ms ease-out; fechar 150ms ease-out, sem
+   salto de altura. Transição (não keyframes): fechar no meio da abertura
+   volta do ponto atual. `visibility` tira o bloco fechado do foco e do
+   leitor de tela só no fim da saída. Sob reduce, só opacidade. */
+.mais {
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+  translate: 0 0;
+  visibility: visible;
+  transition:
+    grid-template-rows var(--duration-base) var(--ease-out),
+    margin-block-start var(--duration-base) var(--ease-out),
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-out),
+    visibility 0s linear 0s;
+}
+.mais[data-state="closed"] {
+  grid-template-rows: 0fr;
+  /* Devolve o vão (gap-3) do topo do painel: fechado, não ocupa nada. */
+  margin-block-start: -0.75rem;
+  opacity: 0;
+  translate: 0 -4px;
+  visibility: hidden;
+  transition-duration:
+    var(--duration-fast), var(--duration-fast), var(--duration-fast), var(--duration-fast), 0s;
+  transition-delay: 0s, 0s, 0s, 0s, var(--duration-fast);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mais,
+  .mais[data-state="closed"] {
+    translate: none;
+    transition:
+      opacity var(--duration-fast) var(--ease-out),
+      visibility 0s linear 0s;
+  }
+  .mais[data-state="closed"] {
+    transition-delay: 0s, var(--duration-fast);
+  }
 }
 .aviso[data-saindo] {
   opacity: 0;

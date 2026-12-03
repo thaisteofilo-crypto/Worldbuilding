@@ -1,0 +1,61 @@
+Revisor admin r2 · next dev offline (KORU_OFFLINE=1) em http://localhost:3200 · 2026-11-04T10:14:12.220Z
+[390] T21 capa: 3 toques até o seletor | seletor abriu: true | url /admin/arquivo/imagens
+[390] T21 personagem: 4 toques até o seletor | seletor abriu: true | url /admin/arquivo/imagens
+[390] T21 home (slot-inicio): 2 toques até o seletor | seletor abriu: true | url /admin/arquivo
+[390] T21 banner (slot-livro): 2 toques até o seletor | seletor abriu: true | url /admin/arquivo
+[390] altura /admin/arquivo: 2664px
+[390] altura /admin/arquivo/imagens: 3104px
+[390] altura /admin/arquivo/imagens/personagem: 1041px
+[390] Trocar capa | ok | indicador 176ms (aria-busy) | progressbar 1 | inputs bloqueados 34 | final null
+[390] troca de capa SEM Desfazer
+[390] Trocar capa | lenta | indicador 128ms (aria-busy) | progressbar 1 | inputs bloqueados 34 | final null
+[390] Trocar capa | falha | indicador 408ms (aria-busy) | progressbar 0 | inputs bloqueados 0 | final "Não deu para concluir. Tente de novo.Tentar de novo"
+[390] capas com menu (têm imagem): 1
+[390] Aprovar/ocultar conversa | ok | indicador nullms (null) | requests após 2 cliques 0 | final null
+[390] Aprovar/ocultar conversa | lenta | indicador 6ms (aria-busy) | requests após 2 cliques 1 | final null
+[390] ERRO passo page.goto: net::ERR_CONNECTION_RESET at http://localhost:3200/admin/arquivo/conversas
+Call log:
+[2m  - navigating to "http://localhost:3200
+[390] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos
+[390] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos
+[390] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos
+[1440] T21 capa: ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 personagem: ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 home (slot-inicio): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 banner (slot-livro): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] ERRO imagens page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo
+Call log:
+[2m  - navigating to "http://localhost:3200/admin/arquivo", waiting until "load"[22m
+
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/conversas
+Call log:
+[2m  - navigating to "http://localhost:32
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/conversas
+Call log:
+[2m  - navigating to "http://localhost:32
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/conversas
+Call log:
+[2m  - navigating to "http://localhost:32
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos
+[1440] ERRO passo page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes
+Call log:
+[2m  - navigating to "http://localhos

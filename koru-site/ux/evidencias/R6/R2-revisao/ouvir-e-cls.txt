@@ -1,0 +1,6 @@
+390 {"antes":{"label":"Ouvir O que ela é","texto":"Ouvir","status":"","w":100,"caixaW":301},"tocando":{"label":"Pausar o áudio","texto":"Pausar","status":"Tocando","w":109,"caixaW":310},"pausado":{"label":"Continuar o áudio","texto":"Continuar","status":"Pausado","w":131,"caixaW":331}}
+390 CLS com escala salva 135%: 0.3925
+390 CLS sem preferência: 0.0000
+1440 {"antes":{"label":"Ouvir O que ela é","texto":"Ouvir","status":"","w":102,"caixaW":307},"tocando":{"label":"Pausar o áudio","texto":"Pausar","status":"Tocando","w":112,"caixaW":317},"pausado":{"label":"Continuar o áudio","texto":"Continuar","status":"Pausado","w":135,"caixaW":340}}
+1440 CLS com escala salva 135%: 0.1012
+1440 CLS sem preferência: 0.0000

@@ -1,0 +1,2716 @@
+[
+ {
+  "id": "introdução--decisoes",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h1.text-title font-extrabold",
+   "font-6877da @ p.text-ui",
+   "font-6877da @ strong.",
+   "font-6877da @ h2.text-obra font-bold",
+   "font-6877da @ p.text-ui font-bold",
+   "font-6877da @ span.font-normal",
+   "font-6877da @ p.text-caption",
+   "font-6877da @ li.",
+   "font-6877da @ code."
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 15,
+   "numerosAmostra": [
+    "Decisões da autora (2026-11-03",
+    "1",
+    "TIP-01",
+    "2",
+    "FORM-01",
+    "3",
+    "FORM-02",
+    "Raios de token: 6, 12, 24px ou",
+    "4",
+    "MOV-01..03",
+    "Curvas de token (ease-out na e",
+    "5"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-tipografia--familia-inter",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ code.font-mono text-caption",
+   "font-6877da @ p.font-sans text-read-lg",
+   "font-6877da @ p.font-serif text-read-lg",
+   "font-6877da @ p.font-display text-read-lg",
+   "font-6877da @ p.font-mono text-read-lg",
+   "font-6877da @ p.font-sans text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 1,
+   "numerosAmostra": [
+    "Muda só peso e tamanho. Sem it"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-tipografia--escala-tipografica",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.font-sans text-caption text-ink-soft",
+   "font-6877da @ code.",
+   "font-6877da @ p.font-display text-hero font-extrabold",
+   "font-6877da @ p.font-serif text-title-lg font-medium",
+   "font-6877da @ p.font-serif text-title font-medium",
+   "font-6877da @ p.font-display text-section-lg font-extrabold",
+   "font-6877da @ p.font-display text-section font-extrabold",
+   "font-6877da @ p.font-serif text-caps font-medium uppercase",
+   "font-6877da @ p.font-display text-marca font-extrabold",
+   "font-6877da @ p.font-serif text-read-lg",
+   "font-6877da @ p.font-serif text-read",
+   "font-6877da @ p.font-serif text-obra font-medium",
+   "font-6877da @ p.font-sans text-nav-sheet font-medium",
+   "font-6877da @ p.font-sans text-nav font-medium",
+   "font-6877da @ p.font-sans text-ui font-medium",
+   "font-6877da @ p.font-mono text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-tipografia--pesos-inter",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.text-read-lg"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 9,
+   "numerosAmostra": [
+    "100",
+    "200",
+    "300",
+    "400",
+    "500",
+    "600",
+    "700",
+    "800",
+    "900"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-tipografia--texto-de-leitura",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.mb-6",
+   "font-6877da @ p."
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-cores--cores",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ code.font-mono text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 3,
+   "numerosAmostra": [
+    "mist-50",
+    "mist-100",
+    "mist-200"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-raios--tokens",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ code.font-mono text-caption",
+   "font-6877da @ p.font-sans text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 3,
+   "numerosAmostra": [
+    "6px",
+    "12px",
+    "24px"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-raios--botoes-redondos",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span.inline-flex h-12 items-center rounded-full bg-ink px-5 font-sans text-ui text-paper",
+   "font-6877da @ span.inline-flex size-12 items-center justify-center rounded-full border border-ink bg-mist-100",
+   "font-6877da @ p.font-sans text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-raios--cantos-livres",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ code.absolute left-3 top-3 font-mono text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-movimento--curvas-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ code.font-mono",
+   "font-6877da @ p.font-sans text-caption",
+   "font-6877da @ code."
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans>150 translate 300 span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans-mov translate span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans>150 translate 300 span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans-mov translate span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans>150 translate 300 span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans-mov translate span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-",
+   "trans>150 translate 300 span.absolute left-1 top-1 size-9 rounded-full bg-ink transition-[translate] duration-300 ease-"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 3,
+   "numerosAmostra": [
+    "cubic-bezier(0.23, 1, 0.32, 1)",
+    "cubic-bezier(0.77, 0, 0.175, 1",
+    "cubic-bezier(0.32, 0.72, 0, 1)"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Mover»",
+    "wh": "81x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimento--duracoes-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ code.font-mono",
+   "font-6877da @ p.font-sans text-caption"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans>150 background-color 200 span.size-11 shrink-0 rounded-full border border-ink transition-[background-color] ease-out bg-",
+   "trans>150 background-color 300 span.size-11 shrink-0 rounded-full border border-ink transition-[background-color] ease-out bg-"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 4,
+   "numerosAmostra": [
+    "Durações (só 150, 200 e 300ms)",
+    "150",
+    "200",
+    "300"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Acender»",
+    "wh": "95x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimento--escalas-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ code.font-mono",
+   "font-6877da @ span."
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 7,
+   "numerosAmostra": [
+    "0.97",
+    "0.98",
+    "0.96",
+    "diálogo e popover nascem daqui",
+    "-3px",
+    "40ms",
+    "escalonamento de grade, só na "
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-movimento--press-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ button.press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hover:bg-mist-",
+   "font-6877da @ a.press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-ui hover:bg"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button.press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hover:bg-mist-",
+   "trans-mov translate button.press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hover:bg-mist-",
+   "trans-mov transform button.press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hover:bg-mist-",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-ui hover:bg",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-ui hover:bg",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-ui hover:bg"
+  ],
+  "ux": {
+   "botoes": 3,
+   "pretas": [
+    "Primário"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Primário»",
+    "wh": "101x48",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Secundário»",
+    "wh": "122x48",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hove «Feito à mão com .press»",
+    "wh": "198x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-u «Card com .press-grande»",
+    "wh": "206x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimento--receitas-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ th.p-3",
+   "font-6877da @ td.p-3 font-bold",
+   "font-6877da @ code.font-mono",
+   "font-6877da @ td.p-3"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 9,
+   "numerosAmostra": [
+    "scale 0.97 no pointer-down, 15",
+    "sobe 3px (--hover-lift), 150ms",
+    "entra 300ms ease-drawer, sai 2",
+    "scale 0.96 → 1 + opacidade, 20",
+    "opacidade 300/200ms (sheet) e ",
+    "altura do Radix + opacidade, a",
+    "sobe da base 300ms ease-out, s",
+    "opacidade 0.01 → 1 em 200ms ea",
+    "fundo e fio em 150ms; o peso n"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "fundamentos-movimento--reduzido-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ p.rounded-md border border-ink bg-mist-50 p-4 font-sans text-ui",
+   "font-6877da @ strong.",
+   "font-6877da @ li.",
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [
+    "Passe o mouse e pressione"
+   ],
+   "numeros": 2,
+   "numerosAmostra": [
+    "Fica: opacidade e cor, até 150",
+    "Sheet e diálogo viram fade de "
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Passe o mouse e pressione»",
+    "wh": "234x48",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimento--demonstracoes-story",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-obra font-extrabold",
+   "font-6877da @ h3.text-ui font-bold",
+   "font-6877da @ button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ button[dialog-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ span.wght-hover",
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "font-6877da @ h2.relative -bottom-2 font-sans text-ui font-bold",
+   "font-6877da @ span.sr-only",
+   "font-6877da @ a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[sheet-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button[dialog-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[dialog-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[dialog-trigger].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov scale button.inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink hover:bg-mi",
+   "trans-mov translate button.inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink hover:bg-mi",
+   "trans-mov transform button.inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink hover:bg-mi",
+   "trans-mov scale button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov translate button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov transform button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov scale button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov translate button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov transform button.press inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mi",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov translate a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov transform a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 12,
+   "pretas": [],
+   "numeros": 6,
+   "numerosAmostra": [
+    "Sheet · entra 300ms ease-drawe",
+    "Diálogo · escala 0.96 → 1 com ",
+    "Acordeão · altura em 200ms eas",
+    "Toast · sobe 300ms ease-out, s",
+    "Menu · nasce do botão (origem ",
+    "Esqueleto → conteúdo · opacida"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [
+   "pulse 2000 it=Infinity kf=opacity @ div[skeleton].animate-pulse rounded-sm bg-mist-100 h-8 w-48",
+   "pulse 2000 it=Infinity kf=opacity @ div[skeleton].animate-pulse rounded-sm bg-mist-100 h-4 w-full"
+  ],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «De baixo»",
+    "wh": "99x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Da direita»",
+    "wh": "106x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Da esquerda»",
+    "wh": "126x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Do topo»",
+    "wh": "94x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Abrir diálogo»",
+    "wh": "132x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Mostrar aviso»",
+    "wh": "134x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.inline-flex size-11 shrink-0 items-center justify-center rounded-full text-ink h «Opções: Amara, o azul que fico»",
+    "wh": "44x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": true,
+    "pressScale": "none",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "button.press inline-flex size-11 items-center justify-center rounded-full border border «Anteriores»",
+    "wh": "44x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "duro": [],
+    "disabled": true,
+    "temForma": true
+   },
+   {
+    "nome": "button.press inline-flex size-11 items-center justify-center rounded-full border border «Próximos»",
+    "wh": "44x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Amara · Conto de Origem»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Oruku · Conto de Origem»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Beku · Conto de Contexto»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Obaru · Conto de Contexto»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Kemdi · Conto de Contexto»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Temi · Conto de Contexto»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Orike · Conto Especial»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Temiku · Conto de Origem»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   },
+   {
+    "nome": "a.press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg «Kairo · Conto de Origem»",
+    "wh": "292x53",
+    "rr": "12/12/12/12",
+    "formaFora": [
+     "repouso",
+     "hover",
+     "foco",
+     "press"
+    ],
+    "semPress": false,
+    "pressScale": "0.98",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "grafismos-grafismodoppler-componente--card",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-grafismodoppler-componente--capa-de-leitura",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-grafismodoppler-componente--primeira-dobra",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-doppler--catalogo",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ h2.mb-4 font-display text-section font-extrabold capitalize",
+   "font-6877da @ p.mt-2 font-mono text-caption text-ink-soft"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 10,
+   "numerosAmostra": [
+    "livro/01",
+    "livro/02",
+    "livro/03",
+    "livro/04",
+    "livro/05",
+    "livro/06",
+    "livro/07",
+    "livro/08",
+    "livro/09",
+    "livro/10"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-doppler--seis-estilos",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.mt-2 font-mono text-caption text-ink-soft"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-doppler--pares-de-cor",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.mt-2 font-mono text-caption text-ink-soft"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 1,
+   "numerosAmostra": [
+    "mist-200 → solido"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-doppler--proporcoes",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ p.mt-2 font-mono text-caption text-ink-soft"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 1,
+   "numerosAmostra": [
+    "faixa 4:1"
+   ],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "grafismos-doppler--playground",
+  "sbErro": false,
+  "fontes": [],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-accordion--um-aberto",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span.wght-hover",
+   "font-6877da @ div.max-w-[664px] px-3 pb-4 font-serif text-obra"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-"
+  ],
+  "ux": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-accordion--todos-fechados",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span.wght-hover"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-"
+  ],
+  "ux": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-accordion--varios-abertos",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span.wght-hover",
+   "font-6877da @ div.max-w-[664px] px-3 pb-4 font-serif text-obra"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 font-variation-settings 300 span.wght-hover",
+   "trans-mov transform svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 transform 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov translate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 translate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov scale svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 scale 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans-mov rotate svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-",
+   "trans>150 rotate 200 svg.size-3 shrink-0 transition-transform duration-200 ease-out group-data-[state=open]:rotate-"
+  ],
+  "ux": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-badge--padrao",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span[badge].inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap round"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-badge--secundario",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span[badge].inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap round"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-badge--contorno",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span[badge].inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap round"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-badge--todos",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ span[badge].inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap round"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [],
+  "ux": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": []
+ },
+ {
+  "id": "ui-button--primaria",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [
+    "Começar a ler"
+   ],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Começar a ler»",
+    "wh": "139x48",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "ui-button--secundaria",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Ver no Mundo»",
+    "wh": "145x48",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "ui-button--segmentado",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Livro»",
+    "wh": "70x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "ui-button--segmentado-marcado",
+  "sbErro": false,
+  "fontes": [
+   "font-6877da @ button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "fontesDoc": [],
+  "cantos": [],
+  "mov": [],
+  "reduce": [
+   "trans-mov scale button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov translate button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa",
+   "trans-mov transform button[button].press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespa"
+  ],
+  "ux": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numerosAmostra": [],
+   "destrutivas": 0
+  },
+  "anims": [],
+  "botoes": [
+   {
+    "nome": "button.press relative inline-flex shrink-0 select-none items-center justify-center gap- «Contos»",
+    "wh": "85x44",
+    "rr": "33554400/33554400/33554400/33554400",
+    "formaFora": [],
+    "semPress": false,
+    "pressScale": "0.97",
+    "duro": [],
+    "disabled": false,
+    "temForma": true
+   }
+  ]
+ },
+ {
+  "id": "ui-button--pressionado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--pressionado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--pr"
+ },
+ {
+  "id": "ui-button--secundaria-pressionada",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--secundaria-pressionada&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui"
+ },
+ {
+  "id": "ui-button--foco",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--foco&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--foco&view"
+ },
+ {
+  "id": "ui-button--compacto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--compacto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--compa"
+ },
+ {
+  "id": "ui-button--desabilitado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--desabilitado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--d"
+ },
+ {
+  "id": "ui-button--carregando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--carregando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--car"
+ },
+ {
+  "id": "ui-button--com-icone",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--com-icone&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--com-"
+ },
+ {
+  "id": "ui-button--so-icone",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--so-icone&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--so-ic"
+ },
+ {
+  "id": "ui-button--promessa-no-clique",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--promessa-no-clique&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-but"
+ },
+ {
+  "id": "ui-button--como-link",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-button--como-link&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-button--como"
+ },
+ {
+  "id": "ui-card--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-card--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-card--padrao&view"
+ },
+ {
+  "id": "ui-card--pequeno",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-card--pequeno&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-card--pequeno&vi"
+ },
+ {
+  "id": "ui-corpoadiado--pronto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-corpoadiado--pronto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-corpoadiad"
+ },
+ {
+  "id": "ui-corpoadiado--fallback-padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-corpoadiado--fallback-padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-c"
+ },
+ {
+  "id": "ui-corpoadiado--fallback-proprio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-corpoadiado--fallback-proprio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-"
+ },
+ {
+  "id": "ui-dialog--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-dialog--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-dialog--aberto&"
+ },
+ {
+  "id": "ui-dialog--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-dialog--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-dialog--fechad"
+ },
+ {
+  "id": "ui-estadovazio--so-frase",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-estadovazio--so-frase&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-estadova"
+ },
+ {
+  "id": "ui-estadovazio--com-acao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-estadovazio--com-acao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-estadova"
+ },
+ {
+  "id": "ui-fielderrormessage--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-fielderrormessage--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-fiel"
+ },
+ {
+  "id": "ui-floatingbutton--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-floatingbutton--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-floatin"
+ },
+ {
+  "id": "ui-floatingbutton--expandido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-floatingbutton--expandido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-floa"
+ },
+ {
+  "id": "ui-floatingbutton--desabilitado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-floatingbutton--desabilitado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-f"
+ },
+ {
+  "id": "ui-floatingbutton--pilha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-floatingbutton--pilha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-floating"
+ },
+ {
+  "id": "ui-imagem--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-imagem--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-imagem--padrao&"
+ },
+ {
+  "id": "ui-imagem--fill",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-imagem--fill&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-imagem--fill&view"
+ },
+ {
+  "id": "ui-input--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--padrao&vi"
+ },
+ {
+  "id": "ui-input--preenchido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--preenchido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--preen"
+ },
+ {
+  "id": "ui-input--com-erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--com-erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--com-err"
+ },
+ {
+  "id": "ui-input--valida-no-blur",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--valida-no-blur&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--v"
+ },
+ {
+  "id": "ui-input--desabilitado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--desabilitado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--des"
+ },
+ {
+  "id": "ui-input--arquivo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-input--arquivo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-input--arquivo&"
+ },
+ {
+  "id": "ui-label--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-label--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-label--padrao&vi"
+ },
+ {
+  "id": "ui-segmented--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-segmented--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-segmented--p"
+ },
+ {
+  "id": "ui-segmented--com-rotulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-segmented--com-rotulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-segmente"
+ },
+ {
+  "id": "ui-segmented--obras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-segmented--obras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-segmented--ob"
+ },
+ {
+  "id": "ui-separator--horizontal",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-separator--horizontal&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-separato"
+ },
+ {
+  "id": "ui-separator--suave",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-separator--suave&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-separator--su"
+ },
+ {
+  "id": "ui-separator--vertical",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-separator--vertical&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-separator-"
+ },
+ {
+  "id": "ui-sheet--clara",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--clara&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--clara&view"
+ },
+ {
+  "id": "ui-sheet--escura",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--escura&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--escura&vi"
+ },
+ {
+  "id": "ui-sheet--direita",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--direita&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--direita&"
+ },
+ {
+  "id": "ui-sheet--esquerda",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--esquerda&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--esquerd"
+ },
+ {
+  "id": "ui-sheet--topo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--topo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--topo&viewMo"
+ },
+ {
+  "id": "ui-sheet--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-sheet--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-sheet--fechado&"
+ },
+ {
+  "id": "ui-skeleton--bloco",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeleton--bloco&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-skeleton--bloc"
+ },
+ {
+  "id": "ui-skeleton--pilula",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeleton--pilula&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-skeleton--pil"
+ },
+ {
+  "id": "ui-skeleton--chegada-do-conteudo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeleton--chegada-do-conteudo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-"
+ },
+ {
+  "id": "ui-skeleton--com-container",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeleton--com-container&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-skelet"
+ },
+ {
+  "id": "ui-skeletons-páginas--leitura",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeletons-p%C3%A1ginas--leitura&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=u"
+ },
+ {
+  "id": "ui-skeletons-páginas--home",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeletons-p%C3%A1ginas--home&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-s"
+ },
+ {
+  "id": "ui-skeletons-páginas--mundo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeletons-p%C3%A1ginas--mundo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-"
+ },
+ {
+  "id": "ui-skeletons-páginas--ficha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeletons-p%C3%A1ginas--ficha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-"
+ },
+ {
+  "id": "ui-skeletons-páginas--entrar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-skeletons-p%C3%A1ginas--entrar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui"
+ },
+ {
+  "id": "ui-table--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-table--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-table--padrao&vi"
+ },
+ {
+  "id": "ui-textarea--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-textarea--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-textarea--pad"
+ },
+ {
+  "id": "ui-textarea--com-erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-textarea--com-erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-textarea--c"
+ },
+ {
+  "id": "ui-textarea--desabilitado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-textarea--desabilitado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-textare"
+ },
+ {
+  "id": "ui-toast--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-toast--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-toast--padrao&vi"
+ },
+ {
+  "id": "ui-toast--tardio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-toast--tardio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-toast--tardio&vi"
+ },
+ {
+  "id": "ui-botões-todos--todos",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-bot%C3%B5es-todos--todos&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-bot%C"
+ },
+ {
+  "id": "ui-botões-todos--estados",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=ui-bot%C3%B5es-todos--estados&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ui-bot"
+ },
+ {
+  "id": "admin-abas--imagens",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-abas--imagens&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-abas--imag"
+ },
+ {
+  "id": "admin-abas--imagens-personagens",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-abas--imagens-personagens&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admi"
+ },
+ {
+  "id": "admin-abas--leitoras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-abas--leitoras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-abas--lei"
+ },
+ {
+  "id": "admin-adminnav--inicio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-adminnav--inicio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-adminna"
+ },
+ {
+  "id": "admin-adminnav--no-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-adminnav--no-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-admin"
+ },
+ {
+  "id": "admin-adminnav--leitoras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-adminnav--leitoras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-admin"
+ },
+ {
+  "id": "admin-adminnav--arquivo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-adminnav--arquivo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-adminn"
+ },
+ {
+  "id": "admin-cartoesarquivo--sem-pendencias",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-cartoesarquivo--sem-pendencias&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "admin-cartoesarquivo--com-perguntas-pendentes",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-cartoesarquivo--com-perguntas-pendentes&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/ifram"
+ },
+ {
+  "id": "admin-linhasaude--tudo-no-ar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-linhasaude--tudo-no-ar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-l"
+ },
+ {
+  "id": "admin-linhasaude--nunca-publicou",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-linhasaude--nunca-publicou&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=adm"
+ },
+ {
+  "id": "admin-linhasaude--com-problema",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-linhasaude--com-problema&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin"
+ },
+ {
+  "id": "admin-linhasaude--problema-com-link-interno",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-linhasaude--problema-com-link-interno&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe."
+ },
+ {
+  "id": "admin-linhasaude--problema-sem-acao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-linhasaude--problema-sem-acao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "admin-listaconversas--misturadas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listaconversas--misturadas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=adm"
+ },
+ {
+  "id": "admin-listaconversas--todas-pendentes",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listaconversas--todas-pendentes&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "admin-listaconversas--todas-no-site",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listaconversas--todas-no-site&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "admin-listaconversas--vazia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listaconversas--vazia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-li"
+ },
+ {
+  "id": "admin-seletorperiodo--sete-dias",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-seletorperiodo--sete-dias&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admi"
+ },
+ {
+  "id": "admin-seletorperiodo--hoje",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-seletorperiodo--hoje&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-sel"
+ },
+ {
+  "id": "admin-seletorperiodo--trinta-dias",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-seletorperiodo--trinta-dias&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ad"
+ },
+ {
+  "id": "admin-voltar--inicio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-voltar--inicio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-voltar--i"
+ },
+ {
+  "id": "admin-voltar--arquivo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-voltar--arquivo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-voltar--"
+ },
+ {
+  "id": "admin-voltar--leitoras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-voltar--leitoras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-voltar-"
+ },
+ {
+  "id": "audio-velocidade--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-velocidade--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-veloc"
+ },
+ {
+  "id": "home-audioembreve--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-audioembreve--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-audio"
+ },
+ {
+  "id": "home-carrossel--contos",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--contos&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-carrosse"
+ },
+ {
+  "id": "home-carrossel--sem-rolagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--sem-rolagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-car"
+ },
+ {
+  "id": "home-carrossel--sem-rotulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--sem-rotulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-carr"
+ },
+ {
+  "id": "home-carrossel--com-banner",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--com-banner&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-carr"
+ },
+ {
+  "id": "home-carrossel--livro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--livro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-carrossel"
+ },
+ {
+  "id": "home-carrossel--mobile",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-carrossel--mobile&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-carrosse"
+ },
+ {
+  "id": "home-comeceporaqui--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-comeceporaqui--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-come"
+ },
+ {
+  "id": "home-ouvirobra--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-ouvirobra--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-ouvirobr"
+ },
+ {
+  "id": "home-ouvirobra--manifesto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-ouvirobra--manifesto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-ouvir"
+ },
+ {
+  "id": "home-ouvirobra--com-audio-em-breve",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-ouvirobra--com-audio-em-breve&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=h"
+ },
+ {
+  "id": "koru-sectionheader--grande",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-sectionheader--grande&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-sect"
+ },
+ {
+  "id": "koru-sectionheader--pequeno",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-sectionheader--pequeno&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-sec"
+ },
+ {
+  "id": "koru-sectionheader--com-acoes",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-sectionheader--com-acoes&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-s"
+ },
+ {
+  "id": "leitura-ajustetexto--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-ajustetexto--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-ajustetexto--com-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-ajustetexto--com-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitu"
+ },
+ {
+  "id": "leitura-botaosumario--amara",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--amara&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-botaosumario--livro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--livro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-botaosumario--beku",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--beku&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-b"
+ },
+ {
+  "id": "leitura-botaosumario--biblia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--biblia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-botaosumario--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-botaosumario--no-mini-player",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-botaosumario--no-mini-player&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "leitura-capaleitura--grafismo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-capaleitura--grafismo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitur"
+ },
+ {
+  "id": "leitura-capaleitura--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-capaleitura--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitur"
+ },
+ {
+  "id": "leitura-capaleitura--com-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-capaleitura--com-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leit"
+ },
+ {
+  "id": "leitura-erroleitura--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-erroleitura--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-fimdetexto--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-fimdetexto--conto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--conto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-fi"
+ },
+ {
+  "id": "leitura-fimdetexto--epilogo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--epilogo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-fimdetexto--parte-da-biblia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--parte-da-biblia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "leitura-fimdetexto--frase-customizada",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--frase-customizada&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "leitura-fimdetexto--sem-proximo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-fimdetexto--sem-proximo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leit"
+ },
+ {
+  "id": "admin-numeros--semana",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-numeros--semana&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-numeros-"
+ },
+ {
+  "id": "admin-numeros--zerado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-numeros--zerado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-numeros-"
+ },
+ {
+  "id": "admin-numeros--numeros-grandes",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-numeros--numeros-grandes&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin"
+ },
+ {
+  "id": "audio-botaoplay--oferecido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-botaoplay--oferecido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-bot"
+ },
+ {
+  "id": "audio-botaoplay--pausado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-botaoplay--pausado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-botao"
+ },
+ {
+  "id": "audio-botaoplay--grande",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-botaoplay--grande&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-botaop"
+ },
+ {
+  "id": "audio-botaoplay--com-erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-botaoplay--com-erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-bota"
+ },
+ {
+  "id": "audio-botoessalto--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-botoessalto--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-boto"
+ },
+ {
+  "id": "admin-historias--varias-obras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-historias--varias-obras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-"
+ },
+ {
+  "id": "admin-historias--uma-obra",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-historias--uma-obra&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-hist"
+ },
+ {
+  "id": "admin-historias--ninguem-terminou",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-historias--ninguem-terminou&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ad"
+ },
+ {
+  "id": "admin-origens--cinco-origens",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-origens--cinco-origens&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-o"
+ },
+ {
+  "id": "admin-origens--uma-origem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-origens--uma-origem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-orig"
+ },
+ {
+  "id": "audio-playerinicio--com-mapa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playerinicio--com-mapa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-p"
+ },
+ {
+  "id": "audio-playerinicio--sem-mapa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playerinicio--sem-mapa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-p"
+ },
+ {
+  "id": "audio-playerinicio--sem-faixa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playerinicio--sem-faixa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-"
+ },
+ {
+  "id": "audio-ouvirbotao--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-ouvirbotao--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-ouvir"
+ },
+ {
+  "id": "audio-ouvirbotao--sem-faixa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-ouvirbotao--sem-faixa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-ou"
+ },
+ {
+  "id": "admin-tabelaequivalente--fechada",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-tabelaequivalente--fechada&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=adm"
+ },
+ {
+  "id": "admin-tabelaequivalente--aberta",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-tabelaequivalente--aberta&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admi"
+ },
+ {
+  "id": "admin-semleitoras--no-periodo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-semleitoras--no-periodo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-"
+ },
+ {
+  "id": "admin-semleitoras--hoje",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-semleitoras--hoje&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-semlei"
+ },
+ {
+  "id": "koru-characterdot--com-nome",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-characterdot--com-nome&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-cha"
+ },
+ {
+  "id": "koru-characterdot--so-bolinha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-characterdot--so-bolinha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-c"
+ },
+ {
+  "id": "koru-characterdot--pequena",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-characterdot--pequena&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-char"
+ },
+ {
+  "id": "koru-characterdot--cor-explicita",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-characterdot--cor-explicita&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=kor"
+ },
+ {
+  "id": "koru-characterdot--todos-personagens",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-characterdot--todos-personagens&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "audio-playersumario--antes-de-ouvir",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playersumario--antes-de-ouvir&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "audio-playersumario--antes-de-ouvir-sem-mapa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playersumario--antes-de-ouvir-sem-mapa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe"
+ },
+ {
+  "id": "audio-playersumario--pausado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playersumario--pausado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-p"
+ },
+ {
+  "id": "audio-playersumario--sheet",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playersumario--sheet&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-pla"
+ },
+ {
+  "id": "audio-playersumario--com-erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-playersumario--com-erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-"
+ },
+ {
+  "id": "koru-pontocor--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-pontocor--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-pontocor-"
+ },
+ {
+  "id": "koru-pontocor--ao-lado-do-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-pontocor--ao-lado-do-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru"
+ },
+ {
+  "id": "koru-pontocor--bolinhas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-pontocor--bolinhas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-pontoco"
+ },
+ {
+  "id": "audio-miniplayer--pausado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-miniplayer--pausado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-mini"
+ },
+ {
+  "id": "audio-miniplayer--na-leitura",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-miniplayer--na-leitura&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-m"
+ },
+ {
+  "id": "audio-miniplayer--carregando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-miniplayer--carregando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-m"
+ },
+ {
+  "id": "audio-miniplayer--com-erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-miniplayer--com-erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-min"
+ },
+ {
+  "id": "audio-miniplayer--parado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-miniplayer--parado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-minip"
+ },
+ {
+  "id": "audio-audioroot--parado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-audioroot--parado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-audior"
+ },
+ {
+  "id": "audio-audioroot--com-faixa-pausada",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-audioroot--com-faixa-pausada&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=a"
+ },
+ {
+  "id": "koru-ilustracao--grafismo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-ilustracao--grafismo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-ilust"
+ },
+ {
+  "id": "koru-ilustracao--espaco-para-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-ilustracao--espaco-para-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "koru-ilustracao--admin-sem-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-ilustracao--admin-sem-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ko"
+ },
+ {
+  "id": "koru-ilustracao--com-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-ilustracao--com-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-ilu"
+ },
+ {
+  "id": "koru-ilustracao--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-ilustracao--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-ilustrac"
+ },
+ {
+  "id": "koru-mdxcomponents--leitura",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=koru-mdxcomponents--leitura&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=koru-mdx"
+ },
+ {
+  "id": "admin-banners--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-banners--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-banners-"
+ },
+ {
+  "id": "admin-banners--compacto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-banners--compacto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-banner"
+ },
+ {
+  "id": "admin-banners--sem-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-banners--sem-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-bann"
+ },
+ {
+  "id": "admin-banners--com-descricao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-banners--com-descricao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-b"
+ },
+ {
+  "id": "nav-estadotela--nao-encontrado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-estadotela--nao-encontrado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-e"
+ },
+ {
+  "id": "nav-estadotela--manutencao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-estadotela--manutencao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-estad"
+ },
+ {
+  "id": "nav-estadotela--tardio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-estadotela--tardio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-estadotel"
+ },
+ {
+  "id": "leitura-painelfixo--ao-lado-do-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelfixo--ao-lado-do-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "leitura-painelfixo--livro-nao-cabe",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelfixo--livro-nao-cabe&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=l"
+ },
+ {
+  "id": "admin-secaobanners--completa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-secaobanners--completa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-s"
+ },
+ {
+  "id": "admin-secaobanners--so-pagina-inicial",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-secaobanners--so-pagina-inicial&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "nav-itemmenu--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-itemmenu--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-itemmenu--p"
+ },
+ {
+  "id": "nav-itemmenu--ativo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-itemmenu--ativo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-itemmenu--at"
+ },
+ {
+  "id": "nav-itemmenu--linha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-itemmenu--linha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-itemmenu--li"
+ },
+ {
+  "id": "busca-resultados--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-resultados--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-resul"
+ },
+ {
+  "id": "busca-resultados--com-item-ativo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-resultados--com-item-ativo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=bus"
+ },
+ {
+  "id": "busca-resultados--um-grupo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-resultados--um-grupo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-res"
+ },
+ {
+  "id": "nav-marca--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-marca--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-marca--padrao&"
+ },
+ {
+  "id": "nav-marca--atual",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-marca--atual&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-marca--atual&vi"
+ },
+ {
+  "id": "leitura-painelleitura--conto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--conto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-painelleitura--com-audio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--com-audio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lei"
+ },
+ {
+  "id": "leitura-painelleitura--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leit"
+ },
+ {
+  "id": "leitura-painelleitura--sheet",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--sheet&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-painelleitura--mais-aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--mais-aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=l"
+ },
+ {
+  "id": "leitura-painelleitura--com-extras",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-painelleitura--com-extras&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=le"
+ },
+ {
+  "id": "nav-menusheet--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-menusheet--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-menusheet-"
+ },
+ {
+  "id": "nav-menusheet--em-personagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-menusheet--em-personagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-men"
+ },
+ {
+  "id": "nav-menusheet--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-menusheet--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-menusheet"
+ },
+ {
+  "id": "nav-menusheet--tardio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-menusheet--tardio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-menusheet-"
+ },
+ {
+  "id": "busca-buscacampo--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-buscac"
+ },
+ {
+  "id": "busca-buscacampo--rotulo-do-mundo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--rotulo-do-mundo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=bu"
+ },
+ {
+  "id": "busca-buscacampo--abaixo-do-minimo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--abaixo-do-minimo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=b"
+ },
+ {
+  "id": "busca-buscacampo--carregando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--carregando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-b"
+ },
+ {
+  "id": "busca-buscacampo--com-resultados",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--com-resultados&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=bus"
+ },
+ {
+  "id": "busca-buscacampo--sem-resultado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--sem-resultado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busc"
+ },
+ {
+  "id": "busca-buscacampo--erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscacampo--erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-buscaca"
+ },
+ {
+  "id": "admin-gradeimagens--capas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-gradeimagens--capas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-grad"
+ },
+ {
+  "id": "admin-gradeimagens--sem-nenhuma-imagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-gradeimagens--sem-nenhuma-imagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?"
+ },
+ {
+  "id": "admin-gradeimagens--galeria-com-nova",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-gradeimagens--galeria-com-nova&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "admin-gradeimagens--espacos-com-descricao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-gradeimagens--espacos-com-descricao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.ht"
+ },
+ {
+  "id": "busca-buscasheet--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscasheet--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-busca"
+ },
+ {
+  "id": "busca-buscasheet--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscasheet--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-busc"
+ },
+ {
+  "id": "leitura-progressolinha--ao-rolar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-progressolinha--ao-rolar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lei"
+ },
+ {
+  "id": "leitura-progressolinha--vazia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-progressolinha--vazia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitur"
+ },
+ {
+  "id": "nav-sitefooter--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-sitefooter--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-sitefoote"
+ },
+ {
+  "id": "admin-campoalt--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-campoalt--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-campoalt"
+ },
+ {
+  "id": "admin-campoalt--preenchido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-campoalt--preenchido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-cam"
+ },
+ {
+  "id": "nav-siteheader--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-siteheader--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-siteheade"
+ },
+ {
+  "id": "nav-siteheader--compacto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-siteheader--compacto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-sitehea"
+ },
+ {
+  "id": "nav-siteheader--oculto-ao-rolar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-siteheader--oculto-ao-rolar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-"
+ },
+ {
+  "id": "nav-siteheader--celular",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-siteheader--celular&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-sitehead"
+ },
+ {
+  "id": "nav-siteheader--pela-rota",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=nav-siteheader--pela-rota&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=nav-sitehe"
+ },
+ {
+  "id": "leitura-proximolink--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-proximolink--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-proximolink--titulo-longo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-proximolink--titulo-longo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=le"
+ },
+ {
+  "id": "leitura-proximolink--mobile",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-proximolink--mobile&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "busca-buscaglobal--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscaglobal--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-busc"
+ },
+ {
+  "id": "leitura-rotulocapitulo--numeral-e-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotulocapitulo--numeral-e-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html"
+ },
+ {
+  "id": "leitura-rotulocapitulo--so-numeral",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotulocapitulo--so-numeral&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=l"
+ },
+ {
+  "id": "leitura-rotulocapitulo--so-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotulocapitulo--so-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lei"
+ },
+ {
+  "id": "leitura-rotulocapitulo--numeral-arabico",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotulocapitulo--numeral-arabico&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html"
+ },
+ {
+  "id": "busca-buscatardia--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=busca-buscatardia--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=busca-busc"
+ },
+ {
+  "id": "leitura-rotuloobra--conto-de-origem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotuloobra--conto-de-origem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "leitura-rotuloobra--conto-de-contexto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotuloobra--conto-de-contexto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "leitura-rotuloobra--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotuloobra--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-rotuloobra--epilogo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotuloobra--epilogo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-rotuloobra--biblia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-rotuloobra--biblia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-r"
+ },
+ {
+  "id": "chat-chatleitura--gatilho-painel",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--gatilho-painel&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=cha"
+ },
+ {
+  "id": "chat-chatleitura--gatilho-flutuante",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--gatilho-flutuante&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "chat-chatleitura--aberto-vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--aberto-vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=chat-"
+ },
+ {
+  "id": "chat-chatleitura--procurando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--procurando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=chat-ch"
+ },
+ {
+  "id": "chat-chatleitura--respondida",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--respondida&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=chat-ch"
+ },
+ {
+  "id": "chat-chatleitura--erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chatleitura--erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=chat-chatleit"
+ },
+ {
+  "id": "admin-configuracoes--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-co"
+ },
+ {
+  "id": "admin-configuracoes--sem-imagem-do-topo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--sem-imagem-do-topo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html"
+ },
+ {
+  "id": "admin-configuracoes--chamadas-abertas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--chamadas-abertas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "admin-configuracoes--perguntas-ligadas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--perguntas-ligadas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?"
+ },
+ {
+  "id": "admin-configuracoes--perguntas-pausadas-sem-ia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--perguntas-pausadas-sem-ia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/ifra"
+ },
+ {
+  "id": "admin-configuracoes--sem-permissao-de-trocar-senha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-configuracoes--sem-permissao-de-trocar-senha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/"
+ },
+ {
+  "id": "leitura-sumario--conto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--conto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-sumar"
+ },
+ {
+  "id": "leitura-sumario--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-su"
+ },
+ {
+  "id": "leitura-sumario--capitulo-sem-secoes",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--capitulo-sem-secoes&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id"
+ },
+ {
+  "id": "leitura-sumario--biblia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--biblia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-suma"
+ },
+ {
+  "id": "leitura-sumario--sem-titulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--sem-titulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-"
+ },
+ {
+  "id": "leitura-sumario--com-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumario--com-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-s"
+ },
+ {
+  "id": "chat-chattardio--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=chat-chattardio--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=chat-chattar"
+ },
+ {
+  "id": "perguntas-pergunte--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=perguntas-pergunte--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=perguntas-"
+ },
+ {
+  "id": "perguntas-pergunte--procurando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=perguntas-pergunte--procurando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=pergu"
+ },
+ {
+  "id": "perguntas-pergunte--respondida",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=perguntas-pergunte--respondida&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=pergu"
+ },
+ {
+  "id": "perguntas-pergunte--erro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=perguntas-pergunte--erro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=perguntas-p"
+ },
+ {
+  "id": "admin-editordetexto--com-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-editordetexto--com-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin"
+ },
+ {
+  "id": "admin-editordetexto--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-editordetexto--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-edi"
+ },
+ {
+  "id": "admin-editordetexto--salvar-falha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-editordetexto--salvar-falha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ad"
+ },
+ {
+  "id": "leitura-sumariosheet--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumariosheet--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitur"
+ },
+ {
+  "id": "leitura-sumariosheet--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumariosheet--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura"
+ },
+ {
+  "id": "leitura-sumariosheet--capitulo-aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumariosheet--capitulo-aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "social-gerarpost--conto-de-amara",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=social-gerarpost--conto-de-amara&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=soc"
+ },
+ {
+  "id": "social-gerarpost--capitulo-do-livro",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=social-gerarpost--capitulo-do-livro&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "mundo-dicamundo--primeira-visita",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=mundo-dicamundo--primeira-visita&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=mun"
+ },
+ {
+  "id": "mundo-dicamundo--ja-visitou",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=mundo-dicamundo--ja-visitou&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=mundo-di"
+ },
+ {
+  "id": "leitura-sumariotardio--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumariotardio--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitur"
+ },
+ {
+  "id": "leitura-sumariotardio--no-mini-player",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-sumariotardio--no-mini-player&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?i"
+ },
+ {
+  "id": "mundo-cascadica--primeira-visita",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=mundo-cascadica--primeira-visita&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=mun"
+ },
+ {
+  "id": "mundo-cascadica--com-progresso",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=mundo-cascadica--com-progresso&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=mundo"
+ },
+ {
+  "id": "lore-erromundo--perguntas",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-erromundo--perguntas&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-errom"
+ },
+ {
+  "id": "lore-erromundo--biblia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-erromundo--biblia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-erromund"
+ },
+ {
+  "id": "lore-erromundo--personagens",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-erromundo--personagens&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-err"
+ },
+ {
+  "id": "lore-ficha--temiku",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-ficha--temiku&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-ficha--temik"
+ },
+ {
+  "id": "lore-ficha--oruku",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-ficha--oruku&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-ficha--oruku&"
+ },
+ {
+  "id": "lore-ficha--aberta-da-leitura",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-ficha--aberta-da-leitura&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-f"
+ },
+ {
+  "id": "lore-ficha--detalhes-abertos",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-ficha--detalhes-abertos&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-fi"
+ },
+ {
+  "id": "lore-ficha--sem-conto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-ficha--sem-conto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-ficha--se"
+ },
+ {
+  "id": "lore-glossariobotao--bomi-veh",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariobotao--bomi-veh&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-g"
+ },
+ {
+  "id": "lore-glossariobotao--personagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariobotao--personagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore"
+ },
+ {
+  "id": "lore-glossariopainel--aberto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariopainel--aberto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-gl"
+ },
+ {
+  "id": "lore-glossariopainel--fechado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariopainel--fechado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-g"
+ },
+ {
+  "id": "lore-glossariopainel--personagem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariopainel--personagem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lor"
+ },
+ {
+  "id": "lore-glossariotermo--conhecido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariotermo--conhecido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-"
+ },
+ {
+  "id": "lore-glossariotermo--desconhecido",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-glossariotermo--desconhecido&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lo"
+ },
+ {
+  "id": "lore-nesteconto--conto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-nesteconto--conto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-nestecon"
+ },
+ {
+  "id": "lore-nesteconto--capitulo",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-nesteconto--capitulo&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-neste"
+ },
+ {
+  "id": "lore-nesteconto--vazio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-nesteconto--vazio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-nestecon"
+ },
+ {
+  "id": "lore-voltaraotexto--pela-prop",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-voltaraotexto--pela-prop&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-v"
+ },
+ {
+  "id": "lore-voltaraotexto--pela-url",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-voltaraotexto--pela-url&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-vo"
+ },
+ {
+  "id": "lore-voltaraotexto--sem-origem",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-voltaraotexto--sem-origem&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lore-"
+ },
+ {
+  "id": "lore-bibliamdx--tabela-de-estados",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=lore-bibliamdx--tabela-de-estados&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=lo"
+ },
+ {
+  "id": "home-herocarrossel--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-herocarrossel--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-hero"
+ },
+ {
+  "id": "home-herocarrossel--celular",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-herocarrossel--celular&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-her"
+ },
+ {
+  "id": "admin-primeirospassos--nenhum-feito",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-primeirospassos--nenhum-feito&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "admin-primeirospassos--falta-um",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-primeirospassos--falta-um&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admi"
+ },
+ {
+  "id": "admin-primeirospassos--todos-feitos",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-primeirospassos--todos-feitos&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id="
+ },
+ {
+  "id": "admin-listatextos--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listatextos--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-list"
+ },
+ {
+  "id": "admin-listatextos--todos-no-ar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listatextos--todos-no-ar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin"
+ },
+ {
+  "id": "admin-listatextos--vazia",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-listatextos--vazia&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-lista"
+ },
+ {
+  "id": "admin-publicarcontrole--rascunho",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-publicarcontrole--rascunho&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=adm"
+ },
+ {
+  "id": "admin-publicarcontrole--agendando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-publicarcontrole--agendando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ad"
+ },
+ {
+  "id": "admin-publicarcontrole--agendado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-publicarcontrole--agendado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=adm"
+ },
+ {
+  "id": "admin-publicarcontrole--no-ar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-publicarcontrole--no-ar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-"
+ },
+ {
+  "id": "admin-publicarcontrole--arquivado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-publicarcontrole--arquivado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=ad"
+ },
+ {
+  "id": "admin-menuopcoes--linha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-menuopcoes--linha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-menuop"
+ },
+ {
+  "id": "admin-menuopcoes--com-escolha",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-menuopcoes--com-escolha&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-"
+ },
+ {
+  "id": "admin-novotexto--padrao",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-novotexto--padrao&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-novote"
+ },
+ {
+  "id": "audio-audiotardio--sem-faixa",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=audio-audiotardio--sem-faixa&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=audio-a"
+ },
+ {
+  "id": "admin-areaaudio--sem-audio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-areaaudio--sem-audio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-are"
+ },
+ {
+  "id": "admin-areaaudio--publicado",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-areaaudio--publicado&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-are"
+ },
+ {
+  "id": "admin-documento--rascunho",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-documento--rascunho&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-docu"
+ },
+ {
+  "id": "admin-documento--no-ar",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-documento--no-ar&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-documen"
+ },
+ {
+  "id": "admin-documento--agendando",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=admin-documento--agendando&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=admin-doc"
+ },
+ {
+  "id": "home-continuar--sem-progresso",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-continuar--sem-progresso&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-c"
+ },
+ {
+  "id": "home-continuar--secundario",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=home-continuar--secundario&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=home-cont"
+ },
+ {
+  "id": "leitura-retomada--no-texto",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-retomada--no-texto&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leitura-r"
+ },
+ {
+  "id": "leitura-cromoleitura--sem-audio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-cromoleitura--sem-audio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leit"
+ },
+ {
+  "id": "leitura-cromoleitura--com-audio",
+  "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:6006/iframe.html?id=leitura-cromoleitura--com-audio&viewMode=story\nCall log:\n\u001b[2m  - navigating to \"http://localhost:6006/iframe.html?id=leit"
+ }
+]

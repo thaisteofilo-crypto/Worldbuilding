@@ -16,21 +16,9 @@
 
 import * as React from "react"
 
-import { alturaDoTopo, rolarAteParagrafo } from "@/lib/reading/observador-paragrafos"
+import { alturaDoTopo } from "@/lib/reading/observador-paragrafos"
+import { rolagemProgramada, rolarProgramado } from "@/lib/reading/rolagem-programada"
 import { assinarAudio, desviar, lerAudio } from "@/components/audio/audio-store"
-
-let programadaAte = 0
-
-/** A rolagem atual foi feita pelo acompanhamento (não pela leitora)? */
-export function rolagemProgramada(): boolean {
-  return performance.now() < programadaAte
-}
-
-function rolarProgramado(id: string) {
-  // Janela em que a rolagem é do acompanhamento (a CromoLeitura não reage).
-  programadaAte = performance.now() + 1200
-  rolarAteParagrafo(id, true)
-}
 
 function noTercoDeCima(id: string): boolean {
   const el = document.getElementById(id)

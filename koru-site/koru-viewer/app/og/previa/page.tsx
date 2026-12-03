@@ -26,7 +26,7 @@ export default async function PreviaGerarPost({
   return (
     <main className="mx-auto flex max-w-3xl flex-col gap-4 px-[18px] py-10">
       <p className="text-caption font-semibold uppercase tracking-[0.1em]">Documento</p>
-      <h1 className="border-b border-ink pb-3 font-serif text-title">{obra.titulo}</h1>
+      <h1 className="border-b border-ink pb-3 font-display font-light text-title">{obra.titulo}</h1>
       <div>
         <GerarPost obra={obra} />
       </div>

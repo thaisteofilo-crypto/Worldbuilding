@@ -1,0 +1,47 @@
+components/admin/area-audio.tsx:297:      <input
+components/admin/banners.tsx:124:      <input
+components/admin/configuracoes.tsx:159:        <button
+components/admin/docs-editor/editor-de-texto.tsx:183:    <button
+components/admin/docs-editor/editor-de-texto.tsx:244:        <button
+components/admin/docs-editor/editor-de-texto.tsx:772:        <button type="button" className={classeBotao} aria-label="Mais ferramentas" title="Mais ferramentas" onMouseDown={(e) => e.preventDefault()}>
+components/admin/docs-editor/editor-de-texto.tsx:950:            <input
+components/admin/docs-editor/editor-de-texto.tsx:1002:        <button
+components/admin/docs-editor/editor-de-texto.tsx:1035:                <button type="button" className={classeBotao} aria-label="Fechar estrutura" onClick={() => setMostrarEstrutura(false)}>
+components/admin/docs-editor/editor-de-texto.tsx:1045:                      <button
+components/admin/docs-editor/editor-de-texto.tsx:1159:            <button type="button" className={classeBotao} aria-label="Fechar histórico" onClick={() => setPainel(null)}>
+components/admin/docs-editor/editor-de-texto.tsx:1193:            <input id="link-url" autoFocus value={linkUrl} onChange={(e) => setLinkUrl(e.target.value)} placeholder="exemplo.com.br" className="h-11 rounded-full border border-ink bg-paper px-4 text-base text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink md:text-sm" onKeyDown={(e) => { if (e.key === 'Escape') { e.stopPropagation(); setPainel(null); ed?.commands.focus() } }} />
+components/admin/docs-editor/editor-de-texto.tsx:1210:            <button type="button" className={classeBotao} aria-label="Fechar contagem" onClick={() => setPainel(null)}><X size={16} aria-hidden /></button>
+components/admin/docs-editor/editor-de-texto.tsx:1227:            <button type="button" onClick={() => { aviso.desfazer?.(); setAviso(null) }} className="press inline-flex min-h-11 items-center rounded-full px-2 font-medium underline underline-offset-2">Desfazer</button>
+components/admin/docs-editor/editor-de-texto.tsx:1232:      <input ref={inputImagem} type="file" aria-label="Enviar imagem" accept="image/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
+components/admin/docs-editor/editor-de-texto.tsx:1233:      <input ref={inputAudio} type="file" aria-label="Enviar áudio" accept="audio/*" hidden onChange={(e) => { if (ed && e.target.files) void enviarArquivos(ed, Array.from(e.target.files)); e.target.value = '' }} />
+components/admin/editor-ao-vivo.tsx:335:      <input
+components/admin/grade-imagens.tsx:206:            <input
+components/admin/grade-imagens.tsx:239:              <input
+components/admin/menu-opcoes.tsx:38:          <button
+components/audio/mini-player.tsx:67:            <button
+components/audio/mini-player.tsx:74:            <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
+components/audio/mini-player.tsx:91:            <button type="button" onClick={fechar} aria-label="Fechar o player" className={redondo}>
+components/audio/mini-player.tsx:106:                <button type="button" aria-label="Mais opções do áudio" className={redondo}>
+components/audio/player-sumario.tsx:50:    <button
+components/audio/player-sumario.tsx:77:      <button type="button" onClick={() => pular(-SALTO)} aria-label="Voltar 15 segundos" className={iconeRedondo}>
+components/audio/player-sumario.tsx:80:      <button type="button" onClick={() => pular(SALTO)} aria-label="Avançar 15 segundos" className={iconeRedondo}>
+components/audio/player-sumario.tsx:92:    <input
+components/audio/player-sumario.tsx:242:          <button
+components/audio/velocidade.tsx:23:      <button
+components/chat/chat-leitura.tsx:307:        <button
+components/chat/chat-leitura.tsx:318:        <button
+components/chat/chat-leitura.tsx:355:                    <button
+components/chat/chat-leitura.tsx:409:              <input
+components/chat/chat-leitura.tsx:420:              <button
+components/chat/chat-leitura.tsx:446:          <button
+components/chat/chat-tardio.tsx:76:    <button
+components/home/hero-carrossel.tsx:234:              <button
+components/home/hero-carrossel.tsx:323:    <button
+components/leitura/botao-sumario.tsx:21:    <button
+components/leitura/controles-leitura.tsx:180:            <button
+components/leitura/controles-leitura.tsx:195:              <button
+components/leitura/controles-leitura.tsx:208:            <button
+components/leitura/cromo-leitura.tsx:157:          <button
+components/lore/glossario-botao.tsx:53:          <button type="button" data-glossario-termo={entrada.term} className={CLASSE_TERMO}>
+components/lore/glossario-botao.tsx:62:    <button
+components/lore/glossario-sheet.tsx:133:  /** O termo no texto (um <button>); recebe aria-expanded e aria-controls. */

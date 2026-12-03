@@ -1,0 +1,740 @@
+{
+  "data": "2026-11-24T19:47:34.575Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "telas": [
+    {
+      "rota": "/admin",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Novo texto"
+      ],
+      "primariasPagina": [
+        "Novo texto"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "a[primaria] \"Novo texto\" /admin/texto/novo @header y199",
+        "summary \"1 · Bíblia do Mundo 12 partes · todos no ar\"  @main y563",
+        "(texto) a \"Manifesto No ar\" /admin/texto/biblia/manifesto @main y667",
+        "(texto) a \"Introdução · A Língua de Korú Parte 00 No ar\" /admin/texto/biblia/parte-00 @main y732",
+        "(texto) a \"Física · A Natureza do Akwu Parte 01 No ar\" /admin/texto/biblia/parte-01 @main y808"
+      ]
+    },
+    {
+      "rota": "/admin/texto/novo",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 6,
+      "primarias": 1,
+      "primariasNomes": [
+        "Criar rascunho"
+      ],
+      "primariasPagina": [
+        "Criar rascunho"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "input \"\"  @main y263",
+        "button \"Bíblia\"  @main y362",
+        "button \"Conto\"  @main y362",
+        "button \"Capítulo\"  @main y362",
+        "button[primaria] \"Criar rascunho\"  @main y430",
+        "div \"Texto\"  @main y510"
+      ]
+    },
+    {
+      "rota": "/admin/texto/livro/01",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 11,
+      "foraDoTexto": 7,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver no site"
+      ],
+      "primariasPagina": [
+        "Ver no site"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y88",
+        "button[segmentado] \"Áudio\"  @main y88",
+        "button[segmentado] \"Divulgar\"  @main y88",
+        "a[primaria] \"Ver no site\" /admin/ver-como-leitora?href=%2Flivro%2F01 @main y140",
+        "button[secundaria] \"Mudar estado\"  @main y140",
+        "textarea \"Título\"  @main y258",
+        "div \"Texto\"  @main y352"
+      ]
+    },
+    {
+      "rota": "/admin/texto/contos/amara?parte=audio",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 6,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver no site"
+      ],
+      "primariasPagina": [
+        "Ver no site"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y88",
+        "button[segmentado] \"Áudio\"  @main y88",
+        "button[segmentado] \"Divulgar\"  @main y88",
+        "a[primaria] \"Ver no site\" /admin/ver-como-leitora?href=%2Fcontos%2Famara @main y140",
+        "button[secundaria] \"Mudar estado\"  @main y140",
+        "button[secundaria] \"Escolher áudio\"  @main y467"
+      ]
+    },
+    {
+      "rota": "/admin/texto/contos/amara?parte=divulgar",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 12,
+      "foraDoTexto": 7,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver no site"
+      ],
+      "primariasPagina": [
+        "Ver no site"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y88",
+        "button[segmentado] \"Áudio\"  @main y88",
+        "button[segmentado] \"Divulgar\"  @main y88",
+        "a[primaria] \"Ver no site\" /admin/ver-como-leitora?href=%2Fcontos%2Famara @main y140",
+        "button[secundaria] \"Mudar estado\"  @main y140",
+        "button[secundaria] \"Gerar post\"  @main y461",
+        "button[secundaria] \"Copiar texto para o Substack\"  @main y669",
+        "(texto) a \"informe o endereço dele em Conexões\" /admin/conexoes @main y733"
+      ]
+    },
+    {
+      "rota": "/admin/texto/biblia/parte-00",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 11,
+      "foraDoTexto": 7,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver no site"
+      ],
+      "primariasPagina": [
+        "Ver no site"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y88",
+        "button[segmentado] \"Áudio\"  @main y88",
+        "button[segmentado] \"Divulgar\"  @main y88",
+        "a[primaria] \"Ver no site\" /admin/ver-como-leitora?href=%2Fbiblia%2Fparte-00 @main y140",
+        "button[secundaria] \"Mudar estado\"  @main y140",
+        "textarea \"Título\"  @main y258",
+        "div \"Texto\"  @main y404"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/imagens",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 1,
+      "primarias": 1,
+      "primariasNomes": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "primariasPagina": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "button[primaria] \"Enviar imagem: Abertura da home\"  @main y629"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/imagens/personagem",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 1,
+      "primarias": 1,
+      "primariasNomes": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "primariasPagina": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "button[primaria] \"Enviar imagem: Abertura da home\"  @main y629"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/cadastros",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 1,
+      "primarias": 1,
+      "primariasNomes": [
+        "Copiar o link para criar conta"
+      ],
+      "primariasPagina": [
+        "Copiar o link para criar conta"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "button[primaria] \"Copiar o link para criar conta\"  @main y398"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/configuracoes",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 12,
+      "foraDoTexto": 4,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver a página inicial"
+      ],
+      "primariasPagina": [
+        "Ver a página inicial"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "button \"Página inicial\"  @main y428",
+        "button \"Nome do site e rodapé\"  @main y486",
+        "button \"Perguntas ao mundo\"  @main y544",
+        "a[primaria] \"Ver a página inicial\" / @main y625"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/conversas",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Aprovar: Por que a luz vem do teto do Akwu?"
+      ],
+      "primariasPagina": [
+        "Aprovar: Por que a luz vem do teto do Akwu?"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "button[primaria] \"Aprovar: Por que a luz vem do teto do Akwu?\"  @main y673",
+        "button[secundaria] \"Deixar oculta e ver a próxima\"  @main y729"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/ao-vivo",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 0,
+      "primarias": 0,
+      "primariasNomes": [],
+      "primariasPagina": [
+        "Trocar imagem de Abertura da página inicial"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "(texto) a \"Página inicial\" /admin/arquivo/ao-vivo @nav y414",
+        "(texto) a \"Outras telas\" /admin/arquivo/ao-vivo?pagina=outras @nav y414"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/ao-vivo?pagina=outras",
+      "largura": 390,
+      "tipo": "admin",
+      "status": 200,
+      "total": 11,
+      "foraDoTexto": 1,
+      "primarias": 1,
+      "primariasNomes": [
+        "Trocar imagem de Tela de entrar"
+      ],
+      "primariasPagina": [
+        "Trocar imagem de Tela de entrar"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y220",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y220",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y220",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y220",
+        "(texto) a \"Página inicial\" /admin/arquivo/ao-vivo @nav y414",
+        "(texto) a \"Outras telas\" /admin/arquivo/ao-vivo?pagina=outras @nav y414",
+        "button[primaria] \"Trocar imagem de Tela de entrar\"  @main y604"
+      ]
+    },
+    {
+      "rota": "/admin",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Novo texto"
+      ],
+      "primariasPagina": [
+        "Novo texto"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "a[primaria] \"Novo texto\" /admin/texto/novo @header y180",
+        "summary \"1 · Bíblia do Mundo 12 partes · todos no ar\"  @main y581",
+        "(texto) a \"Manifesto No ar\" /admin/texto/biblia/manifesto @main y693",
+        "(texto) a \"Introdução · A Língua de Korú Parte 00 No ar\" /admin/texto/biblia/parte-00 @main y758",
+        "(texto) a \"Física · A Natureza do Akwu Parte 01 No ar\" /admin/texto/biblia/parte-01 @main y841"
+      ]
+    },
+    {
+      "rota": "/admin/texto/novo",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 6,
+      "primarias": 1,
+      "primariasNomes": [
+        "Criar rascunho"
+      ],
+      "primariasPagina": [
+        "Criar rascunho"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "input \"\"  @main y304",
+        "button \"Bíblia\"  @main y404",
+        "button \"Conto\"  @main y404",
+        "button \"Capítulo\"  @main y404",
+        "button[primaria] \"Criar rascunho\"  @main y472",
+        "div \"Texto\"  @main y568"
+      ]
+    },
+    {
+      "rota": "/admin/texto/livro/01",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 11,
+      "foraDoTexto": 7,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver como leitora"
+      ],
+      "primariasPagina": [
+        "Ver como leitora"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y106",
+        "button[segmentado] \"Áudio\"  @main y106",
+        "button[segmentado] \"Divulgar\"  @main y106",
+        "a[primaria] \"Ver como leitora\" /admin/ver-como-leitora?href=%2Flivro%2F01 @main y104",
+        "button[secundaria] \"Mudar estado\"  @main y104",
+        "textarea \"Título\"  @main y239",
+        "div \"Texto\"  @main y359"
+      ]
+    },
+    {
+      "rota": "/admin/texto/contos/amara?parte=audio",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 6,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver como leitora"
+      ],
+      "primariasPagina": [
+        "Ver como leitora"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y106",
+        "button[segmentado] \"Áudio\"  @main y106",
+        "button[segmentado] \"Divulgar\"  @main y106",
+        "a[primaria] \"Ver como leitora\" /admin/ver-como-leitora?href=%2Fcontos%2Famara @main y104",
+        "button[secundaria] \"Mudar estado\"  @main y104",
+        "button[secundaria] \"Escolher áudio\"  @main y368"
+      ]
+    },
+    {
+      "rota": "/admin/texto/contos/amara?parte=divulgar",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 13,
+      "foraDoTexto": 8,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver como leitora"
+      ],
+      "primariasPagina": [
+        "Ver como leitora"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y106",
+        "button[segmentado] \"Áudio\"  @main y106",
+        "button[segmentado] \"Divulgar\"  @main y106",
+        "a[primaria] \"Ver como leitora\" /admin/ver-como-leitora?href=%2Fcontos%2Famara @main y104",
+        "button[secundaria] \"Mudar estado\"  @main y104",
+        "button[secundaria] \"Gerar post\"  @main y402",
+        "button[secundaria] \"Copiar texto para o Substack\"  @main y614",
+        "(texto) a \"informe o endereço dele em Conexões\" /admin/conexoes @main y678",
+        "a \"Ver as leituras desta obra\" /admin/leitoras/contos/amara @main y847"
+      ]
+    },
+    {
+      "rota": "/admin/texto/biblia/parte-00",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 11,
+      "foraDoTexto": 7,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver como leitora"
+      ],
+      "primariasPagina": [
+        "Ver como leitora"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "button[segmentado] \"Texto\"  @main y106",
+        "button[segmentado] \"Áudio\"  @main y106",
+        "button[segmentado] \"Divulgar\"  @main y106",
+        "a[primaria] \"Ver como leitora\" /admin/ver-como-leitora?href=%2Fbiblia%2Fparte-00 @main y104",
+        "button[secundaria] \"Mudar estado\"  @main y104",
+        "textarea \"Título\"  @main y239",
+        "div \"Texto\"  @main y359"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/imagens",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "primariasPagina": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "button[primaria] \"Enviar imagem: Abertura da home\"  @main y463",
+        "button[secundaria] \"Enviar imagem: Tela de entrar\"  @main y740"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/imagens/personagem",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "primariasPagina": [
+        "Enviar imagem: Abertura da home"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "button[primaria] \"Enviar imagem: Abertura da home\"  @main y463",
+        "button[secundaria] \"Enviar imagem: Tela de entrar\"  @main y740"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/cadastros",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 9,
+      "foraDoTexto": 1,
+      "primarias": 1,
+      "primariasNomes": [
+        "Copiar o link para criar conta"
+      ],
+      "primariasPagina": [
+        "Copiar o link para criar conta"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "button[primaria] \"Copiar o link para criar conta\"  @main y383"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/configuracoes",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 12,
+      "foraDoTexto": 4,
+      "primarias": 1,
+      "primariasNomes": [
+        "Ver a página inicial"
+      ],
+      "primariasPagina": [
+        "Ver a página inicial"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "button \"Página inicial\"  @main y456",
+        "button \"Nome do site e rodapé\"  @main y518",
+        "button \"Perguntas ao mundo\"  @main y580",
+        "a[primaria] \"Ver a página inicial\" / @main y665"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/conversas",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Aprovar: Por que a luz vem do teto do Akwu?"
+      ],
+      "primariasPagina": [
+        "Aprovar: Por que a luz vem do teto do Akwu?"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "button[primaria] \"Aprovar: Por que a luz vem do teto do Akwu?\"  @main y643",
+        "button[secundaria] \"Deixar oculta e ver a próxima\"  @main y643"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/ao-vivo",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 10,
+      "foraDoTexto": 0,
+      "primarias": 0,
+      "primariasNomes": [],
+      "primariasPagina": [
+        "Trocar imagem de Abertura da página inicial"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "(texto) a \"Página inicial\" /admin/arquivo/ao-vivo @nav y463",
+        "(texto) a \"Outras telas\" /admin/arquivo/ao-vivo?pagina=outras @nav y463"
+      ]
+    },
+    {
+      "rota": "/admin/arquivo/ao-vivo?pagina=outras",
+      "largura": 1440,
+      "tipo": "admin",
+      "status": 200,
+      "total": 12,
+      "foraDoTexto": 2,
+      "primarias": 1,
+      "primariasNomes": [
+        "Trocar imagem de Tela de entrar"
+      ],
+      "primariasPagina": [
+        "Trocar imagem de Tela de entrar"
+      ],
+      "duplicados": {},
+      "itens": [
+        "(texto) a \"Escrever\" /admin @header y6",
+        "(texto) a \"Leitoras\" /admin/leitoras @header y6",
+        "(texto) a \"Conexões\" /admin/conexoes @header y6",
+        "(texto) a \"Site\" /admin/arquivo @header y6",
+        "(texto) a \"Imagens\" /admin/arquivo/imagens @nav y244",
+        "(texto) a \"Textos\" /admin/arquivo/configuracoes @nav y244",
+        "(texto) a \"Perguntas 12 esperando\" /admin/arquivo/conversas @nav y244",
+        "(texto) a \"Contas\" /admin/arquivo/cadastros @nav y244",
+        "(texto) a \"Página inicial\" /admin/arquivo/ao-vivo @nav y463",
+        "(texto) a \"Outras telas\" /admin/arquivo/ao-vivo?pagina=outras @nav y463",
+        "button[primaria] \"Trocar imagem de Tela de entrar\"  @main y653",
+        "button[secundaria] \"Trocar imagem de Aviso de lista vazia\"  @main y687"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2560 @@
+{
+ "data": "2026-11-24T19:50:30.708Z",
+ "rodada": "R6-2 (E1)",
+ "base": "http://localhost:3000",
+ "telas": {
+  "mundo-390": {
+   "rota": "/mundo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Bíblia do Mundo",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Bíblia do Mundo",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Bíblia do Mundo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "21px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    21,
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 321,
+     "nGrupos": 3,
+     "minEntre": 96,
+     "maxDentro": 48,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Bíblia do Mundo · Korú",
+   "alturaPagina": 9038,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tComece por aqui",
+    "131\t40\tc\tBíblia do Mundo",
+    "197\t20\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "792\t15\tMF\tSumário",
+    "322\t28\tM\tPor onde começar",
+    "374\t18\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "479\t21b\tM\tFundamentos",
+    "518\t15\tM\tComeçar: Manifesto",
+    "578\t18\tM\tIntrodução · A Língua de Korú",
+    "626\t18\tM\tFísica · A Natureza do Akwu",
+    "718\t21b\tM\tO mundo e quem o habita",
+    "758\t18\tM\tGeografia · Ikwe e seus Lugares",
+    "806\t18\tM\tEcossistema · O Ciclo da Memória"
+   ]
+  },
+  "biblia_parte-00-390": {
+   "rota": "/biblia/parte-00",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 3092,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tIntrodução · A Língua de Korú",
+    "792\t15\tMF\tSumário",
+    "271\t18\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "489\t18\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "509\t18b\tM\tAkwu",
+    "701\t28\tM\tO que Korú não é",
+    "788\t15b\tM\tNão é",
+    "788\t15b\tM\tPorque",
+    "788\t15b\tM\tPós-apocalíptico",
+    "810\t15\tM\tAs ruínas (Jobi-Koro) são consequência de uma ruptura interna do ciclo"
+   ]
+  },
+  "biblia_parte-01-390": {
+   "rota": "/biblia/parte-01",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Física · A Natureza do Akwu",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 15,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Física · A Natureza do Akwu · Korú",
+   "alturaPagina": 5062,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tFísica · A Natureza do Akwu",
+    "792\t15\tMF\tSumário",
+    "272\t28\tM\tA natureza do Akwu",
+    "324\t18\tM\tAkwu (Igbo: aquilo que sustenta, a palma aberta que carrega)",
+    "315\t18b\tM\tAkwu",
+    "397\t18\tM\tO Akwu é uma câmara fechada que não foi criada por entidade, aconteceu",
+    "528\t18\tM\tCampo de frequência (Ngurui, o pulso-gravidade)",
+    "519\t18\tM\tNgurui",
+    "590\t18\tM\tSistema de luz (teto interno + Ariku)",
+    "581\t18\tM\tAriku",
+    "623\t18\tM\tTempo (espiral, Zoeji)",
+    "614\t18\tM\tZoeji",
+    "656\t18\tM\tCiclo de energia (memória)",
+    "700\t18\tM\tA questão de \"o que há fora do Akwu\" não existe na cultura de Korú. O ",
+    "803\t18\tM\tNota da Era VI, A Costura: no encerramento da Era V, o teto do Akwu so",
+    "805\t18b\tM\tNota da Era VI, A Costura:"
+   ]
+  },
+  "biblia_parte-02-390": {
+   "rota": "/biblia/parte-02",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Geografia · Ikwe e seus Lugares",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Geografia · Ikwe e seus Lugares · Korú",
+   "alturaPagina": 11602,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tGeografia · Ikwe e seus Lugares",
+    "792\t15\tMF\tSumário",
+    "273\t18b\tM\tTopologia geral",
+    "316\t18\tM\tKorú não tem horizonte externo, o Akwu é a câmara que contém tudo. Den",
+    "307\t18\tM\tAkwu",
+    "365\t18\tM\tIkwe",
+    "508\t15\tM\tAKWU (câmara fechada, teto luminoso) │ │ ← luz bruta: Oru (dourado) / "
+   ]
+  },
+  "biblia_parte-06-390": {
+   "rota": "/biblia/parte-06",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Regras · Os 13 Acordos",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Regras · Os 13 Acordos · Korú",
+   "alturaPagina": 9773,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tRegras · Os 13 Acordos",
+    "792\t15\tMF\tSumário",
+    "273\t18b\tM\tEm Korú, as regras não são proibições, são acordos com o mundo. Quebra",
+    "482\t18\tM\tRegra 01",
+    "521\t28\tM\tDeclare sua intenção antes de agir.",
+    "608\t18\tM\tFundamento: o mundo lê intenção como frequência. Agir sem declarar é e",
+    "610\t18b\tM\tFundamento:",
+    "740\t18\tM\tConsequência de quebrar: o ambiente responde à frequência registrada (",
+    "742\t18b\tM\tConsequência de quebrar:",
+    "817\t18\tM\tOnkweri"
+   ]
+  },
+  "biblia_glossario-de-koru-390": {
+   "rota": "/biblia/glossario-de-koru",
+   "largura": 390,
+   "status": "timeout",
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Glossário de Korú",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Korú",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Korú",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Korú · Korú",
+   "alturaPagina": 19717,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tGlossário de Korú",
+    "792\t15\tMF\tSumário",
+    "221\t18\tM\tKorú carrega em seu som duas raízes. Ko, fragmento presente em várias ",
+    "223\t18b\tM\tKorú",
+    "223\t18b\tM\tKo",
+    "310\t18b\tM\tRú",
+    "367\t18b\tM\taquilo que carrega o que levanta",
+    "664\t28\tM\tReferência rápida",
+    "715\t18\tM\tEste glossário reúne todos os termos nomeados da bíblia de Korú em ord",
+    "717\t18b\tM\ttodos os termos nomeados",
+    "789\t18\tM\tPara navegação geográfica específica, ver Glossário de Lugares.",
+    "820\t18\tM\tGlossário de Lugares"
+   ]
+  },
+  "biblia_glossario-de-lugares-390": {
+   "rota": "/biblia/glossario-de-lugares",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Glossário de Lugares",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Lugares",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Lugares",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px/b",
+    "18px",
+    "15px",
+    "15px/b"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 14,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Lugares · Korú",
+   "alturaPagina": 28056,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tGlossário de Lugares",
+    "792\t15\tMF\tSumário",
+    "223\t18b\tM\tReferência rápida · Memorização · Cross-links",
+    "266\t18\tM\tComo usar: cada entrada tem (1) definição em uma linha para memorizaçã",
+    "268\t18b\tM\tComo usar:",
+    "478\t28\tM\tÍndice rápido",
+    "566\t15b\tM\tNome",
+    "566\t15b\tM\tTipo",
+    "566\t15b\tM\tLinha de memorização",
+    "566\t15b\tM\tAkwu",
+    "610\t15\tM\tCosmológico",
+    "677\t15b\tM\tA câmara que contém Korú, sem fora, sem exterior",
+    "724\t15b\tM\tBase de Orike",
+    "768\t15\tM\tPonto único",
+    "835\t15b\tM\tO arquivo mais profundo que existe, pressão sem palavras"
+   ]
+  },
+  "biblia_manifesto-390": {
+   "rota": "/biblia/manifesto",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Manifesto",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Manifesto",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Manifesto",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 8,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Manifesto · Korú",
+   "alturaPagina": 1876,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tManifesto",
+    "792\t15\tMF\tSumário",
+    "221\t18\tM\tDiferencial de Korú: único mundo onde memória tem consequência materia",
+    "223\t18b\tM\tDiferencial de Korú:",
+    "352\t18\tM\tSomos o que carregamos.",
+    "397\t18\tM\tNão o que conseguimos contar quando alguém pergunta. O outro tipo de m",
+    "615\t18\tM\tKorú nasceu de uma pergunta: e se a memória tivesse peso físico?",
+    "688\t18\tM\tE se o chão lembrasse de quem pisou. Se amar alguém mudasse a cor do s",
+    "820\t18\tM\tÉ a tradução. É dar forma visível ao que, no nosso mundo, é invisível "
+   ]
+  },
+  "contos_amara-390": {
+   "rota": "/contos/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Conto de Origem · Korú",
+   "alturaPagina": 17392,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tConto de Origem",
+    "131\t40\tc\tAmara",
+    "197\t20\tc\tA graça de receber o que ninguém ensinou",
+    "792\t15\tMF\tSumário",
+    "293\t18\tM\tI",
+    "331\t28\tM\tA escuta",
+    "383\t18\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "374\t18\tM\tRimba Ngozi",
+    "374\t18\tM\tAriku",
+    "629\t18\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "620\t18\tM\tAmara",
+    "703\t18\tM\tChegava sem intenção específica, o caminho passava pela Ariku, e o dia"
+   ]
+  },
+  "contos_oruku-390": {
+   "rota": "/contos/oruku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Conto de Origem · Korú",
+   "alturaPagina": 18540,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tConto de Origem",
+    "131\t40\tc\tOruku",
+    "197\t20\tc\tA passagem que descobriu onde",
+    "792\t15\tMF\tSumário",
+    "265\t18\tM\tI",
+    "303\t28\tM\tTraduzir",
+    "355\t18\tM\tA tradução terminou e ele ainda estava ali.",
+    "400\t18\tM\tNão era a primeira vez que traduzia naquele ponto do Rimba Ngozi. A fu",
+    "419\t18\tM\tRimba Ngozi",
+    "506\t18\tM\tAriku",
+    "535\t18\tM\tBomi Veh",
+    "563\t18\tM\tOruku",
+    "621\t18\tM\tLuz Limiar",
+    "732\t18\tM\tNão havia pausa entre traduzir e seguir. Para um Azuri, as duas coisas",
+    "752\t18\tM\tAzuri"
+   ]
+  },
+  "contos_temiku-390": {
+   "rota": "/contos/temiku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Conto de Origem · Korú",
+   "alturaPagina": 13884,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tConto de Origem",
+    "131\t40\tc\tTemiku",
+    "197\t20\tc\tO que coagulou e o que ficou",
+    "792\t15\tMF\tSumário",
+    "265\t18\tM\tI",
+    "303\t28\tM\tO que ficou antes dela",
+    "355\t18\tM\tO Asa Temu havia chegado quando Amara se dissolveu.",
+    "346\t18\tM\tTemu",
+    "346\t18\tM\tAmara",
+    "428\t18\tM\tA luz do teto do Akwu descia em lilás-frio pelo dossel do Rimba Ngozi,",
+    "419\t18\tM\tAkwu",
+    "448\t18\tM\tRimba Ngozi",
+    "477\t18\tM\tAriku",
+    "506\t18\tM\tBomi Veh",
+    "761\t18\tM\tAmara estava encostada no tronco de uma Ariku de porte médio, com rach"
+   ]
+  },
+  "livro_01-390": {
+   "rota": "/livro/01",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "O que ela é",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O que ela é",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O que ela é",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O que ela é, capítulo i · Korú",
+   "alturaPagina": 23444,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tCapítulo I",
+    "131\t40\tc\tO que ela é",
+    "792\t15\tMF\tSumário",
+    "221\t18\tM\tO círculo não tem nome. Nunca precisou.",
+    "266\t18\tM\tEstá lá desde que Temiku tem memória de olhar para baixo, um ponto no ",
+    "257\t18\tM\tTemiku",
+    "286\t18\tM\tRimba Ngozi",
+    "315\t18\tM\tBomi Veh",
+    "541\t18\tM\tTodo mundo sabe o que é. Ela sabe. Não foi preciso ensinar.",
+    "615\t18\tM\tÉ o lugar onde sua mãe se dissolveu. É a única prova física de que seu",
+    "688\t18\tM\tEla olha para o círculo toda vez que passa perto. Não é hábito, é veri",
+    "737\t18\tM\tAriku"
+   ]
+  },
+  "livro_12-390": {
+   "rota": "/livro/12",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "O retorno",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O retorno",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O retorno",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O retorno, capítulo xii · Korú",
+   "alturaPagina": 16590,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tCapítulo XII",
+    "131\t40\tc\tO retorno",
+    "792\t15\tMF\tSumário",
+    "221\t18\tM\tO caminho do Rimba Ngozi recebeu seus cascos com a paciência de coisa ",
+    "212\t18\tM\tRimba Ngozi",
+    "324\t18\tM\tTemiku caminhava no ritmo que o corpo permitia, o ritmo de criatura qu",
+    "315\t18\tM\tTemiku",
+    "401\t18\tM\tOnkweri",
+    "516\t18\tM\tBomi Veh",
+    "545\t18\tM\tOru",
+    "603\t18\tM\tTemu",
+    "743\t18\tM\t(O solo a estava recebendo de volta com menos hesitação. Ela sabia, se",
+    "820\t18\tM\tOruku"
+   ]
+  },
+  "livro_epilogo-390": {
+   "rota": "/livro/epilogo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Epílogo",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Epílogo",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Epílogo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Epílogo · Korú",
+   "alturaPagina": 5368,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tA história de Temiku",
+    "131\t40\tc\tEpílogo",
+    "792\t15\tMF\tSumário",
+    "221\t18\tM\tA Ariku jovem da clareira tinha rachaduras novas.",
+    "212\t18\tM\tAriku",
+    "266\t18\tM\tDuas, talvez três, na altura onde a casca já não conseguia manter a in",
+    "430\t18\tM\tAkwu",
+    "487\t18\tM\tRimba Ngozi",
+    "570\t18\tM\tTemiku havia vindo a pé.",
+    "561\t18\tM\tTemiku",
+    "615\t18\tM\t(Não havia razão específica. Havia o costume que um corpo desenvolve q",
+    "832\t18\tM\tA pedra continuava fria."
+   ]
+  },
+  "personagens_amara-390": {
+   "rota": "/personagens/amara",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Amara",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    18,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [
+    "Personagem (18px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Korú",
+   "alturaPagina": 1345,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "86\t18\tM\tPersonagem",
+    "131\t40\tM\tAmara",
+    "197\t20\tM\tOnkweri que se dissolveu no Rimba Ngozi; o círculo azul-frio do Bomi V",
+    "297\t15\tM\tLer o conto de Amara",
+    "745\t18\tM\tEspécie",
+    "802\t18\tM\tCorpo"
+   ]
+  },
+  "personagens_temiku-390": {
+   "rota": "/personagens/temiku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    18,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [
+    "Personagem (18px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Korú",
+   "alturaPagina": 1373,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "86\t18\tM\tPersonagem",
+    "131\t40\tM\tTemiku",
+    "197\t20\tM\tNão nasceu: emergiu do Bomi Veh saturado ao mesmo tempo pela dissoluçã",
+    "325\t15\tM\tLer o conto de Temiku",
+    "773\t18\tM\tEspécie",
+    "830\t18\tM\tCorpo"
+   ]
+  },
+  "personagens_oruku-390": {
+   "rota": "/personagens/oruku",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 18,
+    "w": 354,
+    "h": 50,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "20px",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    40,
+    20,
+    18,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [
+    "Personagem (18px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Korú",
+   "alturaPagina": 1287,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "86\t18\tM\tPersonagem",
+    "131\t40\tM\tOruku",
+    "197\t20\tM\tAzuri em passagem presa. Não aparece: o que fica é o rastro azul-frio ",
+    "297\t15\tM\tLer o conto de Oruku",
+    "745\t18\tM\tEspécie",
+    "802\t18\tM\tCorpo"
+   ]
+  },
+  "mundo-1440": {
+   "rota": "/mundo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Bíblia do Mundo",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Bíblia do Mundo",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Bíblia do Mundo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "24px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 8,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 407,
+     "nGrupos": 3,
+     "minEntre": 128,
+     "maxDentro": 64,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Bíblia do Mundo · Korú",
+   "alturaPagina": 8741,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tComece por aqui",
+    "171\t64\tc\tBíblia do Mundo",
+    "275\t24\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "847\t16\tMF\tSumário",
+    "408\t40\tM\tPor onde começar",
+    "483\t21\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "614\t24b\tM\tFundamentos",
+    "661\t16\tM\tComeçar: Manifesto",
+    "721\t21\tM\tIntrodução · A Língua de Korú",
+    "769\t21\tM\tFísica · A Natureza do Akwu",
+    "877\t24b\tM\tO mundo e quem o habita"
+   ]
+  },
+  "biblia_parte-00-1440": {
+   "rota": "/biblia/parte-00",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 7,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 2777,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tIntrodução · A Língua de Korú",
+    "847\t16\tMF\tSumário",
+    "395\t21\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "550\t21\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "541\t21b\tM\tAkwu",
+    "780\t40\tM\tO que Korú não é",
+    "887\t16b\tM\tNão é",
+    "887\t16b\tM\tPorque"
+   ]
+  },
+  "biblia_parte-01-1440": {
+   "rota": "/biblia/parte-01",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Física · A Natureza do Akwu",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Física · A Natureza do Akwu",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 14,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Física · A Natureza do Akwu · Korú",
+   "alturaPagina": 5161,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tFísica · A Natureza do Akwu",
+    "847\t16\tMF\tSumário",
+    "396\t40\tM\tA natureza do Akwu",
+    "471\t21\tM\tAkwu (Igbo: aquilo que sustenta, a palma aberta que carrega)",
+    "462\t21b\tM\tAkwu",
+    "525\t21\tM\tO Akwu é uma câmara fechada que não foi criada por entidade, aconteceu",
+    "646\t21\tM\tCampo de frequência (Ngurui, o pulso-gravidade)",
+    "637\t21\tM\tNgurui",
+    "683\t21\tM\tSistema de luz (teto interno + Ariku)",
+    "674\t21\tM\tAriku",
+    "721\t21\tM\tTempo (espiral, Zoeji)",
+    "712\t21\tM\tZoeji",
+    "759\t21\tM\tCiclo de energia (memória)",
+    "812\t21\tM\tA questão de \"o que há fora do Akwu\" não existe na cultura de Korú. O ",
+    "899\t21\tM\tNota da Era VI, A Costura: no encerramento da Era V, o teto do Akwu so"
+   ]
+  },
+  "biblia_parte-02-1440": {
+   "rota": "/biblia/parte-02",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Geografia · Ikwe e seus Lugares",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Geografia · Ikwe e seus Lugares · Korú",
+   "alturaPagina": 11301,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tGeografia · Ikwe e seus Lugares",
+    "847\t16\tMF\tSumário",
+    "398\t21b\tM\tTopologia geral",
+    "449\t21\tM\tKorú não tem horizonte externo, o Akwu é a câmara que contém tudo. Den",
+    "440\t21\tM\tAkwu",
+    "474\t21\tM\tIkwe",
+    "615\t16\tM\tAKWU (câmara fechada, teto luminoso) │ │ ← luz bruta: Oru (dourado) / "
+   ]
+  },
+  "biblia_parte-06-1440": {
+   "rota": "/biblia/parte-06",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Regras · Os 13 Acordos",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Regras · Os 13 Acordos",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Regras · Os 13 Acordos · Korú",
+   "alturaPagina": 9839,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tRegras · Os 13 Acordos",
+    "847\t16\tMF\tSumário",
+    "318\t21b\tM\tEm Korú, as regras não são proibições, são acordos com o mundo. Quebra",
+    "544\t21\tM\tRegra 01",
+    "591\t40\tM\tDeclare sua intenção antes de agir.",
+    "666\t21\tM\tFundamento: o mundo lê intenção como frequência. Agir sem declarar é e",
+    "669\t21b\tM\tFundamento:",
+    "786\t21\tM\tConsequência de quebrar: o ambiente responde à frequência registrada (",
+    "789\t21b\tM\tConsequência de quebrar:",
+    "845\t21\tM\tOnkweri",
+    "878\t21\tM\tBomi Veh"
+   ]
+  },
+  "biblia_glossario-de-koru-1440": {
+   "rota": "/biblia/glossario-de-koru",
+   "largura": 1440,
+   "status": "timeout",
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Glossário de Korú",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Korú",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Korú",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Korú · Korú",
+   "alturaPagina": 12913,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tGlossário de Korú",
+    "847\t16\tMF\tSumário",
+    "315\t21\tM\tKorú carrega em seu som duas raízes. Ko, fragmento presente em várias ",
+    "318\t21b\tM\tKorú",
+    "318\t21b\tM\tKo",
+    "386\t21b\tM\tRú",
+    "419\t21b\tM\taquilo que carrega o que levanta",
+    "713\t40\tM\tReferência rápida",
+    "788\t21\tM\tEste glossário reúne todos os termos nomeados da bíblia de Korú em ord",
+    "791\t21b\tM\ttodos os termos nomeados",
+    "875\t21\tM\tPara navegação geográfica específica, ver Glossário de Lugares.",
+    "878\t21\tM\tGlossário de Lugares"
+   ]
+  },
+  "biblia_glossario-de-lugares-1440": {
+   "rota": "/biblia/glossario-de-lugares",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Glossário de Lugares",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Lugares",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Lugares",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px/b",
+    "21px",
+    "16px",
+    "16px/b"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 17,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Lugares · Korú",
+   "alturaPagina": 23302,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tGlossário de Lugares",
+    "847\t16\tMF\tSumário",
+    "318\t21b\tM\tReferência rápida · Memorização · Cross-links",
+    "369\t21\tM\tComo usar: cada entrada tem (1) definição em uma linha para memorizaçã",
+    "372\t21b\tM\tComo usar:",
+    "599\t40\tM\tÍndice rápido",
+    "706\t16b\tM\tNome",
+    "706\t16b\tM\tTipo",
+    "706\t16b\tM\tLinha de memorização",
+    "757\t16\tM\tAkwu",
+    "744\t16\tM\tCosmológico",
+    "758\t16b\tM\tA câmara que contém Korú, sem fora, sem exterior",
+    "826\t16\tM\tBase de Orike",
+    "813\t16\tM\tPonto único",
+    "827\t16b\tM\tO arquivo mais profundo que existe, pressão sem palavras",
+    "895\t16\tM\tBomi-Weh",
+    "882\t16\tM\tRegional",
+    "896\t16b\tM\tAs planícies abertas onde o teto do Akwu não tem filtro"
+   ]
+  },
+  "biblia_manifesto-1440": {
+   "rota": "/biblia/manifesto",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Manifesto",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Manifesto",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Manifesto",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 8,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Manifesto · Korú",
+   "alturaPagina": 1828,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tManifesto",
+    "847\t16\tMF\tSumário",
+    "315\t21\tM\tDiferencial de Korú: único mundo onde memória tem consequência materia",
+    "318\t21b\tM\tDiferencial de Korú:",
+    "436\t21\tM\tSomos o que carregamos.",
+    "490\t21\tM\tNão o que conseguimos contar quando alguém pergunta. O outro tipo de m",
+    "678\t21\tM\tKorú nasceu de uma pergunta: e se a memória tivesse peso físico?",
+    "731\t21\tM\tE se o chão lembrasse de quem pisou. Se amar alguém mudasse a cor do s",
+    "819\t21\tM\tÉ a tradução. É dar forma visível ao que, no nosso mundo, é invisível "
+   ]
+  },
+  "contos_amara-1440": {
+   "rota": "/contos/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Conto de Origem · Korú",
+   "alturaPagina": 15448,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tConto de Origem",
+    "171\t64\tc\tAmara",
+    "275\t24\tc\tA graça de receber o que ninguém ensinou",
+    "847\t16\tMF\tSumário",
+    "373\t21\tM\tI",
+    "419\t40\tM\tA escuta",
+    "494\t21\tM\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas",
+    "485\t21\tM\tRimba Ngozi",
+    "485\t21\tM\tAriku",
+    "682\t21\tM\tAmara havia encostado a testa naquele tronco mais vezes do que havia c",
+    "673\t21\tM\tAmara",
+    "770\t21\tM\tChegava sem intenção específica, o caminho passava pela Ariku, e o dia"
+   ]
+  },
+  "contos_oruku-1440": {
+   "rota": "/contos/oruku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 14,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Conto de Origem · Korú",
+   "alturaPagina": 16788,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tConto de Origem",
+    "171\t64\tc\tOruku",
+    "275\t24\tc\tA passagem que descobriu onde",
+    "847\t16\tMF\tSumário",
+    "373\t21\tM\tI",
+    "419\t40\tM\tTraduzir",
+    "494\t21\tM\tA tradução terminou e ele ainda estava ali.",
+    "548\t21\tM\tNão era a primeira vez que traduzia naquele ponto do Rimba Ngozi. A fu",
+    "539\t21\tM\tRimba Ngozi",
+    "606\t21\tM\tAriku",
+    "640\t21\tM\tBomi Veh",
+    "673\t21\tM\tOruku",
+    "707\t21\tM\tLuz Limiar",
+    "803\t21\tM\tNão havia pausa entre traduzir e seguir. Para um Azuri, as duas coisas",
+    "794\t21\tM\tAzuri",
+    "895\t21\tM\tNgurui",
+    "895\t21\tM\tAkwu"
+   ]
+  },
+  "contos_temiku-1440": {
+   "rota": "/contos/temiku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 12,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Conto de Origem · Korú",
+   "alturaPagina": 12313,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tConto de Origem",
+    "171\t64\tc\tTemiku",
+    "275\t24\tc\tO que coagulou e o que ficou",
+    "847\t16\tMF\tSumário",
+    "373\t21\tM\tI",
+    "419\t40\tM\tO que ficou antes dela",
+    "494\t21\tM\tO Asa Temu havia chegado quando Amara se dissolveu.",
+    "485\t21\tM\tTemu",
+    "485\t21\tM\tAmara",
+    "548\t21\tM\tA luz do teto do Akwu descia em lilás-frio pelo dossel do Rimba Ngozi,",
+    "539\t21\tM\tAkwu",
+    "539\t21\tM\tRimba Ngozi",
+    "573\t21\tM\tAriku",
+    "606\t21\tM\tBomi Veh",
+    "837\t21\tM\tAmara estava encostada no tronco de uma Ariku de porte médio, com rach"
+   ]
+  },
+  "livro_01-1440": {
+   "rota": "/livro/01",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "O que ela é",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O que ela é",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O que ela é",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O que ela é, capítulo i · Korú",
+   "alturaPagina": 20755,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tCapítulo I",
+    "171\t64\tc\tO que ela é",
+    "847\t16\tMF\tSumário",
+    "315\t21\tM\tO círculo não tem nome. Nunca precisou.",
+    "369\t21\tM\tEstá lá desde que Temiku tem memória de olhar para baixo, um ponto no ",
+    "360\t21\tM\tTemiku",
+    "394\t21\tM\tRimba Ngozi",
+    "394\t21\tM\tBomi Veh",
+    "591\t21\tM\tTodo mundo sabe o que é. Ela sabe. Não foi preciso ensinar.",
+    "644\t21\tM\tÉ o lugar onde sua mãe se dissolveu. É a única prova física de que seu",
+    "731\t21\tM\tEla olha para o círculo toda vez que passa perto. Não é hábito, é veri",
+    "790\t21\tM\tAriku"
+   ]
+  },
+  "livro_12-1440": {
+   "rota": "/livro/12",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "O retorno",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "O retorno",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "O retorno",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 11,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "O retorno, capítulo xii · Korú",
+   "alturaPagina": 14836,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tCapítulo XII",
+    "171\t64\tc\tO retorno",
+    "847\t16\tMF\tSumário",
+    "315\t21\tM\tO caminho do Rimba Ngozi recebeu seus cascos com a paciência de coisa ",
+    "306\t21\tM\tRimba Ngozi",
+    "403\t21\tM\tTemiku caminhava no ritmo que o corpo permitia, o ritmo de criatura qu",
+    "394\t21\tM\tTemiku",
+    "427\t21\tM\tOnkweri",
+    "528\t21\tM\tBomi Veh",
+    "562\t21\tM\tOru",
+    "595\t21\tM\tTemu",
+    "725\t21\tM\t(O solo a estava recebendo de volta com menos hesitação. Ela sabia, se",
+    "783\t21\tM\tOruku"
+   ]
+  },
+  "livro_epilogo-1440": {
+   "rota": "/livro/epilogo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Epílogo",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Epílogo",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Epílogo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Epílogo · Korú",
+   "alturaPagina": 4950,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tA história de Temiku",
+    "171\t64\tc\tEpílogo",
+    "847\t16\tMF\tSumário",
+    "315\t21\tM\tA Ariku jovem da clareira tinha rachaduras novas.",
+    "306\t21\tM\tAriku",
+    "369\t21\tM\tDuas, talvez três, na altura onde a casca já não conseguia manter a in",
+    "494\t21\tM\tAkwu",
+    "528\t21\tM\tRimba Ngozi",
+    "624\t21\tM\tTemiku havia vindo a pé.",
+    "615\t21\tM\tTemiku",
+    "678\t21\tM\t(Não havia razão específica. Havia o costume que um corpo desenvolve q",
+    "866\t21\tM\tA pedra continuava fria."
+   ]
+  },
+  "personagens_amara-1440": {
+   "rota": "/personagens/amara",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Amara",
+    "fs": 64,
+    "top": 184,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Amara",
+     "fs": 64,
+     "top": 184,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Amara",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 184,
+    "left": 725,
+    "w": 695,
+    "h": 80,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [
+    "Personagem (21px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Amara · Korú",
+   "alturaPagina": 1153,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "26\t16\tcF\tEntrar",
+    "134\t21\tM\tPersonagem",
+    "184\t64\tM\tAmara",
+    "280\t24\tM\tOnkweri que se dissolveu no Rimba Ngozi; o círculo azul-frio do Bomi V",
+    "363\t16\tM\tLer o conto de Amara",
+    "474\t21\tM\tEspécie",
+    "536\t21\tM\tCorpo",
+    "599\t21\tM\tMarcas",
+    "662\t21\tM\tEstado",
+    "724\t21\tM\tConexões",
+    "797\t16\tM\tTodos os personagens"
+   ]
+  },
+  "personagens_temiku-1440": {
+   "rota": "/personagens/temiku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Temiku",
+    "fs": 64,
+    "top": 184,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Temiku",
+     "fs": 64,
+     "top": 184,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Temiku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 184,
+    "left": 725,
+    "w": 695,
+    "h": 80,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [
+    "Personagem (21px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Temiku · Korú",
+   "alturaPagina": 1153,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "26\t16\tcF\tEntrar",
+    "134\t21\tM\tPersonagem",
+    "184\t64\tM\tTemiku",
+    "280\t24\tM\tNão nasceu: emergiu do Bomi Veh saturado ao mesmo tempo pela dissoluçã",
+    "363\t16\tM\tLer o conto de Temiku",
+    "474\t21\tM\tEspécie",
+    "536\t21\tM\tCorpo",
+    "599\t21\tM\tMarcas",
+    "662\t21\tM\tEstado",
+    "724\t21\tM\tConexões",
+    "797\t16\tM\tTodos os personagens"
+   ]
+  },
+  "personagens_oruku-1440": {
+   "rota": "/personagens/oruku",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Oruku",
+    "fs": 64,
+    "top": 184,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Oruku",
+     "fs": 64,
+     "top": 184,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Oruku",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 184,
+    "left": 725,
+    "w": 695,
+    "h": 80,
+    "emMain": true,
+    "noCromo": false,
+    "fixo": false
+   },
+   "niveis": [
+    "64px",
+    "24px",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    64,
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [
+    "Personagem (21px)"
+   ],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Oruku · Korú",
+   "alturaPagina": 1153,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "22\t16b\tcF\tBíblia",
+    "22\t16\tcF\tContos",
+    "22\t16\tcF\tLivro",
+    "22\t16\tcF\tPerguntas",
+    "26\t16\tcF\tEntrar",
+    "134\t21\tM\tPersonagem",
+    "184\t64\tM\tOruku",
+    "280\t24\tM\tAzuri em passagem presa. Não aparece: o que fica é o rastro azul-frio ",
+    "363\t16\tM\tLer o conto de Oruku",
+    "474\t21\tM\tEspécie",
+    "536\t21\tM\tCorpo",
+    "599\t21\tM\tEstado",
+    "662\t21\tM\tConexões",
+    "734\t16\tM\tTodos os personagens"
+   ]
+  }
+ }
+}

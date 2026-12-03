@@ -1,0 +1,335 @@
+{
+  "data": "2026-11-24T18:09:24.988Z",
+  "rodada": "R6",
+  "larguras": {
+    "320/livro/01": {
+      "esquerda": 46,
+      "direita": 46,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 64,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 103,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "320/mundo": {
+      "esquerda": 11,
+      "direita": 11,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 134,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 103,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "390/livro/01": {
+      "esquerda": 45,
+      "direita": 45,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 100,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 139,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "390/mundo": {
+      "esquerda": 10,
+      "direita": 10,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 170,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 139,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "768/livro/01": {
+      "esquerda": 233,
+      "direita": 233,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 101,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 140,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "768/mundo": {
+      "esquerda": 197,
+      "direita": 197,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 172,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 140,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "1024/livro/01": {
+      "esquerda": 360,
+      "direita": 360,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 101,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 141,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "1024/mundo": {
+      "esquerda": 324,
+      "direita": 324,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 174,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 141,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "1440/livro/01": {
+      "esquerda": 567,
+      "direita": 567,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 102,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 143,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    },
+    "1440/mundo": {
+      "esquerda": 529,
+      "direita": 529,
+      "altura": 54,
+      "desvioCentroColuna": 0,
+      "rolagemHorizontal": false,
+      "botoes": [
+        {
+          "c": "ouvir",
+          "w": 177,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "tamanho",
+          "w": 44,
+          "h": 44,
+          "quebra": false
+        },
+        {
+          "c": "sumario",
+          "w": 143,
+          "h": 44,
+          "quebra": false
+        }
+      ]
+    }
+  },
+  "axe": {
+    "390-livro": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "390-conto": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "390-biblia": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "390-mundo": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "1440-livro": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "1440-conto": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "1440-biblia": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    },
+    "1440-mundo": {
+      "fechado": [],
+      "tamanho-aberto": [],
+      "sumario-aberto": []
+    }
+  },
+  "ouvir": {
+    "390": {
+      "antes": "Ouvir O que ela é",
+      "rotulo": "Pausar o áudio",
+      "anuncio": "Tocando",
+      "caixaAcimaDoPlayer": true,
+      "playNoMini": false
+    },
+    "1440": {
+      "antes": "Ouvir O que ela é",
+      "rotulo": "Pausar o áudio",
+      "anuncio": "Tocando",
+      "caixaAcimaDoPlayer": true,
+      "playNoMini": false
+    }
+  },
+  "falhas": []
+}

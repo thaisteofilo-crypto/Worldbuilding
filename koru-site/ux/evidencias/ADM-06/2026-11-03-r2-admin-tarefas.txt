@@ -1,0 +1,54 @@
+Revisor admin r2 · next dev offline (KORU_OFFLINE=1) em http://localhost:3200 · 2026-11-04T09:46:06.394Z
+[390] Criar rascunho | ok | indicador 14ms (aria-busy) | requests após 2 cliques: 1 | final: null | blur valida: true | url /admin/texto/novo
+[390] HEU-03 texto novo nasce: "?"
+[390] T16 linha | ok | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 41ms (toast:Publicando…) | final "Publicado.Desfazer" | alertdialog 0
+[390] T18 desfazer publicação: 1 toque -> "Desfeito."
+[390] após desfazer, texto em Rascunhos: true
+[390] ERRO passo locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('menuitem', { name: /Publicar agora/ })[22m
+[2m    - loca
+[390] T16 linha | falha | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 31ms (toast:Publicando…) | final "Não deu para falar com o servidor. Confira a conexão e tente de novo.Tentar de novo" | alertdialog 0
+[390] T16 documento | ok | 3 toques | indicador 21ms (aria-busy) | requests de ação após 2 cliques: 0 | final "Publicado.Desfazer" | alertdialog 0
+[390] T18 desfazer (documento) -> "Desfeito."
+[390] T16 documento | lenta | 3 toques | indicador 26ms (aria-busy) | requests de ação após 2 cliques: 0 | final "Publicado.Desfazer" | alertdialog 0
+[390] ERRO passo locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /^Publicar agora$/ })[22m
+
+[390] T17 sugestao | 3 toques | sugestões ["Amanhã, 9h","Sábado, 9h","Outro dia"] | final null | alertdialog 0
+[390] T17 datetime-local presente: 1
+[390] T17 outro | 5 toques | sugestões ["Amanhã, 9h","Sábado, 9h","Outro dia"] | final null | alertdialog 0
+[390] controles por linha: max 1 min 1 linhas 35
+[390] ERRO tarefas locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for locator('button[data-gatilho-publicar]').first()[22m
+
+[1440] Criar rascunho | ok | indicador 6ms (aria-busy) | requests após 2 cliques: 1 | final: "Estado:\nRascunho\n\nSalvo\n\nPublicar" | blur valida: false | url /admin/texto/contos/teste-r2rev-1440-1793786068144
+[1440] HEU-03 texto novo nasce: "Estado:\nRascunho"
+[1440] T16 linha | ok | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 30ms (toast:Publicando…) | final "Publicado.Desfazer" | alertdialog 0
+[1440] T18 desfazer publicação: 1 toque -> "Desfeito."
+[1440] após desfazer, texto em Rascunhos: true
+[1440] T16 linha | lenta | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 34ms (toast:Publicando…) | final "Publicado.Desfazer" | alertdialog 0
+[1440] ERRO passo locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('menu') to be visible[22m
+
+[1440] ERRO passo locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /^Publicar agora$/ })[22m
+[2m    - wait
+[1440] ERRO passo locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /^Publicar agora$/ })[22m
+
+[1440] ERRO passo locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /^Publicar agora$/ })[22m
+
+[1440] T17 sugestao | 3 toques | sugestões ["Amanhã, 9h","Sábado, 9h","Outro dia"] | final null | alertdialog 0
+[1440] T17 datetime-local presente: 1
+[1440] T17 outro | 5 toques | sugestões ["Amanhã, 9h","Sábado, 9h","Outro dia"] | final null | alertdialog 0
+[1440] controles por linha: max 1 min 1 linhas 36
+[1440] HEU-03 arquivar texto -> null | Desfazer no aviso: false
+[1440] HEU-03 SEM botão Excluir para sempre em arquivado

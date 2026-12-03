@@ -1,8 +1,6 @@
 Fontes das peças sociais (P7 · lib/social/fontes.ts), instâncias estáticas em TTF
 baixadas do Google Fonts. Satori (next/og) não lê woff2 nem fonte variável.
 
-- Newsreader-500.ttf            · Production Type · SIL Open Font License 1.1
-- Bricolage-800.ttf             · Mathieu Triay   · SIL Open Font License 1.1
-- InstrumentSans-400/600.ttf    · Instrument      · SIL Open Font License 1.1
+- Inter-400/500/600/800.ttf     · Rasmus Andersson · SIL Open Font License 1.1
 
 Licença: https://openfontlicense.org

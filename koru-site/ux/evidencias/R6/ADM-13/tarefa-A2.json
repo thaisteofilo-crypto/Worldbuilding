@@ -1,0 +1,57 @@
+{
+  "data": "2026-11-24T17:54:59.302Z",
+  "rodada": "R6",
+  "base": "http://localhost:3000",
+  "tarefas": [
+    {
+      "tarefa": "A2",
+      "largura": 390,
+      "limite": 1,
+      "toques": 1,
+      "respostaNaTela": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+      "liderNoPrimeiroViewport": true,
+      "respostaConfere": true,
+      "perguntas": [
+        {
+          "p": "Qual obra tem a maior taxa de leitura até o fim?",
+          "r": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+          "semRolar": true
+        },
+        {
+          "p": "Quantas leitoras abriram Amara?",
+          "r": "14"
+        },
+        {
+          "p": "De qual rede vieram mais visitas?",
+          "r": "Instagram : 42%, 53 visitas 42% 53"
+        }
+      ],
+      "passou": true
+    },
+    {
+      "tarefa": "A2",
+      "largura": 1440,
+      "limite": 1,
+      "toques": 1,
+      "respostaNaTela": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+      "liderNoPrimeiroViewport": true,
+      "respostaConfere": true,
+      "perguntas": [
+        {
+          "p": "Qual obra tem a maior taxa de leitura até o fim?",
+          "r": "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% chegaram ao fim. Ver onde param",
+          "semRolar": true
+        },
+        {
+          "p": "Quantas leitoras abriram Amara?",
+          "r": "14"
+        },
+        {
+          "p": "De qual rede vieram mais visitas?",
+          "r": "Instagram : 42%, 53 visitas 42% 53"
+        }
+      ],
+      "passou": true
+    }
+  ]
+}

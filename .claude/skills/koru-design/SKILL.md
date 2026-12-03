@@ -6,18 +6,26 @@ O design system oficial do Korú agora vive em `design-system/` na raiz do proje
 
 ---
 
-## Identidade visual (resumo)
+## Identidade visual do SITE (koru-viewer) — atualizada 2026-11-24
+
+Fonte autoritativa do site: `koru-site/koru-viewer/app/globals.css` (`@theme static`) e `lib/fonts.ts`. Se este resumo divergir, vale o código.
 
 | Item | Valor |
 |---|---|
-| Primary teal | `#0B717F` |
-| Cream background | `#F7F2E6` |
-| Dark background | `#091717` |
-| Heading font | Instrument Serif |
-| Body font | Instrument Sans |
-| Mono font | Space Mono |
-| Botões | `rounded-full` (pill) |
-| Modo | Light + Dark (não é dark-only) |
+| Fundo (paper) | `#F6F0E4` |
+| Texto (ink) | `#2A2420` |
+| Areia (mist-100, jun) | `#EADFD0`: cartões, imagens, botão secundário |
+| Hover do botão principal (destaque, fev) | `#B5373A` |
+| Seleção de texto (selecao, out) | `#DCD77F` |
+| Paleta do calendário | jan `#9EC4BA` · fev `#B5373A` · mar `#E0563B` · abr `#B3A0C8` · mai `#1E8B45` · jun `#EADFD0` · jul `#A8977F` · ago `#0B86BF` · set `#C27F2E` · out `#DCD77F` · nov `#7D6058` · dez `#D99C97` |
+| Restrição | mar, mai e ago só na faixa dos 12 meses do topo (`components/nav/faixa-meses.tsx`), nunca atrás de texto |
+| Títulos | Inter Tight, peso 300 (`font-display font-light`) |
+| Texto e interface | Hanken Grotesk (`font-sans` / `font-serif`) |
+| Botões | sempre pílula (`rounded-full`), 3 variantes: primaria, secundaria, segmentado |
+| Modo | só claro |
+| Cor literal | só em `app/globals.css`; componentes usam classes de token (`bg-paper`, `text-ink`...) |
+
+O `design-system/` descrito abaixo é um projeto paralelo (teal, light/dark) e NÃO é a identidade atual do site.
 
 ---
 
@@ -73,6 +81,5 @@ Quando migrar:
 - Trocar tokens OKLCH em `koru-site/koru-viewer/app/globals.css` pelos tokens HSL do novo design system
 - Substituir componentes locais pelos do `design-system/`
 - Habilitar light mode (hoje é dark-only no viewer)
-- Trocar fonte body (hoje Inter) para Instrument Sans
 
 Detalhes completos: `design-system/CLAUDE.md`.

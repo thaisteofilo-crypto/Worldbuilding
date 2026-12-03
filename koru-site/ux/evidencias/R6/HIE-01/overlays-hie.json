@@ -1,0 +1,595 @@
+{
+ "data": "2026-11-24T18:43:14.537Z",
+ "rodada": "R6-1",
+ "casos": {
+  "ov-menu-390": {
+   "url": "http://localhost:3000/",
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "Korú",
+   "focal": {
+    "top": 94,
+    "fs": 68,
+    "fw": 300,
+    "caps": false,
+    "t": "Korú"
+   },
+   "faixas": [
+    "68",
+    "40",
+    "20",
+    "15",
+    "12"
+   ],
+   "nFaixas": 5,
+   "interativos": 15,
+   "textos": [
+    "94\t68\tKorú",
+    "185\t20\tUm mundo cuja física é feita de memória.",
+    "297\t12bC\t1 · : Comece por aqui",
+    "297\t12bC\t1",
+    "297\t12bC\t·",
+    "326\t40\tBíblia do Mundo",
+    "391\t20\tComo Korú funciona: a física da memória, os lugares, as cria",
+    "498\t15\tComeçar pela Bíblia",
+    "558\t15\tOuvir as regras",
+    "826\t12bC\t2 · : Em seguida",
+    "826\t12bC\t2",
+    "826\t12bC\t·"
+   ]
+  },
+  "ov-menu-leitura-390": {
+   "url": "http://localhost:3000/contos/amara",
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "Amara",
+   "focal": {
+    "top": 123,
+    "fs": 40,
+    "fw": 300,
+    "caps": false,
+    "t": "Amara"
+   },
+   "faixas": [
+    "40",
+    "28",
+    "20/18",
+    "15",
+    "12"
+   ],
+   "nFaixas": 5,
+   "interativos": 22,
+   "textos": [
+    "94\t12bC\tConto de Origem",
+    "123\t40\tAmara",
+    "189\t20\tA graça de receber o que ninguém ensinou",
+    "285\t12bC\tI",
+    "315\t28\tA escuta",
+    "366\t18\tNo Rimba Ngozi havia uma Ariku de porte médio com rachaduras",
+    "357\t18\tRimba Ngozi",
+    "357\t18\tAriku",
+    "641\t18\tAmara havia encostado a testa naquele tronco mais vezes do q",
+    "632\t18\tAmara",
+    "715\t18\tChegava sem intenção específica, o caminho passava pela Arik",
+    "792\t15\tOuvir",
+    "792\t15\tSumário"
+   ]
+  },
+  "ov-sumario-390": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Sumário",
+   "titulo": "Sumário",
+   "focal": {
+    "top": 207,
+    "fs": 15,
+    "fw": 700,
+    "caps": false,
+    "t": "I · O que ela é"
+   },
+   "faixas": [
+    "15",
+    "12"
+   ],
+   "nFaixas": 2,
+   "interativos": 17,
+   "textos": [
+    "147\t12bC\tSumário",
+    "207\t15b\tI · O que ela é",
+    "252\t15\tII · Manhãs",
+    "297\t15\tIII · A cidade",
+    "342\t15\tIV · A mentira silenciosa",
+    "387\t15\tV · Entre o lilás e o cinza",
+    "432\t15\tVI · O que a floresta guarda",
+    "477\t15\tVII · O projeto do fim do luto",
+    "522\t15\tVIII · A chuva",
+    "567\t15\tIX · O limiar como morada",
+    "612\t15\tX · A noite antes",
+    "657\t15\tXI · O que ela paga",
+    "702\t15\tXII · O retorno",
+    "747\t15\tEpílogo",
+    "823\t12bC\tNeste capítulo"
+   ]
+  },
+  "ov-sumario-biblia-390": {
+   "url": "http://localhost:3000/biblia/parte-01",
+   "temDialogo": true,
+   "rotulo": "Sumário",
+   "titulo": "Sumário",
+   "focal": {
+    "top": 651,
+    "fs": 15,
+    "fw": 700,
+    "caps": false,
+    "t": "A natureza do Akwu"
+   },
+   "faixas": [
+    "15",
+    "12"
+   ],
+   "nFaixas": 2,
+   "interativos": 5,
+   "textos": [
+    "590\t12bC\tSumário",
+    "651\t15b\tA natureza do Akwu",
+    "696\t15\tSistema de luz",
+    "741\t15\tNgurui, o pulso",
+    "786\t15\tZoeji, o tempo espiral"
+   ]
+  },
+  "ov-ajuste-texto-390": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Tamanho da letra e outras ações",
+   "titulo": null,
+   "focal": {
+    "top": 563,
+    "fs": 15,
+    "fw": 500,
+    "caps": false,
+    "t": "Letra em 100%"
+   },
+   "faixas": [
+    "15",
+    "12"
+   ],
+   "nFaixas": 2,
+   "interativos": 4,
+   "textos": [
+    "527\t12bC\tTamanho da letra",
+    "563\t15\tLetra em 100%",
+    "633\t12bC\tOutras ações",
+    "658\t15\tConversar sobre este texto",
+    "706\t15\tVoltar ao topo"
+   ]
+  },
+  "ov-glossario-390": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Temiku",
+   "titulo": "Temiku",
+   "focal": {
+    "top": 667,
+    "fs": 20,
+    "fw": 500,
+    "caps": false,
+    "t": "Temiku"
+   },
+   "faixas": [
+    "20/18",
+    "15"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "667\t20\tTemiku",
+    "702\t18\tHíbrida Azuri e Onkweri, de origem de evento: o Bomi Veh sat",
+    "782\t15\tVer a ficha"
+   ]
+  },
+  "ov-chat-390": {
+   "url": "http://localhost:3000/",
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "Korú",
+   "focal": {
+    "top": 94,
+    "fs": 68,
+    "fw": 300,
+    "caps": false,
+    "t": "Korú"
+   },
+   "faixas": [
+    "68",
+    "40",
+    "20",
+    "15",
+    "12"
+   ],
+   "nFaixas": 5,
+   "interativos": 15,
+   "textos": [
+    "94\t68\tKorú",
+    "185\t20\tUm mundo cuja física é feita de memória.",
+    "297\t12bC\t1 · : Comece por aqui",
+    "297\t12bC\t1",
+    "297\t12bC\t·",
+    "326\t40\tBíblia do Mundo",
+    "391\t20\tComo Korú funciona: a física da memória, os lugares, as cria",
+    "498\t15\tComeçar pela Bíblia",
+    "558\t15\tOuvir as regras",
+    "826\t12bC\t2 · : Em seguida",
+    "826\t12bC\t2",
+    "826\t12bC\t·"
+   ]
+  },
+  "ov-pergunta-id-390": {
+   "url": "http://localhost:3000/perguntas-ao-mundo",
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "Perguntas ao mundo",
+   "focal": {
+    "top": 82,
+    "fs": 40,
+    "fw": 300,
+    "caps": false,
+    "t": "Perguntas ao mundo"
+   },
+   "faixas": [
+    "40",
+    "20/18",
+    "15",
+    "12"
+   ],
+   "nFaixas": 4,
+   "interativos": 5,
+   "textos": [
+    "82\t40\tPerguntas ao mundo",
+    "144\t20\tPergunte qualquer coisa sobre Korú. O mundo responde com o q",
+    "276\t12bC\tPergunte ao mundo",
+    "359\t15\tEnviar pergunta",
+    "463\t15b\tO que já perguntaram",
+    "514\t20\tDe onde vem a luz no Akwu?",
+    "556\t18\tDo teto interno do Akwu. Ele emite Oru, dourada, ou Temu, li",
+    "664\t18\tAs Ariku filtram essa luz e a redistribuem para os lados. O ",
+    "800\t15\tLer a conversa inteira"
+   ]
+  },
+  "ov-sb-leitura-erroleitura--padrao-390": {
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "No Preview",
+   "focal": {
+    "top": 167,
+    "fs": 40,
+    "fw": 300,
+    "caps": false,
+    "t": "Este texto não abriu agora."
+   },
+   "faixas": [
+    "40",
+    "15"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "167\t40\tEste texto não abriu agora.",
+    "291\t15\tTentar de novo"
+   ]
+  },
+  "ov-sb-lore-erromundo--biblia-390": {
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "No Preview",
+   "focal": {
+    "top": 203,
+    "fs": 20,
+    "fw": 400,
+    "caps": false,
+    "t": "Esta parte da bíblia não abriu agora."
+   },
+   "faixas": [
+    "20",
+    "15"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "203\t20\tEsta parte da bíblia não abriu agora.",
+    "255\t15\tTentar de novo"
+   ]
+  },
+  "ov-sb-busca-buscasheet--aberto-390": {
+   "temDialogo": true,
+   "rotulo": "Busca",
+   "titulo": "Busca",
+   "focal": {
+    "top": 16,
+    "fs": 12,
+    "fw": 700,
+    "caps": true,
+    "t": "Buscar no Korú"
+   },
+   "faixas": [
+    "12"
+   ],
+   "nFaixas": 1,
+   "interativos": 1,
+   "textos": [
+    "16\t12bC\tBuscar no Korú"
+   ]
+  },
+  "ov-menu-1440": {
+   "erro": "TimeoutError: locator.click: Timeout 30000ms exceeded."
+  },
+  "ov-menu-leitura-1440": {
+   "url": "http://localhost:3000/contos/amara",
+   "temDialogo": true,
+   "rotulo": "Menu",
+   "titulo": "Menu",
+   "focal": {
+    "top": 355,
+    "fs": 24,
+    "fw": 400,
+    "caps": false,
+    "t": "Bíblia"
+   },
+   "faixas": [
+    "24",
+    "13"
+   ],
+   "nFaixas": 2,
+   "interativos": 7,
+   "textos": [
+    "100\t13bC\tBuscar no Korú",
+    "333\t13bC\tLer",
+    "355\t24\tBíblia",
+    "399\t24b\tContos",
+    "443\t24\tLivro",
+    "511\t13bC\tExplorar",
+    "533\t24\tPersonagens",
+    "577\t24\tPerguntas ao mundo",
+    "645\t13bC\tConta",
+    "667\t24\tEntrar"
+   ]
+  },
+  "ov-sumario-1440": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Sumário",
+   "titulo": "Sumário",
+   "focal": {
+    "top": 81,
+    "fs": 16,
+    "fw": 700,
+    "caps": false,
+    "t": "I · O que ela é"
+   },
+   "faixas": [
+    "16",
+    "13"
+   ],
+   "nFaixas": 2,
+   "interativos": 17,
+   "textos": [
+    "20\t13bC\tSumário",
+    "81\t16b\tI · O que ela é",
+    "126\t16\tII · Manhãs",
+    "171\t16\tIII · A cidade",
+    "216\t16\tIV · A mentira silenciosa",
+    "261\t16\tV · Entre o lilás e o cinza",
+    "306\t16\tVI · O que a floresta guarda",
+    "351\t16\tVII · O projeto do fim do luto",
+    "396\t16\tVIII · A chuva",
+    "441\t16\tIX · O limiar como morada",
+    "486\t16\tX · A noite antes",
+    "531\t16\tXI · O que ela paga",
+    "576\t16\tXII · O retorno",
+    "621\t16\tEpílogo",
+    "698\t13bC\tNeste capítulo",
+    "736\t16\tTemiku",
+    "781\t16\tAmara",
+    "826\t16\tOruku"
+   ]
+  },
+  "ov-sumario-biblia-1440": {
+   "url": "http://localhost:3000/biblia/parte-01",
+   "temDialogo": true,
+   "rotulo": "Sumário",
+   "titulo": "Sumário",
+   "focal": {
+    "top": 81,
+    "fs": 16,
+    "fw": 700,
+    "caps": false,
+    "t": "A natureza do Akwu"
+   },
+   "faixas": [
+    "16",
+    "13"
+   ],
+   "nFaixas": 2,
+   "interativos": 5,
+   "textos": [
+    "20\t13bC\tSumário",
+    "81\t16b\tA natureza do Akwu",
+    "126\t16\tSistema de luz",
+    "171\t16\tNgurui, o pulso",
+    "216\t16\tZoeji, o tempo espiral"
+   ]
+  },
+  "ov-ajuste-texto-1440": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Tamanho da letra e outras ações",
+   "titulo": null,
+   "focal": {
+    "top": 618,
+    "fs": 16,
+    "fw": 500,
+    "caps": false,
+    "t": "Letra em 100%"
+   },
+   "faixas": [
+    "16",
+    "13"
+   ],
+   "nFaixas": 2,
+   "interativos": 4,
+   "textos": [
+    "581\t13bC\tTamanho da letra",
+    "618\t16\tLetra em 100%",
+    "688\t13bC\tOutras ações",
+    "714\t16\tConversar sobre este texto",
+    "762\t16\tVoltar ao topo"
+   ]
+  },
+  "ov-glossario-1440": {
+   "url": "http://localhost:3000/livro/01",
+   "temDialogo": true,
+   "rotulo": "Temiku",
+   "titulo": "Temiku",
+   "focal": {
+    "top": 150,
+    "fs": 24,
+    "fw": 500,
+    "caps": false,
+    "t": "Temiku"
+   },
+   "faixas": [
+    "24/21",
+    "16"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "150\t24\tTemiku",
+    "192\t21\tHíbrida Azuri e Onkweri, de origem de evento: o Bomi Veh sat",
+    "288\t16\tVer a ficha"
+   ]
+  },
+  "ov-chat-1440": {
+   "url": "http://localhost:3000/",
+   "temDialogo": true,
+   "rotulo": "Conversar com a história",
+   "titulo": "Conversar com a história",
+   "focal": {
+    "top": 327,
+    "fs": 18,
+    "fw": 700,
+    "caps": true,
+    "t": "Conversar com a história"
+   },
+   "faixas": [
+    "18/16"
+   ],
+   "nFaixas": 1,
+   "interativos": 6,
+   "textos": [
+    "327\t18bC\tConversar com a história",
+    "353\t16\tPergunte sobre Korú, seus lugares e personagens.",
+    "410\t16\tMover",
+    "478\t16\tO que é Korú?",
+    "530\t16\tDe onde vem a luz do Akwu?",
+    "582\t16\tQuem são os Azuri e os Onkweri?"
+   ]
+  },
+  "ov-pergunta-id-1440": {
+   "url": "http://localhost:3000/perguntas-ao-mundo/exemplo-luz",
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "De onde vem a luz no Akwu?",
+   "focal": {
+    "top": 156,
+    "fs": 40,
+    "fw": 300,
+    "caps": false,
+    "t": "De onde vem a luz no Akwu?"
+   },
+   "faixas": [
+    "40",
+    "24/21",
+    "16",
+    "13"
+   ],
+   "nFaixas": 4,
+   "interativos": 1,
+   "textos": [
+    "126\t13bC\tPergunta ao mundo",
+    "156\t40\tDe onde vem a luz no Akwu?",
+    "265\t13bC\tO mundo responde",
+    "295\t21\tDo teto interno do Akwu. Ele emite Oru, dourada, ou Temu, li",
+    "388\t21\tAs Ariku filtram essa luz e a redistribuem para os lados. O ",
+    "554\t13bC\tOutra pergunta",
+    "584\t24\tE a Luz Limiar?",
+    "682\t13bC\tO mundo responde",
+    "713\t21\tA Luz Limiar dos Azuri não ilumina nada. Ela muda a frequênc",
+    "845\t16\tVer todas as perguntas"
+   ]
+  },
+  "ov-sb-leitura-erroleitura--padrao-1440": {
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "No Preview",
+   "focal": {
+    "top": 194,
+    "fs": 64,
+    "fw": 300,
+    "caps": false,
+    "t": "Este texto não abriu agora."
+   },
+   "faixas": [
+    "64",
+    "16"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "194\t64\tEste texto não abriu agora.",
+    "298\t16\tTentar de novo"
+   ]
+  },
+  "ov-sb-lore-erromundo--biblia-1440": {
+   "temDialogo": false,
+   "rotulo": "",
+   "titulo": "No Preview",
+   "focal": {
+    "top": 217,
+    "fs": 24,
+    "fw": 400,
+    "caps": false,
+    "t": "Esta parte da bíblia não abriu agora."
+   },
+   "faixas": [
+    "24",
+    "16"
+   ],
+   "nFaixas": 2,
+   "interativos": 1,
+   "textos": [
+    "217\t24\tEsta parte da bíblia não abriu agora.",
+    "275\t16\tTentar de novo"
+   ]
+  },
+  "ov-sb-busca-buscasheet--aberto-1440": {
+   "temDialogo": true,
+   "rotulo": "Busca",
+   "titulo": "Busca",
+   "focal": {
+    "top": 129,
+    "fs": 13,
+    "fw": 700,
+    "caps": true,
+    "t": "Buscar no Korú"
+   },
+   "faixas": [
+    "13"
+   ],
+   "nFaixas": 1,
+   "interativos": 1,
+   "textos": [
+    "129\t13bC\tBuscar no Korú"
+   ]
+  }
+ }
+}

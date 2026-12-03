@@ -1,0 +1,362 @@
+{
+ "data": "2026-11-24T18:46:34.527Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "rota": "/livro/01",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir O que ela é",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 390,
+   "rota": "/contos/amara",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir Amara · Conto de Origem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": [
+    "Bíblia",
+    "Contos*",
+    "Livro",
+    "Personagens",
+    "Perguntas ao mundo",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/manifesto",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": []
+   },
+   "menu": [
+    "Bíblia*",
+    "Contos",
+    "Livro",
+    "Personagens",
+    "Perguntas ao mundo",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/parte-01",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir Física · A Natureza do Akwu",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": [
+    "Bíblia*",
+    "Contos",
+    "Livro",
+    "Personagens",
+    "Perguntas ao mundo",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/mundo",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar",
+     "Áudio em breve: este texto ainda não tem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": [
+    "Bíblia*",
+    "Contos",
+    "Livro",
+    "Personagens",
+    "Perguntas ao mundo",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/personagens/temiku",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar",
+     "Conversar com a história"
+    ]
+   },
+   "menu": [
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Personagens*",
+    "Perguntas ao mundo",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar",
+     "Conversar com a história"
+    ]
+   },
+   "menu": [
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Personagens",
+    "Perguntas ao mundo*",
+    "Entrar"
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/livro/01",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir O que ela é",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/contos/amara",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir Amara · Conto de Origem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/manifesto",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": []
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/parte-01",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Menu",
+     "Korú · início",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Ouvir Física · A Natureza do Akwu",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/mundo",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Korú · início",
+     "Bíblia*",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Korú · início",
+     "Bíblia",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "EntrarEntrar",
+     "Áudio em breve: este texto ainda não tem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/personagens/temiku",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Korú · início",
+     "Bíblia*",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Korú · início",
+     "Bíblia",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "EntrarEntrar",
+     "Conversar com a história"
+    ]
+   },
+   "menu": null
+  },
+  {
+   "largura": 1440,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "topo": {
+    "header": true,
+    "navVisivel": [
+     "Korú · início",
+     "Bíblia",
+     "Contos",
+     "Livro",
+     "Perguntas*",
+     "EntrarEntrar"
+    ]
+   },
+   "meio": {
+    "h1Visivel": false,
+    "fixos": [
+     "Korú · início",
+     "Bíblia",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "EntrarEntrar",
+     "Conversar com a história"
+    ]
+   },
+   "menu": null
+  }
+ ]
+}

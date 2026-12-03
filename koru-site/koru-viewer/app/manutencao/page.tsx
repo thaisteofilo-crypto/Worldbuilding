@@ -13,7 +13,8 @@ import { SiteFooter } from "@/components/nav/site-footer"
  * manutenção ou o banco está fora do ar (o redirecionamento é da P6, em
  * proxy.ts). Página estática: só lê a imagem do slot no build (IDV-06),
  * sem depender do banco depois. Lista os textos que
- * continuam abertos (o livro pelo começo e os contos, na ordem de leitura).
+ * continuam abertos na ordem de lançamento (R6, FLX-01): a Bíblia pelo
+ * Manifesto, o primeiro conto e o livro pelo começo. 3 linhas (parcimônia).
  * Cabeçalho mínimo: as portas podem depender do banco.
  */
 
@@ -27,15 +28,19 @@ export const metadata: Metadata = {
 export default async function Manutencao() {
   const imagem = await getImagem("slot-manutencao", "home")
   const livro = CATALOGO.livro[0]
+  const manifesto = CATALOGO.biblia[0]
+  const conto = CATALOGO.contos[0]
+  const nomeConto = conto.titulo.split(" · ")[0]
   const linhas = [
-    { href: livro.href, titulo: "O Livro", detalhe: "Do começo", cor: livro.cores[0], rotulo: "Livro" },
-    ...CATALOGO.contos.map((c) => ({
-      href: c.href,
-      titulo: c.titulo.split(" · ")[0],
-      detalhe: c.titulo.split(" · ")[1] ?? "Conto",
-      cor: (c.personagem && coresDoPersonagem(c.personagem)?.dot) || c.cores[1],
-      rotulo: c.titulo.split(" · ")[0],
-    })),
+    { href: manifesto.href, titulo: "Bíblia do Mundo", detalhe: "Comece pelo Manifesto", cor: manifesto.cores[1], rotulo: "Bíblia" },
+    {
+      href: conto.href,
+      titulo: "Contos",
+      detalhe: `Comece por ${nomeConto}`,
+      cor: (conto.personagem && coresDoPersonagem(conto.personagem)?.dot) || conto.cores[1],
+      rotulo: nomeConto,
+    },
+    { href: livro.href, titulo: "Livro", detalhe: "Do capítulo 1", cor: livro.cores[0], rotulo: "Livro" },
   ]
 
   return (
@@ -47,13 +52,18 @@ export default async function Manutencao() {
         Pular para o conteúdo
       </a>
       <div className="site-container flex h-[var(--header-h)] items-center justify-center border-b border-ink md:justify-start">
-        <span className="font-display text-marca font-extrabold">Korú</span>
+        <span className="font-display text-marca font-light">Korú</span>
       </div>
       <main id="conteudo" tabIndex={-1}>
-        <EstadoTela ilustracao="manutencao" imagem={imagem} frase="O Korú está em manutenção por alguns minutos.">
-          <section aria-labelledby="ainda-abertos" className="mt-14 w-full max-w-[640px] text-left md:mt-20">
-            <h2 id="ainda-abertos" className="border-b-2 border-ink pb-1.5 text-ui font-bold">
-              Estes textos continuam abertos
+        <EstadoTela
+          ilustracao="manutencao"
+          imagem={imagem}
+          frase="O Korú está em manutenção por alguns minutos."
+          apoio="Enquanto isso, estes textos continuam abertos para leitura."
+        >
+          <section aria-labelledby="ainda-abertos" className="mt-10 w-full max-w-[640px] text-left md:mt-12">
+            <h2 id="ainda-abertos" className="border-b border-ink pb-2 font-sans text-ui font-bold">
+              Continuam abertos
             </h2>
             <ul>
               {linhas.map((l) => (

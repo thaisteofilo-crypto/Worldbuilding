@@ -14,6 +14,19 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 
 **Emenda 3 (2026-10-27, autora):** o grafismo oficial passa a ser a **Série Doppler**, com a mesma estrutura e as mesmas cores (Figma node 25:60), e cada card tem uma variação única gerada. Ela SUBSTITUI a capa granulada em IDV-05 e onde mais a capa granulada aparecer (cards, aberturas, player, OG, templates sociais). A especificação completa, a paleta com os contrastes ≥7:1 e o mapa obra→modelo estão em `ux/07-identidade-doppler.md`. Para nota ≥9 em IDV-05: (a) 0 ocorrências de capa granulada; (b) todo card com Doppler único, testado por hash; (c) fidelidade dos 8 modelos-base aos SVGs oficiais com diff <10%; (d) texto sobre preto e sobre papel ≥7:1; (e) SVG ≤60 KB e sem JS no cliente; (f) templates sociais e OG na estrutura do cartaz Doppler; (g) grão/ruído switch-lit presente sobre 100% dos grafismos (ver §Ruído do 07).
 
+**Emenda 5 (2026-11-03, autora):** seis decisões que valem para o site, o admin, o Storybook e o Figma.
+
+| # | Decisão | Critério novo | O que muda nos critérios antigos |
+|---|---|---|---|
+| 1 | Tipografia só Inter (`lib/fonts.ts`; os tokens `font-sans`, `font-serif`, `font-display` e `font-mono` apontam todos para Inter) | TIP-01 | IDV-02: a parte de famílias ("no máximo 4 famílias", troca sans/serifa, Bricolage, Newsreader, DM Mono) é substituída por TIP-01. Continuam valendo escala, `line-height`, caracteres por linha, ≥ 12px, sem itálico e text-spacing. A frase "Fontes não mudam" das decisões travadas de `GOAL-META-69.md` fica superada só no ponto da família. |
+| 2 | Todo botão é redondo: pílula (`rounded-full`) ou círculo, nunca quadrado ou retangular | FORM-01 | IDV-01: o raio de 6px deixa de valer para botões. IDV-04: os três tipos continuam, todos em pílula. |
+| 3 | Todo componente com borda ou fundo tem cantos arredondados. Só as faixas de largura total da página ficam retas | FORM-02 | IDV-01: a lista de raios permitidos (6, 12, 24px e pílula) continua; `rounded-none` sai de componentes. |
+| 4 | Animações e interações leves e fluidas: transições suaves, curvas ease-out, nada de saltos, `prefers-reduced-motion` respeitado | MOV-01, MOV-02, MOV-03 | IDV-07: "sempre `ease`" passa a "curvas de token de MOV-01" (ease-out na entrada, saída mais curta, `ease` só para hover e cor). As durações de 150, 200 e 300ms continuam. A11Y-08 continua e é medida junto com MOV-03. Resolve o conflito P2-13 de `09-movimento.md`. |
+| 5 | Parcimônia: mostrar só o que a leitora precisa em cada momento, com menos cliques, botões e números | UX-01 | Reforça LEI-05, ADM-01, ADM-06 e HEU-04. Na dúvida, vale o limiar mais rígido. |
+| 6 | O Storybook é a fonte da identidade e fica sempre atualizado: ao mudar um componente, a story dele muda junto (e a galeria `stories/ui/botoes.stories.tsx`, se for botão) | SB-01 | IDV-08 passa a usar o Storybook como referência de componente único. |
+
+A matriz passa a ter 78 critérios (70 + 8). As decisões travadas de `GOAL-META-69.md` continuam valendo no resto: home do Figma 55:150, nav "Bíblia · Contos · Livro", grafismo Faixas, ícones só Phosphor, sem itálico, contraste ≥ 7:1, texto à esquerda, galeria fora do site e "Áudio em breve" sem áudio inventado. A regra de aprovação desta rodada e o escopo estão em §1.1.
+
 ---
 
 ## 1. Regra de aprovação
@@ -23,6 +36,43 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 3. Nota sem evidência vale no máximo 5. A evidência de cada critério (saída de script, relatório, captura, checklist assinado) fica em `koru-site/ux/evidencias/<ID>/`, com a data e o commit medido.
 4. Tudo é medido em build de produção (`next build && next start` ou preview da Vercel), com dados de conteúdo reais, em 390×844 e 1440×900, salvo quando o critério pede outras larguras.
 5. Os limiares valem como escritos: "100%" não admite arredondamento, "≤ N" inclui N, e um único caso fora derruba a nota para no máximo 8.
+
+### 1.1 Rodada 2026-11 (Emenda 5): escopo e regra de aprovação
+
+**Regra desta rodada:** a rodada está aprovada quando **pelo menos 90% dos critérios EM ESCOPO tiverem nota ≥ 9**. Com 52 critérios em escopo, isso exige **47 ou mais com nota ≥ 9**. Continuam valendo os itens 3 e 5 de §1 (evidência em `ux/evidencias/<ID>/` e limiares como escritos). Nenhum critério em escopo pode ficar abaixo de 7. LEI-01 continua bloqueante e precisa de nota ≥ 9.
+
+**Ambiente de medição desta rodada:** `next dev` em http://localhost:3200 com `KORU_OFFLINE=1` (Supabase fora do ar, admin sem login) e Storybook em http://localhost:6006, nas larguras 390×844 e 1440×900. Isso substitui o item 4 de §1 só nesta rodada. Cada evidência registra que foi medida em dev offline. Na volta do banco, a regressão final repete as medidas em build de produção.
+
+**Em escopo (52):**
+
+| Grupo | IDs | Nº | Observação |
+|---|---|---|---|
+| Novos da Emenda 5 | TIP-01, FORM-01, FORM-02, MOV-01, MOV-02, MOV-03, SB-01, UX-01 | 8 | §3.16 |
+| Identidade visual | IDV-01, IDV-02, IDV-03, IDV-04, IDV-06, IDV-07, IDV-08 | 7 | IDV-02 sem a parte de famílias (TIP-01); IDV-07 com as curvas de MOV-01 |
+| Home | HOME-01, HOME-02 | 2 | |
+| Leitura | LEI-01, LEI-03, LEI-04, LEI-05, LEI-06, LEI-07, LEI-08 | 7 | |
+| Mundo | MUN-01, MUN-02, MUN-03, MUN-05, MUN-06 | 5 | MUN-05 só na parte de interface (perguntar, estados, acordeão, 404 real); a moderação no banco fica para a regressão final |
+| Navegação | NAV-01 | 1 | |
+| Mobile | MOB-01, MOB-02 | 2 | |
+| Acessibilidade | A11Y-01 a A11Y-10 | 10 | A11Y-10 com Lighthouse em dev; leitores de tela e aparelho real com registro manual datado |
+| Heurísticas | HEU-01 a HEU-05 | 5 | HEU-04 roda a suíte de toques de §4 em dev offline |
+| Admin (UX) | ADM-01, ADM-02, ADM-03, ADM-05, ADM-06 | 5 | ADM-02 sem a condição "agendamento cumprido em ≤ 11 min" (depende de cron e banco); a interface de agendar entra |
+
+**Fora de escopo nesta rodada (26), com o motivo:**
+
+| IDs | Motivo |
+|---|---|
+| PERF-01 a PERF-04 | Exigem build de produção, Lighthouse no CI e campo; o build de produção não é viável agora (drive exFAT, Supabase fora do ar) |
+| SUP-01 a SUP-04 | Dependem do Supabase vivo (Advisors, pgTAP, diff de tipos) |
+| SEG-01 a SEG-03 | Dependem de produção (Observatory, CSP real) e de login real; o admin abre sem login no modo offline |
+| ANL-01 a ANL-03 | Dependem do banco (eventos, MVs, números do painel). A interface da tela Leitoras entra em UX-01 e ADM-06 |
+| SOC-01, SOC-02 | Geração de peças e origem rastreada dependem do banco e do runtime `next/og` em produção |
+| AUD-01 a AUD-05 | Nenhuma obra tem narração real (decisão travada "Áudio em breve"); upload e streaming dependem do Storage. Os controles visuais do player entram em FORM-01, MOV-02 e A11Y-01 |
+| LEI-02 | A retomada entre aparelhos e a retomada do áudio dependem de login, banco e áudio real |
+| MUN-04 | Galeria retirada do site (decisão travada) |
+| ADM-04 | A linha de saúde exige banco vivo, keep-alive e 7 dias sem falso alarme |
+| IDV-05 | O texto do critério descreve Doppler; a decisão travada é o grafismo Faixas. Precisa ser reescrito antes de medir |
+| IDV-09 | Depende de sessão de revisão com a autora, e as referências do switch-lit deixaram de valer na tipografia (TIP-01). Reavaliar na regressão final |
 
 ## 2. Rubrica 0–10
 
@@ -38,7 +88,7 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 | 1–2 | Só existe como plano, esboço ou protótipo fora do código. |
 | 0 | Ausente, ou pior que o estado atual (regressão). |
 
-## 3. Matriz final (68 critérios)
+## 3. Matriz final (78 critérios, com as emendas 2 e 5)
 
 ### Resumo por área
 
@@ -53,13 +103,14 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 | Mobile e responsividade | MOB-01, MOB-02 | 2 |
 | Acessibilidade | A11Y-01 a A11Y-10 | 10 |
 | Heurísticas e estados | HEU-01 a HEU-05 | 5 |
-| Admin e manutenção | ADM-01 a ADM-04 | 4 |
+| Admin e manutenção | ADM-01 a ADM-06 | 6 |
 | Analytics | ANL-01 a ANL-03 | 3 |
 | Templates sociais | SOC-01, SOC-02 | 2 |
 | Supabase | SUP-01 a SUP-04 | 4 |
 | Segurança | SEG-01 a SEG-03 | 3 |
 | Performance e entrega | PERF-01 a PERF-04 | 4 |
-| **Total** | | **68** |
+| Tipografia, forma, movimento, Storybook e parcimônia (Emenda 5) | TIP-01, FORM-01, FORM-02, MOV-01 a MOV-03, SB-01, UX-01 | 8 |
+| **Total** | | **78** |
 
 ### 3.1 Identidade switch-lit (IDV)
 
@@ -205,6 +256,21 @@ A identidade "Arquivo" do Figma está descartada. Onde `02`, `03` e `04` citam B
 | PERF-02 | LCP, CLS e INP dentro da meta no laboratório e no campo | O LCP das páginas de leitura é o título ou o primeiro parágrafo, servido no HTML inicial: conteúdo com `'use cache'` + `cacheTag`, dados da leitora (progresso, player) em Suspense ou no cliente. Fontes via `next/font`, self-hosted, só nos pesos usados, `display: swap` e `adjustFontFallback`, sem itálico. A capa tem dimensões reservadas (2:3) e é SVG inline ou `next/image` com `sizes` correto. Web Vitals de campo vão para `/api/e` (`web_vital`). | Laboratório: Lighthouse ou WebPageTest mobile 4G nas rotas do leitor (LCP, CLS, TBT). Campo: p75 de LCP, CLS e INP sobre os eventos `web_vital` de 28 dias (mínimo de 100 amostras por rota). `grep -rn 'fonts.googleapis' app components` = 0 e nenhuma requisição de fonte para terceiros. | Laboratório: LCP ≤ 2,0 s, CLS ≤ 0,02 e TBT ≤ 150ms em todas as rotas do leitor. Campo p75: LCP ≤ 2,5 s, INP ≤ 200ms e CLS ≤ 0,05. 0 requisições de fonte externas e 0 arquivos de fonte itálica no build. | rotas do leitor |
 | PERF-03 | Orçamento de JS do leitor e zero código morto | O first-load JS de cada rota do leitor e da home é de no máximo 150 KB gzip (meta de 120 KB). Tiptap, `@uiw/react-md-editor`, mammoth, `@anthropic-ai/sdk` e framer-motion não aparecem em nenhum chunk do leitor (framer-motion é removido). Sai o código morto: `components/sections/*` (30 arquivos), os 11 componentes de `ui/` sem uso, `section-banner`, `timeline`, as rotas órfãs não mantidas e as dependências sem uso (`tw-animate-css` e as que o knip apontar). | First-load JS na saída de `next build` e no `@next/bundle-analyzer`; busca dos pacotes proibidos nos chunks de `(viewer)`. `npx knip` para arquivos, exports e dependências sem uso. `ls components/sections` não deve existir. | First-load JS ≤ 120 KB gzip em todas as rotas do leitor, 0 pacotes proibidos nos chunks do leitor, knip com 0 arquivos e 0 dependências sem uso e redução de pelo menos 6.000 linhas em relação ao commit `73876f2`. | leitor, build |
 | PERF-04 | Build, tipos, lint e testes verdes como portão de merge | Uma GitHub Action roda em todo push e PR para `stage` e `main`, nesta ordem: `npm ci`, `npm run typecheck` (strict), `npm run lint` (0 erros e 0 avisos), `next build`, diff de tipos Supabase, `supabase test db` (pgTAP), teste de autorização (SEG-02), smoke E2E (ler o cap. 1, tocar o áudio, publicar como admin), suíte de toques (HEU-04), axe e Lighthouse CI. Os checks são obrigatórios na proteção de branch. O hook de auto-publish não commita em `stage` nem em `main` sem passar pelos mesmos checks. | Histórico da Action. `gh api repos/:owner/:repo/branches/main/protection` e o mesmo para `stage`. `git diff 73876f2..HEAD \| grep -cE '^\+.*(@ts-ignore\|@ts-expect-error\|eslint-disable)'` = 0. Tempo total do pipeline. | 10 execuções verdes seguidas em `stage`, todos os checks obrigatórios em `main` e `stage`, 0 supressões novas, pipeline em ≤ 12 min e o auto-publish passando pelo CI. | CI |
+
+### 3.16 Tipografia, forma, movimento, Storybook e parcimônia (Emenda 5, 2026-11-03)
+
+Referências: `ux/08-skills-e-referencias.md` (10 práticas), `ux/09-movimento.md` (tokens e receitas de movimento) e `ux/10-auditoria-fluxos-2026-11.md` (estado medido em 2026-11-03). Scripts de medição: o verificador de stories (abre toda story e coleta erros) e o de cantos (acha elementos com borda ou fundo sem raio), versionados em `scripts/` quando a frente F5 os fixar.
+
+| ID | Título | Requisito | Como medir | O que é 9/10 | Telas |
+|---|---|---|---|---|---|
+| TIP-01 | Inter como família única | `lib/fonts.ts` carrega só Inter (`next/font`, self-hosted, só os pesos usados, sem itálico). Os tokens `--font-sans`, `--font-serif`, `--font-display` e `--font-mono` resolvem todos para Inter. Nenhuma outra família em CSS, JS, Storybook (`.storybook/preview`), templates `next/og` ou SVG com texto. Fallbacks genéricos (`system-ui`, `sans-serif`) são permitidos só depois de Inter. | 1) `rg -i "font-family\|fontFamily\|next/font/google\|@font-face"` em `app/`, `components/`, `lib/`, `stories/` e `.storybook/`, e `rg "Instrument\|Newsreader\|Bricolage\|DM Mono\|Marcellus\|Barlow\|Plex"` nos mesmos lugares. 2) Playwright nas 31 rotas e em todas as stories: `getComputedStyle(node).fontFamily` de todos os nós de texto visíveis. 3) `document.fonts` carregadas por rota. 4) Fonte usada nas imagens `next/og`. | 0 ocorrências de outras famílias no grep (fora de comentários de histórico), 100% dos nós de texto com Inter como primeira família nas 31 rotas × 2 viewports e em 100% das stories, exatamente 1 família em `document.fonts`, OG em Inter, 0 arquivos de fonte itálica. | todas, Storybook, og:image |
+| FORM-01 | Todo botão redondo | Todo `button`, `[role=button]`, `input[type=submit\|button]` e link com aparência de botão é pílula (`rounded-full`) ou círculo. Vale para os primitivos de `components/ui/`, os botões feitos à mão (cabeçalho, player, sumário, busca, chat, editor, admin), os segmentados (o trilho e a opção marcada) e o botão flutuante. | Script Playwright nas 31 rotas × 2 viewports e em todas as stories: para cada botão visível, `borderRadius` computado dos 4 cantos ≥ `min(altura, largura) / 2 − 1px`. `rg "rounded-(none\|sm\|md\|lg\|xl\|2xl\|3xl\|\[)"` em arquivos que renderizam `<button>`. Galeria `stories/ui/botoes.stories.tsx` com todos os tipos e estados. | 0 botões fora da regra em todas as rotas, em todas as stories e nos estados hover, foco, pressionado e desabilitado; galeria de botões só com pílula e círculo; 0 classes de raio não pílula em botões. | todas, Storybook |
+| FORM-02 | Todo componente com borda ou fundo tem cantos arredondados | Card, painel, sheet, diálogo, popover, toast, campo, tabela em contêiner, barra fixa, skeleton, selo, bloco de código e linha destacada têm raio de token (6, 12 ou 24px, ou pílula) nos 4 cantos. Exceção única: faixas de largura total da página (cabeçalho, rodapé, faixa de seção que ocupa 100% do viewport) e o `sheet` preso à borda, que arredonda só os cantos livres. | Script de cantos nas 31 rotas × 2 viewports e em todas as stories: todo elemento visível com `border-width > 0` ou fundo diferente do fundo do pai, e largura menor que `innerWidth − 1px`, precisa de `border-radius > 0` em cada canto livre. `rg "rounded-none"` em `components/`. | 0 elementos fora da regra (hoje: skeletons `rounded-none` e barra do rodapé do editor), 0 `rounded-none` em componentes e lista de exceções de largura total documentada na evidência. | todas, Storybook |
+| MOV-01 | Sistema de movimento em tokens, sem transições duras | Curvas e durações vêm de tokens em `app/globals.css`: `--ease-out` (cubic-bezier(0.23, 1, 0.32, 1)), `--ease-in-out` (cubic-bezier(0.77, 0, 0.175, 1)), `--ease-drawer` (cubic-bezier(0.32, 0.72, 0, 1)), `--ease-suave` (`ease`, só hover e cor) e `ease-in` removido; durações só 150, 200 e 300ms; saída mais curta que a entrada; escalas `--press-scale` 0.97 e `--enter-scale` 0.96, `--hover-lift` −3px, `--stagger` 40ms. Só se animam `transform`, `opacity` e cores; altura só no acordeão via `--radix-accordion-content-height`. Nenhuma troca de estado visual (cor, fundo, borda, sombra, peso) acontece sem transição. | 1) `rg "transition-all\|transition: all\|ease-in\b\|ease-\[ease\]\|linear\|duration-(?!150\|200\|300)"` e `rg "cubic-bezier"` fora de `globals.css`. 2) Playwright em todos os elementos interativos das 31 rotas e das stories: `transitionProperty`, `transitionDuration` e `transitionTimingFunction` computados conferidos contra os tokens. 3) Hover e foco em 10 elementos por tipo, com a troca de cor gravada a 60 fps: nenhum quadro com salto. | 0 `transition: all`, 0 `ease-in` e 0 `linear` na UI (a barra que acompanha o tempo do áudio é a única exceção comentada), 0 `cubic-bezier` literal fora dos tokens, 0 animações de `width`, `height`, `top` ou `left` (fora do acordeão), 100% dos interativos com curva e duração de token e 0 trocas de estado sem transição. | todas, Storybook |
+| MOV-02 | Entradas e saídas suaves e interrompíveis, toque com retorno, hover só com ponteiro | Sheet, diálogo, acordeão, toast, menu, carrossel, segmentado e troca de estado (esqueleto → conteúdo, `details`) seguem as receitas de `09-movimento.md`: entrada com ease-out em ≤ 300ms, saída mais curta pelo mesmo caminho, diálogo com escala 0.96 → 1, sheet `side="top"` com entrada própria, toast ≤ 300ms. Toda animação pode ser interrompida: fechar no meio da abertura reverte do ponto atual (transições ou `@starting-style`, não keyframes que recomeçam). Todo botão responde ao toque com `scale(var(--press-scale))` em 150ms. Todo `:hover` fica dentro de `@media (hover: hover) and (pointer: fine)`. | 1) Checklist por tipo (8 tipos) com gravação a 60 fps em 390 e 1440: curva, duração de entrada e de saída, caminho de saída e interrupção (abrir e, 50ms depois, fechar: o `transform` computado não volta ao valor inicial antes de reverter). 2) Script que faz `mouse.down` em todo botão visível das rotas e stories e lê o `transform` depois de 160ms. 3) `rg ":hover\|hover:"` fora do media query ou da variante `@media(hover:hover)`. 4) Esqueleto → conteúdo sem quadro com salto (CLS 0 e opacidade em ≥ 2 quadros). | 8/8 tipos aprovados nos 5 itens do checklist nos 2 viewports, 100% dos botões com retorno de toque (hoje 0), 0 regras de hover fora do media query, 0 aberturas que recomeçam do zero ao serem interrompidas e 0 trocas de esqueleto por conteúdo num salto. | todas, Storybook |
+| MOV-03 | `prefers-reduced-motion` em 100% das animações | Com `reduce`, nada se desloca, escala ou gira: ficam só opacidade e cor, em até 150ms. As trocas de cor não são cortadas para 0ms. Carrossel sem rolagem suave e sem autoplay. Nenhuma animação em loop sem pausa. | Playwright com `emulateMedia({ reducedMotion: 'reduce' })` nas 31 rotas e em todas as stories: abre cada sheet, diálogo, acordeão, toast, menu e carrossel e lê `transitionProperty`, `transitionDuration` e `getAnimations()`. `rg "@keyframes\|animate-"` cruzado com as regras de `reduce`. | 0 animações com `transform`, `translate`, `scale` ou `rotate` sob `reduce`, 0 transições acima de 150ms, 100% das trocas de cor preservadas (duração > 0), 100% dos `@keyframes` com regra de `reduce` e 0 loops sem pausa. | todas, Storybook |
+| SB-01 | Storybook completo, sem erro e atualizado | Todo componente com UI em `components/` tem story em `stories/` com os estados que importam (padrão, vazio, carregando, erro, desabilitado, aberto). 100% das stories renderizam sem erro, também no build estático. Existem e estão atualizadas as páginas de fundamentos: tipografia (Inter e escala), cores, raios, movimento (curvas, durações, receitas e `reduce`) e grafismos (Faixas, com as capas renderizando no build estático), mais a galeria de botões com todos os tipos e estados. Toda mudança de componente na rodada traz a story atualizada na mesma mudança. | 1) Script que lista os componentes que renderizam JSX (fora providers, hooks e `server-only`) e cruza com os `component:` e imports das stories. 2) Verificador que abre toda story em http://localhost:6006 e no `storybook-static` e coleta `pageerror`, `console.error` e "render failed". 3) Checklist das páginas de fundamentos. 4) `git diff --name-only` da rodada: todo `components/**` alterado tem `stories/**` correspondente alterado. | 100% dos componentes com UI cobertos por story, 0 erros em 100% das stories (dev e build estático), 5/5 páginas de fundamentos e galeria de botões refletindo os tokens atuais, 0 capas vazias no build estático e 100% dos componentes alterados com story alterada. | Storybook |
+| UX-01 | Parcimônia: uma ação primária e nada sem uso em cada tela | Em cada tela do inventário §5 há no máximo 1 ação primária visível por viewport, e nada aparece se não tiver uso naquele momento: avisos para quem já os cumpriu (ex.: "Comece pelo Mundo" para quem já leu o Mundo), ações destrutivas repetidas por linha, números sem decisão associada, botões duplicados, tarefas técnicas fora do alcance da autora. Ações secundárias vão para um menu ou aparecem sob demanda. Limites: leitura ≤ 5 controles fora do texto (LEI-05); entrada do admin com 1 primária e 0 ações destrutivas por linha; editor com ≤ 12 ações visíveis na dobra, o resto em "Mais"; Leitoras com ≤ 4 números na dobra (ANL-03). | Checklist por tela do §5.1 e §5.2, em 390×844 e 1440×900, com captura anotada: contagem de pílulas pretas por viewport, de botões e números visíveis na dobra e lista de elementos sem uso naquele estado (visitante nova, leitora que já leu o Mundo, autora com e sem rascunho). Script que conta botões e números na dobra por rota. | 100% das telas do inventário com checklist aprovado nos 2 viewports, ≤ 1 primária por viewport em 100% delas, 0 ações destrutivas repetidas por linha, 0 elementos sem uso nos 3 estados testados e os limites numéricos acima cumpridos. | todas as do §5 |
 
 ---
 

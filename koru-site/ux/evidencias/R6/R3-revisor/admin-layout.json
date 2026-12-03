@@ -1,0 +1,3355 @@
+{
+ "data": "2026-11-24T18:54:47.478Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "rota": "/admin",
+   "status": 200,
+   "final": "/admin",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Escrever",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Gravar o primeiro áudio",
+     "px": 32
+    },
+    {
+     "entre": "Plano de lançamento",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Gravar o primeiro áudio",
+     "px": 32
+    },
+    {
+     "h2": "Plano de lançamento",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/novo",
+   "status": 200,
+   "final": "/admin/texto/novo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/novo",
+   "rolagemHorizontal": 0,
+   "altura": 1173,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Novo texto",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "TítuloTipo de textoBíbliaConto",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara",
+   "status": 200,
+   "final": "/admin/texto/contos/amara",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara",
+   "rolagemHorizontal": 0,
+   "altura": 20412,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Conto: Amara",
+     "familia": "hanken",
+     "peso": "700",
+     "tamanho": "12.0001px",
+     "classe": ""
+    }
+   ],
+   "niveis": {
+    "H2": 6
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Amara · Conto de Origem",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "I. A escuta",
+     "px": 24
+    },
+    {
+     "h2": "II. O que se acumula",
+     "px": 24
+    },
+    {
+     "h2": "III. A presença que não tinha forma",
+     "px": 24
+    },
+    {
+     "h2": "IV. O que chegou perto sem chegar",
+     "px": 24
+    },
+    {
+     "h2": "V. O dia em que o canal não se fechou",
+     "px": 24
+    },
+    {
+     "h2": "VI.",
+     "px": 24
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "status": 200,
+   "final": "/admin/texto/contos/amara?parte=audio",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara?parte=audio",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Áudio",
+     "px": 64
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "status": 200,
+   "final": "/admin/texto/contos/amara?parte=divulgar",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara?parte=divulgar",
+   "rolagemHorizontal": 0,
+   "altura": 1052,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 3
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Peça para o Instagram",
+     "px": 32
+    },
+    {
+     "h2": "Levar para o Substack",
+     "px": 32
+    },
+    {
+     "h2": "Quem leu",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "final": "/admin/leitoras",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras",
+   "rolagemHorizontal": 0,
+   "altura": 2190,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Resumo do período",
+     "px": 32
+    },
+    {
+     "entre": "Quem chegou ao fim, por obra",
+     "px": 32
+    },
+    {
+     "entre": "De onde vieram",
+     "px": 32
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Quem chegou ao fim, por obra",
+     "px": 32
+    },
+    {
+     "h2": "De onde vieram",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 15,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras?periodo=30d",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=30d",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=30d",
+   "rolagemHorizontal": 0,
+   "altura": 2364,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Resumo do período",
+     "px": 32
+    },
+    {
+     "entre": "Quem chegou ao fim, por obra",
+     "px": 32
+    },
+    {
+     "entre": "De onde vieram",
+     "px": 32
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Quem chegou ao fim, por obra",
+     "px": 32
+    },
+    {
+     "h2": "De onde vieram",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 17,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Ninguém passou por aqui hoje a",
+     "px": 32
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras?simular=erro",
+   "status": 200,
+   "final": "/admin/leitoras?simular=erro",
+   "erros": [
+    "%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"
+   ],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?simular=erro",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Os números das leitoras não ca",
+     "px": 24
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras/contos/amara",
+   "status": 200,
+   "final": "/admin/leitoras/contos/amara",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras/contos/amara",
+   "rolagemHorizontal": 0,
+   "altura": 1406,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Do começo ao fim",
+     "px": 32
+    },
+    {
+     "entre": "Onde param",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Do começo ao fim",
+     "px": 32
+    },
+    {
+     "h2": "Onde param",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 5,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/conexoes",
+   "status": 200,
+   "final": "/admin/conexoes",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/conexoes",
+   "rolagemHorizontal": 0,
+   "altura": 2971,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Conexões",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2,
+    "H3": 3
+   },
+   "secoesCom2NiveisDeSub": [
+    {
+     "h2": "Divulgar uma obra",
+     "tags": [
+      "H3",
+      "pseudo:Rede do link|Bíblia do Mundo|Contos|Livro"
+     ]
+    }
+   ],
+   "espacosTopo": [
+    {
+     "entre": "Estado dos canais",
+     "px": 32
+    },
+    {
+     "entre": "Divulgar uma obra",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Estado dos canais",
+     "px": 32
+    },
+    {
+     "h2": "Divulgar uma obra",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 38,
+    "abaixoDe48": 11,
+    "exemplos": [
+     "44px: Glossário de Korú",
+     "44px: Glossário de Lugares",
+     "44px: O que ela é",
+     "44px: Manhãs",
+     "44px: A cidade",
+     "44px: A mentira silenciosa",
+     "44px: O limiar como morada",
+     "44px: A noite antes"
+    ]
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 4910,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 32
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 32
+    },
+    {
+     "h2": "Outras telas",
+     "px": 32
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 32
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/ao-vivo",
+   "status": 200,
+   "final": "/admin/arquivo/ao-vivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/ao-vivo",
+   "rolagemHorizontal": 0,
+   "altura": 5158,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "As imagens no site",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "As imagens no site",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 12,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/imagens",
+   "status": 200,
+   "final": "/admin/arquivo#capas",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 4910,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 32
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 32
+    },
+    {
+     "h2": "Outras telas",
+     "px": 32
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 32
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/imagens/personagem",
+   "status": 200,
+   "final": "/admin/arquivo#retratos",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 4910,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 32
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 32
+    },
+    {
+     "h2": "Outras telas",
+     "px": 32
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 32
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "final": "/admin/arquivo/configuracoes",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/configuracoes",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 4
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Textos do site",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Textos do site",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/conversas",
+   "status": 200,
+   "final": "/admin/arquivo/conversas",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/conversas",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 1
+   },
+   "secoesCom2NiveisDeSub": [
+    {
+     "h2": "Perguntas ao mundo",
+     "tags": [
+      "H3",
+      "pseudo:Resposta do mundo"
+     ]
+    }
+   ],
+   "espacosTopo": [
+    {
+     "entre": "Perguntas ao mundo",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Perguntas ao mundo",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/cadastros",
+   "status": 200,
+   "final": "/admin/arquivo/cadastros",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/cadastros",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Contas",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Contas",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/banners",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 4910,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 32
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 32
+    },
+    {
+     "h2": "Outras telas",
+     "px": 32
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 32
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/banners",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 4910,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 32
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 32
+    },
+    {
+     "h2": "Outras telas",
+     "px": 32
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 32
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/home",
+   "status": 200,
+   "final": "/admin/arquivo/configuracoes?abrir=abertura",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/configuracoes?abrir=abertura",
+   "rolagemHorizontal": 0,
+   "altura": 1134,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 4
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Textos do site",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Textos do site",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin",
+   "status": 200,
+   "final": "/admin",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Escrever",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Gravar o primeiro áudio",
+     "px": 48
+    },
+    {
+     "entre": "Plano de lançamento",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Gravar o primeiro áudio",
+     "px": 48
+    },
+    {
+     "h2": "Plano de lançamento",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/novo",
+   "status": 200,
+   "final": "/admin/texto/novo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/novo",
+   "rolagemHorizontal": 0,
+   "altura": 1306,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Novo texto",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "TítuloTipo de textoBíbliaConto",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara",
+   "status": 200,
+   "final": "/admin/texto/contos/amara",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara",
+   "rolagemHorizontal": 0,
+   "altura": 15892,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Conto: Amara",
+     "familia": "hanken",
+     "peso": "700",
+     "tamanho": "15.9997px",
+     "classe": ""
+    }
+   ],
+   "niveis": {
+    "H2": 6
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Amara · Conto de Origem",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "I. A escuta",
+     "px": 16
+    },
+    {
+     "h2": "II. O que se acumula",
+     "px": 16
+    },
+    {
+     "h2": "III. A presença que não tinha forma",
+     "px": 16
+    },
+    {
+     "h2": "IV. O que chegou perto sem chegar",
+     "px": 16
+    },
+    {
+     "h2": "V. O dia em que o canal não se fechou",
+     "px": 16
+    },
+    {
+     "h2": "VI.",
+     "px": 16
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "status": 200,
+   "final": "/admin/texto/contos/amara?parte=audio",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara?parte=audio",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Áudio",
+     "px": 64
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "status": 200,
+   "final": "/admin/texto/contos/amara?parte=divulgar",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/texto/contos/amara?parte=divulgar",
+   "rolagemHorizontal": 0,
+   "altura": 1041,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 3
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Peça para o Instagram",
+     "px": 48
+    },
+    {
+     "h2": "Levar para o Substack",
+     "px": 48
+    },
+    {
+     "h2": "Quem leu",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "final": "/admin/leitoras",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras",
+   "rolagemHorizontal": 0,
+   "altura": 1990,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Resumo do período",
+     "px": 48
+    },
+    {
+     "entre": "Quem chegou ao fim, por obra",
+     "px": 48
+    },
+    {
+     "entre": "De onde vieram",
+     "px": 48
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Quem chegou ao fim, por obra",
+     "px": 48
+    },
+    {
+     "h2": "De onde vieram",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 15,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": [
+    {
+     "cpl": 78,
+     "linhas": 2,
+     "fs": 12.9997,
+     "texto": "Obras com menos de 5 aberturas ficam no fim da lista e não d"
+    }
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras?periodo=30d",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=30d",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=30d",
+   "rolagemHorizontal": 0,
+   "altura": 2125,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Resumo do período",
+     "px": 48
+    },
+    {
+     "entre": "Quem chegou ao fim, por obra",
+     "px": 48
+    },
+    {
+     "entre": "De onde vieram",
+     "px": 48
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Quem chegou ao fim, por obra",
+     "px": 48
+    },
+    {
+     "h2": "De onde vieram",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 17,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": [
+    {
+     "cpl": 78,
+     "linhas": 2,
+     "fs": 12.9997,
+     "texto": "Obras com menos de 5 aberturas ficam no fim da lista e não d"
+    }
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Ninguém passou por aqui hoje a",
+     "px": 48
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras?simular=erro",
+   "status": 200,
+   "final": "/admin/leitoras?simular=erro",
+   "erros": [
+    "%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"
+   ],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?simular=erro",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Os números das leitoras não ca",
+     "px": 24
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras/contos/amara",
+   "status": 200,
+   "final": "/admin/leitoras/contos/amara",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras/contos/amara",
+   "rolagemHorizontal": 0,
+   "altura": 1355,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Do começo ao fim",
+     "px": 48
+    },
+    {
+     "entre": "Onde param",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Do começo ao fim",
+     "px": 48
+    },
+    {
+     "h2": "Onde param",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 5,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": [
+    {
+     "cpl": 76,
+     "linhas": 7,
+     "fs": 16,
+     "texto": "Parágrafo 37 de 82(Para Amara, que havia passado a vida send"
+    }
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/conexoes",
+   "status": 200,
+   "final": "/admin/conexoes",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/conexoes",
+   "rolagemHorizontal": 0,
+   "altura": 2120,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Conexões",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2,
+    "H3": 3
+   },
+   "secoesCom2NiveisDeSub": [
+    {
+     "h2": "Divulgar uma obra",
+     "tags": [
+      "H3",
+      "pseudo:Rede do link|Bíblia do Mundo|Contos|Livro"
+     ]
+    }
+   ],
+   "espacosTopo": [
+    {
+     "entre": "Estado dos canais",
+     "px": 48
+    },
+    {
+     "entre": "Divulgar uma obra",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Estado dos canais",
+     "px": 48
+    },
+    {
+     "h2": "Divulgar uma obra",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 38,
+    "abaixoDe48": 34,
+    "exemplos": [
+     "44px: Manifesto",
+     "44px: Introdução · A Língua de Korú",
+     "44px: Física · A Natureza do Akwu",
+     "44px: Geografia · Ikwe e seus Lugares",
+     "44px: Ecossistema · O Ciclo da Memória",
+     "44px: Criaturas · Os Seres de Korú",
+     "44px: Personagens · Quem Habita",
+     "44px: Regras · Os 13 Acordos"
+    ]
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 3434,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 48
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 48
+    },
+    {
+     "h2": "Outras telas",
+     "px": 48
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 48
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/ao-vivo",
+   "status": 200,
+   "final": "/admin/arquivo/ao-vivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/ao-vivo",
+   "rolagemHorizontal": 0,
+   "altura": 5652,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "As imagens no site",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "As imagens no site",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 12,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/imagens",
+   "status": 200,
+   "final": "/admin/arquivo#capas",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 3434,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 48
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 48
+    },
+    {
+     "h2": "Outras telas",
+     "px": 48
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 48
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/imagens/personagem",
+   "status": 200,
+   "final": "/admin/arquivo#retratos",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 3434,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 48
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 48
+    },
+    {
+     "h2": "Outras telas",
+     "px": 48
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 48
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "final": "/admin/arquivo/configuracoes",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/configuracoes",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 4
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Textos do site",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Textos do site",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/conversas",
+   "status": 200,
+   "final": "/admin/arquivo/conversas",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/conversas",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 1
+   },
+   "secoesCom2NiveisDeSub": [
+    {
+     "h2": "Perguntas ao mundo",
+     "tags": [
+      "H3",
+      "pseudo:Resposta do mundo"
+     ]
+    }
+   ],
+   "espacosTopo": [
+    {
+     "entre": "Perguntas ao mundo",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Perguntas ao mundo",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/cadastros",
+   "status": 200,
+   "final": "/admin/arquivo/cadastros",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/cadastros",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Contas",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Contas",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/banners",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 3434,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 48
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 48
+    },
+    {
+     "h2": "Outras telas",
+     "px": 48
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 48
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/banners",
+   "status": 200,
+   "final": "/admin/arquivo",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo",
+   "rolagemHorizontal": 0,
+   "altura": 3434,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 5,
+    "H3": 11
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Página inicial",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Página inicial",
+     "px": 48
+    },
+    {
+     "h2": "Abertura de cada obra",
+     "px": 48
+    },
+    {
+     "h2": "Outras telas",
+     "px": 48
+    },
+    {
+     "h2": "Capas e retratos",
+     "px": 48
+    },
+    {
+     "h2": "Descrições e prévia",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 14,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/home",
+   "status": 200,
+   "final": "/admin/arquivo/configuracoes?abrir=abertura",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": null
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": "page"
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/arquivo/configuracoes?abrir=abertura",
+   "rolagemHorizontal": 0,
+   "altura": 1145,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Site",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 1,
+    "H3": 4
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Textos do site",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Textos do site",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 3,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  }
+ ]
+}

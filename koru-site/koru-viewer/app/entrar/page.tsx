@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { createClient } from "@/lib/supabase/server"
 import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
 import { SiteHeader } from "@/components/nav/site-header"
+import { lerPortasEditoriais } from "@/components/nav/portas-servidor"
 import { SiteFooter } from "@/components/nav/site-footer"
 import { EntrarForm } from "./entrar-form"
 import { ContaPainel } from "./conta-painel"
@@ -44,6 +45,7 @@ export default async function EntrarPage({ searchParams }: { searchParams: Busca
   const criar = primeiro(params.criar) === "1"
   const erroInicial = ERROS[primeiro(params.error) ?? ""] ?? null
 
+  const portas = await lerPortasEditoriais()
   let email: string | null = null
   try {
     const supabase = await createClient()
@@ -61,24 +63,28 @@ export default async function EntrarPage({ searchParams }: { searchParams: Busca
       >
         Pular para o conteúdo
       </a>
-      <SiteHeader modo="padrao" />
+      <SiteHeader modo="padrao" portas={portas} />
+      {/* R6 (HIE-01/03): título primeiro, depois a frase do porquê, o formulário (a ação) e a
+          medição; a imagem (IDV-06) fica ao lado no desktop e por último no celular. */}
       <main id="conteudo" tabIndex={-1} className="site-container pb-20 pt-8 md:pb-32 md:pt-14">
-        <div className="mx-auto flex w-full max-w-[420px] flex-col">
-          <IlustracaoSlot nome="entrar" alt="" proporcao={2} prioridade className="max-w-[320px]" />
-          <h1 className="mt-6 font-serif text-title font-medium uppercase tracking-[0.04em] md:mt-8">
-            {email ? "Sua conta" : criar ? "Criar conta" : "Entrar"}
-          </h1>
-          {email ? (
-            <ContaPainel email={email} />
-          ) : (
-            <>
-              <p className="mt-3 text-ui">
-                É opcional: serve para guardar onde você parou, em qualquer aparelho.
-              </p>
-              <EntrarForm criar={criar} destino={destino} erroInicial={erroInicial} />
-            </>
-          )}
-          <AvisoMedicao />
+        <div className="mx-auto grid w-full max-w-[420px] items-start gap-12 md:max-w-[960px] md:grid-cols-[420px_minmax(0,1fr)] md:gap-16">
+          <div className="flex flex-col">
+            <h1 className="font-display text-leitura-titulo font-light">
+              {email ? "Sua conta" : criar ? "Criar conta" : "Entrar"}
+            </h1>
+            {email ? (
+              <ContaPainel email={email} />
+            ) : (
+              <>
+                <p className="mt-3 max-w-[40ch] font-serif text-obra">
+                  É opcional: serve para guardar onde você parou, em qualquer aparelho.
+                </p>
+                <EntrarForm criar={criar} destino={destino} erroInicial={erroInicial} />
+              </>
+            )}
+            <AvisoMedicao />
+          </div>
+          <IlustracaoSlot nome="entrar" alt="" proporcao={2} className="w-full max-w-[420px] md:mt-2" />
         </div>
       </main>
       <SiteFooter />

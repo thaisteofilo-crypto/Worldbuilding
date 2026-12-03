@@ -1,0 +1,19 @@
+{
+  "quando": "2026-11-04T03:51:32.347Z",
+  "base": "http://localhost:3200",
+  "larguras": [
+    390,
+    1440
+  ],
+  "alvos": 31,
+  "relatorio": {
+    "cantos": [
+      {
+        "item": "falha ao medir: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "onde": [
+          "/admin/arquivo/home@1440"
+        ]
+      }
+    ]
+  }
+}

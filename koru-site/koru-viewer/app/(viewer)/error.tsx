@@ -17,7 +17,8 @@ export default function ViewerError({ error, reset }: { error: Error & { digest?
   return (
     <EstadoTela
       ilustracao="vazio"
-      frase="Este texto não abriu agora."
+      frase="Esta página não abriu agora."
+      apoio="Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco."
       acao={
         <Button onClick={reset} className="w-full md:w-auto">
           Tentar de novo

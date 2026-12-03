@@ -1,0 +1,226 @@
+[
+  {
+    "rota": "/rota-que-nao-existe",
+    "largura": 390,
+    "duplicados": {
+      "/": [
+        "Korú · início@header",
+        "Voltar ao início@main",
+        "Korú@footer"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/banners",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/cadastros",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/configuracoes",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/conversas",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/ao-vivo",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ],
+      "/admin/arquivo/ao-vivo": [
+        "Home@nav",
+        "Livro@nav",
+        "Contos@nav",
+        "Mundo@nav",
+        "Outras@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/leitoras/livro/01",
+    "largura": 390,
+    "duplicados": {
+      "/admin/leitoras": [
+        "Leitoras@header",
+        "Leitoras@main"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/banners",
+    "largura": 390,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/",
+    "largura": 1440,
+    "duplicados": {
+      "/mundo": [
+        "Bíblia@header",
+        "Começar pela Bíblia@main"
+      ],
+      "/contos/amara": [
+        "Contos@header",
+        "Ler o primeiro conto@main"
+      ]
+    }
+  },
+  {
+    "rota": "/personagens/amara",
+    "largura": 1440,
+    "duplicados": {
+      "/mundo": [
+        "Bíblia@header",
+        "Todos os personagens@main"
+      ],
+      "/contos/amara": [
+        "Contos@header",
+        "Ler o conto de Amara@main"
+      ]
+    }
+  },
+  {
+    "rota": "/rota-que-nao-existe",
+    "largura": 1440,
+    "duplicados": {
+      "/": [
+        "Korú · início@header",
+        "Voltar ao início@main",
+        "Korú@footer"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/banners",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/cadastros",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/configuracoes",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/conversas",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/arquivo/ao-vivo",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ],
+      "/admin/arquivo/ao-vivo": [
+        "Home@nav",
+        "Livro@nav",
+        "Contos@nav",
+        "Mundo@nav",
+        "Outras telas@nav"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/leitoras/livro/01",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/leitoras": [
+        "Leitoras@header",
+        "Leitoras@main"
+      ]
+    }
+  },
+  {
+    "rota": "/admin/banners",
+    "largura": 1440,
+    "duplicados": {
+      "/admin/arquivo": [
+        "Site@header",
+        "Imagens@nav"
+      ]
+    }
+  }
+]

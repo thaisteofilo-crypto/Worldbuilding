@@ -1,0 +1,45 @@
+{
+ "medidoEm": "2026-11-04T10:00:25.451Z",
+ "ambiente": "next dev offline :3200",
+ "res": [
+  {
+   "vw": 390,
+   "vh": 844,
+   "rota": "/livro/01",
+   "status": 200,
+   "ih": 844,
+   "pTop": 511,
+   "capaH": 236,
+   "h1Bottom": 475,
+   "botoesLer": [],
+   "overflowX": 0,
+   "termosMarcados": 19,
+   "termosRepetidos": [],
+   "rolagemInterna": [],
+   "proxHref": "/livro/02",
+   "proxTexto": "Próximo: Manhãs",
+   "proxH": 48,
+   "proxW": 354,
+   "fimInterativos": 2,
+   "fimDigitos": false,
+   "proxVisivel": true,
+   "proxSobreposto": [],
+   "fixosNoFim": [],
+   "ultPVisivel": true,
+   "ultPSobreposto": [],
+   "proxOk": true
+  },
+  {
+   "vw": 320,
+   "vh": 568,
+   "rota": "/livro/01",
+   "status": 200,
+   "ih": 568,
+   "pTop": 435,
+   "capaH": 160,
+   "h1Bottom": 399,
+   "botoesLer": [],
+   "overflowX": 0
+  }
+ ]
+}

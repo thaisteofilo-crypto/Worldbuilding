@@ -1,0 +1,231 @@
+{
+  "data": "2026-11-24T18:12:18.922Z",
+  "rodada": "R6 rodada 1 (E4)",
+  "telas": {
+    "/admin @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/texto/novo @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/texto/contos/amara @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/texto/contos/amara?parte=audio @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/texto/contos/amara?parte=divulgar @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/arquivo @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/arquivo/configuracoes @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/arquivo/conversas @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin/arquivo/ao-vivo @320": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "/admin @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/texto/novo @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/texto/contos/amara @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/texto/contos/amara?parte=audio @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/texto/contos/amara?parte=divulgar @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/arquivo @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/arquivo/configuracoes @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/arquivo/conversas @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin/arquivo/ao-vivo @390": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "/admin @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/texto/novo @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/texto/contos/amara @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/texto/contos/amara?parte=audio @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/texto/contos/amara?parte=divulgar @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/arquivo @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/arquivo/configuracoes @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/arquivo/conversas @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin/arquivo/ao-vivo @768": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "/admin @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/texto/novo @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/texto/contos/amara @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/texto/contos/amara?parte=audio @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/texto/contos/amara?parte=divulgar @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/arquivo @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/arquivo/configuracoes @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/arquivo/conversas @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin/arquivo/ao-vivo @1024": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "/admin @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/texto/novo @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/texto/contos/amara @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/texto/contos/amara?parte=audio @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/texto/contos/amara?parte=divulgar @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/arquivo @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/arquivo/configuracoes @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/arquivo/conversas @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "/admin/arquivo/ao-vivo @1440": {
+      "rolagemHorizontal": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    }
+  }
+}

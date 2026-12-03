@@ -1,0 +1,995 @@
+[
+ {
+  "w": 390,
+  "rota": "/",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Menu",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/livro/01",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Menu",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/contos/amara",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Menu",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/contos/amara",
+  "gatilho": {
+   "nome": "Rimba Ngozi",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Rimba Ngozi",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": false,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o texto",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/biblia/parte-01",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Menu",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/biblia/parte-01",
+  "gatilho": {
+   "nome": "Akwu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Akwu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": false,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o texto",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/mundo",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": false,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o texto",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "Menu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Menu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Menu",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "De onde vem a luz no Akwu?",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_5dpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "De onde vem a luz no Akwu?",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "Como os Azuri tocam alguém?",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_6dpbn5mrkndlb_"
+  },
+  "expandedAberto": null,
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o textoMenuKorú · i",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Revisor 390",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Revi or 390",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Teste revisor r1",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Te te revi or r1",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Revisor 390",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Revi or 390",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O que ela é",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O que ela é",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Manhãs",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Manhã ",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: A cidade",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : A cidade",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: A mentira silenciosa",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : A mentira  ilencio a",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Entre o lilás e o cinz",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Entre o lilá  e o cinz",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O que a floresta guard",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O que a flore ta guard",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O projeto do fim do lu",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O projeto do fim do lu",
+  "ok5": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin/texto/livro/01",
+  "gatilho": {
+   "nome": "Gerar post",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": "radix-_R_3slritpev9esndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Gerar post",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Gerar po t",
+  "ok5": true
+ },
+ {
+  "w": 390,
+  "rota": "/admin/texto/livro/01",
+  "gatilho": {
+   "nome": "Opções",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": "radix-_R_2cclritpev9esndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Opções",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe ",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/livro/01",
+  "gatilho": {
+   "nome": "Temiku",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Temiku",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Temiku",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/livro/01",
+  "gatilho": {
+   "nome": "Rimba Ngozi",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Rimba Ngozi",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Rimba Ngozi",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/contos/amara",
+  "gatilho": {
+   "nome": "Rimba Ngozi",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Rimba Ngozi",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": false,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o texto",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/biblia/parte-01",
+  "gatilho": {
+   "nome": "Akwu",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Akwu",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Akwu",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/biblia/parte-01",
+  "gatilho": {
+   "nome": "Ngurui",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Ngurui",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Ngurui",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/biblia/parte-01",
+  "gatilho": {
+   "nome": "Ariku",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": null,
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Ariku",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": false,
+  "fechou": true,
+  "voltou": false,
+  "focoApos": "Pular para o textoMenuKorú · i",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/mundo",
+  "gatilho": {
+   "nome": "Mais opções da leitura",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "_R_jpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Mai  opçõe  da leitura",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "O que é o Bomi Veh?",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_9dpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "O que é o Bomi Veh?",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "De onde vem a luz no Akwu?",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_adpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "De onde vem a luz no Akwu?",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "Como os Azuri tocam alguém?",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_bdpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Como o  Azuri tocam alguém?",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/perguntas-ao-mundo",
+  "gatilho": {
+   "nome": "O que acontece quando alguém s",
+   "haspopup": null,
+   "expanded": "false",
+   "controls": "radix-_R_cdpbn5mrkndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": null,
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "O que acontece quando alguém  ",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Teste revisor r1",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Te te revi or r1",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Revisor 390",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Revi or 390",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Revisor 390",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Revi or 390",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O que ela é",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O que ela é",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Manhãs",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Manhã ",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: A cidade",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : A cidade",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: A mentira silenciosa",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : A mentira  ilencio a",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: Entre o lilás e o cinz",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : Entre o lilá  e o cinz",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O que a floresta guard",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O que a flore ta guard",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin",
+  "gatilho": {
+   "nome": "Opções: O projeto do fim do lu",
+   "haspopup": "menu",
+   "expanded": "false",
+   "controls": null
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "menu",
+   "modal": null,
+   "nome": "",
+   "focoDentro": true,
+   "fundoInert": false
+  },
+  "preso": null,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe : O projeto do fim do lu",
+  "ok5": false
+ },
+ {
+  "w": 1440,
+  "rota": "/admin/texto/livro/01",
+  "gatilho": {
+   "nome": "Gerar post",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": "radix-_R_3slritpev9esndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Gerar post",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Gerar po t",
+  "ok5": true
+ },
+ {
+  "w": 1440,
+  "rota": "/admin/texto/livro/01",
+  "gatilho": {
+   "nome": "Opções",
+   "haspopup": "dialog",
+   "expanded": "false",
+   "controls": "radix-_R_2cclritpev9esndlb_"
+  },
+  "expandedAberto": "true",
+  "dialogo": {
+   "papel": "dialog",
+   "modal": "true",
+   "nome": "Opções",
+   "focoDentro": true,
+   "fundoInert": true
+  },
+  "preso": true,
+  "fechou": true,
+  "voltou": true,
+  "focoApos": "Opçõe ",
+  "ok5": true
+ }
+]

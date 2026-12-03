@@ -10,6 +10,9 @@ import { cn } from "@/lib/utils"
  * preto e sombra curta. Fica dentro de <FloatingStack>, que aplica a
  * safe-area e sobe acima do mini-player (--player-h) (MOB-02).
  * No máximo 2 por tela de leitura ("Sumário" e "Ouvir").
+ * Desabilitado segue o Button: borda tracejada, sem hover nem encolher,
+ * sem opacidade (IDV-03). `data-slot` pode ser trocado por quem chama
+ * (ex.: "ouvir" em components/audio/ouvir-botao.tsx, usado nos testes e2e).
  */
 
 interface FloatingButtonProps extends React.ComponentProps<"button"> {
@@ -29,8 +32,10 @@ export function FloatingButton({ label, asChild, className, children, type, ...p
       className={cn(
         "inline-flex size-12 shrink-0 items-center justify-center rounded-full",
         "border border-ink bg-mist-100 text-ink shadow-float",
-        "transition-[background-color] duration-150 ease-[ease] hover:bg-mist-200 aria-expanded:bg-mist-200",
-        "[&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-5",
+        "press hover:bg-mist-200 aria-expanded:bg-mist-200",
+        "disabled:cursor-not-allowed disabled:border-dashed disabled:hover:bg-mist-100",
+        "aria-disabled:cursor-not-allowed aria-disabled:border-dashed aria-disabled:hover:bg-mist-100",
+        "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-5",
         className
       )}
       {...props}

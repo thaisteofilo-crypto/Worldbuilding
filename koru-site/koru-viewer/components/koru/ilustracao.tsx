@@ -85,7 +85,7 @@ export function Ilustracao({
           className="absolute inset-0 flex flex-col items-center justify-center gap-2.5 px-4 text-center text-ink"
         >
           <ImageSquareIcon size={32} aria-hidden />
-          <span className="text-[0.875rem] font-medium leading-tight">{espaco}</span>
+          <span className="text-ui font-medium leading-tight">{espaco}</span>
           <span className="text-caption tracking-normal">troca pelo admin · alt obrigatório</span>
         </span>
       )}

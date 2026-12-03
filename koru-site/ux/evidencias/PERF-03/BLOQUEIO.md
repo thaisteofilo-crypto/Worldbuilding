@@ -108,3 +108,58 @@ Lighthouse (`medicao-desempenho-r2-ciclo3.txt`/`.json`, 1 rodada): perf 92 a 97,
 ### Decisão pendente com a autora
 
 A meta de 120 KB fica abaixo do piso do Next (123 KB). O limite de 150 KB já vale para /entrar, /personagens e /perguntas-ao-mundo. A home, com 150,9 KB, e as rotas de leitura, de 152,6 a 156,1 KB, ficam de 1 a 6 KB acima. Para chegar a cerca de 145 KB, os próximos cortes mexem em código de outras frentes: o sumário receber a lista do livro por props, sem `lib/navigation` no cliente, e a busca de /mundo abrir sob demanda. A autora decide entre aceitar 150 KB como meta ou trocar o framework.
+
+## Rodada 3: meta de 150 KB (decisão da autora, 2026-10-30)
+
+A autora aceitou 150 KB gzip como teto do JS inicial (a meta de 120 KB fica abaixo do piso do Next 16.2, ver acima). Medição igual à dos ciclos anteriores: `next build --webpack` em `.next/perf`, `next start -p 3300`, gzip nível 9 de cada `<script src>` do HTML, sem o `polyfills` `noModule`. Antes: `first-load-150kb-antes.txt`. Depois: `first-load-150kb-depois.txt`.
+
+| Rota | Antes (KB) | Depois (KB) |
+|---|---|---|
+| / | 151,3 | 146,1 |
+| /livro/01 | 153,2 | 149,7 |
+| /contos/amara | 153,2 | 149,7 |
+| /mundo | 156,1 | 149,6 |
+| /entrar | 140,9 | 140,7 |
+| /biblia/parte-01 | 152,6 | 149,1 |
+| /personagens/amara | 140,4 | 140,5 |
+| /perguntas-ao-mundo | 147,4 | 147,5 |
+
+As 8 rotas ficam em no máximo 150 KB. Pacotes proibidos nos `<script>` de cada rota: 0.
+
+### Cortes
+
+1. **Sumário sem o catálogo no cliente.** A lista de capítulos (com o numeral romano pronto) e a cor da obra são resolvidas no `LeituraShell` (servidor) e chegam por contexto (`components/leitura/navegacao-leitura.tsx`). Saem do JS do leitor `lib/navigation` (1,2 KB) e `content-utils` (0,6 KB).
+2. **Bolinha sem a tabela de personagens.** `PontoCor` (`components/koru/ponto-cor.tsx`) desenha a bolinha com a cor pronta, com a mesma marcação do `CharacterDot` (`data-slot="character-dot"`). `NesteConto` virou Server Component (a página passa o próprio caminho em `origem`). `lib/characters` sai do JS das leituras.
+3. **Áudio só com faixa publicada.** "Ouvir", `PlayerInicio` e o modo imersivo baixam por `next/dynamic` e, com SSR, continuam no HTML quando há faixa (IDV-06). Na home, "Áudio em breve" (`components/home/audio-em-breve.tsx`) não leva a store do áudio: a home perde o chunk de 4,1 KB. A janela de rolagem programada foi para `lib/reading/rolagem-programada.ts`.
+4. **Hero com ilustração do servidor.** `Imagem` e o grafismo de cada slide são montados em `hero.tsx` e passados prontos ao carrossel.
+5. **Busca de /mundo sob demanda.** `BuscaTardia` desenha o mesmo campo (rótulo, combobox, listbox vazia, lupa vinda do servidor) e troca pelo `BuscaCampo` na intenção ou no ócio (≤ 2 s), levando o texto digitado e o foco.
+6. **Dica do Mundo só onde aparece.** A página de livro e contos passa `<DicaMundo/>` (texto e ícone no servidor, regra em `casca-dica.tsx`). `MarcarMundoVisto` tem arquivo próprio. /mundo e a bíblia não baixam a dica.
+7. **Envio da medição no primeiro evento.** `track()` registra o evento (id e hora do momento) e o opt-out; fila, IndexedDB e beacon ficam em `lib/analytics/envio.ts`, que baixa no primeiro evento. O opt-out vale na hora de esvaziar a fila.
+
+### Verificação
+
+- `npx tsc --noEmit`: 0 erros. `npx eslint` nos arquivos alterados: 0. `npx knip`: exit 0, sem saída (`knip-150kb.txt`).
+- E2E nos 11 arquivos com falha (chromium-390 e chromium-1440), contra o build original e o build com os cortes (`e2e-comparacao-150kb.md`): 0 testes passam a falhar com os cortes. As 97 falhas comuns já existiam no original (Supabase vivo, áudio de demonstração ou seletores antigos, como `comece-titulo` na home). 1 teste que falhava no original passa agora (bolinha do sumário mobile).
+- Busca de /mundo conferida no navegador: digitação antes da troca preserva texto e foco; 11 resultados para "amara".
+
+### Fonte da marca
+
+A autora pediu que o logo mantenha a fonte original (Bricolage 800). Com `display: "optional"`, se o arquivo atrasava, o "Korú" ficava em Arial até o fim da visita. Agora é `display: "swap"` com o fallback ajustado às medidas da Bricolage (`lib/fonts.ts`). Isso pede nova medição do CLS da marca em IDV-06.
+
+### Revisão independente (2026-10-30): 8/10, e o que foi corrigido
+
+- **ID duplicado no "Neste conto"** (regressão): o bloco aparece no painel lateral e no sheet, e o `useId` do servidor repetia o id. Agora a seção usa `aria-label={titulo}`, sem id (`components/lore/neste-conto.tsx`).
+- **Envio da medição sem `catch`**: se o chunk de `envio.ts` falhasse, os eventos ficavam presos. Agora a falha libera nova tentativa no próximo evento (`lib/analytics/track.ts`).
+- **Medição com faixa publicada**: o medidor passou a contar também `<link rel="preload" as="script">`, onde entram os chunks de `next/dynamic` com SSR. Sem áudio (situação real hoje, "Áudio em breve"), nada muda: `first-load-150kb-depois.txt`. Com a faixa de demonstração (`KORU_AUDIO_DEMO_E2E=1`, `first-load-150kb-com-audio-demo.txt`):
+
+| Rota | Sem áudio (KB) | Com faixa (KB) |
+|---|---|---|
+| / | 146,1 | 150,6 |
+| /livro/01 | 149,7 | 152,0 |
+| /contos/amara | 149,7 | 152,0 |
+| /mundo | 149,6 | 149,6 |
+| /biblia/parte-01 | 149,1 | 151,5 |
+
+Com narração publicada, 4 rotas passam de 150 KB (de 0,6 a 2,0 KB acima): os chunks do "Ouvir" e do `PlayerInicio` (2,3 KB) e a store do áudio voltam à primeira carga. Pendente.
+
+À parte: `lib/data/audio.ts` validava ids de parágrafo com `/^p-d+$/` (sem a barra invertida), o que recusaria qualquer mapa de narração real. Corrigido para `/^p-\d+$/` (achado da revisão de arquitetura, `docs/architecture.md`).

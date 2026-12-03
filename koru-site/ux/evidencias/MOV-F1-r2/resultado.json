@@ -1,0 +1,74 @@
+{
+  "390-no-preference": {
+    "acordeaoInterrompido": {
+      "quadros": 38,
+      "saltoAlturaPx": 36.8,
+      "saltoOpac": 0.434
+    },
+    "acordeaoTransicao": "height, opacity | 0.2s | cubic-bezier(0.77, 0, 0.175, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+    "nasceAbertoAnimacoes": "sem el",
+    "toast": {
+      "toast": "opacity, transform, translate, scale | 0.3s | cubic-bezier(0.23, 1, 0.32, 1)",
+      "botao": "opacity, scale, background-color, color, border-color | 0.15s | ease, cubic-bezier(0.23, 1, 0.32, 1), ease, ease, ease"
+    },
+    "segmentadoSombra": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    "curvaPadrao": "ease | 0.15s",
+    "siteAnimacoes": [
+      "koru-page-in:200"
+    ]
+  },
+  "390-reduce": {
+    "acordeaoInterrompido": {
+      "quadros": 38,
+      "saltoAlturaPx": 85,
+      "saltoOpac": 0.236
+    },
+    "acordeaoTransicao": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke | 0.15s | ease",
+    "nasceAbertoAnimacoes": "sem el",
+    "toast": {
+      "toast": "opacity | 0.15s | ease",
+      "botao": "opacity, scale, background-color, color, border-color | 0.15s | ease, cubic-bezier(0.23, 1, 0.32, 1), ease, ease, ease"
+    },
+    "segmentadoSombra": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    "curvaPadrao": "ease | 0.15s",
+    "siteAnimacoes": [
+      "koru-page-in:150"
+    ]
+  },
+  "1440-no-preference": {
+    "acordeaoInterrompido": {
+      "quadros": 38,
+      "saltoAlturaPx": 26.700000000000003,
+      "saltoOpac": 0.437
+    },
+    "acordeaoTransicao": "height, opacity | 0.2s | cubic-bezier(0.77, 0, 0.175, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+    "nasceAbertoAnimacoes": "sem el",
+    "toast": {
+      "toast": "opacity, transform, translate, scale | 0.3s | cubic-bezier(0.23, 1, 0.32, 1)",
+      "botao": "opacity, scale, background-color, color, border-color | 0.15s | ease, cubic-bezier(0.23, 1, 0.32, 1), ease, ease, ease"
+    },
+    "segmentadoSombra": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    "curvaPadrao": "ease | 0.15s",
+    "siteAnimacoes": [
+      "koru-page-in:200"
+    ]
+  },
+  "1440-reduce": {
+    "acordeaoInterrompido": {
+      "quadros": 38,
+      "saltoAlturaPx": 62,
+      "saltoOpac": 0.234
+    },
+    "acordeaoTransicao": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke | 0.15s | ease",
+    "nasceAbertoAnimacoes": "sem el",
+    "toast": {
+      "toast": "opacity | 0.15s | ease",
+      "botao": "opacity, scale, background-color, color, border-color | 0.15s | ease, cubic-bezier(0.23, 1, 0.32, 1), ease, ease, ease"
+    },
+    "segmentadoSombra": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    "curvaPadrao": "ease | 0.15s",
+    "siteAnimacoes": [
+      "koru-page-in:150"
+    ]
+  }
+}

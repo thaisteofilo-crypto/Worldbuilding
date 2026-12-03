@@ -1,0 +1,1506 @@
+{
+ "medidoEm": "2026-11-04T10:14:36.094Z",
+ "ambiente": "next dev offline :3200",
+ "HOME-01-320": {
+  "ih": 568,
+  "prims": [
+   {
+    "t": "Começar pelo Mundo",
+    "href": "/mundo",
+    "bottom": 512
+   }
+  ],
+  "h1": "Korú",
+  "dialogs": 0,
+  "video": 0,
+  "imgSlot": true,
+  "fixosGrandes": 0
+ },
+ "HOME-01-livroNaDobra-320": [
+  {
+   "t": "Ir direto ao Livro",
+   "bottom": 236
+  }
+ ],
+ "HOME-01-390": {
+  "ih": 844,
+  "prims": [
+   {
+    "t": "Começar pelo Mundo",
+    "href": "/mundo",
+    "bottom": 603
+   }
+  ],
+  "h1": "Korú",
+  "dialogs": 0,
+  "video": 0,
+  "imgSlot": true,
+  "fixosGrandes": 0
+ },
+ "HOME-01-livroNaDobra-390": [
+  {
+   "t": "Ir direto ao Livro",
+   "bottom": 310
+  }
+ ],
+ "LEI-01-390": {
+  "toques": 1,
+  "destino": "/",
+  "primeiroP": null,
+  "campos": 0,
+  "dialogs": 0,
+  "redirs": []
+ },
+ "HOME-01-1440": {
+  "ih": 900,
+  "prims": [
+   {
+    "t": "Começar pelo Mundo",
+    "href": "/mundo",
+    "bottom": 733
+   }
+  ],
+  "h1": "Korú",
+  "dialogs": 0,
+  "video": 0,
+  "imgSlot": true,
+  "fixosGrandes": 0
+ },
+ "HOME-01-livroNaDobra-1440": [
+  {
+   "t": "Livro",
+   "bottom": 50
+  }
+ ],
+ "LEI-01-1440": {
+  "toques": 1,
+  "destino": "/livro/01",
+  "primeiroP": {
+   "top": 724,
+   "vis": true
+  },
+  "campos": 0,
+  "dialogs": 0,
+  "redirs": []
+ },
+ "LEI-01-diretas": [
+  {
+   "u": "/livro/01",
+   "st": 200,
+   "final": "/livro/01",
+   "temP": true
+  },
+  {
+   "u": "/contos/amara",
+   "st": 200,
+   "final": "/contos/amara",
+   "temP": true
+  },
+  {
+   "u": "/livro/epilogo",
+   "st": 200,
+   "final": "/livro/epilogo",
+   "temP": true
+  },
+  {
+   "u": "/biblia/parte-01",
+   "st": 200,
+   "final": "/biblia/parte-01",
+   "temP": true
+  },
+  {
+   "u": "/contos/oruku",
+   "st": 200,
+   "final": "/contos/oruku",
+   "temP": true
+  }
+ ],
+ "HOME-02-390:ERRO": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+ "HOME-02-1440": {
+  "focaveis": 67,
+  "clones": 0,
+  "linhas": [
+   {
+    "t": "01 Mundo · as regras Os acordo",
+    "aW": 1416,
+    "liW": 1400,
+    "aH": 57,
+    "liH": 58,
+    "nA": 1,
+    "extras": [
+     "01",
+     "Mundo · as regras",
+     "Os acordos com o mun"
+    ]
+   },
+   {
+    "t": "02 Bíblia Partes 00 a 08",
+    "aW": 1416,
+    "liW": 1400,
+    "aH": 57,
+    "liH": 58,
+    "nA": 1,
+    "extras": [
+     "02",
+     "Bíblia",
+     "Partes 00 a 08"
+    ]
+   },
+   {
+    "t": "03 Personagens e contos Nove p",
+    "aW": 1416,
+    "liW": 1400,
+    "aH": 57,
+    "liH": 58,
+    "nA": 1,
+    "extras": [
+     "03",
+     "Personagens e contos",
+     "Nove personagens, um",
+     ", com Temiku e Amara"
+    ]
+   },
+   {
+    "t": "04 Livro A História de Temiku ",
+    "aW": 1416,
+    "liW": 1400,
+    "aH": 57,
+    "liH": 58,
+    "nA": 1,
+    "extras": [
+     "04",
+     "Livro",
+     "A História de Temiku"
+    ]
+   }
+  ],
+  "vazamentoSecoes": 0,
+  "ov": 0,
+  "digitosComece": [
+   "01",
+   "02",
+   "00",
+   "08",
+   "03",
+   "04",
+   "12"
+  ],
+  "autoplay": false,
+  "scroll": [
+   "0,,0,0,0,0,",
+   "0,,0,0,0,0,"
+  ]
+ },
+ "LEI-05-390/contos/amara": {
+  "aposDescer": {
+   "n": 0,
+   "fora": [],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 5,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Sumário",
+    "Ouvir Amara · Conto de Or"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-390/contos/amara": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "matrix(1, 0, 0, 1, 0, 142)",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-05-390/livro/01": {
+  "aposDescer": {
+   "n": 0,
+   "fora": [],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 5,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Sumário",
+    "Ouvir O que ela é"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-390/livro/01": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "matrix(1, 0, 0, 1, 0, 142)",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-05-390/biblia/parte-01": {
+  "aposDescer": {
+   "n": 0,
+   "fora": [],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 5,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Sumário",
+    "Ouvir Física · A Natureza"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-390/biblia/parte-01": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "matrix(1, 0, 0, 1, 0, 142)",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-05-1440/contos/amara": {
+  "aposDescer": {
+   "n": 12,
+   "fora": [
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "I. A escuta",
+    "II. O que se acumula",
+    "III. A presença que não t",
+    "IV. O que chegou perto se",
+    "V. O dia em que o canal n",
+    "VI",
+    "Amara"
+   ],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 15,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "I. A escuta",
+    "II. O que se acumula",
+    "III. A presença que não t",
+    "IV. O que chegou perto se",
+    "V. O dia em que o canal n",
+    "VI",
+    "Amara"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-1440/contos/amara": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "none",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-05-1440/livro/01": {
+  "aposDescer": {
+   "n": 18,
+   "fora": [
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "I · O que ela é",
+    "II · Manhãs",
+    "III · A cidade",
+    "IV · A mentira silenciosa",
+    "V · Entre o lilás e o cin",
+    "VI · O que a floresta gua",
+    "VII · O projeto do fim do",
+    "VIII · A chuva",
+    "IX · O limiar como morada",
+    "X · A noite antes",
+    "XI · O que ela paga",
+    "XII · O retorno",
+    "Epílogo"
+   ],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 21,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "I · O que ela é",
+    "II · Manhãs",
+    "III · A cidade",
+    "IV · A mentira silenciosa",
+    "V · Entre o lilás e o cin",
+    "VI · O que a floresta gua",
+    "VII · O projeto do fim do",
+    "VIII · A chuva",
+    "IX · O limiar como morada",
+    "X · A noite antes",
+    "XI · O que ela paga",
+    "XII · O retorno",
+    "Epílogo"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-1440/livro/01": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "none",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-05-1440/biblia/parte-01": {
+  "aposDescer": {
+   "n": 9,
+   "fora": [
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "A Natureza do Akwu",
+    "Sistema de Luz",
+    "Ngurui, o Pulso",
+    "Zoeji, o Tempo Espiral"
+   ],
+   "noHeader": 0,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  },
+  "aposSubir": {
+   "n": 12,
+   "fora": [
+    "Menu",
+    "Korú · início",
+    "Entrar",
+    "Ouvir",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura",
+    "A Natureza do Akwu",
+    "Sistema de Luz",
+    "Ngurui, o Pulso",
+    "Zoeji, o Tempo Espiral"
+   ],
+   "noHeader": 3,
+   "sumarioPct": false,
+   "digitosFora": [],
+   "chat": true
+  }
+ },
+ "LEI-06-1440/biblia/parte-01": {
+  "docRola": true,
+  "ocult": {
+   "hdrOculto": true,
+   "transform": "matrix(1, 0, 0, 1, 0, -56)",
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+   "flut": {
+    "op": "0",
+    "tr": "none",
+    "dur": "0.2s, 0.15s"
+   },
+   "top": -56
+  },
+  "volta": {
+   "hdrOculto": false,
+   "bottom": 56
+  },
+  "transicaoPagina": {
+   "anim": "koru-page-in",
+   "dur": "0.2s"
+  }
+ },
+ "LEI-07-390/livro/01-fechar": {
+  "yAntes": 11483,
+  "yFechar": 11483,
+  "diff": 0
+ },
+ "LEI-07-390/livro/01:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "LEI-07-1440/livro/01": {
+  "pontos": [
+   {
+    "secaoVisivel": null,
+    "ativo": "conteudo",
+    "nSecoes": 0
+   },
+   {
+    "secaoVisivel": null,
+    "ativo": "conteudo",
+    "nSecoes": 0
+   },
+   {
+    "secaoVisivel": null,
+    "ativo": "conteudo",
+    "nSecoes": 0
+   }
+  ],
+  "toques": 1,
+  "alvoId": "conteudo",
+  "topAlvo": 56,
+  "pct": false
+ },
+ "LEI-07-390/contos/amara-fechar": {
+  "yAntes": 8355,
+  "yFechar": 8355,
+  "diff": 0
+ },
+ "LEI-07-390/contos/amara:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "LEI-07-1440/contos/amara": {
+  "pontos": [
+   {
+    "secaoVisivel": "ii-o-que-se-acumula",
+    "ativo": "ii-o-que-se-acumula",
+    "nSecoes": 6
+   },
+   {
+    "secaoVisivel": "iv-o-que-chegou-perto-sem-chegar",
+    "ativo": "iv-o-que-chegou-perto-sem-chegar",
+    "nSecoes": 6
+   },
+   {
+    "secaoVisivel": "vi",
+    "ativo": "vi",
+    "nSecoes": 6
+   }
+  ],
+  "toques": 1,
+  "alvoId": "vi",
+  "topAlvo": 56,
+  "pct": false
+ },
+ "LEI-07-390/biblia/parte-01-fechar": {
+  "yAntes": 2217,
+  "yFechar": 2217,
+  "diff": 0
+ },
+ "LEI-07-390/biblia/parte-01:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "LEI-07-1440/biblia/parte-01": {
+  "pontos": [
+   {
+    "secaoVisivel": "a-natureza-do-akwu",
+    "ativo": "a-natureza-do-akwu",
+    "nSecoes": 7
+   },
+   {
+    "secaoVisivel": "luz-temu",
+    "ativo": "sistema-de-luz",
+    "nSecoes": 7
+   },
+   {
+    "secaoVisivel": "zoeji-o-tempo-espiral",
+    "ativo": "zoeji-o-tempo-espiral",
+    "nSecoes": 7
+   }
+  ],
+  "toques": 1,
+  "alvoId": "zoeji-o-tempo-espiral",
+  "topAlvo": 56,
+  "pct": false
+ },
+ "LEI-07-390/biblia/parte-06-fechar": {
+  "yAntes": 4214,
+  "yFechar": 4214,
+  "diff": 0
+ },
+ "LEI-07-390/biblia/parte-06:ERRO": "locator.click: Timeout 30000ms exceeded.",
+ "LEI-07-1440/biblia/parte-06": {
+  "pontos": [
+   {
+    "secaoVisivel": "regra-05-a-morte-de-um-ubomi-chi-requer-testemunhas-da-comunidade-ao-redor",
+    "ativo": "regra-05-a-morte-de-um-ubomi-chi-requer-testemunhas-da-comunidade-ao-redor",
+    "nSecoes": 13
+   },
+   {
+    "secaoVisivel": "regra-09-onkweri-nao-invocam-ancestrais-diretamente-recebem-o-que-os-azuri-traduzem-nunca-o-original",
+    "ativo": "regra-09-onkweri-nao-invocam-ancestrais-diretamente-recebem-o-que-os-azuri-traduzem-nunca-o-original",
+    "nSecoes": 13
+   },
+   {
+    "secaoVisivel": "regra-12-um-azuri-que-cessa-de-traduzir-e-considerado-morto-pelo-acordo-fundador",
+    "ativo": "regra-13-a-frequencia-de-um-azuri-em-estado-de-exilio-nao-pode-ser-invocada-nem-mapeada-ela-existe-fora-do-ciclo",
+    "nSecoes": 13
+   }
+  ],
+  "toques": 1,
+  "alvoId": "regra-13-a-frequencia-de-um-azuri-em-estado-de-exilio-nao-pode-ser-invocada-nem-mapeada-ela-existe-fora-do-ciclo",
+  "topAlvo": 56,
+  "pct": false
+ },
+ "LEI-08-390": {
+  "nTermos": 17,
+  "res": [
+   {
+    "termo": "Rimba Ngozi",
+    "navegou": false,
+    "dialogo": {
+     "h": 198,
+     "ih": 844,
+     "modal": "true",
+     "nome": "radix-_r_1_",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#o-z"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Rimba Ngozi"
+   },
+   {
+    "termo": "Ariku",
+    "navegou": false,
+    "dialogo": {
+     "h": 198,
+     "ih": 844,
+     "modal": "true",
+     "nome": "radix-_r_4_",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#a-c"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Ariku"
+   },
+   {
+    "termo": "Amara",
+    "navegou": false,
+    "dialogo": {
+     "h": 199,
+     "ih": 844,
+     "modal": "true",
+     "nome": "radix-_r_7_",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver a ficha",
+      "href": "/personagens/amara?de=%2Fcontos%2Famara"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Amara"
+   },
+   {
+    "termo": "Bomi Veh",
+    "navegou": false,
+    "dialogo": {
+     "h": 225,
+     "ih": 844,
+     "modal": "true",
+     "nome": "radix-_r_a_",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#a-c"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Bomi Veh"
+   },
+   {
+    "termo": "Oru",
+    "navegou": false,
+    "dialogo": {
+     "h": 171,
+     "ih": 844,
+     "modal": "true",
+     "nome": "radix-_r_d_",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#o-z"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Oru"
+   }
+  ]
+ },
+ "LEI-08-1440": {
+  "nTermos": 17,
+  "res": [
+   {
+    "termo": "Rimba Ngozi",
+    "navegou": false,
+    "dialogo": {
+     "h": 190,
+     "ih": 900,
+     "modal": "true",
+     "nome": "_r_0_-nome",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#o-z"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Rimba Ngozi"
+   },
+   {
+    "termo": "Ariku",
+    "navegou": false,
+    "dialogo": {
+     "h": 190,
+     "ih": 900,
+     "modal": "true",
+     "nome": "_r_2_-nome",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#a-c"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Ariku"
+   },
+   {
+    "termo": "Amara",
+    "navegou": false,
+    "dialogo": {
+     "h": 191,
+     "ih": 900,
+     "modal": "true",
+     "nome": "_r_4_-nome",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver a ficha",
+      "href": "/personagens/amara?de=%2Fcontos%2Famara"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Amara"
+   },
+   {
+    "termo": "Bomi Veh",
+    "navegou": false,
+    "dialogo": {
+     "h": 190,
+     "ih": 900,
+     "modal": "true",
+     "nome": "_r_6_-nome",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#a-c"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Bomi Veh"
+   },
+   {
+    "termo": "Oru",
+    "navegou": false,
+    "dialogo": {
+     "h": 163,
+     "ih": 900,
+     "modal": "true",
+     "nome": "_r_8_-nome",
+     "focoDentro": true,
+     "link": {
+      "t": "Ver no glossário",
+      "href": "/biblia/glossario-de-koru#o-z"
+     }
+    },
+    "fechouEsc": true,
+    "focoVolta": "Oru"
+   }
+  ]
+ },
+ "MUN-01-390": {
+  "home->kemdi": {
+   "toques": 1,
+   "url": "/"
+  },
+  "home->temiku": {
+   "toques": 1,
+   "url": "/"
+  },
+  "home->beku": {
+   "toques": 1,
+   "url": "/personagens/beku"
+  },
+  "texto->ficha": {
+   "toques": 2,
+   "url": "/personagens/amara?de=%2Fcontos%2Famara",
+   "temLink": 1
+  },
+  "volta": {
+   "antes": {
+    "i": 32,
+    "y": 9444
+   },
+   "depois": {
+    "i": 32,
+    "y": 9404,
+    "url": "/contos/amara"
+   },
+   "comoVoltou": "link",
+   "desvioParagrafos": 0
+  },
+  "ficha->conto": {
+   "existe": 1,
+   "texto": "Ler o conto de Oruku",
+   "bg": "rgb(0, 0, 0)",
+   "naDobra": true
+  }
+ },
+ "MUN-01-1440": {
+  "home->kemdi": {
+   "toques": 1,
+   "url": "/personagens/kemdi"
+  },
+  "home->temiku": {
+   "toques": 1,
+   "url": "/"
+  },
+  "home->beku": {
+   "toques": 1,
+   "url": "/"
+  },
+  "texto->ficha": {
+   "toques": 1,
+   "url": "/contos/amara",
+   "temLink": 1
+  },
+  "volta": {
+   "antes": {
+    "i": 32,
+    "y": 9538
+   },
+   "depois": {
+    "i": -1,
+    "y": 0,
+    "url": "/personagens/beku"
+   },
+   "comoVoltou": "history",
+   "desvioParagrafos": -33
+  },
+  "ficha->conto": {
+   "existe": 1,
+   "texto": "Ler o conto de Oruku",
+   "bg": "rgb(0, 0, 0)",
+   "naDobra": true
+  }
+ },
+ "MUN-02": [
+  {
+   "nome": "temiku",
+   "blocos": 1,
+   "lista": [
+    "DIV:Temiku Não nasceu: emerg"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Temiku"
+   ]
+  },
+  {
+   "nome": "amara",
+   "blocos": 1,
+   "lista": [
+    "DIV:Amara Onkweri que se dis"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Amara"
+   ]
+  },
+  {
+   "nome": "oruku",
+   "blocos": 1,
+   "lista": [
+    "DIV:Oruku Azuri em passagem "
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 4,
+   "proibidos": [],
+   "imgs": 0,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Oruku"
+   ]
+  },
+  {
+   "nome": "beku",
+   "blocos": 1,
+   "lista": [
+    "DIV:Beku Onkweri mais velho "
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Beku"
+   ]
+  },
+  {
+   "nome": "obaru",
+   "blocos": 1,
+   "lista": [
+    "DIV:Obaru Onkweri Ima-Kwe, g"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Obaru"
+   ]
+  },
+  {
+   "nome": "kemdi",
+   "blocos": 1,
+   "lista": [
+    "DIV:Kemdi Onkweri jovem, Isi"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Kemdi"
+   ]
+  },
+  {
+   "nome": "temi",
+   "blocos": 1,
+   "lista": [
+    "DIV:Temi Onkweri nômade das "
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 4,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Temi"
+   ]
+  },
+  {
+   "nome": "orike",
+   "blocos": 1,
+   "lista": [
+    "DIV:Orike A Ariku mais antig"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 4,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Orike"
+   ]
+  },
+  {
+   "nome": "kairo",
+   "blocos": 1,
+   "lista": [
+    "DIV:Kairo Humana. Atravessou"
+   ],
+   "detailsAbertos": 0,
+   "nDetails": 5,
+   "proibidos": [],
+   "imgs": 3,
+   "semAcento": [],
+   "linksSemNome": 0,
+   "primario": [
+    "Ler o conto de Kairo"
+   ]
+  }
+ ],
+ "MUN-03-390": {
+  "mundo": {
+   "focaveis": 32,
+   "altura": 9035,
+   "ov": 0
+  },
+  "tabelas": [
+   {
+    "p": "parte-00",
+    "n": 2,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-01",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-02",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-03",
+    "n": 5,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-04",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-05",
+    "n": 10,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-06",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-07",
+    "n": 2,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-08",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "glossario-de-koru",
+    "n": 4,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "glossario-de-lugares",
+    "n": 18,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "manifesto",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   }
+  ]
+ },
+ "MUN-03-1440": {
+  "mundo": {
+   "focaveis": 41,
+   "altura": 8548,
+   "ov": 0
+  },
+  "tabelas": [
+   {
+    "p": "parte-00",
+    "n": 2,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-01",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-02",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-03",
+    "n": 5,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-04",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-05",
+    "n": 10,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-06",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-07",
+    "n": 2,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "parte-08",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "glossario-de-koru",
+    "n": 4,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "glossario-de-lugares",
+    "n": 18,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   },
+   {
+    "p": "manifesto",
+    "n": 0,
+    "semRegiao": 0,
+    "semScope": 0,
+    "ov": 0
+   }
+  ]
+ },
+ "MUN-05": {
+  "status404": 404,
+  "conversar": "308 http://localhost:3200/perguntas-ao-mundo",
+  "digitos": [],
+  "toques": 2,
+  "estadoFinal": "Pergunte ao mundo Enviar Do que é feito o Bomi Veh? O mundo está em silêncio agora; sua pergunta ficou guardada. Sua pergunta fica guardada e só aparece nesta p",
+  "estadosUnicos": 3,
+  "botaoTentar": 0,
+  "acordeao": {
+   "n": 3,
+   "comControls": 3
+  }
+ },
+ "MUN-06-390/": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "campo"
+  ],
+  "nOps": 0,
+  "url": "/",
+  "campoNaMetadeSuperior": true,
+  "vazio": "Buscar no Mundo Limpar busca Buscando…"
+ },
+ "MUN-06-390/contos/amara": {
+  "toques": 1,
+  "passos": [
+   "menu"
+  ],
+  "nOps": 0,
+  "url": "/contos/amara",
+  "campoNaMetadeSuperior": true,
+  "vazio": null
+ },
+ "MUN-06-390/mundo": {
+  "toques": 1,
+  "passos": [
+   "campo"
+  ],
+  "nOps": 0,
+  "url": "/mundo",
+  "campoNaMetadeSuperior": true,
+  "vazio": null
+ },
+ "MUN-06-390/personagens/temiku": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "campo"
+  ],
+  "nOps": 0,
+  "url": "/personagens/temiku",
+  "campoNaMetadeSuperior": true,
+  "vazio": null
+ },
+ "MUN-06-1440/": {
+  "toques": 1,
+  "passos": [
+   "buscar"
+  ],
+  "nOps": 0,
+  "url": "/",
+  "campoNaMetadeSuperior": true,
+  "vazio": "Buscar no Mundo Limpar busca Nada encontrado. Nada encontrado para “xyzzyqq”. Tente um nome do mundo, como Bomi Veh ou Amara."
+ },
+ "MUN-06-1440/contos/amara": {
+  "toques": 2,
+  "passos": [
+   "menu",
+   "campo"
+  ],
+  "nOps": 0,
+  "url": "/contos/amara",
+  "campoNaMetadeSuperior": true,
+  "vazio": null
+ },
+ "MUN-06-1440/mundo": {
+  "toques": 1,
+  "passos": [
+   "campo"
+  ],
+  "nOps": 0,
+  "url": "/mundo",
+  "campoNaMetadeSuperior": false,
+  "vazio": null
+ },
+ "MUN-06-1440/personagens/temiku": {
+  "toques": 1,
+  "passos": [
+   "buscar"
+  ],
+  "nOps": 0,
+  "url": "/personagens/temiku",
+  "campoNaMetadeSuperior": true,
+  "vazio": null
+ },
+ "NAV-01-menu/": null,
+ "NAV-01-menu/contos/amara": null,
+ "IDV-07": {
+  "/ #comece-titulo ~ * li a, section[aria-labelledby=comece-titulo] li a": {
+   "n": 4,
+   "deslMax": 0,
+   "desl": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "estilos": [
+    "0.15s/0.3s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32,  fvs=\"wght\" 700 fw=400 bg=rgb(240, 243, 238)"
+   ]
+  },
+  "/ header nav a": {
+   "n": 3,
+   "deslMax": 0,
+   "desl": [
+    0,
+    0,
+    0
+   ],
+   "estilos": [
+    "0s/0s ease fvs=normal fw=400 bg=rgba(0, 0, 0, 0)"
+   ]
+  },
+  "/ CLS": 0,
+  "/perguntas-ao-mundo main button[aria-expanded]": {
+   "n": 3,
+   "deslMax": 0,
+   "desl": [
+    0,
+    0,
+    0
+   ],
+   "estilos": [
+    "0s/0.3s ease fvs=\"wght\" 700 fw=400 bg=rgba(0, 0, 0, 0)"
+   ]
+  },
+  "/perguntas-ao-mundo CLS": 0,
+  "/contos/amara aside [data-slot=sumario] a": {
+   "n": 6,
+   "deslMax": 0,
+   "desl": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "estilos": [
+    "0.15s/0.15s ease fvs=normal fw=400 bg=rgba(0, 0, 0, 0)",
+    "0.15s/0.3s ease fvs=\"wght\" 700 fw=400 bg=rgba(0, 0, 0, 0)"
+   ]
+  },
+  "/contos/amara CLS": 0,
+  "/biblia/parte-06 main table tbody tr": {
+   "n": 0,
+   "deslMax": 0,
+   "desl": [],
+   "estilos": []
+  },
+  "/biblia/parte-06 CLS": 0
+ },
+ "HEU-02": {
+  "/nao-existe": {
+   "st": 404,
+   "texto": "Este caminho não existe no Korú. Voltar ao início",
+   "botoes": [
+    "Voltar ao início"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/livro/99": {
+   "st": 404,
+   "texto": "Este caminho não existe no Korú. Voltar ao início",
+   "botoes": [
+    "Voltar ao início"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/contos/ninguem": {
+   "st": 404,
+   "texto": "Este caminho não existe no Korú. Voltar ao início",
+   "botoes": [
+    "Voltar ao início"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/personagens/ninguem": {
+   "st": 404,
+   "texto": "Este caminho não existe no Korú. Voltar ao início",
+   "botoes": [
+    "Voltar ao início"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/biblia/parte-99": {
+   "st": 404,
+   "texto": "Este caminho não existe no Korú. Voltar ao início",
+   "botoes": [
+    "Voltar ao início"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/manutencao": {
+   "st": 200,
+   "texto": "O Korú está em manutenção por alguns minutos. Estes textos continuam abertos O Livro Do começo Amara Conto de Origem Oruku Conto de Origem Beku Conto de Context",
+   "botoes": [
+    "O Livro\nDo começo",
+    "Amara\nConto de Origem",
+    "Oruku\nConto de Origem",
+    "Beku\nConto de Contexto",
+    "Obaru\nConto de Contexto"
+   ],
+   "slotImg": 2,
+   "spinner": 0
+  },
+  "/perguntas-ao-mundo": {
+   "st": 200,
+   "texto": "Perguntas ao mundo O que já perguntaram ao Akwu, e o que ele respondeu. Pergunte ao mundo Enviar Já perguntaram De onde vem a luz no Akwu? Como os Azuri tocam a",
+   "botoes": [
+    "Enviar",
+    "De onde vem a luz no Akwu?",
+    "Como os Azuri tocam alguém?",
+    "O que acontece quando alguém se dissolve no Bomi Veh?"
+   ],
+   "slotImg": 0,
+   "spinner": 0
+  },
+  "/entrar": {
+   "st": 200,
+   "texto": "ENTRAR É opcional: serve para guardar onde você parou, em qualquer aparelho. E-mail Senha Entrar Continuar com Google Criar conta Sobre a medição Contamos as le",
+   "botoes": [
+    "Entrar",
+    "Continuar com Google",
+    "Criar conta"
+   ],
+   "slotImg": 4,
+   "spinner": 0
+  },
+  "carregando": {
+   "skel": 0,
+   "spin": 0,
+   "final": "/livro/02"
+  }
+ }
+}

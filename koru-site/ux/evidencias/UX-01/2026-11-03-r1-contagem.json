@@ -1,0 +1,1181 @@
+[
+ {
+  "rota": "/",
+  "W": 390,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Começar pelo Mundo"
+  ],
+  "numeros": [
+   "Partes 00 a 08: a língua"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Começar pelo Mundo",
+   "Ouvir as regras",
+   "Ler",
+   "Ver os personagens",
+   "Começar a ler"
+  ],
+  "captura": "2026-11-03-r1-nova-390_.png"
+ },
+ {
+  "rota": "/livro/01",
+  "W": 390,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": true,
+  "rotulos": [
+   "Menu",
+   "Temiku",
+   "Rimba Ngozi",
+   "Bomi Veh",
+   "Sumário",
+   "Ouvir O que ela é"
+  ],
+  "captura": "2026-11-03-r1-nova-390_livro_01.png"
+ },
+ {
+  "rota": "/contos/amara",
+  "W": 390,
+  "estado": "nova",
+  "erro": "page.goto: net::ERR_ABORTED at http://localhost:3200/contos/amara\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200"
+ },
+ {
+  "rota": "/biblia/parte-01",
+  "W": 390,
+  "estado": "nova",
+  "controles": 7,
+  "controlesMain": 6,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Akwu",
+   "Ngurui",
+   "Ariku",
+   "Zoeji",
+   "Sumário",
+   "Ouvir Física · A Natur"
+  ],
+  "captura": "2026-11-03-r1-nova-390_biblia_parte-01.png"
+ },
+ {
+  "rota": "/mundo",
+  "W": 390,
+  "estado": "nova",
+  "erro": "page.goto: net::ERR_ABORTED at http://localhost:3200/mundo\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/mundo\""
+ },
+ {
+  "rota": "/personagens/temiku",
+  "W": 390,
+  "estado": "nova",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Ler o conto de Temiku"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Ler o conto de Temiku"
+  ],
+  "captura": "2026-11-03-r1-nova-390_personagens_temiku.png"
+ },
+ {
+  "rota": "/perguntas-ao-mundo",
+  "W": 390,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Enviar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Do que é feito o Bomi ",
+   "Enviar",
+   "De onde vem a luz no A",
+   "Como os Azuri tocam al",
+   "O que acontece quando "
+  ],
+  "captura": "2026-11-03-r1-nova-390_perguntas-ao-mundo.png"
+ },
+ {
+  "rota": "/entrar",
+  "W": 390,
+  "estado": "nova",
+  "controles": 5,
+  "controlesMain": 4,
+  "pretas": [
+   "Entrar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "INPUT",
+   "INPUT",
+   "Entrar",
+   "Continuar com Google"
+  ],
+  "captura": "2026-11-03-r1-nova-390_entrar.png"
+ },
+ {
+  "rota": "/manutencao",
+  "W": 390,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-390_manutencao.png"
+ },
+ {
+  "rota": "/nao-existe",
+  "W": 390,
+  "estado": "nova",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Voltar ao início"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Voltar ao início"
+  ],
+  "captura": "2026-11-03-r1-nova-390_nao-existe.png"
+ },
+ {
+  "rota": "/admin",
+  "W": 390,
+  "estado": "nova",
+  "controles": 11,
+  "controlesMain": 11,
+  "pretas": [
+   "Novo texto"
+  ],
+  "numeros": [
+   "No ar (34)",
+   "Capítulo 01",
+   "Capítulo 02",
+   "Capítulo 03",
+   "Capítulo 04"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Novo texto",
+   "Buscar pelo título",
+   "Todos",
+   "Contos",
+   "Livro",
+   "Bíblia",
+   "Opções: O que ela é",
+   "Opções: Manhãs",
+   "Opções: A cidade",
+   "Opções: A mentira sile",
+   "Opções: Entre o lilás "
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin.png"
+ },
+ {
+  "rota": "/admin/texto/novo",
+  "W": 390,
+  "estado": "nova",
+  "controles": 5,
+  "controlesMain": 5,
+  "pretas": [
+   "Criar rascunho"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "Conto",
+   "Capítulo",
+   "Bíblia",
+   "Criar rascunho"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_texto_novo.png"
+ },
+ {
+  "rota": "/admin/texto/livro/01",
+  "W": 390,
+  "estado": "nova",
+  "controles": 2,
+  "controlesMain": 2,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "Opções"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_texto_livro_01.png"
+ },
+ {
+  "rota": "/admin/leitoras",
+  "W": 390,
+  "estado": "nova",
+  "controles": 3,
+  "controlesMain": 3,
+  "pretas": [],
+  "numeros": [
+   "7 dias",
+   "30 dias",
+   "42",
+   "18",
+   "9",
+   "11"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Hoje",
+   "7 dias",
+   "30 dias"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_leitoras.png"
+ },
+ {
+  "rota": "/admin/arquivo",
+  "W": 390,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo.png"
+ },
+ {
+  "rota": "/admin/arquivo/banners",
+  "W": 390,
+  "estado": "nova",
+  "controles": 12,
+  "controlesMain": 12,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Abertur",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo_banners.png"
+ },
+ {
+  "rota": "/admin/arquivo/conversas",
+  "W": 390,
+  "estado": "nova",
+  "controles": 3,
+  "controlesMain": 3,
+  "pretas": [],
+  "numeros": [
+   "26 de out., 18:14",
+   "25 de out., 11:02",
+   "24 de out., 06:40"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Aprovar: De onde vem a",
+   "Aprovar: Como os Azuri",
+   "Aprovar: O que é o Bom"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo_conversas.png"
+ },
+ {
+  "rota": "/admin/arquivo/cadastros",
+  "W": 390,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo_cadastros.png"
+ },
+ {
+  "rota": "/admin/arquivo/configuracoes",
+  "W": 390,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 6,
+  "pretas": [],
+  "numeros": [
+   "Até 60 letras. Aparece n"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Site",
+   "INPUT",
+   "Abertura",
+   "Um mundo cuja física é",
+   "Enviar imagem: Imagem ",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo_configuracoes.png"
+ },
+ {
+  "rota": "/admin/arquivo/imagens",
+  "W": 390,
+  "estado": "nova",
+  "controles": 9,
+  "controlesMain": 9,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-390_admin_arquivo_imagens.png"
+ },
+ {
+  "rota": "/",
+  "W": 390,
+  "estado": "leu-mundo",
+  "erro": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ {
+  "rota": "/livro/01",
+  "W": 390,
+  "estado": "leu-mundo",
+  "erro": "page.goto: Timeout 180000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/livro/01\", waiting until \"l"
+ },
+ {
+  "rota": "/contos/amara",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": false,
+  "rotulos": [
+   "Menu",
+   "Rimba Ngozi",
+   "Ariku",
+   "Amara",
+   "Sumário",
+   "Ouvir Amara · Conto de"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_contos_amara.png"
+ },
+ {
+  "rota": "/biblia/parte-01",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 7,
+  "controlesMain": 6,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Akwu",
+   "Ngurui",
+   "Ariku",
+   "Zoeji",
+   "Sumário",
+   "Ouvir Física · A Natur"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_biblia_parte-01.png"
+ },
+ {
+  "rota": "/mundo",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 3,
+  "controlesMain": 2,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "INPUT",
+   "Sumário"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_mundo.png"
+ },
+ {
+  "rota": "/personagens/temiku",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Ler o conto de Temiku"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Ler o conto de Temiku"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_personagens_temiku.png"
+ },
+ {
+  "rota": "/perguntas-ao-mundo",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Enviar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Do que é feito o Bomi ",
+   "Enviar",
+   "De onde vem a luz no A",
+   "Como os Azuri tocam al",
+   "O que acontece quando "
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_perguntas-ao-mundo.png"
+ },
+ {
+  "rota": "/entrar",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 5,
+  "controlesMain": 4,
+  "pretas": [
+   "Entrar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "INPUT",
+   "INPUT",
+   "Entrar",
+   "Continuar com Google"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_entrar.png"
+ },
+ {
+  "rota": "/manutencao",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-leu-mundo-390_manutencao.png"
+ },
+ {
+  "rota": "/nao-existe",
+  "W": 390,
+  "estado": "leu-mundo",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Voltar ao início"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Menu",
+   "Voltar ao início"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-390_nao-existe.png"
+ },
+ {
+  "rota": "/",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Começar pelo Mundo"
+  ],
+  "numeros": [
+   "Partes 00 a 08: a língua"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Começar pelo Mundo",
+   "Ouvir as regras",
+   "Ler",
+   "Ver os personagens",
+   "Começar a ler"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_.png"
+ },
+ {
+  "rota": "/livro/01",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 9,
+  "controlesMain": 8,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": true,
+  "rotulos": [
+   "Buscar",
+   "Temiku",
+   "Rimba Ngozi",
+   "Bomi Veh",
+   "Ouvir O que ela é",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_livro_01.png"
+ },
+ {
+  "rota": "/contos/amara",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 8,
+  "controlesMain": 7,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": true,
+  "rotulos": [
+   "Buscar",
+   "Rimba Ngozi",
+   "Ariku",
+   "Ouvir Amara · Conto de",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_contos_amara.png"
+ },
+ {
+  "rota": "/biblia/parte-01",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 10,
+  "controlesMain": 9,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Akwu",
+   "Ngurui",
+   "Ariku",
+   "Zoeji",
+   "Ouvir Física · A Natur",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_biblia_parte-01.png"
+ },
+ {
+  "rota": "/mundo",
+  "W": 1440,
+  "estado": "nova",
+  "erro": "page.goto: net::ERR_ABORTED at http://localhost:3200/mundo\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/mundo\""
+ },
+ {
+  "rota": "/personagens/temiku",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Ler o conto de Temiku"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Ler o conto de Temiku"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_personagens_temiku.png"
+ },
+ {
+  "rota": "/perguntas-ao-mundo",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Enviar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Do que é feito o Bomi ",
+   "Enviar",
+   "De onde vem a luz no A",
+   "Como os Azuri tocam al",
+   "O que acontece quando "
+  ],
+  "captura": "2026-11-03-r1-nova-1440_perguntas-ao-mundo.png"
+ },
+ {
+  "rota": "/entrar",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 5,
+  "controlesMain": 4,
+  "pretas": [
+   "Entrar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "INPUT",
+   "INPUT",
+   "Entrar",
+   "Continuar com Google"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_entrar.png"
+ },
+ {
+  "rota": "/manutencao",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-1440_manutencao.png"
+ },
+ {
+  "rota": "/nao-existe",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Voltar ao início"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Voltar ao início"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_nao-existe.png"
+ },
+ {
+  "rota": "/admin",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 13,
+  "controlesMain": 13,
+  "pretas": [
+   "Novo texto"
+  ],
+  "numeros": [
+   "No ar (34)",
+   "Capítulo 01",
+   "Capítulo 02",
+   "Capítulo 03",
+   "Capítulo 04",
+   "Capítulo 05",
+   "Capítulo 06"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Novo texto",
+   "Buscar pelo título",
+   "Todos",
+   "Contos",
+   "Livro",
+   "Bíblia",
+   "Opções: O que ela é",
+   "Opções: Manhãs",
+   "Opções: A cidade",
+   "Opções: A mentira sile",
+   "Opções: Entre o lilás ",
+   "Opções: O que a flores",
+   "Opções: O projeto do f"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin.png"
+ },
+ {
+  "rota": "/admin/texto/novo",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 5,
+  "controlesMain": 5,
+  "pretas": [
+   "Criar rascunho"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "Conto",
+   "Capítulo",
+   "Bíblia",
+   "Criar rascunho"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_texto_novo.png"
+ },
+ {
+  "rota": "/admin/texto/livro/01",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 13,
+  "controlesMain": 13,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "Desfazer",
+   "Refazer",
+   "Estilo do parágrafo",
+   "Negrito",
+   "Sublinhado",
+   "Link",
+   "Alinhamento",
+   "Lista com marcadores",
+   "Lista numerada",
+   "Citação",
+   "Mais ferramentas",
+   "Opções"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_texto_livro_01.png"
+ },
+ {
+  "rota": "/admin/leitoras",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 3,
+  "controlesMain": 3,
+  "pretas": [],
+  "numeros": [
+   "7 dias",
+   "30 dias",
+   "42",
+   "18",
+   "9",
+   "11",
+   "21",
+   "12",
+   "5"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Hoje",
+   "7 dias",
+   "30 dias"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_leitoras.png"
+ },
+ {
+  "rota": "/admin/arquivo",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo.png"
+ },
+ {
+  "rota": "/admin/arquivo/banners",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 18,
+  "controlesMain": 18,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Cartão ",
+   "INPUT",
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Abertur",
+   "INPUT",
+   "Enviar imagem: Tela de",
+   "INPUT",
+   "Enviar imagem: Aviso d",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo_banners.png"
+ },
+ {
+  "rota": "/admin/arquivo/conversas",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 3,
+  "controlesMain": 3,
+  "pretas": [],
+  "numeros": [
+   "26 de out., 18:14",
+   "25 de out., 11:02",
+   "24 de out., 06:40"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Aprovar: De onde vem a",
+   "Aprovar: Como os Azuri",
+   "Aprovar: O que é o Bom"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo_conversas.png"
+ },
+ {
+  "rota": "/admin/arquivo/cadastros",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo_cadastros.png"
+ },
+ {
+  "rota": "/admin/arquivo/configuracoes",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 6,
+  "controlesMain": 6,
+  "pretas": [],
+  "numeros": [
+   "Até 60 letras. Aparece n"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Site",
+   "INPUT",
+   "Abertura",
+   "Um mundo cuja física é",
+   "Enviar imagem: Imagem ",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo_configuracoes.png"
+ },
+ {
+  "rota": "/admin/arquivo/imagens",
+  "W": 1440,
+  "estado": "nova",
+  "controles": 12,
+  "controlesMain": 12,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT"
+  ],
+  "captura": "2026-11-03-r1-nova-1440_admin_arquivo_imagens.png"
+ },
+ {
+  "rota": "/",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Começar pelo Mundo"
+  ],
+  "numeros": [
+   "Partes 00 a 08: a língua"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Começar pelo Mundo",
+   "Ouvir as regras",
+   "Ler",
+   "Ver os personagens",
+   "Começar a ler"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_.png"
+ },
+ {
+  "rota": "/livro/01",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 9,
+  "controlesMain": 8,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": false,
+  "rotulos": [
+   "Buscar",
+   "Temiku",
+   "Rimba Ngozi",
+   "Bomi Veh",
+   "Ouvir O que ela é",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_livro_01.png"
+ },
+ {
+  "rota": "/contos/amara",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 8,
+  "controlesMain": 7,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": false,
+  "rotulos": [
+   "Buscar",
+   "Rimba Ngozi",
+   "Ariku",
+   "Ouvir Amara · Conto de",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_contos_amara.png"
+ },
+ {
+  "rota": "/biblia/parte-01",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 10,
+  "controlesMain": 9,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Akwu",
+   "Ngurui",
+   "Ariku",
+   "Zoeji",
+   "Ouvir Física · A Natur",
+   "Ouvir daqui",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_biblia_parte-01.png"
+ },
+ {
+  "rota": "/mundo",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 5,
+  "controlesMain": 4,
+  "pretas": [],
+  "numeros": [
+   "As 13 regras"
+  ],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "INPUT",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_mundo.png"
+ },
+ {
+  "rota": "/personagens/temiku",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Ler o conto de Temiku"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Ler o conto de Temiku"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_personagens_temiku.png"
+ },
+ {
+  "rota": "/perguntas-ao-mundo",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 6,
+  "controlesMain": 5,
+  "pretas": [
+   "Enviar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Do que é feito o Bomi ",
+   "Enviar",
+   "De onde vem a luz no A",
+   "Como os Azuri tocam al",
+   "O que acontece quando "
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_perguntas-ao-mundo.png"
+ },
+ {
+  "rota": "/entrar",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 5,
+  "controlesMain": 4,
+  "pretas": [
+   "Entrar"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "INPUT",
+   "INPUT",
+   "Entrar",
+   "Continuar com Google"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_entrar.png"
+ },
+ {
+  "rota": "/manutencao",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 0,
+  "controlesMain": 0,
+  "pretas": [],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [],
+  "captura": "2026-11-03-r1-leu-mundo-1440_manutencao.png"
+ },
+ {
+  "rota": "/nao-existe",
+  "W": 1440,
+  "estado": "leu-mundo",
+  "controles": 2,
+  "controlesMain": 1,
+  "pretas": [
+   "Voltar ao início"
+  ],
+  "numeros": [],
+  "destrutivas": [],
+  "dicaMundoVisivel": null,
+  "rotulos": [
+   "Buscar",
+   "Voltar ao início"
+  ],
+  "captura": "2026-11-03-r1-leu-mundo-1440_nao-existe.png"
+ }
+]

@@ -1,0 +1,21 @@
+// R6 revisor R4: depois de ouvir (T4), o painel "Tamanho da letra" ainda abre a 1440? E para onde vai o foco ao tocar Ouvir?
+import { chromium } from "playwright"
+const base = process.env.BASE ?? "http://localhost:3000"
+const b = await chromium.launch({ channel: "chrome" })
+const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } })
+let p = await ctx.newPage()
+await p.goto(base + "/livro/01", { waitUntil: "networkidle", timeout: 240000 }); await p.waitForTimeout(600)
+await p.getByRole("button", { name: /^Ouvir/ }).first().focus(); await p.keyboard.press("Enter"); await p.waitForTimeout(1500)
+console.log("foco após Ouvir:", await p.evaluate(() => document.activeElement.tagName + " " + (document.activeElement.getAttribute("aria-label") || "").slice(0, 40)))
+console.log("botões barra:", await p.evaluate(() => [...document.querySelectorAll("button")].filter((x) => x.checkVisibility() && x.getBoundingClientRect().top > innerHeight - 140).map((x) => (x.getAttribute("aria-label") || x.textContent).trim().slice(0, 30))))
+await p.screenshot({ path: "../ux/evidencias/R6/A11Y-12/t4-apos-ouvir-1440.png" })
+console.log("localStorage:", await p.evaluate(() => Object.keys(localStorage)))
+await p.close()
+p = await ctx.newPage()
+await p.goto(base + "/livro/01", { waitUntil: "networkidle", timeout: 240000 }); await p.waitForTimeout(800)
+const tam = p.getByRole("button", { name: "Tamanho da letra e outras ações" })
+console.log("Tamanho count", await tam.count(), "visível", await tam.first().isVisible())
+await tam.first().focus(); await p.keyboard.press("Enter"); await p.waitForTimeout(900)
+console.log("dialogs:", await p.locator("[role=dialog]:visible").count(), "foco:", await p.evaluate(() => document.activeElement.tagName + " " + (document.activeElement.getAttribute("aria-label") || document.activeElement.textContent).slice(0, 40)))
+await p.screenshot({ path: "../ux/evidencias/R6/A11Y-12/t5-apos-t4-1440.png" })
+await b.close()

@@ -1,0 +1,72 @@
+{
+ "data": "2026-11-24T18:51:20.230Z",
+ "rodada": "R6 revisor R3 r1",
+ "res": {
+  "390": {
+   "estados": [
+    "Instagram: Manual",
+    "Substack: Manual",
+    "Newsletter própria: Não ligado",
+    "WhatsApp e outros links: Manual"
+   ],
+   "termos": {
+    "1080": 1,
+    "link marcado": 5,
+    "feed": 5,
+    "story": 4,
+    "post": 6,
+    "bio": 2,
+    "criador": 1,
+    "comercial": 2,
+    "aplicativo": 1,
+    "meta": 1,
+    "chave de acesso": 3,
+    "servidor": 2,
+    "api": 1,
+    "buttondown": 1,
+    "kit": 1,
+    "prévia": 2,
+    "threads": 2,
+    "x": 2,
+    "utm_source": 3,
+    "utm_medium": 3,
+    "utm_campaign": 3,
+    "utm_content": 3
+   },
+   "altura": 6299
+  },
+  "1440": {
+   "estados": [
+    "Instagram: Manual",
+    "Substack: Manual",
+    "Newsletter própria: Não ligado",
+    "WhatsApp e outros links: Manual"
+   ],
+   "termos": {
+    "1080": 1,
+    "link marcado": 5,
+    "feed": 5,
+    "story": 4,
+    "post": 6,
+    "bio": 2,
+    "criador": 1,
+    "comercial": 2,
+    "aplicativo": 1,
+    "meta": 1,
+    "chave de acesso": 3,
+    "servidor": 2,
+    "api": 1,
+    "buttondown": 1,
+    "kit": 1,
+    "prévia": 2,
+    "threads": 2,
+    "x": 2,
+    "utm_source": 3,
+    "utm_medium": 3,
+    "utm_campaign": 3,
+    "utm_content": 3
+   },
+   "altura": 4790
+  }
+ }
+}

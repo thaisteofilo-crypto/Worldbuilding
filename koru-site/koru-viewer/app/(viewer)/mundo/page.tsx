@@ -1,36 +1,43 @@
 import * as React from "react"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowRightIcon, CaretDownIcon } from "@phosphor-icons/react/dist/ssr"
+import { ArrowRightIcon, MagnifyingGlassIcon } from "@phosphor-icons/react/dist/ssr"
 
+import type { Obra } from "@/lib/contracts"
 import { CATALOGO, MUNDO } from "@/lib/navigation"
 import { characterOrder } from "@/lib/characters"
 import { getSiteContent } from "@/lib/site-content"
 import { getPublishConfig, isPublic } from "@/lib/document-publish"
 import { getPublicados } from "@/lib/data/catalog"
 import { readMarkdownFresh } from "@/lib/content"
-import { BuscaCampo } from "@/components/busca/busca-campo"
+import { BuscaTardia } from "@/components/busca/busca-tardia"
 import { CharacterDot } from "@/components/koru/character-dot"
-import { slugify } from "@/components/koru/content-utils"
-import { IlustracaoSlot } from "@/components/koru/ilustracao-slot"
-import { LeituraShell, type ItemSumario } from "@/components/leitura"
-import { RotuloCapitulo } from "@/components/leitura/rotulo-capitulo"
+import { Button } from "@/components/ui/button"
+import { FimDeTexto, LeituraShell, type ItemSumario } from "@/components/leitura"
+import { RotuloCapitulo, SubtituloSecao } from "@/components/leitura/rotulo-capitulo"
 import { FICHAS } from "@/components/lore/fichas"
 import { EstadoVazio } from "@/components/ui/estado-vazio"
 import { getImagem } from "@/lib/data/images"
-import { MarcarMundoVisto } from "@/components/mundo/dica-mundo"
+import { MarcarMundoVisto } from "@/components/mundo/marcar-mundo-visto"
+import leitura from "@/components/leitura/leitura.module.css"
+import { lerLinksCanais } from "@/lib/social/canais"
 
 /*
- * Porta "Mundo" = entrada da Bíblia, lida como um conto (LeituraShell: coluna
- * .corpo + painel à direita, sheet no mobile). Ordem:
- * 1) por onde começar, 2) as 13 regras (lidas de biblia/parte-06-regras.md,
- * sem texto novo), 3) índice de personagens e partes, 4) chamada para Livro e
- * Contos. Tudo alinhado à esquerda.
+ * Mundo = porta de entrada da Bíblia (R6, FLX-01, HIE-01..03). A MESMA página
+ * de leitura do livro, dos contos e das partes (LeituraShell + FimDeTexto):
+ * rótulo + título + 1 lede, nenhuma imagem acima do título, o mesmo painel.
+ * Ordem por importância:
+ * 1) Por onde começar: a Bíblia em ordem, agrupada (12 partes > 7: grupos
+ *    com rótulo, HIE-02), a 1ª parte no ar como a ação principal da tela;
+ *    a busca logo depois, para quem vem consultar;
+ * 2) Personagens, agrupados por espécie (fichas a 1 toque, MUN-01);
+ * 3) As 13 regras (lidas de biblia/parte-06-regras.md, sem texto novo).
+ * O fim leva à 1ª parte da Bíblia (proximoPasso).
  */
 
 export const metadata: Metadata = {
-  title: "Mundo",
-  description: "As regras do mundo, como ele funciona e por onde seguir para o livro e os contos.",
+  title: "Bíblia do Mundo",
+  description: "A Bíblia do Mundo de Korú: por onde começar, quem habita o Akwu e os 13 acordos com o mundo.",
 }
 
 interface Campo {
@@ -78,9 +85,16 @@ function lerRegras(md: string): { abertura: string; regras: Regra[] } {
   return { abertura, regras }
 }
 
-const ORDEM_LEITURA = ["biblia/parte-01", "biblia/parte-03"] as const
+/** A Bíblia em grupos de leitura (HIE-02: nenhuma lista com mais de 7 itens solta). */
+const GRUPOS_BIBLIA: { titulo: string; slugs: string[] }[] = [
+  { titulo: "Fundamentos", slugs: ["biblia/manifesto", "biblia/parte-00", "biblia/parte-01"] },
+  { titulo: "O mundo e quem o habita", slugs: ["biblia/parte-02", "biblia/parte-03", "biblia/parte-04", "biblia/parte-05"] },
+  { titulo: "Como se vive", slugs: ["biblia/parte-06", "biblia/parte-07", "biblia/parte-08"] },
+  { titulo: "Para consultar", slugs: ["biblia/glossario-de-koru", "biblia/glossario-de-lugares"] },
+]
 
 const LINK = "underline underline-offset-4"
+const LEDE_PADRAO = "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo."
 
 /**
  * HEU-02: mock do estado vazio (nada publicado), só fora de produção. Usado
@@ -91,8 +105,18 @@ function mockVazio(): boolean {
   return process.env.NODE_ENV !== "production" && process.env.KORU_MOCK_MUNDO_VAZIO === "1"
 }
 
+/** Personagens por espécie: Onkweri juntos; as origens únicas num grupo só. */
+function porEspecie(slugs: readonly string[]): { titulo: string; slugs: string[] }[] {
+  const onkweri = slugs.filter((s) => FICHAS[s as keyof typeof FICHAS].especie.startsWith("Onkweri"))
+  const outros = slugs.filter((s) => !onkweri.includes(s))
+  return [
+    { titulo: "Onkweri", slugs: onkweri },
+    { titulo: "Outras origens", slugs: outros },
+  ].filter((g) => g.slugs.length > 0)
+}
+
 export default async function MundoPage() {
-  const [siteContent, publicadosReais] = await Promise.all([getSiteContent(), getPublicados()])
+  const [siteContent, publicadosReais, { substack }] = await Promise.all([getSiteContent(), getPublicados(), lerLinksCanais()])
   const publicados: ReadonlySet<string> = mockVazio() ? new Set() : publicadosReais
   const personagens = mockVazio()
     ? []
@@ -103,69 +127,40 @@ export default async function MundoPage() {
   const { abertura, regras } = temRegras
     ? lerRegras((await readMarkdownFresh("biblia/parte-06-regras.md")).content)
     : { abertura: "", regras: [] }
-  const ordem = ORDEM_LEITURA.map((slug) => CATALOGO.biblia.find((o) => o.slug === slug)).filter(
-    (o): o is NonNullable<typeof o> => Boolean(o && publicados.has(o.slug))
-  )
 
-  const rotuloRegra = (r: Regra) => `${r.numero}. ${r.titulo}`
+  const grupos = GRUPOS_BIBLIA.map((g) => ({
+    titulo: g.titulo,
+    obras: g.slugs.map((s) => biblia.find((o) => o.slug === s)).filter((o): o is Obra => Boolean(o)),
+  })).filter((g) => g.obras.length > 0)
+  // Parte publicada fora dos grupos (nova no catálogo) não some: vai para o fim.
+  const agrupadas = new Set(GRUPOS_BIBLIA.flatMap((g) => g.slugs))
+  const soltas = biblia.filter((o) => !agrupadas.has(o.slug))
+  if (soltas.length) grupos.push({ titulo: "Outras partes", obras: soltas })
+  const primeira = biblia[0]
+
   // HEU-02: nada publicado ainda (sem regras, personagens nem bíblia).
   const vazio = regras.length === 0 && personagens.length === 0 && biblia.length === 0
   const imagemVazio = vazio ? await getImagem("slot-vazio", "home") : null
   const sumario: ItemSumario[] = [
-    ...(vazio ? [] : [{ id: slugify("Por onde começar"), titulo: "Por onde começar" }]),
-    // MUN-03 (≤ 32 focáveis): as 13 regras viram 1 entrada só no sumário.
-    ...(regras.length ? [{ id: "regras", titulo: "As 13 regras" }] : []),
+    ...(biblia.length ? [{ id: "por-onde-comecar", titulo: "Por onde começar" }] : []),
     ...(personagens.length ? [{ id: "personagens", titulo: "Personagens" }] : []),
-    ...(biblia.length ? [{ id: "biblia", titulo: "Bíblia" }] : []),
+    // MUN-03 (≤ 32 focáveis): as 13 regras viram 1 entrada só no sumário.
+    ...(regras.length ? [{ id: "as-13-regras", titulo: "As 13 regras" }] : []),
   ]
 
   return (
     <LeituraShell
       obra={MUNDO}
-      titulo="Mundo"
-      subtitulo={abertura || "Quem habita o Akwu, como ele funciona e o que já foi visto lá."}
+      titulo={MUNDO.titulo}
+      lede={LEDE_PADRAO}
       sumario={sumario}
-      capa={false}
-      fim={
-        vazio ? undefined : (
-        <section aria-labelledby="seguir-titulo" data-slot="fim-de-texto" className="mt-36">
-          <div className="site-container">
-            <div aria-hidden="true" className="mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
-          </div>
-          <div className="border-t border-mist-200 bg-mist-100 py-12 lg:py-16">
-            <div className="site-container flex flex-col items-start gap-6">
-              <p id="seguir-titulo" className="font-serif text-[1.5rem] leading-[1.5625rem] lg:text-[1.75rem] lg:leading-[1.875rem]">
-                Com as regras lidas, siga para a história.
-              </p>
-              <div className="flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row">
-                <Link
-                  href="/livro/01"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 font-sans text-ui font-medium text-paper transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
-                >
-                  Ler o Livro
-                  <ArrowRightIcon aria-hidden="true" className="size-4" />
-                </Link>
-                <Link
-                  href="/contos/amara"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 font-sans text-ui font-medium transition-transform duration-150 ease-[ease] hover:-translate-y-[5px]"
-                >
-                  Ler os Contos
-                  <ArrowRightIcon aria-hidden="true" className="size-4" />
-                </Link>
-              </div>
-              <Link href="/perguntas-ao-mundo" className="inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4">
-                Perguntas ao mundo
-              </Link>
-            </div>
-          </div>
-        </section>
-        )
-      }
+      fim={vazio ? undefined : <FimDeTexto obra={MUNDO} publicados={publicados} substack={substack} />}
     >
       <MarcarMundoVisto />
       {/* HEU-02: no vazio, só a ilustração em traço, 1 frase e 1 ação. */}
       {vazio ? (
-        <EstadoVazio imagem={imagemVazio}
+        <EstadoVazio
+          imagem={imagemVazio}
           className="items-start text-left"
           frase="O mundo ainda está sendo escrito. Comece pelo Livro."
           acao={
@@ -176,88 +171,96 @@ export default async function MundoPage() {
         />
       ) : (
         <>
-      <div className="mb-16 flex flex-col items-start gap-6">
-        <IlustracaoSlot nome="mundo" alt="" prioridade className="max-w-[400px]" />
-        <div className="w-full">
-          <BuscaCampo rotulo="Buscar no Mundo" />
-        </div>
-      </div>
-
-      <RotuloCapitulo>Por onde começar</RotuloCapitulo>
-      {/* Texto corrido, sem links: os destinos estão logo abaixo (regras, lista
-          da Bíblia) e no fim da página (Livro, Contos). Mantém /mundo em ≤ 32
-          focáveis (MUN-03). */}
-      <ol className="mb-[1lh] list-none space-y-1 pl-0">
-        <li>1. As 13 regras, logo abaixo.</li>
-        {ordem.map((o, i) => (
-          <li key={o.slug}>
-            {i + 2}. {o.titulo}, na lista da Bíblia.
-          </li>
-        ))}
-        <li>{ordem.length + 2}. Depois, o Livro ou os Contos, no fim da página.</li>
-      </ol>
-
-      {regras.length > 0 && (
-        <div id="regras" className="scroll-mt-[calc(var(--header-h)+21px)] [&_h2]:mt-20">
-          {regras.map((r) => (
-            <React.Fragment key={r.numero}>
-              <RotuloCapitulo>{rotuloRegra(r)}</RotuloCapitulo>
-              {r.campos.map((c) => (
-                <p key={c.rotulo} className="mb-[1lh]">
-                  <strong className="font-semibold">{c.rotulo}:</strong> {c.texto}
-                </p>
+          {biblia.length > 0 && (
+            <section id="biblia" aria-labelledby="por-onde-comecar" className="scroll-mt-[calc(var(--header-h)+21px)]">
+              {/* HIE-01: a 1ª seção continua logo depois do cabeçalho (o rótulo e o
+                  lede já dizem o que é): o título fica para o leitor de tela e o
+                  sumário, e a 1ª tela tem 3 degraus (título, texto, ação). */}
+              <h2 id="por-onde-comecar" className={`${leitura.secao} sr-only`}>
+                Por onde começar
+              </h2>
+              <p>A Bíblia explica como Korú funciona. Leia na ordem: cada parte termina indicando a próxima.</p>
+              {grupos.map((g) => (
+                <React.Fragment key={g.titulo}>
+                  <SubtituloSecao>{g.titulo}</SubtituloSecao>
+                  <ol className="list-none pl-0">
+                    {g.obras.map((o) =>
+                      o === primeira ? (
+                        <li key={o.slug} className="pb-2">
+                          {/* A ação principal da tela: começar pela 1ª parte, dentro da própria lista (sem link repetido). */}
+                          {/* UI-02: a pílula primária como ela é (sem ajuste por classe); o rótulo
+                              curto ("Começar: Manifesto") cabe numa linha até em 320px. */}
+                          <Button asChild>
+                            <Link href={o.href}>
+                              Começar: {o.titulo.split(" · ")[0]}
+                              <ArrowRightIcon aria-hidden="true" className="size-4" />
+                            </Link>
+                          </Button>
+                        </li>
+                      ) : (
+                        <li key={o.slug}>
+                          <Link href={o.href} className={`${LINK} inline-flex min-h-11 items-center`}>
+                            {o.titulo}
+                          </Link>
+                        </li>
+                      )
+                    )}
+                  </ol>
+                </React.Fragment>
               ))}
-            </React.Fragment>
-          ))}
-          <p className="mb-[1lh]">
-            <Link href="/biblia/parte-06" className={LINK}>
-              Ler a parte completa, com a mecânica do toque de eleição
-            </Link>
-          </p>
-        </div>
-      )}
+              <SubtituloSecao>Procurar um termo</SubtituloSecao>
+              <BuscaTardia rotulo="Buscar no Mundo" icone={<MagnifyingGlassIcon className="size-5" />} />
+            </section>
+          )}
 
-      {personagens.length > 0 && (
-        <>
-          <RotuloCapitulo>Personagens</RotuloCapitulo>
-          <ul className="mb-[1lh] space-y-1">
-            {personagens.map((slug) => {
-              const f = FICHAS[slug]
-              return (
-                <li key={slug}>
-                  <Link href={`/personagens/${slug}`} className="inline-flex min-h-11 items-center gap-3">
-                    <CharacterDot personagem={slug} label={f.nome} decorativa />
-                    <span className={LINK}>{f.nome}</span>
-                    <span>{f.especie.split(".")[0]}</span>
-                  </Link>
-                </li>
-              )
-            })}
-          </ul>
-        </>
-      )}
-
-      {biblia.length > 0 && (
-        <>
-          <RotuloCapitulo>Bíblia</RotuloCapitulo>
-          {/* As partes em ordem, recolhidas num só controle (1 focável fechado). */}
-          <details className="group mb-[1lh] [&:not([open])>ol]:hidden">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-sans text-ui font-medium underline underline-offset-4 [&::-webkit-details-marker]:hidden">
-              Ver as partes da Bíblia, em ordem
-              <CaretDownIcon aria-hidden="true" className="size-4 transition-transform group-open:rotate-180" />
-            </summary>
-            <ol className="mt-2 list-none space-y-1 pl-0">
-              {biblia.map((o) => (
-                <li key={o.slug}>
-                  <Link href={o.href} className={`${LINK} inline-flex min-h-11 items-center`}>
-                    {o.titulo}
-                  </Link>
-                </li>
+          {personagens.length > 0 && (
+            <section aria-labelledby="personagens" className="scroll-mt-[calc(var(--header-h)+21px)]">
+              <RotuloCapitulo id="personagens">Personagens</RotuloCapitulo>
+              {porEspecie(personagens).map((g) => (
+                <React.Fragment key={g.titulo}>
+                  <SubtituloSecao>{g.titulo}</SubtituloSecao>
+                  <ul className="flex list-none flex-wrap gap-2 pl-0">
+                    {g.slugs.map((slug) => {
+                      const ficha = FICHAS[slug as keyof typeof FICHAS]
+                      return (
+                        <li key={slug}>
+                          <Button asChild variant="secundaria" size="compacto" className="font-normal">
+                            <Link href={`/personagens/${slug}`}>
+                              <CharacterDot personagem={slug} label={ficha.nome} decorativa />
+                              {ficha.nome}
+                            </Link>
+                          </Button>
+                        </li>
+                      )
+                    })}
+                  </ul>
+                </React.Fragment>
               ))}
-            </ol>
-          </details>
-        </>
-      )}
+            </section>
+          )}
+
+          {regras.length > 0 && (
+            <section id="regras" aria-labelledby="as-13-regras" className="scroll-mt-[calc(var(--header-h)+21px)]">
+              <RotuloCapitulo id="as-13-regras">As 13 regras</RotuloCapitulo>
+              {abertura && <p>{abertura}</p>}
+              {regras.map((r) => (
+                <React.Fragment key={r.numero}>
+                  <SubtituloSecao>{`Regra ${r.numero}, ${r.titulo}`}</SubtituloSecao>
+                  {r.campos.map((c) => (
+                    <p key={c.rotulo}>
+                      <strong className="font-semibold">{c.rotulo}:</strong> {c.texto}
+                    </p>
+                  ))}
+                </React.Fragment>
+              ))}
+              <p>
+                {/* Link sozinho na linha (fora do texto corrido): alvo ≥ 44px (RESP-02). */}
+                <Link href="/biblia/parte-06" className={`${LINK} inline-flex min-h-11 items-center`}>
+                  Ler a parte completa, com a mecânica do toque de eleição
+                </Link>
+              </p>
+            </section>
+          )}
         </>
       )}
     </LeituraShell>

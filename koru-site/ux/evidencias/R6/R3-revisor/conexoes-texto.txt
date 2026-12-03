@@ -1,0 +1,173 @@
+Conexões
+
+Por onde o Korú sai do site: o estado de cada canal e o que dá para fazer hoje.
+
+Estado dos canais
+
+Ligado: funciona sozinho. Manual: o site prepara, você posta. Não ligado: ainda não existe. Toque num canal para ver o passo a passo.
+
+Instagram
+Você posta; o site gera a peça pronta e o link marcado.
+Manual
+O que faz
+
+Gera a imagem de cada obra nos tamanhos do feed, do story e do link, com a frase do texto, e uma legenda com link marcado. O link marcado é o endereço da obra com uma etiqueta no fim que diz “veio do Instagram”: é assim que Leitoras sabe quantas pessoas chegaram por lá.
+
+O que você precisa ter
+Uma conta no Instagram. Para postar à mão, a conta pessoal já serve.
+Endereço do seu perfil no site (falta): sem ele, o link do rodapé fica escondido.
+Endereço do seu perfil no Instagram
+Salvar endereço
+Passo a passo
+Em “Divulgar uma obra”, nesta tela, escolha a obra.
+Toque em “Copiar peça”: a imagem e a legenda vão juntas.
+No Instagram, crie o post e cole a imagem e a legenda.
+Copie o link para o Instagram e ponha na bio ou na figurinha de link do story.
+Gerar a peça de uma obra
+Postar sozinho no Instagram: não disponível
+
+O site não posta no Instagram por você. Para isso seria preciso:
+
+Conta profissional no Instagram (Criador ou Comercial). Story automático só funciona na Comercial.
+Registrar um aplicativo no painel da Meta (empresa dona do Instagram) e pedir a permissão de publicar conteúdo.
+Uma chave de acesso guardada só no servidor. Chave de acesso é a senha que deixa um programa falar com outro; esse caminho entre programas se chama API.
+Desenvolvimento no site para enviar a imagem e a legenda. O Instagram limita a cerca de 50 posts por dia.
+Substack
+Você cola; o site prepara o texto limpo e o link marcado.
+Manual
+O que faz
+
+Copia o texto inteiro de uma obra sem a marcação do site, com um link no fim marcado como “veio do Substack”. Quando o endereço da publicação está configurado, o site também convida as leitoras a acompanhar você no Substack.
+
+O que você precisa ter
+Uma publicação no Substack (é gratuita).
+Endereço da publicação no site (falta): sem ele, o convite para o Substack fica escondido.
+Endereço da sua publicação no Substack
+Salvar endereço
+Passo a passo
+Em “Divulgar uma obra”, escolha a obra.
+Toque em “Copiar para o Substack”.
+No Substack, abra um post novo, escreva o título e cole o texto no corpo.
+Publique ou agende por lá.
+Copiar uma obra para o Substack
+Publicar sozinho no Substack: não disponível
+
+O Substack não oferece um jeito oficial de outro site publicar por você. Ferramentas não oficiais pedem a sua senha e podem bloquear a conta, por isso não usamos. O que daria para fazer no futuro:
+
+Ler o feed da sua publicação (a lista pública dos últimos posts, que o Substack mantém em seu-endereço/feed) para mostrar aqui o que já saiu lá.
+Pôr no site o formulário de inscrição do próprio Substack.
+Newsletter própria
+Não existe hoje. O Substack já faz o papel de newsletter.
+Não ligado
+O que faz
+
+Mandaria e-mails do próprio site para quem pedisse para receber. Hoje o site não manda e-mail nenhum para as leitoras.
+
+O que você precisa ter
+Um serviço de envio de e-mails (por exemplo Buttondown ou Kit).
+A autorização de cada leitora: uma caixa “quero receber” com a explicação do que ela vai receber.
+Passo a passo
+Por enquanto, use o Substack como newsletter.
+As contas criadas no site não servem de lista de e-mails: essas leitoras não autorizaram receber mensagens.
+Para ligar: o que seria preciso
+
+Ligar uma newsletter própria pede desenvolvimento no site:
+
+Formulário de inscrição com a autorização explícita da leitora e um jeito fácil de sair da lista.
+Conectar o formulário ao serviço de e-mails escolhido, com a chave de acesso guardada só no servidor.
+WhatsApp e outros links
+Você compartilha; a prévia com a capa aparece sozinha.
+Manual
+O que faz
+
+Qualquer link do site colado no WhatsApp, no Threads ou no X mostra uma prévia com a capa da obra (isso é automático). O link marcado diz em Leitoras de qual rede veio a visita.
+
+O que você precisa ter
+Nada além do app onde você vai compartilhar.
+Passo a passo
+Em “Divulgar uma obra”, escolha a obra.
+Em “Rede do link”, escolha a rede.
+Toque em “Copiar link” e cole na conversa ou no post.
+Copiar o link de uma obra
+Mandar sozinho: não disponível
+
+O site não envia mensagens. O compartilhamento é sempre feito por você, no app.
+
+Divulgar uma obra
+
+Manifesto
+
+Manifesto
+Feed, 1080 × 1350
+Copiar peça
+Baixar feed, story e link
+Rede do link
+Instagram
+WhatsApp
+Threads
+X
+Copiar link para Instagram
+
+http://localhost:3000/biblia/manifesto?utm_source=instagram&utm_medium=social&utm_campaign=biblia-manifesto&utm_content=post
+
+Ver a legenda e o texto alternativo
+Legenda
+Somos o que carregamos.
+
+Manifesto. Leia no site do Korú (link na bio):
+
+http://localhost:3000/biblia/manifesto?utm_source=instagram&utm_medium=social&utm_campaign=biblia-manifesto&utm_content=post
+Texto alternativo
+Korú, bíblia: “Manifesto”. Ao lado, grafismo em faixas e degradê de areia-escura e marrom sobre fundo claro, com grão. Frase: “Somos o que carregamos.”
+Levar para o Substack
+Copiar para o Substack
+Copiar só o link
+
+Copia o texto inteiro, sem a marcação do site, com o link no fim. No Substack: título “Manifesto”; cole o resto no corpo do post.
+
+http://localhost:3000/biblia/manifesto?utm_source=substack&utm_medium=newsletter&utm_campaign=biblia-manifesto&utm_content=substack
+
+Escolher outra obra
+
+Bíblia do Mundo
+
+Manifesto
+Introdução · A Língua de Korú
+Física · A Natureza do Akwu
+Geografia · Ikwe e seus Lugares
+Ecossistema · O Ciclo da Memória
+Criaturas · Os Seres de Korú
+Personagens · Quem Habita
+Regras · Os 13 Acordos
+Cultura · Como se Vive
+Linha do Tempo · As Seis Eras
+Glossário de Korú
+Glossário de Lugares
+
+Contos
+
+Amara · Conto de Origem
+Oruku · Conto de Origem
+Beku · Conto de Contexto
+Obaru · Conto de Contexto
+Kemdi · Conto de Contexto
+Temi · Conto de Contexto
+Orike · Conto Especial
+Temiku · Conto de Origem
+Kairo · Conto de Origem
+
+Livro
+
+O que ela é
+Manhãs
+A cidade
+A mentira silenciosa
+Entre o lilás e o cinza
+O que a floresta guarda
+O projeto do fim do luto
+A chuva
+O limiar como morada
+A noite antes
+O que ela paga
+O retorno
+Epílogo

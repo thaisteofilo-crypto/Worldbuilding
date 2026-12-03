@@ -4,7 +4,7 @@ import { ArrowLeftIcon } from "@phosphor-icons/react/dist/ssr"
 /*
  * "Voltar" do admin (ADMIN-UX): uma só forma em todas as telas internas,
  * com a seta do Phosphor (nada de "←" digitado) e o mesmo nome da porta
- * da navegação ("Início", "Leitoras", "Arquivo"), para a autora reconhecer
+ * da navegação ("Escrever", "Leitoras", "Arquivo"), para a autora reconhecer
  * para onde vai. Alvo de 44px.
  */
 export function Voltar({ href, children }: { href: string; children: React.ReactNode }) {

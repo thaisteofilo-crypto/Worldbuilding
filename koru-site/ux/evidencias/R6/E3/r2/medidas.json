@@ -1,0 +1,503 @@
+{
+  "home-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 21/20 | 15",
+    "focal": "40px \"Korú\" y=94",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      12,
+      15,
+      20,
+      21,
+      28,
+      40
+    ],
+    "erros": []
+  },
+  "mundo-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 21/20/18 | 15",
+    "focal": "40px \"Bíblia do Mundo\" y=131",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      12,
+      15,
+      18,
+      20,
+      21,
+      28,
+      40
+    ],
+    "erros": []
+  },
+  "personagens_amara-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 20/18 | 15",
+    "focal": "40px \"Amara\" y=131",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      18,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "perguntas-ao-mundo-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 21/20 | 15",
+    "focal": "40px \"Perguntas ao mundo\" y=102",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "perguntas-ao-mundo_exemplo-luz-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "28 | 20/18 | 15",
+    "focal": "28px \"De onde vem a luz no Akwu?\" y=135",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      18,
+      20,
+      21,
+      28
+    ],
+    "erros": []
+  },
+  "entrar-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 20 | 15",
+    "focal": "40px \"Entrar\" y=88",
+    "cabecalho": [
+      "Menu",
+      "Korú · início"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "rota-que-nao-existe-390": {
+    "status": 404,
+    "niveis": 3,
+    "faixas": "40 | 20 | 15",
+    "focal": "40px \"Este caminho não existe no Korú.\" y=96",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "personagens_nao-existe-390": {
+    "status": 404,
+    "niveis": 3,
+    "faixas": "40 | 20 | 15",
+    "focal": "40px \"Este caminho não existe no Korú.\" y=96",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "perguntas-ao-mundo_nao-existe-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 20 | 15",
+    "focal": "40px \"Este caminho não existe no Korú.\" y=102",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "manutencao-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 20 | 15",
+    "focal": "40px \"O Korú está em manutenção por alguns min\" y=96",
+    "cabecalho": [],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "contos_amara-390": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 28 | 20/18",
+    "focal": "40px \"Amara\" y=131",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      18,
+      20,
+      21,
+      28,
+      40
+    ],
+    "erros": []
+  },
+  "livro_01-390": {
+    "status": 200,
+    "niveis": 2,
+    "faixas": "40 | 18",
+    "focal": "40px \"O que ela é\" y=131",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      15,
+      18,
+      20,
+      21,
+      40
+    ],
+    "erros": []
+  },
+  "home-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Korú\" y=126",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      13,
+      16,
+      24,
+      40,
+      64
+    ],
+    "erros": []
+  },
+  "mundo-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24/21 | 16",
+    "focal": "64px \"Bíblia do Mundo\" y=171",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      13,
+      16,
+      21,
+      24,
+      40,
+      64
+    ],
+    "erros": []
+  },
+  "personagens_amara-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24/21 | 16",
+    "focal": "64px \"Amara\" y=184",
+    "cabecalho": [
+      "Korú · início",
+      "Bíblia",
+      "Contos",
+      "Livro",
+      "Perguntas",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      21,
+      24,
+      64
+    ],
+    "erros": []
+  },
+  "perguntas-ao-mundo-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Perguntas ao mundo\" y=126",
+    "cabecalho": [
+      "Korú · início",
+      "Bíblia",
+      "Contos",
+      "Livro",
+      "Perguntas",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": []
+  },
+  "perguntas-ao-mundo_exemplo-luz-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "40 | 24/21 | 16",
+    "focal": "40px \"De onde vem a luz no Akwu?\" y=160",
+    "cabecalho": [
+      "Korú · início",
+      "Bíblia",
+      "Contos",
+      "Livro",
+      "Perguntas",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      21,
+      24,
+      40
+    ],
+    "erros": []
+  },
+  "entrar-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Entrar\" y=112",
+    "cabecalho": [
+      "Korú · início",
+      "Bíblia",
+      "Contos",
+      "Livro",
+      "Perguntas"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": []
+  },
+  "rota-que-nao-existe-1440": {
+    "status": 404,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Este caminho não existe no Korú.\" y=120",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "personagens_nao-existe-1440": {
+    "status": 404,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Este caminho não existe no Korú.\" y=120",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "perguntas-ao-mundo_nao-existe-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"Este caminho não existe no Korú.\" y=126",
+    "cabecalho": [
+      "Korú · início",
+      "Bíblia",
+      "Contos",
+      "Livro",
+      "Perguntas",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": []
+  },
+  "manutencao-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 24 | 16",
+    "focal": "64px \"O Korú está em manutenção por alguns min\" y=120",
+    "cabecalho": [],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      24,
+      64
+    ],
+    "erros": []
+  },
+  "contos_amara-1440": {
+    "status": 200,
+    "niveis": 3,
+    "faixas": "64 | 40 | 24/21",
+    "focal": "64px \"Amara\" y=171",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      21,
+      24,
+      40,
+      64
+    ],
+    "erros": []
+  },
+  "livro_01-1440": {
+    "status": 200,
+    "niveis": 2,
+    "faixas": "64 | 21",
+    "focal": "64px \"O que ela é\" y=171",
+    "cabecalho": [
+      "Menu",
+      "Korú · início",
+      "Entrar"
+    ],
+    "repetidos": {},
+    "pequenos": [],
+    "tamanhosPagina": [
+      16,
+      21,
+      24,
+      64
+    ],
+    "erros": []
+  }
+}

@@ -34,7 +34,9 @@ export async function getResumoLeitoras(periodo: PeriodoLeitoras): Promise<Resum
   if (!PERIODOS.includes(periodo) || isOffline() || !supabaseConfigurado()) return vazio(periodo)
 
   const { data, error } = await createAdminDb().rpc("painel_leitoras", { p_periodo: periodo })
-  if (error || !data || typeof data !== "object" || Array.isArray(data)) return vazio(periodo)
+  // Erro do banco vira erro da tela (ADM-13/HEU-11: estado de erro com saída), não um "zero" enganoso.
+  if (error) throw new Error(`painel_leitoras: ${error.message}`)
+  if (!data || typeof data !== "object" || Array.isArray(data)) return vazio(periodo)
   const p = data as PainelBruto
 
   const catalogo = new Map((await getCatalogo()).map((o) => [o.slug, o]))
@@ -59,9 +61,27 @@ export async function getResumoLeitoras(periodo: PeriodoLeitoras): Promise<Resum
     terminaram: Number(p.terminaram ?? 0),
     voltaram: Number(p.voltaram ?? 0),
     obras,
-    origens: (p.origens ?? []).slice(0, 5).map((o) => ({ origem: o.origem, visitas: Number(o.visitas) })),
+    // Brutas (até 5 do painel antigo); o admin junta por rede em app/admin/_lib/leitoras.ts.
+    origens: (p.origens ?? []).map((o) => ({ origem: o.origem, visitas: Number(o.visitas) })),
     atualizadoEm: p.atualizado_em ?? null,
   }
+}
+
+/**
+ * Todas as origens brutas do período (utm_source ou domínio de quem mandou),
+ * pela RPC painel_origens (migração 20261124120000, NÃO testada no banco).
+ * null quando a RPC ainda não existe: quem chama cai nas 5 do painel_leitoras.
+ */
+export async function getOrigensBrutas(periodo: PeriodoLeitoras): Promise<{ origem: string; visitas: number }[] | null> {
+  await requireAdmin()
+  if (!PERIODOS.includes(periodo) || isOffline() || !supabaseConfigurado()) return null
+  const { data, error } = await createAdminDb().rpc("painel_origens" as never, { p_periodo: periodo } as never)
+  if (error || !Array.isArray(data)) return null
+  return (data as unknown[]).flatMap((linha) => {
+    if (!linha || typeof linha !== "object") return []
+    const l = linha as { origem?: unknown; visitas?: unknown }
+    return typeof l.origem === "string" ? [{ origem: l.origem, visitas: Number(l.visitas) || 0 }] : []
+  })
 }
 
 /** Onde as leitoras param numa obra, por parágrafo. */

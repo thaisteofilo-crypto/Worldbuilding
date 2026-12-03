@@ -1,0 +1,598 @@
+{
+ "/admin@390": {
+  "status": 200,
+  "h1": {
+   "t": "Escrever",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   4,
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/texto/novo@390": {
+  "status": 200,
+  "h1": {
+   "t": "Novo texto",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [],
+  "h2fs": [],
+  "tamanhos": [
+   15,
+   16,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/banners@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/cadastros@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/configuracoes@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/imagens@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/conversas@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   18,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/arquivo/home@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   16,
+   18,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/leitoras@390": {
+  "status": 200,
+  "h1": {
+   "t": "Leitoras",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": 32,
+  "h2Antes": [
+   32,
+   32,
+   32
+  ],
+  "h2fs": [
+   "16px",
+   "15.0001px"
+  ],
+  "tamanhos": [
+   12,
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/banners@390": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "h2fs": [
+   "20px"
+  ],
+  "tamanhos": [
+   15,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin/conexoes@390": {
+  "status": 200,
+  "h1": {
+   "t": "Conexões",
+   "fs": "40px",
+   "fam": "interTight",
+   "top": 80,
+   "left": 18
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   32,
+   32
+  ],
+  "h2fs": [
+   "15.0001px"
+  ],
+  "tamanhos": [
+   12,
+   15,
+   16,
+   20,
+   21,
+   40
+  ]
+ },
+ "/admin@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Escrever",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   4,
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/texto/novo@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Novo texto",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [],
+  "h2fs": [],
+  "tamanhos": [
+   16,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/banners@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/cadastros@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/configuracoes@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/imagens@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/conversas@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   21,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/arquivo/home@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   21,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/leitoras@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Leitoras",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": 48,
+  "h2Antes": [
+   48,
+   48,
+   48
+  ],
+  "h2fs": [
+   "16px",
+   "15.9997px"
+  ],
+  "tamanhos": [
+   13,
+   16,
+   24,
+   26,
+   48,
+   64
+  ]
+ },
+ "/admin/banners@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Site",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "h2fs": [
+   "24px"
+  ],
+  "tamanhos": [
+   16,
+   24,
+   26,
+   64
+  ]
+ },
+ "/admin/conexoes@1440": {
+  "status": 200,
+  "h1": {
+   "t": "Conexões",
+   "fs": "64px",
+   "fam": "interTight",
+   "top": 96,
+   "left": 260
+  },
+  "cabParaConteudo": null,
+  "h2Antes": [
+   48,
+   48
+  ],
+  "h2fs": [
+   "15.9997px"
+  ],
+  "tamanhos": [
+   13,
+   16,
+   24,
+   26,
+   64
+  ]
+ }
+}

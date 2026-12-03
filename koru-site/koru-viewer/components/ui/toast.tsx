@@ -1,39 +1,80 @@
 "use client"
 
+import * as React from "react"
 import { Toaster as Sonner, toast as sonnerToast, type ExternalToast } from "sonner"
 
 /*
- * Toast na identidade (HEU-01, A11Y-09): pílula #1C1C1C com texto papel,
+ * Toast na identidade (HEU-01, A11Y-09): pílula ink-soft com texto papel,
  * 8 s na tela, anunciado por aria-live (polite) e sem roubar o foco.
  * Montado uma vez em app/layout.tsx.
+ *
+ * Movimento (MOV-02, 09-movimento.md §4.5): sobe da base em 300ms ease-out
+ * e sai em 200ms (sobrescrita do Sonner em app/globals.css).
+ *
+ * "Desfazer" e "Tentar de novo" acessíveis (HEU-03, WCAG 2.2.1): o Sonner
+ * pausa o tempo no hover e no toque, mas não no foco. Quem chega pelo
+ * teclado (Alt+T leva aos avisos) também precisa de tempo: com o foco dentro
+ * do toast ele não fecha, e ao sair o relógio recomeça dos 8 s.
+ *
+ * Hover dos botões inverte (papel com tinta): ink-soft e ink têm o mesmo
+ * valor, então escurecer não daria retorno.
  */
 
 const DURACAO = 8000
+const PREFIXO = "koru-toast-"
+
+/** Toasts com ação, pelo id, para poder pausar no foco. */
+const comAcao = new Map<string, { mensagem: string; opcoes: ExternalToast }>()
+let proximoId = 0
+
+function idDoToast(alvo: EventTarget | null): string | null {
+  const el = alvo instanceof HTMLElement ? alvo.closest<HTMLElement>("[data-sonner-toast]") : null
+  const classe = el && Array.from(el.classList).find((c) => c.startsWith(PREFIXO))
+  return classe ? classe.slice(PREFIXO.length) : null
+}
+
+function segurar(id: string | null, duracao: number) {
+  const t = id ? comAcao.get(id) : undefined
+  if (id && t) sonnerToast(t.mensagem, { ...t.opcoes, id, duration: duracao })
+}
 
 export function Toaster() {
   return (
-    <Sonner
-      position="bottom-center"
-      duration={DURACAO}
-      visibleToasts={3}
-      gap={8}
-      offset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
-      mobileOffset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
-      containerAriaLabel="Avisos"
-      toastOptions={{
-        unstyled: true,
-        classNames: {
-          toast:
-            "flex w-full items-center gap-3 rounded-full bg-ink-soft px-5 py-3 font-sans text-ui text-paper shadow-sheet",
-          title: "font-medium",
-          description: "text-paper",
-          actionButton:
-            "ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-ink focus-visible:outline-paper",
-          cancelButton: "inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline focus-visible:outline-paper",
-          closeButton: "text-paper",
-        },
+    <div
+      className="contents"
+      onFocus={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) segurar(idDoToast(e.target), Infinity)
       }}
-    />
+      onBlur={(e) => {
+        const de = idDoToast(e.target)
+        if (de !== idDoToast(e.relatedTarget)) segurar(de, DURACAO)
+      }}
+    >
+      <Sonner
+        position="bottom-center"
+        duration={DURACAO}
+        visibleToasts={3}
+        gap={8}
+        offset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
+        mobileOffset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
+        containerAriaLabel="Avisos"
+        toastOptions={{
+          unstyled: true,
+          classNames: {
+            toast:
+              "flex w-full items-center gap-3 rounded-full bg-ink-soft px-5 py-3 font-sans text-ui text-paper shadow-sheet",
+            title: "font-medium",
+            description: "text-paper",
+            actionButton:
+              "press ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
+            cancelButton:
+              "press inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline hover:bg-paper hover:text-ink focus-visible:outline-paper",
+            closeButton:
+              "press inline-flex size-11 items-center justify-center rounded-full text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
+          },
+        }}
+      />
+    </div>
   )
 }
 
@@ -44,20 +85,37 @@ type OpcoesToast = Omit<ExternalToast, "action"> & {
   tentarDeNovo?: () => void
 }
 
-function comDesfazer({ desfazer, tentarDeNovo, ...opcoes }: OpcoesToast = {}): ExternalToast {
-  if (desfazer) return { ...opcoes, action: { label: "Desfazer", onClick: () => desfazer() } }
-  if (tentarDeNovo) return { ...opcoes, action: { label: "Tentar de novo", onClick: () => tentarDeNovo() } }
-  return opcoes
+function mostrar(mensagem: string, { desfazer, tentarDeNovo, ...opcoes }: OpcoesToast = {}) {
+  const acao = desfazer ?? tentarDeNovo
+  if (!acao) return sonnerToast(mensagem, opcoes)
+
+  const id = String(opcoes.id ?? `a${++proximoId}`)
+  const completas: ExternalToast = {
+    ...opcoes,
+    id,
+    className: [opcoes.className, PREFIXO + id].filter(Boolean).join(" "),
+    action: { label: desfazer ? "Desfazer" : "Tentar de novo", onClick: () => acao() },
+    onDismiss: (t) => {
+      comAcao.delete(id)
+      opcoes.onDismiss?.(t)
+    },
+    onAutoClose: (t) => {
+      comAcao.delete(id)
+      opcoes.onAutoClose?.(t)
+    },
+  }
+  comAcao.set(id, { mensagem, opcoes: completas })
+  return sonnerToast(mensagem, completas)
 }
 
 /** API de avisos em português. Mensagens curtas, sem código de erro. */
 export const toast = {
   /** Confirmação curta ("Publicado."). */
-  sucesso: (mensagem: string, opcoes?: OpcoesToast) => sonnerToast(mensagem, comDesfazer(opcoes)),
+  sucesso: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
   /** Erro com 1 ação de correção na própria frase ("Não deu para salvar. Tente de novo."). */
-  erro: (mensagem: string, opcoes?: OpcoesToast) => sonnerToast(mensagem, comDesfazer(opcoes)),
+  erro: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
   /** Aviso neutro. */
-  aviso: (mensagem: string, opcoes?: OpcoesToast) => sonnerToast(mensagem, comDesfazer(opcoes)),
+  aviso: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
   /** Acompanha uma Promise: "carregando" na hora, depois sucesso ou erro. */
   promessa: <T,>(
     promessa: Promise<T>,

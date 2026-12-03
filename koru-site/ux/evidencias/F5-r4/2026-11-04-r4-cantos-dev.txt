@@ -1,0 +1,7 @@
+3 tipos de elemento sem canto arredondado
+- div .h-[calc(64px+env(safe-area-inset-bottom))] bg-ink-soft
+    em: audio-audioroot--com-faixa-pausada
+- div .border-t border-mist-200 bg-mist-100 py-12 lg:py-16
+    em: leitura-fimdetexto--capitulo, leitura-fimdetexto--conto, leitura-fimdetexto--epilogo (+3)
+- footer[site-footer] .isolate bg-ink-soft pb-[calc(var(--player-h)+env(safe-area-inset-bottom))] text-paper [contain:paint]
+    em: nav-sitefooter--padrao

@@ -116,7 +116,8 @@ const BIBLIA: Obra[] = BIBLIA_ITEMS.map((item, ordem) => ({
 export const MUNDO: Obra = {
   slug: "mundo",
   tipo: "mundo",
-  titulo: "Mundo",
+  // O mesmo nome do menu e da home (HEU-13, FLX-01): a porta de entrada é a Bíblia do Mundo.
+  titulo: "Bíblia do Mundo",
   href: "/mundo",
   caminho: null,
   personagem: null,
@@ -152,7 +153,8 @@ function sequencia(slug: string): Obra[] {
  * Próxima obra na ordem canônica (LEI-03).
  * @param slug chave do catálogo ("livro/12") ou rota ("/livro/12").
  * @param publicados conjunto de slugs do catálogo no ar; quando informado,
- *   obras fora dele são puladas. Mundo e livro/01 contam sempre como no ar.
+ *   obras fora dele são puladas. Só o Mundo conta sempre como no ar (página
+ *   fixa); livro/01 fora do conjunto não vira "próximo" (seria 404, FLX-01).
  * @returns a próxima obra, ou null quando não há (Mundo, slug desconhecido).
  */
 export function proximoDe(slug: string, publicados?: ReadonlySet<string>): Obra | null {
@@ -163,7 +165,7 @@ export function proximoDe(slug: string, publicados?: ReadonlySet<string>): Obra 
   if (i < 0) return null
   for (let j = i + 1; j < seq.length; j++) {
     const candidata = seq[j]
-    const sempre = candidata.slug === MUNDO.slug || candidata.slug === LIVRO[0].slug
+    const sempre = candidata.slug === MUNDO.slug
     if (!publicados || sempre || publicados.has(candidata.slug)) return candidata
   }
   return null

@@ -1,0 +1,561 @@
+{
+  "/admin/conexoes @320": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 8,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Trocar de obra",
+      "Baixar imagem e copiar legenda",
+      "Baixar os 3 tamanhos",
+      "Link para outra rede, legenda e texto al"
+    ],
+    "primarias": [
+      "Baixar imagem e copiar legenda"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          8
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 6918
+  },
+  "/admin/leitoras @320": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": true,
+    "nInterativos": 9,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Ver onde param",
+      "Outra obra"
+    ],
+    "primarias": [
+      "Ver onde param"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          16
+        ],
+        [],
+        [
+          16
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        []
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 4537
+  },
+  "/admin/leitoras/livro/01 @320": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": true,
+    "nInterativos": 8,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Abrir no editor"
+    ],
+    "primarias": [
+      "Abrir no editor"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          16
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 2596
+  },
+  "/admin/conexoes @390": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 13,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Trocar de obra",
+      "Baixar imagem e copiar legenda",
+      "Baixar os 3 tamanhos",
+      "Link para outra rede, legenda e texto al",
+      "Instagram",
+      "WhatsApp",
+      "Threads",
+      "X (Twitter)",
+      "Copiar link para Instagram"
+    ],
+    "primarias": [
+      "Baixar imagem e copiar legenda"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          8
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 6036
+  },
+  "/admin/leitoras @390": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 10,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Ver onde param",
+      "Outra obra",
+      "Ordenar"
+    ],
+    "primarias": [
+      "Ver onde param"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          16
+        ],
+        [],
+        [
+          16
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        []
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 4252
+  },
+  "/admin/leitoras/livro/01 @390": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 8,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Abrir no editor"
+    ],
+    "primarias": [
+      "Abrir no editor"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      40,
+      20,
+      15
+    ],
+    "tamanhosPagina": [
+      40,
+      20,
+      15
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        32,
+        32
+      ],
+      "dentro": [
+        [
+          16
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 2369
+  },
+  "/admin/conexoes @1440": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 13,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Trocar de obra",
+      "Baixar imagem e copiar legenda",
+      "Baixar os 3 tamanhos",
+      "Link para outra rede, legenda e texto al",
+      "Instagram",
+      "WhatsApp",
+      "Threads",
+      "X (Twitter)",
+      "Copiar link para Instagram"
+    ],
+    "primarias": [
+      "Baixar imagem e copiar legenda"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      64,
+      24,
+      16
+    ],
+    "tamanhosPagina": [
+      64,
+      24,
+      16
+    ],
+    "cpl": [
+      {
+        "txt": "localhost:3000/biblia/manifesto, com uma etiqueta ",
+        "linhas": 2,
+        "n": 148,
+        "cpl": 74
+      }
+    ],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        48,
+        48
+      ],
+      "dentro": [
+        [
+          8
+        ],
+        [
+          24,
+          24,
+          24
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 4878
+  },
+  "/admin/leitoras @1440": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 10,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Ver onde param",
+      "Outra obra",
+      "Ordenar"
+    ],
+    "primarias": [
+      "Ver onde param"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      64,
+      24,
+      16
+    ],
+    "tamanhosPagina": [
+      64,
+      24,
+      16
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "dentro": [
+        [
+          -44
+        ],
+        [],
+        [
+          24
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        []
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 3696
+  },
+  "/admin/leitoras/livro/01 @1440": {
+    "status": 200,
+    "erros": [],
+    "rolagemLateral": false,
+    "nInterativos": 8,
+    "interativos": [
+      "Escrever",
+      "Leitoras",
+      "Conexões",
+      "Site",
+      "Hoje",
+      "7 dias",
+      "30 dias",
+      "Abrir no editor"
+    ],
+    "primarias": [
+      "Abrir no editor"
+    ],
+    "pequenos": [],
+    "tamanhos1vp": [
+      64,
+      24,
+      16
+    ],
+    "tamanhosPagina": [
+      64,
+      24,
+      16
+    ],
+    "cpl": [],
+    "inversoes": [],
+    "cortados": [],
+    "agrup": {
+      "contem": "flex flex-col gap-8 md:gap-12",
+      "entre": [
+        48,
+        48
+      ],
+      "dentro": [
+        [
+          16
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12
+        ]
+      ]
+    },
+    "linhasBaixas": [],
+    "acimaH1": [],
+    "altura": 2123
+  }
+}

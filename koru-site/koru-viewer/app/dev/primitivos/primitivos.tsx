@@ -40,7 +40,7 @@ export function Primitivos() {
 
   return (
     <main id="conteudo" className="site-container flex flex-col gap-14 py-10">
-      <h1 className="font-display text-section md:text-section-lg">Primitivos</h1>
+      <h1 className="font-display font-light text-section md:text-section-lg">Primitivos</h1>
 
       <section className="flex flex-col gap-4" aria-labelledby="s-botoes">
         <SectionHeader id="s-botoes" titulo="Botões" />

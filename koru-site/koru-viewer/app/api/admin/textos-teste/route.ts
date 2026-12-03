@@ -1,4 +1,4 @@
-import { NextResponse, type NextRequest } from "next/server"
+import { NextResponse } from "next/server"
 
 import { memoria } from "@/app/admin/_lib/memoria"
 import { listarTextos } from "@/app/admin/_lib/textos"
@@ -20,7 +20,7 @@ function velho(titulo: string, agora: number) {
   return !m || agora - Number(m[1]) > IDADE_MIN_MS
 }
 
-export async function DELETE(_req: NextRequest) {
+export async function DELETE() {
   const negado = await exigirAdmin()
   if (negado) return negado
   if (!isOffline()) return new NextResponse(null, { status: 404 })

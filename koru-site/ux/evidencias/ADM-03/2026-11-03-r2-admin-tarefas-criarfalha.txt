@@ -1,0 +1,21 @@
+Revisor admin r2 · next dev offline (KORU_OFFLINE=1) em http://localhost:3200 · 2026-11-04T09:24:08.611Z
+[390] Criar rascunho | ok | indicador 9ms (aria-busy) | requests após 2 cliques: 1 | final: null | blur valida: false | url /admin/texto/novo
+[390] HEU-03 texto novo nasce: "?"
+[390] T16 linha | ok | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 39ms (toast:Publicando…) | final "Publicado.Desfazer" | alertdialog 0
+[390] T18 desfazer publicação: 1 toque -> null
+[390] após desfazer, texto em Rascunhos: true
+[390] T16 linha | lenta | 2 toques | itens do menu ["Publicar agora","Agendar","Abrir o texto"] | indicador 27ms (toast:Publicando…) | final "Publicado.Desfazer" | alertdialog 0
+[390] ERRO tarefas locator.click: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('menuitem', { name: /Publicar agora/ })[22m
+[2m    - waiting for "http://localhost:3200/admin" navigation to finish..
+[390] Criar rascunho | lenta | indicador 16ms (aria-busy) | requests após 2 cliques: 1 | final: null | blur valida: true | url /admin/texto/novo
+[390] Criar rascunho | falha | indicador 21ms (aria-busy) | requests após 2 cliques: 1 | final: "Não deu para falar com o servidor. Confira a conexão e tente de novo.Tentar de novo" | blur valida: true | url /admin/texto/novo
+[1440] Criar rascunho | ok | indicador 7ms (aria-busy) | requests após 2 cliques: 1 | final: "Estado:\nRascunho\n\nSalvo\n\nPublicar" | blur valida: false | url /admin/texto/contos/teste-r2rev-1440-1793784810061
+[1440] HEU-03 texto novo nasce: "Estado:\nRascunho"
+[1440] ERRO tarefas locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('menu') to be visible[22m
+
+[1440] Criar rascunho | lenta | indicador 4ms (aria-busy) | requests após 2 cliques: 1 | final: "Estado:\nRascunho\n\nSalvo\n\nPublicar" | blur valida: false | url /admin/texto/contos/teste-r2rev-lenta-1793784973623
+[1440] Criar rascunho | falha | indicador 14ms (aria-busy) | requests após 2 cliques: 1 | final: "Não deu para falar com o servidor. Confira a conexão e tente de novo.Tentar de novo" | blur valida: true | url /admin/texto/novo

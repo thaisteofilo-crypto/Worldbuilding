@@ -2,16 +2,10 @@ import type { Metadata, Viewport } from "next"
 
 import "./globals.css"
 import { lerConfigSite } from "@/lib/config-site"
-import { familiaNewsreader, fontVariables, serifInicial } from "@/lib/fonts"
+import { fontVariables } from "@/lib/fonts"
 import { HEX } from "@/lib/social/cores"
 import { cn } from "@/lib/utils"
 import { ToasterTardio } from "@/components/ui/toaster-tardio"
-import { FonteLeituraTardia } from "@/components/ui/fonte-leitura-tardia"
-import { CHAVE_FONTE_LEITURA } from "@/components/ui/fonte-leitura-chave"
-
-// IDV-06: quem já baixou a Newsreader (marca gravada por FonteLeituraTardia)
-// pinta com ela desde o primeiro quadro; a face é "optional", então nunca troca.
-const SCRIPT_FONTE = `try{if(localStorage.getItem(${JSON.stringify(CHAVE_FONTE_LEITURA)}))document.documentElement.style.setProperty("--font-newsreader","var(--font-newsreader-arquivo)")}catch(e){}`
 
 function siteUrl(): URL {
   if (process.env.NEXT_PUBLIC_SITE_URL) return new URL(process.env.NEXT_PUBLIC_SITE_URL)
@@ -56,20 +50,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html
       lang="pt-BR"
       className={cn(fontVariables)}
-      // PERF-02: Newsreader só depois do load (lib/fonts.ts, FonteLeituraTardia).
-      style={{ "--font-newsreader": serifInicial } as React.CSSProperties}
       suppressHydrationWarning
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: SCRIPT_FONTE }} />
-      </head>
       <body className="bg-paper font-sans text-ink">
-        <noscript>
-          <style>{":root{--font-newsreader:var(--font-newsreader-arquivo)!important}"}</style>
-        </noscript>
         {children}
         <ToasterTardio />
-        <FonteLeituraTardia familia={familiaNewsreader} fallback={serifInicial} />
       </body>
     </html>
   )

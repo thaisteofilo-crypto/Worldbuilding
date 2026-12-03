@@ -103,7 +103,7 @@ const PARES: Par[] = [
   {
     nome: "botao-secundario",
     leitor: { rota: "/entrar", alvo: (p) => p.locator("main a[href^='/api/auth/google']").first() },
-    // Mesmo tamanho (padrao, 48px) nas duas pontas: o "Tirar do ar" da barra do documento.
+    // Mesmo tamanho (padrao, 48px) nas duas pontas: o botão Publicar/Opções do cabeçalho do documento.
     admin: { rota: "/admin/texto/livro/01", alvo: (p) => p.locator("[data-slot=barra-publicar] button").first() },
     o: { texto: "Amostra", largura: 200 },
   },

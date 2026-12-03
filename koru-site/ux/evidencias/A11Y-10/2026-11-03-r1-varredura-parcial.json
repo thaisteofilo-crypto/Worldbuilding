@@ -1,0 +1,90 @@
+{
+ "rotas": [
+  {
+   "rota": "/entrar",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/entrar",
+   "axe": [],
+   "title": "Entrar · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Entrar"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 11,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 12,
+    "ruins": [
+     {
+      "el": "<nextjs-portal style=\"--nextjs-dev-tools-scale: 1;\"></nextjs-portal>",
+      "txt": "",
+      "os": "none",
+      "ow": 3,
+      "oc": "rgb(117, 117, 117)",
+      "bg": "rgb(249, 249, 247)",
+      "cr": 4.37
+     }
+    ],
+    "cobertosTotal": [],
+    "cobertosParcial": 2
+   }
+  },
+  {
+   "rota": "/entrar",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/entrar",
+   "axe": [],
+   "title": "Entrar · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Entrar"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 15,
+    "ruins": [
+     {
+      "el": "<nextjs-portal style=\"--nextjs-dev-tools-scale: 1;\"></nextjs-portal>",
+      "txt": "",
+      "os": "none",
+      "ow": 3,
+      "oc": "rgb(117, 117, 117)",
+      "bg": "rgb(249, 249, 247)",
+      "cr": 4.37
+     }
+    ],
+    "cobertosTotal": [],
+    "cobertosParcial": 2
+   }
+  }
+ ]
+}

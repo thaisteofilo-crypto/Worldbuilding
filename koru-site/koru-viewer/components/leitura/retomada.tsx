@@ -41,6 +41,30 @@ import styles from "@/components/leitura/leitura.module.css"
 const PARADO_MS = 5000
 const SERVIDOR_MS = 15000
 const AVISO_MS = 3000
+/** Vão entre o cabeçalho e o parágrafo retomado: o aviso cabe nele, sem cobrir o texto (PAR-01). */
+const VAO_AVISO_PX = 56
+
+/** Rola até o parágrafo salvo deixando o vão do aviso acima dele. */
+function rolarComAviso(id: string): boolean {
+  if (!rolarAteParagrafo(id)) return false
+  window.scrollBy({ top: -VAO_AVISO_PX, behavior: "instant" as ScrollBehavior })
+  return true
+}
+
+/*
+ * PAR-01: quem retoma vê os controles. A rolagem até o ponto salvo é para
+ * baixo e a CromoLeitura recolhe o cromo nela; aqui ele volta, depois do
+ * quadro em que a CromoLeitura reage à rolagem (2 quadros), com o mesmo
+ * aviso que o cabeçalho escuta (koru:cromo).
+ */
+function mostrarCromo() {
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() => {
+      document.documentElement.removeAttribute("data-cromo-oculto")
+      window.dispatchEvent(new CustomEvent("koru:cromo", { detail: { visivel: true } }))
+    })
+  )
+}
 
 /** Rola até o ponto de volta: o mesmo parágrafo, na mesma altura da tela. */
 function aplicarVolta(v: PontoVolta) {
@@ -75,15 +99,16 @@ export function Retomada({ slug }: { slug: string }) {
 
     const timers: number[] = []
     const mostrarAviso = () => {
+      mostrarCromo()
       setAviso("visivel")
       timers.push(window.setTimeout(() => setAviso("saindo"), AVISO_MS - 150))
       timers.push(window.setTimeout(() => setAviso(null), AVISO_MS))
     }
     const irPara = (p: ProgressoLeitura) => {
-      if (!rolarAteParagrafo(p.paragrafo)) return false
+      if (!rolarComAviso(p.paragrafo)) return false
       // Fontes trocam de métrica ao carregar: realinha se a leitora não mexeu.
       document.fonts?.ready.then(() => {
-        if (vivo && !rolouSozinha) rolarAteParagrafo(p.paragrafo)
+        if (vivo && !rolouSozinha && rolarComAviso(p.paragrafo)) mostrarCromo()
       })
       return true
     }
@@ -118,9 +143,9 @@ export function Retomada({ slug }: { slug: string }) {
     let retomou = false
     if (alvoHash) {
       const realinhar = () => {
-        if (vivo && !rolouSozinha) rolarAteParagrafo(alvoHash)
+        if (vivo && !rolouSozinha && rolarComAviso(alvoHash)) mostrarCromo()
       }
-      retomou = rolarAteParagrafo(alvoHash)
+      retomou = rolarComAviso(alvoHash)
       if (retomou) {
         requestAnimationFrame(realinhar)
         document.fonts?.ready.then(realinhar)

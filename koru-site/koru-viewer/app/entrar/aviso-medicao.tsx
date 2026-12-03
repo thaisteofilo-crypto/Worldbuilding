@@ -7,6 +7,7 @@
  */
 
 import * as React from "react"
+import { Checkbox } from "@/components/ui/checkbox"
 
 import { definirOptOut } from "@/lib/analytics/track"
 
@@ -39,24 +40,19 @@ export function AvisoMedicao() {
 
   return (
     <section aria-labelledby="medicao-titulo" className="mt-12 border-t border-ink pt-5">
-      <h2 id="medicao-titulo" className="text-ui font-bold">
+      <h2 id="medicao-titulo" className="font-sans text-ui font-bold">
         Sobre a medição
       </h2>
       <p className="mt-2 text-ui">
         Contamos as leituras sem guardar quem você é, só para saber quais histórias chegam até o fim. Se preferir, desligue
         aqui.
       </p>
-      <label className="mt-3 flex min-h-11 cursor-pointer items-center gap-3 text-ui font-medium">
-        <span className="-ml-2.5 inline-flex size-11 shrink-0 items-center justify-center">
-        <input
-          type="checkbox"
-          checked={desligada}
-          onChange={(e) => mudar(e.target.checked)}
-          className="size-6 shrink-0 cursor-pointer accent-ink"
-        />
-        </span>
-        Não contar minhas leituras
-      </label>
+      <Checkbox
+        className="mt-3"
+        checked={desligada}
+        onChange={(e) => mudar(e.target.checked)}
+        rotulo="Não contar minhas leituras"
+      />
     </section>
   )
 }

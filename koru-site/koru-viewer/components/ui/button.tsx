@@ -8,43 +8,63 @@ import { cn } from "@/lib/utils"
 
 /*
  * Três tipos de botão e nenhum outro (IDV-04):
- * - primaria: pílula preta sólida, uma por viewport (h-12).
- * - secundaria: pílula sage #EDF0E9 com fio preto; hover → #D2DDD2.
- * - segmentado: sage #EDF0E9, raio 6px e fio preto (mesma tupla do botão
- *   Menu); opção de um seletor (ver components/ui/segmented.tsx). Não há
- *   variante papel/6px (IDV-04, rodada 3).
+ * - primaria: pílula de tinta sólida, uma por viewport (h-12); hover → fev #B5373A.
+ * - secundaria: pílula areia #EADFD0 com fio de tinta; hover → #DCCDB9.
+ * - segmentado: pílula areia #EADFD0 com fio de tinta (mesma tupla do botão
+ *   Menu); opção de um seletor (ver components/ui/segmented.tsx).
+ * Todo botão é redondo (pílula ou círculo); nunca quadrado ou retangular
+ * (pedido da autora, 2026-11-03).
  * O botão flutuante (só ícone) mora em components/ui/floating-button.tsx.
  *
  * Alvo de toque ≥ 44px em todas as variantes e tamanhos (A11Y-01).
  * Carregamento (HEU-01): `carregando` ou um onClick que devolve Promise
  * deixa o botão em aria-busy na hora e ignora cliques repetidos.
+ *
+ * Movimento (MOV-02, 09-movimento.md §4.1): `.press` (app/globals.css)
+ * encolhe para 0.97 no pointer-down em 150ms ease-out e transiciona fundo,
+ * cor, borda e sombra; o primário sobe 3px no hover (só mouse). Desabilitado
+ * e ocupado não sobem nem encolhem. Sob reduced-motion fica só a cor.
+ * A opção marcada do segmentado não muda o peso (a largura não pode mudar,
+ * IDV-07): ganha fundo mist-200 e um fio de 2px por sombra interna.
+ *
+ * Base do shadcn (new-york-v4) mantida: data-slot/data-variant/data-size,
+ * asChild via Slot, svg sem eventos. Fora de propósito: anel de foco e
+ * opacity-50 do shadcn. O foco é o contorno de 2px da camada base
+ * (A11Y-03) e o desabilitado é borda tracejada, sem opacidade (IDV-03).
+ * aria-invalid ganha o fio interno de 2px (shadow-marcado), como o campo.
  */
 const buttonVariants = cva(
   [
-    "relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap",
+    "press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap",
     "font-sans text-ui font-medium leading-none",
-    "transition-[transform,background-color,box-shadow] duration-150 ease-[ease]",
     "disabled:cursor-not-allowed aria-disabled:cursor-not-allowed aria-busy:cursor-progress",
+    // asChild desabilitado (link): sem `:disabled`, o estado vem de data-disabled.
+    "data-disabled:pointer-events-none",
+    "aria-invalid:shadow-marcado",
     "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   ].join(" "),
   {
     variants: {
       variant: {
         primaria: [
-          "rounded-full bg-ink text-paper",
-          "hover:-translate-y-[5px]",
-          "disabled:border disabled:border-dashed disabled:border-ink disabled:bg-mist-100 disabled:text-ink disabled:hover:translate-y-0",
+          "rounded-full border border-transparent bg-ink text-paper",
+          "hover:translate-y-(--hover-lift) hover:bg-destaque",
+          "disabled:border-dashed disabled:border-ink disabled:bg-mist-100 disabled:text-ink",
+          "data-disabled:border-dashed data-disabled:border-ink data-disabled:bg-mist-100 data-disabled:text-ink",
+          "disabled:hover:translate-y-0 aria-busy:hover:translate-y-0",
         ].join(" "),
         secundaria: [
           "rounded-full border border-ink bg-mist-100 text-ink",
           "hover:bg-mist-200 aria-expanded:bg-mist-200",
-          "disabled:border-dashed disabled:hover:bg-mist-100",
+          "disabled:border-dashed disabled:hover:bg-mist-100 data-disabled:border-dashed",
         ].join(" "),
         segmentado: [
-          "rounded-sm border border-ink bg-mist-100 text-ink",
+          "rounded-full border border-ink bg-mist-100 text-ink",
           "hover:bg-mist-200",
-          "aria-checked:bg-mist-200 aria-checked:font-bold aria-pressed:bg-mist-200 aria-pressed:font-bold",
-          "disabled:border-dashed",
+          "aria-checked:bg-mist-200 aria-checked:shadow-marcado",
+          "aria-pressed:bg-mist-200 aria-pressed:shadow-marcado",
+          "aria-expanded:bg-mist-200",
+          "disabled:border-dashed disabled:hover:bg-mist-100 data-disabled:border-dashed",
         ].join(" "),
       },
       size: {
@@ -63,54 +83,33 @@ const buttonVariants = cva(
 type VarianteBotao = "primaria" | "secundaria" | "segmentado"
 type TamanhoBotao = "padrao" | "compacto" | "icone"
 
-/**
- * Nomes antigos do shadcn ainda usados por telas da onda 1 (admin).
- * Viram uma das 3 variantes; a P8 remove os aliases.
- * @deprecated use "primaria" | "secundaria" | "segmentado".
- */
-type VarianteLegada = "default" | "destructive" | "outline" | "secondary" | "ghost" | "link"
-/** @deprecated use "padrao" | "compacto" | "icone". */
-type TamanhoLegado = "default" | "xs" | "sm" | "lg" | "icon" | "icon-xs" | "icon-sm" | "icon-lg"
-
-const VARIANTE_LEGADA: Record<VarianteLegada, VarianteBotao> = {
-  default: "primaria",
-  destructive: "primaria",
-  outline: "secundaria",
-  secondary: "secundaria",
-  ghost: "secundaria",
-  link: "secundaria",
-}
-const TAMANHO_LEGADO: Record<TamanhoLegado, TamanhoBotao> = {
-  default: "padrao",
-  lg: "padrao",
-  xs: "compacto",
-  sm: "compacto",
-  icon: "icone",
-  "icon-xs": "icone",
-  "icon-sm": "icone",
-  "icon-lg": "icone",
-}
-
-function resolverVariante(v: VarianteBotao | VarianteLegada | null | undefined): VarianteBotao {
-  if (!v) return "primaria"
-  return (VARIANTE_LEGADA as Record<string, VarianteBotao>)[v] ?? (v as VarianteBotao)
-}
-function resolverTamanho(s: TamanhoBotao | TamanhoLegado | null | undefined): TamanhoBotao {
-  if (!s) return "padrao"
-  return (TAMANHO_LEGADO as Record<string, TamanhoBotao>)[s] ?? (s as TamanhoBotao)
-}
-
 interface ButtonProps
   extends Omit<React.ComponentProps<"button">, "onClick">,
     Omit<VariantProps<typeof buttonVariants>, "variant" | "size"> {
-  variant?: VarianteBotao | VarianteLegada
-  size?: TamanhoBotao | TamanhoLegado
+  variant?: VarianteBotao
+  size?: TamanhoBotao
   /** Renderiza o filho (ex.: <Link>) com a aparência do botão. */
   asChild?: boolean
   /** Estado de carregamento controlado por fora. */
   carregando?: boolean
   /** Se devolver uma Promise, o botão fica ocupado até ela terminar. */
   onClick?: (event: React.MouseEvent<HTMLButtonElement>) => unknown
+}
+
+/*
+ * Filho vindo de um Server Component pode chegar como elemento "lazy" (o RSC
+ * em dev adia o trecho). O Slot do radix 1.2.3 não reconhece lazy como
+ * elemento válido e renderiza null no SSR (lista vazia + erro de hidratação
+ * em /mundo). Mesmo conserto do @radix-ui/react-slot 1.2.4: desembrulhar
+ * com React.use antes de entregar ao Slot.
+ */
+const TIPO_LAZY = Symbol.for("react.lazy")
+function useFilhoResolvido(filho: React.ReactNode): React.ReactNode {
+  const f = filho as { $$typeof?: symbol; _payload?: PromiseLike<React.ReactNode> } | null
+  if (f && typeof f === "object" && f.$$typeof === TIPO_LAZY && f._payload && typeof f._payload.then === "function") {
+    return React.use(f._payload as Promise<React.ReactNode>)
+  }
+  return filho
 }
 
 function Button({
@@ -127,21 +126,14 @@ function Button({
 }: ButtonProps) {
   const [pendente, setPendente] = React.useState(false)
   const ocupado = Boolean(carregando || pendente)
-  const classes = cn(
-    buttonVariants({ variant: resolverVariante(variant), size: resolverTamanho(size) }),
-    className
-  )
-
-  if (asChild) {
-    return (
-      <Slot.Root data-slot="button" className={classes} {...(props as React.ComponentProps<"span">)}>
-        {children}
-      </Slot.Root>
-    )
-  }
+  const varianteFinal = variant ?? "primaria"
+  const tamanhoFinal = size ?? "padrao"
+  const classes = cn(buttonVariants({ variant: varianteFinal, size: tamanhoFinal }), className)
+  const filho = useFilhoResolvido(children)
 
   function handleClick(event: React.MouseEvent<HTMLButtonElement>) {
-    if (ocupado) {
+    // Ocupado, ou link (asChild) desabilitado: o clique não chega a ninguém.
+    if (ocupado || (asChild && disabled)) {
       event.preventDefault()
       return
     }
@@ -152,9 +144,33 @@ function Button({
     }
   }
 
+  if (asChild) {
+    // O filho (ex.: <Link>) não tem `disabled` nem lugar para os pontos de
+    // ocupado: o estado vai por aria-* e o clique é barrado em handleClick.
+    const bloqueado = Boolean(disabled || ocupado)
+    return (
+      <Slot.Root
+        data-slot="button"
+        data-variant={varianteFinal}
+        data-size={tamanhoFinal}
+        className={classes}
+        aria-busy={ocupado || undefined}
+        aria-disabled={bloqueado || undefined}
+        data-disabled={disabled ? "" : undefined}
+        tabIndex={disabled ? -1 : undefined}
+        onClick={handleClick as unknown as React.MouseEventHandler<HTMLElement>}
+        {...(props as React.ComponentProps<"span">)}
+      >
+        {filho}
+      </Slot.Root>
+    )
+  }
+
   return (
     <button
       data-slot="button"
+      data-variant={varianteFinal}
+      data-size={tamanhoFinal}
       type={type ?? "button"}
       className={classes}
       disabled={disabled}
@@ -164,7 +180,9 @@ function Button({
       {...props}
     >
       {ocupado && <Ocupado />}
-      {children}
+      {/* Só ícone e ocupado: os pontos tomam o círculo de 44px; o filho
+          continua no DOM (nome acessível em sr-only, se houver). */}
+      {ocupado && tamanhoFinal === "icone" ? <span className="sr-only">{children}</span> : children}
     </button>
   )
 }

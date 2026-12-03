@@ -1,0 +1,62 @@
+{
+  "data": "2026-11-24T19:19:12.326Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "base": "http://localhost:3000",
+  "resultados": [
+    {
+      "largura": 390,
+      "tarefa": "T7",
+      "toques": 3,
+      "limite": 2,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=sumario]",
+        "seção no sumário (rolagem 7444→2767)"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Sumário",
+        "capítulo no sumário"
+      ],
+      "nota": "/livro/02 · 16 links no sumário"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T7",
+      "toques": 3,
+      "limite": 2,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=sumario]",
+        "seção no sumário (rolagem 6156→2437)"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Sumário",
+        "capítulo no sumário"
+      ],
+      "nota": "/livro/02 · 16 links no sumário"
+    }
+  ],
+  "falhas": 2
+}

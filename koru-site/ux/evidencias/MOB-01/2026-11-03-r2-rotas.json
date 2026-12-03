@@ -1,0 +1,4695 @@
+{
+ "medidoEm": "2026-11-04T10:29:42.999Z",
+ "ambiente": "next dev offline :3200",
+ "overflow": [
+  {
+   "w": 320,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 320,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 360,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 390,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 768,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/kairo",
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 1440,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/mundo",
+   "url": "/mundo",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/personagens/temiku",
+   "url": "chrome-error://chromewebdata/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/personagens/oruku",
+   "url": "chrome-error://chromewebdata/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/personagens/amara",
+   "url": "chrome-error://chromewebdata/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/perguntas-ao-mundo",
+   "url": "chrome-error://chromewebdata/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "url": "chrome-error://chromewebdata/",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/nao-existe",
+   "url": "/manutencao",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/conversar",
+   "url": "/perguntas-ao-mundo",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "ov": 0
+  },
+  {
+   "w": 1920,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "ov": 0
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/",
+   "ov": 172
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/livro/01",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/livro/epilogo",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/contos/amara",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/contos/kairo",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/biblia/parte-01",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/biblia/parte-06",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/biblia/glossario-de-koru",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/mundo",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/personagens/temiku",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/personagens/oruku",
+   "ov": 17
+  },
+  {
+   "w": "390-zoom200",
+   "rota": "/personagens/amara",
+   "ov": 17
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/livro/01",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/livro/epilogo",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/contos/amara",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/contos/kairo",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/biblia/parte-01",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/biblia/parte-06",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/biblia/glossario-de-koru",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/mundo",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/personagens/temiku",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/personagens/oruku",
+   "cortes": []
+  },
+  {
+   "w": "390-textspacing",
+   "rota": "/personagens/amara",
+   "cortes": []
+  }
+ ],
+ "profundo": [
+  {
+   "w": 390,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "textos": 127,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir as regras",
+      "Ler",
+      "Ver os personagens"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar",
+      "As regras",
+      "A Bíblia de Korú",
+      "Nove personagens"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ir direto ao Livro"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Começar pelo Mundo"
+     ]
+    ],
+    [
+     "rgb(249, 249, 247) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Obra anterior",
+      "Próxima obra"
+     ]
+    ],
+    [
+     "rgb(249, 249, 247) | 1px rgb(0, 0, 0) | 3.35544e+07px | 20px",
+     [
+      "Anteriores",
+      "Anteriores",
+      "Anteriores",
+      "Anteriores"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 20px",
+     [
+      "Próximos",
+      "Próximos",
+      "Próximos",
+      "Próximos"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Começar pelo Mundo"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Korú\n· início",
+    "true:"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "textos": 187,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Temiku",
+      "Rimba Ngozi",
+      "Bomi Veh",
+      "Ariku"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Manhãs"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir O que ela é"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 27852,
+   "pretas": [
+    "Próximo: Manhãs"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Livro",
+    "location:I · O que ela é"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "O que ela é, capítulo i · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "textos": 54,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Ariku",
+      "Akwu",
+      "Rimba Ngozi",
+      "Temiku"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Amara · Con"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Epílogo"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 5908,
+   "pretas": [
+    "Próximo: Amara · Conto de"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Livro",
+    "location:Epílogo"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Epílogo · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "textos": 125,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Rimba Ngozi",
+      "Ariku",
+      "Amara",
+      "Bomi Veh"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Oruku · Con"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Amara · Conto "
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 19834,
+   "pretas": [
+    "Próximo: Oruku · Conto de"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Contos",
+    "location:I. A escuta"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Amara · Conto de Origem · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/contos/kairo",
+   "status": 200,
+   "url": "/contos/kairo",
+   "textos": 104,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Ariku",
+      "Kairo",
+      "Oru",
+      "Onkweri"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: O que ela é"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Kairo · Conto "
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 13926,
+   "pretas": [
+    "Próximo: O que ela é"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Contos",
+    "location:I. O que não voltou"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Kairo · Conto de Origem · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "textos": 114,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Akwu",
+      "Ngurui",
+      "Ariku",
+      "Zoeji"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Geografia ·"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Física · A Nat"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 4642,
+   "pretas": [
+    "Próximo: Geografia · Ikwe"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:A Natureza do Akwu"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Física · A Natureza do Akwu · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "textos": 116,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 18px",
+     [
+      "Onkweri",
+      "Bomi Veh",
+      "Ariku",
+      "Ubomi-chi"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Cultura · C"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Regras · Os 13"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 9706,
+   "pretas": [
+    "Próximo: Cultura · Como s"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:REGRA 01, Declare su"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Regras · Os 13 Acordos · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "textos": 450,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Sumário"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Glossário d"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Ouvir Glossário de K"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 24476,
+   "pretas": [
+    "Próximo: Glossário de Lug"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:Referência rápida"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Glossário de Korú · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "textos": 138,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Temiku",
+      "Amara",
+      "Oruku"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o Livro"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Perguntas ao mundo"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 8018,
+   "pretas": [
+    "Ler o Livro"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:Personagens"
+   ],
+   "fixos": [
+    "flutuantes-leitura"
+   ],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Mundo · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "textos": 25,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Temik"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Temiku"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Temiku · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "textos": 21,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Oruku"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Oruku"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Oruku · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "textos": 21,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Amara"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Amara"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Amara · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "textos": 12,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Enviar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 20px",
+     [
+      "De onde vem a luz no",
+      "Como os Azuri tocam ",
+      "O que acontece quand"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Enviar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Perguntas ao mundo · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "textos": 14,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 0,
+   "ondeMax": null,
+   "pretas": [],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Uma pergunta ao mundo · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "textos": 13,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Continuar com Google"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Entrar"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Entrar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Entrar · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "textos": 25,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 0,
+   "ondeMax": null,
+   "pretas": [],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": null,
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Em manutenção · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "textos": 6,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "textos": 6,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "textos": 12,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Enviar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 20px",
+     [
+      "De onde vem a luz no",
+      "Como os Azuri tocam ",
+      "O que acontece quand"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o texto",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Enviar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Perguntas ao mundo · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "textos": 6,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 390,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "textos": 6,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [
+    {
+     "t": "Pular para o conteúdo",
+     "h": 1
+    }
+   ],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "18px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/",
+   "status": 200,
+   "url": "/",
+   "textos": 138,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar",
+      "As regras",
+      "A Bíblia de Korú",
+      "Nove personagens"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Começar pelo Mundo"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ouvir as regras",
+      "Ler",
+      "Ver os personagens",
+      "Começar a ler"
+     ]
+    ],
+    [
+     "rgb(249, 249, 247) | 1px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Obra anterior",
+      "Próxima obra"
+     ]
+    ],
+    [
+     "rgb(249, 249, 247) | 1px rgb(0, 0, 0) | 3.35544e+07px | 20px",
+     [
+      "Anteriores",
+      "Anteriores",
+      "Anteriores",
+      "Anteriores"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 20px",
+     [
+      "Próximos",
+      "Próximos",
+      "Próximos",
+      "Próximos"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Começar pelo Mundo"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Korú\n· início",
+    "true:"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "status": 200,
+   "url": "/livro/01",
+   "textos": 208,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Temiku",
+      "Rimba Ngozi",
+      "Bomi Veh",
+      "Ariku"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Manhãs"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 28350,
+   "pretas": [
+    "Próximo: Manhãs"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Livro",
+    "location:I · O que ela é"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "O que ela é, capítulo i · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "url": "/livro/epilogo",
+   "textos": 75,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Ariku",
+      "Akwu",
+      "Rimba Ngozi",
+      "Temiku"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Amara · Con"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 6300,
+   "pretas": [
+    "Próximo: Amara · Conto de"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Livro",
+    "location:Epílogo"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Epílogo · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/amara",
+   "status": 200,
+   "url": "/contos/amara",
+   "textos": 132,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Rimba Ngozi",
+      "Ariku",
+      "Amara",
+      "Bomi Veh"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Oruku · Con"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 20250,
+   "pretas": [
+    "Próximo: Oruku · Conto de"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Contos",
+    "location:I. A escuta"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Amara · Conto de Origem · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/kairo",
+   "url": "/contos/kairo",
+   "textos": 111,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Ariku",
+      "Kairo",
+      "Oru",
+      "Onkweri"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: O que ela é"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 13950,
+   "pretas": [
+    "Próximo: O que ela é"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Contos",
+    "location:I. O que não voltou"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Kairo · Conto de Origem · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "url": "/biblia/parte-01",
+   "textos": 122,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Akwu",
+      "Ngurui",
+      "Ariku",
+      "Zoeji"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Geografia ·"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 4500,
+   "pretas": [
+    "Próximo: Geografia · Ikwe"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:A Natureza do Akwu"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Física · A Natureza do Akwu · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "url": "/biblia/parte-06",
+   "textos": 133,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 25px",
+     [
+      "Onkweri",
+      "Bomi Veh",
+      "Ariku",
+      "Ubomi-chi"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Cultura · C"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 9450,
+   "pretas": [
+    "Próximo: Cultura · Como s"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:REGRA 01, Declare su"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Regras · Os 13 Acordos · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/glossario-de-koru",
+   "status": 200,
+   "url": "/biblia/glossario-de-koru",
+   "textos": 457,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Menu",
+      "Ouvir",
+      "Ouvir daqui",
+      "A−\ndiminuir o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Próximo: Glossário d"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 13950,
+   "pretas": [
+    "Próximo: Glossário de Lug"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [
+    "Menu",
+    "Korú\n· início",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:Referência rápida"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Glossário de Korú · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/mundo",
+   "status": 200,
+   "url": "/mundo",
+   "textos": 135,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Temiku",
+      "Amara",
+      "Oruku",
+      "Beku"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o Livro"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Perguntas ao mundo"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 7650,
+   "pretas": [
+    "Ler o Livro"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia",
+    "location:Personagens"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Mundo · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "url": "/personagens/temiku",
+   "textos": 29,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Temik"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Temiku"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Temiku · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/oruku",
+   "status": 200,
+   "url": "/personagens/oruku",
+   "textos": 25,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Oruku"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Oruku"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Oruku · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/amara",
+   "status": 200,
+   "url": "/personagens/amara",
+   "textos": 25,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Ler o conto de Amara"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Ler o conto de Amara"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Amara · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "textos": 16,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Enviar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 20px",
+     [
+      "De onde vem a luz no",
+      "Como os Azuri tocam ",
+      "O que acontece quand"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Enviar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Perguntas ao mundo · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "url": "/perguntas-ao-mundo/exemplo-luz",
+   "textos": 18,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 0,
+   "ondeMax": null,
+   "pretas": [],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Uma pergunta ao mundo · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/entrar",
+   "status": 200,
+   "url": "/entrar",
+   "textos": 17,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(237, 240, 233) | 1px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Continuar com Google"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Entrar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Entrar · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/manutencao",
+   "status": 200,
+   "url": "/manutencao",
+   "textos": 25,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 0,
+   "ondeMax": null,
+   "pretas": [],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": null,
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [],
+   "headerInter": [],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Em manutenção · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/nao-existe",
+   "status": 404,
+   "url": "/nao-existe",
+   "textos": 10,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/galeria",
+   "status": 404,
+   "url": "/galeria",
+   "textos": 10,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/conversar",
+   "status": 200,
+   "url": "/perguntas-ao-mundo",
+   "textos": 16,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o texto"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Bíblia",
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Enviar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 20px",
+     [
+      "De onde vem a luz no",
+      "Como os Azuri tocam ",
+      "O que acontece quand"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Enviar"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [
+    "page:Bíblia"
+   ],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Perguntas ao mundo · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/workflow",
+   "status": 404,
+   "url": "/workflow",
+   "textos": 10,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  },
+  {
+   "w": 1440,
+   "rota": "/briefing",
+   "status": 404,
+   "url": "/briefing",
+   "textos": 10,
+   "pequenos": [],
+   "nPequenos": 0,
+   "italicos": [],
+   "opacos": [],
+   "nOpacos": 0,
+   "coresFora": [],
+   "tuplas": [
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 16px",
+     [
+      "Pular para o conteúd"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 0px | 18px",
+     [
+      "Buscar"
+     ]
+    ],
+    [
+     "rgba(0, 0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 16px",
+     [
+      "Entrar"
+     ]
+    ],
+    [
+     "rgb(0, 0, 0) | 0px rgb(0, 0, 0) | 3.35544e+07px | 15px",
+     [
+      "Voltar ao início"
+     ]
+    ]
+   ],
+   "baixos": [],
+   "maxPretas": 1,
+   "ondeMax": 0,
+   "pretas": [
+    "Voltar ao início"
+   ],
+   "body": {
+    "bg": "rgb(249, 249, 247)",
+    "color": "rgb(0, 0, 0)"
+   },
+   "header": {
+    "h": 56,
+    "bb": "1px",
+    "bbc": "rgb(0, 0, 0)",
+    "bg": "rgb(249, 249, 247)"
+   },
+   "gutter": "20px",
+   "maxW": "1440px",
+   "navLinks": [
+    "Bíblia",
+    "Contos",
+    "Livro"
+   ],
+   "headerInter": [
+    "Korú\n· início",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Buscar",
+    "Entrar"
+   ],
+   "current": [],
+   "fixos": [],
+   "inters": [],
+   "grandes": [],
+   "dialogs": 0,
+   "videoAuto": 0,
+   "proibidos": [],
+   "h1": 1,
+   "titulo": "Página não encontrada · Korú"
+  }
+ ]
+}

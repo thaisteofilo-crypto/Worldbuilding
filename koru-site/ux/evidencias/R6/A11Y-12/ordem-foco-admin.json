@@ -1,0 +1,340 @@
+{
+ "data": "2026-11-24T19:19:24.744Z",
+ "rodada": "R6 revisor R4",
+ "res": [
+  {
+   "vp": 390,
+   "rota": "/admin",
+   "n": 51,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "3 · Livro13 capítulos · todos no@715 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@715 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@715 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@715 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@715 -> Pular para o conteúdo@12"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Novo texto",
+    "1 · Bíblia do Mundo12 partes · t",
+    "2 · Contos9 contos · todos no ar"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/leitoras",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Ver em tabela: Origens em tabela@2001 -> Pular para o conteúdo@1358",
+    "Pular para o conteúdo@1358 -> Escrever@930",
+    "Escrever@930 -> Leitoras@508",
+    "Leitoras@508 -> Conexões@86",
+    "Ver em tabela: Origens em tabela@2001 -> Pular para o conteúdo@1358",
+    "Pular para o conteúdo@1358 -> Escrever@930"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "7 dias",
+    "Taxa de fim",
+    "Temiku · Conto de OrigemMaior ta"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/conexoes",
+   "n": 58,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Epílogo@2831 -> Pular para o conteúdo@2139",
+    "Pular para o conteúdo@2139 -> Escrever@1711",
+    "Escrever@1711 -> Leitoras@1289",
+    "Leitoras@1289 -> Conexões@867",
+    "Conexões@867 -> Site@445"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "InstagramVocê posta; o site gera",
+    "SubstackVocê cola; o site prepar",
+    "Newsletter própriaNão existe hoj"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/arquivo",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Ver as imagens no site, como a l@4770 -> Pular para o conteúdo@3982",
+    "Pular para o conteúdo@3982 -> Escrever@3554",
+    "Escrever@3554 -> Leitoras@3132",
+    "Leitoras@3132 -> Conexões@2710",
+    "Conexões@2710 -> Site@2288",
+    "Site@2288 -> Imagens@199"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo16 es"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/texto/livro/01",
+   "n": 54,
+   "semVisivel": [
+    "DIV Texto"
+   ],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Mais ferramentas@27866 -> Pular para o conteúdo@27107",
+    "Pular para o conteúdo@27107 -> Escrever@26679",
+    "Escrever@26679 -> Leitoras@26257",
+    "Leitoras@26257 -> Conexões@25835",
+    "Conexões@25835 -> Site@25413",
+    "Opções@25523 -> O que ela é@258"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Opções",
+    "O que ela é"
+   ]
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/texto/novo",
+   "n": 54,
+   "semVisivel": [
+    "DIV Texto"
+   ],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [
+    "Texto (17%)"
+   ],
+   "saltos": [
+    "Mais ferramentas@796 -> Pular para o conteúdo@12",
+    "Mais ferramentas@796 -> Pular para o conteúdo@12",
+    "Mais ferramentas@796 -> Pular para o conteúdo@12"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "",
+    "Conto",
+    "Criar rascunho"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin",
+   "n": 51,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "3 · Livro13 capítulos · todos no@746 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@746 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@746 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@746 -> Pular para o conteúdo@12",
+    "3 · Livro13 capítulos · todos no@746 -> Pular para o conteúdo@12"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Novo texto",
+    "1 · Bíblia do Mundo12 partes · t",
+    "2 · Contos9 contos · todos no ar"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/leitoras",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Ver em tabela: Origens em tabela@1784 -> Pular para o conteúdo@1102",
+    "Pular para o conteúdo@1102 -> Escrever@646",
+    "Escrever@646 -> Leitoras@196",
+    "Ver em tabela: Origens em tabela@1784 -> Pular para o conteúdo@1102",
+    "Pular para o conteúdo@1102 -> Escrever@646",
+    "Escrever@646 -> Leitoras@196"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "7 dias",
+    "Taxa de fim",
+    "Temiku · Conto de OrigemMaior ta"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/conexoes",
+   "n": 58,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Glossário de Lugares@1936 -> Amara · Conto de Origem@1452",
+    "Kairo · Conto de Origem@1804 -> O que ela é@1452",
+    "Epílogo@1980 -> Pular para o conteúdo@1136",
+    "Pular para o conteúdo@1136 -> Escrever@680",
+    "Escrever@680 -> Leitoras@230",
+    "Leitoras@230 -> Conexões@6"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "InstagramVocê posta; o site gera",
+    "SubstackVocê cola; o site prepar",
+    "Newsletter própriaNão existe hoj"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/arquivo",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Ver as imagens no site, como a l@3294 -> Pular para o conteúdo@2546",
+    "Pular para o conteúdo@2546 -> Escrever@2090",
+    "Escrever@2090 -> Leitoras@1640",
+    "Leitoras@1640 -> Conexões@1190",
+    "Conexões@1190 -> Site@740",
+    "Site@740 -> Imagens@244"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo16 es"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/texto/livro/01",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Pular para o conteúdo@21403 -> Escrever@20947",
+    "Escrever@20947 -> Leitoras@20497",
+    "Leitoras@20497 -> Conexões@20047",
+    "Conexões@20047 -> Site@19597",
+    "Opções@19655 -> O que ela é@239",
+    "Pular para o conteúdo@21403 -> Escrever@20947"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Opções",
+    "O que ela é"
+   ]
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/texto/novo",
+   "n": 56,
+   "semVisivel": [],
+   "encobertos": [
+    "Pular para o conteúdo (100% por HEADER.sticky top-0 z-40 border-b border-ink bg)",
+    " (89% por HEADER.sticky top-0 z-40 border-b border-ink bg)",
+    "Inserir na linha (89% por HEADER.sticky top-0 z-40 border-b border-ink bg)"
+   ],
+   "parciais": [],
+   "saltos": [
+    "Texto@685 -> @-4",
+    "Inserir na linha@680 -> Pular para o conteúdo@12"
+   ],
+   "primeiras": [
+    "Pular para o conteúdo",
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "",
+    "Conto",
+    "Criar rascunho"
+   ]
+  }
+ ]
+}

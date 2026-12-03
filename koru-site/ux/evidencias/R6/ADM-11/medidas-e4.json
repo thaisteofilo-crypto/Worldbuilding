@@ -1,0 +1,958 @@
+{
+  "data": "2026-11-24T18:18:21.073Z",
+  "rodada": "R6 rodada 1 (E4)",
+  "base": "http://localhost:3000",
+  "telas": {
+    "/admin @390": {
+      "status": 200,
+      "altura": 900,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Escrever",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32,
+        32
+      ],
+      "linhaMaisBaixa": 64,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Novo texto"
+      ],
+      "interativosMax": 8,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo12 partes · todos no ar",
+        "2 · Contos9 contos · todos no ar",
+        "3 · Livro13 capítulos · todos no ar"
+      ],
+      "interativosPorTela": [
+        8,
+        8
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-390.png"
+    },
+    "/admin/texto/novo @390": {
+      "status": 200,
+      "altura": 1173,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Novo texto",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Criar rascunho"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "INPUT",
+        "Bíblia",
+        "Conto",
+        "Capítulo",
+        "Criar rascunho",
+        "[toolbar] Formatação"
+      ],
+      "interativosPorTela": [
+        10,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-novo-390.png"
+    },
+    "/admin/texto/contos/amara @390": {
+      "status": 200,
+      "altura": 20412,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Conto: Amara",
+        "familia": "hanken",
+        "peso": "700",
+        "tamanho": "12.0001px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Amara · Conto de Origem",
+        "[toolbar] Formatação"
+      ],
+      "interativosPorTela": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-390.png"
+    },
+    "/admin/texto/contos/amara?parte=audio @390": {
+      "status": 200,
+      "altura": 900,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Amara · Conto de Origem",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ],
+      "interativosPorTela": [
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-parte-audio-390.png"
+    },
+    "/admin/texto/contos/amara?parte=divulgar @390": {
+      "status": 200,
+      "altura": 1052,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Amara · Conto de Origem",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 11,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack",
+        "Ver as leituras desta obra"
+      ],
+      "interativosPorTela": [
+        10,
+        11
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-parte-divulgar-390.png"
+    },
+    "/admin/arquivo @390": {
+      "status": 200,
+      "altura": 4910,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "interativosPorTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-390.png"
+    },
+    "/admin/arquivo/imagens @390": {
+      "status": 200,
+      "altura": 4910,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "interativosPorTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-imagens-390.png"
+    },
+    "/admin/arquivo/imagens/personagem @390": {
+      "status": 200,
+      "altura": 4910,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Enviar imagem: Manutenção",
+        "Capas dos textos34 capas · uma por parte da Bíblia",
+        "Retratos das personagens9 retratos · o que aparece",
+        "Descrições das imagens",
+        "Ver as imagens no site, como a leitora vê"
+      ],
+      "interativosPorTela": [
+        8,
+        7,
+        7,
+        6,
+        6,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-imagens-personagem-390.png"
+    },
+    "/admin/arquivo/configuracoes @390": {
+      "status": 200,
+      "altura": 900,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Ver a página inicial"
+      ],
+      "interativosMax": 12,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Site",
+        "Abertura",
+        "Chamadas da página inicial",
+        "Perguntas ao mundo",
+        "Ver a página inicial"
+      ],
+      "interativosPorTela": [
+        12,
+        12
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-configuracoes-390.png"
+    },
+    "/admin/arquivo/conversas @390": {
+      "status": 200,
+      "altura": 900,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Aprovar"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Aprovar: Moderação chromium- mwvaebfo: o que guard",
+        "Deixar oculta e ver a próxima"
+      ],
+      "interativosPorTela": [
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-conversas-390.png"
+    },
+    "/admin/arquivo/ao-vivo @390": {
+      "status": 200,
+      "altura": 5158,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "40px"
+      },
+      "espacosEntreSecoes": [
+        32
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Trocar imagem"
+      ],
+      "interativosMax": 12,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Home",
+        "Livro",
+        "Contos",
+        "Mundo",
+        "OutrasOutras telas"
+      ],
+      "interativosPorTela": [
+        12,
+        10,
+        10,
+        10,
+        9,
+        10,
+        10
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-ao-vivo-390.png"
+    },
+    "/admin @1440": {
+      "status": 200,
+      "altura": 956,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Escrever",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48,
+        48
+      ],
+      "linhaMaisBaixa": 64,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Novo texto"
+      ],
+      "interativosMax": 8,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Novo texto",
+        "1 · Bíblia do Mundo12 partes · todos no ar",
+        "2 · Contos9 contos · todos no ar",
+        "3 · Livro13 capítulos · todos no ar"
+      ],
+      "interativosPorTela": [
+        8,
+        8
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-1440.png"
+    },
+    "/admin/texto/novo @1440": {
+      "status": 200,
+      "altura": 1306,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Novo texto",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Criar rascunho"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "INPUT",
+        "Bíblia",
+        "Conto",
+        "Capítulo",
+        "Criar rascunho",
+        "[toolbar] Formatação"
+      ],
+      "interativosPorTela": [
+        10,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-novo-1440.png"
+    },
+    "/admin/texto/contos/amara @1440": {
+      "status": 200,
+      "altura": 15892,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Conto: Amara",
+        "familia": "hanken",
+        "peso": "700",
+        "tamanho": "15.9997px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Amara · Conto de Origem",
+        "[toolbar] Formatação"
+      ],
+      "interativosPorTela": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-1440.png"
+    },
+    "/admin/texto/contos/amara?parte=audio @1440": {
+      "status": 200,
+      "altura": 956,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Amara · Conto de Origem",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Escolher áudio"
+      ],
+      "interativosPorTela": [
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-parte-audio-1440.png"
+    },
+    "/admin/texto/contos/amara?parte=divulgar @1440": {
+      "status": 200,
+      "altura": 1041,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Amara · Conto de Origem",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": null,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Opções"
+      ],
+      "interativosMax": 11,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Texto",
+        "Áudio",
+        "Divulgar",
+        "Opções",
+        "Gerar post",
+        "Copiar texto para o Substack",
+        "Ver as leituras desta obra"
+      ],
+      "interativosPorTela": [
+        10,
+        11
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-texto-contos-amara-parte-divulgar-1440.png"
+    },
+    "/admin/arquivo @1440": {
+      "status": 200,
+      "altura": 3434,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "interativosPorTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-1440.png"
+    },
+    "/admin/arquivo/imagens @1440": {
+      "status": 200,
+      "altura": 3434,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "interativosPorTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-imagens-1440.png"
+    },
+    "/admin/arquivo/imagens/personagem @1440": {
+      "status": 200,
+      "altura": 3434,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Enviar imagem"
+      ],
+      "interativosMax": 10,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Enviar imagem: Abertura da home",
+        "Enviar imagem: Cartão do Livro",
+        "Enviar imagem: Cartão dos Contos"
+      ],
+      "interativosPorTela": [
+        10,
+        8,
+        8,
+        10
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-imagens-personagem-1440.png"
+    },
+    "/admin/arquivo/configuracoes @1440": {
+      "status": 200,
+      "altura": 956,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Ver a página inicial"
+      ],
+      "interativosMax": 12,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Site",
+        "Abertura",
+        "Chamadas da página inicial",
+        "Perguntas ao mundo",
+        "Ver a página inicial"
+      ],
+      "interativosPorTela": [
+        12,
+        12
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-configuracoes-1440.png"
+    },
+    "/admin/arquivo/conversas @1440": {
+      "status": 200,
+      "altura": 956,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Aprovar"
+      ],
+      "interativosMax": 9,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Aprovar: Moderação chromium- mwvaebfo: o que guard",
+        "Deixar oculta e ver a próxima"
+      ],
+      "interativosPorTela": [
+        9,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-conversas-1440.png"
+    },
+    "/admin/arquivo/ao-vivo @1440": {
+      "status": 200,
+      "altura": 5652,
+      "rolagemHorizontal": false,
+      "h1": {
+        "texto": "Site",
+        "familia": "interTight",
+        "peso": "300",
+        "tamanho": "64px"
+      },
+      "espacosEntreSecoes": [
+        48
+      ],
+      "linhaMaisBaixa": 48,
+      "linhasAbaixoDe48": [],
+      "textosAbaixoDe15": [],
+      "margensNegativas": [],
+      "textosAcimaDe75": [],
+      "primarias": [
+        "Trocar imagem"
+      ],
+      "interativosMax": 12,
+      "interativosNaTelaMax": [
+        "Escrever",
+        "Leitoras",
+        "Conexões",
+        "Site",
+        "Imagens",
+        "TextosTextos do site",
+        "PerguntasPerguntas ao mundo11 esperando",
+        "Home",
+        "Livro",
+        "Contos",
+        "Mundo",
+        "OutrasOutras telas"
+      ],
+      "interativosPorTela": [
+        12,
+        11,
+        10,
+        10,
+        9,
+        10,
+        9
+      ],
+      "errosConsole": [],
+      "print": "ADM-11/admin-arquivo-ao-vivo-1440.png"
+    }
+  }
+}

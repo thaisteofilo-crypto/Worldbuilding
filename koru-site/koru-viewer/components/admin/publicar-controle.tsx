@@ -2,9 +2,9 @@
 
 import * as React from "react"
 import { useRouter } from "next/navigation"
+import { ArrowSquareOutIcon, CalendarBlankIcon, PaperPlaneTiltIcon, PencilSimpleIcon, TrashIcon } from "@phosphor-icons/react"
 
 import type { EstadoEditorial } from "@/lib/contracts"
-import { acaoEstado, acaoExcluir } from "@/app/admin/_lib/acoes"
 import { seguro } from "@/components/admin/acao-segura"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -20,14 +20,77 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog"
 import { toast } from "@/components/ui/toast"
-import { dataCurta, localSaoPauloParaIso, rotuloEstado, sugestaoAgendamento } from "./estado"
+import { localSaoPauloParaIso, quandoHumano, rotuloEstado, sugestaoAgendamento, sugestoesAgendamento } from "./estado"
+import { LevarSubstack } from "./levar-substack"
+import { ItemMenu, MenuOpcoes } from "./menu-opcoes"
 
 /*
- * Botão único de publicação (ADM-02, HEU-03). Abrir o texto → "Publicar" →
- * "Agora" = 3 toques. Sem modal "tem certeza?": a confirmação é o toast
- * "Publicado. Desfazer" (8 s). Exclusão definitiva só para arquivados,
- * com diálogo que nomeia o texto.
+ * Publicação (ADM-02, ADM-05, HEU-03, UX-01). Na página do texto, o estado e
+ * a ação ficam no cabeçalho, à direita (como no Google Docs, ADM-05 item
+ * 14). R6 (HEU-14, HIE-01, HIE-03): o rótulo diz a ação.
+ *   - rascunho/agendado: 1 botão primário "Publicar" (abre Agora/Agendar);
+ *   - no ar/arquivado: o primário é "Ver como leitora" (conferir o que está
+ *     no site) e "Mudar estado" (secundário, subordinado) abre Agendar,
+ *     Tirar do ar, Arquivar ou Voltar para rascunho. Não há
+ * mais barra flutuante no rodapé cobrindo a folha. Dentro: Agora, Agendar
+ * (sugestões de 1 toque e dia/hora com rótulo humano), Ver como leitora,
+ * Tirar do ar, Arquivar.
+ * Sem modal "tem certeza?": toda troca de estado volta com "Desfazer" no
+ * aviso (8 s). Exclusão definitiva só para arquivados, com diálogo nominal.
  */
+
+/*
+ * As Server Actions entram por import dinâmico: o Storybook (Vite) não
+ * empacota o lado servidor, e assim as stories desta barra e da lista abrem.
+ * No Next o efeito é o mesmo de um import estático.
+ */
+const acoes = () => import("@/app/admin/_lib/acoes")
+const acaoEstado = async (...a: Parameters<Awaited<ReturnType<typeof acoes>>["acaoEstado"]>) => (await acoes()).acaoEstado(...a)
+const acaoExcluir = async (slug: string) => (await acoes()).acaoExcluir(slug)
+
+/** Troca o estado e oferece Desfazer no aviso (tarefa 18: 1 toque). */
+function useMudarEstado(slug: string, aoMudar?: (estado: EstadoEditorial, em: string | null) => void) {
+  const router = useRouter()
+  return React.useCallback(
+    async function mudar(
+      novo: EstadoEditorial,
+      em: string | null,
+      aviso: string,
+      anteriorEm: string | null = null,
+      /** Texto do aviso que aparece na hora (HEU-01: retorno em ≤100 ms quando o menu fecha). */
+      carregando?: string
+    ): Promise<boolean> {
+      // O mesmo aviso troca de texto no lugar ("Publicando…" → "Publicado."), sem pular.
+      const id = carregando ? `estado-${slug}-${Date.now()}` : undefined
+      if (id) toast.aviso(carregando!, { id, duration: Infinity })
+      const r = await seguro(acaoEstado(slug, novo, em))
+      if (!r.ok) {
+        toast.erro(r.erro, { id, duration: undefined, tentarDeNovo: () => void mudar(novo, em, aviso, anteriorEm, carregando) })
+        return false
+      }
+      const anterior = r.valor.anterior
+      const voltaEm = anterior === "agendado" ? anteriorEm : null
+      aoMudar?.(novo, em)
+      router.refresh()
+      toast.sucesso(aviso, {
+        id,
+        duration: undefined,
+        desfazer: async () => {
+          const volta = await seguro(acaoEstado(slug, anterior, voltaEm))
+          if (!volta.ok) {
+            toast.erro(volta.erro)
+            return
+          }
+          aoMudar?.(anterior, voltaEm)
+          router.refresh()
+          toast.aviso("Desfeito.")
+        },
+      })
+      return true
+    },
+    [slug, router, aoMudar]
+  )
+}
 
 interface PublicarControleProps {
   slug: string
@@ -36,8 +99,18 @@ interface PublicarControleProps {
   estado: EstadoEditorial
   publicarEm: string | null
   canonico: boolean
+  /** Abre já no agendamento (vindo de "Agendar" na lista: tarefa 17). */
+  abrirAgendando?: boolean
   /** Garante que o texto em edição foi salvo antes de mudar o estado. */
   antesDeMudar?: () => Promise<boolean>
+  /** Estado do salvamento ("Salvo"), ao lado do estado editorial. */
+  aviso?: React.ReactNode
+  /** Corpo atual do texto: com ele, publicar abre o passo "Levar para o Substack" (FLX-02). */
+  corpo?: () => string
+  /** Endereço do Substack (Conexões), para o passo depois de publicar. */
+  substack?: string | null
+  /** Só Storybook/testes: abre o painel já no passo do Substack (como depois de "Publicar agora"). */
+  publicouInicial?: boolean
   onEstado: (estado: EstadoEditorial, publicarEm: string | null) => void
 }
 
@@ -48,49 +121,51 @@ export function PublicarControle({
   estado,
   publicarEm,
   canonico,
+  abrirAgendando = false,
   antesDeMudar,
+  aviso,
+  corpo,
+  substack,
+  publicouInicial = false,
   onEstado,
 }: PublicarControleProps) {
   const router = useRouter()
-  const [aberto, setAberto] = React.useState(false)
-  const [agendando, setAgendando] = React.useState(false)
-  const [quando, setQuando] = React.useState(sugestaoAgendamento)
+  const podeAgendar = estado !== "arquivado"
+  const [aberto, setAberto] = React.useState((abrirAgendando && podeAgendar) || publicouInicial)
+  const [agendando, setAgendando] = React.useState(abrirAgendando && podeAgendar)
+  const sugestoes = React.useMemo(() => sugestoesAgendamento(), [])
+  const [quando, setQuando] = React.useState(() => sugestoes[0]?.valor ?? sugestaoAgendamento())
+  const [outro, setOutro] = React.useState(false)
   const [erroQuando, setErroQuando] = React.useState<string | null>(null)
   const [excluir, setExcluir] = React.useState(false)
+  /** Depois de "Publicar agora": o mesmo painel mostra o passo do Substack. */
+  const [publicou, setPublicou] = React.useState(publicouInicial)
+  const barraRef = React.useRef<HTMLDivElement>(null)
+  const mudarEstado = useMudarEstado(slug, onEstado)
 
   const publicavel = estado === "rascunho" || estado === "agendado"
 
   async function mudar(novo: EstadoEditorial, em: string | null, aviso: string) {
-    if (antesDeMudar && !(await antesDeMudar())) return
-    const r = await seguro(acaoEstado(slug, novo, em))
-    if (!r.ok) {
-      toast.erro(r.erro, { tentarDeNovo: () => void mudar(novo, em, aviso) })
+    if (antesDeMudar && !(await antesDeMudar())) {
+      toast.erro("O texto não salvou, então nada mudou. Confira a conexão e tente de novo.", {
+        tentarDeNovo: () => void mudar(novo, em, aviso),
+      })
       return
     }
-    const anterior = r.valor.anterior
-    const anteriorEm = publicarEm
-    onEstado(novo, em)
-    setAberto(false)
+    const ok = await mudarEstado(novo, em, aviso, publicarEm)
+    if (!ok) return
     setAgendando(false)
-    router.refresh()
-    // A11Y-04: "Tirar do ar" some depois da ação; o foco não pode cair no body.
+    if (novo === "no_ar" && corpo) {
+      setPublicou(true)
+      return
+    }
+    setAberto(false)
+    // A11Y-04: o item tocado some depois da ação; o foco não pode cair no body.
     requestAnimationFrame(() => {
       const ativo = document.activeElement
       if (!ativo || ativo === document.body || !ativo.isConnected) {
         barraRef.current?.querySelector<HTMLButtonElement>("button[data-gatilho-publicar]")?.focus()
       }
-    })
-    toast.sucesso(aviso, {
-      desfazer: async () => {
-        const volta = await seguro(acaoEstado(slug, anterior, anterior === "agendado" ? anteriorEm : null))
-        if (!volta.ok) {
-          toast.erro(volta.erro)
-          return
-        }
-        onEstado(anterior, anterior === "agendado" ? anteriorEm : null)
-        router.refresh()
-        toast.aviso("Desfeito.")
-      },
     })
   }
 
@@ -101,30 +176,15 @@ export function PublicarControle({
     return null
   }
 
+  const isoQuando = localSaoPauloParaIso(quando)
+  const rotuloQuando = isoQuando ? quandoHumano(isoQuando) : null
+
   async function confirmarAgendamento() {
     const erro = validarQuando(quando)
     setErroQuando(erro)
-    if (erro) return
-    const iso = localSaoPauloParaIso(quando)!
-    await mudar("agendado", iso, `Agendado para ${dataCurta(iso)}.`)
+    if (erro || !isoQuando) return
+    await mudar("agendado", isoQuando, `Agendado para ${quandoHumano(isoQuando)}.`)
   }
-
-  // A11Y-03: a barra é sticky no rodapé; publica a altura dela em --publicar-h
-  // para o scroll-padding-bottom do html não deixar controle focado por baixo.
-  const barraRef = React.useRef<HTMLDivElement>(null)
-  React.useEffect(() => {
-    const el = barraRef.current
-    if (!el) return
-    const raiz = document.documentElement
-    const medir = () => raiz.style.setProperty("--publicar-h", `${el.offsetHeight}px`)
-    medir()
-    const ro = new ResizeObserver(medir)
-    ro.observe(el)
-    return () => {
-      ro.disconnect()
-      raiz.style.removeProperty("--publicar-h")
-    }
-  }, [])
 
   async function apagar() {
     const r = await seguro(acaoExcluir(slug))
@@ -138,94 +198,157 @@ export function PublicarControle({
   }
 
   return (
-    <div
-      ref={barraRef}
-      data-slot="barra-publicar"
-      className="sticky bottom-0 z-30 -mx-[var(--gutter)] mt-8 border-t border-ink bg-paper px-[var(--gutter)] pb-[max(12px,env(safe-area-inset-bottom))] pt-3 sm:-mx-5 sm:px-5"
-    >
-      <div className="flex items-center gap-3">
-        <p className="min-w-0 flex-1 text-ui" aria-live="polite">
+    <div ref={barraRef} data-slot="barra-publicar" className="flex w-full min-w-0 items-center justify-between gap-3">
+      <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
+        <p className="min-w-0 truncate text-ui" aria-live="polite">
           <span className="sr-only">Estado: </span>
           <span className="font-bold">{rotuloEstado(estado, publicarEm)}</span>
         </p>
-        {estado === "no_ar" && (
-          <Button variant="secundaria" onClick={() => mudar("rascunho", null, "Saiu do ar.")}>
-            Tirar do ar
+        {aviso}
+      </div>
+      <div className="flex shrink-0 items-center gap-2">
+        {!publicavel && (
+          // A ação principal de um texto no ar (ou arquivado): conferir como a leitora vê.
+          <Button variant="primaria" asChild>
+            <a href={`/admin/ver-como-leitora?href=${encodeURIComponent(href)}`} target="_blank" rel="noopener">
+              <ArrowSquareOutIcon aria-hidden="true" />
+              {/* No celular a linha divide espaço com o estado e "Mudar estado": rótulo curto. */}
+              <span className="sm:hidden">Ver no site</span>
+              <span className="hidden sm:inline">Ver como leitora</span>
+            </a>
           </Button>
         )}
-        <Sheet open={aberto} onOpenChange={(v) => (setAberto(v), v || setAgendando(false))}>
+        <Sheet
+          open={aberto}
+          onOpenChange={(v) => {
+            setAberto(v)
+            if (!v) {
+              setAgendando(false)
+              setOutro(false)
+              setErroQuando(null)
+              setPublicou(false)
+            }
+          }}
+        >
           <SheetTrigger asChild>
-            <Button data-gatilho-publicar="" variant={publicavel ? "primaria" : "secundaria"}>{publicavel ? "Publicar" : "Opções"}</Button>
+            {/* R6 (PAR-03, HEU-14): 1 primária por tela; o rótulo diz a ação. */}
+            <Button data-gatilho-publicar="" variant={publicavel ? "primaria" : "secundaria"}>
+              {publicavel ? "Publicar" : "Mudar estado"}
+            </Button>
           </SheetTrigger>
-          <SheetContent side="bottom" className="sm:mx-auto sm:max-w-lg sm:rounded-b-none">
+          <SheetContent side="bottom" className="sm:mx-auto sm:max-w-lg">
             <SheetHeader>
-              <SheetTitle>{publicavel ? "Publicar" : "Opções"}</SheetTitle>
+              <SheetTitle>{publicou ? "Publicado. Agora, o Substack" : agendando ? "Agendar" : publicavel ? "Publicar" : "Mudar estado"}</SheetTitle>
               <SheetDescription className="font-serif text-obra">{titulo}</SheetDescription>
             </SheetHeader>
             <div className="flex flex-col gap-2.5 px-[18px] pb-4">
-              {publicavel && (
-                <Button className="w-full" onClick={() => mudar("no_ar", null, "Publicado.")}>
-                  Agora
-                </Button>
-              )}
-              {publicavel && !agendando && (
-                <Button variant="secundaria" className="w-full" onClick={() => setAgendando(true)}>
-                  Agendar
-                </Button>
-              )}
-              {publicavel && agendando && (
-                <div className="flex flex-col gap-2 rounded-md border border-mist-200 bg-mist-50 p-3">
-                  <Label htmlFor="quando">Dia e hora (horário de Brasília)</Label>
-                  <Input
-                    id="quando"
-                    type="datetime-local"
-                    value={quando}
-                    onChange={(e) => setQuando(e.target.value)}
-                    validar={validarQuando}
-                    erro={erroQuando}
-                  />
-                  <Button variant="secundaria" className="w-full" onClick={confirmarAgendamento}>
-                    Agendar
+              {publicou && corpo ? (
+                <div className="flex flex-col gap-6" data-slot="passo-substack">
+                  <LevarSubstack slug={slug} href={href} titulo={titulo} corpo={corpo} nivel={3} endereco={substack} />
+                  <Button variant="secundaria" className="w-full" onClick={() => setAberto(false)}>
+                    Concluir
                   </Button>
                 </div>
-              )}
-              <Button variant="secundaria" className="w-full" asChild>
-                <a href={`/admin/ver-como-leitora?href=${encodeURIComponent(href)}`} target="_blank" rel="noopener">
-                  Ver como leitora
-                </a>
-              </Button>
-              {estado === "agendado" && (
-                <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Agendamento cancelado.")}>
-                  Cancelar agendamento
-                </Button>
-              )}
-              {estado === "no_ar" && (
-                <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Saiu do ar.")}>
-                  Tirar do ar
-                </Button>
-              )}
-              {estado === "arquivado" ? (
-                <>
-                  <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Voltou para rascunho.")}>
-                    Voltar para rascunho
+              ) : agendando ? (
+                <div className="flex flex-col gap-3" data-slot="agendar">
+                  {estado === "no_ar" && <p className="text-ui">O texto sai do ar agora e volta no horário escolhido.</p>}
+                  <div role="group" aria-label="Quando" className="flex flex-wrap gap-2">
+                    {sugestoes.map((s) => (
+                      <Button
+                        key={s.valor}
+                        variant="segmentado"
+                        size="compacto"
+                        aria-pressed={!outro && quando === s.valor}
+                        onClick={() => (setOutro(false), setQuando(s.valor), setErroQuando(null))}
+                      >
+                        {s.rotulo}
+                      </Button>
+                    ))}
+                    <Button variant="segmentado" size="compacto" aria-pressed={outro} onClick={() => setOutro(true)}>
+                      Outro dia
+                    </Button>
+                  </div>
+                  {outro && (
+                    <div className="flex flex-col gap-1.5">
+                      <Label htmlFor="quando">Dia e hora (horário de Brasília)</Label>
+                      <Input
+                        id="quando"
+                        type="datetime-local"
+                        value={quando}
+                        onChange={(e) => (setQuando(e.target.value), setErroQuando(null))}
+                        validar={validarQuando}
+                        erro={erroQuando}
+                      />
+                    </div>
+                  )}
+                  <Button className="w-full" onClick={confirmarAgendamento} disabled={!rotuloQuando}>
+                    {rotuloQuando ? `Agendar para ${rotuloQuando}` : "Agendar"}
                   </Button>
-                  {/*
-                    HEU-03, exceção documentada: "Excluir para sempre" só existe
-                    em Arquivados, só para texto não canônico e passa pelo
-                    diálogo que nomeia o item. É exclusão lógica (excluirTexto
-                    marca o texto como excluído); a UI nunca dispara DELETE
-                    físico no banco nem no Storage.
-                  */}
-                  {!canonico && (
-                    <Button variant="secundaria" className="w-full border-dashed" onClick={() => setExcluir(true)}>
-                      Excluir para sempre
+                  <Button variant="secundaria" className="w-full" onClick={() => setAgendando(false)}>
+                    Voltar
+                  </Button>
+                </div>
+              ) : (
+                <>
+                  {publicavel && (
+                    <Button className="w-full" onClick={() => mudar("no_ar", null, "Publicado.")}>
+                      Publicar agora
+                    </Button>
+                  )}
+                  {podeAgendar && (
+                    <Button variant="secundaria" className="w-full" onClick={() => setAgendando(true)}>
+                      <CalendarBlankIcon aria-hidden="true" />
+                      {estado === "agendado" ? "Mudar o horário" : "Agendar"}
+                    </Button>
+                  )}
+                  {publicavel && (
+                    <Button variant="secundaria" className="w-full" asChild>
+                      <a href={`/admin/ver-como-leitora?href=${encodeURIComponent(href)}`} target="_blank" rel="noopener">
+                        <ArrowSquareOutIcon aria-hidden="true" />
+                        Ver como leitora
+                      </a>
+                    </Button>
+                  )}
+                  {estado === "agendado" && (
+                    <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Agendamento cancelado.")}>
+                      Cancelar agendamento
+                    </Button>
+                  )}
+                  {estado === "no_ar" && (
+                    <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Saiu do ar.")}>
+                      Tirar do ar
+                    </Button>
+                  )}
+                  {estado === "arquivado" ? (
+                    <>
+                      <Button variant="secundaria" className="w-full" onClick={() => mudar("rascunho", null, "Voltou para rascunho.")}>
+                        Voltar para rascunho
+                      </Button>
+                      {/*
+                        HEU-03, exceção a decidir com a autora: "Excluir para sempre"
+                        só existe em Arquivados, só para texto não canônico e passa
+                        pelo diálogo que nomeia o item. É o ÚNICO delete físico que
+                        a UI dispara (excluirDefinitivo: apaga o arquivo de content/
+                        e a linha de documents_catalog). Fio coral de 2px: parece
+                        perigoso, nunca desabilitado (o tracejado é do disabled).
+                      */}
+                      {!canonico && (
+                        <Button
+                          variant="secundaria"
+                          className="w-full border-2 border-coral bg-paper hover:bg-rosa-palido"
+                          onClick={() => setExcluir(true)}
+                        >
+                          <TrashIcon aria-hidden="true" />
+                          Excluir para sempre
+                        </Button>
+                      )}
+                    </>
+                  ) : (
+                    <Button variant="secundaria" className="w-full" onClick={() => mudar("arquivado", null, "Arquivado.")}>
+                      Arquivar
                     </Button>
                   )}
                 </>
-              ) : (
-                <Button variant="secundaria" className="w-full" onClick={() => mudar("arquivado", null, "Arquivado.")}>
-                  Arquivar
-                </Button>
               )}
             </div>
           </SheetContent>
@@ -254,44 +377,42 @@ export function PublicarControle({
 }
 
 /**
- * Controle direto na linha da lista (ADM-02): 1 toque publica ou tira do ar,
- * e o aviso traz "Desfazer". Agendar e o resto ficam dentro do texto.
+ * 1 controle por linha da lista (ADM-01, ADM-02, UX-01): o círculo "Opções",
+ * sem ação destrutiva. Publicar está a 2 toques (tarefa 16) e mostra
+ * "Publicando…" na hora em que o menu fecha (HEU-01); Agendar abre o texto já
+ * no agendamento (tarefa 17). Tirar do ar, Cancelar agendamento e Arquivar
+ * ficam só no sheet da página do texto, com Desfazer.
  */
-export function PublicarRapido({ slug, titulo, estado }: { slug: string; titulo: string; estado: EstadoEditorial }) {
-  const router = useRouter()
-  const [ocupado, setOcupado] = React.useState(false)
-  if (estado === "arquivado" || estado === "agendado") return null
-  const noAr = estado === "no_ar"
-
-  async function trocar() {
-    setOcupado(true)
-    const r = await seguro(acaoEstado(slug, noAr ? "rascunho" : "no_ar", null))
-    setOcupado(false)
-    if (!r.ok) {
-      toast.erro(r.erro)
-      return
-    }
-    const anterior = r.valor.anterior
-    router.refresh()
-    toast.sucesso(noAr ? "Saiu do ar." : "Publicado.", {
-      desfazer: async () => {
-        const volta = await seguro(acaoEstado(slug, anterior, null))
-        if (!volta.ok) return toast.erro(volta.erro)
-        router.refresh()
-        toast.aviso("Desfeito.")
-      },
-    })
-  }
-
+export function OpcoesDaLinha({
+  slug,
+  titulo,
+  estado,
+  publicarEm,
+  className,
+}: {
+  slug: string
+  titulo: string
+  estado: EstadoEditorial
+  publicarEm: string | null
+  className?: string
+}) {
+  const mudar = useMudarEstado(slug)
+  const abrir = `/admin/texto/${slug}`
   return (
-    <Button
-      variant="secundaria"
-      size="compacto"
-      disabled={ocupado}
-      onClick={trocar}
-      aria-label={`${noAr ? "Tirar do ar" : "Publicar"}: ${titulo}`}
-    >
-      {noAr ? "Tirar do ar" : "Publicar"}
-    </Button>
+    <MenuOpcoes rotulo={`Opções: ${titulo}`} className={className}>
+      {(estado === "rascunho" || estado === "agendado") && (
+        <ItemMenu onSelect={() => void mudar("no_ar", null, "Publicado.", publicarEm, "Publicando…")}>
+          <PaperPlaneTiltIcon size={18} aria-hidden="true" /> Publicar agora
+        </ItemMenu>
+      )}
+      {estado !== "arquivado" && (
+        <ItemMenu href={`${abrir}?agendar=1`}>
+          <CalendarBlankIcon size={18} aria-hidden="true" /> {estado === "agendado" ? "Mudar o horário" : "Agendar"}
+        </ItemMenu>
+      )}
+      <ItemMenu href={abrir}>
+        <PencilSimpleIcon size={18} aria-hidden="true" /> Abrir o texto
+      </ItemMenu>
+    </MenuOpcoes>
   )
 }

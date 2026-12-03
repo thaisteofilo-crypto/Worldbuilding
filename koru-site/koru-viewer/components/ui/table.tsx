@@ -3,9 +3,16 @@ import * as React from "react"
 import { cn } from "@/lib/utils"
 
 /*
- * Tabela switch-lit: fio de 2px no cabeçalho, 1px nas linhas, hover #F0F3EE
- * em 150ms. O contêiner rola sozinho (nunca a página) e é uma região
- * rotulada e focável (MOB-01, MUN-03, A11Y-04).
+ * Tabela switch-lit: fio de 2px no cabeçalho, 1px nas linhas. A linha não
+ * ganha fundo no hover nem na seleção: com border-collapse o canto das
+ * células não arredonda, e uma faixa reta dentro da coluna fere a regra de
+ * cantos (FORM-02); a linha selecionada fica em negrito. O contêiner rola
+ * sozinho (nunca a página) e é uma região rotulada e focável (MOB-01,
+ * MUN-03, A11Y-04); o foco dele segue o raio de 6px.
+ * Da base shadcn: TableCaption (legenda abaixo, nome da tabela para leitor
+ * de tela) e TableFooter (total, fio de 2px em cima, como o cabeçalho).
+ * O texto quebra linha (sem whitespace-nowrap): a 390px a tabela rola só
+ * quando a palavra não cabe.
  */
 function Table({
   className,
@@ -21,7 +28,7 @@ function Table({
       role="region"
       aria-label={rotulo}
       tabIndex={0}
-      className="relative w-full overflow-x-auto"
+      className="relative w-full overflow-x-auto rounded-sm"
     >
       <table
         data-slot="table"
@@ -40,25 +47,39 @@ function TableBody({ className, ...props }: React.ComponentProps<"tbody">) {
   return <tbody data-slot="table-body" className={className} {...props} />
 }
 
-function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
+function TableFooter({ className, ...props }: React.ComponentProps<"tfoot">) {
   return (
-    <tr
-      data-slot="table-row"
-      className={cn(
-        "border-b border-ink transition-[background-color] duration-150 ease-[ease] hover:bg-mist-50 data-[state=selected]:bg-mist-50",
-        className
-      )}
+    <tfoot
+      data-slot="table-footer"
+      className={cn("border-t-2 border-ink font-bold [&>tr:last-child]:border-b-0", className)}
       {...props}
     />
   )
 }
 
+function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
+  return (
+    <tr
+      data-slot="table-row"
+      className={cn("border-b border-ink data-[state=selected]:font-bold", className)}
+      {...props}
+    />
+  )
+}
+
+/* scope="row" (cabeçalho de linha, 1ª coluna do corpo) tem o ritmo da
+   célula: sem a altura fixa nem o alinhamento de base do cabeçalho, e
+   herda o peso da linha (fica em negrito só se a linha estiver selecionada). */
 function TableHead({ className, scope = "col", ...props }: React.ComponentProps<"th">) {
   return (
     <th
       data-slot="table-head"
       scope={scope}
-      className={cn("h-11 px-2 pb-1.5 text-left align-bottom text-ui font-bold", className)}
+      className={cn(
+        "px-2 text-left text-ui",
+        scope === "row" ? "py-3.5 align-middle [font-weight:inherit]" : "h-11 pb-1.5 align-bottom font-bold",
+        className
+      )}
       {...props}
     />
   )
@@ -68,4 +89,8 @@ function TableCell({ className, ...props }: React.ComponentProps<"td">) {
   return <td data-slot="table-cell" className={cn("px-2 py-3.5 align-middle", className)} {...props} />
 }
 
-export { Table, TableHeader, TableBody,  TableHead, TableRow, TableCell,  }
+function TableCaption({ className, ...props }: React.ComponentProps<"caption">) {
+  return <caption data-slot="table-caption" className={cn("mt-3 text-left text-ui text-ink", className)} {...props} />
+}
+
+export { Table, TableHeader, TableBody, TableFooter, TableHead, TableRow, TableCell, TableCaption }

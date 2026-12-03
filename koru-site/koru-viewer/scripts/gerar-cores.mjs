@@ -22,6 +22,12 @@ const saida = `/*
  * GERADO por scripts/gerar-cores.mjs a partir do @theme de app/globals.css
  * (fonte única de cor, IDV-08). Não editar à mão: mude o @theme e rode
  * \`npm run cores\`. \`next/og\` (Satori + resvg) não resolve var(--color-*).
+ *
+ * EXCEÇÃO UI-02 (aceita na revisão R6): é o único arquivo fora de
+ * app/globals.css com cor literal. Não é cor nova: é a cópia gerada dos
+ * tokens do @theme para o renderizador de imagens, que não lê CSS. Nenhum
+ * componente da interface pinta com estes valores: servem a quem não lê
+ * CSS (imagens do /og, grafismos em SVG gerados no servidor, theme-color).
  */
 
 export const HEX = {

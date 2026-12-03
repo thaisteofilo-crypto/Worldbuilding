@@ -1,0 +1,43 @@
+[
+ {
+  "r": "C:/Program Files/Git/",
+  "w": 390,
+  "err": "Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200C:/Program Files/Git/\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "r": "/livro/01",
+  "w": 390,
+  "status": 200,
+  "title": "O que ela é, capítulo i · Korú",
+  "lang": "pt-BR",
+  "h1": 1,
+  "saltos": 0,
+  "alvos": 28,
+  "small": [],
+  "sobre": [
+   "\"Bomi Veh\" x \"Sumário\" 28x6"
+  ],
+  "nSobre": 1,
+  "primeiroFoc": "Menu",
+  "clicSemFoco": [],
+  "campos": [],
+  "lives": [
+   "SECTION[ live=polite hidden=null]"
+  ],
+  "axe": [],
+  "aaa": [],
+  "focos": 68,
+  "focoRuim": [
+   "NEXTJS-PORTAL \"NEXTJS-PORTAL\" ow=0 cr=4.4 oc=rgb(117, 117, 117) bg=rgb(249, 249, 247)",
+   "NEXTJS-PORTAL \"NEXTJS-PORTAL\" ow=0 cr=4.4 oc=rgb(117, 117, 117) bg=rgb(249, 249, 247)"
+  ],
+  "focoCoberto": [],
+  "focoParcial": [
+   "\"Pular para o texto\" 4pt por DIV.site-container grid h-[calc(va",
+   "\"NEXTJS-PORTAL\" 1pt por DIV.site-container flex flex-col i",
+   "\"Pular para o texto\" 4pt por P.mb-[1lh]",
+   "\"NEXTJS-PORTAL\" 1pt por DIV.site-container flex flex-col i",
+   "\"Pular para o texto\" 4pt por P.mb-[1lh]"
+  ]
+ }
+]

@@ -10,6 +10,7 @@ import { toast } from "@/components/ui/toast"
 import { cn } from "@/lib/utils"
 import { converterParaM4a, ErroFormato } from "@/lib/audio/converter-m4a"
 import { mapaCompleto } from "@/lib/audio/sincronia"
+import { SeletorArquivo } from "./seletor-arquivo"
 
 /*
  * Área "Áudio" do documento (AUD-04): escolher o arquivo (ou arrastar),
@@ -289,16 +290,15 @@ export function AreaAudio({ slug, paragrafos, publicada }: AreaAudioProps) {
     fase.tipo === "enviando" ? 0 : fase.tipo === "preparando" ? 1 : fase.tipo === "pronto" ? 2 : fase.tipo === "publicado" ? 3 : -1
 
   return (
-    <section aria-labelledby="audio-titulo" className="mt-10 [&_*]:scroll-mb-24">
+    <section id="audio" aria-labelledby="audio-titulo" className="scroll-mt-20 [&_*]:scroll-mb-24">
       <h2 id="audio-titulo" className="border-b border-ink pb-3 text-ui font-bold">
         Áudio
       </h2>
 
-      <input
+      <SeletorArquivo
         ref={inputRef}
         id="arquivo-audio"
         aria-label="Enviar arquivo de áudio"
-        type="file"
         accept={ACEITOS}
         className="sr-only"
         tabIndex={-1}
@@ -416,7 +416,7 @@ function Previa({ url, duracao }: { url: string; duracao: number }) {
         <div className="relative h-px flex-1 bg-mist-200" aria-hidden="true">
           <div className="absolute inset-y-0 left-0 bg-ink" style={{ width: `${duracao ? (t / duracao) * 100 : 0}%` }} />
         </div>
-        <span className="font-mono text-caption tabular-nums">
+        <span className="font-mono text-ui tabular-nums">
           {tempo(t)} / {tempo(duracao)}
         </span>
       </div>
@@ -479,7 +479,7 @@ function Marcacao({
         <div className="rounded-md border border-mist-200 bg-mist-50 p-3">
           {proximo < paragrafos.length ? (
             <>
-              <p className="text-caption font-bold uppercase tracking-[0.1em]" aria-live="polite">
+              <p className="text-ui font-bold" aria-live="polite">
                 Parágrafo {proximo + 1} de {paragrafos.length}
               </p>
               <p className="mt-1 line-clamp-2 font-serif text-read">{paragrafos[proximo]}</p>
@@ -501,7 +501,7 @@ function Marcacao({
       )}
       {completo && paragrafos.length > 1 && (
         <div data-slot="previa-destaque" className="rounded-md border border-mist-200 p-3">
-          <p className="text-caption font-bold uppercase tracking-[0.1em]">Como a leitora vai ver</p>
+          <p className="text-ui font-bold">Como a leitora vai ver</p>
           <p className="mt-1 text-ui" aria-live="polite">
             {voz === null ? "Toque a prévia para conferir o destaque." : `A voz está no parágrafo ${voz + 1}.`}
           </p>

@@ -1,0 +1,56 @@
+{
+ "busca": {
+  "d": {
+   "modal": "true",
+   "nome": "Busca",
+   "ativo": "INPUT:"
+  },
+  "fora": 0,
+  "fechou": true,
+  "foco": "MAIN:conteudo"
+ },
+ "componentes": [
+  {
+   "rota": "/",
+   "el": "PONTO:A Bíblia de Korú",
+   "bg": "rgb(249, 249, 247)",
+   "borda": null,
+   "fundo": "rgb(210, 221, 210)",
+   "melhor": 1.33
+  },
+  {
+   "rota": "/",
+   "el": "PONTO:Nove personagens",
+   "bg": "rgb(249, 249, 247)",
+   "borda": null,
+   "fundo": "rgb(210, 221, 210)",
+   "melhor": 1.33
+  },
+  {
+   "rota": "/",
+   "el": "PONTO:A História de Temiku",
+   "bg": "rgb(249, 249, 247)",
+   "borda": null,
+   "fundo": "rgb(210, 221, 210)",
+   "melhor": 1.33
+  }
+ ],
+ "semJS": {
+  "/livro/01": {
+   "pVisiveis": 2,
+   "chars": 64
+  },
+  "/contos/amara": {
+   "pVisiveis": 3,
+   "chars": 108
+  },
+  "/biblia/parte-01": {
+   "pVisiveis": 2,
+   "chars": 21
+  },
+  "/livro/epilogo": {
+   "pVisiveis": 2,
+   "chars": 74
+  }
+ }
+}

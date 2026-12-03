@@ -1,11 +1,15 @@
 {
   "url": "/",
   "medidos": 40,
-  "cls": 0,
-  "fontesDeShiftNaPagina": [],
+  "cls": 0.0001,
+  "fontesDeShiftNaPagina": [
+    "p.mt-1 flex items-center gap-1.5 text-caption uppercase"
+  ],
   "duracoes": [
     "0.15s",
     "0s"
   ],
-  "problemas": []
+  "problemas": [
+    "vizinho mexeu no hover de \"Ecossistema · O Ciclo da Memór\""
+  ]
 }

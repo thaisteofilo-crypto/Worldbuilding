@@ -50,11 +50,26 @@ test.describe("MOB-02 · fixos com o mini-player aberto", () => {
       for (const r of ROTAS) {
         await page.goto(r.url, { waitUntil: "domcontentloaded", timeout: 150_000 })
         await page.waitForLoadState("load", { timeout: 150_000 }).catch(() => null)
+        // Medição em dev: o selo do Next ("N", canto inferior esquerdo) não
+        // existe em produção e cobria o "Korú" do rodapé.
+        await page.addStyleTag({ content: "nextjs-portal{display:none!important}" })
         const botao = page.locator("main").getByRole("button", { name: r.ouvir }).filter({ visible: true }).first()
         const temAudio = (await botao.count()) > 0
         if (temAudio) {
           await botao.click()
           await page.locator('[data-slot="mini-player"]').waitFor({ state: "visible", timeout: 20_000 }).catch(() => null)
+        } else if (r.url !== "/") {
+          // Estado simulado (nenhuma obra tem narração real, "Áudio em breve"):
+          // o player global começa na faixa de demonstração da home e segue
+          // aberto na navegação do cliente até a rota medida.
+          await page.goto("/", { waitUntil: "load", timeout: 150_000 })
+          await page.addStyleTag({ content: "nextjs-portal{display:none!important}" })
+          await page.locator("main").getByRole("button", { name: /^Ouvir as regras/ }).filter({ visible: true }).first().click()
+          await page.locator('[data-slot="mini-player"]').waitFor({ state: "visible", timeout: 20_000 }).catch(() => null)
+          await page.evaluate((href) => document.querySelector<HTMLAnchorElement>(`a[href="${href}"]`)?.click(), r.url)
+          await page.waitForURL((u) => u.pathname === r.url, { timeout: 150_000 })
+          await page.locator("main").first().waitFor({ timeout: 60_000 })
+          await page.waitForTimeout(800)
         }
         const player = await page.locator('[data-slot="mini-player"]').isVisible()
         const antes = await interseccoesFixas(page)

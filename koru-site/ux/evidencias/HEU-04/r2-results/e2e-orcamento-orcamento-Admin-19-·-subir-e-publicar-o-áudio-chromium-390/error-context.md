@@ -1,0 +1,336 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: e2e\orcamento\orcamento.spec.ts >> Admin >> 19 · subir e publicar o áudio
+- Location: tests\e2e\orcamento\orcamento.spec.ts:485:7
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded while running "beforeEach" hook.
+```
+
+```
+Tearing down "context" exceeded the test timeout of 60000ms.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Pular para o conteúdo" [ref=e3] [cursor=pointer]:
+      - /url: "#admin-conteudo"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "Korú · início" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - text: Korú
+          - generic [ref=e7]: · início
+        - navigation "Admin" [ref=e8]:
+          - list [ref=e9]:
+            - listitem [ref=e10]:
+              - link "Escrever" [ref=e11] [cursor=pointer]:
+                - /url: /admin
+            - listitem [ref=e13]:
+              - link "Leitoras" [ref=e14] [cursor=pointer]:
+                - /url: /admin/leitoras
+            - listitem [ref=e16]:
+              - link "Arquivo" [ref=e17] [cursor=pointer]:
+                - /url: /admin/arquivo
+    - main [ref=e19]:
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - heading "Bom dia, Thais." [level=1] [ref=e24]
+            - link "Novo texto" [ref=e25] [cursor=pointer]:
+              - /url: /admin/texto/novo
+          - paragraph [ref=e26]: Escreva, publique e acompanhe seus textos. Comece por um novo ou abra um da lista.
+          - status [ref=e27]:
+            - generic [ref=e29]: Tudo no ar
+          - region [ref=e30]:
+            - 'heading "Próximo passo: Subir o primeiro áudio" [level=2] [ref=e31]'
+            - paragraph [ref=e32]: Abra um texto e toque em Áudio, logo abaixo do título.
+            - group [ref=e33]:
+              - generic "Ver os passos" [ref=e34] [cursor=pointer]
+        - region "Textos" [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - generic [ref=e38]: Buscar texto pelo título
+              - searchbox "Buscar texto pelo título" [ref=e39]
+              - group "Tipo de texto" [ref=e40]:
+                - button "Todos" [pressed] [ref=e41]
+                - button "Contos" [ref=e42]
+                - button "Livro" [ref=e43]
+                - button "Bíblia" [ref=e44]
+            - region [ref=e45]:
+              - heading "Rascunhos (1)" [level=2] [ref=e47]
+              - list [ref=e48]:
+                - listitem [ref=e49]:
+                  - link "Orçamento publicar chromium-390 1793782794795 Conto" [ref=e50] [cursor=pointer]:
+                    - /url: /admin/texto/contos/orcamento-publicar-chromium-390-1793782794795
+                    - generic [ref=e53]:
+                      - generic [ref=e54]: Orçamento publicar chromium-390 1793782794795
+                      - generic [ref=e55]: Conto
+                  - 'button "Opções: Orçamento publicar chromium-390 1793782794795" [ref=e56]'
+            - region [ref=e59]:
+              - heading "Agendados (1)" [level=2] [ref=e61]
+              - list [ref=e62]:
+                - listitem [ref=e63]:
+                  - link "Orçamento agendar chromium-390 1793782888683 Conto · entra no ar em 5 de nov., 09:00" [ref=e64] [cursor=pointer]:
+                    - /url: /admin/texto/contos/orcamento-agendar-chromium-390-1793782888683
+                    - generic [ref=e67]:
+                      - generic [ref=e68]: Orçamento agendar chromium-390 1793782888683
+                      - generic [ref=e69]: Conto · entra no ar em 5 de nov., 09:00
+                  - 'button "Opções: Orçamento agendar chromium-390 1793782888683" [ref=e70]'
+            - region [ref=e73]:
+              - heading "No ar (34)" [level=2] [ref=e75]
+              - list [ref=e76]:
+                - listitem [ref=e77]:
+                  - link "O que ela é Capítulo 01" [ref=e78] [cursor=pointer]:
+                    - /url: /admin/texto/livro/01
+                    - generic [ref=e81]:
+                      - generic [ref=e82]: O que ela é
+                      - generic [ref=e83]: Capítulo 01
+                  - 'button "Opções: O que ela é" [ref=e84]'
+                - listitem [ref=e87]:
+                  - link "Manhãs Capítulo 02" [ref=e88] [cursor=pointer]:
+                    - /url: /admin/texto/livro/02
+                    - generic [ref=e91]:
+                      - generic [ref=e92]: Manhãs
+                      - generic [ref=e93]: Capítulo 02
+                  - 'button "Opções: Manhãs" [ref=e94]'
+                - listitem [ref=e97]:
+                  - link "A cidade Capítulo 03" [ref=e98] [cursor=pointer]:
+                    - /url: /admin/texto/livro/03
+                    - generic [ref=e101]:
+                      - generic [ref=e102]: A cidade
+                      - generic [ref=e103]: Capítulo 03
+                  - 'button "Opções: A cidade" [ref=e104]'
+                - listitem [ref=e107]:
+                  - link "A mentira silenciosa Capítulo 04" [ref=e108] [cursor=pointer]:
+                    - /url: /admin/texto/livro/04
+                    - generic [ref=e111]:
+                      - generic [ref=e112]: A mentira silenciosa
+                      - generic [ref=e113]: Capítulo 04
+                  - 'button "Opções: A mentira silenciosa" [ref=e114]'
+                - listitem [ref=e117]:
+                  - link "Entre o lilás e o cinza Capítulo 05" [ref=e118] [cursor=pointer]:
+                    - /url: /admin/texto/livro/05
+                    - generic [ref=e121]:
+                      - generic [ref=e122]: Entre o lilás e o cinza
+                      - generic [ref=e123]: Capítulo 05
+                  - 'button "Opções: Entre o lilás e o cinza" [ref=e124]'
+                - listitem [ref=e127]:
+                  - link "O que a floresta guarda Capítulo 06" [ref=e128] [cursor=pointer]:
+                    - /url: /admin/texto/livro/06
+                    - generic [ref=e131]:
+                      - generic [ref=e132]: O que a floresta guarda
+                      - generic [ref=e133]: Capítulo 06
+                  - 'button "Opções: O que a floresta guarda" [ref=e134]'
+                - listitem [ref=e137]:
+                  - link "O projeto do fim do luto Capítulo 07" [ref=e138] [cursor=pointer]:
+                    - /url: /admin/texto/livro/07
+                    - generic [ref=e141]:
+                      - generic [ref=e142]: O projeto do fim do luto
+                      - generic [ref=e143]: Capítulo 07
+                  - 'button "Opções: O projeto do fim do luto" [ref=e144]'
+                - listitem [ref=e147]:
+                  - link "A chuva Capítulo 08" [ref=e148] [cursor=pointer]:
+                    - /url: /admin/texto/livro/08
+                    - generic [ref=e151]:
+                      - generic [ref=e152]: A chuva
+                      - generic [ref=e153]: Capítulo 08
+                  - 'button "Opções: A chuva" [ref=e154]'
+                - listitem [ref=e157]:
+                  - link "O limiar como morada Capítulo 09" [ref=e158] [cursor=pointer]:
+                    - /url: /admin/texto/livro/09
+                    - generic [ref=e161]:
+                      - generic [ref=e162]: O limiar como morada
+                      - generic [ref=e163]: Capítulo 09
+                  - 'button "Opções: O limiar como morada" [ref=e164]'
+                - listitem [ref=e167]:
+                  - link "A noite antes Capítulo 10" [ref=e168] [cursor=pointer]:
+                    - /url: /admin/texto/livro/10
+                    - generic [ref=e171]:
+                      - generic [ref=e172]: A noite antes
+                      - generic [ref=e173]: Capítulo 10
+                  - 'button "Opções: A noite antes" [ref=e174]'
+                - listitem [ref=e177]:
+                  - link "O que ela paga Capítulo 11" [ref=e178] [cursor=pointer]:
+                    - /url: /admin/texto/livro/11
+                    - generic [ref=e181]:
+                      - generic [ref=e182]: O que ela paga
+                      - generic [ref=e183]: Capítulo 11
+                  - 'button "Opções: O que ela paga" [ref=e184]'
+                - listitem [ref=e187]:
+                  - link "O retorno Capítulo 12" [ref=e188] [cursor=pointer]:
+                    - /url: /admin/texto/livro/12
+                    - generic [ref=e191]:
+                      - generic [ref=e192]: O retorno
+                      - generic [ref=e193]: Capítulo 12
+                  - 'button "Opções: O retorno" [ref=e194]'
+                - listitem [ref=e197]:
+                  - link "Epílogo Epílogo" [ref=e198] [cursor=pointer]:
+                    - /url: /admin/texto/livro/epilogo
+                    - generic [ref=e201]:
+                      - generic [ref=e202]: Epílogo
+                      - generic [ref=e203]: Epílogo
+                  - 'button "Opções: Epílogo" [ref=e204]'
+                - listitem [ref=e207]:
+                  - link "Amara · Conto de Origem Conto" [ref=e208] [cursor=pointer]:
+                    - /url: /admin/texto/contos/amara
+                    - generic [ref=e211]:
+                      - generic [ref=e212]: Amara · Conto de Origem
+                      - generic [ref=e213]: Conto
+                  - 'button "Opções: Amara · Conto de Origem" [ref=e214]'
+                - listitem [ref=e217]:
+                  - link "Oruku · Conto de Origem Conto" [ref=e218] [cursor=pointer]:
+                    - /url: /admin/texto/contos/oruku
+                    - generic [ref=e221]:
+                      - generic [ref=e222]: Oruku · Conto de Origem
+                      - generic [ref=e223]: Conto
+                  - 'button "Opções: Oruku · Conto de Origem" [ref=e224]'
+                - listitem [ref=e227]:
+                  - link "Beku · Conto de Contexto Conto" [ref=e228] [cursor=pointer]:
+                    - /url: /admin/texto/contos/beku
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: Beku · Conto de Contexto
+                      - generic [ref=e233]: Conto
+                  - 'button "Opções: Beku · Conto de Contexto" [ref=e234]'
+                - listitem [ref=e237]:
+                  - link "Obaru · Conto de Contexto Conto" [ref=e238] [cursor=pointer]:
+                    - /url: /admin/texto/contos/obaru
+                    - generic [ref=e241]:
+                      - generic [ref=e242]: Obaru · Conto de Contexto
+                      - generic [ref=e243]: Conto
+                  - 'button "Opções: Obaru · Conto de Contexto" [ref=e244]'
+                - listitem [ref=e247]:
+                  - link "Kemdi · Conto de Contexto Conto" [ref=e248] [cursor=pointer]:
+                    - /url: /admin/texto/contos/kemdi
+                    - generic [ref=e251]:
+                      - generic [ref=e252]: Kemdi · Conto de Contexto
+                      - generic [ref=e253]: Conto
+                  - 'button "Opções: Kemdi · Conto de Contexto" [ref=e254]'
+                - listitem [ref=e257]:
+                  - link "Temi · Conto de Contexto Conto" [ref=e258] [cursor=pointer]:
+                    - /url: /admin/texto/contos/temi
+                    - generic [ref=e261]:
+                      - generic [ref=e262]: Temi · Conto de Contexto
+                      - generic [ref=e263]: Conto
+                  - 'button "Opções: Temi · Conto de Contexto" [ref=e264]'
+                - listitem [ref=e267]:
+                  - link "Orike · Conto Especial Conto" [ref=e268] [cursor=pointer]:
+                    - /url: /admin/texto/contos/orike
+                    - generic [ref=e271]:
+                      - generic [ref=e272]: Orike · Conto Especial
+                      - generic [ref=e273]: Conto
+                  - 'button "Opções: Orike · Conto Especial" [ref=e274]'
+                - listitem [ref=e277]:
+                  - link "Temiku · Conto de Origem Conto" [ref=e278] [cursor=pointer]:
+                    - /url: /admin/texto/contos/temiku
+                    - generic [ref=e281]:
+                      - generic [ref=e282]: Temiku · Conto de Origem
+                      - generic [ref=e283]: Conto
+                  - 'button "Opções: Temiku · Conto de Origem" [ref=e284]'
+                - listitem [ref=e287]:
+                  - link "Kairo · Conto de Origem Conto" [ref=e288] [cursor=pointer]:
+                    - /url: /admin/texto/contos/kairo
+                    - generic [ref=e291]:
+                      - generic [ref=e292]: Kairo · Conto de Origem
+                      - generic [ref=e293]: Conto
+                  - 'button "Opções: Kairo · Conto de Origem" [ref=e294]'
+                - listitem [ref=e297]:
+                  - link "Manifesto Bíblia" [ref=e298] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/manifesto
+                    - generic [ref=e301]:
+                      - generic [ref=e302]: Manifesto
+                      - generic [ref=e303]: Bíblia
+                  - 'button "Opções: Manifesto" [ref=e304]'
+                - listitem [ref=e307]:
+                  - link "Introdução · A Língua de Korú Bíblia" [ref=e308] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-00
+                    - generic [ref=e311]:
+                      - generic [ref=e312]: Introdução · A Língua de Korú
+                      - generic [ref=e313]: Bíblia
+                  - 'button "Opções: Introdução · A Língua de Korú" [ref=e314]'
+                - listitem [ref=e317]:
+                  - link "Física · A Natureza do Akwu Bíblia" [ref=e318] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-01
+                    - generic [ref=e321]:
+                      - generic [ref=e322]: Física · A Natureza do Akwu
+                      - generic [ref=e323]: Bíblia
+                  - 'button "Opções: Física · A Natureza do Akwu" [ref=e324]'
+                - listitem [ref=e327]:
+                  - link "Geografia · Ikwe e seus Lugares Bíblia" [ref=e328] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-02
+                    - generic [ref=e331]:
+                      - generic [ref=e332]: Geografia · Ikwe e seus Lugares
+                      - generic [ref=e333]: Bíblia
+                  - 'button "Opções: Geografia · Ikwe e seus Lugares" [ref=e334]'
+                - listitem [ref=e337]:
+                  - link "Ecossistema · O Ciclo da Memória Bíblia" [ref=e338] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-03
+                    - generic [ref=e341]:
+                      - generic [ref=e342]: Ecossistema · O Ciclo da Memória
+                      - generic [ref=e343]: Bíblia
+                  - 'button "Opções: Ecossistema · O Ciclo da Memória" [ref=e344]'
+                - listitem [ref=e347]:
+                  - link "Criaturas · Os Seres de Korú Bíblia" [ref=e348] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-04
+                    - generic [ref=e351]:
+                      - generic [ref=e352]: Criaturas · Os Seres de Korú
+                      - generic [ref=e353]: Bíblia
+                  - 'button "Opções: Criaturas · Os Seres de Korú" [ref=e354]'
+                - listitem [ref=e357]:
+                  - link "Personagens · Quem Habita Bíblia" [ref=e358] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-05
+                    - generic [ref=e361]:
+                      - generic [ref=e362]: Personagens · Quem Habita
+                      - generic [ref=e363]: Bíblia
+                  - 'button "Opções: Personagens · Quem Habita" [ref=e364]'
+                - listitem [ref=e367]:
+                  - link "Regras · Os 13 Acordos Bíblia" [ref=e368] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-06
+                    - generic [ref=e371]:
+                      - generic [ref=e372]: Regras · Os 13 Acordos
+                      - generic [ref=e373]: Bíblia
+                  - 'button "Opções: Regras · Os 13 Acordos" [ref=e374]'
+                - listitem [ref=e377]:
+                  - link "Cultura · Como se Vive Bíblia" [ref=e378] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-07
+                    - generic [ref=e381]:
+                      - generic [ref=e382]: Cultura · Como se Vive
+                      - generic [ref=e383]: Bíblia
+                  - 'button "Opções: Cultura · Como se Vive" [ref=e384]'
+                - listitem [ref=e387]:
+                  - link "Linha do Tempo · As Seis Eras Bíblia" [ref=e388] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/parte-08
+                    - generic [ref=e391]:
+                      - generic [ref=e392]: Linha do Tempo · As Seis Eras
+                      - generic [ref=e393]: Bíblia
+                  - 'button "Opções: Linha do Tempo · As Seis Eras" [ref=e394]'
+                - listitem [ref=e397]:
+                  - link "Glossário de Korú Bíblia" [ref=e398] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/glossario-de-koru
+                    - generic [ref=e401]:
+                      - generic [ref=e402]: Glossário de Korú
+                      - generic [ref=e403]: Bíblia
+                  - 'button "Opções: Glossário de Korú" [ref=e404]'
+                - listitem [ref=e407]:
+                  - link "Glossário de Lugares Bíblia" [ref=e408] [cursor=pointer]:
+                    - /url: /admin/texto/biblia/glossario-de-lugares
+                    - generic [ref=e411]:
+                      - generic [ref=e412]: Glossário de Lugares
+                      - generic [ref=e413]: Bíblia
+                  - 'button "Opções: Glossário de Lugares" [ref=e414]'
+  - button "Open Next.js Dev Tools" [ref=e422] [cursor=pointer]
+  - alert [ref=e426]
+  - generic:
+    - region "Avisos alt+T"
+```

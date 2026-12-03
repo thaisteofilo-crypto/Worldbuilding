@@ -12,25 +12,78 @@
  * - a troca é anunciada numa região polite; nada se move sozinho e, com
  *   prefers-reduced-motion, a rolagem é instantânea.
  * Scroll-snap nativo como em carrossel.tsx: no celular o dedo rola.
- * Com progresso salvo, abre no slide do Livro ("Continuar: [título]").
- * Seta desabilitada: fio tracejado (sinal de forma, além do cursor;
- * sem opacidade, IDV-03).
+ * Com progresso salvo, abre no slide do Livro ("Continuar: [título]"); sem
+ * progresso mas com o Mundo já visto (koru:mundo:visto, UX-01), também abre
+ * no Livro ("Começar a ler"), e "Começar pelo Mundo" deixa de ser a primária.
+ * UX-01 (rodada 3): a decisão de abrir no Livro acontece antes da 1ª pintura.
+ * Um script inline no fim do carrossel lê o localStorage (Mundo visto ou
+ * progresso >= 3%), posiciona a rolagem no slide do Livro e marca o ponto
+ * certo; a hidratação só confirma (sem salto, sem "Começar pelo Mundo"
+ * piscando como primária). Na navegação no cliente, o mesmo vale num
+ * useLayoutEffect (antes da pintura).
+ * Setas (IDV-04): a secundária sage do sistema (mist-100 + fio ink, hover
+ * mist-200), igual às setas das seções; desabilitada = fio tracejado, sem
+ * opacidade (IDV-03), como em button.tsx.
+ * Pontos (A11Y-02): o inativo é ink a 60% (>= 3:1 sobre o papel), nunca
+ * mist-200; o ativo é ink e cresce por `scale-x` (a forma também diferencia).
+ * Movimento (MOV-01, MOV-03, IDV-07): ponto em 200ms, escala em --ease-out e cor em --ease-suave; setas com
+ * `.press`; rolagem suave só sem reduce.
+ * Parcimônia (UX-01): sem contador "01 / 04" nem número nos rótulos; os
+ * pontos já dizem onde se está.
  */
 
 import * as React from "react"
 import Link from "next/link"
+import dynamic from "next/dynamic"
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react"
 
-import type { ImagemObra, Obra } from "@/lib/contracts"
+import type { Obra } from "@/lib/contracts"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
-import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
-import { Imagem } from "@/components/ui/imagem"
 import type { OfertaAudio } from "@/components/audio/audio-store"
 
 import { Continuar } from "./continuar"
-import { OuvirObra } from "./ouvir-obra"
+import { AudioEmBreve } from "./audio-em-breve"
 import { useProgressos } from "./progresso"
+import { CHAVE_VISTO } from "@/components/mundo/chaves"
+
+const CHAVE_PROGRESSO = "koru:leitura:v1"
+
+/** Abre no Livro? Mundo visto ou progresso salvo (>= 3%) neste aparelho. Mesma regra do script inline. */
+function abreNoLivro(): boolean {
+  try {
+    const l = window.localStorage
+    if (l.getItem(CHAVE_VISTO) !== null) return true
+    const mapa = JSON.parse(l.getItem(CHAVE_PROGRESSO) ?? "null") as Record<string, { pct?: unknown } | null> | null
+    if (!mapa || typeof mapa !== "object") return false
+    return Object.values(mapa).some((p) => {
+      let pct = Number(p?.pct)
+      if (pct > 1) pct /= 100
+      return pct >= 0.03
+    })
+  } catch {
+    return false
+  }
+}
+
+/* Roda durante o parse do HTML, no fim do carrossel: troca o ponto, as
+ * setas, o `inert` dos slides e as classes das duas ações (a pílula preta
+ * passa do Mundo para o Livro), esconde o "Ir direto ao Livro" (redundante
+ * com o Livro já na tela) e rola até o slide marcado com data-continuar,
+ * antes da 1ª pintura. Até a hidratação o Livro já é clicável e o único
+ * preto da dobra; a hidratação só confirma (rodada 4).
+ * Com a home em streaming (loading.tsx), o HTML chega escondido e só depois
+ * entra na página: enquanto o trilho não tem largura, tenta de novo a cada
+ * quadro (rAF roda antes da pintura). Desiste se a leitora já rolou. */
+const SCRIPT_ABRIR_NO_LIVRO = `(function(){try{var s=document.currentScript,r=s&&s.parentElement,t=r&&r.querySelector("[data-trilho]");if(!t)return;var l=window.localStorage,ok=l.getItem(${JSON.stringify(CHAVE_VISTO)})!==null;if(!ok){var m=JSON.parse(l.getItem(${JSON.stringify(CHAVE_PROGRESSO)})||"null");if(m&&typeof m==="object")for(var k in m){var p=Number(m[k]&&m[k].pct);if(p>1)p/=100;if(p>=0.03){ok=true;break}}}if(!ok)return;var c=t.children,i=-1;for(var j=0;j<c.length;j++)if(c[j].hasAttribute("data-continuar")){i=j;break}if(i<=0)return;c[0].setAttribute("inert","");c[i].removeAttribute("inert");var q="[data-acao=ler],[data-acao=continuar]",x=c[0].querySelector(q),y=c[i].querySelector(q);if(x&&y){var z=x.className;x.className=y.className;y.className=z}var h=document.querySelector("[data-acao='ir-ao-livro']");h&&(h.hidden=true);var d=r.querySelectorAll("[data-ponto]");if(d[i]){d[0].setAttribute("data-ativo","false");d[i].setAttribute("data-ativo","true")}var a=r.querySelector("[data-seta='-1']"),b=r.querySelector("[data-seta='1']");a&&a.removeAttribute("aria-disabled");b&&i===c.length-1&&b.setAttribute("aria-disabled","true");var n=0;(function rolar(){if(t.scrollLeft>1)return;if(!t.clientWidth){if(n++<300)requestAnimationFrame(rolar);return}t.scrollLeft=c[i].offsetLeft-c[0].offsetLeft})()}catch(e){}})()`
+
+const semInscricao = () => () => {}
+
+const useIsoLayoutEffect = typeof window === "undefined" ? React.useEffect : React.useLayoutEffect
+
+// PERF-03: a store do áudio só baixa quando há faixa publicada. Com SSR, o
+// botão vem no HTML quando há áudio (sem salto).
+const OuvirObra = dynamic(() => import("./ouvir-obra").then((m) => m.OuvirObra))
 
 export interface SlideHero {
   /** Chave do grafismo (slug do catálogo). */
@@ -48,12 +101,14 @@ export interface SlideHero {
   oferta: OfertaAudio | null
   /** Sem rótulo, o slide não tem botão "Ouvir". */
   rotuloOuvir: string | null
-  /** Imagem enviada pela autora (slot-inicio, só no 1º slide); sem ela, o grafismo. */
-  imagem?: ImagemObra | null
+  /**
+   * Imagem da autora (slot-inicio, só no 1º slide) ou o grafismo, montada no
+   * servidor (hero.tsx): Imagem e grafismo ficam fora do JS do cliente (PERF-03).
+   */
+  ilustracao: React.ReactNode
+  /** A ilustração tem texto alternativo (imagem da autora com alt). */
+  ilustracaoDescrita: boolean
 }
-
-/** Proporção do grafismo: empilhado no celular, metade do card no desktop (Figma 55:150). */
-const PROPORCAO = { base: 1.8, lg: 1.2 }
 
 /** Distância entre o começo de dois slides vizinhos (largura do card + vão). */
 function passo(el: HTMLElement): number {
@@ -71,31 +126,42 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
   const focarSlide = React.useRef(false)
   const total = slides.length
 
-  // O slide da vez segue a rolagem (dedo, trackpad, setas, pontos).
-  React.useEffect(() => {
+  // O slide da vez segue a rolagem (dedo, trackpad, setas, pontos). Mede já
+  // na montagem: o script inline pode ter rolado o trilho antes da hidratação.
+  useIsoLayoutEffect(() => {
     const el = trilho.current
     if (!el) return
     const medir = () => {
       const i = Math.round(el.scrollLeft / passo(el))
       setAtivo(Math.max(0, Math.min(total - 1, i)))
     }
+    if (el.scrollLeft > 1) medir()
     el.addEventListener("scroll", medir, { passive: true })
     return () => el.removeEventListener("scroll", medir)
   }, [total])
 
   // HOME-01: com leitura salva neste aparelho, a dobra abre no slide do Livro,
-  // cuja ação vira "Continuar: [título]" (1 toque até o parágrafo). Só uma vez
-  // e só se a leitora ainda não mexeu no carrossel.
+  // cuja ação vira "Continuar: [título]" (1 toque até o parágrafo). UX-01: quem
+  // já viu o Mundo também abre no Livro. Só uma vez e só se a leitora ainda
+  // não mexeu no carrossel. Com HTML do servidor o script inline já rolou;
+  // na navegação no cliente, o layout effect posiciona antes da pintura.
   const progressos = useProgressos()
   const retomou = React.useRef(false)
-  React.useEffect(() => {
-    if (retomou.current || progressos.length === 0) return
+  // O script inline só existe no HTML do servidor e na hidratação; em render
+  // só de cliente (navegação, Storybook) quem posiciona é o layout effect.
+  const comScript = React.useSyncExternalStore(semInscricao, () => false, () => true)
+  useIsoLayoutEffect(() => {
+    if (retomou.current || (progressos.length === 0 && !abreNoLivro())) return
     retomou.current = true
     const el = trilho.current
     const i = slides.findIndex((s) => s.continuar)
-    if (!el || i <= 0 || el.scrollLeft > 1) return
+    if (!el || i <= 0) return
+    if (el.scrollLeft > 1 && Math.round(el.scrollLeft / passo(el)) !== i) return
     setAtivo(i)
-    el.scrollTo({ left: i * passo(el), behavior: "auto" })
+    // Parcimônia: com o Livro na tela, o atalho "Ir direto ao Livro" sobra.
+    const atalho = document.querySelector<HTMLElement>("[data-acao='ir-ao-livro']")
+    if (atalho) atalho.hidden = true
+    if (el.scrollLeft <= 1) el.scrollTo({ left: i * passo(el), behavior: "auto" })
   }, [progressos, slides])
 
   // Teclado dentro do slide: o foco acompanha para o slide novo.
@@ -135,21 +201,24 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
       aria-roledescription="carrossel"
       aria-label="Obras de Korú"
       onKeyDown={teclas}
-      className="mt-8 w-full [container-type:inline-size] md:mt-10"
+      className="mt-6 w-full [container-type:inline-size] md:mt-8 [@media(max-height:600px)]:mt-3"
     >
       {/* Cada card é 3rem mais estreito que a coluna: o próximo espia à direita. */}
       <div
         ref={trilho}
+        data-trilho=""
         className="scrollbar-hide flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain after:block after:w-12 after:shrink-0 md:gap-6"
       >
         {slides.map((slide, i) => (
           <div
             key={slide.chave}
             data-slide
+            data-continuar={slide.continuar ? "" : undefined}
             role="group"
             aria-roledescription="slide"
             aria-label={`${i + 1} de ${total}: ${slide.titulo}`}
             inert={i !== ativo}
+            suppressHydrationWarning
             className="w-[calc(100cqw-3rem)] shrink-0 grow-0 snap-start snap-always text-left"
           >
             <Slide slide={slide} daVez={i === ativo} prioridade={i === 0} montarImagem={Math.abs(i - ativo) <= 1} />
@@ -157,25 +226,31 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
         ))}
       </div>
 
-      <div className="mt-5 flex items-center justify-start gap-3 md:mt-6">
-        <p className="font-mono text-caption tabular-nums" aria-hidden="true">
-          {String(ativo + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
-        </p>
-        <ol className="-mx-2 flex items-center" aria-label="Escolher obra">
+      {/* MOB-01: com texto a 200% os alvos (rem) dobram; a linha quebra em vez de estourar. */}
+      <div className="mt-5 flex flex-wrap items-center justify-start gap-3 md:mt-6">
+        <ol className="-mx-2 flex flex-wrap items-center" aria-label="Escolher obra">
           {slides.map((slide, i) => (
             <li key={slide.chave}>
+              {/* UI-02, exceção comentada: o ponto de paginação não é pílula nem
+                  círculo com fio (nenhuma das 3 variantes); é um alvo de 44px
+                  transparente com a marca de 8px dentro. */}
               <button
                 type="button"
                 onClick={() => ir(i)}
-                aria-label={`${slide.titulo} (${i + 1} de ${total})`}
+                aria-label={slide.titulo}
                 aria-current={i === ativo ? "true" : undefined}
-                className="group inline-flex size-11 items-center justify-center"
+                className="press group inline-flex size-11 items-center justify-center rounded-full"
               >
+                {/* 8px que viram 24px por scale-x: só transform, sem mexer no layout.
+                    O estado vem de data-ativo (o script inline troca antes da hidratação). */}
                 <span
                   aria-hidden="true"
+                  data-ponto=""
+                  data-ativo={i === ativo ? "true" : "false"}
+                  suppressHydrationWarning
                   className={cn(
-                    "block h-2 rounded-full transition-[width,background-color] duration-150",
-                    i === ativo ? "w-6 bg-ink" : "w-2 bg-mist-200 group-hover:bg-ink-soft"
+                    "block size-2 rounded-full bg-ink/60 transition-[scale,background-color] duration-200 [transition-timing-function:var(--ease-out),var(--ease-suave)] group-hover:bg-ink",
+                    "data-[ativo=true]:scale-x-300 data-[ativo=true]:bg-ink"
                   )}
                 />
               </button>
@@ -191,6 +266,7 @@ export function HeroCarrossel({ slides }: { slides: readonly SlideHero[] }) {
       <p aria-live="polite" className="sr-only">
         {`${atual.titulo}, ${ativo + 1} de ${total}`}
       </p>
+      {comScript && <script dangerouslySetInnerHTML={{ __html: SCRIPT_ABRIR_NO_LIVRO }} />}
     </div>
   )
 }
@@ -210,59 +286,56 @@ function Slide({
 }) {
   return (
     <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper lg:min-h-[485px] lg:flex-row">
-      <div className="flex flex-col items-start justify-center p-6 md:p-10 lg:w-1/2 lg:p-12">
+      <div className="flex flex-col items-start justify-center p-6 md:p-10 lg:w-1/2 lg:p-12 [@media(max-height:600px)]:p-5">
         <p className="font-sans text-caption">{slide.rotulo}</p>
-        <h2 className="mt-3 text-balance font-serif text-title font-medium lg:text-title-lg">{slide.titulo}</h2>
-        <p className="mt-4 max-w-[34ch] text-pretty font-serif text-obra">{slide.descricao}</p>
-        <div className="mt-6 flex flex-wrap items-center justify-start gap-3 md:mt-7">
+        <h2 className="mt-3 text-balance break-words font-display text-leitura-titulo font-light hyphens-auto [@media(max-height:600px)]:mt-1">{slide.titulo}</h2>
+        <p className="mt-4 max-w-[34ch] text-pretty font-serif text-obra [@media(max-height:600px)]:mt-2">{slide.descricao}</p>
+        <div className="mt-6 flex flex-wrap items-center justify-start gap-3 md:mt-7 [@media(max-height:600px)]:mt-4">
           {slide.continuar ? (
-            <Continuar padrao={slide.continuar} secundario={!daVez} className="rounded-sm" />
+            <Continuar padrao={slide.continuar} secundario={!daVez} />
           ) : (
-            <Button asChild variant={daVez ? "primaria" : "secundaria"} className="rounded-sm">
-              <Link href={slide.href} data-acao="ler">
+            // MOB-01: a pílula quebra em 2 linhas com texto a 200% (sem estourar o card).
+            <Button
+              asChild
+              variant={daVez ? "primaria" : "secundaria"}
+              className="h-auto min-h-12 max-w-full whitespace-normal py-3 text-center leading-[1.2]"
+            >
+              <Link href={slide.href} data-acao="ler" suppressHydrationWarning>
                 {slide.cta}
               </Link>
             </Button>
           )}
-          {slide.rotuloOuvir && <OuvirObra oferta={slide.oferta} rotulo={slide.rotuloOuvir} />}
+          {slide.rotuloOuvir &&
+            (slide.oferta ? <OuvirObra oferta={slide.oferta} rotulo={slide.rotuloOuvir} /> : <AudioEmBreve />)}
         </div>
       </div>
       <div
         data-slot="ilustracao"
         data-nome={prioridade ? "inicio" : undefined}
-        aria-hidden={slide.imagem?.alt ? undefined : true}
+        aria-hidden={slide.ilustracaoDescrita ? undefined : true}
         className="relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-1/2"
       >
-        {montarImagem && slide.imagem && (
-          <Imagem
-            src={slide.imagem.url}
-            alt={slide.imagem.alt}
-            fill
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
-            priority={prioridade}
-          />
-        )}
-        {montarImagem && !slide.imagem && <GrafismoDoppler chave={slide.chave} proporcao={PROPORCAO} prioridade={prioridade} />}
+        {montarImagem && slide.ilustracao}
       </div>
     </div>
   )
 }
 
 function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitada: boolean; onClick: () => void }) {
+  // UI-02: a secundária do sistema em círculo (size="icone"). Desabilitada por
+  // aria-disabled (segue focável): o fio tracejado é o mesmo do :disabled.
   return (
-    <button
-      type="button"
+    <Button
+      variant="secundaria"
+      size="icone"
       onClick={desabilitada ? undefined : onClick}
       aria-disabled={desabilitada || undefined}
       aria-label={direcao === 1 ? "Próxima obra" : "Obra anterior"}
-      className={cn(
-        "inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink bg-paper text-ink",
-        "transition-colors duration-150 ease-[ease] hover:bg-mist-100",
-        "aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:hover:bg-paper"
-      )}
+      data-seta={direcao}
+      suppressHydrationWarning
+      className="aria-disabled:cursor-default aria-disabled:border-dashed aria-disabled:hover:bg-mist-100"
     >
       {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}
-    </button>
+    </Button>
   )
 }

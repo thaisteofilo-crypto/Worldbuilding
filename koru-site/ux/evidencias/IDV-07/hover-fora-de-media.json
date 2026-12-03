@@ -1,1 +1,8 @@
-[]
+[
+  ".disabled\\:hover\\:translate-y-0",
+  ".disabled\\:hover\\:bg-mist-100",
+  ".disabled\\:hover\\:bg-paper",
+  ".aria-busy\\:hover\\:translate-y-0",
+  ".aria-disabled\\:hover\\:bg-paper",
+  ".md\\:hover\\:\\!px-2"
+]

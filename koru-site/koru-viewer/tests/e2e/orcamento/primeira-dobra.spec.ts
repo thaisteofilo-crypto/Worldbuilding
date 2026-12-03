@@ -9,15 +9,12 @@ import { expect, test } from "@playwright/test"
  *    pelo React e revelado depois por script). O corpo pode vir depois.
  * 2. Nenhum <img> de next/image (o componente cliente sai do JS inicial):
  *    imagens vêm de components/ui/imagem.tsx, sem data-nimg.
- * 3. Newsreader só depois do load: o HTML nasce com --font-newsreader no
- *    fallback ajustado e o woff2 de 130 KB só é pedido depois do evento
- *    load (fora da disputa com o LCP).
+ * 3. Uma fonte só (Inter, 2026-11-03), com preload.
  * 4. web_vital chega a /api/e (campo de PERF-02).
  *
  * Ciclo 2:
- * 5. As fontes da marca (Instrument Sans, Bricolage) têm <link rel=preload>
- *    no HTML (no Windows o manifesto do next/font saía vazio; ver
- *    ManifestoDeFontes em next.config.mjs) e a Newsreader não.
+ * 5. A Inter tem <link rel=preload> no HTML (no Windows o manifesto do
+ *    next/font saía vazio; ver ManifestoDeFontes em next.config.mjs).
  * 6. A lista do glossário não vai no JS da primeira carga (o termo é
  *    resolvido no servidor, components/lore/glossario-termo.tsx).
  * 7. A raiz do áudio monta depois da hidratação (components/audio/
@@ -41,27 +38,6 @@ for (const rota of LEITURA) {
     expect(html).not.toContain("data-nimg")
   })
 }
-
-test("Newsreader (130 KB) só é pedida depois do load", async ({ page, request }) => {
-  const html = await (await request.get("/livro/01")).text()
-  expect(html).toMatch(/<html[^>]*style="--font-newsreader:[^"]*Fallback/)
-  const eventos: string[] = []
-  page.on("request", (r) => {
-    if (r.resourceType() === "font") eventos.push(`fonte:${r.url()}`)
-  })
-  page.on("load", () => eventos.push("load"))
-  await page.goto("/livro/01", { waitUntil: "load" })
-  // Ciclo 2: a carga espera o 1º gesto ou 4 s depois do load, e o idle.
-  await page.waitForTimeout(8000)
-  // O woff2 da Newsreader é o único acima de 100 KB em app/fonts.
-  const tamanhos = await page.evaluate(() =>
-    performance.getEntriesByType("resource").filter((e) => /\.woff2/.test(e.name)).map((e) => ({ url: e.name, kb: (e as PerformanceResourceTiming).decodedBodySize / 1024 }))
-  )
-  const grande = tamanhos.find((t) => t.kb > 100)
-  expect(grande, "Newsreader baixada depois do load").toBeTruthy()
-  expect(eventos.indexOf("load")).toBeGreaterThanOrEqual(0)
-  expect(eventos.indexOf(`fonte:${grande!.url}`)).toBeGreaterThan(eventos.indexOf("load"))
-})
 
 test("web_vital chega a /api/e", async ({ page }) => {
   // O lote sai por sendBeacon (Blob), cujo corpo o Playwright não expõe:
@@ -88,20 +64,11 @@ test("web_vital chega a /api/e", async ({ page }) => {
   expect(await ler()).toMatch(/"(FCP|TTFB|LCP)"/)
 })
 
-test("fontes da marca com preload; Newsreader sem", async ({ request }) => {
+test("Inter com preload", async ({ request }) => {
   const html = await (await request.get("/livro/01")).text()
   const preloads = [...html.matchAll(/<link rel="preload"[^>]*as="font"[^>]*>/g)].map((m) => m[0])
-  expect(preloads.length).toBe(2)
-  for (const p of preloads) expect(p).toMatch(/\.p\.woff2/)
-  const css = [...html.matchAll(/href="(\/_next\/static\/css\/[^"]+)"/g)].map((m) => m[1])
-  let newsreader = ""
-  for (const href of css) {
-    const txt = await (await request.get(href)).text()
-    const m = txt.match(/font-family:newsreader;[^}]*src:url\(([^)]+)\)/)
-    if (m) newsreader = m[1].split("/").pop()!
-  }
-  expect(newsreader).not.toBe("")
-  expect(html).not.toContain(newsreader)
+  expect(preloads.length).toBe(1)
+  expect(preloads[0]).toMatch(/\.p\.woff2/)
 })
 
 test("glossário fora do JS da primeira carga", async ({ request }) => {

@@ -3,11 +3,11 @@ import { notFound } from "next/navigation"
 
 import { TabelaEquivalente } from "@/components/admin/leitoras"
 import { paragrafosDe } from "@/components/admin/paragrafos"
-import { SectionHeader } from "@/components/koru/section-header"
+import { SeletorPeriodo } from "@/components/admin/seletor-periodo"
+import { BotaoLink } from "@/components/ui/botao-link"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { abandonoDe, periodoValido, resumoLeitoras } from "../../../_lib/leitoras"
 import { lerTexto } from "../../../_lib/textos"
-import { Voltar } from "@/components/admin/voltar"
 
 interface Props {
   params: Promise<{ slug: string[] }>
@@ -17,11 +17,21 @@ interface Props {
 export const metadata: Metadata = { title: "Onde as leitoras param" }
 
 const fmt = new Intl.NumberFormat("pt-BR")
-const NOME_PERIODO = { hoje: "hoje", "7d": "nos últimos 7 dias", "30d": "nos últimos 30 dias" } as const
+const pct = (parte: number, todo: number) => (todo > 0 ? `${Math.round((parte / todo) * 100)}%` : "0%")
+const NOME_SECAO: Record<string, string> = { biblia: "Bíblia do Mundo", contos: "Conto", livro: "Livro" }
+const TOP = 5
 
 /*
- * Detalhe de uma história (ANL-03): o funil com números e, no próprio texto
- * em miniatura, uma marca na margem onde as leitoras param.
+ * Detalhe de uma obra (ADM-13). Ordem = importância = DOM:
+ *   1. o título, de onde estou (linha "Leitoras · seção" logo abaixo, sem
+ *      link: o menu já leva a Leitoras, PAR-04), o período e a ÚNICA ação primária,
+ *      "Abrir no editor" (ver onde param → mexer no texto);
+ *   2. o funil em % de quem abriu (mesma escala, sempre aberto);
+ *   3. "onde param": os 5 parágrafos onde mais leitoras pararam. Em cada um,
+ *      o número (o dado), o parágrafo INTEIRO (sem corte, RESP-01) e, por
+ *      último, a posição "Parágrafo 5 de 82" (metadado abaixo, HIE-03).
+ * Vazio: diz o que houve e dá a próxima ação (outro período ou divulgar).
+ * Tamanhos: título, 24 (h2) e 16. Carregando: loading.tsx desta rota.
  */
 export default async function LeitorasHistoriaPage({ params, searchParams }: Props) {
   const slug = (await params).slug.map(decodeURIComponent).join("/")
@@ -32,8 +42,10 @@ export default async function LeitorasHistoriaPage({ params, searchParams }: Pro
   const funil = resumo.obras.find((o) => o.slug === slug)
   const paragrafos = paragrafosDe(texto.corpo)
   const abandono = await abandonoDe(slug, periodo, paragrafos.length)
-  const porParagrafo = new Map(abandono.map((a) => [a.paragrafo, a.pararamAqui]))
-  const max = Math.max(...abandono.map((a) => a.pararamAqui), 1)
+  const totalPararam = abandono.reduce((s, a) => s + a.pararamAqui, 0)
+  const top = [...abandono].sort((a, b) => b.pararamAqui - a.pararamAqui).slice(0, TOP)
+  const max = Math.max(...top.map((a) => a.pararamAqui), 1)
+  const secao = NOME_SECAO[slug.split("/")[0]] ?? "Texto"
 
   const etapas = funil
     ? [
@@ -46,57 +58,94 @@ export default async function LeitorasHistoriaPage({ params, searchParams }: Pro
     : []
 
   return (
-    <div className="flex flex-col gap-8">
-      <Voltar href={`/admin/leitoras?periodo=${periodo}`}>Leitoras</Voltar>
-      <div>
-        <h1 className="font-serif text-title font-medium md:text-title-lg">{texto.titulo}</h1>
-        <p className="mt-2 text-ui">Leituras {NOME_PERIODO[periodo]}.</p>
+    <div className="flex flex-col gap-8 md:gap-12">
+      <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-1">
+          <h1 className="font-display text-title font-light md:text-title-lg">{texto.titulo}</h1>
+          <p className="text-ui text-ink-muted">Leitoras · {secao}: onde as leitoras param</p>
+        </div>
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <SeletorPeriodo periodo={periodo} />
+          <BotaoLink href={`/admin/texto/${slug}`}>Abrir no editor</BotaoLink>
+        </div>
       </div>
 
-      {funil ? (
-        <dl className="flex flex-col" data-slot="funil">
-          {etapas.map((e) => (
-            <div key={e.rotulo} className="grid grid-cols-[1fr_auto] items-center gap-x-3 border-b border-ink py-3">
-              <dt className="text-ui">{e.rotulo}</dt>
-              <dd className="font-display text-obra font-extrabold tabular-nums">{fmt.format(e.valor)}</dd>
-              <span aria-hidden="true" className="col-span-2 mt-2 block h-1 bg-mist-200">
-                <span
-                  className="block h-full bg-ink"
-                  style={{ width: `${(e.valor / Math.max(funil.abriram, 1)) * 100}%` }}
-                />
-              </span>
-            </div>
-          ))}
-        </dl>
-      ) : (
-        <p className="font-serif text-obra">Ninguém abriu esta história neste período.</p>
-      )}
+      <section aria-labelledby="funil" className="flex flex-col gap-3">
+        <h2 id="funil" className="font-serif text-obra font-bold">
+          Do começo ao fim
+        </h2>
+        {funil ? (
+          <>
+            <p className="max-w-[60ch] text-ui text-ink-muted">Porcentagem de quem abriu a obra. A barra vai de 0 a 100%.</p>
+            <dl className="flex flex-col" data-slot="funil">
+              {etapas.map((e) => (
+                <div
+                  key={e.rotulo}
+                  className="grid min-h-12 grid-cols-[minmax(0,9rem)_minmax(0,1fr)_auto] items-center gap-x-3 border-b border-mist-200 py-2 sm:grid-cols-[12rem_minmax(0,1fr)_8rem]"
+                >
+                  <dt className="text-ui">{e.rotulo}</dt>
+                  <span aria-hidden="true" className="block h-2 rounded-full bg-mist-100">
+                    <span
+                      className="block h-full rounded-full bg-ink"
+                      style={{ width: e.valor > 0 ? `max(${(e.valor / Math.max(funil.abriram, 1)) * 100}%, 4px)` : 0 }}
+                    />
+                  </span>
+                  <dd className="text-right text-ui tabular-nums">
+                    <span className="font-bold">{pct(e.valor, funil.abriram)}</span>{" "}
+                    <span className="text-ink-muted">({fmt.format(e.valor)})</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        ) : (
+          <div data-slot="sem-leituras-obra" className="flex flex-col items-start gap-3">
+            <p className="max-w-[40ch] font-serif text-obra">Ninguém abriu esta obra neste período.</p>
+            <p className="max-w-[60ch] text-ui">
+              {periodo === "30d"
+                ? "Divulgar a obra traz leitoras novas; os números aparecem aqui no dia seguinte."
+                : "Troque o período acima para 30 dias, ou divulgue a obra para trazer leitoras novas."}
+            </p>
+            <BotaoLink href={`/admin/conexoes?obra=${slug}#divulgar`} variant="secundaria">
+              Divulgar esta obra
+            </BotaoLink>
+          </div>
+        )}
+      </section>
 
-      <section aria-labelledby="onde-param">
-        <SectionHeader titulo="Onde param" id="onde-param" />
-        {abandono.length === 0 ? (
-          <p className="text-ui">Ninguém parou no meio deste texto.</p>
+      <section aria-labelledby="onde-param" className="flex flex-col gap-3">
+        <h2 id="onde-param" className="font-serif text-obra font-bold">
+          Onde param
+        </h2>
+        {top.length === 0 ? (
+          <p className="max-w-[60ch] text-ui">
+            {funil
+              ? "Ninguém parou no meio deste texto neste período: quem começou, foi até o fim ou ainda está lendo."
+              : "Sem leituras no período, não há onde parar."}
+          </p>
         ) : (
           <>
-            <p className="mb-3 text-caption">A marca na margem mostra onde as leitoras pararam de ler.</p>
-            <ol className="flex flex-col">
-              {paragrafos.map((p, i) => {
-                const n = porParagrafo.get(`p-${i + 1}`) ?? 0
+            <p className="max-w-[60ch] text-ui text-ink-muted">
+              Os {top.length} parágrafos onde mais leitoras pararam de ler, do maior para o menor.
+            </p>
+            <ol className="flex flex-col" data-slot="onde-param">
+              {top.map((a) => {
+                const n = Number(a.paragrafo.slice(2))
                 return (
-                  <li
-                    key={i}
-                    id={`p-${i + 1}`}
-                    className={n ? "grid grid-cols-[4.5rem_1fr] gap-3 bg-mist-50 py-2" : "grid grid-cols-[4.5rem_1fr] gap-3 py-1"}
-                  >
-                    <span className="flex flex-col items-end justify-start gap-1 pt-1">
-                      {n > 0 && (
-                        <>
-                          <span className="block h-1 bg-ink" style={{ width: `${(n / max) * 100}%` }} aria-hidden="true" />
-                          <span className="text-caption font-bold tabular-nums">{n} pararam</span>
-                        </>
-                      )}
-                    </span>
-                    <p className="line-clamp-2 font-serif text-caption">{p}</p>
+                  <li key={a.paragrafo} className="flex flex-col gap-2 border-b border-mist-200 py-4">
+                    <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4">
+                      <span className="text-ui font-bold tabular-nums">
+                        {fmt.format(a.pararamAqui)} {a.pararamAqui === 1 ? "parou" : "pararam"}
+                      </span>
+                      <span aria-hidden="true" className="block h-2 rounded-full bg-mist-100">
+                        <span className="block h-full rounded-full bg-ink" style={{ width: `${(a.pararamAqui / max) * 100}%` }} />
+                      </span>
+                    </div>
+                    {/* Parágrafo inteiro, sem corte (RESP-01), na medida de leitura (ADM-11: ≤ 75 car./linha). */}
+                    <blockquote className="max-w-[58ch] font-serif text-ui">{paragrafos[n - 1] ?? ""}</blockquote>
+                    <p className="text-ui text-ink-muted">
+                      Parágrafo {n} de {paragrafos.length}
+                    </p>
                   </li>
                 )
               })}
@@ -107,15 +156,17 @@ export default async function LeitorasHistoriaPage({ params, searchParams }: Pro
                   <TableRow>
                     <TableHead>Parágrafo</TableHead>
                     <TableHead className="text-right">Pararam aqui</TableHead>
+                    <TableHead className="text-right">De quem parou</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
-                  {abandono.map((a) => (
+                  {[...abandono].sort((a, b) => b.pararamAqui - a.pararamAqui).map((a) => (
                     <TableRow key={a.paragrafo}>
                       <TableHead scope="row" className="h-auto py-3 font-normal">
                         {a.paragrafo.replace("p-", "")}º: {paragrafos[Number(a.paragrafo.slice(2)) - 1]?.slice(0, 60) ?? ""}…
                       </TableHead>
                       <TableCell className="text-right tabular-nums">{fmt.format(a.pararamAqui)}</TableCell>
+                      <TableCell className="text-right tabular-nums">{pct(a.pararamAqui, totalPararam)}</TableCell>
                     </TableRow>
                   ))}
                 </TableBody>

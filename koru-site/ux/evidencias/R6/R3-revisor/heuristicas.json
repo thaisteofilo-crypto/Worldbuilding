@@ -1,0 +1,2949 @@
+{
+ "data": "2026-11-24T18:44:28.848Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "rota": "/",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Começar pela Bíblia",
+    "Ouvir as regras",
+    "Ler o primeiro conto",
+    "Ler o capítulo 1",
+    "TemikuCONTO DE ORIGEM",
+    "AmaraCONTO DE ORIGEM",
+    "OrukuCONTO DE ORIGEM",
+    "KairoCONTO DE ORIGEM",
+    "BekuCONTO DE CONTEXTO",
+    "ObaruCONTO DE CONTEXTO",
+    "KemdiCONTO DE CONTEXTO",
+    "TemiCONTO DE CONTEXTO",
+    "OrikeCONTO ESPECIAL",
+    "Conversar com a história"
+   ],
+   "nav": [],
+   "h1": "Korú",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/livro/01",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Ariku",
+    "Amara",
+    "Onkweri",
+    "Ima-Kwe",
+    "Chi-Oa",
+    "Oruku",
+    "Azuri",
+    "Orunjó",
+    "Luz Limiar",
+    "Temu",
+    "Akwu",
+    "Oru",
+    "Nkosi-ha",
+    "Ima-ri",
+    "Ubomi-chi",
+    "Oa-Chi",
+    "Próximo: Manhãs",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "O que ela é",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir O que ela é",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do capítulo. Próximo: Manhãs Voltar ao início",
+    "proximos": [
+     "Próximo: Manhãs -> /livro/02"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/livro/08",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Rimbi",
+    "Orunjó",
+    "Ariku",
+    "Bomi Veh",
+    "Akwu",
+    "Oru",
+    "Obaru",
+    "Temiku",
+    "Onkweri",
+    "Ubomi-chi",
+    "Oa-Chi",
+    "Chi-Oa",
+    "Ngurui",
+    "Temu",
+    "Ima-Kwe",
+    "Amara",
+    "Kemdi",
+    "Kanda",
+    "Azuri",
+    "Orike",
+    "Rimba Ngozi",
+    "Ima-ri",
+    "Jobi-Koro",
+    "Próximo: O limiar como morada",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "A chuva",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir A chuva",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do capítulo. Próximo: O limiar como morada Voltar ao início",
+    "proximos": [
+     "Próximo: O limiar como morada -> /livro/09"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ariku",
+    "Akwu",
+    "Rimba Ngozi",
+    "Temiku",
+    "Oruku",
+    "Bomi Veh",
+    "Amara",
+    "Ima-Kwe",
+    "Onkweri",
+    "Oru",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Epílogo",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Epílogo",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do livro. Voltar ao início",
+    "proximos": []
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Rimba Ngozi",
+    "Ariku",
+    "Amara",
+    "Bomi Veh",
+    "Oru",
+    "Akwu",
+    "Onkweri",
+    "Isilo-Ori",
+    "Ima-Kwe",
+    "Ubomi-chi",
+    "Rimbi",
+    "Chi-Oa",
+    "Temu",
+    "Azuri",
+    "Luz Limiar",
+    "Nkosi-ha",
+    "Ima-ri",
+    "Próximo: Oruku · Conto de Origem",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Amara",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Amara · Conto de Origem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do conto. Próximo: Oruku · Conto de Origem Voltar ao início",
+    "proximos": [
+     "Próximo: Oruku · Conto de Origem -> /contos/oruku"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/contos/orike",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ubomi-chi",
+    "Orike",
+    "Bomi Veh",
+    "Akwu",
+    "Temu",
+    "Oru",
+    "Rimba Ngozi",
+    "Onkweri",
+    "Ariku",
+    "Azuri",
+    "Chi-Oa",
+    "Orunjó",
+    "Zoeji",
+    "Ikwe",
+    "Luz Limiar",
+    "Njia-Kwe",
+    "Jobi-Koro",
+    "Ima-ri",
+    "Próximo: Temiku · Conto de Origem",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Orike",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Orike · Conto Especial",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do conto. Próximo: Temiku · Conto de Origem Voltar ao início",
+    "proximos": [
+     "Próximo: Temiku · Conto de Origem -> /contos/temiku"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/manifesto",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Próximo: Introdução · A Língua de Korú",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Manifesto",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": []
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Introdução · A Língua de Korú Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Introdução · A Língua de Korú -> /biblia/parte-00"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Akwu",
+    "Ngurui",
+    "Ariku",
+    "Zoeji",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Temiku",
+    "Oru",
+    "Temu",
+    "Kairo",
+    "Parte 8, Era VI",
+    "Parte 5, Kairo",
+    "Parte 03, Ecossistema",
+    "Mwanga",
+    "Rimbi",
+    "Nkosi",
+    "Azuris",
+    "Parte 03, Asa",
+    "Parte 05, Temiku",
+    "Parte 02, Círculo Azul-Frio",
+    "Parte 03, Bomi Veh",
+    "Parte 03, Mwanga-ji",
+    "Onkweris",
+    "Parte 04, Onkweri",
+    "Jobi-Koro",
+    "Parte 02, Jobi-Koro",
+    "Parte 06, Regra 06",
+    "Parte 07, Nyame-jo",
+    "Parte 02, Orunjó",
+    "Próximo: Geografia · Ikwe e seus Lugares",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Física · A Natureza do Akwu",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Física · A Natureza do Akwu",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Geografia · Ikwe e seus Lugares Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Geografia · Ikwe e seus Lugares -> /biblia/parte-02"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Onkweri",
+    "Bomi Veh",
+    "Ariku",
+    "Ubomi-chi",
+    "Zoeji",
+    "Jobi-Koro",
+    "Isilo-Ori",
+    "Temu",
+    "Azuri",
+    "Chi-Oa",
+    "Luz Limiar",
+    "Parte 5, Kemdi",
+    "Parte 4, Onkweri",
+    "Parte 7, Cultura",
+    "Akwu",
+    "Oruku",
+    "Parte 5, Oruku",
+    "Próximo: Cultura · Como se Vive",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Regras · Os 13 Acordos",
+   "jargao": [
+    "id"
+   ],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Regras · Os 13 Acordos",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Cultura · Como se Vive Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Cultura · Como se Vive -> /biblia/parte-07"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/biblia/parte-08",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Akwu",
+    "Ngurui",
+    "Oru",
+    "Bomi Veh",
+    "Ikwe",
+    "Parte 1, Akwu/Ngurui/luz",
+    "Parte 2, Ikwe",
+    "Parte 3, Bomi Veh",
+    "Onkweri",
+    "Azuri",
+    "Ariku",
+    "Parte 4, Azuri/Onkweri/Ariku",
+    "Parte 3, ciclo memória-energia",
+    "Parte 6, Regras 01 e 10",
+    "Orunjó",
+    "Ima-ri",
+    "Njia-Kwe",
+    "Nyame-jo",
+    "Parte 2, Orunjó/Ima-ri/Njia-Kwe",
+    "Parte 7, Nyame-jo",
+    "Temu",
+    "Parte 2, Jobi-Koro",
+    "Parte 3, Bomi Veh cinza permanente",
+    "Parte 6, Regra 06",
+    "Jobi-Koro",
+    "Oa-Chi",
+    "Temiku",
+    "Rimba Ngozi",
+    "Amara",
+    "Luz Limiar",
+    "Oruku",
+    "Parte 5, Temiku",
+    "Parte 5, Temiku/Amara/Oruku e demais personagens",
+    "Parte 7, Oa-Chi",
+    "Chi-Oa",
+    "Círculo Azul-Frio",
+    "Orike",
+    "Kairo",
+    "Parte 5, Kairo",
+    "Parte 3, Bomi Veh, 6º estado",
+    "Parte 1, Akwu",
+    "Próximo: Glossário de Korú",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Linha do Tempo · As Seis Eras",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Linha do Tempo · As Seis Eras",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Glossário de Korú Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Glossário de Korú -> /biblia/glossario-de-koru"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/mundo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Começar: Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares",
+    "",
+    "Amara",
+    "Beku",
+    "Obaru",
+    "Kemdi",
+    "Temi",
+    "Temiku",
+    "Oruku",
+    "Orike",
+    "Kairo",
+    "Ler a parte completa, com a mecânica do toque de eleição",
+    "Próximo: Manifesto",
+    "Voltar ao início",
+    "Áudio em breve",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Mundo",
+   "jargao": [
+    "id"
+   ],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Menu Korú · início Entrar",
+     "Menu",
+     "Korú · início",
+     "Entrar",
+     "Controles da leitura",
+     "Áudio em breve: este texto ainda não tem narração",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Agora, a Bíblia, parte a parte. Próximo: Manifesto Voltar ao início",
+    "proximos": [
+     "Começar: Manifesto -> /biblia/manifesto",
+     "Próximo: Manifesto -> /biblia/manifesto"
+    ]
+   }
+  },
+  {
+   "largura": 390,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ler o conto de Temiku",
+    "Espécie",
+    "Corpo",
+    "Marcas",
+    "Estado",
+    "Conexões",
+    "Todos os personagens",
+    "Conversar com a história"
+   ],
+   "nav": [],
+   "h1": "Temiku",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Enviar pergunta",
+    "De onde vem a luz no Akwu?",
+    "Como os Azuri tocam alguém?",
+    "O que acontece quando alguém se dissolve no Bomi Veh?",
+    "Conversar com a história"
+   ],
+   "nav": [],
+   "h1": "Perguntas ao mundo",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ver todas as perguntas",
+    "Conversar com a história"
+   ],
+   "nav": [],
+   "h1": "De onde vem a luz no Akwu?",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/entrar",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "Entrar",
+    "Continuar com Google",
+    "Criar conta"
+   ],
+   "nav": [],
+   "h1": "Entrar",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/manutencao",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Bíblia do MundoComece pelo Manifesto",
+    "ContosComece por Amara",
+    "LivroDo capítulo 1",
+    "Korú"
+   ],
+   "nav": [],
+   "h1": "O Korú está em manutenção por alguns minutos.",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/nao-existe-r3",
+   "status": 404,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Voltar ao início"
+   ],
+   "nav": [],
+   "h1": "Este caminho não existe no Korú.",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Novo texto",
+    "1 · Bíblia do Mundo 12 partes · todos no ar",
+    "2 · Contos 9 contos · todos no ar",
+    "3 · Livro 13 capítulos · todos no ar"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Escrever",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/novo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Desfazer",
+     "dica": "Desfazer (Ctrl+Z)",
+     "aria": "Desfazer"
+    },
+    {
+     "nome": "Título",
+     "dica": "Título (Ctrl+Alt+2 ou ## )",
+     "aria": "Título"
+    },
+    {
+     "nome": "Negrito",
+     "dica": "Negrito (Ctrl+B)",
+     "aria": "Negrito"
+    },
+    {
+     "nome": "Citação",
+     "dica": "Citação (Ctrl+Shift+B ou > )",
+     "aria": "Citação"
+    },
+    {
+     "nome": "Lista",
+     "dica": "Lista (Ctrl+Shift+8 ou - )",
+     "aria": "Lista"
+    },
+    {
+     "nome": "Quebra de cena",
+     "dica": "Quebra de cena (Ctrl+Shift+Enter ou ---)",
+     "aria": "Quebra de cena"
+    },
+    {
+     "nome": "Mais ferramentas",
+     "dica": "Mais ferramentas",
+     "aria": "Mais ferramentas"
+    }
+   ],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Bíblia",
+    "Conto",
+    "Capítulo",
+    "Criar rascunho",
+    "Desfazer",
+    "Título",
+    "Negrito",
+    "Citação",
+    "Lista",
+    "Quebra de cena",
+    "Mais ferramentas"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Novo texto",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Desfazer",
+     "dica": "Desfazer (Ctrl+Z)",
+     "aria": "Desfazer"
+    },
+    {
+     "nome": "Título",
+     "dica": "Título (Ctrl+Alt+2 ou ## )",
+     "aria": "Título"
+    },
+    {
+     "nome": "Negrito",
+     "dica": "Negrito (Ctrl+B)",
+     "aria": "Negrito"
+    },
+    {
+     "nome": "Citação",
+     "dica": "Citação (Ctrl+Shift+B ou > )",
+     "aria": "Citação"
+    },
+    {
+     "nome": "Lista",
+     "dica": "Lista (Ctrl+Shift+8 ou - )",
+     "aria": "Lista"
+    },
+    {
+     "nome": "Quebra de cena",
+     "dica": "Quebra de cena (Ctrl+Shift+Enter ou ---)",
+     "aria": "Quebra de cena"
+    },
+    {
+     "nome": "Mais ferramentas",
+     "dica": "Mais ferramentas",
+     "aria": "Mais ferramentas"
+    }
+   ],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Desfazer",
+    "Título",
+    "Negrito",
+    "Citação",
+    "Lista",
+    "Quebra de cena",
+    "Mais ferramentas"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Escolher áudio"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Gerar post",
+    "Copiar texto para o Substack",
+    "Ver as leituras desta obra"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": [
+    "story",
+    "link",
+    "Gerar",
+    "post"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Hoje",
+    "7 dias",
+    "30 dias",
+    "Taxa de fim",
+    "Abertas",
+    "Ordem do site",
+    "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abrira",
+    "Manifesto Bíblia · 19 de 38 que abriram50% chegaram ao fim. Ver onde p",
+    "Amara · Conto de Origem Conto · 6 de 14 que abriram43% chegaram ao fim",
+    "Introdução · A Língua de Korú Bíblia · 9 de 22 que abriram41% chegaram",
+    "O que ela é Livro · capítulo 1 · 9 de 30 que abriram30% chegaram ao fi",
+    "Manhãs Livro · capítulo 2 · 3 de 11 que abriram27% chegaram ao fim. Ve",
+    "Física · A Natureza do Akwu Bíblia · 4 de 17 que abriram24% chegaram a",
+    "Geografia · Ikwe e seus Lugares Bíblia · 2 de 9 que abriram22% chegara",
+    "Oruku · Conto de Origem Conto · 0 de 6 que abriram0% chegaram ao fim. ",
+    "Beku · Conto de Contexto Conto · 3 de 3 que abriram · poucas leituras1",
+    "Ver em tabela"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Leitoras"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Leitoras",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Ver em tabela"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Leitoras"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/conexoes",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Instagram Você posta; o site gera a peça pronta e o link marcado.Manua",
+    "Substack Você cola; o site prepara o texto limpo e o link marcado.Manu",
+    "Newsletter própria Não existe hoje. O Substack já faz o papel de newsl",
+    "WhatsApp e outros links Você compartilha; a prévia com a capa aparece ",
+    "Copiar peça",
+    "Baixar feed, story e link",
+    "Instagram",
+    "WhatsApp",
+    "Threads",
+    "X",
+    "Copiar link para Instagram",
+    "Ver a legenda e o texto alternativo",
+    "Copiar para o Substack",
+    "Copiar só o link",
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares",
+    "Amara · Conto de Origem",
+    "Oruku · Conto de Origem",
+    "Beku · Conto de Contexto",
+    "Obaru · Conto de Contexto",
+    "Kemdi · Conto de Contexto",
+    "Temi · Conto de Contexto",
+    "Orike · Conto Especial",
+    "Temiku · Conto de Origem",
+    "Kairo · Conto de Origem",
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Conexões"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": null,
+     "atual": [
+      "Manifesto"
+     ],
+     "itens": 34
+    }
+   ],
+   "h1": "Conexões",
+   "jargao": [
+    "link",
+    "feed",
+    "story",
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_content",
+    "post"
+   ]
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Enviar imagem",
+    "Capas dos textos 34 capas · uma por parte da Bíblia, conto e capítulo",
+    "Retratos das personagens 9 retratos · o que aparece na ficha de cada p",
+    "Descrições das imagens",
+    "Ver as imagens no site, como a leitora vê"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "Imagens"
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/ao-vivo",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Home",
+    "Livro",
+    "Contos",
+    "Mundo",
+    "OutrasOutras telas",
+    "Trocar imagem"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "Imagens"
+     ],
+     "itens": 3
+    },
+    {
+     "rotulo": "Páginas do site",
+     "atual": [
+      "Home"
+     ],
+     "itens": 5
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Abertura",
+    "Chamadas da página inicial",
+    "Perguntas ao mundo",
+    "Ver a página inicial"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "TextosTextos do site"
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/conversas",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Aprovar",
+    "Deixar oculta e ver a próxima"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "PerguntasPerguntas ao mundo11 "
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/cadastros",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Começar pela Bíblia",
+    "Ouvir as regras",
+    "Ler o primeiro conto",
+    "Ler o capítulo 1",
+    "TemikuCONTO DE ORIGEM",
+    "AmaraCONTO DE ORIGEM",
+    "OrukuCONTO DE ORIGEM",
+    "KairoCONTO DE ORIGEM",
+    "BekuCONTO DE CONTEXTO",
+    "ObaruCONTO DE CONTEXTO",
+    "KemdiCONTO DE CONTEXTO",
+    "TemiCONTO DE CONTEXTO",
+    "OrikeCONTO ESPECIAL",
+    "Conversar com a história"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [],
+     "itens": 4
+    }
+   ],
+   "h1": "Korú",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/livro/01",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Ariku",
+    "Amara",
+    "Onkweri",
+    "Ima-Kwe",
+    "Chi-Oa",
+    "Oruku",
+    "Azuri",
+    "Orunjó",
+    "Luz Limiar",
+    "Temu",
+    "Akwu",
+    "Oru",
+    "Nkosi-ha",
+    "Ima-ri",
+    "Ubomi-chi",
+    "Oa-Chi",
+    "Próximo: Manhãs",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "O que ela é",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir O que ela é",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do capítulo. Próximo: Manhãs Voltar ao início",
+    "proximos": [
+     "Próximo: Manhãs -> /livro/02"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/livro/08",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Rimbi",
+    "Orunjó",
+    "Ariku",
+    "Bomi Veh",
+    "Akwu",
+    "Oru",
+    "Obaru",
+    "Temiku",
+    "Onkweri",
+    "Ubomi-chi",
+    "Oa-Chi",
+    "Chi-Oa",
+    "Ngurui",
+    "Temu",
+    "Ima-Kwe",
+    "Amara",
+    "Kemdi",
+    "Kanda",
+    "Azuri",
+    "Orike",
+    "Rimba Ngozi",
+    "Ima-ri",
+    "Jobi-Koro",
+    "Próximo: O limiar como morada",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "A chuva",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir A chuva",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do capítulo. Próximo: O limiar como morada Voltar ao início",
+    "proximos": [
+     "Próximo: O limiar como morada -> /livro/09"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/livro/epilogo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ariku",
+    "Akwu",
+    "Rimba Ngozi",
+    "Temiku",
+    "Oruku",
+    "Bomi Veh",
+    "Amara",
+    "Ima-Kwe",
+    "Onkweri",
+    "Oru",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Epílogo",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Epílogo",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do livro. Voltar ao início",
+    "proximos": []
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Rimba Ngozi",
+    "Ariku",
+    "Amara",
+    "Bomi Veh",
+    "Oru",
+    "Akwu",
+    "Onkweri",
+    "Isilo-Ori",
+    "Ima-Kwe",
+    "Ubomi-chi",
+    "Rimbi",
+    "Chi-Oa",
+    "Temu",
+    "Azuri",
+    "Luz Limiar",
+    "Nkosi-ha",
+    "Ima-ri",
+    "Próximo: Oruku · Conto de Origem",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Amara",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Amara · Conto de Origem",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do conto. Próximo: Oruku · Conto de Origem Voltar ao início",
+    "proximos": [
+     "Próximo: Oruku · Conto de Origem -> /contos/oruku"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/contos/orike",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Ubomi-chi",
+    "Orike",
+    "Bomi Veh",
+    "Akwu",
+    "Temu",
+    "Oru",
+    "Rimba Ngozi",
+    "Onkweri",
+    "Ariku",
+    "Azuri",
+    "Chi-Oa",
+    "Orunjó",
+    "Zoeji",
+    "Ikwe",
+    "Luz Limiar",
+    "Njia-Kwe",
+    "Jobi-Koro",
+    "Ima-ri",
+    "Próximo: Temiku · Conto de Origem",
+    "Voltar ao início",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Orike",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Orike · Conto Especial",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim do conto. Próximo: Temiku · Conto de Origem Voltar ao início",
+    "proximos": [
+     "Próximo: Temiku · Conto de Origem -> /contos/temiku"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/manifesto",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Próximo: Introdução · A Língua de Korú",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Manifesto",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": []
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Introdução · A Língua de Korú Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Introdução · A Língua de Korú -> /biblia/parte-00"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/parte-01",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Akwu",
+    "Ngurui",
+    "Ariku",
+    "Zoeji",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Temiku",
+    "Oru",
+    "Temu",
+    "Kairo",
+    "Parte 8, Era VI",
+    "Parte 5, Kairo",
+    "Parte 03, Ecossistema",
+    "Mwanga",
+    "Rimbi",
+    "Nkosi",
+    "Azuris",
+    "Parte 03, Asa",
+    "Parte 05, Temiku",
+    "Parte 02, Círculo Azul-Frio",
+    "Parte 03, Bomi Veh",
+    "Parte 03, Mwanga-ji",
+    "Onkweris",
+    "Parte 04, Onkweri",
+    "Jobi-Koro",
+    "Parte 02, Jobi-Koro",
+    "Parte 06, Regra 06",
+    "Parte 07, Nyame-jo",
+    "Parte 02, Orunjó",
+    "Próximo: Geografia · Ikwe e seus Lugares",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Física · A Natureza do Akwu",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Física · A Natureza do Akwu",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Geografia · Ikwe e seus Lugares Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Geografia · Ikwe e seus Lugares -> /biblia/parte-02"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/parte-06",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Onkweri",
+    "Bomi Veh",
+    "Ariku",
+    "Ubomi-chi",
+    "Zoeji",
+    "Jobi-Koro",
+    "Isilo-Ori",
+    "Temu",
+    "Azuri",
+    "Chi-Oa",
+    "Luz Limiar",
+    "Parte 5, Kemdi",
+    "Parte 4, Onkweri",
+    "Parte 7, Cultura",
+    "Akwu",
+    "Oruku",
+    "Parte 5, Oruku",
+    "Próximo: Cultura · Como se Vive",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Regras · Os 13 Acordos",
+   "jargao": [
+    "id"
+   ],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Regras · Os 13 Acordos",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Cultura · Como se Vive Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Cultura · Como se Vive -> /biblia/parte-07"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/biblia/parte-08",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Menu",
+     "dica": "Menu",
+     "aria": null
+    },
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Menu",
+    "Korú",
+    "EntrarEntrar",
+    "Akwu",
+    "Ngurui",
+    "Oru",
+    "Bomi Veh",
+    "Ikwe",
+    "Parte 1, Akwu/Ngurui/luz",
+    "Parte 2, Ikwe",
+    "Parte 3, Bomi Veh",
+    "Onkweri",
+    "Azuri",
+    "Ariku",
+    "Parte 4, Azuri/Onkweri/Ariku",
+    "Parte 3, ciclo memória-energia",
+    "Parte 6, Regras 01 e 10",
+    "Orunjó",
+    "Ima-ri",
+    "Njia-Kwe",
+    "Nyame-jo",
+    "Parte 2, Orunjó/Ima-ri/Njia-Kwe",
+    "Parte 7, Nyame-jo",
+    "Temu",
+    "Parte 2, Jobi-Koro",
+    "Parte 3, Bomi Veh cinza permanente",
+    "Parte 6, Regra 06",
+    "Jobi-Koro",
+    "Oa-Chi",
+    "Temiku",
+    "Rimba Ngozi",
+    "Amara",
+    "Luz Limiar",
+    "Oruku",
+    "Parte 5, Temiku",
+    "Parte 5, Temiku/Amara/Oruku e demais personagens",
+    "Parte 7, Oa-Chi",
+    "Chi-Oa",
+    "Círculo Azul-Frio",
+    "Orike",
+    "Kairo",
+    "Parte 5, Kairo",
+    "Parte 3, Bomi Veh, 6º estado",
+    "Parte 1, Akwu",
+    "Próximo: Glossário de Korú",
+    "Ver todas as partes da Bíblia",
+    "Ouvir",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [],
+   "h1": "Linha do Tempo · As Seis Eras",
+   "jargao": [],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Controles da leitura",
+     "Ouvir Linha do Tempo · As Seis Eras",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Fim desta parte. Próximo: Glossário de Korú Ver todas as partes da Bíblia",
+    "proximos": [
+     "Próximo: Glossário de Korú -> /biblia/glossario-de-koru"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/mundo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Tamanho da letra e outras ações",
+     "dica": "Tamanho da letra e outras ações",
+     "aria": "Tamanho da letra e outras ações"
+    }
+   ],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Começar: Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares",
+    "",
+    "Amara",
+    "Beku",
+    "Obaru",
+    "Kemdi",
+    "Temi",
+    "Temiku",
+    "Oruku",
+    "Orike",
+    "Kairo",
+    "Ler a parte completa, com a mecânica do toque de eleição",
+    "Próximo: Manifesto",
+    "Voltar ao início",
+    "Áudio em breve",
+    "Tamanho da letra e outras ações",
+    "Sumário"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [
+      "Bíblia"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Mundo",
+   "jargao": [
+    "id"
+   ],
+   "noMeio": {
+    "fixosVisiveis": [
+     "Korú · início Bíblia Contos Livro Perguntas Entrar",
+     "Korú · início",
+     "Bíblia",
+     "Contos",
+     "Livro",
+     "Perguntas",
+     "Entrar",
+     "Controles da leitura",
+     "Áudio em breve: este texto ainda não tem narração",
+     "Tamanho da letra e outras ações",
+     "Sumário"
+    ]
+   },
+   "fim": {
+    "bloco": "Agora, a Bíblia, parte a parte. Próximo: Manifesto Voltar ao início",
+    "proximos": [
+     "Começar: Manifesto -> /biblia/manifesto",
+     "Próximo: Manifesto -> /biblia/manifesto"
+    ]
+   }
+  },
+  {
+   "largura": 1440,
+   "rota": "/personagens/temiku",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Ler o conto de Temiku",
+    "Espécie",
+    "Corpo",
+    "Marcas",
+    "Estado",
+    "Conexões",
+    "Todos os personagens",
+    "Conversar com a história"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [
+      "Bíblia"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Temiku",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/perguntas-ao-mundo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Enviar pergunta",
+    "De onde vem a luz no Akwu?",
+    "Como os Azuri tocam alguém?",
+    "O que acontece quando alguém se dissolve no Bomi Veh?",
+    "Conversar com a história"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [
+      "Perguntas"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Perguntas ao mundo",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Conversar com a história",
+     "dica": "Conversar com a história",
+     "aria": "Conversar com a história"
+    }
+   ],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Ver todas as perguntas",
+    "Conversar com a história"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [
+      "Perguntas"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "De onde vem a luz no Akwu?",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/entrar",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "Entrar",
+    "Continuar com Google",
+    "Criar conta"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [],
+     "itens": 4
+    }
+   ],
+   "h1": "Entrar",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/manutencao",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Bíblia do MundoComece pelo Manifesto",
+    "ContosComece por Amara",
+    "LivroDo capítulo 1",
+    "Korú"
+   ],
+   "nav": [],
+   "h1": "O Korú está em manutenção por alguns minutos.",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/nao-existe-r3",
+   "status": 404,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Korú",
+    "Bíblia",
+    "Contos",
+    "Livro",
+    "Perguntas",
+    "EntrarEntrar",
+    "Voltar ao início"
+   ],
+   "nav": [
+    {
+     "rotulo": "Principal",
+     "atual": [],
+     "itens": 4
+    }
+   ],
+   "h1": "Este caminho não existe no Korú.",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Novo texto",
+    "1 · Bíblia do Mundo 12 partes · todos no ar",
+    "2 · Contos 9 contos · todos no ar",
+    "3 · Livro 13 capítulos · todos no ar"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Escrever",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/novo",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Desfazer",
+     "dica": "Desfazer (Ctrl+Z)",
+     "aria": "Desfazer"
+    },
+    {
+     "nome": "Refazer",
+     "dica": "Refazer (Ctrl+Y)",
+     "aria": "Refazer"
+    },
+    {
+     "nome": "Título",
+     "dica": "Título (Ctrl+Alt+2 ou ## )",
+     "aria": "Título"
+    },
+    {
+     "nome": "Subtítulo",
+     "dica": "Subtítulo (Ctrl+Alt+3 ou ### )",
+     "aria": "Subtítulo"
+    },
+    {
+     "nome": "Negrito",
+     "dica": "Negrito (Ctrl+B)",
+     "aria": "Negrito"
+    },
+    {
+     "nome": "Link",
+     "dica": "Link (Ctrl+K)",
+     "aria": "Link"
+    },
+    {
+     "nome": "Citação",
+     "dica": "Citação (Ctrl+Shift+B ou > )",
+     "aria": "Citação"
+    },
+    {
+     "nome": "Lista",
+     "dica": "Lista (Ctrl+Shift+8 ou - )",
+     "aria": "Lista"
+    },
+    {
+     "nome": "Quebra de cena",
+     "dica": "Quebra de cena (Ctrl+Shift+Enter ou ---)",
+     "aria": "Quebra de cena"
+    },
+    {
+     "nome": "Prévia: como a leitora vê",
+     "dica": "Prévia: como a leitora vê",
+     "aria": "Prévia: como a leitora vê"
+    },
+    {
+     "nome": "Modo foco",
+     "dica": "Modo foco (Ctrl+Shift+F)",
+     "aria": "Modo foco"
+    },
+    {
+     "nome": "Mais ferramentas",
+     "dica": "Mais ferramentas",
+     "aria": "Mais ferramentas"
+    }
+   ],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Bíblia",
+    "Conto",
+    "Capítulo",
+    "Criar rascunho",
+    "Desfazer",
+    "Refazer",
+    "Título",
+    "Subtítulo",
+    "Negrito",
+    "Link",
+    "Citação",
+    "Lista",
+    "Quebra de cena",
+    "Prévia: como a leitora vê",
+    "Modo foco",
+    "Mais ferramentas"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Novo texto",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [
+    {
+     "nome": "Desfazer",
+     "dica": "Desfazer (Ctrl+Z)",
+     "aria": "Desfazer"
+    },
+    {
+     "nome": "Refazer",
+     "dica": "Refazer (Ctrl+Y)",
+     "aria": "Refazer"
+    },
+    {
+     "nome": "Título",
+     "dica": "Título (Ctrl+Alt+2 ou ## )",
+     "aria": "Título"
+    },
+    {
+     "nome": "Subtítulo",
+     "dica": "Subtítulo (Ctrl+Alt+3 ou ### )",
+     "aria": "Subtítulo"
+    },
+    {
+     "nome": "Negrito",
+     "dica": "Negrito (Ctrl+B)",
+     "aria": "Negrito"
+    },
+    {
+     "nome": "Link",
+     "dica": "Link (Ctrl+K)",
+     "aria": "Link"
+    },
+    {
+     "nome": "Citação",
+     "dica": "Citação (Ctrl+Shift+B ou > )",
+     "aria": "Citação"
+    },
+    {
+     "nome": "Lista",
+     "dica": "Lista (Ctrl+Shift+8 ou - )",
+     "aria": "Lista"
+    },
+    {
+     "nome": "Quebra de cena",
+     "dica": "Quebra de cena (Ctrl+Shift+Enter ou ---)",
+     "aria": "Quebra de cena"
+    },
+    {
+     "nome": "Prévia: como a leitora vê",
+     "dica": "Prévia: como a leitora vê",
+     "aria": "Prévia: como a leitora vê"
+    },
+    {
+     "nome": "Modo foco",
+     "dica": "Modo foco (Ctrl+Shift+F)",
+     "aria": "Modo foco"
+    },
+    {
+     "nome": "Mais ferramentas",
+     "dica": "Mais ferramentas",
+     "aria": "Mais ferramentas"
+    }
+   ],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Desfazer",
+    "Refazer",
+    "Título",
+    "Subtítulo",
+    "Negrito",
+    "Link",
+    "Citação",
+    "Lista",
+    "Quebra de cena",
+    "Prévia: como a leitora vê",
+    "Modo foco",
+    "Mais ferramentas"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara?parte=audio",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Escolher áudio"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Texto",
+    "Áudio",
+    "Divulgar",
+    "Opções",
+    "Gerar post",
+    "Copiar texto para o Substack",
+    "Ver as leituras desta obra"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Escrever"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": [
+    "story",
+    "link",
+    "Gerar",
+    "post"
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Hoje",
+    "7 dias",
+    "30 dias",
+    "Taxa de fim",
+    "Abertas",
+    "Ordem do site",
+    "Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abrira",
+    "Manifesto Bíblia · 19 de 38 que abriram50% chegaram ao fim. Ver onde p",
+    "Amara · Conto de Origem Conto · 6 de 14 que abriram43% chegaram ao fim",
+    "Introdução · A Língua de Korú Bíblia · 9 de 22 que abriram41% chegaram",
+    "O que ela é Livro · capítulo 1 · 9 de 30 que abriram30% chegaram ao fi",
+    "Manhãs Livro · capítulo 2 · 3 de 11 que abriram27% chegaram ao fim. Ve",
+    "Física · A Natureza do Akwu Bíblia · 4 de 17 que abriram24% chegaram a",
+    "Geografia · Ikwe e seus Lugares Bíblia · 2 de 9 que abriram22% chegara",
+    "Oruku · Conto de Origem Conto · 0 de 6 que abriram0% chegaram ao fim. ",
+    "Beku · Conto de Contexto Conto · 3 de 3 que abriram · poucas leituras1",
+    "Ver em tabela"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Leitoras"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Leitoras",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras/contos/amara",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Ver em tabela"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Leitoras"
+     ],
+     "itens": 4
+    }
+   ],
+   "h1": "Amara · Conto de Origem",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/conexoes",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Instagram Você posta; o site gera a peça pronta e o link marcado.Manua",
+    "Substack Você cola; o site prepara o texto limpo e o link marcado.Manu",
+    "Newsletter própria Não existe hoje. O Substack já faz o papel de newsl",
+    "WhatsApp e outros links Você compartilha; a prévia com a capa aparece ",
+    "Copiar peça",
+    "Baixar feed, story e link",
+    "Instagram",
+    "WhatsApp",
+    "Threads",
+    "X",
+    "Copiar link para Instagram",
+    "Ver a legenda e o texto alternativo",
+    "Copiar para o Substack",
+    "Copiar só o link",
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares",
+    "Amara · Conto de Origem",
+    "Oruku · Conto de Origem",
+    "Beku · Conto de Contexto",
+    "Obaru · Conto de Contexto",
+    "Kemdi · Conto de Contexto",
+    "Temi · Conto de Contexto",
+    "Orike · Conto Especial",
+    "Temiku · Conto de Origem",
+    "Kairo · Conto de Origem",
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Conexões"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": null,
+     "atual": [
+      "Manifesto"
+     ],
+     "itens": 34
+    }
+   ],
+   "h1": "Conexões",
+   "jargao": [
+    "link",
+    "feed",
+    "story",
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_content",
+    "post"
+   ]
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Enviar imagem",
+    "Capas dos textos 34 capas · uma por parte da Bíblia, conto e capítulo",
+    "Retratos das personagens 9 retratos · o que aparece na ficha de cada p",
+    "Descrições das imagens",
+    "Ver as imagens no site, como a leitora vê"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "Imagens"
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/ao-vivo",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Home",
+    "Livro",
+    "Contos",
+    "Mundo",
+    "OutrasOutras telas",
+    "Trocar imagem"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "Imagens"
+     ],
+     "itens": 3
+    },
+    {
+     "rotulo": "Páginas do site",
+     "atual": [
+      "Home"
+     ],
+     "itens": 5
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Abertura",
+    "Chamadas da página inicial",
+    "Perguntas ao mundo",
+    "Ver a página inicial"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "TextosTextos do site"
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/conversas",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando",
+    "Aprovar",
+    "Deixar oculta e ver a próxima"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [
+      "PerguntasPerguntas ao mundo11 "
+     ],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/cadastros",
+   "status": 200,
+   "erros": [],
+   "icones": [],
+   "rotulos": [
+    "Escrever",
+    "Leitoras",
+    "Conexões",
+    "Site",
+    "Imagens",
+    "TextosTextos do site",
+    "PerguntasPerguntas ao mundo11 esperando"
+   ],
+   "nav": [
+    {
+     "rotulo": "Admin",
+     "atual": [
+      "Site"
+     ],
+     "itens": 4
+    },
+    {
+     "rotulo": "Partes do site",
+     "atual": [],
+     "itens": 3
+    }
+   ],
+   "h1": "Site",
+   "jargao": []
+  }
+ ]
+}

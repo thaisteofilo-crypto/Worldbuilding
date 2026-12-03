@@ -13,16 +13,27 @@ import * as React from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
+import { Reticencias } from "@/components/leitura/reticencias"
 
 interface Mensagem {
   role: "user" | "assistant"
   content: string
 }
 
-const FALHOU = "O mundo não respondeu agora. Tente de novo em instantes."
-const DEMOROU = "O mundo demorou demais para responder. Tente de novo."
-/** Sem resposta completa em 20 s, a espera vira erro com "Tentar de novo". */
-const TEMPO_LIMITE_MS = 20_000
+/* MUN-05, HEU-01, HEU-02: a espera nunca é infinita. Cada estado diz o que
+ * aconteceu e a próxima ação; a pergunta volta ao campo para "Tentar de novo". */
+const FALHOU = "Não foi possível responder agora. Sua pergunta continua no campo."
+const DEMOROU = "A resposta demorou demais. Sua pergunta continua no campo."
+/** HEU-12: enviar com o campo vazio não some em silêncio; a mensagem fica ligada ao campo. */
+const VAZIO = "Escreva sua pergunta antes de enviar."
+const SEM_REDE = "Você está sem conexão. Quando a internet voltar, é só tentar de novo."
+/** Mundo fora do ar (modo offline): a pergunta foi guardada e volta ao campo. */
+const SILENCIO =
+  "O mundo está em silêncio agora. Sua pergunta ficou guardada e continua no campo: tente de novo em alguns minutos."
+/** Depois de 6 s sem resposta, a espera ganha uma segunda frase. */
+const LENTO_MS = 6_000
+/** Sem resposta completa em 15 s, a espera vira erro com "Tentar de novo". */
+const TEMPO_LIMITE_MS = 15_000
 
 /** Lê o corpo SSE (`data: {"delta": "…"}`) e chama `aoReceber` a cada pedaço. */
 async function lerStream(res: Response, aoReceber: (texto: string) => void): Promise<boolean> {
@@ -65,13 +76,26 @@ export function Pergunte() {
   const [conversa, setConversa] = React.useState<Mensagem[]>([])
   const [enviando, setEnviando] = React.useState(false)
   const [erro, setErro] = React.useState<string | null>(null)
+  const [vazio, setVazio] = React.useState(false)
+  const campoRef = React.useRef<HTMLInputElement>(null)
+  const [lento, setLento] = React.useState(false)
   const idCampo = React.useId()
   const formRef = React.useRef<HTMLFormElement>(null)
 
   async function enviar(e: React.FormEvent) {
     e.preventDefault()
     const pergunta = texto.trim()
-    if (!pergunta || enviando) return
+    if (enviando) return
+    if (!pergunta) {
+      setVazio(true)
+      campoRef.current?.focus()
+      return
+    }
+    setVazio(false)
+    if (typeof navigator !== "undefined" && navigator.onLine === false) {
+      setErro(SEM_REDE)
+      return
+    }
     const historico: Mensagem[] = [...conversa, { role: "user", content: pergunta }]
     setConversa(historico)
     setTexto("")
@@ -79,6 +103,7 @@ export function Pergunte() {
     setEnviando(true)
     const controle = new AbortController()
     const relogio = window.setTimeout(() => controle.abort(), TEMPO_LIMITE_MS)
+    const aviso = window.setTimeout(() => setLento(true), LENTO_MS)
     try {
       const res = await fetch("/api/koru-chat", {
         method: "POST",
@@ -89,8 +114,16 @@ export function Pergunte() {
       const tipo = res.headers.get("content-type") ?? ""
       if (!res.ok) throw new Error()
       if (tipo.includes("application/json")) {
-        const dados = (await res.json()) as { reply?: string }
+        const dados = (await res.json()) as { reply?: string; id?: string }
         if (!dados.reply) throw new Error()
+        // MUN-05: o modo offline guarda a pergunta mas não responde. Vira
+        // estado com "Tentar de novo", não uma resposta do mundo.
+        if (dados.id?.startsWith("offline-")) {
+          setConversa(conversa)
+          setTexto(pergunta)
+          setErro(SILENCIO)
+          return
+        }
         setConversa((c) => [...c, { role: "assistant", content: dados.reply! }])
         return
       }
@@ -108,9 +141,12 @@ export function Pergunte() {
       // Tira a resposta vazia, devolve a pergunta ao campo para tentar de novo.
       setConversa((c) => c.filter((m, i) => !(i >= historico.length - 1)))
       setTexto(pergunta)
-      setErro(controle.signal.aborted ? DEMOROU : FALHOU)
+      const semRede = typeof navigator !== "undefined" && navigator.onLine === false
+      setErro(semRede ? SEM_REDE : controle.signal.aborted ? DEMOROU : FALHOU)
     } finally {
       window.clearTimeout(relogio)
+      window.clearTimeout(aviso)
+      setLento(false)
       setEnviando(false)
     }
   }
@@ -118,26 +154,29 @@ export function Pergunte() {
   const respondeu = conversa.some((m) => m.role === "assistant" && m.content)
 
   return (
-    <div data-slot="pergunte" className="flex flex-col gap-4">
+    <div data-slot="pergunte" id="pergunte" className="flex scroll-mt-[calc(var(--header-h)+24px)] flex-col gap-4">
       <form ref={formRef} onSubmit={enviar} className="flex flex-col gap-2">
-        <Label htmlFor={idCampo} className="font-sans text-ui font-bold">
-          Pergunte ao mundo
-        </Label>
+        {/* HIE-01: rótulo do campo na faixa de interface (text-ui), sem um 4º tamanho na 1ª dobra. */}
+        <Label htmlFor={idCampo}>Pergunte ao mundo</Label>
         <div className="flex flex-col gap-2.5 sm:flex-row">
           <Input
+            ref={campoRef}
             id={idCampo}
             value={texto}
-            onChange={(e) => setTexto(e.target.value)}
+            onChange={(e) => {
+              setTexto(e.target.value)
+              if (vazio && e.target.value.trim()) setVazio(false)
+            }}
             placeholder="Do que é feito o Bomi Veh?"
             autoComplete="off"
             enterKeyHint="send"
             maxLength={500}
             disabled={enviando}
-            erro={erro}
+            erro={vazio ? VAZIO : erro}
             className="h-12 sm:flex-1"
           />
           <Button type="submit" carregando={enviando} className="w-full sm:w-auto">
-            Enviar
+            Enviar pergunta
           </Button>
         </div>
         {/* Toda mensagem de erro traz a próxima ação (HEU-01, HEU-05). */}
@@ -157,26 +196,24 @@ export function Pergunte() {
         <div aria-live="polite" className="flex flex-col gap-4 rounded-md border border-mist-200 bg-mist-50 px-4 py-4 sm:px-5">
           {conversa.map((m, i) =>
             m.role === "user" ? (
-              <p key={i} className="font-serif text-obra font-medium">
+              <p key={i} className="font-serif text-leitura-lede">
                 {m.content}
               </p>
             ) : (
-              <div key={i} className="flex flex-col gap-3 font-serif text-read">
+              <div key={i} className="flex flex-col gap-[0.75lh] font-serif text-leitura">
                 {m.content ? (
                   m.content
                     .split(/\n{2,}/)
                     .filter(Boolean)
                     .map((p, j) => <p key={j}>{p.replace(/\*\*([^*]+)\*\*/g, "$1")}</p>)
                 ) : (
-                  <p>O mundo está respondendo…</p>
+                  <Espera lento={lento} />
                 )}
               </div>
             )
           )}
           {/* Antes do 1º pedaço da resposta: espera dita em palavras, não só no botão. */}
-          {enviando && conversa[conversa.length - 1]?.role === "user" && (
-            <p className="font-serif text-read">O mundo está respondendo…</p>
-          )}
+          {enviando && conversa[conversa.length - 1]?.role === "user" && <Espera lento={lento} />}
           {respondeu && !enviando && (
             <p className="border-t border-mist-200 pt-3 font-sans text-ui">
               Sua pergunta fica guardada e só aparece nesta página depois que a autora aprovar.
@@ -184,6 +221,21 @@ export function Pergunte() {
           )}
         </div>
       )}
+    </div>
+  )
+}
+
+/* Espera dita em palavras (HEU-02) e mostrada por forma (IDV-03): o texto
+ * fica inteiro, só as reticências ondulam (paradas sob movimento reduzido).
+ * Depois de 6 s, avisa que ainda está buscando. */
+function Espera({ lento }: { lento: boolean }) {
+  return (
+    <div role="status" className="flex flex-col gap-1">
+      <p className="font-serif text-leitura">
+        Procurando a resposta
+        <Reticencias />
+      </p>
+      {lento && <p className="font-sans text-ui">Ainda buscando. Se passar de alguns segundos, você poderá tentar de novo.</p>}
     </div>
   )
 }

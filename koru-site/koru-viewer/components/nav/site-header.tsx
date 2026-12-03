@@ -1,56 +1,61 @@
 "use client"
 
 /*
- * Cabeçalho do leitor (P4, NAV-01). Assinatura congelada: `SiteHeader({ modo })`.
+ * Cabeçalho do leitor (P4, NAV-01). Assinatura: `SiteHeader({ modo, portas })` (portas opcional).
  *
- * - "padrao" (Figma 21:153, Nav 21:52): marca "Korú" (Bricolage 800, caixa
- *   normal) à esquerda, Bíblia · Contos · Livro logo ao lado da marca (Figma 55:150); "Buscar"
- *   e o botão preto "Entrar" à direita; fio de 1px ink embaixo. No celular
- *   as portas e a busca vão para o menu (sheet) e a marca fica no centro.
- * - "compacto" (leituras: livro, contos, bíblia): marca, menu e conta. Some
- *   ao rolar para baixo e volta ao rolar para cima (≤ 300ms; sob
- *   reduced-motion, sem animação). Quem controla a leitura (P2) pode forçar
- *   com `window.dispatchEvent(new CustomEvent("koru:cromo", { detail: { visivel } }))`.
- * Sem `modo`, decide pela rota. Item atual em chip mist-100 com fio ink
- * (Medium), com aria-current="page"; nada de itálico. A inclinação (skewX
- * −8°) só existe no hover de mouse. "Buscar" abre a mesma busca dos atalhos
- * "/" e Ctrl+K (montados aqui).
+ * Um cabeçalho só, igual na home e na leitura (NAV-01, MUN-06, tarefa 12):
+ * - desktop (Figma 21:153, Nav 21:52): marca "Korú" à esquerda, Bíblia ·
+ *   Contos · Livro · Perguntas ao lado (R6: ordem de lançamento; Contos e
+ *   Livro só quando há algo no ar, FLX-01, ver portas.ts) e a conta à direita. Nada mais:
+ *   a busca abre por "/" ou Ctrl+K (⌘K) e mora no topo de /mundo e do menu
+ *   (NAV-01, MUN-06, rodada 3: o botão "Buscar" saiu do cabeçalho);
+ * - celular: menu (sheet com a busca no topo), marca no centro, conta.
+ * Fio de 1px ink embaixo. Item atual em chip mist-100 com fio ink e rótulo
+ * em negrito (700, NAV-01/IDV-07), aria-current="page"; nada de itálico. A
+ * inclinação (skewX −8°) só existe no hover de mouse.
+ *
+ * Conta (IDV-04, UX-01, UI-02): "Entrar" é a variante secundária do Button
+ * (fio ink), nunca preta: a única pílula preta da tela é a ação principal
+ * da página. Em /entrar ele some (o submit do formulário já diz "Entrar").
+ * Abaixo de 640px vira o círculo de conta (ícone), que não estoura a largura.
+ *
+ * `modo="compacto"` (sem `modo`, decide pela rota), LEI-05/PAR-02/PAR-04: no
+ * desktop o cabeçalho fica com 3 controles, como no celular: menu (portas e
+ * busca no sheet), marca e conta. Vale para as leituras (livro, contos,
+ * bíblia), para /mundo (também página de leitura, TIP-05) e para a home,
+ * cuja primeira dobra já é o caminho Bíblia → Contos → Livro (as portas no
+ * topo repetiriam as ações dos cards). Ctrl+K continua abrindo a busca.
+ * Nas páginas longas de leitura (livro, contos, bíblia, mundo) ele ainda
+ * some ao rolar para baixo e volta ao rolar para cima, em 200ms na curva de gaveta, a mesma definição do cromo da
+ * leitura (components/leitura/leitura.module.css, 09-movimento §4.11). Sob reduced-motion some sem deslocar. Quem
+ * controla a leitura (P2) pode forçar com
+ * `window.dispatchEvent(new CustomEvent("koru:cromo", { detail: { visivel } }))`.
  */
 
 import * as React from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { ListIcon } from "@phosphor-icons/react"
+import { ListIcon, UserIcon } from "@phosphor-icons/react"
 
 import { cn } from "@/lib/utils"
+import { Button } from "@/components/ui/button"
 import { ItemMenu } from "@/components/nav/item-menu"
 import { Marca } from "@/components/nav/marca"
 import { MenuTardio } from "@/components/nav/menu-tardio"
 import { useConta } from "@/components/nav/use-conta"
-import { BuscaGlobal, abrirBusca } from "@/components/busca/busca-sheet"
+import { BuscaGlobal } from "@/components/busca/busca-sheet"
+import { PORTAS_PADRAO, PORTA_PERGUNTAS, portaAtiva, portasDeLeitura, type PortasEditoriais } from "@/components/nav/portas"
 
 interface SiteHeaderProps {
-  /** "padrao": 3 portas + conta. "compacto" (leituras): marca, menu e conta. */
+  /** "compacto": menu, marca e conta também no desktop. Sem `modo`, decide pela rota. */
   modo?: "padrao" | "compacto"
+  /** Portas no ar (FLX-01), lidas do catálogo no servidor; sem elas, o catálogo estático. */
+  portas?: PortasEditoriais
 }
 
-const PORTAS = [
-  { href: "/mundo", rotulo: "Bíblia", prefixo: "/mundo" },
-  { href: "/contos/amara", rotulo: "Contos", prefixo: "/contos" },
-  { href: "/livro/01", rotulo: "Livro", prefixo: "/livro" },
-] as const
-
-/** Rotas de leitura, que usam o cabeçalho compacto. */
+/** Páginas longas de leitura: cabeçalho compacto que some ao rolar. */
 function ehLeitura(pathname: string): boolean {
-  return /^\/(livro|contos|biblia)\/[^/]+/.test(pathname)
-}
-
-/** Porta atual: Bíblia (entrada em /mundo) também cobre personagens e as partes da bíblia. */
-function portaAtual(pathname: string, prefixo: string): boolean {
-  if (prefixo === "/mundo") {
-    return /^\/(mundo|personagens|biblia|perguntas-ao-mundo)(\/|$)/.test(pathname)
-  }
-  return pathname === prefixo || pathname.startsWith(`${prefixo}/`)
+  return /^\/(livro|contos|biblia)\/[^/]+/.test(pathname) || /^\/mundo(\/|$)/.test(pathname)
 }
 
 function useOcultarAoRolar(ativo: boolean) {
@@ -85,11 +90,13 @@ function useOcultarAoRolar(ativo: boolean) {
   return { oculto: ativo && oculto, mostrar: () => setOculto(false) }
 }
 
-export function SiteHeader({ modo }: SiteHeaderProps) {
+export function SiteHeader({ modo, portas = PORTAS_PADRAO }: SiteHeaderProps) {
   const pathname = usePathname() ?? "/"
-  const compacto = modo ? modo === "compacto" : ehLeitura(pathname)
+  const leitura = ehLeitura(pathname)
+  const compacto = modo ? modo === "compacto" : leitura || pathname === "/"
   const conta = useConta()
-  const { oculto, mostrar } = useOcultarAoRolar(compacto)
+  const { oculto, mostrar } = useOcultarAoRolar(compacto && (leitura || modo === "compacto") && pathname !== "/")
+  const itens = [...portasDeLeitura(portas), PORTA_PERGUNTAS]
 
   return (
     <header
@@ -98,40 +105,35 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
       data-oculto={oculto || undefined}
       onFocusCapture={mostrar}
       className={cn(
-        "sticky top-0 z-40 border-b border-ink bg-paper pt-[env(safe-area-inset-top)]",
-        "transition-[transform,opacity] duration-300 ease-[ease]",
+        "sticky top-0 z-40 border-b border-ink bg-paper",
+        "pt-[env(safe-area-inset-top)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]",
+        // Uma definição só com o cromo da leitura (leitura.module.css): 200ms na curva de gaveta.
+        "transition-[translate] duration-200 ease-drawer",
         "data-[oculto]:-translate-y-full",
         // reduced-motion: sem deslocamento; some e volta sem animação.
-        "motion-reduce:transition-none motion-reduce:data-[oculto]:translate-y-0 motion-reduce:data-[oculto]:invisible"
+        "motion-reduce:data-[oculto]:invisible motion-reduce:data-[oculto]:translate-y-0"
       )}
     >
       <div
         className={cn(
-          "site-container grid h-[calc(var(--header-h)-1px)] items-center gap-3",
-          "grid-cols-[1fr_auto_1fr]",
+          "site-container grid h-[calc(var(--header-h)-1px)] grid-cols-[1fr_auto_1fr] items-center gap-3",
           !compacto && "md:flex md:gap-8"
         )}
       >
-        {/* Esquerda: menu (celular, ou sempre no compacto) + porta atual no compacto */}
-        <div className={cn("col-start-1 row-start-1 flex items-center gap-3", !compacto && "md:hidden")}>
+        {/* Esquerda (celular; no modo compacto, também no desktop): menu */}
+        <div className={cn("col-start-1 row-start-1 flex items-center", !compacto && "md:hidden")}>
           <MenuTardio
+            portas={portas}
             trigger={
-              <button
-                type="button"
-                className={cn(
-                  "inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-sm border border-ink bg-mist-100 px-2.5 text-ui hover:bg-mist-200",
-                  !compacto && "md:hidden"
-                )}
-              >
+              <Button variant="secundaria" size="icone" title="Menu">
                 <ListIcon aria-hidden="true" className="size-5" />
-                <span className={compacto ? "max-md:sr-only" : "sr-only"}>Menu</span>
-              </button>
+                <span className="sr-only">Menu</span>
+              </Button>
             }
           />
-          {compacto && <PortaCompacta pathname={pathname} />}
         </div>
 
-        {/* Marca: uma só (centro no celular e no compacto; esquerda no desktop padrão) */}
+        {/* Marca: uma só (centro no celular; esquerda no desktop) */}
         <Marca
           atual={pathname === "/"}
           className={cn(
@@ -140,75 +142,40 @@ export function SiteHeader({ modo }: SiteHeaderProps) {
           )}
         />
 
-        {/* Centro: as 3 portas (desktop, modo padrão) */}
-        {!compacto && (
-          <nav aria-label="Principal" className="hidden md:block">
-            <ul className="flex items-center gap-[23px]">
-              {PORTAS.map((p) => {
-                const ativo = portaAtual(pathname, p.prefixo)
-                return (
-                  <li key={p.href}>
-                    <ItemMenu href={p.href} ativo={ativo}>
-                      {p.rotulo}
-                    </ItemMenu>
-                  </li>
-                )
-              })}
-            </ul>
-          </nav>
-        )}
+        {/* Centro: as portas no ar (desktop, fora do modo compacto) */}
+        <nav aria-label="Principal" className={cn("hidden", !compacto && "md:block")}>
+          <ul className="flex items-center gap-[23px]">
+            {itens.map((p) => (
+              <li key={p.href}>
+                <ItemMenu href={p.href} ativo={portaAtiva(pathname, p.prefixos)}>
+                  {p.rotulo}
+                </ItemMenu>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
-        {/* Direita: Buscar (desktop) + 1 ação de conta */}
-        <div className="col-start-3 row-start-1 flex items-center justify-end gap-4 md:ml-auto">
-          {!compacto && (
-            <button
-              type="button"
-              onClick={abrirBusca}
-              className="hidden min-h-11 items-center px-1 text-nav md:inline-flex"
-            >
-              Buscar
-            </button>
-          )}
+        {/* Direita: 1 ação de conta (a busca fica nos atalhos "/" e Ctrl+K) */}
+        <div className={cn("col-start-3 row-start-1 flex items-center justify-end gap-4", !compacto && "md:ml-auto")}>
           {conta ? (
-            <Link
-              href="/entrar"
-              aria-current={pathname === "/entrar" ? "page" : undefined}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-ink bg-mist-100 font-sans text-ui font-bold hover:bg-mist-200"
-            >
-              <span aria-hidden="true">{conta.inicial}</span>
-              <span className="sr-only">Sua conta</span>
-            </Link>
-          ) : (
-            <Link
-              href="/entrar"
-              aria-current={pathname === "/entrar" ? "page" : undefined}
-              className="group inline-flex min-h-11 items-center"
-            >
-              {/* Figma: bloco ink 32px, raio 6; o alvo de toque (44px) é o link inteiro. */}
-              <span className="inline-flex h-8 items-center rounded-sm bg-ink px-[19px] text-ui font-medium text-paper transition-transform duration-150 ease-[ease] group-hover:-translate-y-0.5">
-                Entrar
-              </span>
-            </Link>
+            <Button asChild variant="secundaria" size="icone" className="font-bold">
+              <Link href="/entrar" aria-current={pathname === "/entrar" ? "page" : undefined}>
+                <span aria-hidden="true">{conta.inicial}</span>
+                <span className="sr-only">Sua conta</span>
+              </Link>
+            </Button>
+          ) : pathname === "/entrar" ? null : (
+            // UI-02: a secundária do sistema. MOB-01: abaixo de 640px vira o círculo de conta (ícone).
+            <Button asChild variant="secundaria" size="compacto" className="max-sm:size-11 max-sm:px-0">
+              <Link href="/entrar">
+                <UserIcon aria-hidden="true" className="size-5 sm:hidden" />
+                <span className="max-sm:sr-only">Entrar</span>
+              </Link>
+            </Button>
           )}
         </div>
       </div>
       <BuscaGlobal />
     </header>
-  )
-}
-
-/** Porta atual nas leituras (compacto): Bíblia, Contos ou Livro, com aria-current. */
-function PortaCompacta({ pathname }: { pathname: string }) {
-  const porta = PORTAS.find((p) => portaAtual(pathname, p.prefixo))
-  if (!porta) return null
-  return (
-    // LEI-05: na leitura a porta atual é só sinal de onde se está (texto, sem
-    // foco); os controles do cabeçalho ficam em marca, menu e conta.
-    <span
-      aria-current="page"
-      className="inline-flex min-h-11 items-center px-1 text-ui font-bold underline decoration-1 underline-offset-[6px]"
-    >
-      {porta.rotulo}
-    </span>
   )
 }

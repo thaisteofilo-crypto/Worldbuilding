@@ -1,60 +1,85 @@
 /*
- * Fim do texto (LEI-03). Contrato P0:
- * `FimDeTexto({ obra, publicados, frase, voltar })`. Também usado pela P3
- * nas partes da bíblia.
- * Uma frase, a pílula preta "Próximo: [título]" (destino de proximoDe(),
- * largura total no mobile, ≥ 48px) e o link "Voltar". Exatamente 2
- * interativos, nenhum número, nenhum contador. Gerado pelo layout: o
- * conteúdo dos textos (inclusive o epílogo) não é tocado.
+ * Fim do texto ÚNICO (R6, TIP-05, FLX-01, FLX-02): livro, contos, bíblia e
+ * Mundo. Ordem de importância (HIE-01): a frase (lede), o próximo passo
+ * (pílula preta, a única ação primária), o convite do Substack (apoio, só
+ * com link configurado) e "Voltar".
+ *
+ * O próximo passo segue a ordem de lançamento da autora, Bíblia → contos →
+ * livro (proximoPasso, em proximo-passo.ts): obra que não está no ar nunca
+ * vira link; no lugar entra "em breve", com o que vem, sem data inventada.
+ * Gerado pelo layout: o conteúdo dos textos (inclusive o epílogo) não é tocado.
  */
 
 import Link from "next/link"
 
 import type { Obra } from "@/lib/contracts"
-import { proximoDe } from "@/lib/navigation"
 import { ProximoLink } from "@/components/leitura/proximo-link"
+import { GRADE_LEITURA } from "@/components/leitura/cabecalho-leitura"
+import { proximoPasso } from "@/components/leitura/proximo-passo"
+import { ConviteSubstack, linkSubstack } from "@/components/ui/convite-substack"
+import styles from "@/components/leitura/leitura.module.css"
+
+export { proximoPasso, type PassoSeguinte } from "@/components/leitura/proximo-passo"
 
 interface FimDeTextoProps {
   obra: Obra
-  /** Slugs do catálogo no ar; obras fora dele são puladas. */
+  /** Slugs do catálogo no ar; obras fora dele são puladas. Sem o conjunto, tudo conta como no ar. */
   publicados?: ReadonlySet<string>
-  /** Frase curta antes do botão. */
+  /** Frase curta antes do botão (padrão: a do próximo passo). */
   frase?: string
   /** Destino do link secundário (padrão: início). */
   voltar?: { href: string; rotulo: string }
+  /** Endereço do Substack vindo do admin (vence NEXT_PUBLIC_KORU_SUBSTACK_URL). */
+  substack?: string | null
 }
 
-function fraseDe(obra: Obra): string {
-  switch (obra.tipo) {
-    case "capitulo":
-      return "Fim do capítulo."
-    case "epilogo":
-      return "Fim do livro."
-    case "conto":
-      return "Fim do conto."
-    case "biblia":
-      return "Fim desta parte."
-    default:
-      return "Fim deste texto."
-  }
+/** O que a pessoa recebe ao assinar, dito para o momento do texto (FLX-02). */
+const TEXTO_SUBSTACK: Record<Obra["tipo"], string> = {
+  mundo: "As próximas partes da Bíblia, os contos e o livro chegam no seu e-mail assim que saem.",
+  biblia: "As próximas partes da Bíblia, os contos e o livro chegam no seu e-mail assim que saem.",
+  conto: "Os próximos contos e os capítulos do livro chegam no seu e-mail assim que saem.",
+  capitulo: "Cada capítulo novo chega no seu e-mail no dia em que sai.",
+  epilogo: "Os próximos textos de Korú chegam no seu e-mail assim que saem.",
 }
 
-export function FimDeTexto({ obra, publicados, frase, voltar = { href: "/", rotulo: "Voltar ao início" } }: FimDeTextoProps) {
-  const proximo = proximoDe(obra.slug, publicados)
+export function FimDeTexto({
+  obra,
+  publicados,
+  frase,
+  voltar = { href: "/", rotulo: "Voltar ao início" },
+  substack,
+}: FimDeTextoProps) {
+  const passo = proximoPasso(obra, publicados)
+  const href = linkSubstack(substack)
   return (
-    <section aria-label="Fim do texto" data-slot="fim-de-texto" className="mt-36">
-      <div className="site-container">
-        <div aria-hidden="true" className="mb-12 h-1.5 w-14 bg-ink lg:w-[90px]" />
+    <section aria-labelledby="fim-frase" data-slot="fim-de-texto" className={styles.fim}>
+      {/* O fio e o bloco seguem a coluna do texto (mesma grade, mesmo eixo). */}
+      <div className={GRADE_LEITURA}>
+        <div className={styles.coluna}>
+          <div aria-hidden="true" className="mb-12 h-1.5 w-14 rounded-full bg-ink lg:w-[90px]" />
+        </div>
       </div>
       <div className="border-t border-mist-200 bg-mist-100 py-12 lg:py-16">
-        <div className="site-container flex flex-col items-start gap-6">
-          <p className="font-serif text-[1.5rem] leading-[1.5625rem] lg:text-[1.75rem] lg:leading-[1.875rem]">
-            {frase ?? fraseDe(obra)}
-          </p>
-          {proximo && <ProximoLink origem={obra.slug} href={proximo.href} titulo={proximo.titulo} />}
-          <Link href={voltar.href} className="inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4">
-            {voltar.rotulo}
-          </Link>
+        <div className={GRADE_LEITURA}>
+          <div className={`${styles.coluna} ${styles.fimBloco}`}>
+            <p id="fim-frase" data-slot="fim-frase" className={styles.fimFrase}>
+              {frase ?? passo.frase}
+            </p>
+            {passo.tipo === "obra" && <ProximoLink origem={obra.slug} href={passo.obra.href} titulo={passo.obra.titulo} />}
+            {passo.tipo === "em-breve" && <p className="max-w-[48ch] font-sans text-ui">{passo.aviso}</p>}
+            <ConviteSubstack
+              href={href}
+              forma="linha"
+              texto={TEXTO_SUBSTACK[obra.tipo]}
+              acao="Acompanhar no Substack"
+            />
+            <Link
+              href={voltar.href}
+              className="inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4"
+            >
+              {voltar.rotulo}
+            </Link>
+          </div>
         </div>
       </div>
     </section>

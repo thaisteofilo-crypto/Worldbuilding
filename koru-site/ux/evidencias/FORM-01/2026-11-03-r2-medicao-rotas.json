@@ -1,0 +1,3804 @@
+[
+ {
+  "nome": "/",
+  "w": 390,
+  "total": 141,
+  "fam": {
+   "inter": 141
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 20,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [
+    "a[button] \"Começar pelo Mundo\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 1,
+   "numsTxt": [
+    "Partes 00 a 08: a língua, a fí"
+   ],
+   "rotulos": [
+    "Menu",
+    "Começar pelo Mundo",
+    "Ouvir as regras",
+    "Ler"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 4,
+  "semPress": [
+   "Ler .press relative inline-flex shrink-0 select-none items-center justify-c"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/",
+  "w": 1440,
+  "total": 151,
+  "fam": {
+   "inter": 151
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 20,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 9,
+   "pretas": [
+    "a[button] \"Começar pelo Mundo\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Começar pelo Mundo",
+    "Ouvir as regras",
+    "As regras",
+    "A Bíblia de Korú",
+    "Nove personagens",
+    "A História de Temiku",
+    "Obra anterior",
+    "Próxima obra"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 3,
+  "pressTot": 8,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex",
+   "As regras .press group inline-flex size-11 items-center justify-center rounded-fu",
+   "A Bíblia de Korú .press group inline-flex size-11 items-center justify-center rounded-fu",
+   "Nove personagens .press group inline-flex size-11 items-center justify-center rounded-fu",
+   "A História de Temiku .press group inline-flex size-11 items-center justify-center rounded-fu"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/01",
+  "w": 1440,
+  "total": 231,
+  "fam": {
+   "inter": 231
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 26,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 9,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Ouvir O que ela é",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 4,
+  "semPress": [
+   "Temiku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Bomi Veh .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/07",
+  "w": 390,
+  "total": 172,
+  "fam": {
+   "inter": 172
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 29,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 10,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Beku",
+    "Orime",
+    "Orunjó",
+    "Onkweri",
+    "Temu",
+    "Akwu",
+    "Ariku",
+    "Sumário",
+    "Ouvir O projeto do fim do"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 14,
+  "semPress": [
+   "Beku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Orime .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Orunjó .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Onkweri .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Azuri .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Bomi Veh .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Chi-Oa .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Jobi-Koro .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Oru .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ubomi-chi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/epilogo",
+  "w": 1440,
+  "total": 91,
+  "fam": {
+   "inter": 91
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loading",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 17,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 7,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ariku",
+    "Ouvir Epílogo",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 6,
+  "semPress": [
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ouvir Epílogo .press relative inline-flex shrink-0 select-none items-center justify-c"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/01",
+  "w": 390,
+  "total": 208,
+  "fam": {
+   "inter": 208
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 23,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Temiku",
+    "Rimba Ngozi",
+    "Bomi Veh",
+    "Sumário",
+    "Ouvir O que ela é"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 4,
+  "semPress": [
+   "Temiku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Bomi Veh .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/07",
+  "w": 1440,
+  "total": 196,
+  "fam": {
+   "inter": 196
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 32,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 11,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Beku",
+    "Orime",
+    "Orunjó",
+    "Onkweri",
+    "Temu",
+    "Ouvir O projeto do fim do",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 6,
+  "semPress": [
+   "Beku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Orime .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Orunjó .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Onkweri .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/livro/epilogo",
+  "w": 390,
+  "total": 66,
+  "fam": {
+   "inter": 66
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 14,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ariku",
+    "Akwu",
+    "Rimba Ngozi",
+    "Sumário",
+    "Ouvir Epílogo"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 7,
+  "semPress": [
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Temiku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/amara",
+  "w": 390,
+  "total": 144,
+  "fam": {
+   "inter": 144
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 21,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Rimba Ngozi",
+    "Ariku",
+    "Amara",
+    "Sumário",
+    "Ouvir Amara · Conto de Or"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 4,
+  "semPress": [
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Amara .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/amara",
+  "w": 1440,
+  "total": 153,
+  "fam": {
+   "inter": 153
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 24,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 8,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Rimba Ngozi",
+    "Ariku",
+    "Ouvir Amara · Conto de Or",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 3,
+  "semPress": [
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/kairo",
+  "w": 390,
+  "total": 124,
+  "fam": {
+   "inter": 124
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 20,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ariku",
+    "Kairo",
+    "Oru",
+    "Sumário",
+    "Ouvir Kairo · Conto de Or"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 5,
+  "semPress": [
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Kairo .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Oru .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Onkweri .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/kairo",
+  "w": 1440,
+  "total": 133,
+  "fam": {
+   "inter": 133
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 23,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 8,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ariku",
+    "Kairo",
+    "Ouvir Kairo · Conto de Or",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 3,
+  "semPress": [
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Kairo .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/biblia/parte-01",
+  "w": 390,
+  "total": 146,
+  "fam": {
+   "inter": 146
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 20,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 7,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Akwu",
+    "Ngurui",
+    "Ariku",
+    "Zoeji",
+    "Sumário",
+    "Ouvir Física · A Natureza"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 7,
+  "semPress": [
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ngurui .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Zoeji .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Bomi Veh .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/biblia/parte-01",
+  "w": 1440,
+  "total": 156,
+  "fam": {
+   "inter": 156
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 23,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 10,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Akwu",
+    "Ngurui",
+    "Ariku",
+    "Zoeji",
+    "Ouvir Física · A Natureza",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 5,
+  "semPress": [
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ngurui .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Zoeji .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/biblia/glossario-de-koru",
+  "w": 390,
+  "total": 510,
+  "fam": {
+   "inter": 510
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 428,
+    "d": "tr \"Akwu · Igbo, aquilo que susten\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 663,
+    "d": "tr \"ErasDivisão históricaSeis eras\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 480,
+    "d": "tr \"Limiar (Luz) · Português, pont\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 402,
+    "d": "tr \"Oa-Chi · Igbo Oa + ChiInstitui\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   }
+  ],
+  "dobra": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Sumário",
+    "Ouvir Glossário de Korú"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 3,
+  "semPress": [],
+  "erros": [
+   "console A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR"
+  ]
+ },
+ {
+  "nome": "/biblia/glossario-de-koru",
+  "w": 1440,
+  "total": 519,
+  "fam": {
+   "inter": 519
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 7,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 6,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ouvir Glossário de Korú",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 6,
+  "pressTot": 6,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/mundo",
+  "w": 390,
+  "total": 176,
+  "fam": {
+   "inter": 176
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 13,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink file:mr-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 11,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Beku",
+    "Obaru",
+    "Kemdi",
+    "Temi",
+    "Orike",
+    "Kairo",
+    "Sumário"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 10,
+  "pressTot": 11,
+  "semPress": [
+   "Temi .press relative inline-flex shrink-0 select-none items-center justify-c"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/mundo",
+  "w": 1440,
+  "total": 174,
+  "fam": {
+   "inter": 174
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 15,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink file:mr-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 13,
+   "pretas": [],
+   "numeros": 1,
+   "numsTxt": [
+    "As 13 regras"
+   ],
+   "rotulos": [
+    "Buscar",
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Beku",
+    "Obaru",
+    "Kemdi",
+    "Temi",
+    "Orike",
+    "Kairo",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 12,
+  "pressTot": 13,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/personagens/temiku",
+  "w": 390,
+  "total": 29,
+  "fam": {
+   "inter": 29
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Espécie\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Corpo\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Marcas\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Estado\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Conexões\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Ler o conto de Temiku\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ler o conto de Temiku"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 2,
+  "pressTot": 2,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/personagens/temiku",
+  "w": 1440,
+  "total": 32,
+  "fam": {
+   "inter": 32
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Espécie\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Corpo\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Marcas\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Estado\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Conexões\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Ler o conto de Temiku\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Ler o conto de Temiku"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 1,
+  "pressTot": 2,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/personagens/oruku",
+  "w": 390,
+  "total": 25,
+  "fam": {
+   "inter": 25
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Espécie\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Corpo\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Estado\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Conexões\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Ler o conto de Oruku\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Ler o conto de Oruku"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 2,
+  "pressTot": 2,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/personagens/oruku",
+  "w": 1440,
+  "total": 28,
+  "fam": {
+   "inter": 28
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Espécie\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Corpo\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Estado\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Conexões\" .flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-3.5 font-serif text-obra [&::-web"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Ler o conto de Oruku\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Ler o conto de Oruku"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 1,
+  "pressTot": 2,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/perguntas-ao-mundo",
+  "w": 390,
+  "total": 15,
+  "fam": {
+   "inter": 15
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 5,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 51,
+    "d": "button[accordion-trigger] \"De onde vem a luz no Akwu?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 74,
+    "d": "button[accordion-trigger] \"Como os Azuri tocam alguém?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 97,
+    "d": "button[accordion-trigger] \"O que acontece quando alguém s\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"De onde vem a luz no Akwu?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Como os Azuri tocam alguém?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"O que acontece quando alguém s\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink fi"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 5,
+   "pretas": [
+    "button[button] \"Enviar\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Enviar",
+    "De onde vem a luz no Akwu",
+    "Como os Azuri tocam algué",
+    "O que acontece quando alg"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 352x51 De onde vem a luz no Akwu?",
+   "foco: 0,0,0,0 352x51 De onde vem a luz no Akwu?",
+   "pressionado: 0,0,0,0 352x51 De onde vem a luz no Akwu?",
+   "hover: 0,0,0,0 352x74 Como os Azuri tocam alguém?",
+   "foco: 0,0,0,0 352x74 Como os Azuri tocam alguém?",
+   "pressionado: 0,0,0,0 352x74 Como os Azuri tocam alguém?",
+   "hover: 0,0,0,0 352x97 O que acontece quando alguém s",
+   "foco: 0,0,0,0 352x97 O que acontece quando alguém s",
+   "pressionado: 0,0,0,0 352x97 O que acontece quando alguém s"
+  ],
+  "pressOk": 2,
+  "pressTot": 5,
+  "semPress": [
+   "De onde vem a luz no Akwu? .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Como os Azuri tocam alguém? .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "O que acontece quando alguém s .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/perguntas-ao-mundo",
+  "w": 1440,
+  "total": 18,
+  "fam": {
+   "inter": 18
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 5,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 758,
+    "h": 51,
+    "d": "button[accordion-trigger] \"De onde vem a luz no Akwu?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 758,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Como os Azuri tocam alguém?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 758,
+    "h": 51,
+    "d": "button[accordion-trigger] \"O que acontece quando alguém s\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"De onde vem a luz no Akwu?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Como os Azuri tocam alguém?\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"O que acontece quando alguém s\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-ink fi"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 5,
+   "pretas": [
+    "button[button] \"Enviar\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Enviar",
+    "De onde vem a luz no Akwu",
+    "Como os Azuri tocam algué",
+    "O que acontece quando alg"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar",
+   "hover: 0,0,0,0 758x51 De onde vem a luz no Akwu?",
+   "foco: 0,0,0,0 758x51 De onde vem a luz no Akwu?",
+   "pressionado: 0,0,0,0 758x51 De onde vem a luz no Akwu?",
+   "hover: 0,0,0,0 758x51 Como os Azuri tocam alguém?",
+   "foco: 0,0,0,0 758x51 Como os Azuri tocam alguém?",
+   "pressionado: 0,0,0,0 758x51 Como os Azuri tocam alguém?",
+   "hover: 0,0,0,0 758x51 O que acontece quando alguém s",
+   "foco: 0,0,0,0 758x51 O que acontece quando alguém s",
+   "pressionado: 0,0,0,0 758x51 O que acontece quando alguém s"
+  ],
+  "pressOk": 1,
+  "pressTot": 5,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex",
+   "De onde vem a luz no Akwu? .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Como os Azuri tocam alguém? .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "O que acontece quando alguém s .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/perguntas-ao-mundo/exemplo-luz",
+  "w": 390,
+  "total": 18,
+  "fam": {
+   "inter": 18
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 1,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/perguntas-ao-mundo/exemplo-luz",
+  "w": 1440,
+  "total": 21,
+  "fam": {
+   "inter": 21
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 0,
+  "pressTot": 1,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/entrar",
+  "w": 390,
+  "total": 16,
+  "fam": {
+   "inter": 16
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 3,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .size-6 shrink-0 cursor-pointer accent-ink"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 3,
+   "pretas": [
+    "button[button] \"Entrar\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Entrar",
+    "Continuar com Google"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 3,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/entrar",
+  "w": 1440,
+  "total": 19,
+  "fam": {
+   "inter": 19
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 3,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .size-6 shrink-0 cursor-pointer accent-ink"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 3,
+   "pretas": [
+    "button[button] \"Entrar\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Entrar",
+    "Continuar com Google"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 2,
+  "pressTot": 3,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/manutencao",
+  "w": 390,
+  "total": 26,
+  "fam": {
+   "inter": 26
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 0,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": []
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 0,
+  "pressTot": 0,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/manutencao",
+  "w": 1440,
+  "total": 26,
+  "fam": {
+   "inter": 26
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 0,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": []
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 0,
+  "pressTot": 0,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/nao-existe",
+  "w": 390,
+  "total": 9,
+  "fam": {
+   "inter": 9
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Voltar ao início\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Voltar ao início"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 2,
+  "pressTot": 2,
+  "semPress": [],
+  "erros": [
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "nome": "/nao-existe",
+  "w": 1440,
+  "total": 12,
+  "fam": {
+   "inter": 12
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 2,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 69,
+    "h": 44,
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button \"Buscar\" .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [
+    "a[button] \"Voltar ao início\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Buscar",
+    "Voltar ao início"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 69x44 Buscar",
+   "foco: 0,0,0,0 69x44 Buscar",
+   "pressionado: 0,0,0,0 69x44 Buscar"
+  ],
+  "pressOk": 1,
+  "pressTot": 2,
+  "semPress": [
+   "Buscar .group hidden min-h-11 items-center px-1 text-nav md:inline-flex"
+  ],
+  "erros": [
+   "console Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "nome": "/admin",
+  "w": 390,
+  "total": 96,
+  "fam": {
+   "inter": 96
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 40,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver os passos\" .inline-flex min-h-11 cursor-pointer list-none items-center text-caption underline underline-offset-4 [&::-webk"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 8,
+   "pretas": [
+    "a[button] \"Novo texto\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 4,
+   "numsTxt": [
+    "Rascunhos (1)",
+    "Teste r2rev h3 1793788055859",
+    "No ar (34)",
+    "Capítulo 01"
+   ],
+   "rotulos": [
+    "Novo texto",
+    "Todos",
+    "Contos",
+    "Livro",
+    "Bíblia",
+    "Opções: Teste r2rev h3 17",
+    "Opções: O que ela é",
+    "Opções: Manhãs"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 5,
+  "pressTot": 7,
+  "semPress": [
+   "Opções: Teste r2rev h3 1793788 .inline-flex size-11 shrink-0 items-center justify-center rounded-full ",
+   "Opções: O que ela é .inline-flex size-11 shrink-0 items-center justify-center rounded-full "
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/admin",
+  "w": 1440,
+  "total": 96,
+  "fam": {
+   "inter": 96
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 40,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver os passos\" .inline-flex min-h-11 cursor-pointer list-none items-center text-caption underline underline-offset-4 [&::-webk"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 10,
+   "pretas": [
+    "a[button] \"Novo texto\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 7,
+   "numsTxt": [
+    "Rascunhos (1)",
+    "Teste r2rev h3 1793788055859",
+    "No ar (34)",
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03",
+    "Capítulo 04"
+   ],
+   "rotulos": [
+    "Novo texto",
+    "Todos",
+    "Contos",
+    "Livro",
+    "Bíblia",
+    "Opções: Teste r2rev h3 17",
+    "Opções: O que ela é",
+    "Opções: Manhãs",
+    "Opções: A cidade",
+    "Opções: A mentira silenci"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 5,
+  "pressTot": 10,
+  "semPress": [
+   "Opções: Teste r2rev h3 1793788 .inline-flex size-11 shrink-0 items-center justify-center rounded-full ",
+   "Opções: O que ela é .inline-flex size-11 shrink-0 items-center justify-center rounded-full ",
+   "Opções: Manhãs .inline-flex size-11 shrink-0 items-center justify-center rounded-full ",
+   "Opções: A cidade .inline-flex size-11 shrink-0 items-center justify-center rounded-full ",
+   "Opções: A mentira silenciosa .inline-flex size-11 shrink-0 items-center justify-center rounded-full "
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/admin/texto/novo",
+  "w": 390,
+  "total": 15,
+  "fam": {
+   "inter": 15
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [
+    "button[button] \"Criar rascunho\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Conto",
+    "Capítulo",
+    "Bíblia",
+    "Criar rascunho"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/texto/novo",
+  "w": 1440,
+  "total": 15,
+  "fam": {
+   "inter": 15
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [
+    "button[button] \"Criar rascunho\" .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans "
+   ],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Conto",
+    "Capítulo",
+    "Bíblia",
+    "Criar rascunho"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/texto/livro/01",
+  "w": 390,
+  "total": 180,
+  "fam": {
+   "inter": 180
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 10,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .min-w-0 text-ink placeholder:text-ink file:mr-3 file:h-9 file:rounded-full file:border file:border-ink file:bg"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[aria=Enviar arquivo de áudio] \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Opções",
+    "Texto",
+    "Áudio",
+    "Post"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/texto/livro/01",
+  "w": 1440,
+  "total": 180,
+  "fam": {
+   "inter": 180
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 15,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .min-w-0 text-ink placeholder:text-ink file:mr-3 file:h-9 file:rounded-full file:border file:border-ink file:bg"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[aria=Enviar arquivo de áudio] \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 13,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Opções",
+    "Texto",
+    "Áudio",
+    "Post",
+    "Desfazer",
+    "Refazer",
+    "Negrito",
+    "Sublinhado",
+    "Link",
+    "Lista com marcadores",
+    "Lista numerada",
+    "Citação",
+    "Mais ferramentas"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 11,
+  "pressTot": 12,
+  "semPress": [
+   "Mais ferramentas .press relative inline-flex shrink-0 select-none items-center justify-c"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/admin/leitoras",
+  "w": 390,
+  "total": 98,
+  "fam": {
+   "inter": 98
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 3,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Histórias em ta\" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Origens em tabe\" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 10,
+   "numsTxt": [
+    "7 dias",
+    "30 dias",
+    "42",
+    "18",
+    "9",
+    "11",
+    "30",
+    "18",
+    "11",
+    "7"
+   ],
+   "rotulos": [
+    "Hoje",
+    "7 dias",
+    "30 dias"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 3,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/leitoras",
+  "w": 1440,
+  "total": 98,
+  "fam": {
+   "inter": 98
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 3,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Histórias em ta\" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Origens em tabe\" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 3,
+   "pretas": [],
+   "numeros": 24,
+   "numsTxt": [
+    "7 dias",
+    "30 dias",
+    "42",
+    "18",
+    "9",
+    "11",
+    "30",
+    "18",
+    "11",
+    "7",
+    "4",
+    "14",
+    "9",
+    "5",
+    "2",
+    "2",
+    "6",
+    "4",
+    "1",
+    "0",
+    "0",
+    "21",
+    "12",
+    "5"
+   ],
+   "rotulos": [
+    "Hoje",
+    "7 dias",
+    "30 dias"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 3,
+  "pressTot": 3,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/leitoras/contos/amara?periodo=7d",
+  "w": 390,
+  "total": 131,
+  "fam": {
+   "inter": 131
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 0,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Onde param, em \" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 6,
+   "numsTxt": [
+    "nos últimos 7 dias",
+    "14",
+    "9",
+    "5",
+    "2",
+    "2"
+   ],
+   "rotulos": []
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 0,
+  "pressTot": 0,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/leitoras/contos/amara?periodo=7d",
+  "w": 1440,
+  "total": 131,
+  "fam": {
+   "inter": 131
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 0,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Ver em tabela: Onde param, em \" .inline-flex h-11 cursor-pointer list-none items-center gap-2 text-ui underline underline-offset-4 [&::-webkit-"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 7,
+   "numsTxt": [
+    "nos últimos 7 dias",
+    "14",
+    "9",
+    "5",
+    "2",
+    "2",
+    "5"
+   ],
+   "rotulos": []
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 0,
+  "pressTot": 0,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo",
+  "w": 390,
+  "total": 93,
+  "fam": {
+   "inter": 93
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 11,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura da home\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura do Livro\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura dos Contos\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura do Mundo\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Tela de entrar\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Aviso de lista vazi\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Página não encontra\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Manutenção\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 0,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": []
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 0,
+  "pressTot": 0,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo",
+  "w": 1440,
+  "total": 93,
+  "fam": {
+   "inter": 93
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 11,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura da home\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura do Livro\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura dos Contos\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Abertura do Mundo\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Tela de entrar\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Aviso de lista vazi\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Página não encontra\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"Descrição: Manutenção\" .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offse"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[alt-slot] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Enviar imagem: Abertura d",
+    "Enviar imagem: Cartão do ",
+    "Enviar imagem: Cartão dos",
+    "Enviar imagem: Cartão do "
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/imagens",
+  "w": 390,
+  "total": 79,
+  "fam": {
+   "inter": 79
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Capas"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 1,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/imagens",
+  "w": 1440,
+  "total": 79,
+  "fam": {
+   "inter": 79
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   },
+   {
+    "p": "sem transição",
+    "d": "input \"\" .sr-only"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Capas"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 1,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/imagens/capa",
+  "w": 390,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/imagens/capa",
+  "w": 1440,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/banners",
+  "w": 390,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/banners",
+  "w": 1440,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/home",
+  "w": 390,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/home",
+  "w": 1440,
+  "falha": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/conversas",
+  "w": 390,
+  "total": 29,
+  "fam": {
+   "inter": 29
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Como os Azuri se tocam?25 de o\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"O que é o Bomi Veh azul-frio?2\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"De onde vem a luz no Akwu?26 d\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 3,
+   "numsTxt": [
+    "25 de out., 11:02",
+    "24 de out., 06:40",
+    "26 de out., 18:14"
+   ],
+   "rotulos": [
+    "Perguntas ao mundo",
+    "Aprovar: Como os Azuri se",
+    "Aprovar: O que é o Bomi V",
+    "Ocultar: De onde vem a lu"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/conversas",
+  "w": 1440,
+  "total": 29,
+  "fam": {
+   "inter": 29
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "summary \"Como os Azuri se tocam?25 de o\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"O que é o Bomi Veh azul-frio?2\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   },
+   {
+    "p": "sem transição",
+    "d": "summary \"De onde vem a luz no Akwu?26 d\" .flex min-h-11 cursor-pointer list-none flex-col justify-center"
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 3,
+   "numsTxt": [
+    "25 de out., 11:02",
+    "24 de out., 06:40",
+    "26 de out., 18:14"
+   ],
+   "rotulos": [
+    "Perguntas ao mundo",
+    "Aprovar: Como os Azuri se",
+    "Aprovar: O que é o Bomi V",
+    "Ocultar: De onde vem a lu"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 4,
+  "pressTot": 4,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/cadastros",
+  "w": 390,
+  "total": 12,
+  "fam": {
+   "inter": 12
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Cadastros"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 1,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/cadastros",
+  "w": 1440,
+  "total": 12,
+  "fam": {
+   "inter": 12
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 1,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 1,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Cadastros"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 1,
+  "semPress": [],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/configuracoes",
+  "w": 390,
+  "total": 23,
+  "fam": {
+   "inter": 23
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Site\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Abertura\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Chamadas da página inicial\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 352,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Perguntas ao mundo\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Site\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Abertura\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Chamadas da página inicial\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Perguntas ao mundo\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "textarea[textarea] \"Um mundo cuja física é baseada\" .flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 text-ink placeholder:text-ink "
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 2,
+   "pretas": [],
+   "numeros": 1,
+   "numsTxt": [
+    "Até 60 letras. Aparece na aba "
+   ],
+   "rotulos": [
+    "Site",
+    "Abertura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 352x51 Site",
+   "foco: 0,0,0,0 352x51 Site",
+   "pressionado: 0,0,0,0 352x51 Site",
+   "hover: 0,0,0,0 352x51 Abertura",
+   "foco: 0,0,0,0 352x51 Abertura",
+   "pressionado: 0,0,0,0 352x51 Abertura"
+  ],
+  "pressOk": 0,
+  "pressTot": 2,
+  "semPress": [
+   "Site .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Abertura .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/admin/arquivo/configuracoes",
+  "w": 1440,
+  "total": 23,
+  "fam": {
+   "inter": 23
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 4,
+  "raioRuim": [
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 918,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Site\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 918,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Abertura\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 918,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Chamadas da página inicial\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "caixa": false,
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 918,
+    "h": 51,
+    "d": "button[accordion-trigger] \"Perguntas ao mundo\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   }
+  ],
+  "movRuim": [
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Site\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Abertura\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Chamadas da página inicial\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "button[accordion-trigger] \"Perguntas ao mundo\" .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-3.5 text-left font-serif text-obra"
+   },
+   {
+    "p": "sem transição",
+    "d": "input[input] \"\" .h-12 w-full min-w-0 rounded-sm border border-ink bg-paper px-3 font-sans text-base text-ink placeholder:text-i"
+   },
+   {
+    "p": "sem transição",
+    "d": "textarea[textarea] \"Um mundo cuja física é baseada\" .flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 text-ink placeholder:text-ink "
+   }
+  ],
+  "cantos": [],
+  "dobra": {
+   "botoes": 4,
+   "pretas": [],
+   "numeros": 1,
+   "numsTxt": [
+    "Até 60 letras. Aparece na aba "
+   ],
+   "rotulos": [
+    "Site",
+    "Abertura",
+    "Chamadas da página inicia",
+    "Perguntas ao mundo"
+   ]
+  },
+  "sbErr": false,
+  "estados": [
+   "hover: 0,0,0,0 918x51 Site",
+   "foco: 0,0,0,0 918x51 Site",
+   "pressionado: 0,0,0,0 918x51 Site",
+   "hover: 0,0,0,0 918x51 Abertura",
+   "foco: 0,0,0,0 918x51 Abertura",
+   "pressionado: 0,0,0,0 918x51 Abertura",
+   "hover: 0,0,0,0 918x51 Chamadas da página inicial",
+   "foco: 0,0,0,0 918x51 Chamadas da página inicial",
+   "pressionado: 0,0,0,0 918x51 Chamadas da página inicial",
+   "hover: 0,0,0,0 918x51 Perguntas ao mundo",
+   "foco: 0,0,0,0 918x51 Perguntas ao mundo",
+   "pressionado: 0,0,0,0 918x51 Perguntas ao mundo"
+  ],
+  "pressOk": 0,
+  "pressTot": 4,
+  "semPress": [
+   "Site .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Abertura .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Chamadas da página inicial .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-",
+   "Perguntas ao mundo .group flex min-h-11 flex-1 items-center justify-between gap-4 px-3 py-"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/biblia/parte-03",
+  "w": 390,
+  "total": 265,
+  "fam": {
+   "inter": 265
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 28,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 380,
+    "d": "tr \"Mwanga (Swahili: claridade)Dou\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 179,
+    "d": "tr \"1. Vivo (processando)Lilás-ros\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 205,
+    "d": "tr \"O que extraiFrequências de sup\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 205,
+    "d": "tr \"OnkweriFrequências do Bomi Veh\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   },
+   {
+    "raios": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "w": 354,
+    "h": 181,
+    "d": "tr \"OnkweriDissolução gradual. Mem\" .border-b border-ink transition-colors duration-150 hover:bg-mist-50"
+   }
+  ],
+  "dobra": {
+   "botoes": 8,
+   "pretas": [],
+   "numeros": 1,
+   "numsTxt": [
+    ", Limiar) está documentada na "
+   ],
+   "rotulos": [
+    "Menu",
+    "Akwu",
+    "Ngurui",
+    "Zoeji",
+    "Oru",
+    "Temu",
+    "Sumário",
+    "Ouvir Ecossistema · O Cic"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 6,
+  "semPress": [
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ngurui .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Zoeji .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Oru .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/biblia/parte-03",
+  "w": 1440,
+  "total": 279,
+  "fam": {
+   "inter": 279
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 31,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 11,
+   "pretas": [],
+   "numeros": 2,
+   "numsTxt": [
+    ", Limiar) está documentada na ",
+    "Bomi Veh, 6 Estados Documentad"
+   ],
+   "rotulos": [
+    "Menu",
+    "Akwu",
+    "Ngurui",
+    "Zoeji",
+    "Oru",
+    "Temu",
+    "Ouvir Ecossistema · O Cic",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 6,
+  "semPress": [
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ngurui .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Zoeji .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Oru .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/temiku",
+  "w": 390,
+  "total": 140,
+  "fam": {
+   "inter": 140
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|loaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 23,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 9,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Temu",
+    "Amara",
+    "Akwu",
+    "Rimba Ngozi",
+    "Ariku",
+    "Bomi Veh",
+    "Sumário",
+    "Ouvir Temiku · Conto de O"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 7,
+  "semPress": [
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Amara .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Bomi Veh .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ },
+ {
+  "nome": "/contos/temiku",
+  "w": 1440,
+  "total": 149,
+  "fam": {
+   "inter": 149
+  },
+  "foraInter": [],
+  "faces": [
+   "inter|normal|loaded",
+   "inter Fallback|normal|loaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded",
+   "__nextjs-Geist|normal|unloaded",
+   "__nextjs-Geist Mono|normal|unloaded"
+  ],
+  "nBotoes": 26,
+  "raioRuim": [],
+  "movRuim": [],
+  "cantos": [],
+  "dobra": {
+   "botoes": 11,
+   "pretas": [],
+   "numeros": 0,
+   "numsTxt": [],
+   "rotulos": [
+    "Menu",
+    "Temu",
+    "Amara",
+    "Akwu",
+    "Rimba Ngozi",
+    "Ariku",
+    "Ouvir Temiku · Conto de O",
+    "Ouvir daqui",
+    "A− diminuir o texto",
+    "A+ aumentar o texto",
+    "Mais opções da leitura"
+   ]
+  },
+  "sbErr": false,
+  "estados": [],
+  "pressOk": 1,
+  "pressTot": 6,
+  "semPress": [
+   "Temu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Amara .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Akwu .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Rimba Ngozi .relative inline-block min-h-11 cursor-help appearance-none border-0 bg",
+   "Ariku .relative inline-block min-h-11 cursor-help appearance-none border-0 bg"
+  ],
+  "erros": []
+ }
+]

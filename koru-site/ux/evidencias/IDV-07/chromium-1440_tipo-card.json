@@ -2,28 +2,28 @@
   "url": "/",
   "medidas": [
     {
-      "nome": "O que ela é",
+      "nome": "Mundo · as regras",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Amara",
+      "nome": "Bíblia",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Oruku",
+      "nome": "Personagens e contos",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,
       "cls": 0
     },
     {
-      "nome": "Temiku",
+      "nome": "Livro",
       "transicao": "font-variation-settings 0.3s ease",
       "wght": "\"wght\" 700",
       "deslocamento": 0,

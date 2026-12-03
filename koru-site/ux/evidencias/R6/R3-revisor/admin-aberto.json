@@ -1,0 +1,278 @@
+{
+ "data": "2026-11-24T18:50:47.406Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "rota": "/admin",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 34,
+   "largos": [],
+   "secoes": [
+    "Gravar o primeiro áudio: -",
+    "Plano de lançamento: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 33,
+   "largos": [],
+   "secoes": [
+    "Quem chegou ao fim, por o: -",
+    "De onde vieram: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras/contos/amara",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 16,
+   "largos": [],
+   "secoes": [
+    "Do começo ao fim: -",
+    "Onde param: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/conexoes",
+   "baixas": [
+    "44px: Glossário de Korú",
+    "44px: Glossário de Lugares",
+    "44px: O que ela é",
+    "44px: Manhãs",
+    "44px: A cidade",
+    "44px: A mentira silenciosa",
+    "44px: O limiar como morada",
+    "44px: A noite antes",
+    "44px: O que ela paga",
+    "44px: O retorno",
+    "44px: Epílogo"
+   ],
+   "nBaixas": 11,
+   "nLinhas": 40,
+   "largos": [],
+   "secoes": [
+    "Estado dos canais: H3",
+    "Divulgar uma obra: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 57,
+   "largos": [],
+   "secoes": [
+    "Página inicial: H3",
+    "Abertura de cada obra: H3",
+    "Outras telas: H3",
+    "Capas e retratos: H3",
+    "Descrições e prévia: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/configuracoes",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Textos do site: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/conversas",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Perguntas ao mundo: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/arquivo/cadastros",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Contas: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 0,
+   "largos": [],
+   "secoes": [
+    "Peça para o Instagram: -",
+    "Levar para o Substack: -",
+    "Quem leu: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 34,
+   "largos": [],
+   "secoes": [
+    "Gravar o primeiro áudio: -",
+    "Plano de lançamento: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 33,
+   "largos": [
+    "78 car/linha (2 linhas, 12.9997px): Obras com menos de 5 aberturas ficam no fim da lis"
+   ],
+   "secoes": [
+    "Quem chegou ao fim, por o: -",
+    "De onde vieram: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras/contos/amara",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 16,
+   "largos": [
+    "77 car/linha (1 linhas, 15.9997px): Amara havia encostado a testa naquele tronco mais ",
+    "101 car/linha (5 linhas, 15.9997px): (Para Amara, que havia passado a vida sendo alguém"
+   ],
+   "secoes": [
+    "Do começo ao fim: -",
+    "Onde param: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/conexoes",
+   "baixas": [
+    "44px: Manifesto",
+    "44px: Introdução · A Língua de Korú",
+    "44px: Física · A Natureza do Akwu",
+    "44px: Geografia · Ikwe e seus Lugares",
+    "44px: Ecossistema · O Ciclo da Memória",
+    "44px: Criaturas · Os Seres de Korú",
+    "44px: Personagens · Quem Habita",
+    "44px: Regras · Os 13 Acordos",
+    "44px: Cultura · Como se Vive",
+    "44px: Linha do Tempo · As Seis Eras",
+    "44px: Glossário de Korú",
+    "44px: Glossário de Lugares"
+   ],
+   "nBaixas": 34,
+   "nLinhas": 40,
+   "largos": [
+    "81 car/linha (1 linhas, 15.9997px): Endereço do seu perfil no site (falta): sem ele, o",
+    "78 car/linha (1 linhas, 15.9997px): Copie o link para o Instagram e ponha na bio ou na",
+    "76 car/linha (2 linhas, 12.9997px): Uma chave de acesso guardada só no servidor. Chave",
+    "79 car/linha (1 linhas, 12.9997px): O site não envia mensagens. O compartilhamento é s",
+    "76 car/linha (2 linhas, 12.9997px): Korú, bíblia: “Manifesto”. Ao lado, grafismo em fa"
+   ],
+   "secoes": [
+    "Estado dos canais: H3",
+    "Divulgar uma obra: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 57,
+   "largos": [],
+   "secoes": [
+    "Página inicial: H3",
+    "Abertura de cada obra: H3",
+    "Outras telas: H3",
+    "Capas e retratos: H3",
+    "Descrições e prévia: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/configuracoes",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Textos do site: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/conversas",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Perguntas ao mundo: H3"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/arquivo/cadastros",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 3,
+   "largos": [],
+   "secoes": [
+    "Contas: -"
+   ],
+   "rolH": 0
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/texto/contos/amara?parte=divulgar",
+   "baixas": [],
+   "nBaixas": 0,
+   "nLinhas": 0,
+   "largos": [],
+   "secoes": [
+    "Peça para o Instagram: -",
+    "Levar para o Substack: -",
+    "Quem leu: -"
+   ],
+   "rolH": 0
+  }
+ ]
+}

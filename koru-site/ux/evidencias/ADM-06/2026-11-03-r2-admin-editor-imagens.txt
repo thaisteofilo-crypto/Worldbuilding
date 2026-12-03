@@ -1,0 +1,40 @@
+Revisor admin r2 · next dev offline (KORU_OFFLINE=1) em http://localhost:3200 · 2026-11-04T09:40:37.359Z
+[390] T21 capa: ERRO page.goto: Timeout 120000ms exceeded.
+Call log:
+[2m  - navigating to "http://localhost:3200/admin", waiting until "load
+[390] T21 personagem: ERRO page.goto: net::ERR_CONNECTION_RESET at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:32
+[390] T21 home (slot-inicio): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[390] T21 banner (slot-livro): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[390] ERRO imagens page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo
+Call log:
+[2m  - navigating to "http://localhost:3200/admin/arquivo", waiting until "load"[22m
+
+[390] ERRO editor page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/texto/novo
+Call log:
+[2m  - navigating to "http://localhost:3200/admin/texto/novo", waiting until "load"[22m
+
+[1440] T21 capa: ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 personagem: ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 home (slot-inicio): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] T21 banner (slot-livro): ERRO page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin
+Call log:
+[2m  - navigating to "http://localhost:
+[1440] ERRO imagens page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo
+Call log:
+[2m  - navigating to "http://localhost:3200/admin/arquivo", waiting until "load"[22m
+
+[1440] ERRO editor page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/texto/novo
+Call log:
+[2m  - navigating to "http://localhost:3200/admin/texto/novo", waiting until "load"[22m

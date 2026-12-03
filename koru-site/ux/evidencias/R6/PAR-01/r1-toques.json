@@ -1,0 +1,537 @@
+{
+  "data": "2026-11-24T19:18:26.177Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "base": "http://localhost:3000",
+  "resultados": [
+    {
+      "largura": 390,
+      "tarefa": "T1",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Ler o primeiro conto"
+      ],
+      "nota": "/contos/amara"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Continuar: Amara"
+      ],
+      "nota": "/contos/amara#p-26 · rolagem 7198/18883 · na 1ª dobra: true · progresso: "
+    },
+    {
+      "largura": 390,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Manhãs"
+      ],
+      "nota": "/livro/01 → /livro/02 (/livro/02)"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Oruku · Conto de Origem"
+      ],
+      "nota": "/contos/amara → /contos/oruku (/contos/oruku)"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Física · A Natureza do Akwu"
+      ],
+      "nota": "/biblia/parte-00 → /biblia/parte-01 (/biblia/parte-01)"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Manifesto"
+      ],
+      "nota": "/mundo → /biblia/manifesto (/biblia/manifesto)"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T4",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Ouvir O que ela é"
+      ],
+      "nota": "/livro/01: {\"tocando\":true,\"pressed\":[],\"pausar\":true}"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T4",
+      "toques": 0,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [],
+      "nota": "/mundo: estado visível sem toque: \"Áudio em breve: este texto ainda não tem narração\""
+    },
+    {
+      "largura": 390,
+      "tarefa": "T4",
+      "toques": 2,
+      "limite": 1,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=ouvir]"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T5",
+      "toques": 3,
+      "limite": 2,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=tamanho]",
+        "Aumentar a letra"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": false,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=sumario]"
+      ],
+      "nota": "ERRO: locator.scrollIntoViewIfNeeded: Timeout 45000ms exceeded."
+    },
+    {
+      "largura": 390,
+      "tarefa": "T5",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Aa",
+        "Aumentar a letra"
+      ],
+      "nota": "corpo 18.0006px → 19.8007px"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T6",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "termo Rimba Ngozi",
+        "tecla Escape"
+      ],
+      "nota": "rolagem 0→0"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Sumário",
+        "capítulo no sumário"
+      ],
+      "nota": "/livro/02 · 16 links no sumário"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T8",
+      "toques": 3,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Menu",
+        "Perguntas",
+        "Enviar"
+      ],
+      "nota": "http://localhost:3000/api/koru-chat"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T9",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "personagem na home"
+      ],
+      "nota": "/personagens/temiku · 9 links de personagem na home"
+    },
+    {
+      "largura": 390,
+      "tarefa": "A1",
+      "toques": 3,
+      "limite": 4,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "abrir o rascunho (atalho visível)",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "nota": "Estado: No ar Opções"
+    },
+    {
+      "largura": 390,
+      "tarefa": "A2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Leitoras"
+      ],
+      "nota": "resposta \"Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% cheg\" sem rolar=true"
+    },
+    {
+      "largura": 390,
+      "tarefa": "A3",
+      "toques": 3,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Conexões",
+        "obra Amara",
+        "Copiar peça"
+      ],
+      "nota": "retorno 'copiada': true"
+    },
+    {
+      "largura": 390,
+      "tarefa": "A4",
+      "toques": 3,
+      "limite": 4,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Site",
+        "Trocar imagem: Abertura da home",
+        "escolher arquivo"
+      ],
+      "nota": "retorno: true"
+    },
+    {
+      "largura": 390,
+      "tarefa": "A5",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Conexões"
+      ],
+      "nota": "[{\"t\":\"Instagram\",\"e\":\"Manual\",\"naTela\":true},{\"t\":\"Substack\",\"e\":\"Manual\",\"naTela\":true},{\"t\":\"Newsletter própria\",\"e\":\"Não ligado\",\"naTela\":true},{\"t\":\"WhatsApp e outros links\",\"e\":\"Manual\",\"naTela\":true}]"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T1",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Ler o primeiro conto"
+      ],
+      "nota": "/contos/amara"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Continuar: Amara"
+      ],
+      "nota": "/contos/amara#p-26 · rolagem 5969/15594 · na 1ª dobra: true · progresso: "
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Manhãs"
+      ],
+      "nota": "/livro/01 → /livro/02 (/livro/02)"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Oruku · Conto de Origem"
+      ],
+      "nota": "/contos/amara → /contos/oruku (/contos/oruku)"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Física · A Natureza do Akwu"
+      ],
+      "nota": "/biblia/parte-00 → /biblia/parte-01 (/biblia/parte-01)"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T3",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Próximo: Manifesto"
+      ],
+      "nota": "/mundo → /biblia/manifesto (/biblia/manifesto)"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T4",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Ouvir O que ela é"
+      ],
+      "nota": "/livro/01: {\"tocando\":true,\"pressed\":[],\"pausar\":true}"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T4",
+      "toques": 0,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [],
+      "nota": "/mundo: estado visível sem toque: \"Áudio em breve: este texto ainda não tem narração\""
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T4",
+      "toques": 2,
+      "limite": 1,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=ouvir]"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T5",
+      "toques": 3,
+      "limite": 2,
+      "concluida": true,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=tamanho]",
+        "Aumentar a letra"
+      ],
+      "nota": "página retomada na posição salva · controles visíveis ao abrir: false"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": false,
+      "dentro": false,
+      "passos": [
+        "tocar no texto para mostrar os controles",
+        "[data-controle=sumario]"
+      ],
+      "nota": "ERRO: locator.scrollIntoViewIfNeeded: Timeout 45000ms exceeded."
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T5",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Aa",
+        "Aumentar a letra"
+      ],
+      "nota": "corpo 21px → 23.1px"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T6",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "termo Rimba Ngozi",
+        "tecla Escape"
+      ],
+      "nota": "rolagem 0→0"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T7",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Sumário",
+        "capítulo no sumário"
+      ],
+      "nota": "/livro/02 · 16 links no sumário"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T8",
+      "toques": 2,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Perguntas",
+        "Enviar"
+      ],
+      "nota": "http://localhost:3000/api/koru-chat"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T9",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "personagem na home"
+      ],
+      "nota": "/personagens/temiku · 9 links de personagem na home"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "A1",
+      "toques": 3,
+      "limite": 4,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "abrir o rascunho (atalho visível)",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "nota": "Estado: No ar Opções"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "A2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Leitoras"
+      ],
+      "nota": "resposta \"Temiku · Conto de Origem Maior taxa de fim Conto · 12 de 21 que abriram 57% cheg\" sem rolar=true"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "A3",
+      "toques": 3,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Conexões",
+        "obra Amara",
+        "Copiar peça"
+      ],
+      "nota": "retorno 'copiada': true"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "A4",
+      "toques": 3,
+      "limite": 4,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Site",
+        "Trocar imagem: Abertura da home",
+        "escolher arquivo"
+      ],
+      "nota": "retorno: true"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "A5",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "passos": [
+        "Conexões"
+      ],
+      "nota": "[{\"t\":\"Instagram\",\"e\":\"Manual\",\"naTela\":true},{\"t\":\"Substack\",\"e\":\"Manual\",\"naTela\":true},{\"t\":\"Newsletter própria\",\"e\":\"Não ligado\",\"naTela\":true},{\"t\":\"WhatsApp e outros links\",\"e\":\"Manual\",\"naTela\":true}]"
+    }
+  ],
+  "falhas": 6
+}

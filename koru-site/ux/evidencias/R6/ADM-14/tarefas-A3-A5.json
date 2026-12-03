@@ -1,0 +1,125 @@
+{
+  "data": "2026-11-24T17:54:59.302Z",
+  "rodada": "R6",
+  "base": "http://localhost:3000",
+  "tarefas": [
+    {
+      "tarefa": "A5",
+      "largura": 390,
+      "limite": 1,
+      "toques": 1,
+      "canais": [
+        {
+          "texto": "Instagram Você posta; o site gera a peça pronta e o link marcado. Manual",
+          "estado": "Manual",
+          "visivel": true
+        },
+        {
+          "texto": "Substack Você cola; o site prepara o texto limpo e o link marcado. Manual",
+          "estado": "Manual",
+          "visivel": true
+        },
+        {
+          "texto": "Newsletter própria Não existe hoje. O Substack já faz o papel de newsletter. Não ligado",
+          "estado": "Não ligado",
+          "visivel": true
+        },
+        {
+          "texto": "WhatsApp e outros links Você compartilha; a prévia com a capa aparece sozinha. Manual",
+          "estado": "Manual",
+          "visivel": true
+        }
+      ],
+      "passou": true
+    },
+    {
+      "tarefa": "A3",
+      "largura": 390,
+      "limite": 3,
+      "toques": 3,
+      "areaDeTransferencia": {
+        "tipos": [
+          "text/plain",
+          "image/png"
+        ],
+        "texto": "No Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas que revelavam o vermelho interno com mais frequência do que a maioria, as aberturas mais generosas…\r\n\r\nA graça de receber o que ninguém ensinou. Leia no site do Korú (link na bio):\r\n\r\nhttp://localhost:3000/contos/amara?utm_source=instagram&utm_medium=social&utm_campaign=contos-amara&utm_content=post\r\n\r\nTexto alternativo: Korú, ",
+        "bytesImagem": 1643806
+      },
+      "passou": true
+    },
+    {
+      "tarefa": "extra · rede do link e Substack",
+      "largura": 390,
+      "linkWhatsApp": "http://localhost:3000/contos/amara?utm_source=whatsapp&utm_medium=social&utm_campaign=contos-amara&utm_content=post",
+      "substack": {
+        "tipos": [
+          "text/plain",
+          "text/html"
+        ],
+        "html": "<p><strong>Novo bloco</strong> formatado.</p>\n<p><strong>CONN</strong> teste.</p>\n<h2>Conto: Amara</h2>\n<p><em>Korú, A graça de receber o que ninguém ensinou</em></p>\n<hr>\n<h2>I. A escuta</h2>\n<p>No R",
+        "fimTexto": "que ninguém ensinou no site do Korú: http://localhost:3000/contos/amara?utm_source=substack&utm_medium=newsletter&utm_campaign=contos-amara&utm_content=substack",
+        "paragrafos": 83
+      },
+      "passou": true
+    },
+    {
+      "tarefa": "A5",
+      "largura": 1440,
+      "limite": 1,
+      "toques": 1,
+      "canais": [
+        {
+          "texto": "Instagram Você posta; o site gera a peça pronta e o link marcado. Manual",
+          "estado": "Manual",
+          "visivel": true
+        },
+        {
+          "texto": "Substack Você cola; o site prepara o texto limpo e o link marcado. Manual",
+          "estado": "Manual",
+          "visivel": true
+        },
+        {
+          "texto": "Newsletter própria Não existe hoje. O Substack já faz o papel de newsletter. Não ligado",
+          "estado": "Não ligado",
+          "visivel": true
+        },
+        {
+          "texto": "WhatsApp e outros links Você compartilha; a prévia com a capa aparece sozinha. Manual",
+          "estado": "Manual",
+          "visivel": true
+        }
+      ],
+      "passou": true
+    },
+    {
+      "tarefa": "A3",
+      "largura": 1440,
+      "limite": 3,
+      "toques": 3,
+      "areaDeTransferencia": {
+        "tipos": [
+          "text/plain",
+          "image/png"
+        ],
+        "texto": "No Rimba Ngozi havia uma Ariku de porte médio com rachaduras profundas que revelavam o vermelho interno com mais frequência do que a maioria, as aberturas mais generosas…\r\n\r\nA graça de receber o que ninguém ensinou. Leia no site do Korú (link na bio):\r\n\r\nhttp://localhost:3000/contos/amara?utm_source=instagram&utm_medium=social&utm_campaign=contos-amara&utm_content=post\r\n\r\nTexto alternativo: Korú, ",
+        "bytesImagem": 1643806
+      },
+      "passou": true
+    },
+    {
+      "tarefa": "extra · rede do link e Substack",
+      "largura": 1440,
+      "linkWhatsApp": "http://localhost:3000/contos/amara?utm_source=whatsapp&utm_medium=social&utm_campaign=contos-amara&utm_content=post",
+      "substack": {
+        "tipos": [
+          "text/plain",
+          "text/html"
+        ],
+        "html": "<p><strong>Novo bloco</strong> formatado.</p>\n<p><strong>CONN</strong> teste.</p>\n<h2>Conto: Amara</h2>\n<p><em>Korú, A graça de receber o que ninguém ensinou</em></p>\n<hr>\n<h2>I. A escuta</h2>\n<p>No R",
+        "fimTexto": "que ninguém ensinou no site do Korú: http://localhost:3000/contos/amara?utm_source=substack&utm_medium=newsletter&utm_campaign=contos-amara&utm_content=substack",
+        "paragrafos": 83
+      },
+      "passou": true
+    }
+  ]
+}

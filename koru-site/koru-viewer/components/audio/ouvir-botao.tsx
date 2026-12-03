@@ -25,7 +25,8 @@ export function OuvirBotao({ oferta = null }: { oferta?: OfertaAudio | null } = 
         pedirFocoPlayer(e.currentTarget === document.activeElement)
         tocarPagina(pagina)
       }}>
-      <HeadphonesIcon aria-hidden="true" />
+      {/* Óptico: o arco do fone pesa em cima; 1px abaixo centra a tinta no círculo. */}
+      <HeadphonesIcon aria-hidden="true" className="translate-y-px" />
     </FloatingButton>
   )
 }

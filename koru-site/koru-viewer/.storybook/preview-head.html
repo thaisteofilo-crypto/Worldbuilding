@@ -1,0 +1,16 @@
+<!--
+  Uma família só no canvas (TIP-01, Emenda 5): o iframe do Storybook declara
+  a Nunito Sans da própria interface num <style> do <head>. Nenhuma story usa
+  essa face; tirá-la daqui deixa em document.fonts só a Inter (e o alias
+  local "Inter Fallback" do next/font, ver lib/fonts.ts).
+-->
+<script>
+  for (const estilo of document.head.querySelectorAll("style")) {
+    if (/@font-face[^}]*Nunito Sans/.test(estilo.textContent || "")) estilo.remove()
+  }
+</script>
+<!--
+  BP-02 (R6): o iframe das stories e das docs pedia /favicon.ico (404 no
+  console). O ícone vazio em data: encerra o pedido sem tocar no public/.
+-->
+<link rel="icon" href="data:," />

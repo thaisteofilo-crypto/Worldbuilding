@@ -83,7 +83,7 @@ values
   ('section.biblia.titulo', 'O arquivo vivo'),
   ('section.biblia.description', 'A bíblia é a fundação. Aqui o mundo se explica por dentro: a física da memória, os ciclos de luz, as criaturas que habitam o Akwu. Comece por aqui se quiser saber em que terreno está pisando.'),
   ('section.personagens.label', 'Personagens'),
-  ('section.personagens.titulo', 'Os seres do Akwu'),
+  ('section.personagens.titulo', 'Os seres de Korú'),
   ('section.personagens.description', 'Os personagens são as ressonâncias do mundo. Amara, Oruku, Temiku, Beku: cada um carrega uma frequência, uma falha, um eco. Conheça-os antes de entrar nas histórias.'),
   ('footer.copyright', 'Todos os direitos reservados a Thaís Teófilo')
 on conflict (key) do nothing;

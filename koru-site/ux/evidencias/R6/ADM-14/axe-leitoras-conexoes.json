@@ -1,0 +1,90 @@
+{
+  "data": "2026-11-24T19:53:14.779Z",
+  "rodada": "R6",
+  "saida": [
+    {
+      "largura": 390,
+      "rota": "/admin/leitoras",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/leitoras",
+      "aberto": true,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/leitoras?periodo=hoje",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/leitoras?simular=erro",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/leitoras/contos/temiku",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/conexoes",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 390,
+      "rota": "/admin/conexoes?obra=contos/amara",
+      "aberto": true,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/leitoras",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/leitoras",
+      "aberto": true,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/leitoras?periodo=hoje",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/leitoras?simular=erro",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/leitoras/contos/temiku",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/conexoes",
+      "aberto": false,
+      "graves": []
+    },
+    {
+      "largura": 1440,
+      "rota": "/admin/conexoes?obra=contos/amara",
+      "aberto": true,
+      "graves": []
+    }
+  ]
+}

@@ -15,8 +15,13 @@ import { CharacterDot } from "@/components/koru/character-dot"
  * - mobile (< 768px): sheet que sobe da base, no máximo 40% da altura;
  * - desktop: popover modal junto ao termo (05 §9.10: sage, raio 12px).
  * Os dois são diálogos (role=dialog, aria-modal, foco preso, Esc fecha e
- * devolve o foco ao termo, fundo inert). Conteúdo: nome, 1 frase e
- * "Ver no Mundo".
+ * devolve o foco ao termo, fundo inert). Conteúdo: nome, 1 frase e um
+ * link com o rótulo do destino (LEI-08, HEU-05): "Ver a ficha" para
+ * personagem, "Ver no glossário" para os outros termos.
+ * Sem botão "Fechar" no sheet (UX-01): tocar fora ou Esc já fecha.
+ * Movimento (MOV-02): o sheet sobe pela receita de F1 (globals.css,
+ * data-koru-sheet); o popover nasce de 0.96 a partir do termo
+ * (transform-origin do Radix), 200ms ease-out, e sai em 150ms.
  */
 
 const DESKTOP = "(min-width: 768px)"
@@ -36,7 +41,7 @@ function useDesktop(): boolean {
   )
 }
 
-function VerNoMundo({ entrada }: { entrada: GlossaryEntry }) {
+function VerDestino({ entrada }: { entrada: GlossaryEntry }) {
   const pathname = usePathname()
   const href = hrefNoMundo(entrada)
   // Ficha aberta de uma leitura ganha "Voltar ao texto" (MUN-01).
@@ -44,9 +49,9 @@ function VerNoMundo({ entrada }: { entrada: GlossaryEntry }) {
   return (
     <Link
       href={`${href}${de}`}
-      className="inline-flex min-h-11 items-center self-start text-ui font-medium underline underline-offset-4"
+      className="press inline-flex min-h-11 items-center self-start rounded-full text-ui font-medium underline underline-offset-4"
     >
-      Ver no Mundo
+      {entrada.personagem ? "Ver a ficha" : "Ver no glossário"}
     </Link>
   )
 }
@@ -68,21 +73,40 @@ interface PainelProps {
 
 function PopoverGlossario({ entrada, gatilho, abertoInicial }: PainelProps) {
   const id = React.useId()
+  const termo = React.useRef<HTMLButtonElement>(null)
   return (
     <Popover.Root modal defaultOpen={abertoInicial}>
-      <Popover.Trigger asChild>{gatilho}</Popover.Trigger>
+      <Popover.Trigger asChild ref={termo}>
+        {gatilho}
+      </Popover.Trigger>
       <Popover.Portal>
-        <ConteudoPopover id={id} entrada={entrada} />
+        <ConteudoPopover id={id} entrada={entrada} termo={termo} />
       </Popover.Portal>
     </Popover.Root>
   )
 }
 
-function ConteudoPopover({ id, entrada }: { id: string; entrada: GlossaryEntry }) {
+function ConteudoPopover({
+  id,
+  entrada,
+  termo,
+}: {
+  id: string
+  entrada: GlossaryEntry
+  termo: React.RefObject<HTMLButtonElement | null>
+}) {
   const refConteudo = useInertBackground<HTMLDivElement>()
   return (
     <Popover.Content
       ref={refConteudo}
+      // A11Y-12, HEU-13: Esc ou tocar fora devolve o foco ao termo. O Radix
+      // tenta no mesmo quadro em que o fundo ainda está `inert` (o foco caía
+      // no <body> no desktop); aqui ele volta no quadro seguinte.
+      onCloseAutoFocus={(e) => {
+        e.preventDefault()
+        const alvo = termo.current
+        requestAnimationFrame(() => alvo?.focus({ preventScroll: true }))
+      }}
       side="top"
       align="center"
       sideOffset={8}
@@ -91,7 +115,7 @@ function ConteudoPopover({ id, entrada }: { id: string; entrada: GlossaryEntry }
       aria-labelledby={`${id}-nome`}
       aria-describedby={`${id}-frase`}
       data-koru-dialog=""
-      className="z-50 flex w-[min(400px,calc(100vw-36px))] flex-col gap-2 rounded-md border border-mist-200 bg-mist-100 px-5 pb-2 pt-4 text-ink shadow-float"
+      className="z-50 flex origin-(--radix-popover-content-transform-origin) w-[min(400px,calc(100vw-36px))] flex-col gap-2 rounded-md border border-mist-200 bg-mist-100 px-5 pb-2 pt-4 text-ink shadow-float"
     >
       <h2 id={`${id}-nome`} className="font-serif text-obra font-medium">
         <Nome entrada={entrada} />
@@ -99,7 +123,7 @@ function ConteudoPopover({ id, entrada }: { id: string; entrada: GlossaryEntry }
       <p id={`${id}-frase`} className="font-serif text-read">
         {entrada.definition}
       </p>
-      <VerNoMundo entrada={entrada} />
+      <VerDestino entrada={entrada} />
     </Popover.Content>
   )
 }
@@ -108,15 +132,15 @@ function SheetGlossario({ entrada, gatilho, abertoInicial }: PainelProps) {
   return (
     <Sheet defaultOpen={abertoInicial}>
       <SheetTrigger asChild>{gatilho}</SheetTrigger>
-      <SheetContent side="bottom" aria-modal="true" className="max-h-[40dvh] gap-2" data-glossario="">
-        <SheetHeader>
+      <SheetContent side="bottom" aria-modal="true" showCloseButton={false} className="max-h-[40dvh] gap-2" data-glossario="">
+        <SheetHeader className="pr-[18px]">
           <SheetTitle className="font-serif text-obra font-medium normal-case tracking-normal">
             <Nome entrada={entrada} />
           </SheetTitle>
         </SheetHeader>
         <div className="flex flex-col gap-1 px-[18px]">
           <SheetDescription className="font-serif text-read">{entrada.definition}</SheetDescription>
-          <VerNoMundo entrada={entrada} />
+          <VerDestino entrada={entrada} />
         </div>
       </SheetContent>
     </Sheet>

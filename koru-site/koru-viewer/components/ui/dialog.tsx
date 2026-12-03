@@ -10,8 +10,13 @@ import { useInertBackground } from "@/components/ui/use-inert-background"
 /*
  * Diálogo central sobre Radix (A11Y-05): role=dialog + aria-modal,
  * aria-labelledby pelo DialogTitle, foco preso, Esc fecha, foco volta ao
- * gatilho, fundo `inert`. Painel de 12px com fio preto sobre véu sage.
- * Aparece só por opacidade (≤150ms).
+ * gatilho, fundo `inert` (solto já no início da saída). Painel papel de
+ * 12px com fio de tinta sobre o véu de areia (`bg-overlay`). Título em
+ * Inter Tight 300 (text-obra), como os demais títulos (2026-11-24). Radix exige DialogTitle (pode
+ * ser sr-only) e DialogDescription ou aria-describedby={undefined}.
+ * Chega de scale(0.96) + opacidade em 200ms ease-out e sai em 150ms pelo
+ * mesmo caminho; transição interrompível (@starting-style em app/globals.css).
+ * Sob reduced-motion, só opacidade em 150ms.
  */
 
 function Dialog(props: React.ComponentProps<typeof DialogPrimitive.Root>) {
@@ -73,7 +78,7 @@ function DialogContent({
         {showCloseButton && (
           <DialogPrimitive.Close
             data-slot="dialog-close"
-            className="absolute right-2 top-2 inline-flex size-11 items-center justify-center rounded-full hover:bg-mist-100"
+            className="press absolute right-2 top-2 inline-flex size-11 items-center justify-center rounded-full hover:bg-mist-100"
           >
             <XIcon aria-hidden="true" className="size-5" />
             <span className="sr-only">{rotuloFechar}</span>
@@ -102,7 +107,7 @@ function DialogTitle({ className, ...props }: React.ComponentProps<typeof Dialog
   return (
     <DialogPrimitive.Title
       data-slot="dialog-title"
-      className={cn("font-serif text-obra font-medium", className)}
+      className={cn("font-display text-obra font-light tracking-[-0.03em]", className)}
       {...props}
     />
   )
@@ -119,8 +124,6 @@ export {
   DialogDescription,
   DialogFooter,
   DialogHeader,
-  
-  
   DialogTitle,
   DialogTrigger,
 }

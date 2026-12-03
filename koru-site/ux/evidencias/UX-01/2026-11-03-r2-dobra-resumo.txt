@@ -1,0 +1,44 @@
+....................................nova 390 / ctrl=6 pretas=1[Começar pelo Mundo] destr=0 nums=0 comece=["Começar pelo Mundo"]
+nova 390 /livro/01 ctrl=9 pretas=0[] destr=0 nums=0 comece=[]
+nova 390 /contos/amara ctrl=8 pretas=0[] destr=0 nums=0 comece=[]
+nova 390 /biblia/parte-01 ctrl=9 pretas=0[] destr=0 nums=0 comece=[]
+nova 390 /mundo ctrl=14 pretas=0[] destr=0 nums=0 comece=[]
+nova 390 /personagens/temiku ctrl=4 pretas=1[Ler o conto de Temiku] destr=0 nums=0 comece=[]
+nova 390 /perguntas-ao-mundo ctrl=8 pretas=1[Enviar] destr=0 nums=0 comece=[]
+nova 390 /admin ctrl=19 pretas=1[Novo texto] destr=0 nums=4 comece=[]
+nova 390 /admin/texto/livro/01 ctrl=10 pretas=0[] destr=0 nums=0 comece=[]
+nova 390 /admin/leitoras ctrl=11 pretas=0[] destr=0 nums=10 comece=[]
+nova 390 /admin/arquivo ctrl=8 pretas=0[] destr=0 nums=0 comece=[]
+nova 1440 / ctrl=14 pretas=1[Começar pelo Mundo] destr=0 nums=0 comece=["Começar pelo Mundo"]
+nova 1440 /livro/01 ctrl=12 pretas=0[] destr=0 nums=0 comece=[]
+nova 1440 /contos/amara ctrl=11 pretas=0[] destr=0 nums=0 comece=[]
+nova 1440 /biblia/parte-01 ctrl=16 pretas=0[] destr=0 nums=0 comece=[]
+nova 1440 /mundo ctrl=23 pretas=0[] destr=0 nums=1 comece=[]
+nova 1440 /personagens/temiku ctrl=17 pretas=1[Ler o conto de Temiku] destr=0 nums=0 comece=[]
+nova 1440 /perguntas-ao-mundo ctrl=11 pretas=1[Enviar] destr=0 nums=0 comece=[]
+nova 1440 /admin ctrl=21 pretas=1[Novo texto] destr=0 nums=7 comece=[]
+nova 1440 /admin/texto/livro/01 ctrl=10 pretas=0[] destr=0 nums=0 comece=[]
+nova 1440 /admin/leitoras ctrl=11 pretas=0[] destr=0 nums=24 comece=[]
+nova 1440 /admin/arquivo ctrl=19 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 390 / ctrl=5 pretas=1[Começar a ler] destr=0 nums=0 comece=[]
+leu-mundo 390 /livro/01 ctrl=8 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 390 /contos/amara ctrl=8 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 390 /biblia/parte-01 ctrl=9 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 390 /mundo ctrl=14 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 390 /personagens/temiku ctrl=4 pretas=1[Ler o conto de Temiku] destr=0 nums=0 comece=[]
+leu-mundo 390 /perguntas-ao-mundo ctrl=8 pretas=1[Enviar] destr=0 nums=0 comece=[]
+leu-mundo 1440 / ctrl=14 pretas=1[Começar pelo Mundo] destr=0 nums=0 comece=["Começar pelo Mundo"]
+leu-mundo 1440 /livro/01 ctrl=13 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 1440 /contos/amara ctrl=10 pretas=0[] destr=0 nums=0 comece=[]
+leu-mundo 1440 /biblia/parte-01 Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/biblia/parte-01
+Call log:
+[2m  - navigating to "http://localhost:3200/biblia/p
+leu-mundo 1440 /mundo Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/mundo
+Call log:
+[2m  - navigating to "http://localhost:3200/mundo", waiting un
+leu-mundo 1440 /personagens/temiku Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/personagens/temiku
+Call log:
+[2m  - navigating to "http://localhost:3200/perso
+leu-mundo 1440 /perguntas-ao-mundo Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/perguntas-ao-mundo
+Call log:
+[2m  - navigating to "http://localhost:3200/pergu

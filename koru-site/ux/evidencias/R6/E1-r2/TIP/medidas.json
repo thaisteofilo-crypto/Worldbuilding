@@ -1,0 +1,4368 @@
+{
+  "livro@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo I"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": null,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 9,
+        "media": 44,
+        "min": 36,
+        "max": 52
+      },
+      {
+        "id": "p-5",
+        "linhas": 10,
+        "media": 45,
+        "min": 37,
+        "max": 50
+      },
+      {
+        "id": "p-8",
+        "linhas": 13,
+        "media": 44,
+        "min": 34,
+        "max": 49
+      },
+      {
+        "id": "p-10",
+        "linhas": 9,
+        "media": 43,
+        "min": 36,
+        "max": 48
+      },
+      {
+        "id": "p-12",
+        "linhas": 11,
+        "media": 45,
+        "min": 40,
+        "max": 51
+      },
+      {
+        "id": "p-13",
+        "linhas": 7,
+        "media": 45,
+        "min": 38,
+        "max": 50
+      },
+      {
+        "id": "p-14",
+        "linhas": 4,
+        "media": 45,
+        "min": 42,
+        "max": 48
+      },
+      {
+        "id": "p-15",
+        "linhas": 7,
+        "media": 45,
+        "min": 39,
+        "max": 49
+      },
+      {
+        "id": "p-18",
+        "linhas": 5,
+        "media": 46,
+        "min": 44,
+        "max": 49
+      },
+      {
+        "id": "p-19",
+        "linhas": 8,
+        "media": 46,
+        "min": 41,
+        "max": 49
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        192
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "AmaraConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A graça de receber o que ninguém ensinou"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I A escuta",
+      "antes": 0,
+      "depois": 16
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": 16,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 8,
+        "media": 46,
+        "min": 41,
+        "max": 49
+      },
+      {
+        "id": "p-3",
+        "linhas": 9,
+        "media": 47,
+        "min": 42,
+        "max": 51
+      },
+      {
+        "id": "p-4",
+        "linhas": 15,
+        "media": 45,
+        "min": 38,
+        "max": 50
+      },
+      {
+        "id": "p-5",
+        "linhas": 11,
+        "media": 44,
+        "min": 39,
+        "max": 48
+      },
+      {
+        "id": "p-7",
+        "linhas": 9,
+        "media": 44,
+        "min": 38,
+        "max": 51
+      },
+      {
+        "id": "p-9",
+        "linhas": 10,
+        "media": 44,
+        "min": 40,
+        "max": 49
+      },
+      {
+        "id": "p-11",
+        "linhas": 13,
+        "media": 45,
+        "min": 40,
+        "max": 50
+      },
+      {
+        "id": "p-13",
+        "linhas": 13,
+        "media": 45,
+        "min": 37,
+        "max": 50
+      },
+      {
+        "id": "p-15",
+        "linhas": 7,
+        "media": 46,
+        "min": 43,
+        "max": 51
+      },
+      {
+        "id": "p-16",
+        "linhas": 17,
+        "media": 45,
+        "min": 40,
+        "max": 50
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        118
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        28,
+        6
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A natureza do Akwu",
+      "antes": 0,
+      "depois": 16
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "600",
+      "entrelinha": 27.3,
+      "entreletra": "-0.210006px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Luz Oru"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": null,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 4,
+        "media": 43,
+        "min": 36,
+        "max": 47
+      },
+      {
+        "id": "p-4",
+        "linhas": 14,
+        "media": 44,
+        "min": 35,
+        "max": 49
+      },
+      {
+        "id": "p-6",
+        "linhas": 5,
+        "media": 46,
+        "min": 41,
+        "max": 49
+      },
+      {
+        "id": "p-10",
+        "linhas": 4,
+        "media": 45,
+        "min": 44,
+        "max": 47
+      },
+      {
+        "id": "p-14",
+        "linhas": 4,
+        "media": 45,
+        "min": 43,
+        "max": 46
+      },
+      {
+        "id": "p-16",
+        "linhas": 4,
+        "media": 45,
+        "min": 43,
+        "max": 46
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        125
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        28,
+        4
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "mundo@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Comece por aqui"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habit"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Por onde começar",
+      "antes": 0,
+      "depois": 16
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "600",
+      "entrelinha": 27.3,
+      "entreletra": "-0.210006px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fundamentos"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Agora, a Bíblia, parte a parte."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": 16,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 41,
+        "min": 39,
+        "max": 43
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 43,
+        "min": 36,
+        "max": 50
+      },
+      {
+        "id": "",
+        "linhas": 6,
+        "media": 45,
+        "min": 34,
+        "max": 56
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 47,
+        "min": 44,
+        "max": 51
+      },
+      {
+        "id": "",
+        "linhas": 5,
+        "media": 46,
+        "min": 44,
+        "max": 49
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 45,
+        "min": 44,
+        "max": 47
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 44,
+        "min": 40,
+        "max": 48
+      },
+      {
+        "id": "",
+        "linhas": 6,
+        "media": 46,
+        "min": 38,
+        "max": 51
+      },
+      {
+        "id": "",
+        "linhas": 5,
+        "media": 43,
+        "min": 36,
+        "max": 52
+      },
+      {
+        "id": "",
+        "linhas": 6,
+        "media": 44,
+        "min": 42,
+        "max": 47
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [
+      "12.0001px/700/1.68001px"
+    ],
+    "tamanhos": [
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        18,
+        112
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-regras@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Regra 01 Declare sua intenção antes de agir.",
+      "antes": 96,
+      "depois": 16
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": null,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 4,
+        "media": 41,
+        "min": 39,
+        "max": 43
+      },
+      {
+        "id": "p-2",
+        "linhas": 4,
+        "media": 43,
+        "min": 36,
+        "max": 50
+      },
+      {
+        "id": "p-3",
+        "linhas": 6,
+        "media": 44,
+        "min": 34,
+        "max": 56
+      },
+      {
+        "id": "p-4",
+        "linhas": 4,
+        "media": 47,
+        "min": 43,
+        "max": 51
+      },
+      {
+        "id": "p-9",
+        "linhas": 5,
+        "media": 46,
+        "min": 44,
+        "max": 49
+      },
+      {
+        "id": "p-10",
+        "linhas": 4,
+        "media": 45,
+        "min": 44,
+        "max": 47
+      },
+      {
+        "id": "p-11",
+        "linhas": 3,
+        "media": 44,
+        "min": 40,
+        "max": 48
+      },
+      {
+        "id": "p-12",
+        "linhas": 6,
+        "media": 46,
+        "min": 37,
+        "max": 50
+      },
+      {
+        "id": "p-13",
+        "linhas": 5,
+        "media": 43,
+        "min": 36,
+        "max": 52
+      },
+      {
+        "id": "p-14",
+        "linhas": 6,
+        "media": 44,
+        "min": 42,
+        "max": 48
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        124
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        28,
+        13
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "livro-02@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo II"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": null,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 13,
+        "media": 46,
+        "min": 34,
+        "max": 51
+      },
+      {
+        "id": "p-4",
+        "linhas": 9,
+        "media": 47,
+        "min": 44,
+        "max": 50
+      },
+      {
+        "id": "p-6",
+        "linhas": 12,
+        "media": 45,
+        "min": 41,
+        "max": 48
+      },
+      {
+        "id": "p-8",
+        "linhas": 10,
+        "media": 46,
+        "min": 41,
+        "max": 49
+      },
+      {
+        "id": "p-9",
+        "linhas": 5,
+        "media": 46,
+        "min": 41,
+        "max": 50
+      },
+      {
+        "id": "p-10",
+        "linhas": 9,
+        "media": 48,
+        "min": 44,
+        "max": 51
+      },
+      {
+        "id": "p-11",
+        "linhas": 10,
+        "media": 44,
+        "min": 40,
+        "max": 51
+      },
+      {
+        "id": "p-13",
+        "linhas": 4,
+        "media": 45,
+        "min": 43,
+        "max": 48
+      },
+      {
+        "id": "p-15",
+        "linhas": 6,
+        "media": 45,
+        "min": 41,
+        "max": 48
+      },
+      {
+        "id": "p-16",
+        "linhas": 14,
+        "media": 47,
+        "min": 42,
+        "max": 50
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        114
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto-oruku@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "OrukuConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A passagem que descobriu onde"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I Traduzir",
+      "antes": 0,
+      "depois": 16
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": 16,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 11,
+        "media": 44,
+        "min": 37,
+        "max": 52
+      },
+      {
+        "id": "p-3",
+        "linhas": 9,
+        "media": 46,
+        "min": 43,
+        "max": 49
+      },
+      {
+        "id": "p-4",
+        "linhas": 7,
+        "media": 44,
+        "min": 38,
+        "max": 49
+      },
+      {
+        "id": "p-6",
+        "linhas": 7,
+        "media": 44,
+        "min": 35,
+        "max": 49
+      },
+      {
+        "id": "p-8",
+        "linhas": 10,
+        "media": 45,
+        "min": 41,
+        "max": 51
+      },
+      {
+        "id": "p-10",
+        "linhas": 10,
+        "media": 46,
+        "min": 43,
+        "max": 50
+      },
+      {
+        "id": "p-11",
+        "linhas": 9,
+        "media": 45,
+        "min": 40,
+        "max": 48
+      },
+      {
+        "id": "p-14",
+        "linhas": 12,
+        "media": 44,
+        "min": 39,
+        "max": 49
+      },
+      {
+        "id": "p-16",
+        "linhas": 10,
+        "media": 41,
+        "min": 36,
+        "max": 44
+      },
+      {
+        "id": "p-17",
+        "linhas": 8,
+        "media": 44,
+        "min": 40,
+        "max": 46
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        6
+      ],
+      [
+        18,
+        140
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        28,
+        9
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-03@390": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 50,
+      "entreletra": "-1.20002px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 25.2,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 28,
+      "peso": "300",
+      "entrelinha": 36.4,
+      "entreletra": "-0.84px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Os Asas, os ciclos do Akwu",
+      "antes": 0,
+      "depois": 16
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto",
+      "depois": 16,
+      "lhRazao": 0.56
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 18,
+      "peso": "400",
+      "entrelinha": 28.8,
+      "entreletra": "-0.450016px",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 366,
+      "maxWidth": "594.021px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 20,
+      "peso": "400",
+      "entrelinha": 28,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 96,
+    "ritmo": {
+      "rotuloH1": 12,
+      "h1Lede": null,
+      "cabecalhoCorpo": 40,
+      "topoRotulo": 32
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 8,
+        "media": 43,
+        "min": 35,
+        "max": 49
+      },
+      {
+        "id": "p-2",
+        "linhas": 4,
+        "media": 49,
+        "min": 47,
+        "max": 51
+      },
+      {
+        "id": "p-3",
+        "linhas": 5,
+        "media": 43,
+        "min": 36,
+        "max": 50
+      },
+      {
+        "id": "p-4",
+        "linhas": 9,
+        "media": 44,
+        "min": 33,
+        "max": 49
+      },
+      {
+        "id": "p-11",
+        "linhas": 11,
+        "media": 44,
+        "min": 39,
+        "max": 48
+      },
+      {
+        "id": "p-12",
+        "linhas": 6,
+        "media": 43,
+        "min": 38,
+        "max": 47
+      },
+      {
+        "id": "p-15",
+        "linhas": 12,
+        "media": 44,
+        "min": 37,
+        "max": 50
+      },
+      {
+        "id": "p-16",
+        "linhas": 4,
+        "media": 45,
+        "min": 42,
+        "max": 47
+      },
+      {
+        "id": "p-22",
+        "linhas": 5,
+        "media": 44,
+        "min": 42,
+        "max": 46
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15,
+        8
+      ],
+      [
+        18,
+        240
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        28,
+        8
+      ],
+      [
+        40,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "livro@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo I"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 6,
+        "media": 68,
+        "min": 65,
+        "max": 71
+      },
+      {
+        "id": "p-5",
+        "linhas": 7,
+        "media": 68,
+        "min": 65,
+        "max": 71
+      },
+      {
+        "id": "p-8",
+        "linhas": 9,
+        "media": 67,
+        "min": 62,
+        "max": 72
+      },
+      {
+        "id": "p-10",
+        "linhas": 6,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "p-12",
+        "linhas": 7,
+        "media": 69,
+        "min": 62,
+        "max": 73
+      },
+      {
+        "id": "p-13",
+        "linhas": 5,
+        "media": 68,
+        "min": 65,
+        "max": 74
+      },
+      {
+        "id": "p-14",
+        "linhas": 3,
+        "media": 65,
+        "min": 62,
+        "max": 67
+      },
+      {
+        "id": "p-15",
+        "linhas": 5,
+        "media": 67,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-18",
+        "linhas": 3,
+        "media": 71,
+        "min": 70,
+        "max": 71
+      },
+      {
+        "id": "p-19",
+        "linhas": 6,
+        "media": 66,
+        "min": 60,
+        "max": 75
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        192
+      ],
+      [
+        22.42,
+        1
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "AmaraConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A graça de receber o que ninguém ensinou"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I A escuta",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 5,
+        "media": 66,
+        "min": 59,
+        "max": 73
+      },
+      {
+        "id": "p-3",
+        "linhas": 6,
+        "media": 69,
+        "min": 66,
+        "max": 73
+      },
+      {
+        "id": "p-4",
+        "linhas": 10,
+        "media": 67,
+        "min": 61,
+        "max": 72
+      },
+      {
+        "id": "p-5",
+        "linhas": 7,
+        "media": 70,
+        "min": 68,
+        "max": 72
+      },
+      {
+        "id": "p-7",
+        "linhas": 6,
+        "media": 69,
+        "min": 63,
+        "max": 73
+      },
+      {
+        "id": "p-9",
+        "linhas": 7,
+        "media": 66,
+        "min": 62,
+        "max": 69
+      },
+      {
+        "id": "p-11",
+        "linhas": 9,
+        "media": 67,
+        "min": 62,
+        "max": 73
+      },
+      {
+        "id": "p-13",
+        "linhas": 9,
+        "media": 68,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-15",
+        "linhas": 5,
+        "media": 68,
+        "min": 64,
+        "max": 73
+      },
+      {
+        "id": "p-16",
+        "linhas": 12,
+        "media": 67,
+        "min": 63,
+        "max": 72
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        118
+      ],
+      [
+        22.42,
+        2
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        35.25,
+        6
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A natureza do Akwu",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 22.81,
+      "peso": "600",
+      "entrelinha": 29.66,
+      "entreletra": "-0.22812px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Luz Oru"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 65,
+        "min": 61,
+        "max": 68
+      },
+      {
+        "id": "p-4",
+        "linhas": 10,
+        "media": 66,
+        "min": 62,
+        "max": 71
+      },
+      {
+        "id": "p-6",
+        "linhas": 4,
+        "media": 71,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-10",
+        "linhas": 3,
+        "media": 68,
+        "min": 66,
+        "max": 70
+      },
+      {
+        "id": "p-14",
+        "linhas": 3,
+        "media": 67,
+        "min": 65,
+        "max": 69
+      },
+      {
+        "id": "p-16",
+        "linhas": 3,
+        "media": 68,
+        "min": 65,
+        "max": 70
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        125
+      ],
+      [
+        22.42,
+        1
+      ],
+      [
+        22.81,
+        5
+      ],
+      [
+        35.25,
+        4
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "mundo@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Comece por aqui"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habit"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Por onde começar",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 22.81,
+      "peso": "600",
+      "entrelinha": 29.66,
+      "entreletra": "-0.22812px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fundamentos"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Agora, a Bíblia, parte a parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 65,
+        "min": 64,
+        "max": 66
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 69,
+        "min": 68,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 68,
+        "min": 66,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 72,
+        "min": 69,
+        "max": 74
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "",
+        "linhas": 2,
+        "media": 68,
+        "min": 68,
+        "max": 68
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 65,
+        "min": 63,
+        "max": 66
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 69,
+        "min": 63,
+        "max": 73
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [
+      "12.6036px/700/1.76451px"
+    ],
+    "tamanhos": [
+      [
+        12.6,
+        1
+      ],
+      [
+        15.6,
+        17
+      ],
+      [
+        19.81,
+        112
+      ],
+      [
+        22.42,
+        2
+      ],
+      [
+        22.81,
+        22
+      ],
+      [
+        35.25,
+        2
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-regras@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Regra 01 Declare sua intenção antes de agir.",
+      "antes": 128,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 3,
+        "media": 65,
+        "min": 64,
+        "max": 66
+      },
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 69,
+        "min": 68,
+        "max": 70
+      },
+      {
+        "id": "p-3",
+        "linhas": 4,
+        "media": 68,
+        "min": 66,
+        "max": 69
+      },
+      {
+        "id": "p-4",
+        "linhas": 3,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-9",
+        "linhas": 4,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "p-10",
+        "linhas": 3,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-11",
+        "linhas": 2,
+        "media": 68,
+        "min": 68,
+        "max": 68
+      },
+      {
+        "id": "p-12",
+        "linhas": 4,
+        "media": 69,
+        "min": 63,
+        "max": 74
+      },
+      {
+        "id": "p-13",
+        "linhas": 3,
+        "media": 65,
+        "min": 63,
+        "max": 66
+      },
+      {
+        "id": "p-14",
+        "linhas": 4,
+        "media": 68,
+        "min": 63,
+        "max": 72
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        124
+      ],
+      [
+        22.42,
+        1
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        35.25,
+        13
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "livro-02@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo II"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 9,
+        "media": 69,
+        "min": 65,
+        "max": 74
+      },
+      {
+        "id": "p-4",
+        "linhas": 6,
+        "media": 69,
+        "min": 66,
+        "max": 71
+      },
+      {
+        "id": "p-6",
+        "linhas": 9,
+        "media": 66,
+        "min": 60,
+        "max": 69
+      },
+      {
+        "id": "p-8",
+        "linhas": 7,
+        "media": 68,
+        "min": 64,
+        "max": 71
+      },
+      {
+        "id": "p-9",
+        "linhas": 3,
+        "media": 71,
+        "min": 69,
+        "max": 72
+      },
+      {
+        "id": "p-10",
+        "linhas": 6,
+        "media": 70,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-11",
+        "linhas": 6,
+        "media": 70,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-13",
+        "linhas": 3,
+        "media": 68,
+        "min": 67,
+        "max": 69
+      },
+      {
+        "id": "p-15",
+        "linhas": 4,
+        "media": 69,
+        "min": 67,
+        "max": 72
+      },
+      {
+        "id": "p-16",
+        "linhas": 10,
+        "media": 70,
+        "min": 67,
+        "max": 73
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        114
+      ],
+      [
+        22.42,
+        1
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto-oruku@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "OrukuConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A passagem que descobriu onde"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I Traduzir",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 7,
+        "media": 69,
+        "min": 67,
+        "max": 70
+      },
+      {
+        "id": "p-3",
+        "linhas": 6,
+        "media": 69,
+        "min": 67,
+        "max": 71
+      },
+      {
+        "id": "p-4",
+        "linhas": 5,
+        "media": 70,
+        "min": 61,
+        "max": 79
+      },
+      {
+        "id": "p-6",
+        "linhas": 5,
+        "media": 66,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-8",
+        "linhas": 6,
+        "media": 71,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-10",
+        "linhas": 7,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-11",
+        "linhas": 6,
+        "media": 68,
+        "min": 63,
+        "max": 72
+      },
+      {
+        "id": "p-14",
+        "linhas": 8,
+        "media": 70,
+        "min": 64,
+        "max": 74
+      },
+      {
+        "id": "p-16",
+        "linhas": 7,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-17",
+        "linhas": 5,
+        "media": 70,
+        "min": 65,
+        "max": 74
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        6
+      ],
+      [
+        19.81,
+        140
+      ],
+      [
+        22.42,
+        2
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        35.25,
+        9
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-03@1024": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 54.49,
+      "peso": "300",
+      "entrelinha": 68.11,
+      "entreletra": "-1.63476px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 27.74,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 35.25,
+      "peso": "300",
+      "entrelinha": 45.82,
+      "entreletra": "-1.05737px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Os Asas, os ciclos do Akwu",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.63
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 19.81,
+      "peso": "400",
+      "entrelinha": 31.7,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 654,
+      "maxWidth": "653.795px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 22.42,
+      "peso": "400",
+      "entrelinha": 31.38,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 5,
+        "media": 70,
+        "min": 66,
+        "max": 73
+      },
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 74,
+        "min": 72,
+        "max": 75
+      },
+      {
+        "id": "p-3",
+        "linhas": 4,
+        "media": 64,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-4",
+        "linhas": 6,
+        "media": 68,
+        "min": 65,
+        "max": 73
+      },
+      {
+        "id": "p-11",
+        "linhas": 7,
+        "media": 69,
+        "min": 63,
+        "max": 74
+      },
+      {
+        "id": "p-12",
+        "linhas": 4,
+        "media": 66,
+        "min": 64,
+        "max": 69
+      },
+      {
+        "id": "p-15",
+        "linhas": 8,
+        "media": 68,
+        "min": 66,
+        "max": 72
+      },
+      {
+        "id": "p-16",
+        "linhas": 2,
+        "media": 70,
+        "min": 70,
+        "max": 70
+      },
+      {
+        "id": "p-22",
+        "linhas": 3,
+        "media": 66,
+        "min": 65,
+        "max": 66
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        15.6,
+        8
+      ],
+      [
+        19.81,
+        240
+      ],
+      [
+        22.42,
+        1
+      ],
+      [
+        22.81,
+        2
+      ],
+      [
+        35.25,
+        8
+      ],
+      [
+        54.49,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "livro@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo I"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 6,
+        "media": 68,
+        "min": 65,
+        "max": 71
+      },
+      {
+        "id": "p-5",
+        "linhas": 7,
+        "media": 68,
+        "min": 65,
+        "max": 71
+      },
+      {
+        "id": "p-8",
+        "linhas": 9,
+        "media": 67,
+        "min": 62,
+        "max": 72
+      },
+      {
+        "id": "p-10",
+        "linhas": 6,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "p-12",
+        "linhas": 7,
+        "media": 69,
+        "min": 62,
+        "max": 73
+      },
+      {
+        "id": "p-13",
+        "linhas": 5,
+        "media": 68,
+        "min": 65,
+        "max": 74
+      },
+      {
+        "id": "p-14",
+        "linhas": 3,
+        "media": 65,
+        "min": 62,
+        "max": 67
+      },
+      {
+        "id": "p-15",
+        "linhas": 5,
+        "media": 67,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-18",
+        "linhas": 3,
+        "media": 71,
+        "min": 70,
+        "max": 71
+      },
+      {
+        "id": "p-19",
+        "linhas": 6,
+        "media": 66,
+        "min": 60,
+        "max": 75
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        192
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "AmaraConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A graça de receber o que ninguém ensinou"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I A escuta",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 5,
+        "media": 66,
+        "min": 59,
+        "max": 73
+      },
+      {
+        "id": "p-3",
+        "linhas": 6,
+        "media": 69,
+        "min": 66,
+        "max": 73
+      },
+      {
+        "id": "p-4",
+        "linhas": 10,
+        "media": 67,
+        "min": 61,
+        "max": 72
+      },
+      {
+        "id": "p-5",
+        "linhas": 7,
+        "media": 70,
+        "min": 68,
+        "max": 72
+      },
+      {
+        "id": "p-7",
+        "linhas": 6,
+        "media": 69,
+        "min": 63,
+        "max": 73
+      },
+      {
+        "id": "p-9",
+        "linhas": 7,
+        "media": 66,
+        "min": 62,
+        "max": 69
+      },
+      {
+        "id": "p-11",
+        "linhas": 9,
+        "media": 67,
+        "min": 62,
+        "max": 73
+      },
+      {
+        "id": "p-13",
+        "linhas": 9,
+        "media": 68,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-15",
+        "linhas": 5,
+        "media": 68,
+        "min": 64,
+        "max": 73
+      },
+      {
+        "id": "p-16",
+        "linhas": 12,
+        "media": 67,
+        "min": 63,
+        "max": 72
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        118
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        40,
+        6
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A natureza do Akwu",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "600",
+      "entrelinha": 31.2,
+      "entreletra": "-0.24px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Luz Oru"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 65,
+        "min": 61,
+        "max": 68
+      },
+      {
+        "id": "p-4",
+        "linhas": 10,
+        "media": 66,
+        "min": 62,
+        "max": 71
+      },
+      {
+        "id": "p-6",
+        "linhas": 4,
+        "media": 71,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-10",
+        "linhas": 3,
+        "media": 68,
+        "min": 66,
+        "max": 70
+      },
+      {
+        "id": "p-14",
+        "linhas": 3,
+        "media": 67,
+        "min": 65,
+        "max": 69
+      },
+      {
+        "id": "p-16",
+        "linhas": 3,
+        "media": 68,
+        "min": 65,
+        "max": 70
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        125
+      ],
+      [
+        24,
+        6
+      ],
+      [
+        40,
+        4
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "mundo@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Comece por aqui"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habit"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Por onde começar",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "600",
+      "entrelinha": 31.2,
+      "entreletra": "-0.24px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fundamentos"
+    },
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Agora, a Bíblia, parte a parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 65,
+        "min": 64,
+        "max": 66
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 69,
+        "min": 68,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 68,
+        "min": 66,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 72,
+        "min": 69,
+        "max": 74
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "",
+        "linhas": 2,
+        "media": 68,
+        "min": 68,
+        "max": 68
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "",
+        "linhas": 3,
+        "media": 65,
+        "min": 63,
+        "max": 66
+      },
+      {
+        "id": "",
+        "linhas": 4,
+        "media": 69,
+        "min": 63,
+        "max": 73
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [
+      "12.9997px/700/1.81996px"
+    ],
+    "tamanhos": [
+      [
+        13,
+        1
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        21,
+        112
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        40,
+        2
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-regras@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Regra 01 Declare sua intenção antes de agir.",
+      "antes": 128,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 3,
+        "media": 65,
+        "min": 64,
+        "max": 66
+      },
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 69,
+        "min": 68,
+        "max": 70
+      },
+      {
+        "id": "p-3",
+        "linhas": 4,
+        "media": 68,
+        "min": 66,
+        "max": 69
+      },
+      {
+        "id": "p-4",
+        "linhas": 3,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-9",
+        "linhas": 4,
+        "media": 67,
+        "min": 64,
+        "max": 70
+      },
+      {
+        "id": "p-10",
+        "linhas": 3,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-11",
+        "linhas": 2,
+        "media": 68,
+        "min": 68,
+        "max": 68
+      },
+      {
+        "id": "p-12",
+        "linhas": 4,
+        "media": 69,
+        "min": 63,
+        "max": 74
+      },
+      {
+        "id": "p-13",
+        "linhas": 3,
+        "media": 65,
+        "min": 63,
+        "max": 66
+      },
+      {
+        "id": "p-14",
+        "linhas": 4,
+        "media": 68,
+        "min": 63,
+        "max": 72
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        124
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        40,
+        13
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "livro-02@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "TemikuCapítulo II"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": null,
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do capítulo."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 9,
+        "media": 69,
+        "min": 65,
+        "max": 74
+      },
+      {
+        "id": "p-4",
+        "linhas": 6,
+        "media": 69,
+        "min": 66,
+        "max": 71
+      },
+      {
+        "id": "p-6",
+        "linhas": 9,
+        "media": 66,
+        "min": 60,
+        "max": 69
+      },
+      {
+        "id": "p-8",
+        "linhas": 7,
+        "media": 68,
+        "min": 64,
+        "max": 71
+      },
+      {
+        "id": "p-9",
+        "linhas": 3,
+        "media": 71,
+        "min": 69,
+        "max": 72
+      },
+      {
+        "id": "p-10",
+        "linhas": 6,
+        "media": 70,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-11",
+        "linhas": 6,
+        "media": 70,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-13",
+        "linhas": 3,
+        "media": 68,
+        "min": 67,
+        "max": 69
+      },
+      {
+        "id": "p-15",
+        "linhas": 4,
+        "media": 69,
+        "min": 67,
+        "max": 72
+      },
+      {
+        "id": "p-16",
+        "linhas": 10,
+        "media": 70,
+        "min": 67,
+        "max": 73
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        114
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "conto-oruku@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "OrukuConto de Origem"
+    },
+    "lede": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "A passagem que descobriu onde"
+    },
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1",
+      "P[lede]"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "I Traduzir",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": null,
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim do conto."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": 24,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-2",
+        "linhas": 7,
+        "media": 69,
+        "min": 67,
+        "max": 70
+      },
+      {
+        "id": "p-3",
+        "linhas": 6,
+        "media": 69,
+        "min": 67,
+        "max": 71
+      },
+      {
+        "id": "p-4",
+        "linhas": 5,
+        "media": 70,
+        "min": 61,
+        "max": 79
+      },
+      {
+        "id": "p-6",
+        "linhas": 5,
+        "media": 66,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-8",
+        "linhas": 6,
+        "media": 71,
+        "min": 67,
+        "max": 75
+      },
+      {
+        "id": "p-10",
+        "linhas": 7,
+        "media": 71,
+        "min": 68,
+        "max": 74
+      },
+      {
+        "id": "p-11",
+        "linhas": 6,
+        "media": 68,
+        "min": 63,
+        "max": 72
+      },
+      {
+        "id": "p-14",
+        "linhas": 8,
+        "media": 70,
+        "min": 64,
+        "max": 74
+      },
+      {
+        "id": "p-16",
+        "linhas": 7,
+        "media": 67,
+        "min": 63,
+        "max": 71
+      },
+      {
+        "id": "p-17",
+        "linhas": 5,
+        "media": 70,
+        "min": 65,
+        "max": 74
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        6
+      ],
+      [
+        21,
+        140
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        40,
+        9
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  },
+  "biblia-03@1440": {
+    "temShell": true,
+    "h1": {
+      "familia": "interTight",
+      "tamanho": 64,
+      "peso": "300",
+      "entrelinha": 80,
+      "entreletra": "-1.92px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual"
+    },
+    "rotulo": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 29.4,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "wrap",
+      "hifen": "manual",
+      "texto": "Bíblia do Mundo"
+    },
+    "lede": null,
+    "cabecalhoFilhos": [
+      "P[rotulo-obra]",
+      "H1"
+    ],
+    "h2": {
+      "familia": "interTight",
+      "tamanho": 40,
+      "peso": "300",
+      "entrelinha": 52,
+      "entreletra": "-1.2px",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Os Asas, os ciclos do Akwu",
+      "antes": 0,
+      "depois": 24
+    },
+    "h3": null,
+    "p": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto",
+      "depois": 20,
+      "lhRazao": 0.6
+    },
+    "remissao": {
+      "familia": "hanken",
+      "tamanho": 21,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "pretty",
+      "hifen": "auto"
+    },
+    "coluna": {
+      "largura": 693,
+      "maxWidth": "693px",
+      "lang": "pt-BR"
+    },
+    "fimFrase": {
+      "familia": "hanken",
+      "tamanho": 24,
+      "peso": "400",
+      "entrelinha": 33.6,
+      "entreletra": "normal",
+      "caixa": "none",
+      "wrap": "balance",
+      "hifen": "manual",
+      "texto": "Fim desta parte."
+    },
+    "fimAntes": 128,
+    "ritmo": {
+      "rotuloH1": 16,
+      "h1Lede": null,
+      "cabecalhoCorpo": 64,
+      "topoRotulo": 64
+    },
+    "cpl": [
+      {
+        "id": "p-1",
+        "linhas": 5,
+        "media": 70,
+        "min": 66,
+        "max": 73
+      },
+      {
+        "id": "p-2",
+        "linhas": 3,
+        "media": 74,
+        "min": 72,
+        "max": 75
+      },
+      {
+        "id": "p-3",
+        "linhas": 4,
+        "media": 64,
+        "min": 61,
+        "max": 69
+      },
+      {
+        "id": "p-4",
+        "linhas": 6,
+        "media": 68,
+        "min": 65,
+        "max": 73
+      },
+      {
+        "id": "p-11",
+        "linhas": 7,
+        "media": 69,
+        "min": 63,
+        "max": 74
+      },
+      {
+        "id": "p-12",
+        "linhas": 4,
+        "media": 66,
+        "min": 64,
+        "max": 69
+      },
+      {
+        "id": "p-15",
+        "linhas": 8,
+        "media": 68,
+        "min": 66,
+        "max": 72
+      },
+      {
+        "id": "p-16",
+        "linhas": 2,
+        "media": 70,
+        "min": 70,
+        "max": 70
+      },
+      {
+        "id": "p-22",
+        "linhas": 3,
+        "media": 66,
+        "min": 65,
+        "max": 66
+      }
+    ],
+    "acimaDoTitulo": [],
+    "rotulosCaixaAlta": [],
+    "tamanhos": [
+      [
+        16,
+        8
+      ],
+      [
+        21,
+        240
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        40,
+        8
+      ],
+      [
+        64,
+        1
+      ]
+    ],
+    "status": 200,
+    "erros": [],
+    "cls": 0
+  }
+}

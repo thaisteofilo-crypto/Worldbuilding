@@ -47,7 +47,8 @@ const HOME = [
   { chave: "home-contos", titulo: "Cartão dos Contos", cores: CORES_OBRA.mundo },
   { chave: "home-mundo", titulo: "Cartão do Mundo", cores: CORES_OBRA.biblia },
   // Espaços de imagem do site (IDV-06): lidos por components/koru/ilustracao-slot.tsx.
-  { chave: "slot-inicio", titulo: "Abertura da home", cores: CORES_OBRA.livro },
+  { chave: "slot-banner-home", titulo: "Banner do topo da home", cores: CORES_OBRA.mundo },
+  { chave: "slot-inicio", titulo: "Abertura da página inicial", cores: CORES_OBRA.livro },
   { chave: "slot-livro", titulo: "Abertura do Livro", cores: CORES_OBRA.livro },
   { chave: "slot-contos", titulo: "Abertura dos Contos", cores: CORES_OBRA.mundo },
   { chave: "slot-mundo", titulo: "Abertura do Mundo", cores: CORES_OBRA.mundo },

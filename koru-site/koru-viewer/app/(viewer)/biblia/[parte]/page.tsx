@@ -8,15 +8,19 @@ import { getPublicados } from "@/lib/data/catalog"
 import { mdxOptions } from "@/lib/mdx-options"
 import { glossaryRemark } from "@/lib/glossary-remark"
 import { sanitizeForMdx, stripLeadingHeadings } from "@/lib/sanitize-md"
-import { itensDoSumario } from "@/components/koru/content-utils"
-import { FimDeTexto, LeituraShell, mdxComponents, type ItemSumario } from "@/components/leitura"
-import { niveisSubidos, precisaSubirNiveis, subtitulosSemNivel } from "@/components/koru/mdx-components"
-import { criarBibliaMdx } from "@/components/lore/biblia-mdx"
+import { itensDoSumario, normalizarPartes } from "@/components/koru/content-utils"
+import { lerLinksCanais } from "@/lib/social/canais"
+import { FimDeTexto, LeituraShell, type ItemSumario } from "@/components/leitura"
+import { criarMdx, niveisSubidos, precisaSubirNiveis, subtitulosSemNivel } from "@/components/koru/mdx-components"
+// UX-01: quem abriu uma parte da bíblia já leu o Mundo; a dica "Comece pelo
+// Mundo" some do livro e dos contos (mesma chave de /mundo).
+import { MarcarMundoVisto } from "@/components/mundo/marcar-mundo-visto"
 
 /*
- * Parte da bíblia (P3, MUN-03). Mesmo esqueleto da leitura (P2): sumário com
- * progresso, texto na primeira tela, "Próximo" de N para N+1 (a última leva
- * ao Mundo). Tom técnico: sem capa, tabelas em contêiner rotulado.
+ * Parte da bíblia (P3, MUN-03; R6 TIP-05). A MESMA página de leitura do
+ * livro e dos contos (LeituraShell, criarMdx, FimDeTexto): rótulo + título,
+ * sem subtítulo repetido; "Próximo" de N para N+1 e, ao fim da Bíblia, os
+ * contos (FLX-01).
  */
 
 interface Props {
@@ -24,8 +28,10 @@ interface Props {
 }
 
 /*
- * HEU-02: slug fora do catálogo responde 404 de verdade. Sem isto o
- * loading.tsx faz stream do shell (200) antes do notFound() da página.
+ * HEU-02: slug fora do catálogo responde 404 de verdade.
+ * A11Y-10: esta rota não tem loading.tsx (nem acima dela). Sem limite de
+ * Suspense, o SSR entrega o texto no shell, dentro do <main> e antes do
+ * rodapé, e a leitura sem JS segue a ordem certa.
  */
 export const dynamicParams = false
 
@@ -63,27 +69,28 @@ export default async function BibliaPage({ params }: Props) {
 
   const doc = await readMarkdownFresh(obra.caminho)
   if (doc.title === "Documento não encontrado") notFound()
-  const conteudo = subtitulosSemNivel(sanitizeForMdx(stripLeadingHeadings(doc.content)))
+  const conteudo = normalizarPartes(subtitulosSemNivel(sanitizeForMdx(stripLeadingHeadings(doc.content))))
+  // FLX-02: o convite do fim usa o endereço do admin (ou da variável de ambiente).
+  const { substack } = await lerLinksCanais()
 
   const sumario: ItemSumario[] = itensDoSumario(conteudo)
-  const componentes = { ...mdxComponents, ...criarBibliaMdx() }
+  const componentes = criarMdx()
 
   return (
     <LeituraShell
       obra={obra}
       titulo={obra.titulo}
-      subtitulo="Bíblia do Mundo"
       sumario={sumario}
-      capa={false}
       fim={
         <FimDeTexto
           obra={obra}
           publicados={publicados}
-          frase="Fim desta parte."
-          voltar={{ href: "/mundo#biblia", rotulo: "Voltar ao índice" }}
+          voltar={{ href: "/mundo#biblia", rotulo: "Ver todas as partes da Bíblia" }}
+          substack={substack}
         />
       }
     >
+      <MarcarMundoVisto />
       <MDXRemote
         source={conteudo}
         components={precisaSubirNiveis(conteudo) ? { ...componentes, ...niveisSubidos } : componentes}

@@ -1,0 +1,306 @@
+[
+ {
+  "w": 390,
+  "url": "/contos/amara",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|matrix(1, 0, 0, 1, 0, 142)",
+    "top": 862,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 720,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 390,
+  "url": "/livro/01",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|matrix(1, 0, 0, 1, 0, 142)",
+    "top": 862,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 720,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 390,
+  "url": "/livro/epilogo",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|matrix(1, 0, 0, 1, 0, 142)",
+    "top": 862,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 720,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-01",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|matrix(1, 0, 0, 1, 0, 142)",
+    "top": 862,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 720,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 1440,
+  "url": "/contos/amara",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 1440,
+  "url": "/livro/01",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 1440,
+  "url": "/livro/epilogo",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-01",
+  "baixo": {
+   "hd": {
+    "op": "1",
+    "tf": "0px -100%|matrix(1, 0, 0, 1, 0, -56)",
+    "top": -112,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "0",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": true,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  },
+  "cima": {
+   "hd": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "fl": {
+    "op": "1",
+    "tf": "none|none",
+    "top": 0,
+    "vis": "visible"
+   },
+   "html": false,
+   "dur": "0.2s, 0.2s, 0.15s",
+   "ease": "cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.32, 0.72, 0, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+  }
+ }
+]

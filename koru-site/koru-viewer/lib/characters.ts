@@ -30,12 +30,12 @@ const cor = (token: string) => `var(--color-${token})`
 
 export const CORES_PERSONAGEM = {
   temiku: { dot: cor("petroleo"), capa: [cor("azulfrio"), cor("bomi")], rotulo: "Temiku" },
-  amara: { dot: cor("azulfrio"), capa: [cor("azulfrio"), cor("solido")], rotulo: "Amara", dissolucao: true },
-  oruku: { dot: cor("azul"), capa: [cor("paper"), cor("azulfrio")], rotulo: "Oruku" },
+  amara: { dot: cor("azul"), capa: [cor("azulfrio"), cor("solido")], rotulo: "Amara", dissolucao: true },
+  oruku: { dot: cor("rosa-palido"), capa: [cor("paper"), cor("azulfrio")], rotulo: "Oruku" },
   beku: { dot: cor("oru"), capa: [cor("amarelo"), cor("coral")], rotulo: "Beku" },
   obaru: { dot: cor("solido"), capa: [cor("temu"), cor("solido")], rotulo: "Obaru" },
   kemdi: { dot: cor("temu"), capa: [cor("bomi"), cor("pinho")], rotulo: "Kemdi" },
-  temi: { dot: cor("pinho"), capa: [cor("oru"), cor("pinho")], rotulo: "Temi" },
+  temi: { dot: cor("amarelo"), capa: [cor("oru"), cor("pinho")], rotulo: "Temi" },
   orike: { dot: cor("bomi"), capa: [cor("bomi"), cor("oru")], rotulo: "Orike" },
   kairo: { dot: cor("coral"), capa: [cor("rosa-palido"), cor("coral")], rotulo: "Kairo" },
 } as const satisfies Record<string, CoresPersonagem>

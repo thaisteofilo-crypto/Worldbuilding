@@ -1,0 +1,1 @@
+/admin,/admin/arquivo,/admin/arquivo/banners,/admin/arquivo/cadastros,/admin/arquivo/configuracoes,/admin/arquivo/conversas,/admin/arquivo/home,/admin/arquivo/imagens,/admin/arquivo/ao-vivo,/admin/banners,/admin/conexoes,/admin/leitoras,/admin/texto/novo,/admin/texto/livro/01,/admin/texto/contos/amara,/admin/texto/biblia/parte-00

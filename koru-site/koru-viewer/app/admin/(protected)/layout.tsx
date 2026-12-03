@@ -23,13 +23,14 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     <div className="min-h-svh bg-paper text-ink">
       <a
         href="#admin-conteudo"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-sm focus:bg-paper focus:px-3 focus:py-2"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-full focus:bg-paper focus:px-3 focus:py-2"
       >
         Pular para o conteúdo
       </a>
       <AdminNav />
-      <main id="admin-conteudo" className="mx-auto w-full max-w-[960px] px-[var(--gutter)] pb-24 pt-6 sm:px-5 sm:pt-10">
-        {children}
+      {/* HEU-02, MOV-02: o conteúdo que chega no lugar do esqueleto entra por opacidade (200ms). */}
+      <main id="admin-conteudo" tabIndex={-1} className="mx-auto min-h-svh w-full max-w-[960px] px-[var(--gutter)] pb-24 pt-6 sm:px-5 sm:pt-10">
+        <div className="chega">{children}</div>
       </main>
     </div>
   )

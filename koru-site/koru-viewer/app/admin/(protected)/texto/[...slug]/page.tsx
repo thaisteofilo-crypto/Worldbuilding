@@ -1,13 +1,15 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 
-import { Documento } from "@/components/admin/documento"
+import { Documento, type ParteDocumento } from "@/components/admin/documento"
 import { obraPorSlug } from "@/lib/navigation"
+import { lerLinkSubstack } from "@/lib/social/canais"
 import { audioDoTexto } from "../../../_lib/audio"
 import { lerTexto } from "../../../_lib/textos"
 
 interface Props {
   params: Promise<{ slug: string[] }>
+  searchParams: Promise<{ agendar?: string; parte?: string }>
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -16,11 +18,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: texto?.titulo ?? "Texto" }
 }
 
-export default async function TextoPage({ params }: Props) {
+/* R6: Texto | Áudio | Divulgar em abas (?parte=audio|divulgar), nunca empilhados. */
+export default async function TextoPage({ params, searchParams }: Props) {
   const { slug: partes } = await params
   const slug = partes.map(decodeURIComponent).join("/")
-  const [texto, audio] = await Promise.all([lerTexto(slug), audioDoTexto(slug)])
+  const [texto, audio, busca, substack] = await Promise.all([
+    lerTexto(slug),
+    audioDoTexto(slug),
+    searchParams,
+    lerLinkSubstack().catch(() => null),
+  ])
   if (!texto) notFound()
+  const parte: ParteDocumento = busca.parte === "audio" || busca.parte === "divulgar" ? busca.parte : "texto"
 
   return (
     <Documento
@@ -35,6 +44,9 @@ export default async function TextoPage({ params }: Props) {
       canonico={texto.canonico}
       obra={obraPorSlug(texto.slug)}
       audio={audio.publicada}
+      abrirAgendando={busca.agendar === "1"}
+      parte={parte}
+      substack={substack}
     />
   )
 }

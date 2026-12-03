@@ -1,0 +1,13 @@
+1 390 /personagens/temi Ler o conto de Temi 354x48 html=Ler o conto de <!-- -->Temi
+2 1440 /personagens/temiku Ler o conto de Temiku 202x48 html=Ler o conto de <!-- -->Temiku
+3 390 / Ler o capítulo 1 147x48 html=Ler o capítulo 1
+4 1440 / Ler o primeiro conto 190x48 html=Ler o primeiro conto
+5 390 /entrar Continuar com Google 354x48 html=Continuar com Google
+6 390 /livro/10 Próximo: O que ela paga 354x48 html=Próximo: <!-- -->O que ela paga
+7 390 /admin/arquivo/banners Enviar imagem: Abertura do Livro 159x44 html=<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0ZM93.66,77.66,120,51.31V144a8,8,0,0,0,16,0V51.31l26.34,26.35a8,8,0,0,0,11.32-1
+8 390 /admin/arquivo/banners Enviar imagem: Cartão dos Contos 159x44 html=<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0ZM93.66,77.66,120,51.31V144a8,8,0,0,0,16,0V51.31l26.34,26.35a8,8,0,0,0,11.32-1
+falhou 390 /admin/texto/livro/01 Áudio locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.
+Call log:
+[2m  - waiti
+9 390 /admin/conexoes Baixar feed, story e link 354x48 html=<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8
+10 390 /perguntas-ao-mundo Como os Azuri tocam alguém? 352x56 html=<span class="wght-hover group-data-[disabled]:[font-variation-settings:'wght'_400]!">Como os Azuri tocam alguém?</span><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true" class="pointer-events-none size-3 shrink-0 transition-t

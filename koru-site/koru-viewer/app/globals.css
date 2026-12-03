@@ -10,7 +10,7 @@
  * Este arquivo é o ÚNICO lugar com cor literal no app (IDV-01). Componentes
  * usam só as classes geradas daqui (bg-paper, text-ink, border-mist-200...)
  * ou var(--color-*). Sem tema escuro: o leitor é papel claro com tinta preta;
- * as superfícies escuras (#1C1C1C) são o menu, o rodapé e o toast.
+ * as superfícies escuras (tinta #2A2420) são o menu, o rodapé e o toast.
  */
 
 /* Sem modo escuro: a variante `dark:` só existiria sob uma classe .dark que
@@ -28,13 +28,18 @@
   }
 }
 
-/* Fontes vêm de lib/fonts.ts (next/font). `inline` faz a utilidade apontar
-   direto para a variável do next/font, resolvida no <html>. */
+/* Fonte vem de lib/fonts.ts (next/font). Duas famílias (2026-11-24):
+   Inter Tight 300 nos títulos (display) e Hanken Grotesk no texto corrido e
+   na interface (sans e serif). `inline` faz a utilidade apontar direto para
+   a variável do next/font. */
 @theme inline {
-  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
-  --font-serif: var(--font-newsreader), Georgia, serif;
-  --font-display: var(--font-bricolage), var(--font-instrument-sans), sans-serif;
-  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+  --font-serif: var(--font-hanken), system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --font-mono: var(--font-hanken), system-ui, sans-serif;
+  /* Só para os diagramas em texto da bíblia (blocos ```): o desenho depende
+     de colunas de largura fixa. Fonte do sistema, nada a baixar (TIP-05). */
+  --font-diagrama: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 /* `static`: emite todas as variáveis mesmo sem classe que as use, porque
@@ -46,31 +51,51 @@
   --shadow-*: initial;
   --breakpoint-*: initial;
 
-  /* ─── Núcleo (idêntico ao switch-lit) ─── */
-  --color-paper: #f9f9f7;
-  --color-ink: #000000;
-  --color-ink-soft: #1c1c1c;
-  --color-mist-50: #f0f3ee;   /* hover de linha, FAQ aberto */
-  --color-mist-100: #edf0e9;  /* botão secundário, sumário, skeleton */
-  --color-mist-200: #d2ddd2;  /* fio suave, hover do secundário */
-  --color-overlay: rgb(210 221 210 / 0.8); /* véu atrás de sheets */
+  /* ─── Paleta do calendário (2026-11-24, pedido da autora) ───
+     Um tom por mês. Março, maio e agosto não chegam ao contraste mínimo de
+     leitura nem com texto claro nem com texto escuro: aparecem só na faixa
+     fina dos 12 meses no topo (components/nav/faixa-meses.tsx), nunca atrás
+     de texto. */
+  --color-jan: #9ec4ba;
+  --color-fev: #b5373a;
+  --color-mar: #e0563b;
+  --color-abr: #b3a0c8;
+  --color-mai: #1e8b45;
+  --color-jun: #eadfd0;
+  --color-jul: #a8977f;
+  --color-ago: #0b86bf;
+  --color-set: #c27f2e;
+  --color-out: #dcd77f;
+  --color-nov: #7d6058;
+  --color-dez: #d99c97;
 
-  /* ─── Ilustração (extraídas do original). Azul, rosa, petróleo, chip, laranja e
-     cinzas saíram por não terem consumidor (IDV-01: 0 tokens sem uso). ─── */
-  --color-coral: #e06861;
-  --color-pinho: #578e80;
-  --color-amarelo: #f7eb8b;
-  --color-rosa-palido: #edd3e0;
-  /* Voltaram pela emenda 2026-10-28: bolinhas de Temiku e Oruku (lib/characters.ts) */
-  --color-petroleo: #67acb8;
-  --color-azul: #5491c9;
+  /* ─── Núcleo ─── */
+  --color-paper: #f6f0e4;     /* fundo do site */
+  --color-ink: #2a2420;       /* tinta (texto) */
+  --color-ink-soft: #2a2420;  /* superfícies escuras: menu, rodapé, toast */
+  --color-mist-50: #f0e8da;   /* hover de linha, FAQ aberto (papel → areia) */
+  --color-mist-100: #eadfd0;  /* areia (jun): cartões, imagens, botão secundário, skeleton */
+  --color-mist-200: #dccdb9;  /* fio suave, hover do secundário (areia escurecida) */
+  --color-overlay: rgb(234 223 208 / 0.8); /* véu atrás de sheets (areia) */
+  --color-destaque: #b5373a;  /* fev: hover do botão principal */
+  --color-selecao: #dcd77f;   /* out: seleção de texto */
+  --color-ink-muted: #7d6058; /* nov: texto de exemplo dos campos (5:1 sobre papel) */
 
-  /* ─── Korú (luzes e estados do Bomi Veh) ─── */
-  --color-oru: #e8b64c;       /* luz Oru, teto dourado */
-  --color-temu: #b7a6e0;      /* luz Temu, lilás-frio */
-  --color-bomi: #c9b8f2;      /* Bomi Veh vivo */
-  --color-solido: #4a4458;    /* Bomi Veh solidificado / Onkweri */
-  --color-azulfrio: #8fc3e6;  /* azul-frio (Amara, Temiku, rastro de Oruku) */
+  /* ─── Ilustração (bolinhas e capas de personagem, lib/characters.ts).
+     Nomes antigos mantidos; valores agora vêm do calendário. ─── */
+  --color-coral: #b5373a;       /* fev */
+  --color-pinho: #9ec4ba;       /* jan */
+  --color-amarelo: #dcd77f;     /* out */
+  --color-rosa-palido: #eadfd0; /* jun */
+  --color-petroleo: #9ec4ba;    /* jan */
+  --color-azul: #a8977f;        /* jul */
+
+  /* ─── Korú (luzes e estados do Bomi Veh), no tom mais próximo do calendário ─── */
+  --color-oru: #c27f2e;       /* set: luz Oru, teto dourado */
+  --color-temu: #b3a0c8;      /* abr: luz Temu, lilás-frio */
+  --color-bomi: #d99c97;      /* dez: Bomi Veh vivo */
+  --color-solido: #7d6058;    /* nov: Bomi Veh solidificado / Onkweri */
+  --color-azulfrio: #9ec4ba;  /* jan: azul-frio (Amara, Temiku, rastro de Oruku) */
 
   /* Série Doppler: os tokens dp-* saíram (emenda 2026-10-28 do 07). O
      grafismo usa só a forma do Doppler; a cor é o par da marca acima em
@@ -82,9 +107,14 @@
   --radius-lg: 24px;
 
   /* ─── Sombras ─── */
-  --shadow-pill: 0 2px 6px 0 rgb(0 0 0 / 0.2);
-  --shadow-float: 0 1px 3px 0 rgb(0 0 0 / 0.3);
-  --shadow-sheet: 0 0 6px 0 rgb(0 0 0 / 0.4);
+  --shadow-pill: 0 2px 6px 0 rgb(42 36 32 / 0.2);
+  --shadow-float: 0 1px 3px 0 rgb(42 36 32 / 0.3);
+  --shadow-sheet: 0 0 6px 0 rgb(42 36 32 / 0.4);
+  /* Fio interno de 1px (IDV-01): marca o segmento escolhido e o campo
+     inválido sem mudar o tamanho da caixa. */
+  --shadow-marcado: inset 0 0 0 1px var(--color-ink);
+  /* Erro de campo: o mesmo fio interno, no vermelho de fevereiro (5.2:1 sobre papel). */
+  --shadow-erro: inset 0 0 0 1px var(--color-destaque);
 
   /* ─── Breakpoints (iguais ao original) ─── */
   --breakpoint-sm: 36rem;   /* 576 */
@@ -93,47 +123,121 @@
   --breakpoint-xl: 75rem;   /* 1200 */
   --breakpoint-2xl: 90rem;  /* 1440 */
 
-  /* ─── Escala tipográfica (rem; 1rem = 16px). Nada abaixo de 12px. ─── */
-  --text-caption: 0.75rem;            /* 12 */
-  --text-caption--line-height: 1rem;
-  --text-caption--letter-spacing: 0.04em;
-  --text-ui: 0.9375rem;               /* 15 */
-  --text-ui--line-height: 1.1875rem;  /* 19 */
-  --text-ui--letter-spacing: 0.04em;  /* .6px */
-  --text-nav: 1.125rem;               /* 18 */
-  --text-nav--line-height: 1.25rem;
-  --text-nav--letter-spacing: 0.02em;
-  --text-nav-sheet: 1.375rem;         /* 22 */
-  --text-nav-sheet--line-height: 1.6875rem;
+  /* ─── Escala tipográfica (rem; 1rem = 16px). Nada abaixo de 12px. ───
+     Espaçamento pela referência Studio Eclectics (2026-11-24):
+     - texto (Hanken Grotesk): entreletra 0.01em, entrelinha 1.4;
+     - títulos (Inter Tight 300): entreletra -0.03em, entrelinha
+       1.4 × (1 + (1 − tamanho em rem) / 25), que aperta conforme cresce. */
+  /* R6 (TIP-01): os tokens gerais de texto ficam sobre a escala de leitura
+     (abaixo), para o site inteiro usar os mesmos 7 tamanhos. Valores
+     390 → 1440 entre parênteses. */
+  --text-caption: var(--text-leitura-rotulo);      /* 12 → 13 */
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.01em;
+  --text-ui: var(--text-leitura-nota);             /* 15 → 16 */
+  --text-ui--line-height: 1.4;
+  --text-ui--letter-spacing: 0.01em;
+  --text-nav: var(--text-leitura-nota);            /* 15 → 16 (menu do topo, só desktop) */
+  --text-nav--line-height: 1.4;
+  --text-nav--letter-spacing: 0.01em;
+  --text-nav-sheet: var(--text-leitura-lede);      /* 20 → 24 */
+  --text-nav-sheet--line-height: 1.4;
+  --text-nav-sheet--letter-spacing: 0.01em;
   /* Título de obra em card, linha de índice e FAQ. Não se chama "card"
      para não colidir com nomes de cor. */
-  --text-obra: 1.25rem;               /* 20 */
-  --text-obra--line-height: 1.4375rem;
-  --text-obra--letter-spacing: 0.025em;
-  --text-read: 1.125rem;              /* 18 / 27 = 1.5 */
-  --text-read--line-height: 1.6875rem;
-  --text-read--letter-spacing: 0.02em;
-  --text-read-lg: 1.5625rem;          /* 25 / 34 */
-  --text-read-lg--line-height: 2.125rem;
-  --text-read-lg--letter-spacing: 0.016em;
-  --text-title: 2.375rem;             /* 38 / 36 */
-  --text-title--line-height: 2.25rem;
-  --text-title-lg: 3.9375rem;         /* 63 / 60 */
-  --text-title-lg--line-height: 3.75rem;
-  --text-caps: 3.5rem;                /* 56 / 44 */
-  --text-caps--line-height: 2.75rem;
-  --text-caps-lg: 4rem;               /* 64 / 50 */
-  --text-caps-lg--line-height: 3.125rem;
-  --text-section: 3rem;               /* 48 / 40 */
-  --text-section--line-height: 2.5rem;
-  --text-section-lg: 4.25rem;         /* 68 / 50 */
-  --text-section-lg--line-height: 3.125rem;
-  /* display/marca (Figma 20:261 e 21:153): Bricolage 800, caixa normal. */
-  --text-marca: 1.625rem;             /* 26 / 26, logo do cabeçalho */
-  --text-marca--line-height: 1;
-  --text-hero: clamp(5.5rem, 26vw, 10rem); /* 160 / 140 no desktop */
-  --text-hero--line-height: 0.875;
-  --text-hero--letter-spacing: -0.1px;
+  --text-obra: var(--text-leitura-lede);           /* 20 → 24 */
+  --text-obra--line-height: 1.386;
+  --text-obra--letter-spacing: 0.01em;
+  --text-read: var(--text-leitura);                /* 18 → 21 */
+  --text-read--line-height: 1.4;
+  --text-read--letter-spacing: 0.01em;
+  --text-read-lg: var(--text-leitura);             /* 18 → 21 (era 25: corpo grande demais) */
+  --text-read-lg--line-height: 1.4;
+  --text-read-lg--letter-spacing: 0.01em;
+  /* Títulos: entreletra -0.03em em todos. title = h1 no celular e h2 no
+     desktop da leitura (40); title-lg = h1 no desktop (64). */
+  --text-title: 2.5rem;               /* 40 × 1.316 */
+  --text-title--line-height: 1.316;
+  --text-title--letter-spacing: -0.03em;
+  --text-title-lg: 4rem;              /* 64 × 1.232 */
+  --text-title-lg--line-height: 1.232;
+  --text-title-lg--letter-spacing: -0.03em;
+  --text-caps: 3.5rem;                /* 56 × 1.26 */
+  --text-caps--line-height: 1.26;
+  --text-caps--letter-spacing: -0.03em;
+  --text-caps-lg: 4rem;               /* 64 × 1.232 */
+  --text-caps-lg--line-height: 1.232;
+  --text-caps-lg--letter-spacing: -0.03em;
+  --text-section: 3rem;               /* 48 × 1.288 */
+  --text-section--line-height: 1.288;
+  --text-section--letter-spacing: -0.03em;
+  --text-section-lg: 4.25rem;         /* 68 × 1.218 */
+  --text-section-lg--line-height: 1.218;
+  --text-section-lg--letter-spacing: -0.03em;
+  /* Marca do cabeçalho: Inter Tight 300, caixa normal. */
+  --text-marca: var(--text-leitura-sub); /* 21 → 24 (R6: mesmo degrau do h3) */
+  --text-marca--line-height: 1.365;
+  --text-marca--letter-spacing: -0.03em;
+  --text-hero: clamp(5.5rem, 26vw, 10rem); /* 160 × 0.9 no desktop */
+  --text-hero--line-height: 0.9;
+  --text-hero--letter-spacing: -0.03em;
+
+  /* ─── Escala de leitura (R6, TIP-01..03) ───
+     Sete tamanhos, nomes fixos, os mesmos no livro, nos contos, na bíblia e
+     no Mundo. Fluida entre 390px e 1440px (clamp: exato nas duas pontas,
+     proporcional no meio). Valores 390 → 1440:
+       rotulo 12 → 13  · caixa alta, Hanken 700, .14em (todo rótulo do site)
+       nota   15 → 16  · remissão, legenda, tabela
+       leitura 18 → 21 · corpo, entrelinha 1.6
+       lede   20 → 24  · subtítulo/epígrafe e frase do fim (sempre > corpo)
+       sub    21 → 24  · h3, Hanken 600: 1,14–1,17× o corpo + peso (TIP-02),
+                         no mesmo degrau visual do corpo (HIE-01)
+       secao  28 → 40  · h2, Inter Tight 300
+       titulo 40 → 64  · h1, Inter Tight 300
+     Corpo com entreletra 0 (não 0.01em): no celular cada caractere conta
+     para a medida da linha (TIP-04). Títulos seguem a identidade (-0.03em). */
+  --text-leitura-rotulo: clamp(0.75rem, 0.7268rem + 0.0952vw, 0.8125rem);
+  --text-leitura-rotulo--line-height: 1.4;
+  --text-leitura-rotulo--letter-spacing: 0.14em;
+  --text-leitura-rotulo--font-weight: 700;
+  --text-leitura-nota: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem);
+  --text-leitura-nota--line-height: 1.45;
+  --text-leitura-nota--letter-spacing: 0.01em;
+  --text-leitura: clamp(1.125rem, 1.0554rem + 0.2857vw, 1.3125rem);
+  --text-leitura--line-height: 1.6;
+  --text-leitura--letter-spacing: 0;
+  --text-leitura-lede: clamp(1.25rem, 1.1571rem + 0.381vw, 1.5rem);
+  --text-leitura-lede--line-height: 1.4;
+  --text-leitura-lede--letter-spacing: 0;
+  --text-leitura-sub: clamp(1.3125rem, 1.2429rem + 0.2857vw, 1.5rem);
+  --text-leitura-sub--line-height: 1.3;
+  --text-leitura-sub--letter-spacing: -0.01em;
+  --text-leitura-secao: clamp(1.75rem, 1.4714rem + 1.1429vw, 2.5rem);
+  --text-leitura-secao--line-height: 1.3;
+  --text-leitura-secao--letter-spacing: -0.03em;
+  --text-leitura-titulo: clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem);
+  --text-leitura-titulo--line-height: 1.25;
+  --text-leitura-titulo--letter-spacing: -0.03em;
+
+  /* ─── Movimento (MOV-01, 09-movimento.md §3) ───
+     Três curvas fortes e o `ease` só para hover e cor. `ease-in` não existe:
+     começa devagar e parece travado. Geram ease-out, ease-in-out,
+     ease-drawer e ease-suave no Tailwind. */
+  --ease-*: initial;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);     /* entrada, saída, press */
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); /* movimento na tela, altura do acordeão */
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);  /* sheet, cromo da leitura */
+  --ease-suave: ease;                             /* hover e troca de cor */
+  /* Seno de ida e volta: só para pulso contínuo (carregando, esperando). */
+  --ease-pulso: cubic-bezier(0.45, 0, 0.55, 1);
+  /* Pulso do esqueleto: constante (fora da escala de UI), curva de token. */
+  --animate-pulse: pulse 2s var(--ease-in-out) infinite;
+  /* Pulso de "pensando" (chat, perguntas): 1.8s no seno, `animate-pulso`. */
+  --animate-pulso: pulse 1.8s var(--ease-pulso) infinite;
+  /* MOV-01: todo `transition-*` sem `ease-*`/`duration-*` explícito cai aqui,
+     não na curva padrão do Tailwind. */
+  --default-transition-timing-function: var(--ease-suave);
+  --default-transition-duration: var(--duration-fast);
 }
 
 :root {
@@ -144,12 +248,64 @@
   --publicar-h: 0px; /* barra fixa de publicação do admin; medida por publicar-controle (A11Y-03) */
   --gutter: 18px;
   --grid-max: 1440px;
-  --duration-fast: 150ms;
-  --duration-base: 200ms;
-  --duration-slow: 300ms;
+  /* Durações: só 150/200/300 (IDV-07). Saída sempre mais curta que a entrada. */
+  --duration-fast: 150ms; /* press, hover, cor, saída de diálogo */
+  --duration-base: 200ms; /* popover, toast, acordeão, rota, saída de sheet */
+  --duration-slow: 300ms; /* entrada de sheet, volta do cabeçalho */
+  --press-scale: 0.97;        /* :active de botão */
+  --press-scale-grande: 0.98; /* :active de card e linha inteira */
+  --enter-scale: 0.96;        /* diálogo e popover nascem daqui, nunca de 0 */
+  --hover-lift: -3px;         /* subida do primário no hover */
+  --stagger: 40ms;            /* escalonamento de grade, só na 1ª aparição */
   --line: 1px solid var(--color-ink);
   --line-soft: 1px solid var(--color-mist-200);
 
+  /* ─── Ritmo vertical da leitura (R6, TIP-06): múltiplos de 4px, os
+     mesmos nos 4 tipos de leitura. Celular → desktop (≥ 62rem). ─── */
+  /* Medida (TIP-04): 33 vezes a letra do corpo, sem a escala do A−/A+ (o
+     eixo não anda): 693px a 21px (1440), ~654px a 19,8px (1024), 61–73
+     caracteres por linha em qualquer largura ≥ 1024. No celular manda a
+     tela menos o respiro lateral da leitura. */
+  --leitura-coluna: calc(var(--text-leitura) * 33);
+  --leitura-respiro: 12px;            /* respiro lateral da leitura abaixo de 36rem */
+  --leitura-topo: 32px;               /* topo da página → rótulo */
+  --leitura-rotulo-titulo: 12px;      /* rótulo → h1 */
+  --leitura-titulo-lede: 16px;        /* h1 → lede */
+  --leitura-cabecalho-corpo: 40px;    /* cabeçalho → 1º bloco do texto */
+  --leitura-paragrafo: 16px;          /* entre parágrafos (≥ 0.75em, ≤ 0.75lh) */
+  --leitura-antes-secao: 96px;        /* antes do h2 */
+  --leitura-depois-secao: 16px;       /* h2 → texto */
+  --leitura-antes-sub: 48px;          /* antes do h3/h4 */
+  --leitura-depois-sub: 12px;         /* h3/h4 → texto */
+  --leitura-bloco: 32px;              /* citação, tabela, quebra de cena */
+  --leitura-antes-fim: 96px;          /* último bloco → fim do texto */
+  --leitura-fim-dentro: 24px;         /* entre frase, próximo e convite no fim */
+}
+@media (min-width: 62rem) {
+  :root {
+    --leitura-topo: 64px;
+    --leitura-rotulo-titulo: 16px;
+    --leitura-titulo-lede: 24px;
+    --leitura-cabecalho-corpo: 64px;
+    --leitura-paragrafo: 20px;
+    --leitura-antes-secao: 128px;
+    --leitura-depois-secao: 24px;
+    --leitura-antes-sub: 64px;
+    --leitura-depois-sub: 16px;
+    --leitura-bloco: 48px;
+    --leitura-antes-fim: 128px;
+    --leitura-fim-dentro: 32px;
+  }
+}
+
+/* Rótulo em caixa alta (R6): uma classe só no site inteiro. O tamanho, a
+   entrelinha, a entreletra e o peso vêm do token; a família e a caixa,
+   daqui. O texto fica em caixa normal no código (leitor de tela). */
+@layer utilities {
+  .text-leitura-rotulo {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+  }
 }
 
 /* ─── Base ─── */
@@ -168,6 +324,9 @@
     background-color: var(--color-paper);
     color: var(--color-ink);
     font-family: var(--font-sans);
+    /* Texto sem token de tamanho herda o ritmo da referência (0.01em / 1.4). */
+    letter-spacing: 0.01em;
+    line-height: 1.4;
     -webkit-tap-highlight-color: transparent;
   }
 
@@ -185,14 +344,44 @@
     outline: 2px solid var(--color-ink);
     outline-offset: 2px;
   }
+  /* Link de texto, marca e região rolável sem raio próprio: o contorno de
+     foco desenha um canto de 6px, nunca um retângulo (FORM-01). Não muda
+     nada fora do foco (essas peças não têm fundo nem borda); quem tem
+     rounded-* fica com o próprio raio (utilities vencem a base). */
+  a:focus-visible,
+  [tabindex]:focus-visible {
+    border-radius: var(--radius-sm);
+  }
+  /* Checkbox e rádio nativos (ex.: aviso de medição em /entrar): o contorno
+     de foco segue o raio do controle, então o checkbox ganha canto de 4px e
+     o rádio fica círculo; sem isso o foco desenha um quadrado reto. */
+  input[type="checkbox"] {
+    border-radius: 4px;
+    accent-color: var(--color-ink);
+  }
+  input[type="radio"] {
+    border-radius: 9999px;
+    accent-color: var(--color-ink);
+  }
   /* Sobre superfícies escuras (menu, rodapé, toast) o contorno vira papel. */
   [data-surface="dark"] :focus-visible,
   [data-surface="dark"]:focus-visible {
     outline-color: var(--color-paper);
   }
 
+  /* <summary> ("Ver em tabela", ficha, listas do admin): o contorno de foco
+     segue um canto de 6px, nunca um retângulo (FORM-01), e cor, fundo e
+     sublinhado trocam em 150ms ease (MOV-01). Classes rounded-* e
+     transition-* da própria peça vencem esta base. */
+  summary {
+    border-radius: var(--radius-sm);
+    transition-property: color, background-color, text-decoration-color;
+    transition-duration: var(--duration-fast);
+    transition-timing-function: var(--ease-suave);
+  }
+
   ::selection {
-    background-color: var(--color-mist-200);
+    background-color: var(--color-selecao);
     color: var(--color-ink);
   }
 
@@ -242,13 +431,13 @@
 }
 
 /* ─── Microinteração-assinatura: o peso acende (IDV-07) ───
-   `.wght-hover` passa o eixo wght de 400 para 700 no hover (.3s ease).
+   `.wght-hover` passa o eixo wght de 400 para 700 no hover (300ms, --ease-suave).
    Para não deslocar vizinhos, envolva o texto em `.wght-reserve` com
    `data-text="mesmo texto"`: um pseudo invisível em 700 reserva a largura. */
 @layer utilities {
   .wght-hover {
     font-variation-settings: "wght" 400;
-    transition: font-variation-settings var(--duration-slow) ease;
+    transition: font-variation-settings var(--duration-slow) var(--ease-suave);
   }
   .wght-reserve {
     display: inline-grid;
@@ -290,7 +479,41 @@
   .fade-safe {
     transition-property: opacity;
     transition-duration: var(--duration-fast);
-    transition-timing-function: ease;
+    transition-timing-function: var(--ease-suave);
+  }
+
+  /* ─── Retorno ao toque (MOV-02, receita 4.1 de 09-movimento.md) ───
+     Para todo pressionável feito à mão (link ou <button> que não usa
+     buttonVariants nem FloatingButton): encolhe no pointer-down, não no
+     clique, e troca fundo, cor e borda sem salto. Usa as propriedades
+     `scale` e `translate` (não `transform`) para somar com as utilidades
+     translate-* do Tailwind sem uma apagar a outra.
+     Uso: className="press rounded-full hover:bg-mist-100".
+     `.press-grande` é a escala de card e linha inteira (0.98). */
+  .press,
+  .press-grande {
+    transition-property: scale, translate, transform, background-color, color, border-color, box-shadow, opacity;
+    transition-duration: var(--duration-fast);
+    /* movimento em ease-out; cor, sombra e opacidade em ease (só hover e cor) */
+    transition-timing-function: var(--ease-out), var(--ease-out), var(--ease-out), var(--ease-suave), var(--ease-suave),
+      var(--ease-suave), var(--ease-suave), var(--ease-suave);
+  }
+  .press:active:not(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    scale: var(--press-scale);
+  }
+  .press-grande:active:not(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    scale: var(--press-scale-grande);
+  }
+
+  /* Conteúdo que chega no lugar do esqueleto (MOV-02, receita 4.10):
+     opacidade de 0.01 (PERF-02: o LCP não descarta o bloco) a 1 em 200ms.
+     .chega é um invólucro display:contents (não mexe no grid); quem anima
+     são os filhos. Animação com fill backwards: ao terminar não segura
+     opacidade nenhuma (o cromo da leitura continua podendo sumir).
+     A página que substitui o loading.tsx dentro do template ganha o mesmo
+     fade (a página entra junto com o template: os dois fades terminam juntos). */
+  .chega {
+    display: contents;
   }
 }
 
@@ -307,7 +530,7 @@
 @media (min-width: 48rem) {
   .md\:wght-hover {
     font-variation-settings: "wght" 400;
-    transition: font-variation-settings var(--duration-slow) ease;
+    transition: font-variation-settings var(--duration-slow) var(--ease-suave);
   }
 }
 @media (min-width: 48rem) and (hover: hover) and (pointer: fine) {
@@ -330,83 +553,201 @@
   }
 }
 .page-fade {
-  animation: koru-page-in var(--duration-base) ease both;
+  animation: koru-page-in var(--duration-base) var(--ease-out) both;
+}
+.chega > *,
+.page-fade > :not([data-slot="skeleton-container"]) {
+  animation: koru-page-in var(--duration-base) var(--ease-out) backwards;
 }
 
-/* ─── Sheet e diálogo: entram de baixo / aparecem (componentes em components/ui) ─── */
-@keyframes koru-sheet-up {
+/* ─── Sheet, diálogo e véu (MOV-02, receitas 4.2 e 4.3 de 09-movimento.md) ───
+   Transições com @starting-style, não keyframes: fechar no meio da abertura
+   (ou reabrir no meio do fechamento) reverte do ponto atual em vez de
+   recomeçar. O Radix (Presence) só espera o fim de uma *animação* para
+   desmontar; por isso o estado fechado roda `koru-espera`, uma animação
+   muda com a mesma duração da saída, enquanto a transição faz o movimento.
+   Entrada 300ms / saída 200ms no sheet; 200 / 150ms no diálogo. O sheet
+   sai pelo mesmo caminho por onde entrou. */
+@keyframes koru-espera {
   from {
-    transform: translateY(100%);
+    --koru-espera: 0;
   }
   to {
-    transform: translateY(0);
+    --koru-espera: 1;
   }
 }
-@keyframes koru-sheet-down {
-  from {
-    transform: translateY(0);
-  }
-  to {
-    transform: translateY(100%);
-  }
-}
-@keyframes koru-sheet-in-right {
-  from {
-    transform: translateX(100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-@keyframes koru-sheet-in-left {
-  from {
-    transform: translateX(-100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-@keyframes koru-fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes koru-fade-out {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-  }
-}
-[data-koru-overlay][data-state="open"],
-[data-koru-dialog][data-state="open"] {
-  animation: koru-fade-in var(--duration-fast) ease both;
+[data-koru-overlay],
+[data-koru-dialog],
+[data-koru-sheet] {
+  transition-property: opacity, translate, scale;
+  transition-timing-function: var(--ease-out);
+  transition-duration: var(--duration-slow);
 }
 [data-koru-overlay][data-state="closed"],
-[data-koru-dialog][data-state="closed"] {
-  animation: koru-fade-out var(--duration-fast) ease both;
-}
-[data-koru-sheet][data-side="bottom"][data-state="open"] {
-  animation: koru-sheet-up var(--duration-slow) ease both;
-}
-[data-koru-sheet][data-side="bottom"][data-state="closed"] {
-  animation: koru-sheet-down var(--duration-base) ease both;
-}
-[data-koru-sheet][data-side="right"][data-state="open"] {
-  animation: koru-sheet-in-right var(--duration-slow) ease both;
-}
-[data-koru-sheet][data-side="left"][data-state="open"] {
-  animation: koru-sheet-in-left var(--duration-slow) ease both;
-}
+[data-koru-dialog][data-state="closed"],
 [data-koru-sheet][data-state="closed"] {
-  animation: koru-fade-out var(--duration-fast) ease both;
+  animation: koru-espera var(--duration-base) both;
+  pointer-events: none;
 }
 
-/* ─── Movimento reduzido: nada se desloca; só opacidade até 150ms (A11Y-08) ─── */
+/* Véu */
+[data-koru-overlay][data-state="closed"] {
+  opacity: 0;
+  transition-duration: var(--duration-base);
+}
+@starting-style {
+  [data-koru-overlay][data-state="open"] {
+    opacity: 0;
+  }
+}
+
+/* Sheet: curva de gaveta na entrada, ease-out mais curto na saída. */
+[data-koru-sheet][data-state="open"] {
+  transition-timing-function: var(--ease-drawer);
+}
+[data-koru-sheet][data-state="closed"] {
+  transition-duration: var(--duration-base);
+}
+[data-koru-sheet][data-side="bottom"][data-state="closed"] {
+  translate: 0 100%;
+}
+[data-koru-sheet][data-side="top"][data-state="closed"] {
+  translate: 0 -100%;
+}
+[data-koru-sheet][data-side="right"][data-state="closed"] {
+  translate: 100% 0;
+}
+[data-koru-sheet][data-side="left"][data-state="closed"] {
+  translate: -100% 0;
+}
+@starting-style {
+  [data-koru-sheet][data-side="bottom"][data-state="open"] {
+    translate: 0 100%;
+  }
+  [data-koru-sheet][data-side="top"][data-state="open"] {
+    translate: 0 -100%;
+  }
+  [data-koru-sheet][data-side="right"][data-state="open"] {
+    translate: 100% 0;
+  }
+  [data-koru-sheet][data-side="left"][data-state="open"] {
+    translate: -100% 0;
+  }
+}
+
+/* Diálogo: chega de 0.96 e volta para 0.96 ao sair (centrado: não tem
+   gatilho ancorado). Usa `scale`, que soma com o translate que o centraliza. */
+[data-slot="dialog-overlay"],
+[data-koru-dialog] {
+  transition-duration: var(--duration-base);
+}
+[data-slot="dialog-overlay"][data-state="closed"],
+[data-koru-dialog][data-state="closed"] {
+  transition-duration: var(--duration-fast);
+  animation-duration: var(--duration-fast);
+}
+[data-koru-dialog][data-state="closed"] {
+  opacity: 0;
+  scale: var(--enter-scale);
+}
+@starting-style {
+  [data-koru-dialog][data-state="open"] {
+    opacity: 0;
+    scale: var(--enter-scale);
+  }
+}
+
+/* ─── Menu e popover (receita 4.8, MOV-02): transição, não keyframes.
+   Cresce do gatilho (0.96 → 1) em 200ms e sai em 150ms; fechado no meio
+   da abertura, volta do ponto atual. `koru-espera` segura a desmontagem do
+   Radix (Presence). Uso: data-koru-menu no Content do DropdownMenu ou do
+   Popover. Sob reduced-motion, só o fade. ─── */
+[data-koru-menu] {
+  transform-origin: var(
+    --radix-dropdown-menu-content-transform-origin,
+    var(--radix-popover-content-transform-origin, top right)
+  );
+  transition-property: opacity, scale;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-out);
+}
+[data-koru-menu][data-state="closed"] {
+  opacity: 0;
+  scale: var(--enter-scale);
+  transition-duration: var(--duration-fast);
+  animation: koru-espera var(--duration-fast) both;
+  pointer-events: none;
+}
+@starting-style {
+  [data-koru-menu][data-state="open"] {
+    opacity: 0;
+    scale: var(--enter-scale);
+  }
+}
+
+/* ─── Acordeão (receita 4.4, MOV-02): transição de altura até `auto`
+   (interpolate-size), não keyframes. Interrompido no meio, volta do ponto
+   onde está, sem salto. Abre em 200ms --ease-in-out e fecha em 150ms
+   --ease-out. O Radix zera a duração inline para medir; o !important
+   segura a duração (só depois do 1º quadro, `data-pronto`, para o item que
+   já nasce aberto não crescer no carregamento). `koru-espera` segura a
+   desmontagem até o fim da saída. Sem interpolate-size (Safari, Firefox),
+   a altura troca direto e só a opacidade anima. ─── */
+[data-slot="accordion-content"] {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+}
+[data-slot="accordion-content"][data-pronto] {
+  transition-property: height, opacity;
+  transition-duration: var(--duration-base) !important;
+  transition-timing-function: var(--ease-in-out), var(--ease-out);
+}
+[data-slot="accordion-content"][data-state="closed"] {
+  height: 0;
+  opacity: 0;
+  animation: koru-espera var(--duration-fast) both;
+}
+[data-slot="accordion-content"][data-pronto][data-state="closed"] {
+  transition-duration: var(--duration-fast) !important;
+  transition-timing-function: var(--ease-out);
+}
+@starting-style {
+  [data-slot="accordion-content"][data-pronto][data-state="open"] {
+    height: 0;
+    opacity: 0;
+  }
+}
+
+/* ─── Toast (Sonner, receita 4.5, MOV-01): o Sonner traz 400ms ease em
+   transform, opacidade e altura, e 400ms nos botões. Aqui só opacidade e
+   transformação, 300ms --ease-out na entrada e 200ms na saída; botões em
+   150ms (cor em ease, press em ease-out). O CSS do Sonner entra depois
+   do nosso: o seletor duplo ganha na especificidade. ─── */
+[data-sonner-toaster] [data-sonner-toast] {
+  transition-property: opacity, transform, translate, scale !important;
+  transition-duration: var(--duration-slow) !important;
+  transition-timing-function: var(--ease-out) !important;
+}
+[data-sonner-toaster] [data-sonner-toast][data-removed="true"] {
+  transition-duration: var(--duration-base) !important;
+}
+[data-sonner-toaster] [data-sonner-toast][data-swiping="true"] {
+  transition: none !important;
+}
+[data-sonner-toaster] [data-sonner-toast] > * {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+[data-sonner-toaster] [data-sonner-toast] button {
+  transition-property: opacity, scale, background-color, color, border-color !important;
+  transition-duration: var(--duration-fast) !important;
+  transition-timing-function: var(--ease-suave), var(--ease-out), var(--ease-suave), var(--ease-suave), var(--ease-suave) !important;
+}
+
+/* ─── Movimento reduzido (MOV-03, A11Y-08): menos e mais suave, não zero.
+   Nada se desloca, escala ou gira; opacidade e cor continuam, em 150ms.
+   Toda animação roda em 150ms (não 0ms: os fades de keyframes, como
+   koru-page-in e o fade do menu do admin, continuam visíveis); as que
+   movem ou repetem saem pelo nome (giro, pulso). ─── */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
@@ -414,28 +755,61 @@
   *,
   ::before,
   ::after {
-    animation-duration: 0ms !important;
+    animation-duration: var(--duration-fast) !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0ms !important;
+    transition-property: opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke !important;
+    transition-duration: var(--duration-fast) !important;
+    transition-timing-function: var(--ease-suave) !important;
     scroll-behavior: auto !important;
   }
-  .fade-safe,
-  [data-koru-overlay],
-  [data-koru-dialog],
+  /* Press e subida de botão: nada encolhe nem sobe. */
+  .press,
+  .press-grande,
+  [data-slot="button"],
+  [data-slot="floating-button"] {
+    scale: none !important;
+    translate: none !important;
+  }
+  /* Sheet e diálogo viram fade de 150ms, sem deslizar nem escalar. */
   [data-koru-sheet] {
-    transition-property: opacity !important;
-    transition-duration: var(--duration-fast) !important;
+    translate: none !important;
   }
-  [data-koru-overlay][data-state],
-  [data-koru-dialog][data-state],
-  [data-koru-sheet][data-state] {
-    animation-name: koru-fade-in !important;
-    animation-duration: var(--duration-fast) !important;
+  [data-koru-dialog],
+  [data-koru-menu] {
+    scale: none !important;
   }
+  [data-koru-sheet][data-state="closed"] {
+    opacity: 0;
+  }
+  @starting-style {
+    [data-koru-sheet][data-state="open"] {
+      opacity: 0;
+    }
+  }
+  /* A animação muda segura a desmontagem até o fade acabar. */
   [data-koru-overlay][data-state="closed"],
   [data-koru-dialog][data-state="closed"],
   [data-koru-sheet][data-state="closed"] {
-    animation-name: koru-fade-out !important;
+    animation-duration: var(--duration-fast) !important;
+  }
+  /* Giro e pulso contínuo param (o esqueleto fica parado, sem piscar). */
+  .animate-spin,
+  .animate-pulse,
+  .animate-pulso {
+    animation-name: none !important;
+  }
+  /* Acordeão: a altura troca direto (o `*` acima só deixa opacidade);
+     o conteúdo aparece e some em fade de 150ms. */
+  [data-slot="accordion-content"][data-pronto],
+  [data-slot="accordion-content"][data-pronto][data-state="closed"] {
+    transition-duration: var(--duration-fast) !important;
+  }
+  /* Toast: só fade de 150ms. A posição troca direto (sem deslizar), mas
+     continua existindo: é ela que empilha e abre a pilha no hover. */
+  [data-sonner-toaster] [data-sonner-toast] {
+    transition-property: opacity !important;
+    transition-duration: var(--duration-fast) !important;
+    transition-timing-function: var(--ease-suave) !important;
   }
 }
 

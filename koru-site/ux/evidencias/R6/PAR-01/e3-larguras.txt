@@ -1,0 +1,26 @@
+320 / excesso horizontal 0
+320 /perguntas-ao-mundo excesso horizontal 0
+320 /entrar excesso horizontal 0
+320 /rota-que-nao-existe excesso horizontal 0
+320 /manutencao excesso horizontal 0
+390 / excesso horizontal 0
+390 /perguntas-ao-mundo excesso horizontal 0
+390 /entrar excesso horizontal 0
+390 /rota-que-nao-existe excesso horizontal 0
+390 /manutencao excesso horizontal 0
+768 / excesso horizontal 0
+768 /perguntas-ao-mundo excesso horizontal 0
+768 /entrar excesso horizontal 0
+768 /rota-que-nao-existe excesso horizontal 0
+768 /manutencao excesso horizontal 0
+1024 / excesso horizontal 0
+1024 /perguntas-ao-mundo excesso horizontal 0
+1024 /entrar excesso horizontal 0
+1024 /rota-que-nao-existe excesso horizontal 0
+1024 /manutencao excesso horizontal 0
+1440 / excesso horizontal 0
+1440 /perguntas-ao-mundo excesso horizontal 0
+1440 /entrar excesso horizontal 0
+1440 /rota-que-nao-existe excesso horizontal 0
+1440 /manutencao excesso horizontal 0
+falhas 0

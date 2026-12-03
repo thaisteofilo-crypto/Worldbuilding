@@ -1,0 +1,28 @@
+Medido em next dev offline (KORU_OFFLINE=1), 2026-11-04T06:23:11.529Z
+[390] texto novo criado em http://localhost:3200/admin/texto/contos/revisor-390-2; estado na barra: ["Estado:\nRascunho"]
+[390] rascunhos 2, no ar 34
+[390] botões por linha: max 1, min 1, linhas 36
+[390] alvo /admin/texto/contos/revisor-390 "Revisor 390"
+[390] itens do menu da linha (rascunho): ["Publicar agora","Agendar","Abrir o texto","Arquivar"]
+[390] T16 linha: 2 toques, alertdialog 0, toast []
+[390] T18 sem botão Desfazer
+[390] após desfazer, alvo em rascunhos: false
+[390] Publicar pela linha | lenta | indicador<=100ms: false | toast ["Publicado. Desfazer"]
+[390] barra editor: []
+[390] botão Publicar em x=266 y=777 (viewport 390x844)
+[390] ERRO em T16 documento: locator.click: Timeout 60000ms exceeded.
+[390] autosave: "Salvo" em 357ms após parar de digitar; textos de estado ["Salvo"]
+[390] autosave falha: estado ["Salvo"] toasts []
+[390] barra publicar no rodapé: y=770..832
+[390] T17: 4 toques (com "Outro dia"; datetime-local presente: 1), sugestões ["Amanhã, 9h","Sábado, 9h","Outro dia"], toast ["Agendado para amanhã às 9h. Desfazer"]
+[390] desfazer agendamento -> ["Desfeito."]
+[390] Novo texto (criar) | lenta | indicador<=100ms: true | 2o clique gerou req: 0 | toasts: [] | ainda ocupado: ["Criar rascunho"] | 4901ms
+[390] Novo texto (criar) | falha | indicador<=100ms: true | 2o clique gerou req: null | toasts: [] | ainda ocupado: ["Criar rascunho"] | 2679ms
+[390] validação no blur (novo texto): true | Escreva um título para começar.
+[390] ERRO em Trocar capa lenta: page.evaluate: Execution context was destroyed, most likely because of a navigation
+[390] Trocar capa | falha | indicador<=100ms: false | 2o clique gerou req: null | toasts: ["Failed to fetch"] | ainda ocupado: [] | 2675ms
+[390] ERRO em T21 capa: locator.click: Timeout 60000ms exceeded.
+[390] ERRO em T21 personagem: locator.click: Timeout 60000ms exceeded.
+[390] ERRO em T21 banner/home: locator.click: Timeout 60000ms exceeded.
+[390] Aprovar/ocultar conversa | lenta | indicador<=100ms: true | 2o clique gerou req: 0 | toasts: [] | ainda ocupado: ["Aprovar"] | 5630ms
+[390] Aprovar/ocultar conversa | falha | indicador<=100ms: false | 2o clique gerou req: null | toasts: ["Failed to fetch Tentar de novo"] | ainda ocupado: [] | 2674ms

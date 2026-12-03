@@ -1,0 +1,303 @@
+{
+ "tab-390/": {
+  "n": 61,
+  "lista": [
+   "#conteudo",
+   "Menu",
+   "/",
+   "/entrar",
+   "/livro/01",
+   "/mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temiku",
+   "Obra anterior",
+   "Próxima obra",
+   "/mundo",
+   "/biblia/parte-00",
+   "/mundo#personagens",
+   "/livro/01",
+   "/biblia/manifesto",
+   "/biblia/parte-00",
+   "/biblia/parte-01",
+   "/biblia/parte-02",
+   "/biblia/parte-03",
+   "/biblia/parte-04",
+   "/biblia/parte-05",
+   "/biblia/parte-06",
+   "/biblia/parte-07",
+   "/biblia/parte-08",
+   "/biblia/glossario-de-koru",
+   "/biblia/glossario-de-lugares",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "/contos/amara",
+   "/contos/oruku",
+   "/contos/beku",
+   "/contos/obaru",
+   "/contos/kemdi",
+   "/contos/temi",
+   "/contos/orike",
+   "/contos/temiku",
+   "/contos/kairo",
+   "/livro/01",
+   "/livro/02",
+   "/livro/03",
+   "/livro/04",
+   "/livro/05",
+   "/livro/06",
+   "/livro/07",
+   "/livro/08",
+   "/livro/09",
+   "/livro/10",
+   "/livro/11",
+   "/livro/12",
+   "/livro/epilogo"
+  ]
+ },
+ "tab-390/mundo": {
+  "n": 21,
+  "lista": [
+   "#conteudo",
+   "Menu",
+   "/",
+   "/entrar",
+   "",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "/biblia/parte-06",
+   "Ver as partes da Bíb",
+   "/livro/01",
+   "/contos/amara",
+   "/perguntas-ao-mundo",
+   "Sumário",
+   "/"
+  ]
+ },
+ "glossario-390": [
+  {
+   "termo": "Rimba Ngozi",
+   "navegou": false,
+   "d": {
+    "h": 198,
+    "frac": 0.23,
+    "modal": "true",
+    "nome": "Rimba Ngozi",
+    "foco": true,
+    "link": [
+     "Ver no glossário->/biblia/glossario-de-koru#o-z"
+    ],
+    "raio": "24px"
+   },
+   "focoVolta": "Rimba Ngozi",
+   "fechou": true
+  },
+  {
+   "termo": "Ariku",
+   "navegou": false,
+   "d": {
+    "h": 198,
+    "frac": 0.23,
+    "modal": "true",
+    "nome": "Ariku",
+    "foco": true,
+    "link": [
+     "Ver no glossário->/biblia/glossario-de-koru#a-c"
+    ],
+    "raio": "24px"
+   },
+   "focoVolta": "Ariku",
+   "fechou": true
+  },
+  {
+   "termo": "Amara",
+   "navegou": false,
+   "d": {
+    "h": 199,
+    "frac": 0.24,
+    "modal": "true",
+    "nome": "Amara",
+    "foco": true,
+    "link": [
+     "Ver a ficha->/personagens/amara?de=%2Fcontos%2Famara"
+    ],
+    "raio": "24px"
+   },
+   "focoVolta": "Amara",
+   "fechou": true
+  },
+  {
+   "termo": "Bomi Veh",
+   "navegou": false,
+   "d": {
+    "h": 225,
+    "frac": 0.27,
+    "modal": "true",
+    "nome": "Bomi Veh",
+    "foco": true,
+    "link": [
+     "Ver no glossário->/biblia/glossario-de-koru#a-c"
+    ],
+    "raio": "24px"
+   },
+   "focoVolta": "Bomi Veh",
+   "fechou": true
+  },
+  {
+   "termo": "Oru",
+   "navegou": false,
+   "d": {
+    "h": 171,
+    "frac": 0.2,
+    "modal": "true",
+    "nome": "Oru",
+    "foco": true,
+    "link": [
+     "Ver no glossário->/biblia/glossario-de-koru#o-z"
+    ],
+    "raio": "24px"
+   },
+   "focoVolta": "Oru",
+   "fechou": true
+  }
+ ],
+ "mun01-texto-390": {
+  "toques": 2,
+  "destino": "/personagens/amara?de=%2Fcontos%2Famara",
+  "hrefConto": "/contos/amara",
+  "p0": 1,
+  "p1": 1,
+  "desvio": 0
+ },
+ "mun01-home-390": {
+  "toques": 2,
+  "ok": true
+ },
+ "busca-390": "erro locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=option]:visible').first()\u001b[22m\n",
+ "livro01-hs-390": {
+  "hs": [],
+  "sum": [
+   "#conteudo:I · O que ela é",
+   "/livro/02:II · Manhãs",
+   "/livro/03:III · A cidade",
+   "/livro/04:IV · A mentira silen",
+   "/livro/05:V · Entre o lilás e ",
+   "/livro/06:VI · O que a florest",
+   "/livro/07:VII · O projeto do f",
+   "/livro/08:VIII · A chuva",
+   "/livro/09:IX · O limiar como m",
+   "/livro/10:X · A noite antes"
+  ]
+ },
+ "tab-1440/": {
+  "n": 26,
+  "lista": [
+   "#conteudo",
+   "/",
+   "/mundo",
+   "/contos/amara",
+   "/livro/01",
+   "Buscar",
+   "/entrar",
+   "/livro/01",
+   "/mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temiku",
+   "Obra anterior",
+   "Próxima obra",
+   "/mundo",
+   "/biblia/parte-00",
+   "/mundo#personagens",
+   "/livro/01",
+   "/biblia/manifesto",
+   "/personagens/temiku",
+   "/contos/amara",
+   "/livro/01",
+   "/",
+   ""
+  ]
+ },
+ "tab-1440/mundo": {
+  "n": 31,
+  "lista": [
+   "#conteudo",
+   "/",
+   "/mundo",
+   "/contos/amara",
+   "/livro/01",
+   "Buscar",
+   "/entrar",
+   "",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "/biblia/parte-06",
+   "Ver as partes da Bíb",
+   "A− diminuir o texto",
+   "A+ aumentar o texto",
+   "Mais opções da leitura",
+   "#personagens",
+   "#por-onde-comecar",
+   "#regras",
+   "#biblia",
+   "/livro/01",
+   "/contos/amara",
+   "/perguntas-ao-mundo",
+   "/",
+   ""
+  ]
+ },
+ "glossario-1440": [
+  "erro locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog]').la",
+  "erro locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog]').la",
+  "erro locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog]').la",
+  "erro locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog]').la",
+  "erro locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog]').la"
+ ],
+ "mun01-texto-1440": "erro page.waitForURL: Timeout 150000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"htt",
+ "mun01-home-1440": {
+  "toques": 2,
+  "ok": true
+ },
+ "busca-1440": "erro locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=combobox]:visible').first()\u001b[22m\n\u001b[2m    - waiting for \"http://localhost:32",
+ "livro01-hs-1440": {
+  "hs": [],
+  "sum": [
+   "#conteudo:I · O que ela é",
+   "/livro/02:II · Manhãs",
+   "/livro/03:III · A cidade",
+   "/livro/04:IV · A mentira silen",
+   "/livro/05:V · Entre o lilás e ",
+   "/livro/06:VI · O que a florest",
+   "/livro/07:VII · O projeto do f",
+   "/livro/08:VIII · A chuva",
+   "/livro/09:IX · O limiar como m",
+   "/livro/10:X · A noite antes"
+  ]
+ }
+}

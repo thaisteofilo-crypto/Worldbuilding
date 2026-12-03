@@ -8,7 +8,8 @@
  * frase, capa, link). Editar a frase é opcional (0 campos obrigatórios).
  * 1 toque baixa um formato; 1 toque baixa os três (no computador) ou
  * compartilha os três pela Web Share API (no celular). "Copiar link" leva o
- * link com UTM e o texto alternativo sugerido juntos.
+ * link com UTM e o texto alternativo sugerido juntos; "Rede do link" escolhe
+ * a rede marcada no link (R6: antes saía sempre instagram).
  */
 
 import * as React from "react"
@@ -18,6 +19,7 @@ import { DownloadSimpleIcon, ExportIcon, LinkSimpleIcon } from "@phosphor-icons/
 import type { Obra } from "@/lib/contracts"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
+import { Segmented } from "@/components/ui/segmented"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { Textarea } from "@/components/ui/textarea"
 import { toast } from "@/components/ui/toast"
@@ -31,7 +33,8 @@ import {
   pecaBase,
   type FormatoPeca,
 } from "@/lib/social/peca"
-import { linkComUtm } from "@/lib/social/utm"
+import { linkComUtm, NOME_REDE, type RedeSocial } from "@/lib/social/utm"
+import { enderecoCurto } from "@/components/social/peca-instagram"
 import { cn } from "@/lib/utils"
 
 interface GerarPostProps {
@@ -76,6 +79,21 @@ function podeCompartilharArquivos(): boolean {
 
 const nada = () => () => {}
 
+/* Para que serve cada tamanho, dito na prévia e no botão (HEU-14). */
+const USO: Record<FormatoPeca, string> = {
+  feed: "post do perfil",
+  story: "tela cheia, em pé",
+  og: "prévia ao colar o link numa conversa",
+}
+
+/* Rede onde o link vai ser colado: marca o utm_source (antes era sempre instagram). */
+const REDES = [
+  { value: "instagram", label: "Instagram" },
+  { value: "whatsapp", label: "WhatsApp" },
+  { value: "threads", label: "Threads" },
+  { value: "x", label: "X (Twitter)" },
+] as const satisfies readonly { value: RedeSocial; label: string }[]
+
 /* ─── Arquivos ─────────────────────────────────────────────────────── */
 
 async function baixarBlob(url: string): Promise<Blob> {
@@ -105,6 +123,7 @@ export function GerarPost({ obra }: GerarPostProps) {
   const [frase, setFrase] = React.useState<string | null>(null)
   /** Frase que as imagens usam (com atraso de digitação). */
   const [fraseImagem, setFraseImagem] = React.useState<string | null>(null)
+  const [rede, setRede] = React.useState<RedeSocial>("instagram")
 
   const celular = useMidia("(pointer: coarse)")
   const larga = useMidia("(min-width: 768px)")
@@ -147,7 +166,7 @@ export function GerarPost({ obra }: GerarPostProps) {
   const peca = { ...base, titulo: dados?.titulo ?? base.titulo }
   const alt = altSugerido(peca, fraseAtual)
   // utm_content = "post" completa o UTM (o painel "De onde vieram" agrupa por campaign)
-  const link = linkComUtm(base.href, base.chave, { conteudo: "post" })
+  const link = linkComUtm(base.href, base.chave, { origem: rede, conteudo: "post" })
 
   async function baixar(formatos: readonly FormatoPeca[]) {
     try {
@@ -180,7 +199,7 @@ export function GerarPost({ obra }: GerarPostProps) {
     const texto = `${link}\n\nTexto alternativo: ${alt}`
     try {
       await navigator.clipboard.writeText(texto)
-      toast.sucesso("Link e texto alternativo copiados.")
+      toast.sucesso(`Link para ${NOME_REDE[rede]} e texto alternativo copiados.`)
     } catch {
       toast.erro("Não deu para copiar. Selecione o link abaixo e copie.")
     }
@@ -228,9 +247,13 @@ export function GerarPost({ obra }: GerarPostProps) {
             aria-describedby="gerar-post-frase-dica"
             onChange={(e) => setFrase(e.target.value)}
           />
-          <p id="gerar-post-frase-dica" className="text-caption">
+          <p id="gerar-post-frase-dica" className="text-ui text-ink-muted">
             Já vem do texto. Apague para a peça sair sem frase.
           </p>
+        </div>
+
+        <div className="px-[18px]">
+          <Segmented label="Rede do link" mostrarRotulo options={REDES} value={rede} onValueChange={setRede} />
         </div>
 
         <div className="flex flex-col gap-2.5 px-[18px] sm:flex-row">
@@ -247,17 +270,20 @@ export function GerarPost({ obra }: GerarPostProps) {
           )}
           <Button variant="secundaria" className="sm:flex-1" onClick={copiarLink}>
             <LinkSimpleIcon aria-hidden="true" />
-            Copiar link
+            Copiar link para {NOME_REDE[rede]}
           </Button>
         </div>
 
-        <dl className="flex flex-col gap-2 border-t border-ink px-[18px] pt-3 text-caption">
+        <dl className="flex max-w-[60ch] flex-col gap-2 border-t border-ink px-[18px] pt-3 text-ui">
           <div className="flex flex-col gap-0.5">
-            <dt className="font-semibold uppercase tracking-[0.1em]">Link</dt>
-            <dd className="select-all break-all font-mono">{link}</dd>
+            <dt className="font-semibold">Link</dt>
+            <dd>
+              {enderecoCurto(link)}, com uma etiqueta invisível para a leitora que diz “veio do {NOME_REDE[rede]}”: é ela
+              que faz a visita aparecer em Leitoras.
+            </dd>
           </div>
           <div className="flex flex-col gap-0.5">
-            <dt className="font-semibold uppercase tracking-[0.1em]">Texto alternativo</dt>
+            <dt className="font-semibold">Texto alternativo (descrição da imagem para quem não vê)</dt>
             <dd className="select-all">{alt}</dd>
           </div>
         </dl>
@@ -300,14 +326,17 @@ function Previa({ formato, src, onBaixar }: { formato: FormatoPeca; src: string;
             onError={() => setEstado("erro")}
           />
           {estado === "erro" && (
-            <p role="alert" className="absolute inset-0 flex items-center bg-mist-100 p-3 text-caption">
+            <p role="alert" className="absolute inset-0 flex items-center bg-mist-100 p-3 text-ui">
               Não deu para gerar esta peça. Feche e abra de novo.
             </p>
           )}
         </div>
-        <figcaption className="text-ui font-semibold uppercase tracking-[0.1em]">{nome}</figcaption>
+        <figcaption className="flex max-w-[14rem] flex-col text-ui">
+          <span className="font-semibold">{nome}</span>
+          <span className="text-ink-muted">{USO[formato]}</span>
+        </figcaption>
       </figure>
-      <Button variant="secundaria" size="compacto" onClick={onBaixar} aria-label={`Baixar ${nome}`}>
+      <Button variant="secundaria" size="compacto" onClick={onBaixar} aria-label={`Baixar ${nome} (${USO[formato]})`}>
         <DownloadSimpleIcon aria-hidden="true" />
         Baixar
       </Button>

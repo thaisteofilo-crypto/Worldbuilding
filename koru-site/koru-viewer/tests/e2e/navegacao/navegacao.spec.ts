@@ -11,13 +11,14 @@ import { esperarSemViolacoes } from "../_helpers/axe"
 const mobile = (page: Page) => (page.viewportSize()?.width ?? 1440) < 768
 
 test.describe("NAV-01 · cabeçalho, menu e rotas internas", () => {
-  test("cabeçalho padrão: ≤ 3 portas, 1 ação de conta, aria-current, sem itálico", async ({ page }) => {
+  test("cabeçalho padrão: portas na ordem Bíblia → Contos → Livro (+ Perguntas), 1 ação de conta, aria-current, sem itálico", async ({ page }) => {
     await page.goto("/mundo")
     const header = page.locator("header[data-slot=site-header]")
     await expect(header).toHaveAttribute("data-modo", "padrao")
     if (!mobile(page)) {
       const portas = header.getByRole("navigation", { name: "Principal" }).getByRole("link")
-      await expect(portas).toHaveText(["Bíblia", "Contos", "Livro"])
+      // R6 (FLX-01, PAR-01 T8): ordem de lançamento e "Perguntas" por último; ≤ 7 itens (PAR-06).
+      await expect(portas).toHaveText(["Bíblia", "Contos", "Livro", "Perguntas"])
       // /mundo é a entrada da Bíblia: a porta "Bíblia" fica marcada.
       await expect(header.locator("[aria-current=page]")).toHaveText("Bíblia")
     }
@@ -40,7 +41,7 @@ test.describe("NAV-01 · cabeçalho, menu e rotas internas", () => {
     await expect(header.getByRole("link", { name: "Entrar" })).toBeVisible()
   })
 
-  test("menu: diálogo escuro, 2 grupos, ≤ 9 itens, busca no topo, Esc devolve o foco", async ({ page }) => {
+  test("menu: diálogo escuro, 3 grupos rotulados, ≤ 7 itens, busca no topo, Esc devolve o foco", async ({ page }) => {
     // No desktop o menu só existe no cabeçalho compacto (leituras).
     await page.goto(mobile(page) ? "/mundo" : "/livro/01")
     // Com o diálogo aberto o cabeçalho fica inert: localizar por CSS.
@@ -50,13 +51,15 @@ test.describe("NAV-01 · cabeçalho, menu e rotas internas", () => {
     await expect(dialogo).toBeVisible()
     await expect(gatilho).toHaveAttribute("aria-expanded", "true")
     await expect(dialogo.getByRole("combobox")).toBeVisible()
-    await expect(dialogo.locator("nav [role=group]")).toHaveCount(2)
+    // R6 (HIE-02, PAR-06): Ler · Explorar · Conta, cada grupo com rótulo visível.
+    await expect(dialogo.locator("nav [role=group]")).toHaveCount(3)
+    await expect(dialogo.locator("nav [role=group] > p")).toHaveText(["Ler", "Explorar", "Conta"])
     const itens = dialogo.locator("nav a")
-    expect(await itens.count()).toBeLessThanOrEqual(9)
-    await expect(itens).toHaveText(["Bíblia", "Contos", "Livro", "Entrar"])
+    expect(await itens.count()).toBeLessThanOrEqual(7)
+    await expect(itens).toHaveText(["Bíblia", "Contos", "Livro", "Personagens", "Perguntas ao mundo", "Entrar"])
     await expect(dialogo.locator("[aria-current=page]")).toHaveText(mobile(page) ? "Bíblia" : "Livro")
-    // Fundo escuro do sheet (#1C1C1C) e sem itálico.
-    expect(await dialogo.evaluate((d) => getComputedStyle(d).backgroundColor)).toBe("rgb(28, 28, 28)")
+    // Fundo escuro do sheet (--color-ink-soft, paleta do calendário) e sem itálico.
+    expect(await dialogo.evaluate((d) => getComputedStyle(d).backgroundColor)).toBe("rgb(42, 36, 32)")
     expect(await dialogo.locator("a").evaluateAll((as) => as.some((a) => getComputedStyle(a).fontStyle === "italic"))).toBe(false)
     expect(await dialogo.evaluate((d) => d.contains(document.activeElement))).toBe(true)
     for (let i = 0; i < 20; i++) await page.keyboard.press("Tab")
@@ -167,7 +170,8 @@ test.describe("HEU-02 · telas globais", () => {
   test("manutenção abre sem banco e lista textos", async ({ page }) => {
     await page.goto("/manutencao")
     await expect(page.getByRole("heading", { level: 1 })).toContainText("manutenção")
-    expect(await page.locator("main ul a").count()).toBeGreaterThan(3)
+    // R6 (FLX-01, parcimônia): Bíblia, contos e livro, nessa ordem.
+    expect(await page.locator("main ul a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))).toEqual(["/biblia/manifesto", "/contos/amara", "/livro/01"])
   })
 })
 

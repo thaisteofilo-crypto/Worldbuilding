@@ -1,0 +1,26 @@
+{
+ "aaa": [],
+ "semJs": [
+  {
+   "r": "/livro/01",
+   "pars": 2,
+   "chars": 64
+  },
+  {
+   "r": "/contos/amara",
+   "pars": 3,
+   "chars": 108
+  },
+  {
+   "r": "/biblia/parte-01",
+   "pars": 2,
+   "chars": 21
+  }
+ ],
+ "opcoes": {
+  "el": "<a href=\"/admin/texto/contos/revisor-390-2?agendar=1\" role=\"menuitem\" class=\"flex min-h-11 w-full cursor-pointer select-",
+  "outline": "none 2px rgb(0, 0, 0)",
+  "bg": "rgb(237, 240, 233)",
+  "bs": "none"
+ }
+}

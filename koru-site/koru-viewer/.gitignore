@@ -50,3 +50,7 @@ next-env.d.ts
 /_*.mjs
 /tests/_*.mjs
 *.log
+
+# storybook
+/storybook-static
+*storybook.log

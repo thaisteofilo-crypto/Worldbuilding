@@ -1,48 +1,38 @@
-import { CheckCircleIcon, CircleIcon } from "@phosphor-icons/react/dist/ssr"
+import Link from "next/link"
+import { ArrowRightIcon } from "@phosphor-icons/react/dist/ssr"
 
-import type { PassoSite } from "@/app/admin/_lib/passos"
+import type { ProximoPasso as Passo } from "@/app/admin/_lib/passos"
+import { Button } from "@/components/ui/button"
 
 /*
- * "Seu site em 3 passos" (ADM-06): banco conectado, primeiro texto no ar,
- * primeiro áudio enviado. Calculado do estado real no servidor; some sozinho
- * quando os 3 estão feitos. Só texto (ADM-01): os caminhos já são a lista de
- * textos e a navegação, então o bloco não repete atalhos.
+ * Próximo passo do painel (R6: HIE-01, HIE-03, FLX-01). Uma faixa própria,
+ * logo abaixo do título: o rótulo "Próximo passo", o que fazer (16–20px,
+ * nada abaixo de 15px) e, quando há, a ação primária da tela (a única
+ * pílula preta do painel). Some quando não há nada a fazer.
  */
-export function SeuSiteEm3Passos({ passos }: { passos: PassoSite[] }) {
-  if (passos.every((p) => p.feito)) return null
-  const feitos = passos.filter((p) => p.feito).length
+export function ProximoPasso({ passo }: { passo: Passo | null }) {
+  if (!passo) return null
   return (
-    <section aria-labelledby="seu-site-3-passos" data-slot="seu-site-3-passos" className="rounded-sm border border-ink p-4">
-      <h2 id="seu-site-3-passos" className="text-ui font-bold uppercase tracking-[0.14em]">
-        Seu site em 3 passos
-      </h2>
-      <p className="mt-1 text-caption">
-        {feitos === 0 ? "Nenhum passo feito ainda." : feitos === 1 ? "Um passo feito." : "Falta um passo."} Este bloco some quando os três
-        estiverem prontos.
-      </p>
-      <ol className="mt-3 flex flex-col">
-        {passos.map((p) => (
-          <li
-            key={p.id}
-            data-passo={p.id}
-            data-feito={p.feito}
-            className="flex items-start gap-3 border-b border-ink py-2 last:border-b-0"
-          >
-            {p.feito ? (
-              <CheckCircleIcon size={20} weight="fill" className="mt-0.5 shrink-0 text-pinho" aria-hidden="true" />
-            ) : (
-              <CircleIcon size={20} className="mt-0.5 shrink-0" aria-hidden="true" />
-            )}
-            <span className="flex flex-col">
-              <span className="text-ui font-bold">
-                {p.rotulo}
-                <span className="sr-only">{p.feito ? " (feito)" : " (a fazer)"}</span>
-              </span>
-              <span className="text-caption">{p.ajuda}</span>
-            </span>
-          </li>
-        ))}
-      </ol>
+    <section
+      aria-labelledby="proximo-passo"
+      data-slot="proximo-passo"
+      className="flex flex-col gap-4 rounded-md border border-ink bg-mist-100 p-5 md:flex-row md:items-center md:gap-8 md:p-6"
+    >
+      <div className="flex min-w-0 flex-1 flex-col gap-1">
+        <p className="text-ui font-bold">Próximo passo</p>
+        <h2 id="proximo-passo" className="font-serif text-obra">
+          {passo.titulo}
+        </h2>
+        <p className="max-w-[56ch] text-ui">{passo.ajuda}</p>
+      </div>
+      {passo.acao && (
+        <Button asChild className="self-start md:self-center">
+          <Link href={passo.acao.href}>
+            {passo.acao.rotulo}
+            <ArrowRightIcon aria-hidden="true" />
+          </Link>
+        </Button>
+      )}
     </section>
   )
 }

@@ -1,0 +1,43 @@
+// UX-01: capturas e contagem na dobra, estados visitante nova e leitora que já leu o Mundo.
+import { chromium } from "@playwright/test"
+import { writeFileSync, mkdirSync } from "node:fs"
+const EV = "../ux/evidencias/UX-01"
+mkdirSync(EV, { recursive: true })
+const ROTAS = ["/", "/livro/01", "/contos/amara", "/biblia/parte-01", "/mundo", "/personagens/temiku", "/perguntas-ao-mundo", "/entrar", "/manutencao", "/nao-existe",
+  "/admin", "/admin/texto/novo", "/admin/texto/livro/01", "/admin/leitoras", "/admin/arquivo", "/admin/arquivo/banners", "/admin/arquivo/conversas", "/admin/arquivo/cadastros", "/admin/arquivo/configuracoes", "/admin/arquivo/imagens"]
+const browser = await chromium.launch()
+const out = []
+for (const [W, H] of [[390, 844], [1440, 900]]) {
+  for (const estado of ["nova", "leu-mundo"]) {
+    const ctx = await browser.newContext({ viewport: { width: W, height: H } })
+    if (estado === "leu-mundo") await ctx.addInitScript(() => { try { localStorage.setItem("koru:mundo:visto", "1"); localStorage.setItem("koru:leitura:v1", JSON.stringify({ "livro/01": { p: 0.4, t: Date.now() } })) } catch {} })
+    const page = await ctx.newPage()
+    for (const r of ROTAS) {
+      if (estado === "leu-mundo" && r.startsWith("/admin")) continue
+      try {
+        for (let k = 0; ; k++) { try { await page.goto("http://localhost:3200" + r, { waitUntil: "load", timeout: 180000 }); break } catch (e) { if (k > 30 || !/REFUSED|RESET/.test(e.message)) throw e; await new Promise((ok) => setTimeout(ok, 15000)) } }; await page.waitForTimeout(1500)
+        const m = await page.evaluate(() => {
+          const vis = (e) => { const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0 && b.top < innerHeight && b.bottom > 0 && e.checkVisibility({ checkOpacity: true }) && e.getRootNode() === document }
+          const ctrls = [...document.querySelectorAll("button,[role=button],a[data-slot=button],input,select,textarea,[role=tab],[role=radio]")].filter(vis)
+          const main = document.querySelector("main") || document.body
+          const ctrlsMain = ctrls.filter((e) => main.contains(e))
+          const pretas = ctrls.filter((e) => getComputedStyle(e).backgroundColor === "rgb(0, 0, 0)").map((e) => (e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 30))
+          const links = [...document.querySelectorAll("a")].filter(vis).filter((e) => getComputedStyle(e).backgroundColor === "rgb(0, 0, 0)").map((e) => (e.textContent || "").trim().slice(0, 30))
+          const nums = []
+          const w = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
+          while (w.nextNode()) { const n = w.currentNode, p = n.parentElement; if (!p || !/\d/.test(n.textContent) || p.closest("script,style,svg")) continue; if (!p.checkVisibility()) continue; const b = p.getBoundingClientRect(); if (b.top < innerHeight && b.bottom > 0 && b.width > 0) nums.push(n.textContent.trim().slice(0, 24)) }
+          const destr = [...document.querySelectorAll("button,a,[role=menuitem]")].filter((e) => e.checkVisibility() && /excluir|apagar|remover|deletar|arquivar|descartar/i.test((e.textContent || "") + (e.getAttribute("aria-label") || ""))).map((e) => (e.textContent || e.getAttribute("aria-label")).trim().slice(0, 30))
+          const dica = document.querySelector("[data-slot=dica-mundo]")
+          return { controles: ctrls.length, controlesMain: ctrlsMain.length, pretas: [...new Set([...pretas, ...links])], numeros: nums, destrutivas: destr, dicaMundoVisivel: dica ? dica.checkVisibility() : null, rotulos: ctrls.map((e) => (e.getAttribute("aria-label") || e.textContent || e.getAttribute("placeholder") || e.tagName).trim().slice(0, 22)) }
+        })
+        const nomeArq = `2026-11-03-r1-${estado}-${W}${r.replace(/\//g, "_") || "_home"}.png`
+        await page.screenshot({ path: `${EV}/${nomeArq}` })
+        out.push({ rota: r, W, estado, ...m, captura: nomeArq })
+        console.log(W, estado, r, "ctrl", m.controles, "main", m.controlesMain, "pretas", JSON.stringify(m.pretas), "nums", m.numeros.length, "destr", m.destrutivas.length, "dica", m.dicaMundoVisivel)
+      } catch (e) { out.push({ rota: r, W, estado, erro: String(e.message).slice(0, 120) }); console.log(W, estado, r, "ERRO", String(e.message).slice(0, 80)) }
+    }
+    await ctx.close()
+  }
+}
+await browser.close()
+writeFileSync(`${EV}/2026-11-03-r1-contagem.json`, JSON.stringify(out, null, 1))

@@ -53,3 +53,39 @@ export function sugestaoAgendamento(minutos = 60): string {
   const d = new Date(Date.now() + minutos * 60_000 - 3 * 3_600_000)
   return d.toISOString().slice(0, 16)
 }
+
+/** Dia (AAAA-MM-DD) de um instante no fuso de São Paulo. */
+function diaSaoPaulo(d: Date): string {
+  return new Date(d.getTime() - 3 * 3_600_000).toISOString().slice(0, 10)
+}
+
+/**
+ * Rótulo humano de agendamento (ADM-02): "hoje às 18h", "amanhã às 9h",
+ * "sábado, 8 de nov., às 9h". Sempre no horário de Brasília.
+ */
+export function quandoHumano(iso: string | null | undefined, agora = new Date()): string {
+  if (!iso) return ""
+  const d = new Date(iso)
+  if (Number.isNaN(d.getTime())) return ""
+  const hora = d.toLocaleTimeString("pt-BR", { timeZone: FUSO, hour: "numeric", minute: "2-digit" })
+  const h = hora.endsWith(":00") ? `${hora.slice(0, -3)}h` : hora.replace(":", "h")
+  const dia = diaSaoPaulo(d)
+  if (dia === diaSaoPaulo(agora)) return `hoje às ${h}`
+  if (dia === diaSaoPaulo(new Date(agora.getTime() + 86_400_000))) return `amanhã às ${h}`
+  const data = d.toLocaleDateString("pt-BR", { timeZone: FUSO, weekday: "long", day: "numeric", month: "short" })
+  return `${data}, às ${h}`
+}
+
+/** Sugestões de um toque para agendar: amanhã às 9h e o próximo sábado às 9h. */
+export function sugestoesAgendamento(agora = new Date()): { rotulo: string; valor: string }[] {
+  const hoje = diaSaoPaulo(agora)
+  const base = new Date(`${hoje}T09:00:00-03:00`)
+  const amanha = new Date(base.getTime() + 86_400_000)
+  const semana = base.getUTCDay() // 09:00 em SP = 12:00 UTC: mesmo dia
+  const ateSabado = ((6 - semana + 7) % 7) || 7
+  const sabado = new Date(base.getTime() + ateSabado * 86_400_000)
+  const paraCampo = (d: Date) => new Date(d.getTime() - 3 * 3_600_000).toISOString().slice(0, 16)
+  const lista = [{ rotulo: "Amanhã, 9h", valor: paraCampo(amanha) }]
+  if (ateSabado > 1) lista.push({ rotulo: "Sábado, 9h", valor: paraCampo(sabado) })
+  return lista
+}

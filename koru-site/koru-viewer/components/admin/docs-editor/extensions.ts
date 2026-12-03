@@ -79,9 +79,34 @@ const ParagrafoAlinhavel = Paragraph.extend({
   },
 })
 
+/*
+ * R6 (HIE-01): na página do texto o h1 é o título (o campo no alto). Os
+ * títulos do markdown descem um nível no DOM (# → h2, ## → h3…, até h6) e
+ * guardam o nível real em data-nivel; o markdown salvo não muda. O
+ * parseHTML lê data-nivel primeiro, então copiar e colar dentro do editor
+ * não troca o nível.
+ */
 const TituloAlinhavel = Heading.extend({
   addAttributes() {
     return { ...this.parent?.(), ...textAlignAttr }
+  },
+  parseHTML() {
+    const niveis = this.options.levels as number[]
+    return [
+      {
+        tag: 'h1, h2, h3, h4, h5, h6',
+        priority: 60,
+        getAttrs: (el: HTMLElement) => {
+          const n = Number(el.getAttribute('data-nivel'))
+          return niveis.includes(n) ? { level: n } : false
+        },
+      },
+      ...niveis.map((level) => ({ tag: `h${level}`, attrs: { level } })),
+    ]
+  },
+  renderHTML({ node, HTMLAttributes }) {
+    const nivel = Number(node.attrs.level ?? 1)
+    return [`h${Math.min(6, nivel + 1)}`, mergeAttributes(this.options.HTMLAttributes, HTMLAttributes, { 'data-nivel': String(nivel) }), 0]
   },
   renderMarkdown(node, h, ctx) {
     const a = node.attrs?.textAlign

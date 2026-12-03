@@ -7,14 +7,21 @@ import { countTaps } from "../_helpers/count-taps"
 
 /*
  * IDV-06 (admin): a autora troca a imagem de um espaço `slot-*` em ≤3 toques
- * a partir da ENTRADA do admin (/admin): porta Arquivo → "Trocar/Enviar
- * imagem" do espaço (Banners fica aberto na tela de Arquivo) → arquivo. E
- * edita o alt do espaço no mesmo cartão. Offline (KORU_OFFLINE=1,
+ * a partir da ENTRADA do admin (/admin): porta Arquivo → pílula "Trocar/Enviar
+ * imagem" do espaço (Banners fica aberto na tela de Arquivo desde 2026-11-04;
+ * /admin/arquivo/banners redireciona para /admin/arquivo#banners) → arquivo.
+ * E edita o alt do espaço no mesmo cartão, em "Descrição" (recolhida, UX-01). Offline (KORU_OFFLINE=1,
  * só em `next dev`): o admin abre sem sessão e grava só na memória, então
  * não precisa de usuário do Supabase.
  * Grava o resumo em ../ux/evidencias/IDV-06/<projeto>_admin-slot.json.
  * Rodar: E2E_BASE_URL=http://localhost:3200 npx playwright test slots-admin --project=chromium-390 --workers=1
  */
+
+/* A descrição fica recolhida em "Descrição" (UX-01): abre antes de editar o alt. */
+async function abrirDescricao(cartao: import("@playwright/test").Locator) {
+  const det = cartao.locator("details")
+  if (!(await det.evaluate((d) => (d as HTMLDetailsElement).open))) await cartao.locator("summary").click()
+}
 
 const PNG = Buffer.from(
   "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
@@ -51,6 +58,7 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
 
   const espacos = await page.locator('[data-slot="alt-slot"]').count()
   const campo = cartao.locator('[data-slot="alt-slot"]')
+  await abrirDescricao(cartao)
   await expect(campo).toBeVisible()
   // Valor novo a cada execução: o servidor de dev guarda o alt anterior na memória e,
   // sem mudança, o campo não salva (nem mostra "Descrição salva.").
@@ -59,14 +67,14 @@ test("IDV-06 troca do slot em ≤3 toques e alt editável", async ({ page }, inf
   await campo.press("Enter")
   await expect(page.getByText("Descrição salva.")).toBeVisible({ timeout: 60_000 })
   await page.reload({ timeout: 150_000 })
-  await expect(page.locator("li[data-banner='slot-livro'] [data-slot='alt-slot']")).toHaveValue(ALT, { timeout: 60_000 })
+  await expect(page.locator("li[data-banner='slot-livro'] [data-slot='alt-slot']")).toHaveValue(ALT, { timeout: 150_000 })
 
   const dir = path.resolve(__dirname, "../../../../ux/evidencias/IDV-06")
   fs.mkdirSync(dir, { recursive: true })
   await page.screenshot({ path: path.join(dir, `ciclo1-${info.project.name}_admin-banners.png`) })
   fs.writeFileSync(
     path.join(dir, `${info.project.name}_admin-slot.json`),
-    JSON.stringify({ quando: new Date().toISOString(), tela: "/admin → Arquivo (Banners abertos) → Trocar → arquivo", toques: total, espacosComAlt: espacos, altPersistido: true }, null, 2) + "\n"
+    JSON.stringify({ quando: new Date().toISOString(), tela: "/admin → Arquivo (Banners abertos) → pílula Trocar/Enviar imagem → arquivo", toques: total, espacosComAlt: espacos, altPersistido: true }, null, 2) + "\n"
   )
   expect(total).toBeLessThanOrEqual(3)
   expect(espacos).toBe(8)
@@ -95,6 +103,7 @@ test("IDV-06 a troca no admin aparece no site (slot-entrar), com alt e CLS 0", a
   })
   await expect(page.getByText("Banner trocado.")).toBeVisible({ timeout: 60_000 })
   const campo = cartao.locator('[data-slot="alt-slot"]')
+  await abrirDescricao(cartao)
   await campo.fill(ALT)
   await campo.press("Enter")
   await expect(page.getByText("Descrição salva.")).toBeVisible({ timeout: 60_000 })
@@ -211,6 +220,7 @@ test("IDV-06 por espaço: placeholder, toques da troca a partir da entrada, imag
     await expect(page.getByText("Banner trocado.").last()).toBeVisible({ timeout: 60_000 })
     const ALT = `Teste IDV-06 ${e.chave}`
     const campo = cartao.locator('[data-slot="alt-slot"]')
+    await abrirDescricao(cartao)
     await campo.fill(ALT)
     await campo.press("Enter")
     await expect(page.getByText("Descrição salva.").last()).toBeVisible({ timeout: 60_000 })

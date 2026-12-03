@@ -1,0 +1,1729 @@
+{
+ "rotas": [
+  {
+   "rota": "/",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/",
+   "axe": [],
+   "title": "Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Korú"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|sr-only"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 61,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 22,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/livro/01",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/livro/01",
+   "axe": [],
+   "title": "O que ela é, capítulo i · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O que ela é"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 29,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 29,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/livro/07",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/livro/07",
+   "axe": [],
+   "title": "O projeto do fim do luto, capítulo vii · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O projeto do fim do luto"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 34,
+    "pequenos": [],
+    "sobrepostos": [
+     [
+      "Orunjó",
+      "Onkweri"
+     ],
+     [
+      "Akwu",
+      "Sumário"
+     ],
+     [
+      "Chi-Oa",
+      "Jobi-Koro"
+     ],
+     [
+      "Mwanga-ji",
+      "Mwanga"
+     ]
+    ],
+    "nSobre": 4
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 34,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/livro/epilogo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/livro/epilogo",
+   "axe": [],
+   "title": "Epílogo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Epílogo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 19,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 19,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/contos/amara",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/contos/amara",
+   "axe": [],
+   "title": "Amara · Conto de Origem · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Amara"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 26,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 26,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/contos/kairo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/contos/kairo",
+   "axe": [],
+   "title": "Kairo · Conto de Origem · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Kairo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 25,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 25,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/biblia/parte-01",
+   "w": 390,
+   "url": "http://localhost:3200/biblia/parte-01",
+   "axe": [],
+   "title": "Física · A Natureza do Akwu · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Física · A Natureza do Akwu"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 39,
+    "pequenos": [
+     {
+      "t": "A",
+      "txt": "Parte 8, Era VI",
+      "w": 121,
+      "h": 22,
+      "cls": "underline decoration-1 underline-offset-[3px]"
+     },
+     {
+      "t": "A",
+      "txt": "Parte 5, Kairo",
+      "w": 116,
+      "h": 22,
+      "cls": "underline decoration-1 underline-offset-[3px]"
+     }
+    ],
+    "sobrepostos": [
+     [
+      "Ngurui",
+      "Sumário"
+     ],
+     [
+      "Ariku",
+      "Sumário"
+     ],
+     [
+      "Ariku",
+      "Ouvir Física · A Natureza"
+     ]
+    ],
+    "nSobre": 3
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 39,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/biblia/glossario-de-koru",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/biblia/glossario-de-koru",
+   "axe": [],
+   "title": "Glossário de Korú · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Glossário de Korú"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 70,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 45,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 5
+   }
+  },
+  {
+   "rota": "/mundo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/mundo",
+   "axe": [],
+   "title": "Mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "status|polite|sr-only",
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 21,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 21,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/personagens/temiku",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/personagens/temiku",
+   "axe": [],
+   "title": "Temiku · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Temiku"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 12,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 12,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/personagens/oruku",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/personagens/oruku",
+   "axe": [],
+   "title": "Oruku · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Oruku"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 11,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 11,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/perguntas-ao-mundo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/perguntas-ao-mundo",
+   "axe": [],
+   "title": "Perguntas ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Perguntas ao mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 10,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 10,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "w": 390,
+   "url": "http://localhost:3200/perguntas-ao-mundo/exemplo-luz",
+   "axe": [],
+   "title": "Uma pergunta ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Uma pergunta ao mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 6,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 6,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/entrar",
+   "w": 390,
+   "url": "http://localhost:3200/entrar",
+   "axe": [],
+   "title": "Entrar · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Entrar"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 11,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 11,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/manutencao",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/manutencao",
+   "axe": [
+    {
+     "id": "region",
+     "impact": "moderate",
+     "n": 1,
+     "alvo": [
+      ".h-\\[var\\(--header-h\\)\\]"
+     ]
+    }
+   ],
+   "title": "Em manutenção · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O Korú está em manutenção por alguns minutos."
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 12,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 12,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 0
+   }
+  },
+  {
+   "rota": "/nao-existe",
+   "w": 390,
+   "status": 404,
+   "url": "http://localhost:3200/nao-existe",
+   "axe": [],
+   "title": "Página não encontrada · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Este caminho não existe no Korú."
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 6,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 6,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin",
+   "w": 390,
+   "erro": "page.goto: net::ERR_ABORTED at http://localhost:3200/admin\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/texto/novo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/texto/novo",
+   "axe": [],
+   "title": "Novo texto · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Novo texto"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 11,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 9,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/texto/livro/01",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/texto/livro/01",
+   "axe": [],
+   "title": "O que ela é · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O que ela é"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|ml-auto text-ui",
+    "|polite|min-w-0 flex-1 truncate text-ui",
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 19,
+    "pequenos": [],
+    "sobrepostos": [
+     [
+      "Korú · início",
+      "Texto"
+     ],
+     [
+      "Início",
+      "Texto"
+     ],
+     [
+      "Leitoras",
+      "Texto"
+     ],
+     [
+      "Arquivo",
+      "Texto"
+     ],
+     [
+      "Início",
+      "Texto"
+     ],
+     [
+      "Texto",
+      "Texto"
+     ],
+     [
+      "Áudio",
+      "Texto"
+     ],
+     [
+      "Post",
+      "Texto"
+     ],
+     [
+      "",
+      "Texto"
+     ],
+     [
+      "Texto",
+      "Desfazer"
+     ]
+    ],
+    "nSobre": 17
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 19,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 2
+   }
+  },
+  {
+   "rota": "/admin/leitoras",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/leitoras",
+   "axe": [],
+   "title": "Leitoras · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Leitoras"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 13,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 11,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/leitoras/contos/amara?periodo=7d",
+   "w": 390,
+   "url": "http://localhost:3200/admin/leitoras/contos/amara?periodo=7d",
+   "axe": [],
+   "title": "Onde as leitoras param · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Amara · Conto de Origem"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 7,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 7,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/arquivo",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo",
+   "axe": [],
+   "title": "Arquivo · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Arquivo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 9,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 9,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/arquivo/imagens",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo/imagens",
+   "axe": [],
+   "title": "Imagens · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Imagens"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 42,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 42,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/arquivo/imagens/capa",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo/imagens",
+   "axe": [],
+   "title": "Imagens · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Imagens"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 42,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 42,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/arquivo/banners",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo/banners",
+   "axe": [],
+   "title": "Banners · Admin · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Banners"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 25,
+    "pequenos": [],
+    "sobrepostos": [],
+    "nSobre": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#admin-conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 25,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/admin/arquivo/home",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo/home",
+   "erro": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "rota": "/admin/arquivo/conversas",
+   "w": 390,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/admin/arquivo/conversas\" is interrupted by another navigation to \"http://localhost:3200/admin/arquivo/configuracoes?abrir=abertura\"\nCall log:\n\u001b[2m  - na"
+  },
+  {
+   "rota": "/admin/arquivo/cadastros",
+   "w": 390,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/admin/arquivo/cadastros\" is interrupted by another navigation to \"http://localhost:3200/admin/arquivo/conversas\"\nCall log:\n\u001b[2m  - navigating to \"http:/"
+  },
+  {
+   "rota": "/admin/arquivo/configuracoes",
+   "w": 390,
+   "erro": "page.goto: Timeout 240000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/configuracoes\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/biblia/parte-03",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/biblia/parte-03",
+   "axe": [],
+   "title": "Ecossistema · O Ciclo da Memória · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Ecossistema · O Ciclo da Memória"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 43,
+    "pequenos": [
+     {
+      "t": "A",
+      "txt": "Parte 5, Temiku",
+      "w": 133,
+      "h": 22,
+      "cls": "underline decoration-1 underline-offset-[3px]"
+     },
+     {
+      "t": "A",
+      "txt": "Parte 5, Personagens",
+      "w": 131,
+      "h": 16,
+      "cls": "underline decoration-1 underline-offset-[3px]"
+     }
+    ],
+    "sobrepostos": [
+     [
+      "Oru",
+      "Temu"
+     ],
+     [
+      "Oru",
+      "Sumário"
+     ],
+     [
+      "Temu",
+      "Sumário"
+     ],
+     [
+      "Temiku",
+      "Ima-Kwe"
+     ],
+     [
+      "Parte 8, Era V, evento 3",
+      "Parte 5, Temiku"
+     ],
+     [
+      "Amara",
+      "Oruku"
+     ]
+    ],
+    "nSobre": 6
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 43,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 6
+   }
+  },
+  {
+   "rota": "/contos/temiku",
+   "w": 390,
+   "status": 200,
+   "url": "http://localhost:3200/contos/temiku",
+   "axe": [],
+   "title": "Temiku · Conto de Origem · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Temiku"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "alvos": {
+    "total": 28,
+    "pequenos": [],
+    "sobrepostos": [
+     [
+      "Temu",
+      "Amara"
+     ],
+     [
+      "Akwu",
+      "Rimba Ngozi"
+     ]
+    ],
+    "nSobre": 2
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 28,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/",
+   "axe": [],
+   "title": "Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Korú"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|sr-only",
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 25,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/livro/01",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_ABORTED at http://localhost:3200/livro/01\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/livro/01\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/livro/07",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/livro/07",
+   "axe": [],
+   "title": "O projeto do fim do luto, capítulo vii · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O projeto do fim do luto"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 45,
+    "ruins": [],
+    "cobertosTotal": [
+     "I · O que ela é",
+     "II · Manhãs"
+    ],
+    "cobertosParcial": 2
+   }
+  },
+  {
+   "rota": "/livro/epilogo",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/livro/epilogo",
+   "axe": [],
+   "title": "Epílogo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Epílogo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 41,
+    "ruins": [],
+    "cobertosTotal": [
+     "I · O que ela é",
+     "II · Manhãs"
+    ],
+    "cobertosParcial": 2
+   }
+  },
+  {
+   "rota": "/contos/amara",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/contos/amara",
+   "axe": [],
+   "title": "Amara · Conto de Origem · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Amara"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 39,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/contos/kairo",
+   "w": 1440,
+   "url": "http://localhost:3200/contos/kairo",
+   "axe": [],
+   "title": "Kairo · Conto de Origem · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Kairo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 38,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/biblia/parte-01",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/biblia/parte-01",
+   "axe": [],
+   "title": "Física · A Natureza do Akwu · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Física · A Natureza do Akwu"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 45,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/biblia/glossario-de-koru",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/biblia/glossario-de-koru",
+   "axe": [],
+   "title": "Glossário de Korú · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Glossário de Korú"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 45,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 4
+   }
+  },
+  {
+   "rota": "/mundo",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/mundo",
+   "axe": [],
+   "title": "Mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "status|polite|sr-only",
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 30,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/personagens/temiku",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/personagens/temiku",
+   "axe": [],
+   "title": "Temiku · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Temiku"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 15,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/personagens/oruku",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/personagens/oruku",
+   "axe": [],
+   "title": "Oruku · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Oruku"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 14,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/perguntas-ao-mundo",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/perguntas-ao-mundo",
+   "axe": [],
+   "title": "Perguntas ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Perguntas ao mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 14,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/perguntas-ao-mundo/exemplo-luz",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/perguntas-ao-mundo/exemplo-luz",
+   "axe": [],
+   "title": "Uma pergunta ao mundo · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Uma pergunta ao mundo"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o texto",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 9,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/entrar",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/entrar",
+   "axe": [],
+   "title": "Entrar · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "Entrar"
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 14,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 1
+   }
+  },
+  {
+   "rota": "/manutencao",
+   "w": 1440,
+   "status": 200,
+   "url": "http://localhost:3200/manutencao",
+   "axe": [
+    {
+     "id": "region",
+     "impact": "moderate",
+     "n": 1,
+     "alvo": [
+      ".h-\\[var\\(--header-h\\)\\]"
+     ]
+    }
+   ],
+   "title": "Em manutenção · Korú",
+   "lang": "pt-BR",
+   "h1": [
+    "O Korú está em manutenção por alguns minutos."
+   ],
+   "saltos": 0,
+   "mains": 1,
+   "live": [
+    "|polite|"
+   ],
+   "clicaveisNaoFocaveis": [],
+   "camposPequenos": [],
+   "reduce": {
+    "anims": [],
+    "transicoesLongas": [],
+    "nLongas": 0,
+    "smooth": "auto",
+    "videos": 0
+   },
+   "skip": {
+    "primeiro": "Pular para o conteúdo",
+    "href": "#conteudo",
+    "ok": true
+   },
+   "foco": {
+    "n": 12,
+    "ruins": [],
+    "cobertosTotal": [],
+    "cobertosParcial": 0
+   }
+  },
+  {
+   "rota": "/nao-existe",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/nao-existe\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/nao-existe\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/texto/novo",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/texto/novo\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/texto/novo\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/texto/livro/01",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/texto/livro/01\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/texto/livro/01\", waiting until \"domcontentloaded\"\u001b[22m"
+  },
+  {
+   "rota": "/admin/leitoras",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/leitoras\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/leitoras\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/leitoras/contos/amara?periodo=7d",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/leitoras/contos/amara?periodo=7d\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/leitoras/contos/amara?periodo=7d\", w"
+  },
+  {
+   "rota": "/admin/arquivo",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/arquivo/imagens",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/imagens\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/imagens\", waiting until \"domcontentloaded\"\u001b[2"
+  },
+  {
+   "rota": "/admin/arquivo/imagens/capa",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/imagens/capa\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/imagens/capa\", waiting until \"domcontent"
+  },
+  {
+   "rota": "/admin/arquivo/banners",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/banners\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/banners\", waiting until \"domcontentloaded\"\u001b[2"
+  },
+  {
+   "rota": "/admin/arquivo/home",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/home\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/home\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/admin/arquivo/conversas",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/conversas\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/conversas\", waiting until \"domcontentloaded"
+  },
+  {
+   "rota": "/admin/arquivo/cadastros",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/cadastros\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/cadastros\", waiting until \"domcontentloaded"
+  },
+  {
+   "rota": "/admin/arquivo/configuracoes",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/admin/arquivo/configuracoes\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/admin/arquivo/configuracoes\", waiting until \"domconte"
+  },
+  {
+   "rota": "/biblia/parte-03",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/biblia/parte-03\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/biblia/parte-03\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+   "rota": "/contos/temiku",
+   "w": 1440,
+   "erro": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3200/contos/temiku\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/contos/temiku\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  }
+ ]
+}

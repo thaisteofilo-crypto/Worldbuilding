@@ -1,0 +1,772 @@
+[
+ {
+  "w": 390,
+  "url": "/livro/01",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/02",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/03",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/04",
+  "pTop": 547,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 511,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/05",
+  "pTop": 547,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 511,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/06",
+  "pTop": 547,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 511,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/07",
+  "pTop": 547,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 511,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/08",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/09",
+  "pTop": 547,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 511,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/10",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/11",
+  "erro": "page.evaluate: Execution context was destroyed, most likely because of a navigat"
+ },
+ {
+  "w": 390,
+  "url": "/livro/12",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/livro/epilogo",
+  "pTop": 511,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/amara",
+  "pTop": 617,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/oruku",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/beku",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/obaru",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/kemdi",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/temi",
+  "pTop": 617,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/orike",
+  "pTop": 617,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/kairo",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/contos/temiku",
+  "pTop": 594,
+  "ih": 844,
+  "capaH": 236,
+  "h1Bottom": 475,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/manifesto",
+  "pTop": 231,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 156,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-00",
+  "pTop": 267,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-01",
+  "pTop": 454,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-02",
+  "pTop": 483,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-03",
+  "pTop": 456,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-04",
+  "pTop": 456,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-05",
+  "pTop": 267,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-06",
+  "pTop": 267,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-07",
+  "pTop": 456,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-08",
+  "pTop": 456,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/glossario-de-koru",
+  "pTop": 231,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 156,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/biblia/glossario-de-lugares",
+  "pTop": 267,
+  "ih": 844,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/amara",
+  "pTop": 667,
+  "ih": 844,
+  "capaH": 535,
+  "h1Bottom": 651,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/oruku",
+  "pTop": 667,
+  "ih": 844,
+  "capaH": 535,
+  "h1Bottom": 651,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/beku",
+  "pTop": 667,
+  "ih": 844,
+  "capaH": 535,
+  "h1Bottom": 651,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/obaru",
+  "pTop": 667,
+  "ih": 844,
+  "capaH": 535,
+  "h1Bottom": 651,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/kemdi",
+  "pTop": 694,
+  "ih": 844,
+  "capaH": 562,
+  "h1Bottom": 678,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/temi",
+  "pTop": 667,
+  "ih": 844,
+  "capaH": 535,
+  "h1Bottom": 651,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/orike",
+  "pTop": 694,
+  "ih": 844,
+  "capaH": 562,
+  "h1Bottom": 678,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/kairo",
+  "pTop": 694,
+  "ih": 844,
+  "capaH": 562,
+  "h1Bottom": 678,
+  "ler": []
+ },
+ {
+  "w": 390,
+  "url": "/personagens/temiku",
+  "pTop": 640,
+  "ih": 844,
+  "capaH": 508,
+  "h1Bottom": 624,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/01",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/02",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/03",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/04",
+  "pTop": 471,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 435,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/05",
+  "pTop": 471,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 435,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/06",
+  "pTop": 471,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 435,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/07",
+  "pTop": 471,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 435,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/08",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/09",
+  "pTop": 471,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 435,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/10",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/11",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/12",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/livro/epilogo",
+  "pTop": 435,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/amara",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/oruku",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/beku",
+  "pTop": 518,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/obaru",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/kemdi",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/temi",
+  "pTop": 564,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/orike",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/kairo",
+  "pTop": 518,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/contos/temiku",
+  "pTop": 541,
+  "ih": 568,
+  "capaH": 160,
+  "h1Bottom": 399,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/manifesto",
+  "pTop": 231,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 156,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-00",
+  "pTop": 267,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-01",
+  "pTop": 490,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 228,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-02",
+  "pTop": 519,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 228,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-03",
+  "pTop": 492,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 228,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-04",
+  "pTop": 475,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-05",
+  "pTop": 267,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-06",
+  "pTop": 267,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-07",
+  "pTop": 456,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-08",
+  "pTop": 511,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 228,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/glossario-de-koru",
+  "pTop": 267,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/biblia/glossario-de-lugares",
+  "pTop": 267,
+  "ih": 568,
+  "capaH": null,
+  "h1Bottom": 192,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/amara",
+  "pTop": 364,
+  "ih": 568,
+  "capaH": 232,
+  "h1Bottom": 348,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/oruku",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/beku",
+  "pTop": 364,
+  "ih": 568,
+  "capaH": 232,
+  "h1Bottom": 348,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/obaru",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/kemdi",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/temi",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/orike",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/kairo",
+  "pTop": 391,
+  "ih": 568,
+  "capaH": 259,
+  "h1Bottom": 375,
+  "ler": []
+ },
+ {
+  "w": 320,
+  "url": "/personagens/temiku",
+  "pTop": 364,
+  "ih": 568,
+  "capaH": 232,
+  "h1Bottom": 348,
+  "ler": []
+ }
+]

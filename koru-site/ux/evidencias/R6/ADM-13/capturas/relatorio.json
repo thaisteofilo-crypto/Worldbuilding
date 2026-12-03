@@ -1,0 +1,488 @@
+{
+  "data": "2026-11-24T17:52:49.937Z",
+  "rodada": "R6",
+  "relatorio": [
+    {
+      "rota": "/admin/leitoras",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": {
+        "texto": "Temiku · Conto de OrigemMaior taxa de fimConto · 12 de 21 que abriram57%",
+        "topo": 653,
+        "base": 759,
+        "noPrimeiroViewport": true
+      },
+      "primeiraLinhaObra": {
+        "topo": 653,
+        "base": 759,
+        "noPrimeiroViewport": true
+      },
+      "taxas": {
+        "topo": 222,
+        "base": 378,
+        "noPrimeiroViewport": true
+      },
+      "aviso": {
+        "topo": 390,
+        "base": 477,
+        "noPrimeiroViewport": true
+      },
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 2185
+    },
+    {
+      "rota": "/admin/leitoras?periodo=30d",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": {
+        "texto": "Beku · Conto de ContextoMaior taxa de fimConto · 5 de 8 que abriram63%",
+        "topo": 653,
+        "base": 759,
+        "noPrimeiroViewport": true
+      },
+      "primeiraLinhaObra": {
+        "topo": 653,
+        "base": 759,
+        "noPrimeiroViewport": true
+      },
+      "taxas": {
+        "topo": 222,
+        "base": 378,
+        "noPrimeiroViewport": true
+      },
+      "aviso": {
+        "topo": 390,
+        "base": 477,
+        "noPrimeiroViewport": true
+      },
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 2360
+    },
+    {
+      "rota": "/admin/leitoras?periodo=hoje",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "vazio",
+      "copiarPeca": null,
+      "alturaPagina": 900
+    },
+    {
+      "rota": "/admin/leitoras?simular=erro",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [
+        "%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"
+      ],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "erro",
+      "copiarPeca": null,
+      "alturaPagina": 900
+    },
+    {
+      "rota": "/admin/leitoras/contos/temiku",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Temiku · Conto de Origem",
+      "h1Pos": {
+        "topo": 136,
+        "base": 237,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 1401
+    },
+    {
+      "rota": "/admin/conexoes",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Conexões",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [
+        {
+          "texto": "InstagramVocê posta; o site gera a peça pronta e o link marcado.Manual",
+          "topo": 321,
+          "base": 401,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "SubstackVocê cola; o site prepara o texto limpo e o link marcado.Manual",
+          "topo": 402,
+          "base": 483,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "Newsletter própriaNão existe hoje. O Substack já faz o papel de newsletter.Não l",
+          "topo": 484,
+          "base": 564,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "WhatsApp e outros linksVocê compartilha; a prévia com a capa aparece sozinha.Man",
+          "topo": 565,
+          "base": 646,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "estados": "dados",
+      "copiarPeca": {
+        "topo": 1052,
+        "base": 1100,
+        "noPrimeiroViewport": false
+      },
+      "alturaPagina": 2969
+    },
+    {
+      "rota": "/admin/conexoes?obra=contos/amara",
+      "largura": 390,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Conexões",
+      "h1Pos": {
+        "topo": 80,
+        "base": 130,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [
+        {
+          "texto": "InstagramVocê posta; o site gera a peça pronta e o link marcado.Manual",
+          "topo": 321,
+          "base": 401,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "SubstackVocê cola; o site prepara o texto limpo e o link marcado.Manual",
+          "topo": 402,
+          "base": 483,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "Newsletter própriaNão existe hoje. O Substack já faz o papel de newsletter.Não l",
+          "topo": 484,
+          "base": 564,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "WhatsApp e outros linksVocê compartilha; a prévia com a capa aparece sozinha.Man",
+          "topo": 565,
+          "base": 646,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "estados": "dados",
+      "copiarPeca": {
+        "topo": 1080,
+        "base": 1128,
+        "noPrimeiroViewport": false
+      },
+      "alturaPagina": 3014
+    },
+    {
+      "rota": "/admin/leitoras",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": {
+        "texto": "Temiku · Conto de OrigemMaior taxa de fimConto · 12 de 21 que abriram57%",
+        "topo": 564,
+        "base": 632,
+        "noPrimeiroViewport": true
+      },
+      "primeiraLinhaObra": {
+        "topo": 564,
+        "base": 632,
+        "noPrimeiroViewport": true
+      },
+      "taxas": {
+        "topo": 222,
+        "base": 329,
+        "noPrimeiroViewport": true
+      },
+      "aviso": {
+        "topo": 341,
+        "base": 411,
+        "noPrimeiroViewport": true
+      },
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 1918
+    },
+    {
+      "rota": "/admin/leitoras?periodo=30d",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": {
+        "texto": "Beku · Conto de ContextoMaior taxa de fimConto · 5 de 8 que abriram63%",
+        "topo": 564,
+        "base": 632,
+        "noPrimeiroViewport": true
+      },
+      "primeiraLinhaObra": {
+        "topo": 564,
+        "base": 632,
+        "noPrimeiroViewport": true
+      },
+      "taxas": {
+        "topo": 222,
+        "base": 329,
+        "noPrimeiroViewport": true
+      },
+      "aviso": {
+        "topo": 341,
+        "base": 411,
+        "noPrimeiroViewport": true
+      },
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 2048
+    },
+    {
+      "rota": "/admin/leitoras?periodo=hoje",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "vazio",
+      "copiarPeca": null,
+      "alturaPagina": 956
+    },
+    {
+      "rota": "/admin/leitoras?simular=erro",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [
+        "%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"
+      ],
+      "rolagemHorizontal": false,
+      "h1": "Leitoras",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "erro",
+      "copiarPeca": null,
+      "alturaPagina": 956
+    },
+    {
+      "rota": "/admin/leitoras/contos/temiku",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Temiku · Conto de Origem",
+      "h1Pos": {
+        "topo": 152,
+        "base": 230,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [],
+      "estados": "dados",
+      "copiarPeca": null,
+      "alturaPagina": 1394
+    },
+    {
+      "rota": "/admin/conexoes",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Conexões",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [
+        {
+          "texto": "InstagramVocê posta; o site gera a peça pronta e o link marcado.Manual",
+          "topo": 366,
+          "base": 430,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "SubstackVocê cola; o site prepara o texto limpo e o link marcado.Manual",
+          "topo": 431,
+          "base": 495,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "Newsletter própriaNão existe hoje. O Substack já faz o papel de newsletter.Não l",
+          "topo": 496,
+          "base": 560,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "WhatsApp e outros linksVocê compartilha; a prévia com a capa aparece sozinha.Man",
+          "topo": 561,
+          "base": 625,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "estados": "dados",
+      "copiarPeca": {
+        "topo": 808,
+        "base": 856,
+        "noPrimeiroViewport": true
+      },
+      "alturaPagina": 2081
+    },
+    {
+      "rota": "/admin/conexoes?obra=contos/amara",
+      "largura": 1440,
+      "status": 200,
+      "errosConsole": [],
+      "rolagemHorizontal": false,
+      "h1": "Conexões",
+      "h1Pos": {
+        "topo": 96,
+        "base": 174,
+        "noPrimeiroViewport": true
+      },
+      "lider": null,
+      "primeiraLinhaObra": null,
+      "taxas": null,
+      "aviso": null,
+      "canais": [
+        {
+          "texto": "InstagramVocê posta; o site gera a peça pronta e o link marcado.Manual",
+          "topo": 366,
+          "base": 430,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "SubstackVocê cola; o site prepara o texto limpo e o link marcado.Manual",
+          "topo": 431,
+          "base": 495,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "Newsletter própriaNão existe hoje. O Substack já faz o papel de newsletter.Não l",
+          "topo": 496,
+          "base": 560,
+          "noPrimeiroViewport": true
+        },
+        {
+          "texto": "WhatsApp e outros linksVocê compartilha; a prévia com a capa aparece sozinha.Man",
+          "topo": 561,
+          "base": 625,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "estados": "dados",
+      "copiarPeca": {
+        "topo": 808,
+        "base": 856,
+        "noPrimeiroViewport": true
+      },
+      "alturaPagina": 2098
+    }
+  ]
+}

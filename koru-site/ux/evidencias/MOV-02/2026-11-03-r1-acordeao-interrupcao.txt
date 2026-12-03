@@ -1,0 +1,27 @@
+W 390 interrupcao (abre, fecha 80ms depois)
+   11 h=0 o=0.00 st=open an=koru-acordeao-abre
+   30 h=2 o=0.02 st=open an=koru-acordeao-abre
+   47 h=4 o=0.05 st=open an=koru-acordeao-abre
+   63 h=10 o=0.12 st=open an=koru-acordeao-abre
+   81 h=85 o=1.00 st=closed an=koru-acordeao-fecha
+   98 h=48 o=0.56 st=closed an=koru-acordeao-fecha
+   113 h=23 o=0.27 st=closed an=koru-acordeao-fecha
+   130 h=10 o=0.12 st=closed an=koru-acordeao-fecha
+   147 h=5 o=0.05 st=closed an=koru-acordeao-fecha
+   163 h=2 o=0.02 st=closed an=koru-acordeao-fecha
+   180 h=1 o=0.01 st=closed an=koru-acordeao-fecha
+   197 h=0 o=0.00 st=closed an=koru-acordeao-fecha
+   247 h=0 o=1.00 st=closed an=
+W 1440 interrupcao (abre, fecha 80ms depois)
+   13 h=0 o=0.00 st=open an=koru-acordeao-abre
+   46 h=1 o=0.02 st=open an=koru-acordeao-abre
+   63 h=3 o=0.05 st=open an=koru-acordeao-abre
+   81 h=62 o=1.00 st=closed an=koru-acordeao-fecha
+   97 h=35 o=0.56 st=closed an=koru-acordeao-fecha
+   114 h=17 o=0.27 st=closed an=koru-acordeao-fecha
+   129 h=8 o=0.12 st=closed an=koru-acordeao-fecha
+   146 h=3 o=0.05 st=closed an=koru-acordeao-fecha
+   163 h=1 o=0.02 st=closed an=koru-acordeao-fecha
+   179 h=0 o=0.01 st=closed an=koru-acordeao-fecha
+   196 h=0 o=0.00 st=closed an=koru-acordeao-fecha
+   247 h=0 o=1.00 st=closed an=

@@ -69,14 +69,13 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
 
   test("2. ir ao capítulo pelo sumário", async ({ page }) => {
     await abrir(page, "/livro/01")
-    // No mobile o sumário abre num sheet pelo botão "Sumário"; no desktop fica fixo ao lado.
-    const vp = page.viewportSize()
-    if (vp && vp.width < 1024) {
-      await tabAte(page, (f) => f.tag === "button" && f.nome === "Sumário", 120)
-      await page.keyboard.press("Enter")
-      await expect(page.getByRole("dialog")).toBeVisible()
-      expect(await page.evaluate(() => document.querySelectorAll("[inert]").length), "fundo inert").toBeGreaterThan(0)
-    }
+    // R6 (CTL-01): o sumário abre num sheet pelo "Sumário" da caixa de controles,
+    // nas 2 larguras (o painel fixo ao lado do texto saiu). A caixa vem logo
+    // depois do título no DOM: o botão fica a poucos Tabs.
+    await tabAte(page, (f) => f.tag === "button" && f.nome === "Sumário", 40)
+    await page.keyboard.press("Enter")
+    await expect(page.getByRole("dialog")).toBeVisible()
+    expect(await page.evaluate(() => document.querySelectorAll("[inert]").length), "fundo inert").toBeGreaterThan(0)
     const alvo = await tabAte(page, (f) => f.tag === "a" && f.noSumario && f.href !== "" && !/^\/livro\/01$/.test(f.href), 200)
     const yAntes = await page.evaluate(() => scrollY)
     await page.keyboard.press("Enter")
@@ -120,12 +119,14 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
 
   test("4. abrir e fechar menu e painéis", async ({ page }) => {
     await abrir(page, "/")
+    // Linha de base: slides ocultos do carrossel da home já são inert de propósito.
+    const inertBase = await page.evaluate(() => document.querySelectorAll("[inert]").length)
     await page.keyboard.press("Control+k")
     await expect(page.getByRole("dialog")).toBeVisible()
-    expect(await page.evaluate(() => document.querySelectorAll("[inert]").length), "fundo inert").toBeGreaterThan(0)
+    expect(await page.evaluate(() => document.querySelectorAll("[inert]").length), "fundo inert").toBeGreaterThan(inertBase)
     await page.keyboard.press("Escape")
     await expect(page.getByRole("dialog")).toHaveCount(0)
-    expect(await page.evaluate(() => document.querySelectorAll("[inert]").length)).toBe(0)
+    expect(await page.evaluate(() => document.querySelectorAll("[inert]").length)).toBe(inertBase)
     const vp = page.viewportSize()
     if (vp && vp.width < 1024) {
       const menu = await tabAte(page, (f) => f.tag === "button" && /menu/i.test(f.nome), 40)
@@ -181,9 +182,13 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
     const ler = async () => ((await estado.textContent()) ?? "").replace("Estado:", "").trim()
     const passos: string[] = [await ler()]
 
+    // R6 rodada 2: no ar, "Mudar estado" (secundária) abre o painel com "Tirar do ar".
     async function despublicar() {
       const antes = await ler()
-      await tabAte(page, (f) => f.tag === "button" && f.nome === "Tirar do ar", 250)
+      await tabAte(page, (f) => f.tag === "button" && f.nome === "Mudar estado", 250)
+      await page.keyboard.press("Enter")
+      await expect(page.getByRole("dialog")).toBeVisible()
+      await tabAte(page, (f) => f.tag === "button" && f.nome === "Tirar do ar", 20)
       await page.keyboard.press("Enter")
       await expect.poll(ler, { timeout: 15_000 }).not.toBe(antes)
       // O botão some; o foco vai para o gatilho "Publicar", nunca para o body.
@@ -198,9 +203,11 @@ test.describe("A11Y-04 nove tarefas só com teclado", () => {
       await page.keyboard.press("Enter")
       await expect(page.getByRole("dialog")).toBeVisible()
       expect(await page.evaluate(() => document.querySelectorAll("[inert]").length), "fundo inert").toBeGreaterThan(0)
-      await tabAte(page, (f) => f.tag === "button" && f.nome === "Agora", 20)
+      await tabAte(page, (f) => f.tag === "button" && f.nome === "Publicar agora", 20)
       await page.keyboard.press("Enter")
       await expect.poll(ler, { timeout: 15_000 }).not.toBe(antes)
+      // FLX-02: o mesmo painel mostra o passo do Substack; Esc fecha e devolve o foco.
+      if (await page.getByRole("dialog").count()) await page.keyboard.press("Escape")
       await expect(page.getByRole("dialog")).toHaveCount(0)
       passos.push(await ler())
     }

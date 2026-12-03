@@ -1,0 +1,2001 @@
+{
+ "data": "2026-11-04T11:16:55.723Z",
+ "modo": "reducedMotion: reduce (emulação do navegador)",
+ "stories": 367,
+ "comProblema": 4,
+ "familiasEmDocumentFonts": {
+  "Inter": 367
+ },
+ "overlays": {
+  "dialog": {
+   "id": "ui-dialog--aberto",
+   "abrir": [],
+   "fechar": [
+    {
+     "nome": "background-color",
+     "dur": 150,
+     "props": [
+      "backgroundColor"
+     ]
+    },
+    {
+     "nome": "opacity",
+     "dur": 150,
+     "props": [
+      "opacity"
+     ]
+    },
+    {
+     "nome": "opacity",
+     "dur": 150,
+     "props": [
+      "opacity"
+     ]
+    },
+    {
+     "nome": "koru-espera",
+     "dur": 150,
+     "props": []
+    },
+    {
+     "nome": "koru-espera",
+     "dur": 150,
+     "props": []
+    }
+   ]
+  },
+  "sheet": {
+   "id": "ui-sheet--clara",
+   "abrir": [],
+   "fechar": [
+    {
+     "nome": "background-color",
+     "dur": 150,
+     "props": [
+      "backgroundColor"
+     ]
+    },
+    {
+     "nome": "opacity",
+     "dur": 150,
+     "props": [
+      "opacity"
+     ]
+    },
+    {
+     "nome": "opacity",
+     "dur": 150,
+     "props": [
+      "opacity"
+     ]
+    },
+    {
+     "nome": "koru-espera",
+     "dur": 150,
+     "props": []
+    },
+    {
+     "nome": "koru-espera",
+     "dur": 150,
+     "props": []
+    }
+   ]
+  },
+  "toast": {
+   "id": "ui-toast--padrao",
+   "abrir": [],
+   "fechar": []
+  }
+ },
+ "detalhes": [
+  {
+   "id": "ui-dialog--fechado",
+   "animacoes": 1,
+   "rodando": 1,
+   "problemas": [
+    {
+     "nome": "sb-rotate360",
+     "tipo": "CSSAnimation",
+     "estado": "running",
+     "iter": 1,
+     "dur": 150,
+     "props": [
+      "transform"
+     ],
+     "el": "DIV.sb-loader"
+    }
+   ]
+  },
+  {
+   "id": "ui-sheet--escura",
+   "animacoes": 1,
+   "rodando": 1,
+   "problemas": [
+    {
+     "nome": "sb-rotate360",
+     "tipo": "CSSAnimation",
+     "estado": "running",
+     "iter": 1,
+     "dur": 150,
+     "props": [
+      "transform"
+     ],
+     "el": "DIV.sb-loader"
+    }
+   ]
+  },
+  {
+   "id": "ui-sheet--topo",
+   "animacoes": 1,
+   "rodando": 1,
+   "problemas": [
+    {
+     "nome": "sb-rotate360",
+     "tipo": "CSSAnimation",
+     "estado": "running",
+     "iter": 1,
+     "dur": 150,
+     "props": [
+      "transform"
+     ],
+     "el": "DIV.sb-loader"
+    }
+   ]
+  },
+  {
+   "id": "admin-cartoesarquivo--com-perguntas-pendentes",
+   "animacoes": 1,
+   "rodando": 1,
+   "problemas": [
+    {
+     "nome": "sb-rotate360",
+     "tipo": "CSSAnimation",
+     "estado": "running",
+     "iter": 1,
+     "dur": 150,
+     "props": [
+      "transform"
+     ],
+     "el": "DIV.sb-loader"
+    }
+   ]
+  }
+ ],
+ "todas": [
+  {
+   "id": "introdução--decisoes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-tipografia--familia-inter",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-tipografia--escala-tipografica",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-tipografia--pesos-inter",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-tipografia--texto-de-leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-cores--cores",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-raios--tokens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-raios--botoes-redondos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-raios--cantos-livres",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--curvas-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--duracoes-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--escalas-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--press-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--receitas-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--reduzido-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "fundamentos-movimento--demonstracoes-story",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-grafismodoppler-componente--card",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-grafismodoppler-componente--capa-de-leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-grafismodoppler-componente--primeira-dobra",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-doppler--catalogo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-doppler--seis-estilos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-doppler--pares-de-cor",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-doppler--proporcoes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "grafismos-doppler--playground",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-accordion--um-aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-accordion--todos-fechados",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-accordion--varios-abertos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-accordion--foco-no-gatilho",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-badge--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-badge--secundario",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-badge--contorno",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-badge--todos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-botões-todos--todos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-botões-todos--estados",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--primaria",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--secundaria",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--segmentado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--segmentado-marcado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--pressionado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--secundaria-pressionada",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--foco",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--compacto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--desabilitado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--carregando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--com-icone",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--so-icone",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--promessa-no-clique",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-button--como-link",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-card--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-card--pequeno",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-corpoadiado--pronto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-corpoadiado--fallback-padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-corpoadiado--fallback-proprio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-dialog--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-dialog--fechado",
+   "animacoes": 1,
+   "rodando": 1
+  },
+  {
+   "id": "ui-estadovazio--so-frase",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-estadovazio--com-acao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-fielderrormessage--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-floatingbutton--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-floatingbutton--expandido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-floatingbutton--desabilitado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-floatingbutton--pilha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-imagem--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-imagem--fill",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--preenchido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--com-erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--valida-no-blur",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--desabilitado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-input--arquivo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-label--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-segmented--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-segmented--com-rotulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-segmented--obras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-separator--horizontal",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-separator--suave",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-separator--vertical",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-sheet--clara",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-sheet--escura",
+   "animacoes": 1,
+   "rodando": 1
+  },
+  {
+   "id": "ui-sheet--direita",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-sheet--esquerda",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-sheet--topo",
+   "animacoes": 1,
+   "rodando": 1
+  },
+  {
+   "id": "ui-sheet--fechado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeleton--bloco",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeleton--pilula",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeleton--chegada-do-conteudo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeleton--com-container",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeletons-páginas--leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeletons-páginas--home",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeletons-páginas--mundo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeletons-páginas--ficha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-skeletons-páginas--entrar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-table--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-textarea--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-textarea--com-erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-textarea--desabilitado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-toast--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "ui-toast--tardio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-abas--imagens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-abas--imagens-personagens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-abas--leitoras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-adminnav--inicio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-adminnav--no-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-adminnav--leitoras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-adminnav--arquivo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-areaaudio--sem-audio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-areaaudio--publicado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-banners--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-banners--compacto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-banners--sem-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-banners--com-descricao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-campoalt--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-campoalt--preenchido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-cartoesarquivo--sem-pendencias",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-cartoesarquivo--com-perguntas-pendentes",
+   "animacoes": 1,
+   "rodando": 1
+  },
+  {
+   "id": "admin-configuracoes--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-configuracoes--abertura-com-link-para-banners",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-configuracoes--chamadas-abertas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-configuracoes--perguntas-ligadas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-configuracoes--perguntas-pausadas-sem-ia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-configuracoes--sem-permissao-de-trocar-senha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-documento--rascunho",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-documento--no-ar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-documento--agendando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-editordetexto--com-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-editordetexto--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-editordetexto--salvar-falha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-gradeimagens--capas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-gradeimagens--sem-nenhuma-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-gradeimagens--galeria-com-nova",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-gradeimagens--espacos-com-descricao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-gradeimagens--com-busca",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-historias--varias-obras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-historias--uma-obra",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-historias--ninguem-terminou",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-linhasaude--tudo-no-ar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-linhasaude--nunca-publicou",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-linhasaude--com-problema",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-linhasaude--problema-com-link-interno",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-linhasaude--problema-sem-acao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listaconversas--misturadas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listaconversas--todas-pendentes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listaconversas--todas-no-site",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listaconversas--vazia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listatextos--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listatextos--todos-no-ar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-listatextos--vazia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-menuopcoes--linha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-menuopcoes--com-escolha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-menuopcoes--com-item-desabilitado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-novotexto--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-numeros--semana",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-numeros--zerado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-numeros--numeros-grandes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-origens--cinco-origens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-origens--uma-origem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-primeirospassos--nenhum-feito",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-primeirospassos--falta-um",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-primeirospassos--todos-feitos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--rascunho",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--com-salvo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--agendando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--agendado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--no-ar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-publicarcontrole--arquivado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-secaobanners--completa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-secaobanners--so-pagina-inicial",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-seletorperiodo--sete-dias",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-seletorperiodo--hoje",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-seletorperiodo--trinta-dias",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-semleitoras--no-periodo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-semleitoras--hoje",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-tabelaequivalente--fechada",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-tabelaequivalente--aberta",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-voltar--inicio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-voltar--arquivo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "admin-voltar--leitoras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-audioroot--parado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-audioroot--com-faixa-pausada",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-audiotardio--sem-faixa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botaoplay--oferecido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botaoplay--pausado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botaoplay--grande",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botaoplay--com-erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botaoplay--carregando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-botoessalto--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-miniplayer--pausado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-miniplayer--na-leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-miniplayer--carregando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-miniplayer--com-erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-miniplayer--parado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-ouvirbotao--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-ouvirbotao--sem-faixa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playerinicio--com-mapa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playerinicio--sem-mapa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playerinicio--sem-faixa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playersumario--antes-de-ouvir",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playersumario--antes-de-ouvir-sem-mapa",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playersumario--pausado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playersumario--sheet",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-playersumario--com-erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "audio-velocidade--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--rotulo-do-mundo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--abaixo-do-minimo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--carregando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--com-resultados",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--sem-resultado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscacampo--erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscasheet--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscasheet--fechado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscaglobal--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-buscatardia--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-resultados--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-resultados--com-item-ativo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "busca-resultados--um-grupo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--gatilho-painel",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--gatilho-flutuante",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--aberto-vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--procurando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--respondida",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chatleitura--erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "chat-chattardio--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-audioembreve--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--contos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--sem-rolagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--sem-rotulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--com-banner",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--livro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-carrossel--mobile",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-comeceporaqui--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-comeceporaqui--celular",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-continuar--sem-progresso",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-continuar--secundario",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-herocarrossel--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-herocarrossel--celular",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-ouvirobra--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-ouvirobra--manifesto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "home-ouvirobra--com-audio-em-breve",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-characterdot--com-nome",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-characterdot--so-bolinha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-characterdot--pequena",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-characterdot--cor-explicita",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-characterdot--todos-personagens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-ilustracao--grafismo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-ilustracao--espaco-para-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-ilustracao--admin-sem-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-ilustracao--com-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-ilustracao--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-mdxcomponents--leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-pontocor--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-pontocor--ao-lado-do-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-pontocor--com-rotulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-pontocor--bolinhas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-sectionheader--grande",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-sectionheader--pequeno",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "koru-sectionheader--com-acoes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-ajustetexto--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-ajustetexto--com-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--amara",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--livro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--beku",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--biblia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-botaosumario--no-mini-player",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-capaleitura--grafismo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-capaleitura--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-capaleitura--com-imagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-cromoleitura--sem-audio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-cromoleitura--com-audio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-erroleitura--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--conto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--epilogo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--parte-da-biblia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--frase-customizada",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-fimdetexto--sem-proximo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelfixo--ao-lado-do-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelfixo--livro-nao-cabe",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--conto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--com-audio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--sheet",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--mais-aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--mais-fechando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-painelleitura--com-extras",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-progressolinha--ao-rolar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-progressolinha--vazia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-proximolink--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-proximolink--titulo-longo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-proximolink--mobile",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-retomada--no-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotulocapitulo--numeral-e-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotulocapitulo--so-numeral",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotulocapitulo--so-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotulocapitulo--numeral-arabico",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotuloobra--conto-de-origem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotuloobra--conto-de-contexto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotuloobra--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotuloobra--epilogo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-rotuloobra--biblia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumariosheet--fechado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumariosheet--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumariosheet--capitulo-aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumariotardio--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumariotardio--no-mini-player",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--conto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--capitulo-sem-secoes",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--biblia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--biblia-caixa-alta",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--sem-titulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-sumario--com-texto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-bibliamdx--tabela-de-estados",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-erromundo--perguntas",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-erromundo--biblia",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-erromundo--personagens",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-ficha--temiku",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-ficha--oruku",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-ficha--aberta-da-leitura",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-ficha--detalhes-abertos",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-ficha--sem-conto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariobotao--bomi-veh",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariobotao--personagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariopainel--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariopainel--fechado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariopainel--personagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariotermo--conhecido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-glossariotermo--desconhecido",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-nesteconto--conto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-nesteconto--capitulo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-nesteconto--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-voltaraotexto--pela-prop",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-voltaraotexto--pela-url",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "lore-voltaraotexto--sem-origem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "mundo-cascadica--primeira-visita",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "mundo-cascadica--com-progresso",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "mundo-dicamundo--primeira-visita",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "mundo-dicamundo--ja-visitou",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-estadotela--nao-encontrado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-estadotela--manutencao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-estadotela--tardio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-itemmenu--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-itemmenu--ativo",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-itemmenu--linha",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-marca--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-marca--atual",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-menusheet--aberto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-menusheet--em-personagem",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-menusheet--fechado",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-menusheet--tardio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-sitefooter--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--padrao",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--compacto",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--oculto-ao-rolar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--celular",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--na-tela-de-entrar",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "nav-siteheader--pela-rota",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "perguntas-pergunte--vazio",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "perguntas-pergunte--procurando",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "perguntas-pergunte--respondida",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "perguntas-pergunte--erro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "perguntas-pergunte--offline",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "social-gerarpost--conto-de-amara",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "social-gerarpost--capitulo-do-livro",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-reticencias--na-frase",
+   "animacoes": 0,
+   "rodando": 0
+  },
+  {
+   "id": "leitura-reticencias--no-botao-redondo",
+   "animacoes": 0,
+   "rodando": 0
+  }
+ ]
+}

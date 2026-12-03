@@ -2,6 +2,7 @@ import * as React from "react"
 
 import { cn } from "@/lib/utils"
 import { coresDoPersonagem } from "@/lib/characters"
+import { BolinhaCor } from "@/components/koru/ponto-cor"
 
 /*
  * Bolinha de personagem (05 §9.10): 12px, fio de 1px preto, cor chapada.
@@ -35,16 +36,7 @@ export function CharacterDot({
   ...props
 }: CharacterDotProps) {
   const fundo = cor ?? (personagem ? coresDoPersonagem(personagem)?.dot : undefined) ?? "var(--color-paper)"
-  const bolinha = (
-    <span
-      aria-hidden="true"
-      className={cn(
-        "inline-block shrink-0 rounded-full border border-ink",
-        tamanho === "sm" ? "size-2" : "size-3"
-      )}
-      style={{ backgroundColor: fundo }}
-    />
-  )
+  const bolinha = <BolinhaCor cor={fundo} tamanho={tamanho} />
 
   if (mostrarNome) {
     return (

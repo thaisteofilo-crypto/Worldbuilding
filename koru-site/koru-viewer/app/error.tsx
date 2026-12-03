@@ -18,7 +18,7 @@ export default function Error({ error, reset }: { error: Error & { digest?: stri
   return (
     <>
       <div className="site-container flex h-[var(--header-h)] items-center border-b border-ink">
-        <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-extrabold">
+        <Link href="/" className="inline-flex min-h-11 items-center font-display text-marca font-light">
           Korú
           <span className="sr-only"> · início</span>
         </Link>
@@ -26,7 +26,8 @@ export default function Error({ error, reset }: { error: Error & { digest?: stri
       <main id="conteudo" tabIndex={-1}>
         <EstadoTela
           ilustracao="vazio"
-          frase="Algo falhou ao abrir esta página."
+          frase="Esta página não abriu agora."
+          apoio="Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco."
           acao={
             <Button onClick={reset} className="w-full md:w-auto">
               Tentar de novo

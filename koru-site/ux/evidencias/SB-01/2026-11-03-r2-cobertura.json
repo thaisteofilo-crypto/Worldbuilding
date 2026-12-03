@@ -1,0 +1,881 @@
+{
+ "comps": 106,
+ "semStory": [
+  "components/home/secoes.tsx",
+  "components/home/hero.tsx",
+  "components/koru/ilustracao-slot.tsx"
+ ],
+ "alteradosComp": 77,
+ "storiesDesatualizadas": [
+  {
+   "c": "components/admin/admin-nav.tsx",
+   "stories": [
+    "stories/admin/admin-nav.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:42:46.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/cartoes-painel.tsx",
+   "stories": [
+    "stories/admin/cartoes-arquivo.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:56.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/docs-editor/editor-de-texto.tsx",
+   "stories": [
+    "stories/admin/editor-de-texto.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:51:26.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/admin/grade-imagens.tsx",
+   "stories": [
+    "stories/admin/grade-imagens.stories.tsx",
+    "stories/admin/campo-alt.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:46.000Z",
+   "storyMtime": "2026-11-04T03:13:04.000Z"
+  },
+  {
+   "c": "components/admin/lista-conversas.tsx",
+   "stories": [
+    "stories/admin/lista-conversas.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:04.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/novo-texto.tsx",
+   "stories": [
+    "stories/admin/novo-texto.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:26.000Z",
+   "storyMtime": "2026-11-04T03:13:06.000Z"
+  },
+  {
+   "c": "components/admin/publicar-controle.tsx",
+   "stories": [
+    "stories/admin/publicar-controle.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:56:18.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/home/hero-carrossel.tsx",
+   "stories": [
+    "stories/home/hero-carrossel.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:44.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/home/hero.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:34.000Z",
+   "storyMtime": null
+  },
+  {
+   "c": "components/leitura/imersivo.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": null
+  },
+  {
+   "c": "components/leitura/leitura-shell.tsx",
+   "stories": [
+    "stories/leitura/amostras.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T01:50:48.000Z",
+   "storyMtime": "2026-11-04T01:40:58.000Z"
+  },
+  {
+   "c": "components/leitura/painel-fixo.tsx",
+   "stories": [
+    "stories/leitura/painel-fixo.stories.tsx",
+    "stories/leitura/painel-leitura.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:38:04.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/leitura/sumario-tardio.tsx",
+   "stories": [
+    "stories/leitura/sumario-tardio.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:43:32.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/lore/ficha.tsx",
+   "stories": [
+    "stories/lore/ficha.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:02.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/lore/glossario-botao.tsx",
+   "stories": [
+    "stories/lore/glossario-botao.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:44:58.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/nav/menu-sheet.tsx",
+   "stories": [
+    "stories/nav/menu-sheet.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:39:36.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/ui/input.tsx",
+   "stories": [
+    "stories/ui/input.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T03:12:56.000Z"
+  },
+  {
+   "c": "components/ui/textarea.tsx",
+   "stories": [
+    "stories/ui/textarea.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T03:12:58.000Z"
+  },
+  {
+   "c": "components/home/audio-em-breve.tsx",
+   "stories": [
+    "stories/home/audio-em-breve.stories.tsx",
+    "stories/home/ouvir-obra.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:44.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/mundo/marcar-mundo-visto.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T01:50:10.000Z",
+   "storyMtime": null
+  }
+ ],
+ "vazios": [],
+ "pares": [
+  {
+   "c": "components/admin/abas.tsx",
+   "stories": [
+    "stories/admin/abas.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:36:02.000Z",
+   "storyMtime": "2026-11-04T03:12:16.000Z"
+  },
+  {
+   "c": "components/admin/admin-nav.tsx",
+   "stories": [
+    "stories/admin/admin-nav.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:42:46.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/area-audio.tsx",
+   "stories": [
+    "stories/admin/area-audio.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:32:04.000Z",
+   "storyMtime": "2026-11-04T04:59:52.000Z"
+  },
+  {
+   "c": "components/admin/banners.tsx",
+   "stories": [
+    "stories/admin/banners.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:41:38.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/admin/cartoes-painel.tsx",
+   "stories": [
+    "stories/admin/cartoes-arquivo.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:56.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/configuracoes.tsx",
+   "stories": [
+    "stories/admin/configuracoes.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:43:10.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/admin/docs-editor/editor-de-texto.tsx",
+   "stories": [
+    "stories/admin/editor-de-texto.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:51:26.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/admin/docs-editor/folha.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/admin/documento.tsx",
+   "stories": [
+    "stories/admin/documento.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:42:46.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/admin/grade-imagens.tsx",
+   "stories": [
+    "stories/admin/grade-imagens.stories.tsx",
+    "stories/admin/campo-alt.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:46.000Z",
+   "storyMtime": "2026-11-04T03:13:04.000Z"
+  },
+  {
+   "c": "components/admin/leitoras.tsx",
+   "stories": [
+    "stories/admin/numeros.stories.tsx",
+    "stories/admin/historias.stories.tsx",
+    "stories/admin/origens.stories.tsx",
+    "stories/admin/tabela-equivalente.stories.tsx",
+    "stories/admin/sem-leitoras.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:36:26.000Z",
+   "storyMtime": "2026-11-04T03:13:22.000Z"
+  },
+  {
+   "c": "components/admin/lista-conversas.tsx",
+   "stories": [
+    "stories/admin/lista-conversas.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:04.000Z",
+   "storyMtime": "2026-11-04T03:12:28.000Z"
+  },
+  {
+   "c": "components/admin/lista-textos.tsx",
+   "stories": [
+    "stories/admin/lista-textos.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:31:12.000Z",
+   "storyMtime": "2026-11-04T03:13:22.000Z"
+  },
+  {
+   "c": "components/admin/novo-texto.tsx",
+   "stories": [
+    "stories/admin/novo-texto.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:26.000Z",
+   "storyMtime": "2026-11-04T03:13:06.000Z"
+  },
+  {
+   "c": "components/admin/primeiros-passos.tsx",
+   "stories": [
+    "stories/admin/primeiros-passos.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:32:56.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/admin/publicar-controle.tsx",
+   "stories": [
+    "stories/admin/publicar-controle.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:56:18.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/admin/secao-banners.tsx",
+   "stories": [
+    "stories/admin/secao-banners.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:41:56.000Z",
+   "storyMtime": "2026-11-04T07:43:46.000Z"
+  },
+  {
+   "c": "components/admin/voltar.tsx",
+   "stories": [
+    "stories/admin/voltar.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:42:46.000Z",
+   "storyMtime": "2026-11-04T07:42:46.000Z"
+  },
+  {
+   "c": "components/audio/audio.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/audio/mini-player.tsx",
+   "stories": [
+    "stories/audio/mini-player.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:24.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/audio/player-sumario.tsx",
+   "stories": [
+    "stories/audio/botao-play.stories.tsx",
+    "stories/audio/botoes-salto.stories.tsx",
+    "stories/audio/player-sumario.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:56.000Z",
+   "storyMtime": "2026-11-04T07:49:34.000Z"
+  },
+  {
+   "c": "components/audio/velocidade.tsx",
+   "stories": [
+    "stories/audio/velocidade.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:12.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/busca/busca-campo.tsx",
+   "stories": [
+    "stories/busca/busca-campo.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:39:42.000Z",
+   "storyMtime": "2026-11-04T07:49:34.000Z"
+  },
+  {
+   "c": "components/chat/chat-leitura.tsx",
+   "stories": [
+    "stories/chat/chat-leitura.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:56.000Z",
+   "storyMtime": "2026-11-04T07:49:34.000Z"
+  },
+  {
+   "c": "components/chat/chat-tardio.tsx",
+   "stories": [
+    "stories/chat/chat-tardio.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:12.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/home/carrossel.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/home/carrossel.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:37:54.000Z",
+   "storyMtime": "2026-11-04T07:38:24.000Z"
+  },
+  {
+   "c": "components/home/comece-por-aqui.tsx",
+   "stories": [
+    "stories/home/comece-por-aqui.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:39:50.000Z",
+   "storyMtime": "2026-11-04T07:40:18.000Z"
+  },
+  {
+   "c": "components/home/hero-carrossel.tsx",
+   "stories": [
+    "stories/home/hero-carrossel.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:44.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/home/hero.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:34.000Z",
+   "storyMtime": null
+  },
+  {
+   "c": "components/home/ouvir-obra.tsx",
+   "stories": [
+    "stories/home/ouvir-obra.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/koru/character-dot.tsx",
+   "stories": [
+    "stories/koru/character-dot.stories.tsx",
+    "stories/home/carrossel.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/koru/mdx-components.tsx",
+   "stories": [
+    "stories/koru/mdx-components.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:37:54.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/koru/section-header.tsx",
+   "stories": [
+    "stories/koru/section-header.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T00:11:04.000Z",
+   "storyMtime": "2026-11-04T08:17:58.000Z"
+  },
+  {
+   "c": "components/leitura/botao-sumario.tsx",
+   "stories": [
+    "stories/ui/botoes.stories.tsx",
+    "stories/leitura/botao-sumario.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:12.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/leitura/cromo-leitura.tsx",
+   "stories": [
+    "stories/leitura/cromo-leitura.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:12.000Z",
+   "storyMtime": "2026-11-04T03:00:24.000Z"
+  },
+  {
+   "c": "components/leitura/imersivo.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": null
+  },
+  {
+   "c": "components/leitura/leitura-shell.tsx",
+   "stories": [
+    "stories/leitura/amostras.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T01:50:48.000Z",
+   "storyMtime": "2026-11-04T01:40:58.000Z"
+  },
+  {
+   "c": "components/leitura/leitura.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/leitura/painel-fixo.tsx",
+   "stories": [
+    "stories/leitura/painel-fixo.stories.tsx",
+    "stories/leitura/painel-leitura.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:38:04.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/leitura/painel-leitura.tsx",
+   "stories": [
+    "stories/leitura/painel-fixo.stories.tsx",
+    "stories/leitura/painel-leitura.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:28:14.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/leitura/proximo-link.tsx",
+   "stories": [
+    "stories/leitura/proximo-link.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:29:24.000Z",
+   "storyMtime": "2026-11-04T03:13:04.000Z"
+  },
+  {
+   "c": "components/leitura/sumario-sheet.tsx",
+   "stories": [
+    "stories/leitura/sumario-sheet.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/leitura/sumario-tardio.tsx",
+   "stories": [
+    "stories/leitura/sumario-tardio.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:43:32.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/leitura/sumario.tsx",
+   "stories": [
+    "stories/leitura/sumario.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:41:56.000Z",
+   "storyMtime": "2026-11-04T07:49:34.000Z"
+  },
+  {
+   "c": "components/lore/ficha.tsx",
+   "stories": [
+    "stories/lore/ficha.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:41:02.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/lore/glossario-botao.tsx",
+   "stories": [
+    "stories/lore/glossario-botao.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:44:58.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/lore/glossario-sheet.tsx",
+   "stories": [
+    "stories/lore/glossario-painel.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:36:30.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/lore/neste-conto.tsx",
+   "stories": [
+    "stories/lore/neste-conto.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:46:28.000Z",
+   "storyMtime": "2026-11-04T03:12:34.000Z"
+  },
+  {
+   "c": "components/mundo/dica-mundo.tsx",
+   "stories": [
+    "stories/mundo/dica-mundo.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": "2026-11-04T08:27:18.000Z"
+  },
+  {
+   "c": "components/nav/item-menu.tsx",
+   "stories": [
+    "stories/nav/item-menu.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:34:48.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/nav/menu-sheet.tsx",
+   "stories": [
+    "stories/nav/menu-sheet.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:39:36.000Z",
+   "storyMtime": "2026-11-04T03:13:00.000Z"
+  },
+  {
+   "c": "components/nav/site-header.tsx",
+   "stories": [
+    "stories/nav/site-header.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:39:30.000Z",
+   "storyMtime": "2026-11-04T07:40:18.000Z"
+  },
+  {
+   "c": "components/perguntas/pergunte.tsx",
+   "stories": [
+    "stories/perguntas/pergunte.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:48.000Z",
+   "storyMtime": "2026-11-04T07:49:34.000Z"
+  },
+  {
+   "c": "components/social/gerar-post.tsx",
+   "stories": [
+    "stories/social/gerar-post.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:32:04.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/ui/accordion.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/ui/accordion.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T07:38:24.000Z"
+  },
+  {
+   "c": "components/ui/button.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/ui/button.stories.tsx",
+    "stories/ui/dialog.stories.tsx",
+    "stories/ui/estado-vazio.stories.tsx",
+    "stories/ui/sheet.stories.tsx",
+    "stories/ui/skeleton.stories.tsx",
+    "stories/ui/toast.stories.tsx",
+    "stories/ui/botoes.stories.tsx",
+    "stories/nav/estado-tela.stories.tsx",
+    "stories/busca/busca-global.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/ui/corpo-adiado.tsx",
+   "stories": [
+    "stories/ui/corpo-adiado.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:31:10.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/ui/dialog.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/ui/dialog.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:28:12.000Z",
+   "storyMtime": "2026-11-04T07:38:24.000Z"
+  },
+  {
+   "c": "components/ui/floating-button.tsx",
+   "stories": [
+    "stories/ui/floating-button.stories.tsx",
+    "stories/ui/botoes.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:27:32.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/ui/input.tsx",
+   "stories": [
+    "stories/ui/input.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T03:12:56.000Z"
+  },
+  {
+   "c": "components/ui/sheet.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/ui/sheet.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:28:12.000Z",
+   "storyMtime": "2026-11-04T07:38:24.000Z"
+  },
+  {
+   "c": "components/ui/skeleton.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/ui/skeleton.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:31:56.000Z",
+   "storyMtime": "2026-11-04T07:38:24.000Z"
+  },
+  {
+   "c": "components/ui/skeletons.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/ui/skeletons.tsx",
+   "stories": [
+    "stories/ui/skeletons.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:28:30.000Z",
+   "storyMtime": "2026-11-04T03:12:58.000Z"
+  },
+  {
+   "c": "components/ui/table.tsx",
+   "stories": [
+    "stories/ui/table.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:27:32.000Z",
+   "storyMtime": "2026-11-04T03:13:20.000Z"
+  },
+  {
+   "c": "components/ui/textarea.tsx",
+   "stories": [
+    "stories/ui/textarea.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:37:58.000Z",
+   "storyMtime": "2026-11-04T03:12:58.000Z"
+  },
+  {
+   "c": "components/ui/toast.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/admin/_amostras.tsx",
+    "stories/ui/toast.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T01:39:18.000Z",
+   "storyMtime": "2026-11-04T07:38:34.000Z"
+  },
+  {
+   "c": "components/admin/admin.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/admin/menu-opcoes.tsx",
+   "stories": [
+    "stories/fundamentos/movimento.stories.tsx",
+    "stories/admin/menu-opcoes.stories.tsx",
+    "stories/ui/botoes.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:43:22.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/busca/busca-tardia.tsx",
+   "stories": [
+    "stories/busca/busca-tardia.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:12.000Z",
+   "storyMtime": "2026-11-04T03:12:32.000Z"
+  },
+  {
+   "c": "components/home/audio-em-breve.tsx",
+   "stories": [
+    "stories/home/audio-em-breve.stories.tsx",
+    "stories/home/ouvir-obra.stories.tsx"
+   ],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T07:40:44.000Z",
+   "storyMtime": "2026-11-04T03:12:30.000Z"
+  },
+  {
+   "c": "components/koru/ponto-cor.tsx",
+   "stories": [
+    "stories/koru/ponto-cor.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:40:06.000Z",
+   "storyMtime": "2026-11-04T07:40:18.000Z"
+  },
+  {
+   "c": "components/leitura/navegacao-leitura.tsx",
+   "stories": [
+    "stories/ui/botoes.stories.tsx",
+    "stories/leitura/amostras.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:12.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/leitura/reticencias.module.css",
+   "nota": "css"
+  },
+  {
+   "c": "components/leitura/reticencias.tsx",
+   "stories": [
+    "stories/ui/botoes.stories.tsx",
+    "stories/leitura/reticencias.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-11-04T07:37:38.000Z",
+   "storyMtime": "2026-11-04T08:17:38.000Z"
+  },
+  {
+   "c": "components/mundo/casca-dica.tsx",
+   "stories": [
+    "stories/mundo/casca-dica.stories.tsx"
+   ],
+   "storyMaisNova": true,
+   "compMtime": "2026-10-30T21:20:10.000Z",
+   "storyMtime": "2026-11-04T08:27:18.000Z"
+  },
+  {
+   "c": "components/mundo/marcar-mundo-visto.tsx",
+   "stories": [],
+   "storyMaisNova": false,
+   "compMtime": "2026-11-04T01:50:10.000Z",
+   "storyMtime": null
+  }
+ ]
+}

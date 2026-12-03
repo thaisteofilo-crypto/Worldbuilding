@@ -1,0 +1,15 @@
+Medido em next dev offline (KORU_OFFLINE=1), 2026-11-04T06:39:06.455Z
+[1440] barra editor: []
+[1440] cursor base y=null; barra-publicar y=826..888
+[1440] Publicar (gatilho) em x=1072 y=833 -> rodapé; rótulo "Publicar"
+[1440] T16 documento: abrir(1) Publicar(2) Publicar agora(3) | aria-busy em 60ms: true | toast [] | alertdialog 0
+[1440] T21 capa: seletor abriu ao tocar o item: true; altura da página 2097px
+[1440] T21 personagem: seletor abriu ao tocar o item: true; altura da página 957px
+[1440] ERRO T21 banner: locator.click: Timeout 90000ms exceeded.
+[390] barra editor: [{"n":5,"naDobra":5,"sw":352,"cw":352,"ultimoVisivel":true,"topo":852,"base":905,"rotulos":["Desfazer","Estilo do parágrafo","Negrito","Lista com marcadores","Mais ferramentas"]}]
+[390] cursor base y=0; barra-publicar y=770..832
+[390] Publicar (gatilho) em x=266 y=777 -> rodapé; rótulo "Opções"
+[390] ERRO editor/T16: locator.click: Timeout 90000ms exceeded.
+[390] T21 capa: seletor abriu ao tocar o item: true; altura da página 3085px
+[390] T21 personagem: seletor abriu ao tocar o item: true; altura da página 1022px
+[390] ERRO T21 banner: locator.click: Timeout 90000ms exceeded.

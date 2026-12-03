@@ -52,9 +52,7 @@
       "player": false,
       "colisoesTopo": [],
       "colisoesFim": [],
-      "fixos": [
-        "site-header"
-      ],
+      "fixos": [],
       "ultimo": {
         "ok": true,
         "texto": "Korú"

@@ -17,6 +17,7 @@ import * as React from "react"
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react"
 
 import { SectionHeader } from "@/components/koru/section-header"
+import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 interface CarrosselProps {
@@ -97,7 +98,7 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
     <section aria-labelledby={idTitulo} className="overflow-x-clip">
       {banner}
       <div className="site-container">
-        {rotulo && <p className="mb-2 text-caption uppercase">{rotulo}</p>}
+        {rotulo && <p className="mb-2 text-leitura-rotulo font-bold uppercase">{rotulo}</p>}
         <SectionHeader
           id={idTitulo}
           titulo={titulo}
@@ -141,20 +142,11 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
 }
 
 function Seta({ direcao, desabilitada, onClick }: { direcao: 1 | -1; desabilitada: boolean; onClick: () => void }) {
+  // UI-02: a secundária do sistema em círculo (size="icone"); desabilitada = fio tracejado (button.tsx).
   return (
-    <button
-      type="button"
-      tabIndex={-1}
-      onClick={onClick}
-      disabled={desabilitada}
-      className={cn(
-        "inline-flex h-11 w-11 items-center justify-center rounded-sm border border-ink bg-mist-100 font-serif text-obra font-bold",
-        "transition-colors duration-150 ease-[ease] hover:bg-mist-200",
-        "disabled:cursor-default disabled:border-dashed disabled:bg-paper disabled:hover:bg-paper"
-      )}
-    >
+    <Button variant="secundaria" size="icone" tabIndex={-1} onClick={onClick} disabled={desabilitada} className="disabled:cursor-default">
       {direcao === 1 ? <ArrowRightIcon aria-hidden="true" className="size-5" /> : <ArrowLeftIcon aria-hidden="true" className="size-5" />}
       <span className="sr-only">{direcao === 1 ? "Próximos" : "Anteriores"}</span>
-    </button>
+    </Button>
   )
 }

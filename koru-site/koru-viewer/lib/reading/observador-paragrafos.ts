@@ -133,7 +133,11 @@ export function observarParagrafos(raiz: HTMLElement, slug: string): () => void 
   const titulos = Array.from(raiz.querySelectorAll<HTMLElement>("h2[id]"))
   const secaoAtual = (): string | null => {
     if (titulos.length === 0) return null
-    const linha = Math.max(alturaDoTopo(), HEADER_PX) + Math.min(window.innerHeight * 0.25, 160)
+    // LEI-07: a seção acende quando o título chega à metade de cima da área
+    // de leitura (não só a 160px do topo), para que "IV" no meio da tela já
+    // seja o item atual.
+    const topo = Math.max(alturaDoTopo(), HEADER_PX)
+    const linha = topo + (window.innerHeight - topo) * 0.45
     let achado = titulos[0].id
     for (const h of titulos) {
       if (h.getBoundingClientRect().top <= linha) achado = h.id

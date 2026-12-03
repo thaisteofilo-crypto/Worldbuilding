@@ -1,0 +1,40 @@
+lib/grafismo/base.ts:16:function rgb(hex: string): [number, number, number] {
+lib/grafismo/base.ts:21:  const c = rgb(hex).map((x) => {
+lib/grafismo/base.ts:33:  const [ra, ga, ba] = rgb(a)
+lib/grafismo/base.ts:34:  const [rb, gb, bb] = rgb(b)
+lib/grafismo/faixas.ts:35:function rgb(hex: string): [number, number, number] {
+lib/grafismo/faixas.ts:40:  const [ra, ga, ba] = rgb(a)
+lib/grafismo/faixas.ts:41:  const [rb, gb, bb] = rgb(b)
+lib/sanitize-md.ts:70:        return part.replace(/\{/g, "&#123;").replace(/\}/g, "&#125;")
+lib/social/cores.ts:10:  jan: "#9ec4ba",
+lib/social/cores.ts:11:  fev: "#b5373a",
+lib/social/cores.ts:12:  mar: "#e0563b",
+lib/social/cores.ts:13:  abr: "#b3a0c8",
+lib/social/cores.ts:14:  mai: "#1e8b45",
+lib/social/cores.ts:15:  jun: "#eadfd0",
+lib/social/cores.ts:16:  jul: "#a8977f",
+lib/social/cores.ts:17:  ago: "#0b86bf",
+lib/social/cores.ts:18:  set: "#c27f2e",
+lib/social/cores.ts:19:  out: "#dcd77f",
+lib/social/cores.ts:20:  nov: "#7d6058",
+lib/social/cores.ts:21:  dez: "#d99c97",
+lib/social/cores.ts:22:  paper: "#f6f0e4",
+lib/social/cores.ts:23:  ink: "#2a2420",
+lib/social/cores.ts:24:  "ink-soft": "#2a2420",
+lib/social/cores.ts:25:  "mist-50": "#f0e8da",
+lib/social/cores.ts:26:  "mist-100": "#eadfd0",
+lib/social/cores.ts:27:  "mist-200": "#dccdb9",
+lib/social/cores.ts:28:  destaque: "#b5373a",
+lib/social/cores.ts:29:  selecao: "#dcd77f",
+lib/social/cores.ts:30:  "ink-muted": "#7d6058",
+lib/social/cores.ts:31:  coral: "#b5373a",
+lib/social/cores.ts:32:  pinho: "#9ec4ba",
+lib/social/cores.ts:33:  amarelo: "#dcd77f",
+lib/social/cores.ts:34:  "rosa-palido": "#eadfd0",
+lib/social/cores.ts:35:  petroleo: "#9ec4ba",
+lib/social/cores.ts:36:  azul: "#a8977f",
+lib/social/cores.ts:37:  oru: "#c27f2e",
+lib/social/cores.ts:38:  temu: "#b3a0c8",
+lib/social/cores.ts:39:  bomi: "#d99c97",
+lib/social/cores.ts:40:  solido: "#7d6058",
+lib/social/cores.ts:41:  azulfrio: "#9ec4ba",

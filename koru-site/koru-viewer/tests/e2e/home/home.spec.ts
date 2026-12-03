@@ -15,8 +15,8 @@ const VIEWPORTS = { ...VP, largo: { width: 1920, height: 1080 } } as const
 // Servidor de revisão em modo dev compartilhado: cada página leva 10–30s.
 test.describe.configure({ timeout: 240_000 })
 
-/** Ação primária do slide da vez no carrossel de obras (Figma 55:150). */
-const PRIMARIO = "main [data-slide]:not([inert]) [data-slot='button']:is([data-acao='ler'], [data-acao='continuar'])"
+/** R6: com leitura salva, a ação primária é o "Continuar" da faixa do topo (retomar.tsx). */
+const PRIMARIO = "main [data-slot='retomar'] a[data-acao='continuar']"
 
 async function abrirHome(page: Page, progresso?: Record<string, unknown>) {
   if (progresso) {
@@ -25,10 +25,10 @@ async function abrirHome(page: Page, progresso?: Record<string, unknown>) {
     }, progresso)
   }
   await page.goto("/", { waitUntil: "domcontentloaded", timeout: 150_000 })
-  // Hidratado: o carrossel já marcou os slides fora da vez como inert.
+  // Hidratado: os 3 passos estão na tela e os trilhos já têm o tabindex itinerante.
   await page.waitForFunction(
     () =>
-      document.querySelectorAll("[data-slide][inert]").length > 0 &&
+      document.querySelectorAll("[data-passo]").length === 3 &&
       [...document.querySelectorAll("section[aria-labelledby^='secao-'] ul")].every((ul) => ul.querySelectorAll("a[href]:not([tabindex='-1'])").length <= 1),
     null,
     { timeout: 90_000 }
@@ -49,7 +49,9 @@ async function primariosNaDobra(page: Page) {
       const r = el.getBoundingClientRect()
       if (r.width === 0 || r.height === 0 || r.top >= innerHeight || r.bottom <= 0 || r.left >= innerWidth || r.right <= 0) continue
       if (s.visibility === "hidden" || el.closest("[aria-hidden=true]")) continue
-      if (s.backgroundColor === "rgb(0, 0, 0)") achados.push({ texto: el.textContent?.trim() ?? "", bottom: r.bottom })
+      if (el.closest("[hidden]")) continue
+      const soma = (s.backgroundColor.match(/\d+/g) ?? ["255", "255", "255"]).slice(0, 3).reduce((a, c) => a + Number(c), 0)
+      if (soma < 200) achados.push({ texto: el.textContent?.trim() ?? "", bottom: r.bottom })
     }
     return { achados, altura: innerHeight }
   })
@@ -62,7 +64,7 @@ test.describe("HOME-01 · primeira dobra", () => {
       await abrirHome(page)
       const { achados, altura } = await primariosNaDobra(page)
       expect(achados).toHaveLength(1)
-      expect(achados[0].texto).toBe("Começar pelo Mundo")
+      expect(achados[0].texto).toBe("Começar pela Bíblia")
       expect(achados[0].bottom).toBeLessThan(altura)
       await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
       // Figma 55:150 empilha o grafismo abaixo do texto no celular: a 320×568 ele
@@ -110,7 +112,7 @@ test.describe("HOME-01 · primeira dobra", () => {
   })
 })
 
-test.describe("HOME-02 · carrossel e índice", () => {
+test.describe("HOME-02 · caminho de leitura e personagens", () => {
   test("no máximo 25 focáveis", async ({ page }) => {
     await abrirHome(page)
     expect(await contarFocaveis(page)).toBeLessThanOrEqual(25)
@@ -120,7 +122,7 @@ test.describe("HOME-02 · carrossel e índice", () => {
     await abrirHome(page)
     const trilhos = page.locator("section[aria-labelledby^='secao-'] ul")
     const n = await trilhos.count()
-    expect(n).toBeGreaterThanOrEqual(3)
+    expect(n).toBeGreaterThanOrEqual(1)
     for (let k = 0; k < n; k++) {
       const trilho = trilhos.nth(k)
       const hrefs = await trilho.locator("a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))
@@ -131,18 +133,15 @@ test.describe("HOME-02 · carrossel e índice", () => {
       // Um link por card (imagem e título no mesmo <a>).
       expect(await trilho.locator("li").evaluateAll((lis) => lis.every((li) => li.querySelectorAll("a").length === 1))).toBe(true)
     }
-    // Slides do hero fora da vez ficam inert.
-    expect(await page.locator("[data-slide]:not([inert])").count()).toBe(1)
     expect(await excessoHorizontal(page)).toBe(0)
-    const hero = page.locator("[aria-roledescription='carrossel'] > div").first()
-    const antes = await Promise.all([hero.evaluate((el) => el.scrollLeft), trilhos.first().evaluate((el) => el.scrollLeft)])
+    const antes = await trilhos.first().evaluate((el) => el.scrollLeft)
     await page.waitForTimeout(10_000)
-    expect(await Promise.all([hero.evaluate((el) => el.scrollLeft), trilhos.first().evaluate((el) => el.scrollLeft)])).toEqual(antes)
+    expect(await trilhos.first().evaluate((el) => el.scrollLeft)).toBe(antes)
   })
 
   test("← → / Home / End movem o foco entre os cards sem sair do trilho", async ({ page }) => {
     await abrirHome(page)
-    const trilho = page.locator("section[aria-labelledby='secao-biblia'] ul")
+    const trilho = page.locator("section[aria-labelledby='secao-personagens'] ul")
     await trilho.locator("a[href]:not([tabindex='-1'])").focus()
     await page.keyboard.press("ArrowRight")
     const segundo = await trilho.locator("li").nth(1).locator("a").getAttribute("href")
@@ -154,23 +153,14 @@ test.describe("HOME-02 · carrossel e índice", () => {
     expect(await trilho.locator("a[href]:not([tabindex='-1'])").count()).toBe(1)
   })
 
-  test("Comece por aqui: 1 linha por obra, linha inteira clicável", async ({ page }) => {
+  test("Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo", async ({ page }) => {
     await abrirHome(page)
-    const linhas = page.locator("section[aria-labelledby='comece-titulo'] li")
-    expect(await linhas.count()).toBe(4) // Mundo, Bíblia, Contos, Livro
-    const medidas = await linhas.evaluateAll((lis) =>
-      lis.map((li) => {
-        const a = li.querySelector("a")!
-        return { links: li.querySelectorAll("a").length, li: li.getBoundingClientRect().width, a: a.getBoundingClientRect().width, h: a.getBoundingClientRect().height }
-      })
-    )
-    for (const m of medidas) {
-      expect(m.links).toBe(1)
-      expect(Math.abs(m.li - m.a)).toBeLessThanOrEqual(1)
-      expect(m.h).toBeGreaterThanOrEqual(44)
-    }
-    const hrefs = await linhas.locator("a").evaluateAll((as) => as.map((a) => a.getAttribute("href")))
-    expect(hrefs[0]).toBe("/mundo")
+    const passos = page.locator("section[aria-labelledby='comece-titulo'] [data-passo]")
+    expect(await passos.evaluateAll((ps) => ps.map((p) => p.getAttribute("data-passo")))).toEqual(["biblia", "contos", "livro"])
+    const acoes = await passos.evaluateAll((ps) => ps.map((p) => [...p.querySelectorAll("a[data-slot='button']")].map((a) => a.getAttribute("href"))))
+    expect(acoes[0]).toEqual(["/mundo"])
+    expect(acoes[1][0]).toMatch(/^\/contos\//)
+    expect(acoes[2].length).toBeLessThanOrEqual(1)
   })
 
   test("alvos de toque ≥ 44px dentro do <main>", async ({ page }) => {
@@ -195,10 +185,10 @@ test.describe("HOME-02 · carrossel e índice", () => {
 })
 
 test.describe("Tarefas da §4", () => {
-  test("tarefa 1 · primeira leitura em 1 toque, sem campos", async ({ page }) => {
+  test("tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos", async ({ page }) => {
     await abrirHome(page)
     const { toques, campos } = await countTaps(page, async (t) => {
-      await t.tocar(page.getByRole("link", { name: "Começar pelo Mundo", exact: true }))
+      await t.tocar(page.getByRole("link", { name: "Começar pela Bíblia", exact: true }))
     })
     await page.waitForURL(/\/mundo/, { waitUntil: "commit" })
     await expect(page.locator("main p").first()).toBeVisible()
@@ -221,9 +211,7 @@ test.describe("Tarefas da §4", () => {
     test.skip(mundo.status() === 404, "depende da página /mundo (P3)")
     await abrirHome(page)
     const { toques } = await countTaps(page, async (t) => {
-      await t.tocar(page.locator("section[aria-labelledby='comece-titulo'] a[href='/mundo']"))
-      await page.waitForURL(/\/mundo/)
-      await t.tocar(page.locator("a[href^='/personagens/']").first())
+      await t.tocar(page.locator("main a[href^='/personagens/']").first())
     })
     await page.waitForURL(/\/personagens\//)
     expect(toques).toBeLessThanOrEqual(2)

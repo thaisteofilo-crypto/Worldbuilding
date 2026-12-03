@@ -1,0 +1,1083 @@
+{
+ "home-390": {
+  "h1": "Korú",
+  "h1Bottom": 185,
+  "pretos": [
+   "Começar pelo Mundo@603",
+   "@921"
+  ],
+  "naDobra": 1,
+  "ih": 844,
+  "focaveis": 65,
+  "hrefs": [
+   "#conteudo",
+   "Menu",
+   "/",
+   "/entrar",
+   "/livro/01",
+   "/mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temiku",
+   "Obra anterior",
+   "Próxima obra",
+   "/mundo",
+   "/biblia/parte-00",
+   "/mundo#personagens",
+   "/livro/01",
+   "Próximos",
+   "/biblia/manifesto",
+   "/biblia/parte-00",
+   "/biblia/parte-01",
+   "/biblia/parte-02",
+   "/biblia/parte-03",
+   "/biblia/parte-04",
+   "/biblia/parte-05",
+   "/biblia/parte-06",
+   "/biblia/parte-07",
+   "/biblia/parte-08",
+   "/biblia/glossario-de-koru",
+   "/biblia/glossario-de-lugares",
+   "Próximos",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "Próximos",
+   "/contos/amara",
+   "/contos/oruku",
+   "/contos/beku",
+   "/contos/obaru",
+   "/contos/kemdi",
+   "/contos/temi",
+   "/contos/orike",
+   "/contos/temiku",
+   "/contos/kairo",
+   "Próximos",
+   "/livro/01",
+   "/livro/02",
+   "/livro/03",
+   "/livro/04",
+   "/livro/05",
+   "/livro/06",
+   "/livro/07",
+   "/livro/08",
+   "/livro/09",
+   "/livro/10",
+   "/livro/11",
+   "/livro/12",
+   "/livro/epilogo",
+   "/"
+  ],
+  "dialogos": 0,
+  "video": 0,
+  "fixosGrandes": 0,
+  "scrollers": [
+   "DIV:1320/354 scrollbar-hide flex snap-x snap-mandator",
+   "UL:3092/390 scrollbar-hide flex snap-x snap-mandator",
+   "UL:2336/390 scrollbar-hide flex snap-x snap-mandator",
+   "UL:2336/390 scrollbar-hide flex snap-x snap-mandator",
+   "UL:3343/390 scrollbar-hide flex snap-x snap-mandator"
+  ],
+  "carW": 354,
+  "linhas": [
+   "370/354",
+   "370/354",
+   "370/354",
+   "370/354"
+  ],
+  "overflow": 0,
+  "frase": [
+   "Um mundo cuja física é feita de memória.",
+   "Mundo"
+  ]
+ },
+ "home-autoplay-390": {
+  "pos0": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "pos1": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "igual": true
+ },
+ "menu-390": {
+  "itens": [
+   "Bíblia",
+   "Contos",
+   "Livro",
+   "Personagens",
+   "Perguntas ao mundo",
+   "Entrar"
+  ],
+  "grupos": 3,
+  "busca": true,
+  "buscaTop": 193,
+  "bg": "rgb(28, 28, 28)",
+  "raio": "24px",
+  "top": 134,
+  "h": 710,
+  "italic": false,
+  "current": [
+   "Contos"
+  ]
+ },
+ "sumario-390/contos/amara": {
+  "pontos": [
+   {
+    "atual": "I. A escuta",
+    "ariaCur": "location",
+    "visivel": "II • O que se acumula",
+    "pct": false
+   },
+   {
+    "atual": "I. A escuta",
+    "ariaCur": "location",
+    "visivel": "IV • O que chegou perto s",
+    "pct": false
+   },
+   {
+    "atual": "I. A escuta",
+    "ariaCur": "location",
+    "visivel": "VI",
+    "pct": false
+   }
+  ],
+  "fechar": {
+   "y1": 10414,
+   "y2": 10414,
+   "diff": 0,
+   "dlg": null
+  }
+ },
+ "sumario-390/livro/01": {
+  "pontos": [
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   },
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   },
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   }
+  ],
+  "fechar": {
+   "y1": 14324,
+   "y2": 14324,
+   "diff": 0,
+   "dlg": {
+    "h": 717,
+    "itens": 16
+   }
+  }
+ },
+ "sumario-390/biblia/parte-01": {
+  "pontos": [
+   {
+    "atual": "A NATUREZA DO AKWU",
+    "ariaCur": "location",
+    "visivel": "A NATUREZA DO AKWU",
+    "pct": false
+   },
+   {
+    "atual": "SISTEMA DE LUZ",
+    "ariaCur": "location",
+    "visivel": "LUZ TEMU",
+    "pct": false
+   },
+   {
+    "atual": "ZOEJI, O TEMPO ESPIRAL",
+    "ariaCur": "location",
+    "visivel": "ZOEJI, O TEMPO ESPIRAL",
+    "pct": false
+   }
+  ],
+  "fechar": {
+   "y1": 2742,
+   "y2": 2742,
+   "diff": 0,
+   "dlg": {
+    "h": 396,
+    "itens": 4
+   }
+  }
+ },
+ "glossario-390": {
+  "termos": 17,
+  "r": [
+   {
+    "termo": "Rimba Ngozi",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   },
+   "erro locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[",
+   "erro locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[",
+   "erro locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[",
+   "erro locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('["
+  ]
+ },
+ "mun01-texto-390": "erro locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href^=\"/personagens/\"]:visible').first(",
+ "ficha-390-temiku": {
+  "blocos": [
+   "DIV:",
+   "IMG:",
+   "IMG:",
+   "IMG:",
+   "H1:Temiku",
+   "P:Não nasceu: emergiu do Bomi Ve",
+   "A:Ler o conto de Temiku"
+  ],
+  "nImg": 3,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Temiku->/contos/temiku@812"
+  ],
+  "ih": 844,
+  "conexoes": [
+   "Amara, Origem: a dissolução que a formou",
+   "Oruku, Frequência: a Luz Limiar nas veias",
+   "Temi, Cuidado sem exigência",
+   "Kairo, Contraponto: excesso e ausência de memória"
+  ]
+ },
+ "ficha-390-oruku": {
+  "blocos": [
+   "DIV:",
+   "H1:Oruku",
+   "P:Azuri em passagem presa. Não a",
+   "A:Ler o conto de Oruku"
+  ],
+  "nImg": 0,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Oruku->/contos/oruku@812"
+  ],
+  "ih": 844,
+  "conexoes": [
+   "Amara, Permaneceu durante a dissolução dela",
+   "Temiku, A frequência dele corre nas veias dela",
+   "Orike, Ela o sente sem localizá-lo"
+  ]
+ },
+ "ficha-390-amara": {
+  "blocos": [
+   "DIV:",
+   "IMG:",
+   "IMG:",
+   "IMG:",
+   "H1:Amara",
+   "P:Onkweri que se dissolveu no Ri",
+   "A:Ler o conto de Amara"
+  ],
+  "nImg": 3,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Amara->/contos/amara@812"
+  ],
+  "ih": 844,
+  "conexoes": [
+   "Temiku, Origem: a dissolução dela formou Temiku",
+   "Oruku, Presença que permaneceu durante a dissolução"
+  ]
+ },
+ "mundo-390": {
+  "foc": 32,
+  "altura": 9035,
+  "carrossel": 0,
+  "busca": true
+ },
+ "biblia-tabelas": [
+  {
+   "url": "/biblia/manifesto",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-00",
+   "n": 2,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-01",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-02",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-03",
+   "n": 5,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-04",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-05",
+   "n": 10,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-06",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-07",
+   "n": 2,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/parte-08",
+   "n": 0,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/glossario-de-koru",
+   "n": 4,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  },
+  {
+   "url": "/biblia/glossario-de-lugares",
+   "n": 18,
+   "semRegiao": 0,
+   "semScope": 0,
+   "overflow": 0
+  }
+ ],
+ "perguntar-390": {
+  "status": [],
+  "tentar": 0,
+  "digitos": [],
+  "acordeao": 13
+ },
+ "busca-390": "erro locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog] [role=combobox], [role=dial",
+ "estado-390/manutencao": {
+  "h1": "O Korú está em manutenção por alguns minutos.",
+  "acoes": [
+   "O LivroDo começo",
+   "AmaraConto de Origem",
+   "OrukuConto de Origem",
+   "BekuConto de Contexto",
+   "ObaruConto de Contexto",
+   "KemdiConto de Contexto",
+   "TemiConto de Contexto",
+   "OrikeConto Especial",
+   "TemikuConto de Origem",
+   "KairoConto de Origem"
+  ],
+  "img": 2
+ },
+ "estado-390/nao-existe": {
+  "h1": "Este caminho não existe no Korú.",
+  "acoes": [
+   "Voltar ao início"
+  ],
+  "img": 2
+ },
+ "estado-390/perguntas-ao-mundo/nao-existe-xyz": {
+  "h1": "Este caminho não existe no Korú.",
+  "acoes": [
+   "Voltar ao início"
+  ],
+  "img": 2
+ },
+ "home-320": {
+  "h1": "Korú",
+  "h1Bottom": 173,
+  "pretos": [
+   "Começar pelo Mundo@614",
+   "@893"
+  ],
+  "naDobra": 0,
+  "ih": 568,
+  "focaveis": 65,
+  "hrefs": [
+   "#conteudo",
+   "Menu",
+   "/",
+   "/entrar",
+   "/livro/01",
+   "/mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temiku",
+   "Obra anterior",
+   "Próxima obra",
+   "/mundo",
+   "/biblia/parte-00",
+   "/mundo#personagens",
+   "/livro/01",
+   "Próximos",
+   "/biblia/manifesto",
+   "/biblia/parte-00",
+   "/biblia/parte-01",
+   "/biblia/parte-02",
+   "/biblia/parte-03",
+   "/biblia/parte-04",
+   "/biblia/parte-05",
+   "/biblia/parte-06",
+   "/biblia/parte-07",
+   "/biblia/parte-08",
+   "/biblia/glossario-de-koru",
+   "/biblia/glossario-de-lugares",
+   "Próximos",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "Próximos",
+   "/contos/amara",
+   "/contos/oruku",
+   "/contos/beku",
+   "/contos/obaru",
+   "/contos/kemdi",
+   "/contos/temi",
+   "/contos/orike",
+   "/contos/temiku",
+   "/contos/kairo",
+   "Próximos",
+   "/livro/01",
+   "/livro/02",
+   "/livro/03",
+   "/livro/04",
+   "/livro/05",
+   "/livro/06",
+   "/livro/07",
+   "/livro/08",
+   "/livro/09",
+   "/livro/10",
+   "/livro/11",
+   "/livro/12",
+   "/livro/epilogo",
+   "/"
+  ],
+  "dialogos": 0,
+  "video": 0,
+  "fixosGrandes": 0,
+  "scrollers": [
+   "DIV:1040/284 scrollbar-hide flex snap-x snap-mandator",
+   "UL:2436/320 scrollbar-hide flex snap-x snap-mandator",
+   "UL:1845/320 scrollbar-hide flex snap-x snap-mandator",
+   "UL:1845/320 scrollbar-hide flex snap-x snap-mandator",
+   "UL:2633/320 scrollbar-hide flex snap-x snap-mandator"
+  ],
+  "carW": 284,
+  "linhas": [
+   "300/284",
+   "300/284",
+   "300/284",
+   "300/284"
+  ],
+  "overflow": 0,
+  "frase": [
+   "Um mundo cuja física é feita de memória.",
+   "Mundo"
+  ]
+ },
+ "home-1440": {
+  "h1": "Korú",
+  "h1Bottom": 292,
+  "pretos": [
+   "Começar pelo Mundo@797",
+   "@995"
+  ],
+  "naDobra": 1,
+  "ih": 900,
+  "focaveis": 68,
+  "hrefs": [
+   "#conteudo",
+   "/",
+   "/mundo",
+   "/contos/amara",
+   "/livro/01",
+   "Buscar",
+   "/entrar",
+   "/livro/01",
+   "/mundo",
+   "Ouvir as regras",
+   "As regras",
+   "A Bíblia de Korú",
+   "Nove personagens",
+   "A História de Temiku",
+   "Obra anterior",
+   "Próxima obra",
+   "/mundo",
+   "/biblia/parte-00",
+   "/mundo#personagens",
+   "/livro/01",
+   "Próximos",
+   "/biblia/manifesto",
+   "/biblia/parte-00",
+   "/biblia/parte-01",
+   "/biblia/parte-02",
+   "/biblia/parte-03",
+   "/biblia/parte-04",
+   "/biblia/parte-05",
+   "/biblia/parte-06",
+   "/biblia/parte-07",
+   "/biblia/parte-08",
+   "/biblia/glossario-de-koru",
+   "/biblia/glossario-de-lugares",
+   "Próximos",
+   "/personagens/temiku",
+   "/personagens/amara",
+   "/personagens/oruku",
+   "/personagens/beku",
+   "/personagens/obaru",
+   "/personagens/kemdi",
+   "/personagens/temi",
+   "/personagens/orike",
+   "/personagens/kairo",
+   "Próximos",
+   "/contos/amara",
+   "/contos/oruku",
+   "/contos/beku",
+   "/contos/obaru",
+   "/contos/kemdi",
+   "/contos/temi",
+   "/contos/orike",
+   "/contos/temiku",
+   "/contos/kairo",
+   "Próximos",
+   "/livro/01",
+   "/livro/02",
+   "/livro/03",
+   "/livro/04",
+   "/livro/05",
+   "/livro/06",
+   "/livro/07",
+   "/livro/08",
+   "/livro/09",
+   "/livro/10",
+   "/livro/11",
+   "/livro/12",
+   "/livro/epilogo",
+   "/"
+  ],
+  "dialogos": 0,
+  "video": 0,
+  "fixosGrandes": 0,
+  "scrollers": [
+   "DIV:5552/1400 scrollbar-hide flex snap-x snap-mandator",
+   "UL:4260/1440 scrollbar-hide flex snap-x snap-mandator",
+   "UL:3203/1440 scrollbar-hide flex snap-x snap-mandator",
+   "UL:3203/1440 scrollbar-hide flex snap-x snap-mandator",
+   "UL:4613/1440 scrollbar-hide flex snap-x snap-mandator"
+  ],
+  "carW": 1400,
+  "linhas": [
+   "1416/1400",
+   "1416/1400",
+   "1416/1400",
+   "1416/1400"
+  ],
+  "overflow": 0,
+  "frase": [
+   "Um mundo cuja física é feita de memória.",
+   "Mundo"
+  ]
+ },
+ "home-autoplay-1440": {
+  "pos0": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "pos1": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "igual": true
+ },
+ "sumario-1440/contos/amara": {
+  "pontos": [
+   {
+    "atual": "II. O que se acumula",
+    "ariaCur": "location",
+    "visivel": "II • O que se acumula",
+    "pct": false
+   },
+   {
+    "atual": "III. A presença que não t",
+    "ariaCur": "location",
+    "visivel": "IV • O que chegou perto s",
+    "pct": false
+   },
+   {
+    "atual": "VI",
+    "ariaCur": "location",
+    "visivel": "VI",
+    "pct": false
+   }
+  ],
+  "fechar": null
+ },
+ "sumario-1440/livro/01": {
+  "pontos": [
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   },
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   },
+   {
+    "atual": "I · O que ela é",
+    "ariaCur": "location",
+    "visivel": null,
+    "pct": false
+   }
+  ],
+  "fechar": null
+ },
+ "sumario-1440/biblia/parte-01": {
+  "pontos": [
+   {
+    "atual": "A NATUREZA DO AKWU",
+    "ariaCur": "location",
+    "visivel": "A NATUREZA DO AKWU",
+    "pct": false
+   },
+   {
+    "atual": "SISTEMA DE LUZ",
+    "ariaCur": "location",
+    "visivel": "LUZ TEMU",
+    "pct": false
+   },
+   {
+    "atual": "ZOEJI, O TEMPO ESPIRAL",
+    "ariaCur": "location",
+    "visivel": "ZOEJI, O TEMPO ESPIRAL",
+    "pct": false
+   }
+  ],
+  "fechar": null
+ },
+ "glossario-1440": {
+  "termos": 17,
+  "r": [
+   {
+    "termo": "Rimba Ngozi",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   },
+   {
+    "termo": "Ariku",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   },
+   {
+    "termo": "Amara",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   },
+   {
+    "termo": "Bomi Veh",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   },
+   {
+    "termo": "Oru",
+    "navegou": false,
+    "d": null,
+    "focoVolta": true
+   }
+  ]
+ },
+ "mun01-texto-1440": "erro page.waitForURL: Timeout 120000ms exceeded.\n=========================== logs ===========================\nwaiting for nav",
+ "ficha-1440-temiku": {
+  "blocos": [
+   "DIV:",
+   "IMG:",
+   "IMG:",
+   "IMG:",
+   "H1:Temiku",
+   "P:Não nasceu: emergiu do Bomi Ve",
+   "A:Ler o conto de Temiku",
+   "DETAILS:EspécieHíbrida, Azuri e Onkwer",
+   "DETAILS:CorpoQuadrúpede de estrutura O",
+   "DETAILS:MarcasSem Isilo-Ori: não foi e",
+   "DETAILS:EstadoEquilíbrio instável. Com",
+   "DETAILS:ConexõesAmaraOrigem: a dissolu",
+   "UL:AmaraOrigem: a dissolução que ",
+   "A:AmaraOrigem: a dissolução que ",
+   "A:OrukuFrequência: a Luz Limiar ",
+   "A:TemiCuidado sem exigência",
+   "A:KairoContraponto: excesso e au",
+   "A:Todos os personagens"
+  ],
+  "nImg": 3,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Temiku->/contos/temiku@370"
+  ],
+  "ih": 900,
+  "conexoes": [
+   "Amara, Origem: a dissolução que a formou",
+   "Oruku, Frequência: a Luz Limiar nas veias",
+   "Temi, Cuidado sem exigência",
+   "Kairo, Contraponto: excesso e ausência de memória"
+  ]
+ },
+ "ficha-1440-oruku": {
+  "blocos": [
+   "DIV:",
+   "H1:Oruku",
+   "P:Azuri em passagem presa. Não a",
+   "A:Ler o conto de Oruku",
+   "DETAILS:EspécieAzuri, fora do ciclo.",
+   "DETAILS:CorpoNunca aparece. O rastro d",
+   "DETAILS:EstadoFrequência sem receptor,",
+   "DETAILS:ConexõesAmaraPermaneceu durant",
+   "UL:AmaraPermaneceu durante a diss",
+   "A:AmaraPermaneceu durante a diss",
+   "A:TemikuA frequência dele corre ",
+   "A:OrikeEla o sente sem localizá-",
+   "A:Todos os personagens"
+  ],
+  "nImg": 0,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Oruku->/contos/oruku@336"
+  ],
+  "ih": 900,
+  "conexoes": [
+   "Amara, Permaneceu durante a dissolução dela",
+   "Temiku, A frequência dele corre nas veias dela",
+   "Orike, Ela o sente sem localizá-lo"
+  ]
+ },
+ "ficha-1440-amara": {
+  "blocos": [
+   "DIV:",
+   "IMG:",
+   "IMG:",
+   "IMG:",
+   "H1:Amara",
+   "P:Onkweri que se dissolveu no Ri",
+   "A:Ler o conto de Amara",
+   "DETAILS:EspécieOnkweri. Dissolvida.",
+   "DETAILS:CorpoQuadrúpede de chifres méd",
+   "DETAILS:MarcasSem luz própria: uma sup",
+   "DETAILS:EstadoDissolvida. Aparece só e",
+   "DETAILS:ConexõesTemikuOrigem: a dissol",
+   "UL:TemikuOrigem: a dissolução del",
+   "A:TemikuOrigem: a dissolução del",
+   "A:OrukuPresença que permaneceu d",
+   "A:Todos os personagens"
+  ],
+  "nImg": 3,
+  "detOpen": 0,
+  "prim": [
+   "Ler o conto de Amara->/contos/amara@336"
+  ],
+  "ih": 900,
+  "conexoes": [
+   "Temiku, Origem: a dissolução dela formou Temiku",
+   "Oruku, Presença que permaneceu durante a dissolução"
+  ]
+ },
+ "mundo-1440": {
+  "foc": 41,
+  "altura": 8548,
+  "carrossel": 0,
+  "busca": true
+ },
+ "perguntar-1440": {
+  "status": [],
+  "tentar": 0,
+  "digitos": [],
+  "acordeao": 17
+ },
+ "busca-1440": "erro locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=dialog] [role=combobox], [role=dial",
+ "estado-1440/manutencao": {
+  "h1": "O Korú está em manutenção por alguns minutos.",
+  "acoes": [
+   "O LivroDo começo",
+   "AmaraConto de Origem",
+   "OrukuConto de Origem",
+   "BekuConto de Contexto",
+   "ObaruConto de Contexto",
+   "KemdiConto de Contexto",
+   "TemiConto de Contexto",
+   "OrikeConto Especial",
+   "TemikuConto de Origem",
+   "KairoConto de Origem"
+  ],
+  "img": 2
+ },
+ "estado-1440/nao-existe": {
+  "h1": "Este caminho não existe no Korú.",
+  "acoes": [
+   "Voltar ao início"
+  ],
+  "img": 2
+ },
+ "estado-1440/perguntas-ao-mundo/nao-existe-xyz": {
+  "h1": "Este caminho não existe no Korú.",
+  "acoes": [
+   "Voltar ao início"
+  ],
+  "img": 2
+ },
+ "hover-1440": {
+  "cls": 0,
+  "hv": [
+   {
+    "antes": {
+     "viz": [
+      193,
+      6,
+      71
+     ],
+     "w": 56,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": [
+      193,
+      6,
+      71
+     ],
+     "w": 56,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": [
+      287,
+      6,
+      52
+     ],
+     "w": 71,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": [
+      287,
+      6,
+      52
+     ],
+     "w": 71,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": null,
+     "w": 52,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": null,
+     "w": 52,
+     "dur": "0s|0.2s",
+     "ease": "ease|cubic-bezier(0.23, 1, 0.32, 1)",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": [
+      20,
+      1149,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": [
+      20,
+      508,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgb(240, 243, 238)"
+    },
+    "mudouViz": true,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": [
+      20,
+      566,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": [
+      20,
+      566,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgb(240, 243, 238)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": [
+      20,
+      624,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": [
+      20,
+      624,
+      1400
+     ],
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgb(240, 243, 238)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   },
+   {
+    "antes": {
+     "viz": null,
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    "depois": {
+     "viz": null,
+     "w": 1416,
+     "dur": "0.15s|0s",
+     "ease": "cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32",
+     "fw": "400/normal",
+     "bg": "rgb(240, 243, 238)"
+    },
+    "mudouViz": false,
+    "mudouW": false
+   }
+  ]
+ }
+}

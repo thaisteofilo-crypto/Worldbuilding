@@ -1,0 +1,5508 @@
+{
+ "data": "2026-11-24T19:12:41.297Z",
+ "rodada": "R6 revisor R4",
+ "base": "http://localhost:3000",
+ "res": [
+  {
+   "w": 320,
+   "rota": "/",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/01",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/02",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Akwu\"",
+     "b": "button.press.relative \"Ouvir Manhãs\"",
+     "area": 242,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Akwu\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 280,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Oru\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 312,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 320,
+   "rota": "/livro/03",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Ouvir A cidade\"",
+     "area": 1024,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/livro/04",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Oru\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1173,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Oru\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 228,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 320,
+   "rota": "/livro/05",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/06",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/07",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Bomi Veh\"",
+     "b": "button.press.relative \"Ouvir O projeto do fim do luto\"",
+     "area": 1467,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/livro/08",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/09",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/10",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Ngurui\"",
+     "b": "button.press.relative \"Ouvir A noite antes\"",
+     "area": 133,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Ngurui\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 490,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Ngurui\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 51,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 320,
+   "rota": "/livro/11",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/livro/12",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Temu\"",
+     "b": "button.press.relative \"Ouvir O retorno\"",
+     "area": 685,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/livro/epilogo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/temiku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/amara",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/oruku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Luz Limiar\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 754,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Luz Limiar\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 835,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 320,
+   "rota": "/contos/beku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/obaru",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/kemdi",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/temi",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Temi\"",
+     "b": "button.press.relative \"Ouvir Temi · Conto de Contexto\"",
+     "area": 221,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/contos/orike",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/contos/kairo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1936,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 1362,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-00",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-01",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-02",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-03",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-04",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-05",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-06",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-07",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/parte-08",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/manifesto",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/glossario-de-koru",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/biblia/glossario-de-lugares",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 167,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 167,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 167,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Círculo Azul-Frio\"",
+     "w": 134,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Base de Orike\"",
+     "w": 111,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareiras de Ima-ri\"",
+     "w": 148,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareira Leste\"",
+     "w": 111,
+     "h": 23
+    },
+    {
+     "el": "a.underline.decoration-1 \"Jobi-Koro\"",
+     "w": 79,
+     "h": 23
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/mundo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Áudio em breve: este texto ainda não tem\"",
+     "area": 2256,
+     "fixo": true
+    },
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 756,
+     "fixo": true
+    },
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 1728,
+     "fixo": true
+    },
+    {
+     "a": "a.underline.underline-offset-4 \"Geografia · Ikwe e seus Lugares\"",
+     "b": "button.press.relative \"Áudio em breve: este texto ainda não tem\"",
+     "area": 1948,
+     "fixo": true
+    },
+    {
+     "a": "a.underline.underline-offset-4 \"Geografia · Ikwe e seus Lugares\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 652,
+     "fixo": true
+    },
+    {
+     "a": "a.underline.underline-offset-4 \"Geografia · Ikwe e seus Lugares\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 987,
+     "fixo": true
+    }
+   ],
+   "nSobre": 6
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/temiku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Temiku\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 1920,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/amara",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Amara\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 1920,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/oruku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Oruku\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/beku",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Beku\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 1920,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/obaru",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Obaru\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/kemdi",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Kemdi\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/temi",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Temi\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/orike",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Orike\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/kairo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.press.relative \"Ler o conto de Kairo\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 911,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 320,
+   "rota": "/perguntas-ao-mundo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h3.flex \"O que acontece quando alguém se dissolve\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 2256,
+     "fixo": true
+    },
+    {
+     "a": "button#radix-_R_dn5esnebdkkndlb_.press-grande.group \"O que acontece quando alguém se dissolve\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 2256,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 320,
+   "rota": "/entrar",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/manutencao",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/rota-que-nao-existe",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 39,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 39,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/leitoras",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/leitoras/contos/amara",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"Amara havia encostado a testa naquele tr\"",
+     "tipo": "vertical",
+     "sh": 63,
+     "ch": 42
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"(Para Amara, que havia passado a vida se\"",
+     "tipo": "vertical",
+     "sh": 462,
+     "ch": 42
+    }
+   ],
+   "nCortado": 2,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/leitoras/livro/01",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"A maioria dos Chi-Oa aprende a sentir as\"",
+     "tipo": "vertical",
+     "sh": 336,
+     "ch": 42
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"Ela pertence a um dia. A um instante de \"",
+     "tipo": "vertical",
+     "sh": 210,
+     "ch": 42
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"O Bomi Veh na clareira ficou com veias a\"",
+     "tipo": "vertical",
+     "sh": 210,
+     "ch": 42
+    }
+   ],
+   "nCortado": 3,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/conexoes",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    },
+    {
+     "el": "button.press.relative \"X\"",
+     "w": 44,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/banners",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/banners",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/cadastros",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/configuracoes",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/conversas",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/home",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/arquivo/ao-vivo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/texto/novo",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/texto/livro/01",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 320,
+   "rota": "/admin/texto/contos/amara",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Desfazer\"",
+     "area": 564,
+     "fixo": true
+    },
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Título\"",
+     "area": 564,
+     "fixo": true
+    },
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Negrito\"",
+     "area": 564,
+     "fixo": true
+    },
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Citação\"",
+     "area": 564,
+     "fixo": true
+    },
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Lista\"",
+     "area": 564,
+     "fixo": true
+    },
+    {
+     "a": "h2 \"I. A escuta\"",
+     "b": "button.press.inline-flex \"Quebra de cena\"",
+     "area": 564,
+     "fixo": true
+    }
+   ],
+   "nSobre": 6
+  },
+  {
+   "w": 320,
+   "rota": "/admin/texto/biblia/parte-00",
+   "W": 320,
+   "sw": 320,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/01",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/02",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/03",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/04",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Azuri\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 1364,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 768,
+   "rota": "/livro/05",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/06",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/07",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/08",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Ouvir A chuva\"",
+     "area": 1020,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1722,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 370,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 768,
+   "rota": "/livro/09",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/10",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Ouvir A noite antes\"",
+     "area": 476,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 327,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 768,
+   "rota": "/livro/11",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/livro/12",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Ouvir O retorno\"",
+     "area": 1519,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 768,
+   "rota": "/livro/epilogo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/temiku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/amara",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/oruku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/beku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/obaru",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/kemdi",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/temi",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/contos/orike",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Oru\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 589,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 768,
+   "rota": "/contos/kairo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-00",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-01",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Kairo\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 2682,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-02",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-03",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-04",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-05",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-06",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h2#regra-02-nao-interrompa-uma-ariku-em-crescimento.leitura-module__YvI6LW__secao \"Regra 02 Não interrompa uma Ariku em cre\"",
+     "b": "button.press.relative \"Ouvir Regras · Os 13 Acordos\"",
+     "area": 2716,
+     "fixo": true
+    },
+    {
+     "a": "h2#regra-02-nao-interrompa-uma-ariku-em-crescimento.leitura-module__YvI6LW__secao \"Regra 02 Não interrompa uma Ariku em cre\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1187,
+     "fixo": true
+    },
+    {
+     "a": "h2#regra-02-nao-interrompa-uma-ariku-em-crescimento.leitura-module__YvI6LW__secao \"Regra 02 Não interrompa uma Ariku em cre\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 3779,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-07",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/parte-08",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/manifesto",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/glossario-de-koru",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/biblia/glossario-de-lugares",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 178,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 178,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 178,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Círculo Azul-Frio\"",
+     "w": 142,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Base de Orike\"",
+     "w": 119,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareiras de Ima-ri\"",
+     "w": 158,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareira Leste\"",
+     "w": 119,
+     "h": 25
+    },
+    {
+     "el": "a.underline.decoration-1 \"Jobi-Koro\"",
+     "w": 84,
+     "h": 25
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/mundo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.underline.underline-offset-4 \"Ler a parte completa, com a mecânica do \"",
+     "w": 500,
+     "h": 25
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.underline.underline-offset-4 \"Geografia · Ikwe e seus Lugares\"",
+     "b": "button.press.relative \"Áudio em breve: este texto ainda não tem\"",
+     "area": 1997,
+     "fixo": true
+    },
+    {
+     "a": "a.underline.underline-offset-4 \"Ecossistema · O Ciclo da Memória\"",
+     "b": "button.press.relative \"Áudio em breve: este texto ainda não tem\"",
+     "area": 3127,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/temiku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/amara",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/oruku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/beku",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/obaru",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/kemdi",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/temi",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/orike",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/kairo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/perguntas-ao-mundo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/entrar",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/manutencao",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/rota-que-nao-existe",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú · início\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.inline-flex.min-h-11 \"Korú\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/leitoras",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/leitoras/contos/amara",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"(Para Amara, que havia passado a vida se\"",
+     "tipo": "vertical",
+     "sh": 129,
+     "ch": 43
+    }
+   ],
+   "nCortado": 1,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/leitoras/livro/01",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"A maioria dos Chi-Oa aprende a sentir as\"",
+     "tipo": "vertical",
+     "sh": 108,
+     "ch": 43
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"Ela pertence a um dia. A um instante de \"",
+     "tipo": "vertical",
+     "sh": 65,
+     "ch": 43
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"O Bomi Veh na clareira ficou com veias a\"",
+     "tipo": "vertical",
+     "sh": 65,
+     "ch": 43
+    }
+   ],
+   "nCortado": 3,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/conexoes",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/banners",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/banners",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/cadastros",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/configuracoes",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/conversas",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/home",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/arquivo/ao-vivo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/texto/novo",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/texto/livro/01",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/texto/contos/amara",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 768,
+   "rota": "/admin/texto/biblia/parte-00",
+   "W": 768,
+   "sw": 768,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 34,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h3.font-display.text-title \"A História de Temiku\"",
+     "b": "button.inline-flex.size-12 \"Conversar com a história\"",
+     "area": 623,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/01",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/02",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/03",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/04",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/05",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/06",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/07",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Ubomi-chi\"",
+     "b": "button.press.relative \"Ouvir O projeto do fim do luto\"",
+     "area": 1276,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Ubomi-chi\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1200,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Ubomi-chi\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 170,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/08",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/09",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/10",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Ouvir A noite antes\"",
+     "area": 68,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 320,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Jobi-Koro\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 306,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/11",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/12",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/livro/epilogo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/temiku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/amara",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/oruku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Ngurui\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 278,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Ngurui\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 2793,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/beku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/obaru",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/kemdi",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Rimba Ngozi\"",
+     "b": "button.press.relative \"Ouvir Kemdi · Conto de Contexto\"",
+     "area": 2638,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Rimba Ngozi\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 598,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/temi",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/orike",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/contos/kairo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-00",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-01",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Bomi Veh\"",
+     "b": "button.press.relative \"Ouvir Física · A Natureza do Akwu\"",
+     "area": 139,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Bomi Veh\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 431,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Bomi Veh\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 317,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Temiku\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 769,
+     "fixo": true
+    }
+   ],
+   "nSobre": 4
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-02",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-03",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-04",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-05",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-06",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Ouvir Regras · Os 13 Acordos\"",
+     "area": 257,
+     "fixo": true
+    },
+    {
+     "a": "button.relative.inline-block \"Onkweri\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 120,
+     "fixo": true
+    }
+   ],
+   "nSobre": 2
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-07",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/parte-08",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h2#era-ii-origem-as-primeiras-criaturas.leitura-module__YvI6LW__secao \"Era II Origem: as primeiras criaturas\"",
+     "b": "button.press.relative \"Ouvir Linha do Tempo · As Seis Eras\"",
+     "area": 4459,
+     "fixo": true
+    },
+    {
+     "a": "h2#era-ii-origem-as-primeiras-criaturas.leitura-module__YvI6LW__secao \"Era II Origem: as primeiras criaturas\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1936,
+     "fixo": true
+    },
+    {
+     "a": "h2#era-ii-origem-as-primeiras-criaturas.leitura-module__YvI6LW__secao \"Era II Origem: as primeiras criaturas\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 6207,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/manifesto",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/glossario-de-koru",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "a.underline.decoration-1 \"Glossário de Lugares\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 2334,
+     "fixo": true
+    }
+   ],
+   "nSobre": 1
+  },
+  {
+   "w": 1024,
+   "rota": "/biblia/glossario-de-lugares",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 185,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 185,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Parte 5, Personagens\"",
+     "w": 185,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Círculo Azul-Frio\"",
+     "w": 148,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Base de Orike\"",
+     "w": 123,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareiras de Ima-ri\"",
+     "w": 164,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Clareira Leste\"",
+     "w": 123,
+     "h": 26
+    },
+    {
+     "el": "a.underline.decoration-1 \"Jobi-Koro\"",
+     "w": 87,
+     "h": 26
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/mundo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    },
+    {
+     "el": "a.underline.underline-offset-4 \"Ler a parte completa, com a mecânica do \"",
+     "w": 519,
+     "h": 26
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Áudio em breve: este texto ainda não tem\"",
+     "area": 5429,
+     "fixo": true
+    },
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Tamanho da letra e outras ações\"",
+     "area": 1374,
+     "fixo": true
+    },
+    {
+     "a": "h3#o-mundo-e-quem-o-habita.leitura-module__YvI6LW__sub \"O mundo e quem o habita\"",
+     "b": "button.press.relative \"Sumário\"",
+     "area": 4404,
+     "fixo": true
+    }
+   ],
+   "nSobre": 3
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/temiku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/amara",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/oruku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/beku",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/obaru",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/kemdi",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/temi",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/orike",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/kairo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/perguntas-ao-mundo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/entrar",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/manutencao",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/rota-que-nao-existe",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Livro\"",
+     "w": 43,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/leitoras",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/leitoras/contos/amara",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"(Para Amara, que havia passado a vida se\"",
+     "tipo": "vertical",
+     "sh": 109,
+     "ch": 44
+    }
+   ],
+   "nCortado": 1,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/leitoras/livro/01",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [
+    {
+     "el": "span.line-clamp-2.font-serif \"A maioria dos Chi-Oa aprende a sentir as\"",
+     "tipo": "vertical",
+     "sh": 87,
+     "ch": 44
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"Ela pertence a um dia. A um instante de \"",
+     "tipo": "vertical",
+     "sh": 66,
+     "ch": 44
+    },
+    {
+     "el": "span.line-clamp-2.font-serif \"O Bomi Veh na clareira ficou com veias a\"",
+     "tipo": "vertical",
+     "sh": 66,
+     "ch": 44
+    }
+   ],
+   "nCortado": 3,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/conexoes",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/banners",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/banners",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/cadastros",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/configuracoes",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/conversas",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/home",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/arquivo/ao-vivo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/texto/novo",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/texto/livro/01",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/texto/contos/amara",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  },
+  {
+   "w": 1024,
+   "rota": "/admin/texto/biblia/parte-00",
+   "W": 1024,
+   "sw": 1024,
+   "rolagemH": false,
+   "alvos": [
+    {
+     "el": "a.group.relative \"Site\"",
+     "w": 35,
+     "h": 44
+    },
+    {
+     "el": "button.press.inline-flex \"Desfazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Refazer\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Título\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Subtítulo\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Negrito\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Link\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Citação\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Lista\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Quebra de cena\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Prévia: como a leitora vê\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button.press.inline-flex \"Modo foco\"",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "el": "button#radix-_r_0_.press.inline-flex \"Mais ferramentas\"",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "foraDaTela": [],
+   "nFora": 0,
+   "cortado": [],
+   "nCortado": 0,
+   "sobre": [],
+   "nSobre": 0
+  }
+ ]
+}

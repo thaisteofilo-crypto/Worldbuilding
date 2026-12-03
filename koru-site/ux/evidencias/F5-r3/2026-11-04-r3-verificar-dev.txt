@@ -1,0 +1,18 @@
+387 stories, 7 com erro
+- lore-erromundo--perguntas
+    Error: Falha ao ler as perguntas
+    at http://localhost:6006/stories/lore/erro-mundo.stories.tsx?t=1793777878548:10:12
+- lore-erromundo--biblia
+    Error: Falha ao ler as perguntas
+    at http://localhost:6006/stories/lore/erro-mundo.stories.tsx?t=1793777878548:10:12
+- lore-erromundo--personagens
+    Error: Falha ao ler as perguntas
+    at http://localhost:6006/stories/lore/erro-mundo.stories.tsx?t=1793777878548:10:12
+- mundo-cascadica--primeira-visita
+    Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using templa
+- mundo-cascadica--com-progresso
+    Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using templa
+- mundo-dicamundo--primeira-visita
+    Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using templa
+- mundo-dicamundo--ja-visitou
+    Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using templa

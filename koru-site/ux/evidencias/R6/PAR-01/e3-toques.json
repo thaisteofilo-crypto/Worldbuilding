@@ -1,0 +1,123 @@
+{
+  "quando": "2026-11-24T17:53:46.568Z",
+  "rodada": "R6 rodada 1 (E3)",
+  "base": "http://localhost:3000",
+  "resultados": [
+    {
+      "largura": 390,
+      "tarefa": "dobra-home",
+      "pretas": [
+        "Começar pela Bíblia"
+      ],
+      "passos": [
+        "biblia",
+        "contos",
+        "livro"
+      ],
+      "h1": "Korú"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T1",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/contos/amara"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/contos/amara#p-40 · pílulas pretas na dobra: [\"Continuar: Amara\"]"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T6",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "\"Rimba Ngozi Floresta sagrada: dossel de Ariku entre o teto \" · rolagem 0→0 · foco volta em Rimba Ngozi"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T8",
+      "toques": 3,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "nota": "POST /api/koru-chat enviado"
+    },
+    {
+      "largura": 390,
+      "tarefa": "T9",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/personagens/temiku"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "dobra-home",
+      "pretas": [
+        "Começar pela Bíblia"
+      ],
+      "passos": [
+        "biblia",
+        "contos",
+        "livro"
+      ],
+      "h1": "Korú"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T1",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/contos/amara"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T2",
+      "toques": 1,
+      "limite": 1,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/contos/amara#p-40 · pílulas pretas na dobra: [\"Continuar: Amara\"]"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T6",
+      "toques": 2,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "\"Rimba Ngozi Floresta sagrada: dossel de Ariku entre o teto \" · rolagem 0→0 · foco volta em BODY"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T8",
+      "toques": 2,
+      "limite": 3,
+      "concluida": true,
+      "dentro": true,
+      "nota": "POST /api/koru-chat enviado"
+    },
+    {
+      "largura": 1440,
+      "tarefa": "T9",
+      "toques": 1,
+      "limite": 2,
+      "concluida": true,
+      "dentro": true,
+      "nota": "/personagens/temiku"
+    }
+  ]
+}

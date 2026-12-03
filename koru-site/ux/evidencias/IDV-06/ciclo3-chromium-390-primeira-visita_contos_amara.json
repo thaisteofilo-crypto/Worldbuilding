@@ -1,8 +1,8 @@
 {
   "url": "/contos/amara",
   "cenario": "primeira-visita",
-  "base": "http://localhost:3207",
+  "base": "http://localhost:3000",
   "cls": 0,
   "fontes": [],
-  "dicaVisivel": true
+  "dicaVisivel": false
 }

@@ -1,0 +1,149 @@
+
+Running 18 tests using 2 workers
+
+  ✘   1 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara (6.9s)
+  ✘   2 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 (7.0s)
+  ✓   3 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /mundo (6.5s)
+  ✓   4 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /livro/01 (6.5s)
+  ✓   6 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /mundo (7.1s)
+  ✓   5 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /contos/amara (7.2s)
+  ✓   8 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /contos/amara (6.3s)
+  ✓   7 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /livro/01 (6.5s)
+  ✓   9 [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /mundo (5.8s)
+  ✘  10 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 (6.2s)
+  ✘  11 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara (6.0s)
+  ✓  12 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /mundo (6.2s)
+  ✓  13 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /livro/01 (6.2s)
+  ✓  14 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /contos/amara (6.7s)
+  ✓  15 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (volta) › CLS = 0 em /mundo (5.8s)
+  ✓  16 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /livro/01 (6.1s)
+  ✓  17 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /contos/amara (5.6s)
+  ✓  18 [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (fonte-em-cache) › CLS = 0 em /mundo (5.6s)
+
+
+  1) [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      63 |         })
+      64 |         expect(m.cls).toBe(0)
+    > 65 |         if (url !== "/mundo") expect(m.dicaVisivel).toBe(cenario === "primeira-visita")
+         |                                                     ^
+      66 |       })
+      67 |     }
+      68 |   })
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\idv06-cls-leitura.spec.ts:65:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      63 |         })
+      64 |         expect(m.cls).toBe(0)
+    > 65 |         if (url !== "/mundo") expect(m.dicaVisivel).toBe(cenario === "primeira-visita")
+         |                                                     ^
+      66 |       })
+      67 |     }
+      68 |   })
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\idv06-cls-leitura.spec.ts:65:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      63 |         })
+      64 |         expect(m.cls).toBe(0)
+    > 65 |         if (url !== "/mundo") expect(m.dicaVisivel).toBe(cenario === "primeira-visita")
+         |                                                     ^
+      66 |       })
+      67 |     }
+      68 |   })
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\idv06-cls-leitura.spec.ts:65:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-6a45e-ra-visita-CLS-0-em-livro-01-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      63 |         })
+      64 |         expect(m.cls).toBe(0)
+    > 65 |         if (url !== "/mundo") expect(m.dicaVisivel).toBe(cenario === "primeira-visita")
+         |                                                     ^
+      66 |       })
+      67 |     }
+      68 |   })
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\identidade\idv06-cls-leitura.spec.ts:65:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-03\e2e-results\e2e-identidade-idv06-cls-l-a5886-isita-CLS-0-em-contos-amara-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 
+    [chromium-390] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara 
+    [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /livro/01 
+    [chromium-1440] › tests\e2e\identidade\idv06-cls-leitura.spec.ts:29:11 › IDV-06 CLS leitura (primeira-visita) › CLS = 0 em /contos/amara 
+  14 passed (1.1m)

@@ -1,0 +1,7 @@
+2026-11-04 revisor independente r1. Storybook dev (:6006), story fundamentos-tipografia--familia-inter.
+<style> injetado pelo @storybook/nextjs-vite para next/font/local:
+@font-face { font-family: font-6877da; src: url(/@fs/D:/Worldbuilding - Korú/koru-site/koru-viewer/app/fonts/inter-latin-wght.woff2); ... }
+A url() sem aspas contém espaços ("Worldbuilding - Korú") -> declaração src inválida e descartada pelo navegador.
+CSSOM resultante: "@font-face { font-family: font-6877da; font-weight: 100 900; font-style: normal; }" (sem src).
+document.fonts: só Nunito Sans (UI do Storybook, unloaded); 0 requisições .woff2. Texto renderiza em system-ui (Segoe UI): ver 2026-11-03-r1-storybook-familia-inter.png.
+Build estático (storybook-static) referencia inter-latin-wght-Dx4kXJAl.woff2 por new URL(): não afetado.

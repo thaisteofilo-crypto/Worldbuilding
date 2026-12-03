@@ -1,0 +1,304 @@
+{
+ "data": "2026-11-24T19:01:34.098Z",
+ "rodada": "R6 revisor R4",
+ "res": [
+  {
+   "vp": 390,
+   "id": "T1",
+   "ok": true,
+   "toques": 1,
+   "tabs": 7,
+   "alvo": "http://localhost:3000/contos/amara"
+  },
+  {
+   "vp": 390,
+   "id": "T2",
+   "ok": true,
+   "toques": 1,
+   "tabs": 5,
+   "nome": "Continuar: A cidade",
+   "alvo": "http://localhost:3000/livro/03#p-40",
+   "scrollY": 7860
+  },
+  {
+   "vp": 390,
+   "id": "T3",
+   "ok": true,
+   "toques": 1,
+   "tabs": 24,
+   "nome": "Próximo: Manhãs"
+  },
+  {
+   "vp": 390,
+   "id": "T4",
+   "ok": true,
+   "toques": 1,
+   "tabs": 26,
+   "antes": "Ouvir O que ela é",
+   "depois": {
+    "ativo": "Pular para o textoMenuKorú · inícioBíbli",
+    "pressed": null,
+    "audio": true,
+    "status": "Tocando"
+   },
+   "obs": "verificar mudança de estado"
+  },
+  {
+   "vp": 390,
+   "id": "T5",
+   "ok": true,
+   "toques": 2,
+   "tabs": 27,
+   "fs0": 18.0006,
+   "fs1": 19.8007,
+   "painel": [
+    "Diminuir a letra",
+    "Aumentar a letra",
+    "Conversar sobre este texto",
+    "Voltar ao topo"
+   ]
+  },
+  {
+   "vp": 390,
+   "id": "T6",
+   "ok": true,
+   "toques": 2,
+   "tabs": 5,
+   "texto": "TemikuHíbrida Azuri e Onkweri, de origem de evento: o Bomi V",
+   "volta": "Temiku"
+  },
+  {
+   "vp": 390,
+   "id": "T7",
+   "ok": true,
+   "toques": 2,
+   "tabs": 28,
+   "t2": 3,
+   "nome": "III · A cidade",
+   "alvo": "http://localhost:3000/livro/03"
+  },
+  {
+   "vp": 390,
+   "id": "T8",
+   "ok": true,
+   "toques": 3,
+   "tabs": 4,
+   "t2": 3,
+   "t3": 1,
+   "campo": "Pergunte ao mundo",
+   "enviar": "Enviar pergunta",
+   "disabled": null,
+   "obs": "parou no Enviar focado (não envia de verdade); toque contado"
+  },
+  {
+   "vp": 390,
+   "id": "T9",
+   "ok": true,
+   "toques": 1,
+   "tabs": 10,
+   "nome": "TemikuConto de Origem",
+   "alvo": "http://localhost:3000/personagens/temiku"
+  },
+  {
+   "vp": 390,
+   "id": "A1",
+   "ok": true,
+   "toques": 4,
+   "tabs": 9,
+   "t1": 1,
+   "t2": 2,
+   "alcançou": "Opções",
+   "itens": [
+    "Agendar",
+    "Tirar do ar",
+    "Arquivar",
+    "Fechar"
+   ],
+   "obs": "não há rascunho no modo offline: medido num texto no ar até a ação de publicação focável (não executa)"
+  },
+  {
+   "vp": 390,
+   "id": "A2",
+   "ok": true,
+   "toques": 1,
+   "tabs": 3,
+   "nome": "Leitoras",
+   "alvo": "http://localhost:3000/admin/leitoras"
+  },
+  {
+   "vp": 390,
+   "id": "A3",
+   "ok": true,
+   "toques": 2,
+   "tabs": 4,
+   "t2": 6,
+   "nome": "Conexões",
+   "msg": "Peça copiada: a imagem e a legenda. Cole no Instagram ou no app de postagem. | Peça copiada: a imagem e a legenda. Cole no Instagram ou no app de postagem."
+  },
+  {
+   "vp": 390,
+   "id": "A4",
+   "ok": true,
+   "toques": 2,
+   "tabs": 5,
+   "t2": 4,
+   "nome": "Site",
+   "alvo": "http://localhost:3000/admin/arquivo",
+   "seletorAbriu": true
+  },
+  {
+   "vp": 390,
+   "id": "A5",
+   "ok": true,
+   "toques": 1,
+   "tabs": 4,
+   "nome": "Conexões",
+   "alvo": "http://localhost:3000/admin/conexoes"
+  },
+  {
+   "vp": 1440,
+   "id": "T1",
+   "ok": true,
+   "toques": 1,
+   "tabs": 4,
+   "alvo": "http://localhost:3000/contos/amara"
+  },
+  {
+   "vp": 1440,
+   "id": "T2",
+   "ok": true,
+   "toques": 1,
+   "tabs": 8,
+   "nome": "Continuar: A cidade",
+   "alvo": "http://localhost:3000/livro/03#p-42",
+   "scrollY": 6659
+  },
+  {
+   "vp": 1440,
+   "id": "T3",
+   "ok": true,
+   "toques": 1,
+   "tabs": 24,
+   "nome": "Próximo: Manhãs"
+  },
+  {
+   "vp": 1440,
+   "id": "T4",
+   "ok": true,
+   "toques": 1,
+   "tabs": 54,
+   "antes": "Ouvir O que ela é",
+   "depois": {
+    "ativo": "Pular para o textoMenuKorú · inícioBíbli",
+    "pressed": null,
+    "audio": true,
+    "status": "Tocando"
+   },
+   "obs": "verificar mudança de estado"
+  },
+  {
+   "vp": 1440,
+   "id": "T5",
+   "ok": false,
+   "motivo": "Aumentar não alcançável no painel",
+   "painel": []
+  },
+  {
+   "vp": 1440,
+   "id": "T6",
+   "ok": true,
+   "toques": 2,
+   "tabs": 5,
+   "texto": "TemikuHíbrida Azuri e Onkweri, de origem de evento: o Bomi V",
+   "volta": "Temiku"
+  },
+  {
+   "vp": 1440,
+   "id": "T7",
+   "ok": true,
+   "toques": 2,
+   "tabs": 28,
+   "t2": 3,
+   "nome": "III · A cidade",
+   "alvo": "http://localhost:3000/livro/03"
+  },
+  {
+   "vp": 1440,
+   "id": "T8",
+   "ok": true,
+   "toques": 2,
+   "tabs": 6,
+   "t2": 2,
+   "t3": 1,
+   "campo": "Pergunte ao mundo",
+   "enviar": "Enviar pergunta",
+   "disabled": null,
+   "obs": "parou no Enviar focado (não envia de verdade); toque contado"
+  },
+  {
+   "vp": 1440,
+   "id": "T9",
+   "ok": true,
+   "toques": 1,
+   "tabs": 13,
+   "nome": "TemikuConto de Origem",
+   "alvo": "http://localhost:3000/personagens/temiku"
+  },
+  {
+   "vp": 1440,
+   "id": "A1",
+   "ok": true,
+   "toques": 4,
+   "tabs": 9,
+   "t1": 1,
+   "t2": 2,
+   "alcançou": "Opções",
+   "itens": [
+    "Agendar",
+    "Tirar do ar",
+    "Arquivar",
+    "Fechar"
+   ],
+   "obs": "não há rascunho no modo offline: medido num texto no ar até a ação de publicação focável (não executa)"
+  },
+  {
+   "vp": 1440,
+   "id": "A2",
+   "ok": true,
+   "toques": 1,
+   "tabs": 3,
+   "nome": "Leitoras",
+   "alvo": "http://localhost:3000/admin/leitoras"
+  },
+  {
+   "vp": 1440,
+   "id": "A3",
+   "ok": true,
+   "toques": 2,
+   "tabs": 4,
+   "t2": 6,
+   "nome": "Conexões",
+   "msg": "Peça copiada: a imagem e a legenda. Cole no Instagram ou no app de postagem. | Peça copiada: a imagem e a legenda. Cole no Instagram ou no app de postagem."
+  },
+  {
+   "vp": 1440,
+   "id": "A4",
+   "ok": true,
+   "toques": 2,
+   "tabs": 5,
+   "t2": 4,
+   "nome": "Site",
+   "alvo": "http://localhost:3000/admin/arquivo",
+   "seletorAbriu": true
+  },
+  {
+   "vp": 1440,
+   "id": "A5",
+   "ok": true,
+   "toques": 1,
+   "tabs": 4,
+   "nome": "Conexões",
+   "alvo": "http://localhost:3000/admin/conexoes"
+  }
+ ]
+}

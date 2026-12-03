@@ -10,10 +10,17 @@ import { useInertBackground } from "@/components/ui/use-inert-background"
 /*
  * Sheet (painel que sobe da base) sobre Radix Dialog (A11Y-05):
  * role=dialog + aria-modal, foco preso, Esc fecha, foco volta ao gatilho,
- * fundo `inert`. Raio de 24px no topo, véu sage com blur de 2px, safe-area.
- * `superficie="escura"` é o menu (#1C1C1C, texto papel).
- * Animação só por CSS (app/globals.css, data-koru-sheet); sob reduced-motion
- * vira fade de opacidade.
+ * fundo `inert` (solto já no início da saída). Raio de 24px nos cantos
+ * livres, véu de areia (`bg-overlay`) com blur de 2px, safe-area.
+ * `superficie="escura"` é o menu (ink-soft, texto papel; data-surface="dark"
+ * troca o contorno de foco para papel). Como ink-soft = ink, o hover no
+ * escuro inverte (papel com tinta) em vez de escurecer.
+ * Radix exige SheetTitle (pode ser sr-only) e SheetDescription ou
+ * aria-describedby={undefined}.
+ * Movimento só por CSS (app/globals.css, data-koru-sheet): entra em 300ms
+ * com a curva de gaveta e sai em 200ms ease-out pelo mesmo lado (base, topo,
+ * direita ou esquerda); transição interrompível com @starting-style. Sob
+ * reduced-motion vira fade de 150ms. Arredonda só os cantos livres (FORM-02).
  */
 
 function Sheet(props: React.ComponentProps<typeof SheetPrimitive.Root>) {
@@ -44,13 +51,13 @@ type LadoSheet = "bottom" | "right" | "left" | "top"
 const LADOS: Record<LadoSheet, string> = {
   bottom: "inset-x-0 bottom-0 max-h-[85dvh] rounded-t-lg pb-[max(18px,env(safe-area-inset-bottom))]",
   top: "inset-x-0 top-0 max-h-[85dvh] rounded-b-lg pt-[max(18px,env(safe-area-inset-top))]",
-  right: "inset-y-0 right-0 h-dvh w-[min(85vw,24rem)] pr-[env(safe-area-inset-right)]",
-  left: "inset-y-0 left-0 h-dvh w-[min(85vw,24rem)] pl-[env(safe-area-inset-left)]",
+  right: "inset-y-0 right-0 h-dvh w-[min(85vw,24rem)] rounded-l-lg pr-[env(safe-area-inset-right)]",
+  left: "inset-y-0 left-0 h-dvh w-[min(85vw,24rem)] rounded-r-lg pl-[env(safe-area-inset-left)]",
 }
 
 interface SheetContentProps extends React.ComponentProps<typeof SheetPrimitive.Content> {
   side?: LadoSheet
-  /** "clara" (papel, padrão) ou "escura" (#1C1C1C: menu). */
+  /** "clara" (papel, padrão) ou "escura" (ink-soft: menu). */
   superficie?: "clara" | "escura"
   showCloseButton?: boolean
   /** Texto do botão de fechar (nome acessível). */
@@ -91,8 +98,8 @@ function SheetContent({
           <SheetPrimitive.Close
             data-slot="sheet-close"
             className={cn(
-              "absolute right-2.5 top-2.5 inline-flex size-11 items-center justify-center rounded-full",
-              escura ? "text-paper hover:bg-ink" : "text-ink hover:bg-mist-100"
+              "press absolute right-2.5 top-2.5 inline-flex size-11 items-center justify-center rounded-full",
+              escura ? "text-paper hover:bg-paper hover:text-ink" : "text-ink hover:bg-mist-100"
             )}
           >
             <XIcon aria-hidden="true" className="size-5" />
@@ -122,4 +129,4 @@ function SheetDescription({ className, ...props }: React.ComponentProps<typeof S
   return <SheetPrimitive.Description data-slot="sheet-description" className={cn("text-ui", className)} {...props} />
 }
 
-export { Sheet, SheetTrigger,    SheetContent, SheetHeader,  SheetTitle, SheetDescription }
+export { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle, SheetDescription }

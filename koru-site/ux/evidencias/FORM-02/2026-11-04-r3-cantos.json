@@ -1,0 +1,17 @@
+{
+  "data": "2026-11-04",
+  "corrigido": {
+    "components/ui/skeletons.module.css .paragrafo": "4 barras eram linear-gradient sem raio. Agora 4 <i> com border-radius var(--radius-sm)=6px. Medido no Storybook (ui-skeletons-páginas--leitura) 390 e 1440: 16 linhas, raio único 6px, larguras 100/100/91,67/60%. Capturas 2026-11-04-r3-esqueleto-leitura-390.png e -1440.png.",
+    "components/ui/table.tsx TableRow": "fundo de hover/seleção retangular removido (com border-collapse a célula não aceita raio). Seleção vira negrito. Contêiner rolável ganhou rounded-sm (o foco dele segue o raio).",
+    "components/ui/accordion.tsx AccordionTrigger": "rounded-md (12px, mesmo raio do item); foco medido: raio 12px, contorno sólido 2px (FORM-01/2026-11-04-r3-foco-acordeao-*.png)."
+  },
+  "pendente_de_outras_frentes": {
+    "components/lore/biblia-mdx.tsx:82 e components/koru/mdx-components.tsx:243": "<tr> das tabelas do MDX ainda com hover:bg-mist-50 (faixa reta). Mesma correção da TableRow: tirar o hover:bg-mist-50 do tr.",
+    "app/entrar/aviso-medicao.tsx:52": "checkbox nativo: o Chrome trava border-radius em 0 no appearance:auto, então o contorno de foco é retangular (24x24). Precisa de appearance-none + rounded-sm + borda própria."
+  },
+  "excecoes_largura_total": [
+    "cabeçalho fixo do site (faixa de largura total)",
+    "rodapé (faixa escura de largura total)",
+    "fios de 1px (border-b) entre linhas de tabela e itens de lista: são fios, não superfícies"
+  ]
+}

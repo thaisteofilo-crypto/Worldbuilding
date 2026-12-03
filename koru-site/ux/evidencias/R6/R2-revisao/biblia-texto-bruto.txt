@@ -1,0 +1,9 @@
+00 {"bruto":[],"italico":[],"h2":["O que Korú não é","Influências linguísticas"]}
+01 {"bruto":[],"italico":[],"h2":["A natureza do Akwu","Sistema de luz","Ngurui, o pulso"]}
+02 {"bruto":["title: \"Geografia · Ikwe e seus Lugares\"\nstatus: \"complete\""],"italico":[],"h2":["title: \"Geografia · Ikwe e seus Lugares\"\nstatus: \"","Dimensão cosmológica","Dimensão continental"]}
+03 {"bruto":[],"italico":[],"h2":["Os Asas, os ciclos do Akwu","Ciclo de memória-energia","Bomi Veh, 6 estados documentados"]}
+04 {"bruto":[],"italico":[],"h2":["Nota morfológica fundamental","Azuri","Onkweri"]}
+05 {"bruto":[],"italico":[],"h2":["Temiku","Amara","Oruku"]}
+06 {"bruto":[],"italico":[],"h2":["Regra 01 Declare sua intenção antes de agir.","Regra 02 Não interrompa uma Ariku em crescimento.","Regra 03 O Bomi Veh não pode ser adulterado artifi"]}
+07 {"bruto":[],"italico":[],"h2":["Práticas culturais por Asa","Habitação, Chi-Oa","Educação, Ima-ri"]}
+08 {"bruto":[],"italico":[],"h2":["Era I Akwu primeiro: o mundo fecha","Era II Origem: as primeiras criaturas","Era III Florescimento: construção de Orunjó"]}

@@ -1,0 +1,3 @@
+{"focaveis":29,"glossario":19,"achados":[{"i":27,"tag":"BUTTON","nome":"Sumário","href":""}]}
+{"focaveis":29,"glossario":19,"achados":[{"i":23,"tag":"A","nome":"Próximo: Manhãs","href":"/livro/02"}]}
+{"focaveis":40,"glossario":0,"achados":[]}

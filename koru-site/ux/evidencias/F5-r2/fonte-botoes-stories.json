@@ -1,0 +1,1358 @@
+{
+  "quando": "2026-11-04T08:48:16.569Z",
+  "base": "http://localhost:6006",
+  "larguras": [
+    1440
+  ],
+  "alvos": 362,
+  "relatorio": {
+    "fonte": [
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .mb-4 font-display text-obra font-extrabold",
+        "onde": [
+          "fundamentos-movimento--curvas-story@1440",
+          "fundamentos-movimento--duracoes-story@1440",
+          "fundamentos-movimento--escalas-story@1440",
+          "fundamentos-movimento--press-story@1440",
+          "fundamentos-movimento--receitas-story@1440",
+          "fundamentos-movimento--reduzido-story@1440",
+          "fundamentos-movimento--demonstracoes-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button[button] .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans text-ui fo",
+        "onde": [
+          "fundamentos-movimento--curvas-story@1440",
+          "fundamentos-movimento--duracoes-story@1440",
+          "fundamentos-movimento--press-story@1440",
+          "fundamentos-movimento--reduzido-story@1440",
+          "fundamentos-movimento--demonstracoes-story@1440",
+          "ui-botões-todos--estados@1440",
+          "ui-button--primaria@1440",
+          "ui-button--secundaria@1440",
+          "ui-button--segmentado@1440",
+          "ui-button--segmentado-marcado@1440",
+          "ui-button--pressionado@1440",
+          "ui-button--secundaria-pressionada@1440",
+          "ui-button--foco@1440",
+          "ui-button--compacto@1440",
+          "ui-button--desabilitado@1440",
+          "ui-button--carregando@1440",
+          "ui-button--com-icone@1440",
+          "ui-button--promessa-no-clique@1440",
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440",
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-listatextos--padrao@1440",
+          "admin-listatextos--todos-no-ar@1440",
+          "admin-listatextos--vazia@1440",
+          "admin-publicarcontrole--agendando@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440",
+          "audio-playerinicio--com-mapa@1440",
+          "audio-playerinicio--sem-mapa@1440",
+          "audio-playersumario--antes-de-ouvir@1440",
+          "audio-playersumario--antes-de-ouvir-sem-mapa@1440",
+          "audio-playersumario--pausado@1440",
+          "home-audioembreve--padrao@1440",
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440",
+          "home-ouvirobra--padrao@1440",
+          "home-ouvirobra--manifesto@1440",
+          "home-ouvirobra--com-audio-em-breve@1440",
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-painelleitura--com-audio@1440",
+          "leitura-painelleitura--capitulo@1440",
+          "leitura-painelleitura--sheet@1440",
+          "leitura-painelleitura--mais-aberto@1440",
+          "leitura-painelleitura--com-extras@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em code .font-mono",
+        "onde": [
+          "fundamentos-movimento--curvas-story@1440",
+          "fundamentos-movimento--duracoes-story@1440",
+          "fundamentos-movimento--escalas-story@1440",
+          "fundamentos-movimento--receitas-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .font-sans text-caption",
+        "onde": [
+          "fundamentos-movimento--curvas-story@1440",
+          "fundamentos-movimento--duracoes-story@1440",
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em code .",
+        "onde": [
+          "fundamentos-movimento--curvas-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .",
+        "onde": [
+          "fundamentos-movimento--escalas-story@1440",
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440",
+          "audio-playersumario--sheet@1440",
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rolagem@1440",
+          "home-carrossel--sem-rotulo@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--livro@1440",
+          "home-carrossel--mobile@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .press inline-flex min-h-11 items-center rounded-full px-4 font-sans text-ui hover:bg-mist-100",
+        "onde": [
+          "fundamentos-movimento--press-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .press-grande block rounded-md border border-ink bg-mist-100 p-4 font-sans text-ui hover:bg-mist-200",
+        "onde": [
+          "fundamentos-movimento--press-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em th .p-3",
+        "onde": [
+          "fundamentos-movimento--receitas-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em td .p-3 font-bold",
+        "onde": [
+          "fundamentos-movimento--receitas-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em td .p-3",
+        "onde": [
+          "fundamentos-movimento--receitas-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .rounded-md border border-ink bg-mist-50 p-4 font-sans text-ui",
+        "onde": [
+          "fundamentos-movimento--reduzido-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em strong .",
+        "onde": [
+          "fundamentos-movimento--reduzido-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em li .",
+        "onde": [
+          "fundamentos-movimento--reduzido-story@1440",
+          "ui-sheet--clara@1440",
+          "ui-sheet--escura@1440",
+          "ui-sheet--direita@1440",
+          "ui-sheet--esquerda@1440",
+          "ui-sheet--topo@1440",
+          "leitura-painelleitura--com-extras@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h3 .text-ui font-bold",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button[sheet-trigger] .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans text-ui fo",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440",
+          "ui-sheet--clara@1440",
+          "ui-sheet--escura@1440",
+          "ui-sheet--direita@1440",
+          "ui-sheet--esquerda@1440",
+          "ui-sheet--topo@1440",
+          "ui-sheet--fechado@1440",
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-publicarcontrole--rascunho@1440",
+          "admin-publicarcontrole--com-salvo@1440",
+          "admin-publicarcontrole--agendando@1440",
+          "admin-publicarcontrole--agendado@1440",
+          "admin-publicarcontrole--no-ar@1440",
+          "admin-publicarcontrole--arquivado@1440",
+          "social-gerarpost--conto-de-amara@1440",
+          "social-gerarpost--capitulo-do-livro@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button[dialog-trigger] .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans text-ui fo",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440",
+          "ui-dialog--aberto@1440",
+          "ui-dialog--fechado@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .wght-hover",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440",
+          "ui-accordion--um-aberto@1440",
+          "ui-accordion--todos-fechados@1440",
+          "ui-accordion--varios-abertos@1440",
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440",
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440",
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-painelleitura--com-audio@1440",
+          "leitura-painelleitura--capitulo@1440",
+          "leitura-painelleitura--sheet@1440",
+          "leitura-painelleitura--mais-aberto@1440",
+          "leitura-painelleitura--com-extras@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440",
+          "lore-ficha--temiku@1440",
+          "lore-ficha--oruku@1440",
+          "lore-ficha--aberta-da-leitura@1440",
+          "lore-ficha--detalhes-abertos@1440",
+          "lore-ficha--sem-conto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#demo-carrossel .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .sr-only",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440",
+          "ui-sheet--clara@1440",
+          "ui-sheet--escura@1440",
+          "ui-sheet--direita@1440",
+          "ui-sheet--esquerda@1440",
+          "ui-sheet--topo@1440",
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-gradeimagens--capas@1440",
+          "admin-gradeimagens--sem-nenhuma-imagem@1440",
+          "admin-gradeimagens--galeria-com-nova@1440",
+          "admin-gradeimagens--espacos-com-descricao@1440",
+          "admin-publicarcontrole--rascunho@1440",
+          "admin-publicarcontrole--com-salvo@1440",
+          "admin-publicarcontrole--agendando@1440",
+          "admin-publicarcontrole--agendado@1440",
+          "admin-publicarcontrole--no-ar@1440",
+          "admin-publicarcontrole--arquivado@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440",
+          "busca-buscacampo--abaixo-do-minimo@1440",
+          "busca-buscacampo--carregando@1440",
+          "busca-buscacampo--com-resultados@1440",
+          "busca-buscacampo--sem-resultado@1440",
+          "busca-buscacampo--erro@1440",
+          "chat-chatleitura--aberto-vazio@1440",
+          "chat-chatleitura--procurando@1440",
+          "chat-chatleitura--respondida@1440",
+          "chat-chatleitura--erro@1440",
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rotulo@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--livro@1440",
+          "home-carrossel--mobile@1440",
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-painelleitura--com-audio@1440",
+          "leitura-painelleitura--capitulo@1440",
+          "leitura-painelleitura--sheet@1440",
+          "leitura-painelleitura--mais-aberto@1440",
+          "leitura-painelleitura--com-extras@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440",
+          "nav-menusheet--aberto@1440",
+          "nav-menusheet--em-personagem@1440",
+          "nav-menusheet--fechado@1440",
+          "nav-menusheet--tardio@1440",
+          "nav-siteheader--padrao@1440",
+          "nav-siteheader--compacto@1440",
+          "nav-siteheader--oculto-ao-rolar@1440",
+          "nav-siteheader--celular@1440",
+          "nav-siteheader--na-tela-de-entrar@1440",
+          "nav-siteheader--pela-rota@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .press-grande block rounded-md border border-ink bg-mist-100 p-4 text-ui hover:bg-mist-200",
+        "onde": [
+          "fundamentos-movimento--demonstracoes-story@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em div .max-w-[664px] px-3 pb-4 font-serif text-obra",
+        "onde": [
+          "ui-accordion--um-aberto@1440",
+          "ui-accordion--varios-abertos@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .font-sans text-ui font-bold",
+        "onde": [
+          "ui-botões-todos--estados@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em code .font-mono text-caption",
+        "onde": [
+          "ui-botões-todos--estados@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em figcaption .font-mono text-caption",
+        "onde": [
+          "ui-botões-todos--estados@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .press inline-flex h-11 items-center rounded-full border border-paper px-4 font-sans text-ui text-paper outline-2 outline",
+        "onde": [
+          "ui-botões-todos--estados@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a[button] .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap font-sans text-ui fo",
+        "onde": [
+          "ui-button--como-link@1440",
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440",
+          "lore-ficha--temiku@1440",
+          "lore-ficha--oruku@1440",
+          "lore-ficha--aberta-da-leitura@1440",
+          "lore-ficha--detalhes-abertos@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em div .h-[60vh] p-6 text-ui",
+        "onde": [
+          "ui-floatingbutton--pilha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2[sheet-title]#radix-_r_1_ .font-sans text-ui font-bold uppercase tracking-[0.14em]",
+        "onde": [
+          "ui-sheet--clara@1440",
+          "ui-sheet--escura@1440",
+          "ui-sheet--direita@1440",
+          "ui-sheet--esquerda@1440",
+          "ui-sheet--topo@1440",
+          "admin-documento--agendando@1440",
+          "admin-publicarcontrole--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p[sheet-description]#radix-_r_2_ .text-ui",
+        "onde": [
+          "ui-sheet--clara@1440",
+          "ui-sheet--escura@1440",
+          "ui-sheet--direita@1440",
+          "ui-sheet--esquerda@1440",
+          "ui-sheet--topo@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h3 .font-serif text-obra font-bold",
+        "onde": [
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-inicio-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em summary .inline-flex min-h-11 cursor-pointer list-none items-center rounded-full text-caption underline underline-offset-4 [&::-w",
+        "onde": [
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-home-contos-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-mundo-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-banners--padrao@1440",
+          "admin-banners--compacto@1440",
+          "admin-banners--sem-imagem@1440",
+          "admin-banners--com-descricao@1440",
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em label .flex flex-col gap-1 text-caption text-ink-soft",
+        "onde": [
+          "admin-campoalt--vazio@1440",
+          "admin-campoalt--preenchido@1440",
+          "admin-gradeimagens--espacos-com-descricao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span#alt-home-slot-inicio-ajuda .",
+        "onde": [
+          "admin-campoalt--vazio@1440",
+          "admin-campoalt--preenchido@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .font-serif text-obra font-bold",
+        "onde": [
+          "admin-cartoesarquivo--sem-pendencias@1440",
+          "admin-cartoesarquivo--com-perguntas-pendentes@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .text-caption",
+        "onde": [
+          "admin-cartoesarquivo--sem-pendencias@1440",
+          "admin-cartoesarquivo--com-perguntas-pendentes@1440",
+          "admin-listatextos--padrao@1440",
+          "admin-listatextos--todos-no-ar@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .text-caption font-bold",
+        "onde": [
+          "admin-cartoesarquivo--com-perguntas-pendentes@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .text-caption",
+        "onde": [
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440",
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440",
+          "admin-primeirospassos--nenhum-feito@1440",
+          "admin-primeirospassos--falta-um@1440",
+          "admin-publicarcontrole--com-salvo@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em label[label] .flex select-none items-center gap-2 font-sans text-base font-semibold leading-snug text-ink peer-disabled:cursor-not-all",
+        "onde": [
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440",
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#cfg-site-titulo-ajuda .text-caption",
+        "onde": [
+          "admin-configuracoes--padrao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#cfg-home-abertura-ajuda .text-caption",
+        "onde": [
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em textarea[textarea]#cfg-home-abertura .flex min-h-28 w-full resize-y rounded-sm border border-ink bg-paper px-3 py-2.5 text-ink placeholder:text-ink aria-inval",
+        "onde": [
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .inline-flex min-h-11 items-center rounded-full underline underline-offset-4",
+        "onde": [
+          "admin-configuracoes--padrao@1440",
+          "admin-configuracoes--abertura-com-link-para-banners@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span#rotulo-perguntas .flex-1 text-ui font-bold",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .w-20 text-ui",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#ajuda-perguntas .text-caption",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .font-bold",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440",
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-primeirospassos--nenhum-feito@1440",
+          "admin-primeirospassos--falta-um@1440",
+          "admin-publicarcontrole--rascunho@1440",
+          "admin-publicarcontrole--com-salvo@1440",
+          "admin-publicarcontrole--agendando@1440",
+          "admin-publicarcontrole--agendado@1440",
+          "admin-publicarcontrole--no-ar@1440",
+          "admin-publicarcontrole--arquivado@1440",
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-painelleitura--com-audio@1440",
+          "leitura-painelleitura--capitulo@1440",
+          "leitura-painelleitura--sheet@1440",
+          "leitura-painelleitura--mais-aberto@1440",
+          "leitura-painelleitura--com-extras@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#ajuda-testar .-mt-2 text-caption",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440",
+          "admin-configuracoes--sem-permissao-de-trocar-senha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#ajuda-chave .text-caption",
+        "onde": [
+          "admin-configuracoes--perguntas-ligadas@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a[voltar] .inline-flex min-h-11 items-center gap-2 self-start text-ui underline underline-offset-4",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-voltar--inicio@1440",
+          "admin-voltar--arquivo@1440",
+          "admin-voltar--leitoras@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p[salvamento] .text-caption",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .mt-2 text-ui",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440",
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .inline-flex min-h-11 items-center rounded-full border border-ink bg-mist-100 px-4 text-ui hover:bg-mist-200 press",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1 .sr-only",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .text-ui font-bold",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#audio-titulo .border-b border-ink pb-3 text-ui font-bold",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .flex-1 text-ui",
+        "onde": [
+          "admin-documento--rascunho@1440",
+          "admin-documento--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p[sheet-description]#radix-_r_2_ .font-serif text-obra",
+        "onde": [
+          "admin-documento--agendando@1440",
+          "admin-publicarcontrole--agendando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1 .",
+        "onde": [
+          "admin-editordetexto--com-texto@1440",
+          "admin-editordetexto--salvar-falha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .",
+        "onde": [
+          "admin-editordetexto--com-texto@1440",
+          "admin-editordetexto--salvar-falha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .",
+        "onde": [
+          "admin-editordetexto--com-texto@1440",
+          "admin-editordetexto--salvar-falha@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .line-clamp-2 text-ui font-medium",
+        "onde": [
+          "admin-gradeimagens--capas@1440",
+          "admin-gradeimagens--sem-nenhuma-imagem@1440",
+          "admin-gradeimagens--galeria-com-nova@1440",
+          "admin-gradeimagens--espacos-com-descricao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .press-grande flex aspect-[2/3] items-center justify-center rounded-sm border border-dashed border-ink bg-mist-50 text-ui",
+        "onde": [
+          "admin-gradeimagens--galeria-com-nova@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .text-ui",
+        "onde": [
+          "admin-gradeimagens--galeria-com-nova@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span#alt-home-slot-entrar-ajuda .",
+        "onde": [
+          "admin-gradeimagens--espacos-com-descricao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span#alt-home-slot-vazio-ajuda .",
+        "onde": [
+          "admin-gradeimagens--espacos-com-descricao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em label .sr-only",
+        "onde": [
+          "admin-listatextos--padrao@1440",
+          "admin-listatextos--todos-no-ar@1440",
+          "admin-listatextos--vazia@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#grupo-rascunho .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "admin-listatextos--padrao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .truncate font-serif text-obra font-bold md:font-normal md:wght-hover",
+        "onde": [
+          "admin-listatextos--padrao@1440",
+          "admin-listatextos--todos-no-ar@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#grupo-agendado .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "admin-listatextos--padrao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#grupo-no_ar .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "admin-listatextos--padrao@1440",
+          "admin-listatextos--todos-no-ar@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em summary .flex h-11 cursor-pointer list-none items-center border-b border-ink text-ui font-bold [&::-webkit-details-marker]:hidden",
+        "onde": [
+          "admin-listatextos--padrao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .text-ui",
+        "onde": [
+          "admin-listatextos--vazia@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .inline-flex min-h-11 items-center rounded-full px-1 underline underline-offset-4",
+        "onde": [
+          "admin-listatextos--vazia@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#primeiros-passos .text-ui",
+        "onde": [
+          "admin-primeirospassos--nenhum-feito@1440",
+          "admin-primeirospassos--falta-um@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em summary .inline-flex min-h-11 cursor-pointer list-none items-center text-caption underline underline-offset-4 [&::-webkit-details",
+        "onde": [
+          "admin-primeirospassos--nenhum-feito@1440",
+          "admin-primeirospassos--falta-um@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#banners-titulo .font-serif text-title font-medium",
+        "onde": [
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h4 .font-serif text-obra font-bold",
+        "onde": [
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-home-livro-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-home-mundo-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440",
+          "admin-secaobanners--so-pagina-inicial@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-livro-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-contos-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-entrar-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-vazio-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-nao-encontrado-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#banner-slot-manutencao-onde .text-caption text-ink-soft",
+        "onde": [
+          "admin-secaobanners--completa@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .min-w-0 flex-1 truncate text-ui font-medium",
+        "onde": [
+          "audio-miniplayer--pausado@1440",
+          "audio-miniplayer--na-leitura@1440",
+          "audio-miniplayer--carregando@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .press inline-flex h-11 min-w-14 items-center justify-center rounded-full border border-ink bg-mist-100 px-3 font-sans te",
+        "onde": [
+          "audio-playersumario--pausado@1440",
+          "audio-playersumario--sheet@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .press inline-flex min-h-11 items-center rounded-full px-3 text-ui underline underline-offset-4 hover:bg-mist-200",
+        "onde": [
+          "audio-playersumario--sheet@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .press inline-flex min-h-11 items-center rounded-full px-3 text-ui underline underline-offset-4 hover:bg-mist-200",
+        "onde": [
+          "audio-playersumario--sheet@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em label .mb-2 block text-ui font-bold",
+        "onde": [
+          "busca-buscacampo--vazio@1440",
+          "busca-buscacampo--rotulo-do-mundo@1440",
+          "busca-buscacampo--abaixo-do-minimo@1440",
+          "busca-buscacampo--carregando@1440",
+          "busca-buscacampo--com-resultados@1440",
+          "busca-buscacampo--sem-resultado@1440",
+          "busca-buscacampo--erro@1440",
+          "busca-buscatardia--padrao@1440",
+          "nav-menusheet--aberto@1440",
+          "nav-menusheet--em-personagem@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button[abrir-chat] .press inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-left font-sans text-ui underline underline-offset-4",
+        "onde": [
+          "chat-chatleitura--gatilho-painel@1440",
+          "chat-chatleitura--aberto-vazio@1440",
+          "chat-chatleitura--procurando@1440",
+          "chat-chatleitura--respondida@1440",
+          "chat-chatleitura--erro@1440",
+          "chat-chattardio--padrao@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2[sheet-title]#radix-_r_1_ .font-bold uppercase font-serif text-[1.125rem] leading-[1.1875rem] tracking-[0.22em]",
+        "onde": [
+          "chat-chatleitura--aberto-vazio@1440",
+          "chat-chatleitura--procurando@1440",
+          "chat-chatleitura--respondida@1440",
+          "chat-chatleitura--erro@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p[sheet-description]#radix-_r_2_ .text-ui truncate",
+        "onde": [
+          "chat-chatleitura--aberto-vazio@1440",
+          "chat-chatleitura--procurando@1440",
+          "chat-chatleitura--respondida@1440",
+          "chat-chatleitura--erro@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .font-serif text-read",
+        "onde": [
+          "chat-chatleitura--aberto-vazio@1440",
+          "chat-chatleitura--procurando@1440",
+          "chat-chatleitura--respondida@1440",
+          "chat-chatleitura--erro@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .mb-2 text-caption uppercase",
+        "onde": [
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rolagem@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--livro@1440",
+          "home-carrossel--mobile@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#secao-contos .font-display text-section font-extrabold tracking-[-0.1px] md:text-section-lg",
+        "onde": [
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rolagem@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--mobile@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .mt-3 mb-4 max-w-[62ch] text-ui",
+        "onde": [
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rolagem@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--livro@1440",
+          "home-carrossel--mobile@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h3 .mt-2 font-serif text-obra",
+        "onde": [
+          "home-carrossel--contos@1440",
+          "home-carrossel--sem-rolagem@1440",
+          "home-carrossel--sem-rotulo@1440",
+          "home-carrossel--com-banner@1440",
+          "home-carrossel--livro@1440",
+          "home-carrossel--mobile@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#secao-contos .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "home-carrossel--sem-rotulo@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2#secao-livro .font-display text-section font-extrabold tracking-[-0.1px] md:text-section-lg",
+        "onde": [
+          "home-carrossel--livro@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .mt-3 text-balance font-serif text-title font-medium lg:text-title-lg [@media(max-height:600px)]:mt-1",
+        "onde": [
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .mt-4 max-w-[34ch] text-pretty font-serif text-obra [@media(max-height:600px)]:mt-2",
+        "onde": [
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a[button] .press relative inline-flex shrink-0 select-none items-center justify-center gap-2 font-sans text-ui font-medium disabled",
+        "onde": [
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .sr-only",
+        "onde": [
+          "home-herocarrossel--padrao@1440",
+          "home-herocarrossel--celular@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .font-display text-section font-extrabold tracking-[-0.1px] md:text-section-lg",
+        "onde": [
+          "koru-sectionheader--grande@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2 .relative -bottom-2 font-sans text-ui font-bold",
+        "onde": [
+          "koru-sectionheader--pequeno@1440",
+          "koru-sectionheader--com-acoes@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .lg:absolute lg:right-full lg:top-0 lg:mr-6 lg:whitespace-nowrap lg:font-normal lg:tracking-[0.06em]",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .underline decoration-1 underline-offset-[5px]",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-1 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-2 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-3 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-4 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-5 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-6 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-7 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-8 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-9 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-10 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-11 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-12 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-sumariosheet--fechado@1440",
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-13 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-14 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-15 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-16 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-17 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-18 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-19 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-20 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-21 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-22 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-23 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p#p-24 .",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .font-serif text-[1.125rem] font-bold uppercase leading-[1.1875rem] tracking-[0.22em]",
+        "onde": [
+          "leitura-painelfixo--livro-nao-cabe@1440",
+          "leitura-painelleitura--com-audio@1440",
+          "leitura-painelleitura--capitulo@1440",
+          "leitura-painelleitura--mais-aberto@1440",
+          "leitura-painelleitura--com-extras@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .font-serif text-[1.125rem] font-bold uppercase tracking-[0.22em]",
+        "onde": [
+          "leitura-painelleitura--com-extras@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p[sheet-description]#radix-_r_2_ .text-ui sr-only",
+        "onde": [
+          "leitura-sumariosheet--aberto@1440",
+          "leitura-sumariosheet--capitulo-aberto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1#ficha-temiku .flex items-center gap-3 font-serif text-title font-medium md:text-title-lg",
+        "onde": [
+          "lore-ficha--temiku@1440",
+          "lore-ficha--detalhes-abertos@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em p .max-w-[42ch] font-serif text-read md:text-read-lg",
+        "onde": [
+          "lore-ficha--temiku@1440",
+          "lore-ficha--oruku@1440",
+          "lore-ficha--aberta-da-leitura@1440",
+          "lore-ficha--detalhes-abertos@1440",
+          "lore-ficha--sem-conto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .mt-6 inline-flex min-h-11 items-center text-ui underline underline-offset-4",
+        "onde": [
+          "lore-ficha--temiku@1440",
+          "lore-ficha--oruku@1440",
+          "lore-ficha--aberta-da-leitura@1440",
+          "lore-ficha--detalhes-abertos@1440",
+          "lore-ficha--sem-conto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1#ficha-oruku .flex items-center gap-3 font-serif text-title font-medium md:text-title-lg",
+        "onde": [
+          "lore-ficha--oruku@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .inline-flex min-h-11 items-center gap-1.5 self-start font-sans text-ui underline underline-offset-4",
+        "onde": [
+          "lore-ficha--aberta-da-leitura@1440",
+          "lore-voltaraotexto--pela-prop@1440",
+          "lore-voltaraotexto--pela-url@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1#ficha-amara .flex items-center gap-3 font-serif text-title font-medium md:text-title-lg",
+        "onde": [
+          "lore-ficha--aberta-da-leitura@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h1#ficha-kairo .flex items-center gap-3 font-serif text-title font-medium md:text-title-lg",
+        "onde": [
+          "lore-ficha--sem-conto@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em button .relative inline-block min-h-11 cursor-help appearance-none border-0 bg-transparent bg-clip-content px-2 -mx-2 py-[9px] -",
+        "onde": [
+          "lore-glossariopainel--aberto@1440",
+          "lore-glossariopainel--fechado@1440",
+          "lore-glossariopainel--personagem@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .inline-flex min-h-11 items-center gap-2 font-medium underline underline-offset-4",
+        "onde": [
+          "mundo-dicamundo--primeira-visita@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .ml-2",
+        "onde": [
+          "mundo-dicamundo--primeira-visita@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em h2[sheet-title]#radix-_r_1_ .font-sans text-ui font-bold uppercase tracking-[0.14em] sr-only",
+        "onde": [
+          "nav-menusheet--aberto@1440",
+          "nav-menusheet--em-personagem@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .press inline-flex min-h-11 items-center rounded-full pl-8 pr-3 text-nav-sheet",
+        "onde": [
+          "nav-menusheet--aberto@1440",
+          "nav-menusheet--em-personagem@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a .press inline-flex min-h-11 items-center rounded-full pl-8 pr-3 text-nav-sheet font-bold",
+        "onde": [
+          "nav-menusheet--aberto@1440",
+          "nav-menusheet--em-personagem@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a[marca] .inline-flex min-h-11 items-center font-display text-marca font-extrabold col-start-2 row-start-1 justify-self-center md:",
+        "onde": [
+          "nav-siteheader--padrao@1440",
+          "nav-siteheader--celular@1440",
+          "nav-siteheader--na-tela-de-entrar@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .inline-block transition-transform duration-200 ease-out group-hover:[transform:skewX(-8deg)] motion-reduce:group-hover:[",
+        "onde": [
+          "nav-siteheader--padrao@1440",
+          "nav-siteheader--celular@1440",
+          "nav-siteheader--na-tela-de-entrar@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em span .inline-flex h-8 items-center rounded-full border border-ink bg-mist-100 px-[17px] text-ui font-medium text-ink transitio",
+        "onde": [
+          "nav-siteheader--padrao@1440",
+          "nav-siteheader--compacto@1440",
+          "nav-siteheader--oculto-ao-rolar@1440",
+          "nav-siteheader--celular@1440",
+          "nav-siteheader--pela-rota@1440"
+        ]
+      },
+      {
+        "item": "Inter sem face carregada (document.fonts) em a[marca] .inline-flex min-h-11 items-center font-display text-marca font-extrabold col-start-2 row-start-1 justify-self-center",
+        "onde": [
+          "nav-siteheader--compacto@1440",
+          "nav-siteheader--oculto-ao-rolar@1440",
+          "nav-siteheader--pela-rota@1440"
+        ]
+      }
+    ],
+    "botoes": []
+  }
+}

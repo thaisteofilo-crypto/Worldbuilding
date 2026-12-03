@@ -1,0 +1,168 @@
+390 /admin [200] -> /admin rolH=0 h1=["Escrever|interTight|300|40px"] niveis={"H2":2} sub2=[]
+   topo=[32,32] antesH2=["Gravar o primeiro :32","Plano de lançament:32"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+390 /admin/texto/novo [200] -> /admin/texto/novo rolH=0 h1=["Novo texto|interTight|300|40px"] niveis={} sub2=[]
+   topo=[32] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+390 /admin/texto/contos/amara [200] -> /admin/texto/contos/amara rolH=0 h1=["Conto: Amara|hanken|700|12.0001px"] niveis={"H2":6} sub2=[]
+   topo=[32] antesH2=["I. A escuta:24","II. O que se acumu:24","III. A presença qu:24","IV. O que chegou p:24","V. O dia em que o :24","VI.:24"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+390 /admin/texto/contos/amara?parte=audio [200] -> /admin/texto/contos/amara?parte=audio rolH=0 h1=["Amara · Conto de Origem|interTight|300|40px"] niveis={"H2":1} sub2=[]
+   topo=[] antesH2=["Áudio:64"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+390 /admin/texto/contos/amara?parte=divulgar [200] -> /admin/texto/contos/amara?parte=divulgar rolH=0 h1=["Amara · Conto de Origem|interTight|300|40px"] niveis={"H2":3} sub2=[]
+   topo=[] antesH2=["Peça para o Instag:32","Levar para o Subst:32","Quem leu:32"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+390 /admin/leitoras [200] -> /admin/leitoras rolH=0 h1=["Leitoras|interTight|300|40px"] niveis={"H2":2} sub2=[]
+   topo=[32,32,32,32] antesH2=["Quem chegou ao fim:32","De onde vieram:32"]
+   linhas={"total":15,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+390 /admin/leitoras?periodo=30d [200] -> /admin/leitoras?periodo=30d rolH=0 h1=["Leitoras|interTight|300|40px"] niveis={"H2":2} sub2=[]
+   topo=[32,32,32,32] antesH2=["Quem chegou ao fim:32","De onde vieram:32"]
+   linhas={"total":17,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+390 /admin/leitoras?periodo=hoje [200] -> /admin/leitoras?periodo=hoje rolH=0 h1=["Leitoras|interTight|300|40px"] niveis={} sub2=[]
+   topo=[32,32] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+390 /admin/leitoras?simular=erro [200] -> /admin/leitoras?simular=erro rolH=0 h1=["Leitoras|interTight|300|40px"] niveis={} sub2=[]
+   topo=[24] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=["%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"]
+390 /admin/leitoras/contos/amara [200] -> /admin/leitoras/contos/amara rolH=0 h1=["Amara · Conto de Origem|interTight|300|40px"] niveis={"H2":2} sub2=[]
+   topo=[32,32] antesH2=["Do começo ao fim:32","Onde param:32"]
+   linhas={"total":5,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+390 /admin/conexoes [200] -> /admin/conexoes rolH=0 h1=["Conexões|interTight|300|40px"] niveis={"H2":2,"H3":3} sub2=[{"h2":"Divulgar uma obra","tags":["H3","pseudo:Rede do link|Bíblia do Mundo|Contos|Livro"]}]
+   topo=[32,32] antesH2=["Estado dos canais:32","Divulgar uma obra:32"]
+   linhas={"total":38,"abaixoDe48":11,"exemplos":["44px: Glossário de Korú","44px: Glossário de Lugares","44px: O que ela é","44px: Manhãs","44px: A cidade","44px: A mentira silenciosa","44px: O limiar como morada","44px: A noite antes"]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões*","Site"] erros=0
+390 /admin/arquivo [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[32] antesH2=["Página inicial:32","Abertura de cada o:32","Outras telas:32","Capas e retratos:32","Descrições e prévi:32"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/ao-vivo [200] -> /admin/arquivo/ao-vivo rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":1} sub2=[]
+   topo=[32] antesH2=["As imagens no site:32"]
+   linhas={"total":12,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/imagens [200] -> /admin/arquivo#capas rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[32] antesH2=["Página inicial:32","Abertura de cada o:32","Outras telas:32","Capas e retratos:32","Descrições e prévi:32"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/imagens/personagem [200] -> /admin/arquivo#retratos rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[32] antesH2=["Página inicial:32","Abertura de cada o:32","Outras telas:32","Capas e retratos:32","Descrições e prévi:32"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/configuracoes [200] -> /admin/arquivo/configuracoes rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":1,"H3":4} sub2=[]
+   topo=[32] antesH2=["Textos do site:32"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/conversas [200] -> /admin/arquivo/conversas rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":1,"H3":1} sub2=[{"h2":"Perguntas ao mundo","tags":["H3","pseudo:Resposta do mundo"]}]
+   topo=[32] antesH2=["Perguntas ao mundo:32"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/cadastros [200] -> /admin/arquivo/cadastros rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":1} sub2=[]
+   topo=[32] antesH2=["Contas:32"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/banners [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[32] antesH2=["Página inicial:32","Abertura de cada o:32","Outras telas:32","Capas e retratos:32","Descrições e prévi:32"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/banners [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[32] antesH2=["Página inicial:32","Abertura de cada o:32","Outras telas:32","Capas e retratos:32","Descrições e prévi:32"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+390 /admin/arquivo/home [200] -> /admin/arquivo/configuracoes?abrir=abertura rolH=0 h1=["Site|interTight|300|40px"] niveis={"H2":1,"H3":4} sub2=[]
+   topo=[32] antesH2=["Textos do site:32"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin [200] -> /admin rolH=0 h1=["Escrever|interTight|300|64px"] niveis={"H2":2} sub2=[]
+   topo=[48,48] antesH2=["Gravar o primeiro :48","Plano de lançament:48"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+1440 /admin/texto/novo [200] -> /admin/texto/novo rolH=0 h1=["Novo texto|interTight|300|64px"] niveis={} sub2=[]
+   topo=[48] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+1440 /admin/texto/contos/amara [200] -> /admin/texto/contos/amara rolH=0 h1=["Conto: Amara|hanken|700|15.9997px"] niveis={"H2":6} sub2=[]
+   topo=[48] antesH2=["I. A escuta:16","II. O que se acumu:16","III. A presença qu:16","IV. O que chegou p:16","V. O dia em que o :16","VI.:16"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+1440 /admin/texto/contos/amara?parte=audio [200] -> /admin/texto/contos/amara?parte=audio rolH=0 h1=["Amara · Conto de Origem|interTight|300|64px"] niveis={"H2":1} sub2=[]
+   topo=[] antesH2=["Áudio:64"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+1440 /admin/texto/contos/amara?parte=divulgar [200] -> /admin/texto/contos/amara?parte=divulgar rolH=0 h1=["Amara · Conto de Origem|interTight|300|64px"] niveis={"H2":3} sub2=[]
+   topo=[] antesH2=["Peça para o Instag:48","Levar para o Subst:48","Quem leu:48"]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever*","Leitoras","Conexões","Site"] erros=0
+1440 /admin/leitoras [200] -> /admin/leitoras rolH=0 h1=["Leitoras|interTight|300|64px"] niveis={"H2":2} sub2=[]
+   topo=[48,48,48,48] antesH2=["Quem chegou ao fim:48","De onde vieram:48"]
+   linhas={"total":15,"abaixoDe48":0,"exemplos":[]} cpl75=["78/12.9997:Obras com menos de 5 aberturas"]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+1440 /admin/leitoras?periodo=30d [200] -> /admin/leitoras?periodo=30d rolH=0 h1=["Leitoras|interTight|300|64px"] niveis={"H2":2} sub2=[]
+   topo=[48,48,48,48] antesH2=["Quem chegou ao fim:48","De onde vieram:48"]
+   linhas={"total":17,"abaixoDe48":0,"exemplos":[]} cpl75=["78/12.9997:Obras com menos de 5 aberturas"]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+1440 /admin/leitoras?periodo=hoje [200] -> /admin/leitoras?periodo=hoje rolH=0 h1=["Leitoras|interTight|300|64px"] niveis={} sub2=[]
+   topo=[48,48] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+1440 /admin/leitoras?simular=erro [200] -> /admin/leitoras?simular=erro rolH=0 h1=["Leitoras|interTight|300|64px"] niveis={} sub2=[]
+   topo=[24] antesH2=[]
+   linhas={"total":0,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=["%o\n\n%s Error: Simulação de erro do painel (offline)\n    at resumoLeitoras (about://React/Server/D:%5CWorldbuilding%20-%20Kor%C3%BA%5Ckoru-site%5Ckoru-viewer%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5B"]
+1440 /admin/leitoras/contos/amara [200] -> /admin/leitoras/contos/amara rolH=0 h1=["Amara · Conto de Origem|interTight|300|64px"] niveis={"H2":2} sub2=[]
+   topo=[48,48] antesH2=["Do começo ao fim:48","Onde param:48"]
+   linhas={"total":5,"abaixoDe48":0,"exemplos":[]} cpl75=["76/16:Parágrafo 37 de 82(Para Amara,"]
+   nav=["Escrever","Leitoras*","Conexões","Site"] erros=0
+1440 /admin/conexoes [200] -> /admin/conexoes rolH=0 h1=["Conexões|interTight|300|64px"] niveis={"H2":2,"H3":3} sub2=[{"h2":"Divulgar uma obra","tags":["H3","pseudo:Rede do link|Bíblia do Mundo|Contos|Livro"]}]
+   topo=[48,48] antesH2=["Estado dos canais:48","Divulgar uma obra:48"]
+   linhas={"total":38,"abaixoDe48":34,"exemplos":["44px: Manifesto","44px: Introdução · A Língua de Korú","44px: Física · A Natureza do Akwu","44px: Geografia · Ikwe e seus Lugares","44px: Ecossistema · O Ciclo da Memória","44px: Criaturas · Os Seres de Korú","44px: Personagens · Quem Habita","44px: Regras · Os 13 Acordos"]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões*","Site"] erros=0
+1440 /admin/arquivo [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[48] antesH2=["Página inicial:48","Abertura de cada o:48","Outras telas:48","Capas e retratos:48","Descrições e prévi:48"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/ao-vivo [200] -> /admin/arquivo/ao-vivo rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":1} sub2=[]
+   topo=[48] antesH2=["As imagens no site:48"]
+   linhas={"total":12,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/imagens [200] -> /admin/arquivo#capas rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[48] antesH2=["Página inicial:48","Abertura de cada o:48","Outras telas:48","Capas e retratos:48","Descrições e prévi:48"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/imagens/personagem [200] -> /admin/arquivo#retratos rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[48] antesH2=["Página inicial:48","Abertura de cada o:48","Outras telas:48","Capas e retratos:48","Descrições e prévi:48"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/configuracoes [200] -> /admin/arquivo/configuracoes rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":1,"H3":4} sub2=[]
+   topo=[48] antesH2=["Textos do site:48"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/conversas [200] -> /admin/arquivo/conversas rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":1,"H3":1} sub2=[{"h2":"Perguntas ao mundo","tags":["H3","pseudo:Resposta do mundo"]}]
+   topo=[48] antesH2=["Perguntas ao mundo:48"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/cadastros [200] -> /admin/arquivo/cadastros rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":1} sub2=[]
+   topo=[48] antesH2=["Contas:48"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/banners [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[48] antesH2=["Página inicial:48","Abertura de cada o:48","Outras telas:48","Capas e retratos:48","Descrições e prévi:48"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/banners [200] -> /admin/arquivo rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":5,"H3":11} sub2=[]
+   topo=[48] antesH2=["Página inicial:48","Abertura de cada o:48","Outras telas:48","Capas e retratos:48","Descrições e prévi:48"]
+   linhas={"total":14,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0
+1440 /admin/arquivo/home [200] -> /admin/arquivo/configuracoes?abrir=abertura rolH=0 h1=["Site|interTight|300|64px"] niveis={"H2":1,"H3":4} sub2=[]
+   topo=[48] antesH2=["Textos do site:48"]
+   linhas={"total":3,"abaixoDe48":0,"exemplos":[]} cpl75=[]
+   nav=["Escrever","Leitoras","Conexões","Site*"] erros=0

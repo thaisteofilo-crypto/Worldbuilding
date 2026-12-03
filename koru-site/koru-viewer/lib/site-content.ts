@@ -32,7 +32,7 @@ const DEFAULTS: Record<string, string> = {
   "hero.cta_secondary_text": "O Livro",
   "hero.cta_secondary_href": "/livro/01",
   "section.personagens.label": "Personagens",
-  "section.personagens.titulo": "Os seres do Akwu",
+  "section.personagens.titulo": "Os seres de Korú",
   "section.personagens.description": "Os personagens são as ressonâncias do mundo. Amara, Oruku, Temiku, Beku: cada um carrega uma frequência, uma falha, um eco. Conheça-os antes de entrar nas histórias.",
   "section.biblia.label": "Bíblia do Mundo",
   "section.biblia.titulo": "O arquivo vivo",

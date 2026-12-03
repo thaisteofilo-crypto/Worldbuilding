@@ -1,0 +1,285 @@
+[
+ {
+  "w": 390,
+  "rota": "/",
+  "gatilho": "/^Menu$/",
+  "r1": {
+   "dialogo": null,
+   "attrs": {
+    "exp": "false",
+    "ctl": null,
+    "pop": "dialog"
+   },
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": null,
+   "attrs": {
+    "exp": "false",
+    "ctl": null,
+    "pop": "dialog"
+   },
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 390,
+  "rota": "/",
+  "re": "/^Buscar/",
+  "achou": false
+ },
+ {
+  "w": 390,
+  "rota": "/livro/01",
+  "gatilho": "/^Menu$/",
+  "r1": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Menu",
+    "dentro": true,
+    "ativo": "Livro"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Menu",
+    "dentro": true,
+    "ativo": "Livro"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 390,
+  "rota": "/livro/01",
+  "gatilho": "/^Sumário$/",
+  "r1": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Sumário",
+    "dentro": true,
+    "ativo": "Ouvir"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Sumário",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Sumário",
+    "dentro": true,
+    "ativo": "Ouvir"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Sumário",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 390,
+  "rota": "/livro/01",
+  "gatilho": "/^Temiku$/",
+  "r1": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Temiku",
+    "dentro": true,
+    "ativo": "TemikuHíbrida Azuri e Onkweri,"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Temiku",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Temiku",
+    "dentro": true,
+    "ativo": "TemikuHíbrida Azuri e Onkweri,"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Temiku",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 390,
+  "rota": "/contos/amara",
+  "gatilho": "/^Neste conto|^Sumário$/",
+  "r1": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Sumário",
+    "dentro": true,
+    "ativo": "Ouvir"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Sumário",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Sumário",
+    "dentro": true,
+    "ativo": "Ouvir"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Sumário",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 390,
+  "rota": "/biblia/parte-01",
+  "gatilho": "/^Akwu$/",
+  "r1": {
+   "dialogo": null,
+   "attrs": {
+    "exp": "false",
+    "ctl": null,
+    "pop": "dialog"
+   },
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "DIV",
+    "nome": "AkwuCâmara fechada que contém ",
+    "aberto": true
+   },
+   "focoNoGatilho": "gatilho-substituido"
+  },
+  "r2": {
+   "dialogo": null,
+   "attrs": {
+    "exp": "false",
+    "ctl": null,
+    "pop": "dialog"
+   },
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Akwu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 1440,
+  "rota": "/livro/01",
+  "gatilho": "/^Menu$/",
+  "r1": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Menu",
+    "dentro": true,
+    "ativo": "Livro"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  },
+  "r2": {
+   "dialogo": {
+    "role": "dialog",
+    "modal": "true",
+    "nome": "Menu",
+    "dentro": true,
+    "ativo": "Livro"
+   },
+   "attrs": null,
+   "tabsFora": 0,
+   "depoisEsc": {
+    "tag": "BUTTON",
+    "nome": "Menu",
+    "aberto": false
+   },
+   "focoNoGatilho": true
+  }
+ },
+ {
+  "w": 1440,
+  "rota": "/livro/01",
+  "re": "/^Buscar/",
+  "achou": false
+ },
+ {
+  "w": 390,
+  "rota": "/admin",
+  "re": "/^Menu|^Navega/",
+  "achou": false
+ }
+]

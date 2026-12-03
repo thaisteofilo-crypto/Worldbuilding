@@ -1,0 +1,101 @@
+{
+  "quando": "2026-11-04T04:06:05.529Z",
+  "base": "http://localhost:3200",
+  "larguras": [
+    390,
+    1440
+  ],
+  "alvos": 31,
+  "relatorio": {
+    "botoes": [
+      {
+        "item": "falha ao medir: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "onde": [
+          "/admin/texto/livro/01@390"
+        ]
+      },
+      {
+        "item": "a .press-grande group flex h-full min-h-[104px] flex-col gap-2 rounded-md border border-ink bg-paper p-4 hover:bg-mist-50 (354x113, raio 12/12/12/12)",
+        "onde": [
+          "/admin/arquivo@390"
+        ]
+      },
+      {
+        "item": "a .press-grande group flex h-full min-h-[104px] flex-col gap-2 rounded-md border border-ink bg-paper p-4 hover:bg-mist-50 (354x153, raio 12/12/12/12)",
+        "onde": [
+          "/admin/arquivo@390"
+        ]
+      },
+      {
+        "item": "a .press-grande group flex h-full min-h-[104px] flex-col gap-2 rounded-md border border-ink bg-paper p-4 hover:bg-mist-50 (454x113, raio 12/12/12/12)",
+        "onde": [
+          "/admin/arquivo@1440"
+        ]
+      },
+      {
+        "item": "a .press-grande group flex h-full min-h-[104px] flex-col gap-2 rounded-md border border-ink bg-paper p-4 hover:bg-mist-50 (454x137, raio 12/12/12/12)",
+        "onde": [
+          "/admin/arquivo@1440"
+        ]
+      },
+      {
+        "item": "button .press-grande group relative block aspect-[16/9] w-full overflow-hidden rounded-sm border border-ink (144x81, raio 6/6/6/6)",
+        "onde": [
+          "/admin/arquivo/banners@1440"
+        ]
+      },
+      {
+        "item": "button .press-grande group relative block aspect-[16/9] w-full overflow-hidden rounded-sm border border-ink (308x173, raio 6/6/6/6)",
+        "onde": [
+          "/admin/arquivo/home@1440",
+          "/admin/arquivo/configuracoes@1440"
+        ]
+      }
+    ],
+    "fonte": [],
+    "mov": [
+      {
+        "item": "a .group flex min-h-11 items-center gap-3 border-b border-ink py-3.5 transition-colors duration-150 hover:bg-mist-50 → curva fora dos tokens: cubic-bezier(0.4, 0, 0.2, 1)",
+        "onde": [
+          "/manutencao@390",
+          "/manutencao@1440"
+        ]
+      },
+      {
+        "item": "a .group flex min-h-11 w-full items-center gap-2 py-2 text-left font-sans text-ui transition-colors → curva fora dos tokens: cubic-bezier(0.4, 0, 0.2, 1)",
+        "onde": [
+          "/livro/01@1440",
+          "/livro/07@1440",
+          "/livro/epilogo@1440",
+          "/contos/amara@1440",
+          "/contos/kairo@1440",
+          "/biblia/parte-01@1440",
+          "/biblia/glossario-de-koru@1440",
+          "/mundo@1440",
+          "/biblia/parte-03@1440",
+          "/contos/temiku@1440"
+        ]
+      },
+      {
+        "item": "a .group flex min-h-11 items-center gap-2.5 py-1.5 font-sans text-ui transition-colors duration-150 hover:bg-mist-50 → curva fora dos tokens: cubic-bezier(0.4, 0, 0.2, 1)",
+        "onde": [
+          "/livro/01@1440",
+          "/livro/07@1440",
+          "/livro/epilogo@1440",
+          "/contos/amara@1440",
+          "/contos/kairo@1440",
+          "/contos/temiku@1440"
+        ]
+      }
+    ],
+    "reduce": [
+      {
+        "item": "falha ao medir: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "onde": [
+          "/@390",
+          "/admin/arquivo/home@390"
+        ]
+      }
+    ]
+  }
+}

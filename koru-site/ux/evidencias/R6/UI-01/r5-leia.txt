@@ -1,0 +1,1 @@
+R6 rodada 1, revisor R5, 2026-11-24. Arquivos desta pasta gerados pelos scripts scripts/r6/r5-*.mjs, medir-centro-botoes.mjs, tsc/eslint/playwright contra http://localhost:3000 (KORU_OFFLINE=1) e Storybook :6006.

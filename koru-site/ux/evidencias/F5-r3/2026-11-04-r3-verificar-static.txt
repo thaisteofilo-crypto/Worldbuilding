@@ -1,0 +1,1 @@
+static (storybook-static 2026-11-04 09:5x, via route do Playwright, sem servidor): 392 stories, 0 com erro fora de erro-esperado (1 timeout de goto em audio-ouvirbotao--padrao, refeito: 0), 0 imagens quebradas, 0 grafismos 404

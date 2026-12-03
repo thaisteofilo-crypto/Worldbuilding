@@ -1,0 +1,1399 @@
+{
+  "data": "2026-11-24T18:32:26.251Z",
+  "base": "http://localhost:3000",
+  "home": {
+    "390": {
+      "h1": "Korú",
+      "pilulasPretas": [
+        {
+          "texto": "Começar pela Bíblia",
+          "href": "/mundo",
+          "top": 498,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "passos": [
+        {
+          "passo": "biblia",
+          "top": 272,
+          "left": 18,
+          "links": [
+            {
+              "t": "Começar pela Bíblia",
+              "href": "/mundo"
+            }
+          ]
+        },
+        {
+          "passo": "contos",
+          "top": 801,
+          "left": 18,
+          "links": [
+            {
+              "t": "Ler o primeiro conto",
+              "href": "/contos/amara"
+            }
+          ]
+        },
+        {
+          "passo": "livro",
+          "top": 1112,
+          "left": 18,
+          "links": [
+            {
+              "t": "Ler o capítulo 1",
+              "href": "/livro/01"
+            }
+          ]
+        }
+      ],
+      "navHeader": [
+        "Menu",
+        "Korú · início -> /",
+        "EntrarEntrar -> /entrar"
+      ],
+      "navFooter": [
+        "Korú -> /"
+      ],
+      "convites": [],
+      "menu": [
+        "H2: Menu",
+        "LABEL: Buscar no Korú",
+        "P: Ler",
+        "A: Bíblia -> /mundo",
+        "A: Contos -> /contos/amara",
+        "A: Livro -> /livro/01",
+        "P: Explorar",
+        "A: Personagens -> /mundo#personagens",
+        "A: Perguntas ao mundo -> /perguntas-ao-mundo",
+        "P: Conta",
+        "A: Entrar -> /entrar"
+      ],
+      "statusLinks": {
+        "/mundo": 200,
+        "/contos/amara": 200,
+        "/livro/01": 200
+      },
+      "errosConsole": []
+    },
+    "1440": {
+      "h1": "Korú",
+      "pilulasPretas": [
+        {
+          "texto": "Começar pela Bíblia",
+          "href": "/mundo",
+          "top": 730,
+          "noPrimeiroViewport": true
+        }
+      ],
+      "passos": [
+        {
+          "passo": "biblia",
+          "top": 355,
+          "left": 20,
+          "links": [
+            {
+              "t": "Começar pela Bíblia",
+              "href": "/mundo"
+            }
+          ]
+        },
+        {
+          "passo": "contos",
+          "top": 355,
+          "left": 975,
+          "links": [
+            {
+              "t": "Ler o primeiro conto",
+              "href": "/contos/amara"
+            }
+          ]
+        },
+        {
+          "passo": "livro",
+          "top": 708,
+          "left": 975,
+          "links": [
+            {
+              "t": "Ler o capítulo 1",
+              "href": "/livro/01"
+            }
+          ]
+        }
+      ],
+      "navHeader": [
+        "Korú · início -> /",
+        "Bíblia -> /mundo",
+        "Contos -> /contos/amara",
+        "Livro -> /livro/01",
+        "Perguntas -> /perguntas-ao-mundo",
+        "EntrarEntrar -> /entrar"
+      ],
+      "navFooter": [
+        "Korú -> /"
+      ],
+      "convites": [],
+      "menu": null,
+      "statusLinks": {
+        "/mundo": 200,
+        "/contos/amara": 200,
+        "/livro/01": 200
+      },
+      "errosConsole": []
+    }
+  },
+  "leituras": {
+    "390 /mundo": {
+      "status": 200,
+      "h1": "Mundo",
+      "temFim": true,
+      "frase": "Agora, a Bíblia, parte a parte.",
+      "proximo": {
+        "t": "Próximo: Manifesto",
+        "href": "/biblia/manifesto"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/manifesto": {
+      "status": 200,
+      "h1": "Manifesto",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Introdução · A Língua de Korú",
+        "href": "/biblia/parte-00"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-00": {
+      "status": 200,
+      "h1": "Introdução · A Língua de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Física · A Natureza do Akwu",
+        "href": "/biblia/parte-01"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-01": {
+      "status": 200,
+      "h1": "Física · A Natureza do Akwu",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Geografia · Ikwe e seus Lugares",
+        "href": "/biblia/parte-02"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-02": {
+      "status": 200,
+      "h1": "Geografia · Ikwe e seus Lugares",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Ecossistema · O Ciclo da Memória",
+        "href": "/biblia/parte-03"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-03": {
+      "status": 200,
+      "h1": "Ecossistema · O Ciclo da Memória",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Criaturas · Os Seres de Korú",
+        "href": "/biblia/parte-04"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-04": {
+      "status": 200,
+      "h1": "Criaturas · Os Seres de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Personagens · Quem Habita",
+        "href": "/biblia/parte-05"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-05": {
+      "status": 200,
+      "h1": "Personagens · Quem Habita",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Regras · Os 13 Acordos",
+        "href": "/biblia/parte-06"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-06": {
+      "status": 200,
+      "h1": "Regras · Os 13 Acordos",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Cultura · Como se Vive",
+        "href": "/biblia/parte-07"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-07": {
+      "status": 200,
+      "h1": "Cultura · Como se Vive",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Linha do Tempo · As Seis Eras",
+        "href": "/biblia/parte-08"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/parte-08": {
+      "status": 200,
+      "h1": "Linha do Tempo · As Seis Eras",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Glossário de Korú",
+        "href": "/biblia/glossario-de-koru"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/glossario-de-koru": {
+      "status": 200,
+      "h1": "Glossário de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Glossário de Lugares",
+        "href": "/biblia/glossario-de-lugares"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /biblia/glossario-de-lugares": {
+      "status": 200,
+      "h1": "Glossário de Lugares",
+      "temFim": true,
+      "frase": "Fim da Bíblia. Agora, os contos.",
+      "proximo": {
+        "t": "Próximo: Amara · Conto de Origem",
+        "href": "/contos/amara"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/amara": {
+      "status": 200,
+      "h1": "Amara",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Oruku · Conto de Origem",
+        "href": "/contos/oruku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/oruku": {
+      "status": 200,
+      "h1": "Oruku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Beku · Conto de Contexto",
+        "href": "/contos/beku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/beku": {
+      "status": 200,
+      "h1": "Beku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Obaru · Conto de Contexto",
+        "href": "/contos/obaru"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/obaru": {
+      "status": 200,
+      "h1": "Obaru",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Kemdi · Conto de Contexto",
+        "href": "/contos/kemdi"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/kemdi": {
+      "status": 200,
+      "h1": "Kemdi",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Temi · Conto de Contexto",
+        "href": "/contos/temi"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/temi": {
+      "status": 200,
+      "h1": "Temi",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Orike · Conto Especial",
+        "href": "/contos/orike"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/orike": {
+      "status": 200,
+      "h1": "Orike",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Temiku · Conto de Origem",
+        "href": "/contos/temiku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/temiku": {
+      "status": 200,
+      "h1": "Temiku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Kairo · Conto de Origem",
+        "href": "/contos/kairo"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /contos/kairo": {
+      "status": 200,
+      "h1": "Kairo",
+      "temFim": true,
+      "frase": "Fim dos contos. Agora, o livro.",
+      "proximo": {
+        "t": "Próximo: O que ela é",
+        "href": "/livro/01"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/01": {
+      "status": 200,
+      "h1": "O que ela é",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Manhãs",
+        "href": "/livro/02"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/02": {
+      "status": 200,
+      "h1": "Manhãs",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A cidade",
+        "href": "/livro/03"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/03": {
+      "status": 200,
+      "h1": "A cidade",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A mentira silenciosa",
+        "href": "/livro/04"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/04": {
+      "status": 200,
+      "h1": "A mentira silenciosa",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Entre o lilás e o cinza",
+        "href": "/livro/05"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/05": {
+      "status": 200,
+      "h1": "Entre o lilás e o cinza",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O que a floresta guarda",
+        "href": "/livro/06"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/06": {
+      "status": 200,
+      "h1": "O que a floresta guarda",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O projeto do fim do luto",
+        "href": "/livro/07"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/07": {
+      "status": 200,
+      "h1": "O projeto do fim do luto",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A chuva",
+        "href": "/livro/08"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/08": {
+      "status": 200,
+      "h1": "A chuva",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O limiar como morada",
+        "href": "/livro/09"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/09": {
+      "status": 200,
+      "h1": "O limiar como morada",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A noite antes",
+        "href": "/livro/10"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/10": {
+      "status": 200,
+      "h1": "A noite antes",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O que ela paga",
+        "href": "/livro/11"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/11": {
+      "status": 200,
+      "h1": "O que ela paga",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O retorno",
+        "href": "/livro/12"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/12": {
+      "status": 200,
+      "h1": "O retorno",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Epílogo",
+        "href": "/livro/epilogo"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "390 /livro/epilogo": {
+      "status": 200,
+      "h1": "Epílogo",
+      "temFim": true,
+      "frase": "Fim do livro.",
+      "proximo": null,
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "errosConsole": []
+    },
+    "1440 /mundo": {
+      "status": 200,
+      "h1": "Mundo",
+      "temFim": true,
+      "frase": "Agora, a Bíblia, parte a parte.",
+      "proximo": {
+        "t": "Próximo: Manifesto",
+        "href": "/biblia/manifesto"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/manifesto": {
+      "status": 200,
+      "h1": "Manifesto",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Introdução · A Língua de Korú",
+        "href": "/biblia/parte-00"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-00": {
+      "status": 200,
+      "h1": "Introdução · A Língua de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Física · A Natureza do Akwu",
+        "href": "/biblia/parte-01"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-01": {
+      "status": 200,
+      "h1": "Física · A Natureza do Akwu",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Geografia · Ikwe e seus Lugares",
+        "href": "/biblia/parte-02"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-02": {
+      "status": 200,
+      "h1": "Geografia · Ikwe e seus Lugares",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Ecossistema · O Ciclo da Memória",
+        "href": "/biblia/parte-03"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-03": {
+      "status": 200,
+      "h1": "Ecossistema · O Ciclo da Memória",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Criaturas · Os Seres de Korú",
+        "href": "/biblia/parte-04"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-04": {
+      "status": 200,
+      "h1": "Criaturas · Os Seres de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Personagens · Quem Habita",
+        "href": "/biblia/parte-05"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-05": {
+      "status": 200,
+      "h1": "Personagens · Quem Habita",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Regras · Os 13 Acordos",
+        "href": "/biblia/parte-06"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-06": {
+      "status": 200,
+      "h1": "Regras · Os 13 Acordos",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Cultura · Como se Vive",
+        "href": "/biblia/parte-07"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-07": {
+      "status": 200,
+      "h1": "Cultura · Como se Vive",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Linha do Tempo · As Seis Eras",
+        "href": "/biblia/parte-08"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/parte-08": {
+      "status": 200,
+      "h1": "Linha do Tempo · As Seis Eras",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Glossário de Korú",
+        "href": "/biblia/glossario-de-koru"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/glossario-de-koru": {
+      "status": 200,
+      "h1": "Glossário de Korú",
+      "temFim": true,
+      "frase": "Fim desta parte.",
+      "proximo": {
+        "t": "Próximo: Glossário de Lugares",
+        "href": "/biblia/glossario-de-lugares"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /biblia/glossario-de-lugares": {
+      "status": 200,
+      "h1": "Glossário de Lugares",
+      "temFim": true,
+      "frase": "Fim da Bíblia. Agora, os contos.",
+      "proximo": {
+        "t": "Próximo: Amara · Conto de Origem",
+        "href": "/contos/amara"
+      },
+      "aviso": [],
+      "voltar": [
+        "Ver todas as partes da Bíblia -> /mundo#biblia"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/amara": {
+      "status": 200,
+      "h1": "Amara",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Oruku · Conto de Origem",
+        "href": "/contos/oruku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/oruku": {
+      "status": 200,
+      "h1": "Oruku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Beku · Conto de Contexto",
+        "href": "/contos/beku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/beku": {
+      "status": 200,
+      "h1": "Beku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Obaru · Conto de Contexto",
+        "href": "/contos/obaru"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/obaru": {
+      "status": 200,
+      "h1": "Obaru",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Kemdi · Conto de Contexto",
+        "href": "/contos/kemdi"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/kemdi": {
+      "status": 200,
+      "h1": "Kemdi",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Temi · Conto de Contexto",
+        "href": "/contos/temi"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/temi": {
+      "status": 200,
+      "h1": "Temi",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Orike · Conto Especial",
+        "href": "/contos/orike"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/orike": {
+      "status": 200,
+      "h1": "Orike",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Temiku · Conto de Origem",
+        "href": "/contos/temiku"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/temiku": {
+      "status": 200,
+      "h1": "Temiku",
+      "temFim": true,
+      "frase": "Fim do conto.",
+      "proximo": {
+        "t": "Próximo: Kairo · Conto de Origem",
+        "href": "/contos/kairo"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /contos/kairo": {
+      "status": 200,
+      "h1": "Kairo",
+      "temFim": true,
+      "frase": "Fim dos contos. Agora, o livro.",
+      "proximo": {
+        "t": "Próximo: O que ela é",
+        "href": "/livro/01"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/01": {
+      "status": 200,
+      "h1": "O que ela é",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Manhãs",
+        "href": "/livro/02"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/02": {
+      "status": 200,
+      "h1": "Manhãs",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A cidade",
+        "href": "/livro/03"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/03": {
+      "status": 200,
+      "h1": "A cidade",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A mentira silenciosa",
+        "href": "/livro/04"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/04": {
+      "status": 200,
+      "h1": "A mentira silenciosa",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Entre o lilás e o cinza",
+        "href": "/livro/05"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/05": {
+      "status": 200,
+      "h1": "Entre o lilás e o cinza",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O que a floresta guarda",
+        "href": "/livro/06"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/06": {
+      "status": 200,
+      "h1": "O que a floresta guarda",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O projeto do fim do luto",
+        "href": "/livro/07"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/07": {
+      "status": 200,
+      "h1": "O projeto do fim do luto",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A chuva",
+        "href": "/livro/08"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/08": {
+      "status": 200,
+      "h1": "A chuva",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O limiar como morada",
+        "href": "/livro/09"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/09": {
+      "status": 200,
+      "h1": "O limiar como morada",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: A noite antes",
+        "href": "/livro/10"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/10": {
+      "status": 200,
+      "h1": "A noite antes",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O que ela paga",
+        "href": "/livro/11"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/11": {
+      "status": 200,
+      "h1": "O que ela paga",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: O retorno",
+        "href": "/livro/12"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/12": {
+      "status": 200,
+      "h1": "O retorno",
+      "temFim": true,
+      "frase": "Fim do capítulo.",
+      "proximo": {
+        "t": "Próximo: Epílogo",
+        "href": "/livro/epilogo"
+      },
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "statusProximo": 200,
+      "errosConsole": []
+    },
+    "1440 /livro/epilogo": {
+      "status": 200,
+      "h1": "Epílogo",
+      "temFim": true,
+      "frase": "Fim do livro.",
+      "proximo": null,
+      "aviso": [],
+      "voltar": [
+        "Voltar ao início -> /"
+      ],
+      "convitesSubstack": 0,
+      "linksSubstack": 0,
+      "errosConsole": []
+    }
+  }
+}

@@ -1,0 +1,104 @@
+390 / status=200 cls=0 erros=0
+390 /mundo status=200 cls=0 erros=0
+390 /perguntas-ao-mundo status=200 cls=0 erros=0
+390 /perguntas-ao-mundo/inexistente status=404 cls=0 erros=1 :: Failed to load resource: the server responded with a status of 404 (Not Found)
+390 /entrar status=200 cls=0 erros=0
+390 /manutencao status=200 cls=0 erros=0
+390 /rota-que-nao-existe status=404 cls=0 erros=1 :: Failed to load resource: the server responded with a status of 404 (Not Found)
+390 /livro/01 status=200 cls=0 erros=0
+390 /livro/02 status=200 cls=0 erros=0
+390 /livro/03 status=200 cls=0 erros=0
+390 /livro/04 status=200 cls=0 erros=0
+390 /livro/05 status=200 cls=0 erros=0
+390 /livro/06 status=200 cls=0 erros=0
+390 /livro/07 status=200 cls=0 erros=0
+390 /livro/08 status=200 cls=0 erros=0
+390 /livro/09 status=200 cls=0 erros=0
+390 /livro/10 status=200 cls=0 erros=0
+390 /livro/11 status=200 cls=0 erros=0
+390 /livro/12 status=200 cls=0 erros=0
+390 /livro/epilogo status=200 cls=0 erros=0
+390 /contos/amara status=200 cls=0 erros=0
+390 /personagens/amara status=200 cls=0 erros=0
+390 /contos/beku status=200 cls=0 erros=0
+390 /personagens/beku status=200 cls=0 erros=0
+390 /contos/kairo status=200 cls=0 erros=0
+390 /personagens/kairo status=200 cls=0 erros=0
+390 /contos/kemdi status=200 cls=0 erros=0
+390 /personagens/kemdi status=200 cls=0 erros=0
+390 /contos/obaru status=200 cls=0 erros=0
+390 /personagens/obaru status=200 cls=0 erros=0
+390 /contos/orike status=200 cls=0 erros=0
+390 /personagens/orike status=200 cls=0 erros=0
+390 /contos/oruku status=200 cls=0 erros=0
+390 /personagens/oruku status=200 cls=0 erros=0
+390 /contos/temi status=200 cls=0 erros=0
+390 /personagens/temi status=200 cls=0 erros=0
+390 /contos/temiku status=200 cls=0 erros=0
+390 /personagens/temiku status=200 cls=0 erros=0
+390 /biblia/parte-00 status=200 cls=0 erros=0
+390 /biblia/parte-01 status=200 cls=0 erros=0
+390 /biblia/parte-02 status=200 cls=0 erros=0
+390 /biblia/parte-03 status=200 cls=0 erros=0
+390 /biblia/parte-04 status=200 cls=0 erros=0
+390 /biblia/parte-05 status=200 cls=0 erros=0
+390 /biblia/parte-06 status=200 cls=0 erros=0
+390 /biblia/parte-07 status=200 cls=0 erros=0
+390 /biblia/parte-08 status=200 cls=0 erros=0
+390 /biblia/manifesto status=200 cls=0 erros=0
+390 /biblia/glossario-de-koru status=200 cls=0 erros=0
+390 /biblia/glossario-de-lugares status=200 cls=0 erros=0
+1440 / status=200 cls=0 erros=0
+1440 /mundo status=200 cls=0 erros=0
+1440 /perguntas-ao-mundo status=200 cls=0 erros=0
+1440 /perguntas-ao-mundo/inexistente status=404 cls=0 erros=1 :: Failed to load resource: the server responded with a status of 404 (Not Found)
+1440 /entrar status=200 cls=0 erros=1 :: pageerror: Switched to client rendering because the server rendering errored:
+
+Module [project]/app/entrar/entrar-form.tsx [app-ssr] (ecmascript) was i
+1440 /manutencao status=200 cls=0 erros=0
+1440 /rota-que-nao-existe status=404 cls=0 erros=1 :: Failed to load resource: the server responded with a status of 404 (Not Found)
+1440 /livro/01 status=200 cls=0 erros=0
+1440 /livro/02 status=200 cls=0 erros=0
+1440 /livro/03 status=200 cls=0 erros=0
+1440 /livro/04 status=200 cls=0 erros=0
+1440 /livro/05 status=200 cls=0 erros=0
+1440 /livro/06 status=200 cls=0 erros=0
+1440 /livro/07 status=200 cls=0 erros=0
+1440 /livro/08 status=200 cls=0 erros=0
+1440 /livro/09 status=200 cls=0 erros=0
+1440 /livro/10 status=200 cls=0 erros=0
+1440 /livro/11 status=200 cls=0 erros=0
+1440 /livro/12 status=200 cls=0 erros=0
+1440 /livro/epilogo status=200 cls=0 erros=0
+1440 /contos/amara status=200 cls=0 erros=0
+1440 /personagens/amara status=200 cls=0 erros=0
+1440 /contos/beku status=200 cls=0 erros=0
+1440 /personagens/beku status=200 cls=0 erros=0
+1440 /contos/kairo status=200 cls=0 erros=0
+1440 /personagens/kairo status=200 cls=0 erros=0
+1440 /contos/kemdi status=200 cls=0 erros=0
+1440 /personagens/kemdi status=200 cls=0 erros=0
+1440 /contos/obaru status=200 cls=0 erros=0
+1440 /personagens/obaru status=200 cls=0 erros=0
+1440 /contos/orike status=200 cls=0 erros=0
+1440 /personagens/orike status=200 cls=0 erros=0
+1440 /contos/oruku status=200 cls=0 erros=0
+1440 /personagens/oruku status=200 cls=0 erros=0
+1440 /contos/temi status=200 cls=0 erros=0
+1440 /personagens/temi status=200 cls=0 erros=0
+1440 /contos/temiku status=200 cls=0 erros=0
+1440 /personagens/temiku status=200 cls=0 erros=0
+1440 /biblia/parte-00 status=200 cls=0 erros=0
+1440 /biblia/parte-01 status=200 cls=0 erros=0
+1440 /biblia/parte-02 status=200 cls=0 erros=0
+1440 /biblia/parte-03 status=200 cls=0 erros=0
+1440 /biblia/parte-04 status=200 cls=0 erros=0
+1440 /biblia/parte-05 status=200 cls=0 erros=0
+1440 /biblia/parte-06 status=200 cls=0 erros=0
+1440 /biblia/parte-07 status=200 cls=0 erros=0
+1440 /biblia/parte-08 status=200 cls=0 erros=0
+1440 /biblia/manifesto status=200 cls=0 erros=0
+1440 /biblia/glossario-de-koru status=200 cls=0 erros=0
+1440 /biblia/glossario-de-lugares status=200 cls=0 erros=0
+
+RESUMO: 100 medições; com console.error/pageerror: 5; status != 200: 4; CLS > 0,02: 0; pior CLS 0.0000

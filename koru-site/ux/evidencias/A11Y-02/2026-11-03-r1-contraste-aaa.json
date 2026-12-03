@@ -1,0 +1,122 @@
+{
+ "aaa": [
+  {
+   "r": "/",
+   "estado": "normal",
+   "v": [],
+   "inc": [
+    {
+     "id": "color-contrast",
+     "n": 72
+    }
+   ]
+  },
+  {
+   "r": "/",
+   "estado": "menu",
+   "v": []
+  },
+  {
+   "r": "/livro/01",
+   "estado": "normal",
+   "v": [],
+   "inc": []
+  },
+  {
+   "r": "/livro/01",
+   "estado": "menu",
+   "v": []
+  },
+  {
+   "r": "/contos/amara",
+   "estado": "normal",
+   "v": [],
+   "inc": [
+    {
+     "id": "color-contrast",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "r": "/contos/amara",
+   "estado": "menu",
+   "v": []
+  },
+  {
+   "r": "/mundo",
+   "estado": "normal",
+   "v": [],
+   "inc": []
+  },
+  {
+   "r": "/mundo",
+   "estado": "menu",
+   "v": []
+  },
+  {
+   "r": "/personagens/temiku",
+   "estado": "normal",
+   "v": [],
+   "inc": []
+  },
+  {
+   "r": "/personagens/temiku",
+   "estado": "menu",
+   "v": []
+  },
+  {
+   "r": "/entrar",
+   "estado": "normal",
+   "v": [],
+   "inc": []
+  },
+  {
+   "r": "/admin",
+   "estado": "normal",
+   "v": [],
+   "inc": [
+    {
+     "id": "color-contrast-enhanced",
+     "n": 1
+    },
+    {
+     "id": "color-contrast",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "r": "/admin/leitoras",
+   "estado": "normal",
+   "v": [],
+   "inc": [
+    {
+     "id": "color-contrast-enhanced",
+     "n": 1
+    },
+    {
+     "id": "color-contrast",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "r": "/admin/arquivo/banners",
+   "estado": "normal",
+   "v": [],
+   "inc": [
+    {
+     "id": "color-contrast-enhanced",
+     "n": 1
+    },
+    {
+     "id": "color-contrast",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "semJs": [],
+ "opcoes": null
+}

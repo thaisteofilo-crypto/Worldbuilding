@@ -1,0 +1,44 @@
+{
+  "data": "2026-11-24T19:10:56.719Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "out": [
+    {
+      "largura": 390,
+      "recolhido": {
+        "controles": false,
+        "cabecalho": false,
+        "y": 3000
+      },
+      "aposToque": {
+        "controles": true,
+        "cabecalho": true,
+        "y": 3000
+      },
+      "reaberto": {
+        "controles": false,
+        "cabecalho": false,
+        "y": 2849
+      },
+      "box": true
+    },
+    {
+      "largura": 1440,
+      "recolhido": {
+        "controles": false,
+        "cabecalho": false,
+        "y": 3000
+      },
+      "aposToque": {
+        "controles": true,
+        "cabecalho": true,
+        "y": 3000
+      },
+      "reaberto": {
+        "controles": false,
+        "cabecalho": false,
+        "y": 2923
+      },
+      "box": true
+    }
+  ]
+}

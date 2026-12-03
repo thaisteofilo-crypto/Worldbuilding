@@ -1,0 +1,230 @@
+{
+  "data": "2026-11-24T19:05:28.846Z",
+  "rodada": "R6 rodada 1 · revisor R1",
+  "medidas": [
+    {
+      "rota": "/livro/01",
+      "largura": 390,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y6 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y0 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/contos/amara",
+      "largura": 390,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y6 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y0 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/biblia/parte-03",
+      "largura": 390,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y6 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y0 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w301"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/mundo",
+      "largura": 390,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y6 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w370"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87,
+        "elementos": [
+          "site-header y0 h56 w390",
+          "controles-leitura[Controles da leitura] y772 h54 w370"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/livro/01",
+      "largura": 1440,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y6 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y0 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/contos/amara",
+      "largura": 1440,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y6 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y0 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/biblia/parte-03",
+      "largura": 1440,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y6 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y0 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w307"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    },
+    {
+      "rota": "/mundo",
+      "largura": 1440,
+      "inicio": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y6 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w381"
+        ]
+      },
+      "descendo": {
+        "coberto": 0,
+        "textoPct": 100,
+        "elementos": []
+      },
+      "subindo": {
+        "coberto": 110,
+        "textoPct": 87.8,
+        "elementos": [
+          "site-header y0 h56 w1440",
+          "controles-leitura[Controles da leitura] y828 h54 w381"
+        ]
+      },
+      "recolhe": true,
+      "volta": true,
+      "textoDescendoOk": true
+    }
+  ]
+}

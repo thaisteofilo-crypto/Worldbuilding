@@ -1,0 +1,426 @@
+{
+ "data": "2026-11-24T20:01:53.382Z",
+ "rodada": "R6 rodada 2 E2",
+ "res": [
+  {
+   "w": 320,
+   "rota": "/",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/perguntas-ao-mundo",
+   "fab": "afastado",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/entrar",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/manutencao",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/rota-que-nao-existe",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/temiku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/amara",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/oruku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/beku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/obaru",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/kemdi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/temi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/orike",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 320,
+   "rota": "/personagens/kairo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/perguntas-ao-mundo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/entrar",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/manutencao",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/rota-que-nao-existe",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/temiku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/amara",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/oruku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/beku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/obaru",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/kemdi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/temi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/orike",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 390,
+   "rota": "/personagens/kairo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/perguntas-ao-mundo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/entrar",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/manutencao",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/rota-que-nao-existe",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/temiku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/amara",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/oruku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/beku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/obaru",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/kemdi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/temi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/orike",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 768,
+   "rota": "/personagens/kairo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/perguntas-ao-mundo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/entrar",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/manutencao",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/rota-que-nao-existe",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/temiku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/amara",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/oruku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/beku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/obaru",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/kemdi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/temi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/orike",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1024,
+   "rota": "/personagens/kairo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/perguntas-ao-mundo",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/entrar",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/manutencao",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/rota-que-nao-existe",
+   "fab": "ausente",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/temiku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/amara",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/oruku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/beku",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/obaru",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/kemdi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/temi",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/orike",
+   "fab": "visivel",
+   "sobreChat": []
+  },
+  {
+   "w": 1440,
+   "rota": "/personagens/kairo",
+   "fab": "visivel",
+   "sobreChat": []
+  }
+ ]
+}

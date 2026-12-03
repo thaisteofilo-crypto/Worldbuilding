@@ -17,8 +17,10 @@ export interface ErroMundoProps {
 }
 
 export function ErroMundo({ error, reset, frase }: ErroMundoProps) {
+  // BP-02: em desenvolvimento o Next e o Storybook já mostram o erro; registrar de novo
+  // no console só duplica (e suja a verificação das stories). Em produção, fica o registro.
   useEffect(() => {
-    console.error(error)
+    if (process.env.NODE_ENV === "production") console.error(error)
   }, [error])
   return (
     <div role="alert" className="site-container flex min-h-[60svh] flex-col items-start justify-center gap-6 py-20">

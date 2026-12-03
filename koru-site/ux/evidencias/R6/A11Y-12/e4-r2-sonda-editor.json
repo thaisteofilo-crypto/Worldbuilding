@@ -1,0 +1,294 @@
+[
+  {
+    "rota": "/admin/texto/livro/01",
+    "largura": 390,
+    "h1": {
+      "quantos": 1,
+      "texto": "O que ela é",
+      "tamanho": "40px",
+      "y": 258,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "4.699 palavras· Salvo"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/novo",
+    "largura": 390,
+    "h1": {
+      "quantos": 1,
+      "texto": "Novo texto",
+      "tamanho": "40px",
+      "y": 80,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": null,
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "bg-paper font-sans text-ink",
+      "contenteditable": false,
+      "outline": "none 3px rgb(42, 36, 32)",
+      "visivel": false
+    },
+    "barraDepois": 0,
+    "botoesBarra": [],
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "0 palavras·Editando…"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/contos/amara",
+    "largura": 390,
+    "h1": {
+      "quantos": 1,
+      "texto": "Amara · Conto de Origem",
+      "tamanho": "40px",
+      "y": 258,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "3.543 palavras· Salvo"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/biblia/parte-00",
+    "largura": 390,
+    "h1": {
+      "quantos": 1,
+      "texto": "Introdução · A Língua de Korú",
+      "tamanho": "40px",
+      "y": 258,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "273 palavras· Salvo"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/livro/01",
+    "largura": 1440,
+    "h1": {
+      "quantos": 1,
+      "texto": "O que ela é",
+      "tamanho": "64px",
+      "y": 239,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "4.699 palavras · 23 min· Salvo"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/novo",
+    "largura": 1440,
+    "h1": {
+      "quantos": 1,
+      "texto": "Novo texto",
+      "tamanho": "64px",
+      "y": 96,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": null,
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "bg-paper font-sans text-ink",
+      "contenteditable": false,
+      "outline": "none 3px rgb(42, 36, 32)",
+      "visivel": false
+    },
+    "barraDepois": 0,
+    "botoesBarra": [],
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "0 palavras·Editando…"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/contos/amara",
+    "largura": 1440,
+    "h1": {
+      "quantos": 1,
+      "texto": "Amara · Conto de Origem",
+      "tamanho": "64px",
+      "y": 239,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "3.543 palavras · 18 min· Salvo"
+    },
+    "erros": []
+  },
+  {
+    "rota": "/admin/texto/biblia/parte-00",
+    "largura": 1440,
+    "h1": {
+      "quantos": 1,
+      "texto": "Introdução · A Língua de Korú",
+      "tamanho": "64px",
+      "y": 239,
+      "headingsMarkdown": 0
+    },
+    "tituloFio": {
+      "largura": "1px",
+      "cor": "rgb(125, 96, 88)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 5.02
+    },
+    "barraAntes": 0,
+    "focoNoTexto": {
+      "alvo": "tiptap ProseMirror ProseMirror",
+      "contenteditable": true,
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "visivel": true
+    },
+    "barraDepois": 1,
+    "botoesBarra": [
+      "Desfazer 44x44",
+      "Título 44x44",
+      "Negrito 44x44",
+      "Citação 44x44",
+      "Lista 44x44",
+      "Quebra de cena 44x44",
+      "Mais ferramentas 44x44"
+    ],
+    "escDevolveFoco": "Mais ferramentas",
+    "estado": {
+      "rotulo": "Estado do texto",
+      "texto": "273 palavras · 1 min· Salvo"
+    },
+    "erros": []
+  }
+]

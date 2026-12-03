@@ -1,0 +1,391 @@
+{
+  "data": "2026-11-24T18:40:29.068Z",
+  "admin": {
+    "390 painel": {
+      "plano": {
+        "titulosEtapas": [
+          "1 · Bíblia do Mundo12 partes · todos no ar",
+          "2 · Contos9 contos · todos no ar",
+          "3 · Livro13 capítulos · todos no ar"
+        ],
+        "linhas": [
+          {
+            "href": "/admin/texto/biblia/manifesto",
+            "texto": "ManifestoNo ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-00",
+            "texto": "Introdução · A Língua de KorúParte 00No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-01",
+            "texto": "Física · A Natureza do AkwuParte 01No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-02",
+            "texto": "Geografia · Ikwe e seus LugaresParte 02No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-03",
+            "texto": "Ecossistema · O Ciclo da MemóriaParte 03No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-04",
+            "texto": "Criaturas · Os Seres de KorúParte 04No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-05",
+            "texto": "Personagens · Quem HabitaParte 05No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-06",
+            "texto": "Regras · Os 13 AcordosParte 06No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-07",
+            "texto": "Cultura · Como se ViveParte 07No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-08",
+            "texto": "Linha do Tempo · As Seis ErasParte 08No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/glossario-de-koru",
+            "texto": "Glossário de KorúNo ar"
+          },
+          {
+            "href": "/admin/texto/biblia/glossario-de-lugares",
+            "texto": "Glossário de LugaresNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/amara",
+            "texto": "Amara · Conto de OrigemAmaraNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/oruku",
+            "texto": "Oruku · Conto de OrigemOrukuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/beku",
+            "texto": "Beku · Conto de ContextoBekuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/obaru",
+            "texto": "Obaru · Conto de ContextoObaruNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/kemdi",
+            "texto": "Kemdi · Conto de ContextoKemdiNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/temi",
+            "texto": "Temi · Conto de ContextoTemiNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/orike",
+            "texto": "Orike · Conto EspecialOrikeNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/temiku",
+            "texto": "Temiku · Conto de OrigemTemikuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/kairo",
+            "texto": "Kairo · Conto de OrigemKairoNo ar"
+          },
+          {
+            "href": "/admin/texto/livro/01",
+            "texto": "O que ela éCapítulo 01No ar"
+          },
+          {
+            "href": "/admin/texto/livro/02",
+            "texto": "ManhãsCapítulo 02No ar"
+          },
+          {
+            "href": "/admin/texto/livro/03",
+            "texto": "A cidadeCapítulo 03No ar"
+          },
+          {
+            "href": "/admin/texto/livro/04",
+            "texto": "A mentira silenciosaCapítulo 04No ar"
+          },
+          {
+            "href": "/admin/texto/livro/05",
+            "texto": "Entre o lilás e o cinzaCapítulo 05No ar"
+          },
+          {
+            "href": "/admin/texto/livro/06",
+            "texto": "O que a floresta guardaCapítulo 06No ar"
+          },
+          {
+            "href": "/admin/texto/livro/07",
+            "texto": "O projeto do fim do lutoCapítulo 07No ar"
+          },
+          {
+            "href": "/admin/texto/livro/08",
+            "texto": "A chuvaCapítulo 08No ar"
+          },
+          {
+            "href": "/admin/texto/livro/09",
+            "texto": "O limiar como moradaCapítulo 09No ar"
+          },
+          {
+            "href": "/admin/texto/livro/10",
+            "texto": "A noite antesCapítulo 10No ar"
+          },
+          {
+            "href": "/admin/texto/livro/11",
+            "texto": "O que ela pagaCapítulo 11No ar"
+          },
+          {
+            "href": "/admin/texto/livro/12",
+            "texto": "O retornoCapítulo 12No ar"
+          },
+          {
+            "href": "/admin/texto/livro/epilogo",
+            "texto": "EpílogoEpílogoNo ar"
+          }
+        ]
+      },
+      "passoTopo": "Escrever |  | Boa tarde, Thais. Escreva, publique e acompanhe o plano de lançamento. |  | Novo texto |  | Próximo passo |  | Gravar o primeiro áudio |  | Abra um texto no plano abaixo e use a aba Áudio. A leitora passa a poder ouvir. | "
+    },
+    "390 documento": {
+      "alvo": "/admin/texto/biblia/manifesto",
+      "temAba": true,
+      "levar": {
+        "trecho": "Levar para o Substack | O texto vai pronto, com o link para ler no site no fim. Cole num post novo do Substack. Quem chegar por esse link aparece em Leitoras como vindo do Substack. | Copiar texto para o Substack | Para abrir o Substack daqui, informe o endereço dele em Conexões, no menu. | Quem leu | Depois de divulgar, veja quantas leitoras abriram, chegaram ao fim e onde param. | Ver as leituras desta obra",
+        "botoes": [
+          "Copiar texto para o Substack"
+        ]
+      },
+      "copiadoFim": ". Que carregar é a forma mais antiga de ser alguém.\r\n\r\nQuem lê não encontra aqui um lugar melhor que o nosso. Encontra um lugar onde certas verdades ficam mais nítidas por estarem escritas onde qualquer criatura pisa.\r\n\r\nSomos feitos do que carregamos e lembramos.\r\n\r\nLeia no site do Korú: http://localhost:3000/biblia/manifesto?utm_source=substack&utm_medium=newsletter&utm_campaign=biblia-manifesto",
+      "botoesPublicar": []
+    },
+    "390 conexoes": "Conexões | Por onde o Korú sai do site: o estado de cada canal e o que dá para fazer hoje. | Estado dos canais | Ligado: funciona sozinho. Manual: o site prepara, você posta. Não ligado: ainda não existe. Toque num canal para ver o passo a passo. | Instagram | Você posta; o site gera a peça pronta e o link marcado. | Manual | Substack | Você cola; o site prepara o texto limpo e o link marcado. | Manual | Newsletter própria | Não existe hoje. O Substack já faz o papel de newsletter. | Não ligado | WhatsApp e outros links | Você compartilha; a prévia com a capa aparece sozinha. | Manual | Divulgar uma obra | Manifesto | Manifesto | Feed, 1080 × 1350 | Copiar peça | Baixar feed, story e link | Rede do link | Instagram | WhatsApp | Threads | X | Copiar link para Instagram | http://localhost:3000/biblia/manifesto?utm_source=instagram&utm_medium=social&utm_campaign=biblia-manifesto&utm_content=post | Ver a legenda e o texto alternativo | Levar para o Substack | Copiar para o Substack | Copiar só o link | Copia o texto inteiro, sem a marcação do site, com o link no fim. No Substack: título “Manifesto”; cole o resto no corpo do post. | http://localhost:3000/biblia/manifesto?utm_source=substack&utm_medium=newsletter&utm_campaign=biblia-manifesto&utm_content=substack | Escolher outra obra | Bíblia do Mundo | Manifesto | Introdução · A Língua de Korú | Física · A Natureza do Akwu | Geografia · Ikwe e seus Lugares | Ecossistema · O Ciclo da Memória | Criaturas · Os Seres de Korú | Person",
+    "390 errosConsole": [],
+    "1440 painel": {
+      "plano": {
+        "titulosEtapas": [
+          "1 · Bíblia do Mundo12 partes · todos no ar",
+          "2 · Contos9 contos · todos no ar",
+          "3 · Livro13 capítulos · todos no ar"
+        ],
+        "linhas": [
+          {
+            "href": "/admin/texto/biblia/manifesto",
+            "texto": "ManifestoNo ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-00",
+            "texto": "Introdução · A Língua de KorúParte 00No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-01",
+            "texto": "Física · A Natureza do AkwuParte 01No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-02",
+            "texto": "Geografia · Ikwe e seus LugaresParte 02No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-03",
+            "texto": "Ecossistema · O Ciclo da MemóriaParte 03No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-04",
+            "texto": "Criaturas · Os Seres de KorúParte 04No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-05",
+            "texto": "Personagens · Quem HabitaParte 05No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-06",
+            "texto": "Regras · Os 13 AcordosParte 06No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-07",
+            "texto": "Cultura · Como se ViveParte 07No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/parte-08",
+            "texto": "Linha do Tempo · As Seis ErasParte 08No ar"
+          },
+          {
+            "href": "/admin/texto/biblia/glossario-de-koru",
+            "texto": "Glossário de KorúNo ar"
+          },
+          {
+            "href": "/admin/texto/biblia/glossario-de-lugares",
+            "texto": "Glossário de LugaresNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/amara",
+            "texto": "Amara · Conto de OrigemAmaraNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/oruku",
+            "texto": "Oruku · Conto de OrigemOrukuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/beku",
+            "texto": "Beku · Conto de ContextoBekuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/obaru",
+            "texto": "Obaru · Conto de ContextoObaruNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/kemdi",
+            "texto": "Kemdi · Conto de ContextoKemdiNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/temi",
+            "texto": "Temi · Conto de ContextoTemiNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/orike",
+            "texto": "Orike · Conto EspecialOrikeNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/temiku",
+            "texto": "Temiku · Conto de OrigemTemikuNo ar"
+          },
+          {
+            "href": "/admin/texto/contos/kairo",
+            "texto": "Kairo · Conto de OrigemKairoNo ar"
+          },
+          {
+            "href": "/admin/texto/livro/01",
+            "texto": "O que ela éCapítulo 01No ar"
+          },
+          {
+            "href": "/admin/texto/livro/02",
+            "texto": "ManhãsCapítulo 02No ar"
+          },
+          {
+            "href": "/admin/texto/livro/03",
+            "texto": "A cidadeCapítulo 03No ar"
+          },
+          {
+            "href": "/admin/texto/livro/04",
+            "texto": "A mentira silenciosaCapítulo 04No ar"
+          },
+          {
+            "href": "/admin/texto/livro/05",
+            "texto": "Entre o lilás e o cinzaCapítulo 05No ar"
+          },
+          {
+            "href": "/admin/texto/livro/06",
+            "texto": "O que a floresta guardaCapítulo 06No ar"
+          },
+          {
+            "href": "/admin/texto/livro/07",
+            "texto": "O projeto do fim do lutoCapítulo 07No ar"
+          },
+          {
+            "href": "/admin/texto/livro/08",
+            "texto": "A chuvaCapítulo 08No ar"
+          },
+          {
+            "href": "/admin/texto/livro/09",
+            "texto": "O limiar como moradaCapítulo 09No ar"
+          },
+          {
+            "href": "/admin/texto/livro/10",
+            "texto": "A noite antesCapítulo 10No ar"
+          },
+          {
+            "href": "/admin/texto/livro/11",
+            "texto": "O que ela pagaCapítulo 11No ar"
+          },
+          {
+            "href": "/admin/texto/livro/12",
+            "texto": "O retornoCapítulo 12No ar"
+          },
+          {
+            "href": "/admin/texto/livro/epilogo",
+            "texto": "EpílogoEpílogoNo ar"
+          }
+        ]
+      },
+      "passoTopo": "Escrever |  | Boa tarde, Thais. Escreva, publique e acompanhe o plano de lançamento. |  | Novo texto |  | Próximo passo |  | Gravar o primeiro áudio |  | Abra um texto no plano abaixo e use a aba Áudio. A leitora passa a poder ouvir. | "
+    },
+    "1440 documento": {
+      "alvo": "/admin/texto/biblia/manifesto",
+      "temAba": true,
+      "levar": {
+        "trecho": "Levar para o Substack | O texto vai pronto, com o link para ler no site no fim. Cole num post novo do Substack. Quem chegar por esse link aparece em Leitoras como vindo do Substack. | Copiar texto para o Substack | Para abrir o Substack daqui, informe o endereço dele em Conexões, no menu. | Quem leu | Depois de divulgar, veja quantas leitoras abriram, chegaram ao fim e onde param. | Ver as leituras desta obra",
+        "botoes": [
+          "Copiar texto para o Substack"
+        ]
+      },
+      "copiadoFim": ". Que carregar é a forma mais antiga de ser alguém.\r\n\r\nQuem lê não encontra aqui um lugar melhor que o nosso. Encontra um lugar onde certas verdades ficam mais nítidas por estarem escritas onde qualquer criatura pisa.\r\n\r\nSomos feitos do que carregamos e lembramos.\r\n\r\nLeia no site do Korú: http://localhost:3000/biblia/manifesto?utm_source=substack&utm_medium=newsletter&utm_campaign=biblia-manifesto",
+      "botoesPublicar": []
+    },
+    "1440 conexoes": "Conexões | Por onde o Korú sai do site: o estado de cada canal e o que dá para fazer hoje. | Estado dos canais | Ligado: funciona sozinho. Manual: o site prepara, você posta. Não ligado: ainda não existe. Toque num canal para ver o passo a passo. | Instagram | Você posta; o site gera a peça pronta e o link marcado. | Manual | Substack | Você cola; o site prepara o texto limpo e o link marcado. | Manual | Newsletter própria | Não existe hoje. O Substack já faz o papel de newsletter. | Não ligado | WhatsApp e outros links | Você compartilha; a prévia com a capa aparece sozinha. | Manual | Divulgar uma obra | Manifesto | Manifesto | Feed, 1080 × 1350 | Copiar peça | Baixar feed, story e link | Rede do link | Instagram | WhatsApp | Threads | X | Copiar link para Instagram | http://localhost:3000/biblia/manifesto?utm_source=instagram&utm_medium=social&utm_campaign=biblia-manifesto&utm_content=post | Ver a legenda e o texto alternativo | Levar para o Substack | Copiar para o Substack | Copiar só o link | Copia o texto inteiro, sem a marcação do site, com o link no fim. No Substack: título “Manifesto”; cole o resto no corpo do post. | http://localhost:3000/biblia/manifesto?utm_source=substack&utm_medium=newsletter&utm_campaign=biblia-manifesto&utm_content=substack | Escolher outra obra | Bíblia do Mundo | Manifesto | Introdução · A Língua de Korú | Física · A Natureza do Akwu | Geografia · Ikwe e seus Lugares | Ecossistema · O Ciclo da Memória | Criaturas · Os Seres de Korú | Person",
+    "1440 errosConsole": []
+  },
+  "storybook": {
+    "390 ui-convitesubstack--faixa": {
+      "convites": 1,
+      "texto": "Acompanhe no Substack | Cada nova parte da Bíblia, cada conto e cada capítulo do livro chegam no seu e-mail assim que saem. | Assinar no Substack | (abre em nova aba)",
+      "proximo": null
+    },
+    "390 ui-convitesubstack--sem-link": {
+      "convites": 0,
+      "texto": "",
+      "proximo": null
+    },
+    "390 leitura-fimdetexto--com-substack": {
+      "convites": 1,
+      "texto": "Fim do conto. | Próximo: Oruku · Conto de Origem | Os próximos contos e capítulos chegam no seu e-mail assim que saem. | Acompanhar no Substack | (abre em nova aba) | Voltar ao início",
+      "proximo": "/contos/oruku"
+    },
+    "390 leitura-fimdetexto--livro-em-andamento": {
+      "convites": 1,
+      "texto": "Fim do capítulo. | O livro sai aos poucos. O próximo capítulo ainda não foi publicado. | Cada capítulo novo chega no seu e-mail no dia em que sai. | Acompanhar no Substack | (abre em nova aba) | Voltar ao início",
+      "proximo": null
+    },
+    "390 leitura-fimdetexto--ultimo-conto": {
+      "convites": 0,
+      "texto": "Fim dos contos. Agora, o livro. | Próximo: O que ela é | Voltar ao início",
+      "proximo": "/livro/01"
+    },
+    "390 leitura-fimdetexto--epilogo": {
+      "convites": 0,
+      "texto": "Fim do livro. | Voltar ao início",
+      "proximo": null
+    },
+    "1440 ui-convitesubstack--faixa": {
+      "convites": 1,
+      "texto": "Acompanhe no Substack | Cada nova parte da Bíblia, cada conto e cada capítulo do livro chegam no seu e-mail assim que saem. | Assinar no Substack | (abre em nova aba)",
+      "proximo": null
+    },
+    "1440 ui-convitesubstack--sem-link": {
+      "convites": 0,
+      "texto": "",
+      "proximo": null
+    },
+    "1440 leitura-fimdetexto--com-substack": {
+      "convites": 1,
+      "texto": "Fim do conto. | Próximo: Oruku · Conto de Origem | Os próximos contos e capítulos chegam no seu e-mail assim que saem. | Acompanhar no Substack | (abre em nova aba) | Voltar ao início",
+      "proximo": "/contos/oruku"
+    },
+    "1440 leitura-fimdetexto--livro-em-andamento": {
+      "convites": 1,
+      "texto": "Fim do capítulo. | O livro sai aos poucos. O próximo capítulo ainda não foi publicado. | Cada capítulo novo chega no seu e-mail no dia em que sai. | Acompanhar no Substack | (abre em nova aba) | Voltar ao início",
+      "proximo": null
+    },
+    "1440 leitura-fimdetexto--ultimo-conto": {
+      "convites": 0,
+      "texto": "Fim dos contos. Agora, o livro. | Próximo: O que ela é | Voltar ao início",
+      "proximo": "/livro/01"
+    },
+    "1440 leitura-fimdetexto--epilogo": {
+      "convites": 0,
+      "texto": "Fim do livro. | Voltar ao início",
+      "proximo": null
+    }
+  }
+}

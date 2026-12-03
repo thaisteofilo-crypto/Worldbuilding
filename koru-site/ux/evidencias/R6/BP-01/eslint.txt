@@ -1,0 +1,7 @@
+
+D:\Worldbuilding - Korú\koru-site\koru-viewer\app\api\admin\textos-teste\route.ts
+  23:30  warning  '_req' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (0 errors, 1 warning)
+
+exit 0

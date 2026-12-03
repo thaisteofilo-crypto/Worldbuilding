@@ -1,17 +1,11 @@
 {
   "url": "/livro/01",
-  "medidos": 39,
-  "cls": 0.015,
-  "fontesDeShiftNaPagina": [
-    "div.site-container lg:grid lg:grid-cols-[minmax(0,1fr)_14.5rem] ",
-    "h1.mt-3 max-w-[18ch] text-balance font-serif text-title font-me",
-    "p.inline-flex items-center justify-center gap-2 font-sans text"
-  ],
+  "medidos": 40,
+  "cls": 0,
+  "fontesDeShiftNaPagina": [],
   "duracoes": [
     "0s",
     "0.15s"
   ],
-  "problemas": [
-    "vizinho mexeu no hover de \"Temiku\""
-  ]
+  "problemas": []
 }

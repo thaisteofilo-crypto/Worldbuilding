@@ -9,6 +9,11 @@ import { buttonVariants } from "@/components/ui/button"
  * Seletor segmentado (3º tipo de botão, IDV-04). Padrão radiogroup da WAI-ARIA:
  * Tab entra no item marcado; ← → (e ↑ ↓) mudam a opção só com o foco aqui
  * dentro (A11Y-04). Usado em "Hoje / 7 dias / 30 dias", filtros e afins.
+ * Se `value` não casar com nenhuma opção, a primeira fica no Tab para o
+ * grupo não sumir do teclado.
+ * Fica feito à mão, sem o ToggleGroup do shadcn/Radix: lá cada item é
+ * aria-pressed (botões de alternância), aqui a semântica é de rádio, uma
+ * escolha obrigatória (A11Y-04).
  */
 
 interface OpcaoSegmentada<V extends string = string> {
@@ -38,9 +43,12 @@ export function Segmented<V extends string = string>({
   const id = React.useId()
   const refs = React.useRef<(HTMLButtonElement | null)[]>([])
 
+  const marcadoIdx = options.findIndex((o) => o.value === value)
+  const focavelIdx = marcadoIdx === -1 ? 0 : marcadoIdx
+
   function mover(delta: number) {
-    const atual = options.findIndex((o) => o.value === value)
-    const proximo = (atual + delta + options.length) % options.length
+    if (options.length === 0) return
+    const proximo = (focavelIdx + delta + options.length) % options.length
     onValueChange(options[proximo].value)
     refs.current[proximo]?.focus()
   }
@@ -56,7 +64,7 @@ export function Segmented<V extends string = string>({
   }
 
   return (
-    <div className={cn("inline-flex flex-col gap-1.5", className)}>
+    <div data-slot="segmented" className={cn("inline-flex flex-col gap-1.5", className)}>
       <span id={`${id}-rotulo`} className={mostrarRotulo ? "text-ui font-bold" : "sr-only"}>
         {label}
       </span>
@@ -76,8 +84,9 @@ export function Segmented<V extends string = string>({
               }}
               type="button"
               role="radio"
+              data-slot="segmented-item"
               aria-checked={marcado}
-              tabIndex={marcado ? 0 : -1}
+              tabIndex={i === focavelIdx ? 0 : -1}
               onClick={() => onValueChange(opcao.value)}
               className={buttonVariants({ variant: "segmentado", size: "compacto" })}
             >

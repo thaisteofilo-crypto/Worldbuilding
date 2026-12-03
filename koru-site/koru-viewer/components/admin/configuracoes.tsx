@@ -3,7 +3,6 @@
 import * as React from "react"
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { Banners, type BannerItem } from "@/components/admin/banners"
 import { Button } from "@/components/ui/button"
 import {
   Dialog,
@@ -18,6 +17,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { toast } from "@/components/ui/toast"
+import { FALHA_DE_REDE } from "./acao-segura"
 
 /*
  * Configurações numa página só, em sanfona (ADM-06): Site, Abertura,
@@ -26,8 +26,9 @@ import { toast } from "@/components/ui/toast"
  * interruptor) e o aviso traz Desfazer. Pausar as perguntas não apaga nada
  * e volta com 1 toque (Desfazer), então não pede confirmação; a senha da IA,
  * que é perigosa, só troca com Salvar, pede confirmação e também tem Desfazer.
- * A imagem do topo da home sobe aqui mesmo (upload com prévia e Desfazer). Os textos da home moram aqui: a home é editada numa
- * tela só (ADM-01).
+ * Os textos da home moram aqui; a imagem do topo tem um dono só, os Banners
+ * de Arquivo (ADM-01), e a Abertura só aponta para lá com um link de texto.
+ * HEU-01: toda queda de rede vira a frase de FALHA_DE_REDE, em português.
  */
 
 export interface CampoConfig {
@@ -51,7 +52,7 @@ async function gravar(chave: string, valor: string) {
       body: JSON.stringify({ key: chave, value: valor }),
     })
   } catch {
-    throw new Error("Não deu para falar com o servidor. Confira a conexão e tente de novo.")
+    throw new Error(FALHA_DE_REDE.erro)
   }
   if (!res.ok) {
     const dados = await res.json().catch(() => ({}))
@@ -91,7 +92,8 @@ function Campo({ campo }: { campo: CampoConfig }) {
       })
     } catch (e) {
       setEstado("")
-      toast.erro((e as Error).message)
+      // HEU-01: a falha traz 1 ação de correção, não só a frase.
+      toast.erro((e as Error).message, { tentarDeNovo: () => void sair() })
     }
   }
 
@@ -111,11 +113,11 @@ function Campo({ campo }: { campo: CampoConfig }) {
     <div className="flex flex-col gap-1.5">
       <div className="flex items-baseline gap-3">
         <Label htmlFor={id}>{campo.rotulo}</Label>
-        <span className="ml-auto text-caption" aria-live="polite">
+        <span className="ml-auto text-ui" aria-live="polite">
           {estado}
         </span>
       </div>
-      <p id={`${id}-ajuda`} className="text-caption">
+      <p id={`${id}-ajuda`} className="text-ui">
         {campo.ajuda}
       </p>
       {campo.linhas === 1 ? (
@@ -154,8 +156,11 @@ function Interruptor({ ligadas: inicial }: { ligadas: boolean }) {
         <span id="rotulo-perguntas" className="flex-1 text-ui font-bold">
           Leitoras podem perguntar ao mundo
         </span>
-        <button
+        {/* UI-02: o interruptor é o Button segmentado com role=switch (marcado = fundo e fio de 2px). */}
+        <Button
           type="button"
+          variant="segmentado"
+          size="compacto"
           role="switch"
           aria-checked={ligadas}
           aria-labelledby="rotulo-perguntas"
@@ -164,22 +169,12 @@ function Interruptor({ ligadas: inicial }: { ligadas: boolean }) {
           disabled={ocupado}
           data-slot="interruptor-perguntas"
           onClick={() => void aplicar(!ligadas)}
-          className="relative inline-flex h-11 w-16 shrink-0 items-center rounded-full outline-offset-2"
+          className="min-w-28"
         >
-          <span
-            aria-hidden="true"
-            className={`absolute inset-x-0 top-2.5 h-6 rounded-full border border-ink transition-colors duration-150 ${ligadas ? "bg-pinho" : "bg-paper"}`}
-          />
-          <span
-            aria-hidden="true"
-            className={`absolute top-3.5 size-4 rounded-full border border-ink bg-paper transition-transform duration-150 ${ligadas ? "translate-x-10" : "translate-x-2"}`}
-          />
-        </button>
-        <span className="w-20 text-ui" aria-hidden="true">
           {ligadas ? "Ligadas" : "Pausadas"}
-        </span>
+        </Button>
       </div>
-      <p id="ajuda-perguntas" className="text-caption">
+      <p id="ajuda-perguntas" className="text-ui">
         Ligadas, quem lê pode fazer perguntas sobre Korú e a IA responde com base na bíblia. Pausadas, o campo de perguntas avisa que
         está pausado.
       </p>
@@ -188,7 +183,11 @@ function Interruptor({ ligadas: inicial }: { ligadas: boolean }) {
 }
 
 const validarChave = (v: string) =>
-  !v.trim() ? "Cole a senha." : v.trim().startsWith("sk-ant-") ? null : "A senha começa com sk-ant-. Confira e cole de novo."
+  !v.trim()
+    ? "Cole a senha."
+    : v.trim().startsWith("sk-ant-")
+      ? null
+      : "Essa não parece a senha da IA. Copie de novo, inteira, da página da sua conta na Anthropic."
 
 function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolean }) {
   const [chave, setChave] = React.useState("")
@@ -246,7 +245,7 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
       return
     }
     setChave("")
-    toast.sucesso("Senha salva. Reinicie o site para usar a nova.", { desfazer: desfazerChave })
+    toast.sucesso("Senha salva. Use Testar agora para conferir.", { desfazer: desfazerChave })
   }
 
   return (
@@ -265,14 +264,15 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
           Testar agora
         </Button>
       </div>
-      <p id="ajuda-testar" className="-mt-2 text-caption">
+      <p id="ajuda-testar" className="text-ui">
         Testar faz uma pergunta curta à IA e diz se ela respondeu. As leitoras não veem o teste.
       </p>
       {podeTrocar && (
         <form onSubmit={pedirConfirmacao} className="flex flex-col gap-2" noValidate>
           <Label htmlFor="chave-ia">Nova senha da IA</Label>
-          <p id="ajuda-chave" className="text-caption">
-            Cole a senha da IA, que começa com sk-ant-. Ao salvar, o aviso traz Desfazer, que devolve a senha anterior.
+          <p id="ajuda-chave" className="text-ui">
+            Copie a senha na página da sua conta na Anthropic e cole aqui, inteira. Ao salvar, o aviso traz Desfazer, que devolve a
+            senha anterior.
           </p>
           <Input
             id="chave-ia"
@@ -315,8 +315,6 @@ function SenhaDaIa({ ligada, podeTrocar }: { ligada: boolean; podeTrocar: boolea
 interface Props {
   titulo: CampoConfig
   abertura: CampoConfig
-  /** Imagem do topo da página inicial (upload com Desfazer). */
-  imagemInicio?: BannerItem
   chamadas: CampoConfig[]
   perguntasLigadas: boolean
   iaLigada: boolean
@@ -324,29 +322,44 @@ interface Props {
   abrir?: SecaoConfig
 }
 
+/*
+ * R6 rodada 2 (PAR-03, PAR-04, HIE-03): 3 seções, na ordem do que mais muda.
+ * Só os textos que o site mostra hoje: a home pública tem a abertura e
+ * Personagens; as chamadas de Bíblia, Contos e Livro saíram com as seções.
+ * "chamadas" continua aceito em ?abrir= e abre "Página inicial".
+ */
 const SECOES: { id: SecaoConfig; titulo: string; legenda: string }[] = [
-  { id: "site", titulo: "Site", legenda: "O nome que aparece na aba do navegador e quando alguém compartilha um link." },
-  { id: "abertura", titulo: "Abertura", legenda: "A frase embaixo do nome Korú e a imagem grande do topo da página inicial." },
-  { id: "chamadas", titulo: "Chamadas da página inicial", legenda: "As frases de cada obra e a linha do rodapé." },
+  { id: "abertura", titulo: "Página inicial", legenda: "A frase embaixo do nome Korú, no topo, e a frase da seção Personagens." },
+  { id: "site", titulo: "Nome do site e rodapé", legenda: "O nome na aba do navegador e nos links compartilhados, e a linha de direitos no fim de todas as páginas." },
   { id: "perguntas", titulo: "Perguntas ao mundo", legenda: "Ligar ou pausar as perguntas das leitoras e conferir a IA." },
 ]
 
-export function Configuracoes({ titulo, abertura, imagemInicio, chamadas, perguntasLigadas, iaLigada, podeTrocarSenha, abrir }: Props) {
+const RODAPE = "footer.copyright"
+
+export function Configuracoes({ titulo, abertura, chamadas, perguntasLigadas, iaLigada, podeTrocarSenha, abrir }: Props) {
   const conteudo: Record<SecaoConfig, React.ReactNode> = {
-    site: <Campo campo={titulo} />,
+    site: (
+      <div className="flex flex-col gap-6">
+        <Campo campo={titulo} />
+        {chamadas
+          .filter((c) => c.chave === RODAPE)
+          .map((c) => (
+            <Campo key={c.chave} campo={c} />
+          ))}
+      </div>
+    ),
     abertura: (
       <div className="flex flex-col gap-6">
         <Campo campo={abertura} />
-        {imagemInicio && <Banners itens={[imagemInicio]} />}
+        {chamadas
+          .filter((c) => c.chave !== RODAPE)
+          .map((c) => (
+            <Campo key={c.chave} campo={c} />
+          ))}
+        <p className="text-ui">A imagem grande do topo fica na aba Imagens, logo ao lado.</p>
       </div>
     ),
-    chamadas: (
-      <div className="flex flex-col gap-6">
-        {chamadas.map((c) => (
-          <Campo key={c.chave} campo={c} />
-        ))}
-      </div>
-    ),
+    chamadas: null,
     perguntas: (
       <div className="flex flex-col gap-4">
         <Interruptor ligadas={perguntasLigadas} />
@@ -356,16 +369,19 @@ export function Configuracoes({ titulo, abertura, imagemInicio, chamadas, pergun
   }
 
   return (
-    <Accordion defaultValue={abrir ? [abrir] : ["site", "abertura"]} data-slot="configuracoes">
+    <>
+    {/* R6 (PAR-03): tudo recolhido; cada seção abre com 1 toque. A página dá o h2; o Accordion usa h3. */}
+    <Accordion defaultValue={abrir ? [abrir === "chamadas" ? "abertura" : abrir] : []} data-slot="configuracoes">
       {SECOES.map((s) => (
         <AccordionItem key={s.id} value={s.id} id={`cfg-${s.id}`}>
           <AccordionTrigger>{s.titulo}</AccordionTrigger>
           <AccordionContent className="flex flex-col gap-4 font-sans text-ui">
-            <p className="text-caption">{s.legenda}</p>
+            <p className="text-ui">{s.legenda}</p>
             {conteudo[s.id]}
           </AccordionContent>
         </AccordionItem>
       ))}
     </Accordion>
+    </>
   )
 }

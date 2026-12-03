@@ -1,0 +1,11 @@
+{
+  "quando": "2026-11-04T08:56:04.400Z",
+  "base": "http://localhost:6006",
+  "larguras": [
+    1440
+  ],
+  "alvos": 362,
+  "relatorio": {
+    "fonte": []
+  }
+}

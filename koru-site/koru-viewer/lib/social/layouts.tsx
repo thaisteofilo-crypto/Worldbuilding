@@ -6,8 +6,8 @@
  * fundo papel #F9F9F7, grafismo procedural da obra (lib/grafismo, com grão)
  * em degradê da marca sobre fundo claro, de ponta a ponta na sua área
  * (emenda 07 de 2026-10-28), como no card de obra do site; título em caixa alta em
- * Newsreader 500 com tracking, subtítulo de até 2 linhas e rodapé com a
- * marca "Korú" em Bricolage 800, bolinha da cor do personagem, dado curto
+ * Inter 500 com tracking, subtítulo de até 2 linhas e rodapé com a
+ * marca "Korú" em Inter 800, bolinha da cor do personagem, dado curto
  * e dois círculos de contorno. Texto sempre em tinta #000 sobre papel liso
  * (20:1, ≥7:1). Corpo mínimo de 32px. Sem itálico.
  *
@@ -45,17 +45,17 @@ function corDaBolinha(peca: Peca): string {
 /* ─── Medida de texto ────────────────────────────────────────────── */
 
 /*
- * Largura aproximada (em em) de cada caractere na Newsreader 500. Fica um
+ * Largura aproximada (em em) de cada caractere na Inter 500. Fica um
  * pouco acima da real (folga de 6%): na dúvida o corpo diminui, nunca corta.
  */
 function larguraEm(c: string): number {
   if (c === " ") return 0.25
-  if ("iljtfr.,;:'!|ıíìî’‘()-".includes(c)) return 0.31
-  if ("mwMW".includes(c)) return c === c.toUpperCase() ? 0.92 : 0.78
-  if (/[A-ZÀ-Ý]/.test(c)) return 0.68
-  if (/[0-9]/.test(c)) return 0.52
-  if ('“”"—…'.includes(c)) return 0.6
-  return 0.5
+  if ("iljtfr.,;:'!|ıíìî’‘()-".includes(c)) return 0.32
+  if ("mwMW".includes(c)) return c === c.toUpperCase() ? 1.0 : 0.86
+  if (/[A-ZÀ-Ý]/.test(c)) return 0.72
+  if (/[0-9]/.test(c)) return 0.62
+  if ('“”"—…'.includes(c)) return 0.62
+  return 0.56
 }
 
 function medir(texto: string, corpo: number): number {
@@ -133,11 +133,11 @@ function ajustar(
 /* ─── Cartaz Doppler ─────────────────────────────────────────────── */
 
 const fonte = {
-  marca: { fontFamily: "Bricolage", fontWeight: 800 },
-  titulo: { fontFamily: "Newsreader", fontWeight: 500 },
-  frase: { fontFamily: "Newsreader", fontWeight: 500 },
-  ui: { fontFamily: "Instrument", fontWeight: 400 },
-  rotulo: { fontFamily: "Instrument", fontWeight: 600 },
+  marca: { fontFamily: "Inter", fontWeight: 800 },
+  titulo: { fontFamily: "Inter", fontWeight: 500 },
+  frase: { fontFamily: "Inter", fontWeight: 500 },
+  ui: { fontFamily: "Inter", fontWeight: 400 },
+  rotulo: { fontFamily: "Inter", fontWeight: 600 },
 } as const
 
 const ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]

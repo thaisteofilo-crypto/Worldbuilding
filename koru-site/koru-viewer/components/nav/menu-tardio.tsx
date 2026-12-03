@@ -11,6 +11,7 @@
 import * as React from "react"
 
 import type { MenuSheet as MenuSheetTipo } from "@/components/nav/menu-sheet"
+import type { PortasEditoriais } from "@/components/nav/portas"
 
 type Menu = typeof MenuSheetTipo
 
@@ -19,9 +20,11 @@ const carregar = () => (promessa ??= import("@/components/nav/menu-sheet").then(
 
 interface MenuTardioProps {
   trigger: React.ReactElement<React.ButtonHTMLAttributes<HTMLButtonElement>>
+  /** Portas no ar (FLX-01), repassadas ao menu. */
+  portas?: PortasEditoriais
 }
 
-export function MenuTardio({ trigger }: MenuTardioProps) {
+export function MenuTardio({ trigger, portas }: MenuTardioProps) {
   const [Menu, setMenu] = React.useState<Menu | null>(null)
   const [pedido, setPedido] = React.useState(false)
 
@@ -29,7 +32,7 @@ export function MenuTardio({ trigger }: MenuTardioProps) {
     void carregar().then((m) => setMenu(() => m))
   }, [])
 
-  if (Menu && pedido) return <Menu trigger={trigger} abertoInicial />
+  if (Menu && pedido) return <Menu trigger={trigger} portas={portas} abertoInicial />
 
   return React.cloneElement(trigger, {
     "aria-haspopup": "dialog",

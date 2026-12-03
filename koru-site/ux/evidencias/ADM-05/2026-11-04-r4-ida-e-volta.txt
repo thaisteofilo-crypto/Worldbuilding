@@ -1,0 +1,5 @@
+(node:43168) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/Worldbuilding%20-%20Kor%C3%BA/koru-site/koru-viewer/components/admin/docs-editor/extensions.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\D:\Worldbuilding - Korú\koru-site\koru-viewer\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ida e volta: 34/34 textos idênticos

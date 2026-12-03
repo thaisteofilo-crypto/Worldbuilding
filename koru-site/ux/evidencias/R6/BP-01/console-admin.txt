@@ -1,0 +1,38 @@
+390 /admin status=200 erros=0
+390 /admin/arquivo status=200 erros=0
+390 /admin/arquivo/banners status=200 erros=0
+390 /admin/arquivo/cadastros status=200 erros=0
+390 /admin/arquivo/configuracoes status=200 erros=0
+390 /admin/arquivo/conversas status=200 erros=0
+390 /admin/arquivo/home status=200 erros=0
+390 /admin/arquivo/imagens status=200 erros=0
+390 /admin/arquivo/ao-vivo status=200 erros=0
+390 /admin/banners status=200 erros=0
+390 /admin/conexoes status=200 erros=0
+390 /admin/leitoras status=200 erros=0
+390 /admin/texto/novo status=200 erros=0
+390 /admin/texto/livro/01 status=200 erros=1 :: pageerror: Switched to client rendering because the server rendering errored:
+
+Module [project]/components/admin/documento.tsx [app-ssr] (ecmascript) w
+390 /admin/texto/contos/amara status=200 erros=0
+390 /admin/texto/biblia/parte-00 status=200 erros=0
+390 /admin/leitoras/obras status=200 erros=0
+1440 /admin status=200 erros=0
+1440 /admin/arquivo status=200 erros=0
+1440 /admin/arquivo/banners status=200 erros=0
+1440 /admin/arquivo/cadastros status=200 erros=0
+1440 /admin/arquivo/configuracoes status=200 erros=0
+1440 /admin/arquivo/conversas status=200 erros=0
+1440 /admin/arquivo/home status=200 erros=0
+1440 /admin/arquivo/imagens status=200 erros=0
+1440 /admin/arquivo/ao-vivo status=200 erros=0
+1440 /admin/banners status=200 erros=0
+1440 /admin/conexoes status=200 erros=0
+1440 /admin/leitoras status=200 erros=0
+1440 /admin/texto/novo status=200 erros=0
+1440 /admin/texto/livro/01 status=200 erros=0
+1440 /admin/texto/contos/amara status=200 erros=0
+1440 /admin/texto/biblia/parte-00 status=200 erros=0
+1440 /admin/leitoras/obras status=200 erros=0
+
+RESUMO: 34 medições; com console.error/pageerror: 1; status != 200: 0

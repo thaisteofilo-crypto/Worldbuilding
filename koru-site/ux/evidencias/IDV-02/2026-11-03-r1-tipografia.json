@@ -1,0 +1,327 @@
+[
+ {
+  "w": 320,
+  "url": "/contos/amara",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   30,
+   28,
+   29,
+   29,
+   28,
+   30,
+   28,
+   28,
+   31,
+   33
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 320,
+  "url": "/livro/01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   29,
+   33,
+   0,
+   31,
+   31,
+   29,
+   28,
+   33,
+   32,
+   29
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal"
+  ]
+ },
+ {
+  "w": 320,
+  "url": "/biblia/parte-01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   33,
+   30,
+   43,
+   46
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 390,
+  "url": "/contos/amara",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   40,
+   38,
+   37,
+   35,
+   38,
+   38,
+   37,
+   37,
+   40,
+   42
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 390,
+  "url": "/livro/01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   37,
+   43,
+   0,
+   41,
+   41,
+   37,
+   39,
+   42,
+   41,
+   39
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal"
+  ]
+ },
+ {
+  "w": 390,
+  "url": "/biblia/parte-01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   38,
+   42,
+   56,
+   56
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 768,
+  "url": "/contos/amara",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   50,
+   56,
+   48,
+   48,
+   46,
+   52,
+   49,
+   54,
+   56,
+   50
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 768,
+  "url": "/livro/01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   51,
+   56,
+   0,
+   57,
+   57,
+   54,
+   52,
+   56,
+   58,
+   57
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal"
+  ]
+ },
+ {
+  "w": 768,
+  "url": "/biblia/parte-01",
+  "fs": "18px",
+  "lh": "28.8px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   55,
+   57,
+   78,
+   72
+  ],
+  "h1": "38px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 1024,
+  "url": "/contos/amara",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   50,
+   56,
+   54,
+   48,
+   55,
+   52,
+   49,
+   58,
+   56,
+   62
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 1024,
+  "url": "/livro/01",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   58,
+   56,
+   0,
+   59,
+   61,
+   54,
+   55,
+   56,
+   60,
+   57
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal"
+  ]
+ },
+ {
+  "w": 1024,
+  "url": "/biblia/parte-01",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   60,
+   57,
+   110,
+   111
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 1440,
+  "url": "/contos/amara",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   50,
+   56,
+   54,
+   48,
+   57,
+   52,
+   58,
+   58,
+   59,
+   62
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ },
+ {
+  "w": 1440,
+  "url": "/livro/01",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   58,
+   64,
+   0,
+   59,
+   61,
+   58,
+   55,
+   56,
+   60,
+   63
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal"
+  ]
+ },
+ {
+  "w": 1440,
+  "url": "/biblia/parte-01",
+  "fs": "25px",
+  "lh": "38.75px",
+  "ff": "inter, \"inter Fallback\", syste",
+  "cpl": [
+   60,
+   62,
+   114,
+   116
+  ],
+  "h1": "63px/500",
+  "fonts": [
+   "inter:normal",
+   "inter Fallback:normal"
+  ]
+ }
+]

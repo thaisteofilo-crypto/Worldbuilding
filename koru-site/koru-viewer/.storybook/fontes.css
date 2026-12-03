@@ -1,0 +1,29 @@
+/*
+ * TIP-01: fontes no Storybook dev.
+ * O @storybook/nextjs-vite injeta o @font-face do next/font/local com a url()
+ * sem aspas e o caminho absoluto (/@fs/D:/Worldbuilding - Korú/...). Os
+ * espaços invalidam a url e o navegador não baixa o .woff2: toda story caía
+ * em system-ui. Aqui as mesmas faces são declaradas com a url entre aspas (o
+ * Vite preserva as aspas ao reescrever) e as variáveis apontam para elas no
+ * <html>, com especificidade acima da classe que o next/font põe ali.
+ */
+@font-face {
+  font-family: "Inter Tight";
+  src: url("../app/fonts/inter-tight-latin-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../app/fonts/hanken-grotesk-latin-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root:root:root {
+  --font-inter-tight: "Inter Tight", system-ui, sans-serif;
+  --font-hanken: "Hanken Grotesk", system-ui, sans-serif;
+}

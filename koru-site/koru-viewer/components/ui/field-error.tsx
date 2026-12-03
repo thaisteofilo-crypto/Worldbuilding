@@ -5,19 +5,26 @@ import * as React from "react"
 /*
  * Erro de campo (A11Y-09, HEU-03): valida ao sair do campo, liga a mensagem
  * por aria-describedby e anuncia com role="alert". Usado por Input e Textarea.
+ * Depois que o erro aparece, cada tecla revalida só para apagá-lo: corrigido
+ * o valor, a marca sai sem esperar o blur; um erro novo nunca nasce enquanto
+ * se digita (continua sendo do blur).
  */
 export function useFieldError<E extends HTMLInputElement | HTMLTextAreaElement>({
   id,
   erro,
   validar,
   onBlur,
+  onChange,
   describedBy,
+  ariaInvalid,
 }: {
   id?: string
   erro?: string | null
   validar?: (valor: string) => string | null | undefined
   onBlur?: React.FocusEventHandler<E>
+  onChange?: React.ChangeEventHandler<E>
   describedBy?: string
+  ariaInvalid?: React.AriaAttributes["aria-invalid"]
 }) {
   const auto = React.useId()
   const campoId = id ?? auto
@@ -30,18 +37,26 @@ export function useFieldError<E extends HTMLInputElement | HTMLTextAreaElement>(
     onBlur?.(e)
   }
 
+  const handleChange: React.ChangeEventHandler<E> = (e) => {
+    if (validar && erroLocal && !validar(e.currentTarget.value)) setErroLocal(null)
+    onChange?.(e)
+  }
+
   return {
     campoId,
     mensagem,
     erroId,
     handleBlur,
+    handleChange,
+    // Com mensagem, o campo é inválido mesmo que quem chama passe aria-invalid={false}.
+    ariaInvalid: mensagem ? true : ariaInvalid,
     ariaDescribedBy: [describedBy, mensagem ? erroId : null].filter(Boolean).join(" ") || undefined,
   }
 }
 
 export function FieldErrorMessage({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <p id={id} role="alert" className="mt-1.5 text-ui font-medium text-ink">
+    <p id={id} data-slot="field-error" role="alert" className="mt-1.5 text-ui font-medium text-destaque">
       {children}
     </p>
   )

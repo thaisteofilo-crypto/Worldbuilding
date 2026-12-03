@@ -1,0 +1,121 @@
+{
+ "data": "2026-11-04T11:12:45.827Z",
+ "medicoes": [
+  {
+   "w": 390,
+   "peca": "Input erro (box-shadow)",
+   "quadros": 18,
+   "valoresDistintos": 10,
+   "primeiro": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+   "ultimo": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+   "fps": 69
+  },
+  {
+   "w": 390,
+   "peca": "Input desabilitado (background-color)",
+   "quadros": 17,
+   "valoresDistintos": 8,
+   "primeiro": "rgb(249, 249, 247)",
+   "ultimo": "rgb(237, 240, 233)",
+   "fps": 65
+  },
+  {
+   "w": 390,
+   "peca": "Textarea erro (box-shadow)",
+   "quadros": 17,
+   "valoresDistintos": 11,
+   "primeiro": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+   "ultimo": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+   "fps": 65
+  },
+  {
+   "w": 390,
+   "peca": "Acordeão abrir (fundo do item)",
+   "quadros": 18,
+   "valoresDistintos": 10,
+   "primeiro": "rgba(0, 0, 0, 0)",
+   "ultimo": "rgb(240, 243, 238)",
+   "fps": 69
+  },
+  {
+   "w": 390,
+   "peca": "Acordeão gatilho em foco",
+   "slot": "accordion-trigger",
+   "raio": "12px",
+   "contorno": "solid 2px",
+   "transicao": "scale, translate, transform, background-color, color, border-color, box-shadow, opacity"
+  },
+  {
+   "w": 390,
+   "peca": "Esqueleto de leitura: linhas",
+   "linhas": 16,
+   "raios": [
+    "6px"
+   ],
+   "larguras": [
+    354,
+    354,
+    325,
+    212
+   ]
+  },
+  {
+   "w": 1440,
+   "peca": "Input erro (box-shadow)",
+   "quadros": 18,
+   "valoresDistintos": 11,
+   "primeiro": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+   "ultimo": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+   "fps": 69
+  },
+  {
+   "w": 1440,
+   "peca": "Input desabilitado (background-color)",
+   "quadros": 18,
+   "valoresDistintos": 8,
+   "primeiro": "rgb(249, 249, 247)",
+   "ultimo": "rgb(237, 240, 233)",
+   "fps": 69
+  },
+  {
+   "w": 1440,
+   "peca": "Textarea erro (box-shadow)",
+   "quadros": 17,
+   "valoresDistintos": 11,
+   "primeiro": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+   "ultimo": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+   "fps": 65
+  },
+  {
+   "w": 1440,
+   "peca": "Acordeão abrir (fundo do item)",
+   "quadros": 18,
+   "valoresDistintos": 10,
+   "primeiro": "rgba(0, 0, 0, 0)",
+   "ultimo": "rgb(240, 243, 238)",
+   "fps": 69
+  },
+  {
+   "w": 1440,
+   "peca": "Acordeão gatilho em foco",
+   "slot": "accordion-trigger",
+   "raio": "12px",
+   "contorno": "solid 2px",
+   "transicao": "scale, translate, transform, background-color, color, border-color, box-shadow, opacity"
+  },
+  {
+   "w": 1440,
+   "peca": "Esqueleto de leitura: linhas",
+   "linhas": 16,
+   "raios": [
+    "6px"
+   ],
+   "larguras": [
+    496,
+    496,
+    455,
+    298
+   ]
+  }
+ ]
+}

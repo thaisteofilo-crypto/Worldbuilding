@@ -1,0 +1,609 @@
+{
+ "390": [
+  {
+   "rota": "/admin",
+   "status": 200,
+   "url": "/admin",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [
+    "Novo texto"
+   ],
+   "jarg": [],
+   "h1": "Bom dia, Thais.",
+   "ps": [
+    "Tudo no ar",
+    "Abra um texto e toque em Áudio, logo abaixo do título."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 3122,
+   "status404": false
+  },
+  {
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "url": "/admin/leitoras",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Leitoras",
+   "ps": [
+    "Cada barra: abriram, começaram, metade, terminaram. Toque para ver onde param.",
+    "Atualizado em 4 de nov., 03:27."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 1272,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "url": "/admin/arquivo",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Arquivo",
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/imagens",
+   "status": 200,
+   "url": "/admin/arquivo/imagens",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Imagens",
+   "ps": [
+    "Toque numa capa para trocar."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 3085,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/imagens/personagem",
+   "status": 200,
+   "url": "/admin/arquivo/imagens/personagem",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Imagens",
+   "ps": [
+    "Toque numa imagem para trocar."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 1022,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/banners",
+   "status": 200,
+   "url": "/admin/arquivo/banners",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Banners",
+   "ps": [
+    "Toque numa imagem para trocar. Dá para desfazer.",
+    "A imagem grande no topo da página inicial."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 1639,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/conversas",
+   "url": "/admin/arquivo/conversas",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Perguntas ao mundo",
+   "ps": [
+    "Toda pergunta chega oculta. Aprove as que podem aparecer no site.",
+    "Do teto interno do Akwu. Os Ariku filtram e espalham a luz para os lados."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 943,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/cadastros",
+   "status": 200,
+   "url": "/admin/arquivo/cadastros",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Cadastros",
+   "ps": [
+    "Ninguém criou conta ainda."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "url": "/admin/arquivo/configuracoes",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Configurações",
+   "ps": [
+    "Tudo salva sozinho e dá para desfazer.",
+    "O nome que aparece na aba do navegador e quando alguém compartilha um link."
+   ],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 1287,
+   "status404": false
+  },
+  {
+   "rota": "/admin/texto/novo",
+   "url": "/",
+   "nav": [],
+   "prim": [],
+   "jarg": [],
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": false
+  },
+  {
+   "rota": "/admin/texto/contos/revisor-390-2",
+   "url": "/",
+   "nav": [],
+   "prim": [],
+   "jarg": [],
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": false
+  },
+  {
+   "rota": "/admin/banners",
+   "status": 200,
+   "url": "http://localhost:3200/admin/arquivo/banners",
+   "nav": [],
+   "prim": [],
+   "jarg": [],
+   "erro": "navegou"
+  },
+  {
+   "rota": "/admin/arquivo/home",
+   "url": "http://localhost:3200/admin/arquivo/home",
+   "nav": [],
+   "prim": [],
+   "jarg": [],
+   "erro": "navegou"
+  },
+  {
+   "rota": "/admin/documents",
+   "url": "/admin/documents",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": true
+  },
+  {
+   "rota": "/admin/escrever",
+   "status": 404,
+   "url": "/admin/escrever",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": true
+  },
+  {
+   "rota": "/admin/tasks",
+   "url": "/admin/tasks",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 390,
+   "cw": 390,
+   "altura": 844,
+   "status404": true
+  }
+ ],
+ "1440": [
+  {
+   "rota": "/admin",
+   "status": 200,
+   "url": "/admin",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [
+    "Novo texto"
+   ],
+   "jarg": [],
+   "h1": "Bom dia, Thais.",
+   "ps": [
+    "Tudo no ar",
+    "Abra um texto e toque em Áudio, logo abaixo do título."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 2755,
+   "status404": false
+  },
+  {
+   "rota": "/admin/leitoras",
+   "status": 200,
+   "url": "/admin/leitoras",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Leitoras",
+   "ps": [
+    "Cada barra: abriram, começaram, metade, terminaram. Toque para ver onde param.",
+    "Atualizado em 4 de nov., 03:38."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1218,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo",
+   "status": 200,
+   "url": "/admin/arquivo",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Arquivo",
+   "ps": [],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 900,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/imagens",
+   "status": 200,
+   "url": "/admin/arquivo/imagens",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Imagens",
+   "ps": [
+    "Toque numa capa para trocar."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 2097,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/imagens/personagem",
+   "status": 200,
+   "url": "/admin/arquivo/imagens/personagem",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Imagens",
+   "ps": [
+    "Toque numa imagem para trocar."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 957,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/banners",
+   "status": 200,
+   "url": "/admin/arquivo/banners",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Banners",
+   "ps": [
+    "Toque numa imagem para trocar. Dá para desfazer.",
+    "A imagem grande no topo da página inicial."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1140,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/conversas",
+   "url": "http://localhost:3200/admin/arquivo/banners",
+   "nav": [],
+   "prim": [],
+   "jarg": [],
+   "erro": "navegou"
+  },
+  {
+   "rota": "/admin/arquivo/cadastros",
+   "url": "/admin/arquivo/cadastros",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Cadastros",
+   "ps": [
+    "Ninguém criou conta ainda."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 900,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/configuracoes",
+   "status": 200,
+   "url": "/admin/arquivo/configuracoes",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Configurações",
+   "ps": [
+    "Tudo salva sozinho e dá para desfazer.",
+    "O nome que aparece na aba do navegador e quando alguém compartilha um link."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1251,
+   "status404": false
+  },
+  {
+   "rota": "/admin/texto/novo",
+   "status": 200,
+   "url": "/admin/texto/novo",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [
+    "Criar rascunho"
+   ],
+   "jarg": [],
+   "h1": "Novo texto",
+   "ps": [],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 900,
+   "status404": false
+  },
+  {
+   "rota": "/admin/texto/livro/01",
+   "status": 200,
+   "url": "/admin/texto/livro/01",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "O que ela é",
+   "ps": [
+    "Salvo",
+    "O círculo não tem nome. Nunca precisou."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1509,
+   "status404": false
+  },
+  {
+   "rota": "/admin/banners",
+   "status": 200,
+   "url": "/admin/arquivo/banners",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Banners",
+   "ps": [
+    "Toque numa imagem para trocar. Dá para desfazer.",
+    "A imagem grande no topo da página inicial."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1140,
+   "status404": false
+  },
+  {
+   "rota": "/admin/arquivo/home",
+   "status": 200,
+   "url": "/admin/arquivo/configuracoes?abrir=abertura",
+   "nav": [
+    "Início",
+    "Leitoras",
+    "Arquivo"
+   ],
+   "prim": [],
+   "jarg": [],
+   "h1": "Configurações",
+   "ps": [
+    "Tudo salva sozinho e dá para desfazer.",
+    "A frase embaixo do nome Korú e a imagem grande do topo da página inicial."
+   ],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 1105,
+   "status404": false
+  },
+  {
+   "rota": "/admin/documents",
+   "status": 404,
+   "url": "/admin/documents",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 937,
+   "status404": true
+  },
+  {
+   "rota": "/admin/escrever",
+   "status": 404,
+   "url": "/admin/escrever",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 937,
+   "status404": true
+  },
+  {
+   "rota": "/admin/tasks",
+   "status": 404,
+   "url": "/admin/tasks",
+   "nav": [],
+   "prim": [
+    "Voltar ao início"
+   ],
+   "jarg": [],
+   "h1": "Este caminho não existe no Korú.",
+   "ps": [],
+   "construcao": false,
+   "sw": 1440,
+   "cw": 1440,
+   "altura": 937,
+   "status404": true
+  }
+ ],
+ "slugs": 34
+}

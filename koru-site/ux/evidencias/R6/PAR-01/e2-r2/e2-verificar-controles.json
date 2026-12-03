@@ -1,0 +1,357 @@
+{
+ "data": "2026-11-24T19:43:51.788Z",
+ "rodada": "R6 rodada 2 E2",
+ "base": "http://localhost:3000",
+ "res": [
+  {
+   "w": 390,
+   "modo": "continuar",
+   "scrollY": 9559,
+   "htmlOculto": false,
+   "headerOculto": false,
+   "caixaVisivel": true,
+   "T4": 1,
+   "T5": 2,
+   "T7": 2
+  },
+  {
+   "w": 390,
+   "modo": "continuar",
+   "aposRolarParaBaixo": {
+    "scrollY": 3166,
+    "htmlOculto": false,
+    "headerOculto": false,
+    "caixaVisivel": true
+   }
+  },
+  {
+   "w": 390,
+   "modo": "reabrir",
+   "scrollY": 9559,
+   "htmlOculto": false,
+   "headerOculto": false,
+   "caixaVisivel": true,
+   "T4": 1,
+   "T5": 2,
+   "T7": 2
+  },
+  {
+   "w": 390,
+   "modo": "reabrir",
+   "aposRolarParaBaixo": {
+    "scrollY": 3166,
+    "htmlOculto": false,
+    "headerOculto": false,
+    "caixaVisivel": true
+   }
+  },
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     7,
+     6
+    ],
+    "grupos": [
+     {
+      "rotulo": "Capítulos I a VII",
+      "itens": 7,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Capítulos VIII a XII e Epílogo",
+      "itens": 6,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-03",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     4,
+     4
+    ],
+    "grupos": [
+     {
+      "rotulo": "Seções 1 a 4",
+      "itens": 4,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Seções 5 a 8",
+      "itens": 4,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 390,
+   "rota": "/contos/oruku",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     5,
+     4
+    ],
+    "grupos": [
+     {
+      "rotulo": "Seções 1 a 5",
+      "itens": 5,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Seções 6 a 9",
+      "itens": 4,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 390,
+   "rota": "/mundo",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     3
+    ],
+    "grupos": [],
+    "entreGrupos": [],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 390,
+   "rota": "/livro/01",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "24.3008px",
+   "consoleErrors": []
+  },
+  {
+   "w": 390,
+   "rota": "/contos/amara",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "24.3008px",
+   "consoleErrors": []
+  },
+  {
+   "w": 390,
+   "rota": "/biblia/parte-01",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "24.3008px",
+   "consoleErrors": []
+  },
+  {
+   "w": 390,
+   "rota": "/mundo",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "24.3008px",
+   "consoleErrors": []
+  },
+  {
+   "w": 1440,
+   "modo": "continuar",
+   "scrollY": 8127,
+   "htmlOculto": false,
+   "headerOculto": false,
+   "caixaVisivel": true,
+   "T4": 1,
+   "T5": 2,
+   "T7": 2
+  },
+  {
+   "w": 1440,
+   "modo": "continuar",
+   "aposRolarParaBaixo": {
+    "scrollY": 2781,
+    "htmlOculto": false,
+    "headerOculto": false,
+    "caixaVisivel": true
+   }
+  },
+  {
+   "w": 1440,
+   "modo": "reabrir",
+   "scrollY": 8127,
+   "htmlOculto": false,
+   "headerOculto": false,
+   "caixaVisivel": true,
+   "T4": 1,
+   "T5": 2,
+   "T7": 2
+  },
+  {
+   "w": 1440,
+   "modo": "reabrir",
+   "aposRolarParaBaixo": {
+    "scrollY": 2781,
+    "htmlOculto": false,
+    "headerOculto": false,
+    "caixaVisivel": true
+   }
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     7,
+     6
+    ],
+    "grupos": [
+     {
+      "rotulo": "Capítulos I a VII",
+      "itens": 7,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Capítulos VIII a XII e Epílogo",
+      "itens": 6,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-03",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     4,
+     4
+    ],
+    "grupos": [
+     {
+      "rotulo": "Seções 1 a 4",
+      "itens": 4,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Seções 5 a 8",
+      "itens": 4,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/oruku",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     5,
+     4
+    ],
+    "grupos": [
+     {
+      "rotulo": "Seções 1 a 5",
+      "itens": 5,
+      "rotuloParaLista": 4
+     },
+     {
+      "rotulo": "Seções 6 a 9",
+      "itens": 4,
+      "rotuloParaLista": 4
+     }
+    ],
+    "entreGrupos": [
+     24
+    ],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 1440,
+   "rota": "/mundo",
+   "tabsAteSumario": 7,
+   "sumario": {
+    "listasTopo": [
+     3
+    ],
+    "grupos": [],
+    "entreGrupos": [],
+    "focoDentro": true
+   }
+  },
+  {
+   "w": 1440,
+   "rota": "/livro/01",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "28.35px",
+   "consoleErrors": []
+  },
+  {
+   "w": 1440,
+   "rota": "/contos/amara",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "28.35px",
+   "consoleErrors": []
+  },
+  {
+   "w": 1440,
+   "rota": "/biblia/parte-01",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "28.35px",
+   "consoleErrors": []
+  },
+  {
+   "w": 1440,
+   "rota": "/mundo",
+   "tamanhoSalvo": "135%",
+   "cls": 0,
+   "escala": "1.35",
+   "fonte": "28.35px",
+   "consoleErrors": []
+  }
+ ],
+ "falhas": [
+  "PAR-05 rolar para baixo recolhe continuar 390: {\"scrollY\":3166,\"htmlOculto\":false,\"headerOculto\":false,\"caixaVisivel\":true}",
+  "PAR-05 rolar para baixo recolhe reabrir 390: {\"scrollY\":3166,\"htmlOculto\":false,\"headerOculto\":false,\"caixaVisivel\":true}",
+  "PAR-05 rolar para baixo recolhe continuar 1440: {\"scrollY\":2781,\"htmlOculto\":false,\"headerOculto\":false,\"caixaVisivel\":true}",
+  "PAR-05 rolar para baixo recolhe reabrir 1440: {\"scrollY\":2781,\"htmlOculto\":false,\"headerOculto\":false,\"caixaVisivel\":true}"
+ ]
+}

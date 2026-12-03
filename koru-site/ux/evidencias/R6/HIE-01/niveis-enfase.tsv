@@ -1,0 +1,73 @@
+tela	niveis	faixas(px)
+home-390	5	68 | 40 | 20 | 15 | 12
+mundo-390	5	40 | 28 | 21/20/18 | 15 | 12
+biblia_parte-00-390	5	40 | 28 | 18 | 15 | 12
+biblia_parte-01-390	4	40 | 28 | 18 | 12
+biblia_parte-06-390	4	40 | 28 | 18 | 12
+biblia_glossario-de-koru-390	4	40 | 28 | 18 | 12
+biblia_manifesto-390	3	40 | 18 | 12
+contos_amara-390	4	40 | 28 | 20/18 | 12
+contos_oruku-390	4	40 | 28 | 20/18 | 12
+contos_temiku-390	4	40 | 28 | 20/18 | 12
+livro_01-390	3	40 | 18 | 12
+livro_12-390	3	40 | 18 | 12
+livro_epilogo-390	3	40 | 18 | 12
+personagens_amara-390	4	40 | 20 | 15 | 12
+personagens_temiku-390	4	40 | 20 | 15 | 12
+perguntas-ao-mundo-390	4	40 | 20 | 15 | 12
+entrar-390	4	40 | 20 | 16/15 | 12
+rota-que-nao-existe-390	3	40 | 21/20 | 15
+manutencao-390	4	40 | 21/20 | 15 | 12
+admin-390	3	40 | 20 | 15
+admin_texto_novo-390	2	40 | 16/15
+admin_texto_contos_amara-390	4	40 | 18 | 15 | 12
+admin_texto_contos_amara_parte_audio-390	2	40 | 15
+admin_texto_contos_amara_parte_divulgar-390	3	40 | 20 | 15
+admin_arquivo-390	3	40 | 20 | 15
+admin_arquivo_banners-390	3	40 | 20 | 15
+admin_arquivo_cadastros-390	3	40 | 20 | 15
+admin_arquivo_configuracoes-390	3	40 | 20 | 15
+admin_arquivo_imagens-390	2	20 | 15
+admin_arquivo_imagens_personagem-390	2	20 | 15
+admin_arquivo_conversas-390	3	40 | 20/18 | 15
+admin_arquivo_ao-vivo-390	3	40 | 20 | 15
+admin_leitoras-390	4	40 | 20 | 15 | 12
+admin_leitoras_contos_amara-390	3	40 | 15 | 12
+admin_banners-390	3	40 | 20 | 15
+admin_conexoes-390	4	40 | 20 | 15 | 12
+home-1440	5	160 | 40 | 24 | 16 | 13
+mundo-1440	6	64 | 40 | 26/24 | 21 | 16 | 13
+biblia_parte-00-1440	4	64 | 40 | 21 | 13
+biblia_parte-01-1440	4	64 | 40 | 21 | 13
+biblia_parte-06-1440	4	64 | 40 | 21 | 13
+biblia_glossario-de-koru-1440	4	64 | 40 | 21 | 13
+biblia_manifesto-1440	3	64 | 21 | 13
+contos_amara-1440	4	64 | 40 | 24/21 | 13
+contos_oruku-1440	4	64 | 40 | 24/21 | 13
+contos_temiku-1440	4	64 | 40 | 24/21 | 13
+livro_01-1440	3	64 | 21 | 13
+livro_12-1440	3	64 | 21 | 13
+livro_epilogo-1440	3	64 | 21 | 13
+personagens_amara-1440	4	64 | 24/21 | 16 | 13
+personagens_temiku-1440	4	64 | 24/21 | 16 | 13
+perguntas-ao-mundo-1440	4	64 | 24 | 16 | 13
+entrar-1440	4	40 | 24 | 16 | 13
+rota-que-nao-existe-1440	3	64 | 26/24 | 16
+manutencao-1440	4	64 | 26/24 | 16 | 13
+admin-1440	3	64 | 24 | 16
+admin_texto_novo-1440	2	64 | 16
+admin_texto_contos_amara-1440	3	64 | 21 | 16
+admin_texto_contos_amara_parte_audio-1440	2	64 | 16
+admin_texto_contos_amara_parte_divulgar-1440	3	64 | 24 | 16
+admin_arquivo-1440	3	64 | 24 | 16
+admin_arquivo_banners-1440	3	64 | 24 | 16
+admin_arquivo_cadastros-1440	3	64 | 24 | 16
+admin_arquivo_configuracoes-1440	3	64 | 24 | 16
+admin_arquivo_imagens-1440	2	24 | 16
+admin_arquivo_imagens_personagem-1440	2	24 | 16
+admin_arquivo_conversas-1440	3	64 | 24/21 | 16
+admin_arquivo_ao-vivo-1440	3	64 | 24 | 16
+admin_leitoras-1440	5	64 | 48 | 24 | 16 | 13
+admin_leitoras_contos_amara-1440	3	64 | 16 | 13
+admin_banners-1440	3	64 | 24 | 16
+admin_conexoes-1440	4	64 | 24 | 16 | 13

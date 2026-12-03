@@ -39,7 +39,7 @@ export function Resultados({ idLista, resposta, ativo, idOpcao, aoApontar, aoEsc
             <div
               id={idGrupo}
               aria-hidden="true"
-              className="border-b border-ink px-4 pb-1.5 pt-4 text-ui font-bold"
+              className="border-b border-ink px-4 pb-1.5 pt-4 text-leitura-rotulo font-bold uppercase"
             >
               {grupo.rotulo}
             </div>
@@ -73,9 +73,9 @@ export function Resultados({ idLista, resposta, ativo, idOpcao, aoApontar, aoEsc
                       >
                         {item.titulo}
                       </span>
-                      {item.tipo && <span className="text-caption uppercase tracking-[0.1em]">{item.tipo}</span>}
+                      {item.tipo && <span className="text-leitura-rotulo uppercase">{item.tipo}</span>}
                     </span>
-                    <span className="line-clamp-2 text-ui">
+                    <span className="line-clamp-2 text-leitura-nota">
                       {item.trecho.map((s, j) =>
                         s.marcado ? (
                           <mark key={j} className="bg-mist-200 font-semibold text-ink">

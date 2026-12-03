@@ -1,0 +1,114 @@
+{
+ "data": "2026-11-04T11:39:01.860Z",
+ "rotas": [
+  {
+   "rota": "/admin/arquivo",
+   "final": "/admin/arquivo",
+   "w": 1440,
+   "familias": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "familiasCarregadas": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "focaveisVistos": 43,
+   "focoReto": []
+  },
+  {
+   "rota": "/admin/arquivo/imagens",
+   "final": "/admin/arquivo/imagens",
+   "w": 1440,
+   "familias": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "familiasCarregadas": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "focaveisVistos": 9,
+   "focoReto": []
+  },
+  {
+   "rota": "/admin/arquivo/imagens/capa",
+   "final": "/admin/arquivo/imagens",
+   "w": 1440,
+   "familias": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "familiasCarregadas": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "focaveisVistos": 9,
+   "focoReto": []
+  },
+  {
+   "rota": "/admin/arquivo/banners",
+   "final": "/admin/arquivo",
+   "w": 1440,
+   "familias": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "familiasCarregadas": [
+    "inter",
+    "inter Fallback",
+    "__nextjs-Geist",
+    "__nextjs-Geist Mono"
+   ],
+   "focaveisVistos": 43,
+   "focoReto": []
+  },
+  {
+   "rota": "/admin/arquivo/home",
+   "w": 1440,
+   "erro": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "rota": "/admin/arquivo/conversas",
+   "w": 1440,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/admin/arquivo/conversas\" is interrupted by another n"
+  },
+  {
+   "rota": "/admin/arquivo/cadastros",
+   "w": 1440,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/admin/arquivo/cadastros\" is interrupted by another n"
+  },
+  {
+   "rota": "/admin/arquivo/configuracoes",
+   "w": 1440,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/admin/arquivo/configuracoes\" is interrupted by anoth"
+  },
+  {
+   "rota": "/biblia/parte-03",
+   "w": 1440,
+   "erro": "page.goto: Navigation to \"http://localhost:3200/biblia/parte-03\" is interrupted by another navigatio"
+  },
+  {
+   "rota": "/contos/temiku",
+   "w": 1440,
+   "erro": "page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3200/contos/t"
+  }
+ ],
+ "buscaReduce1440": {
+  "erro": "botão Buscar não achado"
+ }
+}

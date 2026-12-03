@@ -4,52 +4,37 @@ import * as React from "react"
 import Link from "next/link"
 import { CaretDownIcon } from "@phosphor-icons/react"
 
-import type { EstadoEditorial, TipoObra } from "@/lib/contracts"
 import type { TextoAdmin } from "@/app/admin/_lib/textos"
 import { CharacterDot } from "@/components/koru/character-dot"
-import { SectionHeader } from "@/components/koru/section-header"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { ROTULO_TIPO, dataCurta } from "./estado"
-import { PublicarRapido } from "./publicar-controle"
+import { DETALHES_SUAVE } from "@/components/koru/detalhes"
+import { cn } from "@/lib/utils"
+import { ROTULO_TIPO } from "./estado"
+import { agruparNoPlano, estadoDe, posicaoDe, resumoDaEtapa } from "./plano"
 
 /*
- * Lista da porta "Escrever" (ADM-01, ADM-02): rascunhos primeiro, busca por
- * título e filtro por tipo (a lista passa de 30 linhas). Cada linha abre o
- * texto e tem 1 controle direto: Publicar ou Tirar do ar, com Desfazer.
- * Arquivados ficam recolhidos.
+ * Plano de lançamento (R6: FLX-02, HIE-02, PAR-03, PAR-06, ADM-11).
+ * Os textos ficam em 3 grupos, na ordem em que a autora lança: 1 · Bíblia
+ * do Mundo, 2 · Contos, 3 · Livro. Cada grupo é recolhível e diz no próprio
+ * rótulo quantos itens tem e em que estado estão ("9 partes · 7 no ar ·
+ * 2 rascunhos"), então o plano inteiro se lê sem abrir nada. Dentro, cada
+ * linha mostra a posição, o título e o estado (com o horário, se agendado).
+ * Cada linha tem 1 controle só: abrir o texto, onde estão Publicar, Áudio e
+ * Divulgar (PAR-04: a ação não se repete na lista). Grupos com ≤ 9 itens
+ * dispensam busca e filtros (PAR-06). Arquivados ficam num grupo à parte.
+ * R6 rodada 2 (BP-01, A11Y-12, PAR-03): as 3 etapas abrem já abertas, na
+ * ordem do plano, com cada texto alcançável por Tab; recolher continua a 1
+ * toque. Arquivados começam recolhidos (fora do plano).
  */
 
-const GRUPOS: { estado: EstadoEditorial; titulo: string }[] = [
-  { estado: "rascunho", titulo: "Rascunhos" },
-  { estado: "agendado", titulo: "Agendados" },
-  { estado: "no_ar", titulo: "No ar" },
-]
-
-const FILTROS: { valor: "todos" | TipoObra; rotulo: string }[] = [
-  { valor: "todos", rotulo: "Todos" },
-  { valor: "conto", rotulo: "Contos" },
-  { valor: "capitulo", rotulo: "Livro" },
-  { valor: "biblia", rotulo: "Bíblia" },
-]
-
-function legenda(t: TextoAdmin) {
-  const tipo = ROTULO_TIPO[t.tipo]
-  if (t.tipo === "capitulo") return `${tipo} ${t.href.split("/").pop()}`
-  if (t.estado === "agendado" && t.publicarEm) return `${tipo} · entra no ar em ${dataCurta(t.publicarEm)}`
-  return tipo
-}
-
-function semAcento(s: string) {
-  return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
-}
-
 function Linha({ t }: { t: TextoAdmin }) {
+  const posicao = posicaoDe(t)
+  const destaque = t.estado !== "no_ar"
   return (
-    <li className="flex items-center gap-2 border-b border-ink">
+    <li className="border-b border-mist-200 last:border-b-0">
       <Link
         href={`/admin/texto/${t.slug}`}
-        className="group flex min-h-14 min-w-0 flex-1 items-center gap-3 px-1 py-3 transition-[background-color] duration-150 hover:bg-mist-50"
+        data-estado={t.estado}
+        className="group flex min-h-16 items-center gap-3 rounded-md px-2 py-3 transition-[background-color] duration-150 ease-suave hover:bg-mist-50"
       >
         <CharacterDot
           label={t.personagem ? `Personagem: ${t.personagem}` : ROTULO_TIPO[t.tipo]}
@@ -57,95 +42,92 @@ function Linha({ t }: { t: TextoAdmin }) {
           cor={t.personagem ? undefined : t.cores[1]}
           decorativa
         />
-        <span className="flex min-w-0 flex-1 flex-col">
-          <span className="truncate font-serif text-obra font-bold md:font-normal md:wght-hover">{t.titulo}</span>
-          <span className="text-caption">{legenda(t)}</span>
+        <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <span className="truncate font-serif text-obra md:wght-hover">{t.titulo}</span>
+          {posicao && <span className="text-ui text-ink-muted">{posicao}</span>}
         </span>
+        <span className={cn("shrink-0 text-right text-ui", destaque ? "font-bold" : "text-ink-muted")}>{estadoDe(t)}</span>
       </Link>
-      <PublicarRapido slug={t.slug} titulo={t.titulo} estado={t.estado} />
     </li>
   )
 }
 
-export function ListaTextos({ textos }: { textos: TextoAdmin[] }) {
-  const [busca, setBusca] = React.useState("")
-  const [tipo, setTipo] = React.useState<(typeof FILTROS)[number]["valor"]>("todos")
-
-  const termo = semAcento(busca.trim())
-  const visiveis = textos.filter(
-    (t) =>
-      (tipo === "todos" || t.tipo === tipo || (tipo === "capitulo" && t.tipo === "epilogo")) &&
-      (!termo || semAcento(t.titulo).includes(termo))
+function Grupo({
+  titulo,
+  resumo,
+  explica,
+  children,
+  id,
+  aberto = false,
+}: {
+  titulo: string
+  resumo: string
+  explica?: string
+  children: React.ReactNode
+  id: string
+  aberto?: boolean
+}) {
+  return (
+    <details open={aberto} className={`group/grupo border-t border-ink ${DETALHES_SUAVE}`} data-grupo={id}>
+      <summary className="flex min-h-16 cursor-pointer list-none items-center gap-4 py-3 [&::-webkit-details-marker]:hidden">
+        <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <span id={`grupo-${id}`} className="font-serif text-obra font-bold">
+            {titulo}
+          </span>
+          <span className="text-ui">{resumo}</span>
+        </span>
+        <CaretDownIcon size={20} aria-hidden="true" className="shrink-0 transition-transform duration-200 ease-out group-open/grupo:rotate-180" />
+      </summary>
+      <div className="flex flex-col gap-2 pb-6">
+        {explica && <p className="max-w-[56ch] px-2 text-ui text-ink-muted">{explica}</p>}
+        {children}
+      </div>
+    </details>
   )
-  const arquivados = visiveis.filter((t) => t.estado === "arquivado")
+}
+
+export function ListaTextos({ textos }: { textos: TextoAdmin[] }) {
+  const grupos = agruparNoPlano(textos)
+  const arquivados = textos.filter((t) => t.estado === "arquivado")
+
+  if (textos.length === 0) {
+    return (
+      <p className="text-ui" role="status">
+        Nenhum texto ainda. Comece por um novo: ele nasce como rascunho.
+      </p>
+    )
+  }
 
   return (
-    <div data-slot="lista-textos" className="flex flex-col gap-10">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-        <label htmlFor="busca-textos" className="sr-only">
-          Buscar texto pelo título
-        </label>
-        {/* Mesmo campo e mesmo botão segmentado do leitor (IDV-08): nada de estilo só do admin. */}
-        <Input
-          id="busca-textos"
-          type="search"
-          value={busca}
-          onChange={(e) => setBusca(e.target.value)}
-          placeholder="Buscar pelo título"
-          autoComplete="off"
-          className="sm:max-w-xs"
-        />
-        <div role="group" aria-label="Tipo de texto" className="flex flex-wrap gap-2">
-          {FILTROS.map((f) => (
-            <Button
-              key={f.valor}
-              type="button"
-              variant="segmentado"
-              size="compacto"
-              aria-pressed={tipo === f.valor}
-              onClick={() => setTipo(f.valor)}
-            >
-              {f.rotulo}
-            </Button>
-          ))}
-        </div>
-      </div>
-
-      {visiveis.length === 0 && (
-        <p className="text-ui" role="status">
-          Nenhum texto com esse título.{" "}
-          <button type="button" className="underline underline-offset-4" onClick={() => (setBusca(""), setTipo("todos"))}>
-            Limpar busca
-          </button>
-        </p>
-      )}
-
-      {GRUPOS.map(({ estado, titulo }) => {
-        const doGrupo = visiveis.filter((t) => t.estado === estado)
-        if (!doGrupo.length) return null
-        return (
-          <section key={estado} aria-labelledby={`grupo-${estado}`}>
-            <SectionHeader titulo={`${titulo} (${doGrupo.length})`} id={`grupo-${estado}`} />
-            <ul>
-              {doGrupo.map((t) => (
+    <div data-slot="lista-textos" className="flex flex-col border-b border-ink">
+      {grupos.map(({ etapa, itens }) => (
+        <Grupo
+          key={etapa.id}
+          id={etapa.id}
+          titulo={`${etapa.ordinal} · ${etapa.titulo}`}
+          resumo={resumoDaEtapa({ etapa, itens })}
+          explica={etapa.explica}
+          aberto
+        >
+          {itens.length > 0 ? (
+            <ul aria-labelledby={`grupo-${etapa.id}`}>
+              {itens.map((t) => (
                 <Linha key={t.slug} t={t} />
               ))}
             </ul>
-          </section>
-        )
-      })}
+          ) : (
+            <p className="px-2 text-ui">Nenhum {etapa.item[0]} ainda. Use Novo texto, no alto.</p>
+          )}
+        </Grupo>
+      ))}
       {arquivados.length > 0 && (
-        <details className="group/arq">
-          <summary className="flex h-11 cursor-pointer list-none items-center border-b border-ink text-ui font-bold">
-            Arquivados ({arquivados.length})
-            <CaretDownIcon size={16} aria-hidden="true" className="ml-auto transition-transform duration-150 group-open/arq:rotate-180" />
-          </summary>
-          <ul>
+        <Grupo id="arquivados" titulo="Arquivados" resumo={`${arquivados.length} ${arquivados.length === 1 ? "texto fora do plano" : "textos fora do plano"}`}>
+          <ul aria-labelledby="grupo-arquivados">
             {arquivados.map((t) => (
               <Linha key={t.slug} t={t} />
             ))}
           </ul>
-        </details>
+        </Grupo>
       )}
     </div>
   )

@@ -1,0 +1,31 @@
+{
+  "quando": "2026-11-04T08:09:49.889Z",
+  "limite": 4,
+  "resultado": [
+    {
+      "tarefa": "trocar imagem da home",
+      "caminho": "Arquivo → Trocar imagem → arquivo",
+      "toques": 3
+    },
+    {
+      "tarefa": "mudar título do site",
+      "caminho": "Arquivo → Configurações → campo → sair",
+      "toques": 4
+    },
+    {
+      "tarefa": "ligar/desligar perguntas ao mundo",
+      "caminho": "Arquivo → Configurações → Perguntas ao mundo → interruptor",
+      "toques": 4
+    },
+    {
+      "tarefa": "trocar texto de abertura",
+      "caminho": "Arquivo → Configurações → campo → sair",
+      "toques": 4
+    },
+    {
+      "tarefa": "subir áudio",
+      "caminho": "texto → Áudio → Escolher áudio → arquivo",
+      "toques": 4
+    }
+  ]
+}

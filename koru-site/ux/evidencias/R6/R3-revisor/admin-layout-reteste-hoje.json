@@ -1,0 +1,300 @@
+{
+ "data": "2026-11-24T18:52:31.198Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Ninguém passou por aqui hoje a",
+     "px": 32
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 390,
+   "rota": "/admin/leitoras/contos/amara?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras/contos/amara?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras/contos/amara?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 900,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "40px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Do começo ao fim",
+     "px": 32
+    },
+    {
+     "entre": "Onde param",
+     "px": 32
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Do começo ao fim",
+     "px": 32
+    },
+    {
+     "h2": "Onde param",
+     "px": 32
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Leitoras",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {},
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Ninguém passou por aqui hoje a",
+     "px": 48
+    },
+    {
+     "entre": "Atualizado em 24 de nov., 15:5",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  },
+  {
+   "largura": 1440,
+   "rota": "/admin/leitoras/contos/amara?periodo=hoje",
+   "status": 200,
+   "final": "/admin/leitoras/contos/amara?periodo=hoje",
+   "erros": [],
+   "nav": {
+    "itens": [
+     {
+      "rotulo": "Escrever",
+      "href": "/admin",
+      "atual": null
+     },
+     {
+      "rotulo": "Leitoras",
+      "href": "/admin/leitoras",
+      "atual": "page"
+     },
+     {
+      "rotulo": "Conexões",
+      "href": "/admin/conexoes",
+      "atual": null
+     },
+     {
+      "rotulo": "Site",
+      "href": "/admin/arquivo",
+      "atual": null
+     }
+    ],
+    "painel1toque": true
+   },
+   "url": "/admin/leitoras/contos/amara?periodo=hoje",
+   "rolagemHorizontal": 0,
+   "altura": 956,
+   "tokens": {
+    "title": "2.5rem",
+    "titleLg": "4rem",
+    "leituraTitulo": "clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem)"
+   },
+   "h1": [
+    {
+     "texto": "Amara · Conto de Origem",
+     "familia": "interTight",
+     "peso": "300",
+     "tamanho": "64px",
+     "classe": "font-display text-title font-light md:text-title-lg"
+    }
+   ],
+   "niveis": {
+    "H2": 2
+   },
+   "secoesCom2NiveisDeSub": [],
+   "espacosTopo": [
+    {
+     "entre": "Do começo ao fim",
+     "px": 48
+    },
+    {
+     "entre": "Onde param",
+     "px": 48
+    }
+   ],
+   "espacoAntesDeH2": [
+    {
+     "h2": "Do começo ao fim",
+     "px": 48
+    },
+    {
+     "h2": "Onde param",
+     "px": 48
+    }
+   ],
+   "linhas": {
+    "total": 0,
+    "abaixoDe48": 0,
+    "exemplos": []
+   },
+   "textosAcimaDe75": []
+  }
+ ]
+}

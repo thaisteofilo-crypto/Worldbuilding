@@ -1,0 +1,45 @@
+/* Chat global acima da pilha "Sumário"/"Ouvir" da leitura (/mundo, < 1024px).
+   A pilha tem 1 ou 2 botões de 48px com 10px de vão: o círculo sobe junto,
+   10px acima dela. Quando a pilha sai (rolar para baixo, fim do texto), o
+   círculo desce para o canto na mesma curva do cromo: um só ponto de entrada,
+   sempre à vista. Posição arrastada (inline) passa por cima de tudo isto. */
+.pilha {
+  --acima: 0px;
+  bottom: calc(18px + env(safe-area-inset-bottom) + var(--player-h) + var(--acima));
+  transition: bottom var(--duration-base) var(--ease-drawer);
+}
+@media (max-width: 1023.98px) {
+  :global(html):has([data-slot="flutuantes-leitura"] > :nth-child(1)) .pilha {
+    --acima: 58px;
+  }
+  :global(html):has([data-slot="flutuantes-leitura"] > :nth-child(2)) .pilha {
+    --acima: 116px;
+  }
+  :global(html):has([data-slot="flutuantes-leitura"][data-oculto]:not(:has(:focus-visible))) .pilha,
+  :global(html[data-cromo-oculto]):has([data-slot="flutuantes-leitura"]:not(:has(:focus-visible))) .pilha {
+    --acima: 0px;
+  }
+}
+/* RESP-01: sai de cena enquanto cobriria um link, botão ou título da página
+   (chat-global.tsx). visibility tira do Tab e do toque; volta ao rolar. */
+.pilha {
+  transition:
+    bottom var(--duration-base) var(--ease-drawer),
+    opacity var(--duration-fast) var(--ease-out),
+    visibility 0s linear 0s;
+}
+.pilha[data-afastado] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    bottom var(--duration-base) var(--ease-drawer),
+    opacity var(--duration-fast) var(--ease-out),
+    visibility 0s linear var(--duration-fast);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pilha,
+  .pilha[data-afastado] {
+    transition: opacity var(--duration-fast) var(--ease-out);
+  }
+}

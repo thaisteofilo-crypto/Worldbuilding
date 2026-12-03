@@ -1,0 +1,21 @@
+{
+  "data": "2026-11-04",
+  "frente": "F1 rodada 3",
+  "condicao": "exatamente 1 família em document.fonts",
+  "decisao": {
+    "Inter": "a família. Única face baixada (app/fonts/inter-latin-wght.woff2, variável 100-900).",
+    "Inter Fallback": "EXCEÇÃO. Não é outra família: é um alias local() da Arial com size-adjust/ascent/descent da Inter, gerado pelo next/font (adjustFontFallback, lib/fonts.ts:21). Não baixa nada; só existe para a troca Arial→Inter não deslocar texto (IDV-06/CLS). Some da tela assim que a Inter carrega. Tirá-lo reintroduz CLS.",
+    "__nextjs-Geist / __nextjs-Geist Mono": "EXCEÇÃO de dev. Declaradas pelo overlay de erros do next dev (status 'unloaded' em todas as rotas: nunca são usadas nem baixadas). Não existem no build de produção.",
+    "Nunito Sans (Storybook)": "NÃO é exceção: removida. O iframe do Storybook declarava 4 @font-face da Nunito Sans num <style> do <head>. .storybook/preview-head.html agora remove esse <style> antes de qualquer story montar."
+  },
+  "medicao": {
+    "storybook_367_stories_1440_reduce": "document.fonts = {Inter} em 367/367 (MOV-03/2026-11-04-r3-stories-reduce.json, campo familiasEmDocumentFonts)",
+    "site_dev_rotas": "Inter + Inter Fallback (+ Geist unloaded do overlay de dev) em todas as rotas medidas, 390 e 1440 (FORM-01/2026-11-04-r3-foco-fontes-rotas-*.json/.log)",
+    "admin_que_redirecionam": {
+      "/admin/arquivo/imagens/capa": "redireciona para /admin/arquivo/imagens; Inter + Inter Fallback, 390 e 1440",
+      "/admin/arquivo/banners": "redireciona para /admin/arquivo; Inter + Inter Fallback, 390 e 1440",
+      "/admin/arquivo/home": "a navegação não assenta (o contexto é destruído por navegações seguidas) em 390 e 1440 no dev offline; ver parte3"
+    }
+  },
+  "pendente": "Medir no build de produção (next build + start) para registrar a ausência das faces Geist: não feito porque os servidores não podem ser parados/iniciados nesta rodada."
+}

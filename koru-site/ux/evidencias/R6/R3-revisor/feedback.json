@@ -1,0 +1,126 @@
+{
+ "data": "2026-11-24T18:48:35.389Z",
+ "rodada": "R6 revisor R3 r1",
+ "out": [
+  {
+   "largura": 390,
+   "acao": "Perguntas: Enviar pergunta com o campo vazio",
+   "primeiroRetornoMs": null,
+   "primeiro": null,
+   "mudancas": 0,
+   "mensagemVisivel": []
+  },
+  {
+   "largura": 390,
+   "acao": "Entrar: e-mail 'thais' e sair do campo",
+   "invalido": "true",
+   "mensagemLigada": "Este e-mail parece incompleto. Confira o @ e o domínio.",
+   "ms": 20
+  },
+  {
+   "largura": 390,
+   "acao": "Conexões: endereço do Instagram 'abc def' e sair do campo",
+   "invalido": "true",
+   "mensagemLigada": "Use o endereço do perfil no Instagram, como https://www.instagram.com/seu.perfil"
+  },
+  {
+   "largura": 390,
+   "acao": "Conexões: Copiar peça",
+   "primeiroRetornoMs": 73,
+   "primeiro": {
+    "t": 3302.100000023842,
+    "tipo": "childList",
+    "attr": null,
+    "el": "BUTTON",
+    "txt": "Copiar peça"
+   },
+   "mudancas": 8
+  },
+  {
+   "largura": 390,
+   "acao": "Conexões: Copiar para o Substack",
+   "primeiroRetornoMs": 39,
+   "primeiro": {
+    "t": 4903,
+    "tipo": "childList",
+    "attr": null,
+    "el": "BUTTON",
+    "txt": "Copiar para o Substack"
+   },
+   "mudancas": 8
+  },
+  {
+   "largura": 390,
+   "acao": "Painel: abrir etapa do plano",
+   "primeiroRetornoMs": 55,
+   "primeiro": {
+    "t": 1407.3000000715256,
+    "tipo": "attributes",
+    "attr": "open",
+    "el": "DETAILS",
+    "txt": "1 · Bíblia do Mundo12 partes · todos no arA porta "
+   },
+   "mudancas": 1
+  },
+  {
+   "largura": 1440,
+   "acao": "Perguntas: Enviar pergunta com o campo vazio",
+   "primeiroRetornoMs": null,
+   "primeiro": null,
+   "mudancas": 0,
+   "mensagemVisivel": []
+  },
+  {
+   "largura": 1440,
+   "acao": "Entrar: e-mail 'thais' e sair do campo",
+   "invalido": "true",
+   "mensagemLigada": "Este e-mail parece incompleto. Confira o @ e o domínio.",
+   "ms": 14
+  },
+  {
+   "largura": 1440,
+   "acao": "Conexões: endereço do Instagram 'abc def' e sair do campo",
+   "invalido": "true",
+   "mensagemLigada": "Use o endereço do perfil no Instagram, como https://www.instagram.com/seu.perfil"
+  },
+  {
+   "largura": 1440,
+   "acao": "Conexões: Copiar peça",
+   "primeiroRetornoMs": 69,
+   "primeiro": {
+    "t": 4409.600000023842,
+    "tipo": "childList",
+    "attr": null,
+    "el": "BUTTON",
+    "txt": "Copiar peça"
+   },
+   "mudancas": 8
+  },
+  {
+   "largura": 1440,
+   "acao": "Conexões: Copiar para o Substack",
+   "primeiroRetornoMs": 57,
+   "primeiro": {
+    "t": 6184.399999976158,
+    "tipo": "childList",
+    "attr": null,
+    "el": "BUTTON",
+    "txt": "Copiar para o Substack"
+   },
+   "mudancas": 11
+  },
+  {
+   "largura": 1440,
+   "acao": "Painel: abrir etapa do plano",
+   "primeiroRetornoMs": 27,
+   "primeiro": {
+    "t": 3700.6999999284744,
+    "tipo": "attributes",
+    "attr": "open",
+    "el": "DETAILS",
+    "txt": "1 · Bíblia do Mundo12 partes · todos no arA porta "
+   },
+   "mudancas": 1
+  }
+ ]
+}

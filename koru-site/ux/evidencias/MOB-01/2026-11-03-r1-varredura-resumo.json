@@ -1,0 +1,101 @@
+{
+ "erros": [],
+ "overflow": [],
+ "pequenos": [],
+ "italicos": [],
+ "cores": [],
+ "opac": [],
+ "tuplas": {
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|16px": 98,
+  "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 264,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|16px": 104,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 4,
+  "rgb(0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|15px": 96,
+  "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|15px": 2,
+  "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 4,
+  "rgb(249, 249, 247)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 8,
+  "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|20px": 8,
+  "rgb(249, 249, 247)|1px rgb(210, 221, 210)|3.35544e+07px|15px": 18,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|20px": 6,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|18px": 601,
+  "rgb(237, 240, 233)|1px rgb(0, 0, 0)|3.35544e+07px|16px": 33,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|12px": 26,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|0px|18px": 93,
+  "rgba(0, 0, 0, 0)|0px rgb(0, 0, 0)|3.35544e+07px|25px": 601
+ },
+ "pretas": [],
+ "baixos": [],
+ "inter": [
+  "1440/mundo:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/01:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/02:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/03:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/04:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/05:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/06:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/07:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/08:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/09:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/10:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/11:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/12:DIV.painel-leitura x DIV.painel-topo",
+  "1440/livro/epilogo:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/amara:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/oruku:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/beku:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/obaru:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/kemdi:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/temi:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/orike:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/kairo:DIV.painel-leitura x DIV.painel-topo",
+  "1440/contos/temiku:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/manifesto:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-00:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-01:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-02:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-03:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-04:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-05:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-06:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-07:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/parte-08:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/glossario-de-koru:DIV.painel-leitura x DIV.painel-topo",
+  "1440/biblia/glossario-de-lugares:DIV.painel-leitura x DIV.painel-topo"
+ ],
+ "header": [
+  "56/1px/rgb(249, 249, 247)",
+  "sem"
+ ],
+ "headerLinks": [
+  "390:Korú · início,Entrar btn:Menu",
+  "390: btn:",
+  "1440:Korú · início,Bíblia,Contos,Livro,Entrar btn:Buscar",
+  "1440: btn:"
+ ],
+ "semCurrent": [
+  "390/manutencao",
+  "390/nao-existe",
+  "1440/manutencao",
+  "1440/nao-existe"
+ ],
+ "body": [
+  "{\"bg\":\"rgb(249, 249, 247)\",\"color\":\"rgb(0, 0, 0)\"}"
+ ],
+ "container": [
+  "390{\"pl\":\"18px\",\"max\":\"1440px\"}",
+  "1440{\"pl\":\"20px\",\"max\":\"1440px\"}"
+ ],
+ "proibidos": [],
+ "semAcento": [],
+ "status": [
+  "/nao-existe:404",
+  "/nao-existe:404"
+ ],
+ "dialogs": [],
+ "focHome": [
+  "390/:65",
+  "390/mundo:32",
+  "1440/:68",
+  "1440/mundo:41"
+ ]
+}

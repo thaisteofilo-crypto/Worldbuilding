@@ -15,9 +15,9 @@ import { cn } from "../lib/utils"
 const referencia = extendTailwindMerge({
   extend: {
     theme: {
-      text: ["caps", "caps-lg", "caption", "hero", "marca", "nav", "nav-sheet", "obra", "read", "read-lg", "section", "section-lg", "title", "title-lg", "ui"],
+      text: ["caps", "caps-lg", "caption", "hero", "marca", "nav", "nav-sheet", "obra", "read", "read-lg", "section", "section-lg", "title", "title-lg", "ui", "leitura", "leitura-rotulo", "leitura-nota", "leitura-lede", "leitura-sub", "leitura-secao", "leitura-titulo"],
       radius: ["sm", "md", "lg"],
-      shadow: ["float", "pill", "pill-hover", "sheet"],
+      shadow: ["float", "pill", "pill-hover", "sheet", "marcado", "erro"],
     },
   },
 })

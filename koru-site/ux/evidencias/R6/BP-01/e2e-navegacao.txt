@@ -1,0 +1,192 @@
+
+Running 68 tests using 2 workers
+
+  ✓   1 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:14:7 › NAV-01 · cabeçalho, menu e rotas internas › cabeçalho padrão: portas na ordem Bíblia → Contos → Livro (+ Perguntas), 1 ação de conta, aria-current, sem itálico (13.6s)
+  ✓   2 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:32:7 › NAV-01 · cabeçalho, menu e rotas internas › leitura usa o cabeçalho compacto (marca, menu, conta) (15.1s)
+  ✓   4 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /workflow não responde como página pública (1.9s)
+  ✓   5 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /briefing não responde como página pública (1.4s)
+  ✓   3 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:44:7 › NAV-01 · cabeçalho, menu e rotas internas › menu: diálogo escuro, 3 grupos rotulados, ≤ 7 itens, busca no topo, Esc devolve o foco (14.3s)
+  ✓   6 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /site-login não responde como página pública (10.7s)
+  ✓   8 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:79:7 › NAV-01 · cabeçalho, menu e rotas internas › /conversar redireciona com 308 (1.2s)
+  ✓   7 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /galeria não responde como página pública (5.2s)
+  -  10 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:104:7 › MUN-06 · busca em até 3 toques › teclado: setas percorrem e Enter abre
+  ✓  11 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:119:7 › MUN-06 · busca em até 3 toques › mobile: campo no topo da tela (fica acima do teclado virtual) (16.4s)
+  ✓   9 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:86:7 › MUN-06 · busca em até 3 toques › tarefa 12: de uma leitura até abrir o resultado Bomi Veh (27.0s)
+  -  13 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:147:7 › MUN-06 · busca em até 3 toques › API responde em menos de 300ms (p95 de 50 consultas)
+  ✓  12 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:136:7 › MUN-06 · busca em até 3 toques › estado vazio tem 1 frase com sugestão (11.1s)
+  ✓  14 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:163:7 › HEU-02 · telas globais › 404 com 1 frase e 1 ação (6.0s)
+  ✓  15 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:170:7 › HEU-02 · telas globais › manutenção abre sem banco e lista textos (3.7s)
+  ✓  17 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /livro/99 responde 404 (1.8s)
+  ✓  16 [chromium-390] › tests\e2e\navegacao\navegacao.spec.ts:179:7 › A11Y-09 · /entrar › campos rotulados, 16px, autocomplete e erro anunciado (6.1s)
+  ✓  18 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /contos/xyz responde 404 (3.1s)
+  ✓  19 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /personagens/xyz responde 404 (2.2s)
+  ✓  20 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /biblia/xx responde 404 (1.9s)
+  ✓  21 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /perguntas-ao-mundo/nao-existe-xyz responde 404 (3.1s)
+  ✓  22 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /livro/01 existe no catálogo (não é 404 de roteamento) (8.7s)
+  ✓  23 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /contos/amara existe no catálogo (não é 404 de roteamento) (6.6s)
+  ✓  24 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /personagens/amara existe no catálogo (não é 404 de roteamento) (1.7s)
+  ✓  25 [chromium-390] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /biblia/parte-01 existe no catálogo (não é 404 de roteamento) (3.4s)
+  ✓  26 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:62:7 › A11Y-04 nove tarefas só com teclado › 1. abrir uma história pelo índice (10.3s)
+  ✘  27 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário (15.8s)
+  -  28 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:94:7 › A11Y-04 nove tarefas só com teclado › 3. tocar, pausar e avançar o áudio
+  ✓  29 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:121:7 › A11Y-04 nove tarefas só com teclado › 4. abrir e fechar menu e painéis (11.0s)
+  ✓  30 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:144:7 › A11Y-04 nove tarefas só com teclado › 5. acionar Próximo (14.3s)
+  ✓  31 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:152:7 › A11Y-04 nove tarefas só com teclado › 6. fazer login (8.1s)
+  ✓  33 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:221:7 › A11Y-04 nove tarefas só com teclado › 8. ver o painel de leitoras (17.7s)
+  ✘  32 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto (17.3s)
+  ✓  35 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:14:7 › NAV-01 · cabeçalho, menu e rotas internas › cabeçalho padrão: portas na ordem Bíblia → Contos → Livro (+ Perguntas), 1 ação de conta, aria-current, sem itálico (8.6s)
+  ✓  34 [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:231:7 › A11Y-04 nove tarefas só com teclado › 9. pular para o texto é o primeiro focável (leitor e admin) (25.0s)
+  ✓  36 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:32:7 › NAV-01 · cabeçalho, menu e rotas internas › leitura usa o cabeçalho compacto (marca, menu, conta) (11.0s)
+  ✓  37 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /workflow não responde como página pública (3.2s)
+  ✓  39 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /briefing não responde como página pública (2.2s)
+  ✓  40 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /site-login não responde como página pública (1.1s)
+  ✓  41 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:73:9 › NAV-01 · cabeçalho, menu e rotas internas › /galeria não responde como página pública (1.8s)
+  ✓  42 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:79:7 › NAV-01 · cabeçalho, menu e rotas internas › /conversar redireciona com 308 (699ms)
+  ✓  38 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:44:7 › NAV-01 · cabeçalho, menu e rotas internas › menu: diálogo escuro, 3 grupos rotulados, ≤ 7 itens, busca no topo, Esc devolve o foco (8.8s)
+  ✓  44 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:104:7 › MUN-06 · busca em até 3 toques › teclado: setas percorrem e Enter abre (14.2s)
+  -  45 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:119:7 › MUN-06 · busca em até 3 toques › mobile: campo no topo da tela (fica acima do teclado virtual)
+  ✓  43 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:86:7 › MUN-06 · busca em até 3 toques › tarefa 12: de uma leitura até abrir o resultado Bomi Veh (18.2s)
+  -  47 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:147:7 › MUN-06 · busca em até 3 toques › API responde em menos de 300ms (p95 de 50 consultas)
+  ✓  48 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:163:7 › HEU-02 · telas globais › 404 com 1 frase e 1 ação (4.6s)
+  ✓  46 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:136:7 › MUN-06 · busca em até 3 toques › estado vazio tem 1 frase com sugestão (7.9s)
+  ✓  49 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:170:7 › HEU-02 · telas globais › manutenção abre sem banco e lista textos (4.5s)
+  ✓  51 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /livro/99 responde 404 (2.9s)
+  ✓  50 [chromium-1440] › tests\e2e\navegacao\navegacao.spec.ts:179:7 › A11Y-09 · /entrar › campos rotulados, 16px, autocomplete e erro anunciado (6.5s)
+  ✓  52 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /contos/xyz responde 404 (1.5s)
+  ✓  53 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /personagens/xyz responde 404 (1.7s)
+  ✓  54 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /biblia/xx responde 404 (1.4s)
+  ✓  55 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:14:9 › HEU-02 · status 404 nas rotas dinâmicas › /perguntas-ao-mundo/nao-existe-xyz responde 404 (1.9s)
+  ✓  56 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /livro/01 existe no catálogo (não é 404 de roteamento) (5.0s)
+  ✓  57 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /contos/amara existe no catálogo (não é 404 de roteamento) (3.8s)
+  ✓  58 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /personagens/amara existe no catálogo (não é 404 de roteamento) (2.5s)
+  ✓  59 [chromium-1440] › tests\e2e\navegacao\status-404.spec.ts:22:9 › HEU-02 · status 404 nas rotas dinâmicas › /biblia/parte-01 existe no catálogo (não é 404 de roteamento) (2.6s)
+  ✓  60 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:62:7 › A11Y-04 nove tarefas só com teclado › 1. abrir uma história pelo índice (8.7s)
+  ✘  61 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário (17.7s)
+  -  62 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:94:7 › A11Y-04 nove tarefas só com teclado › 3. tocar, pausar e avançar o áudio
+  ✓  63 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:121:7 › A11Y-04 nove tarefas só com teclado › 4. abrir e fechar menu e painéis (8.8s)
+  ✓  64 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:144:7 › A11Y-04 nove tarefas só com teclado › 5. acionar Próximo (12.3s)
+  ✓  65 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:152:7 › A11Y-04 nove tarefas só com teclado › 6. fazer login (5.4s)
+  ✓  67 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:221:7 › A11Y-04 nove tarefas só com teclado › 8. ver o painel de leitoras (6.7s)
+  ✘  66 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto (14.0s)
+  ✓  68 [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:231:7 › A11Y-04 nove tarefas só com teclado › 9. pular para o texto é o primeiro focável (leitor e admin) (12.3s)
+
+
+  1) [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário 
+
+    Error: alvo não alcançado por Tab em 120 passos; últimos: a:Korú · início | a:EntrarEntrar | button:Temiku | button:Rimba Ngozi | button:Bomi Veh | button:Ariku
+
+      56 |     if (casa(f)) return { passos: i + 1, ...f }
+      57 |   }
+    > 58 |   throw new Error(`alvo não alcançado por ${tecla} em ${max} passos; últimos: ${visitados.slice(-6).join(" | ")}`)
+         |         ^
+      59 | }
+      60 |
+      61 | test.describe("A11Y-04 nove tarefas só com teclado", () => {
+        at tabAte (D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:58:9)
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:75:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto 
+
+    Error: alvo não alcançado por Tab em 200 passos; últimos: body: | a:Pular para o conteúdo | a:Escrever | a:Leitoras | a:Conexões | a:Site
+
+      56 |     if (casa(f)) return { passos: i + 1, ...f }
+      57 |   }
+    > 58 |   throw new Error(`alvo não alcançado por ${tecla} em ${max} passos; últimos: ${visitados.slice(-6).join(" | ")}`)
+         |         ^
+      59 | }
+      60 |
+      61 | test.describe("A11Y-04 nove tarefas só com teclado", () => {
+        at tabAte (D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:58:9)
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:177:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário 
+
+    Error: alvo não alcançado por Tab em 200 passos; últimos: body: | a:Pular para o texto | button:Menu | a:Korú · início | a:EntrarEntrar | button:Temiku
+
+      56 |     if (casa(f)) return { passos: i + 1, ...f }
+      57 |   }
+    > 58 |   throw new Error(`alvo não alcançado por ${tecla} em ${max} passos; últimos: ${visitados.slice(-6).join(" | ")}`)
+         |         ^
+      59 | }
+      60 |
+      61 | test.describe("A11Y-04 nove tarefas só com teclado", () => {
+        at tabAte (D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:58:9)
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:80:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-c6ccc-ir-ao-capítulo-pelo-sumário-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto 
+
+    Error: alvo não alcançado por Tab em 200 passos; últimos: body: | a:Pular para o conteúdo | a:Escrever | a:Leitoras | a:Conexões | a:Site
+
+      56 |     if (casa(f)) return { passos: i + 1, ...f }
+      57 |   }
+    > 58 |   throw new Error(`alvo não alcançado por ${tecla} em ${max} passos; últimos: ${visitados.slice(-6).join(" | ")}`)
+         |         ^
+      59 | }
+      60 |
+      61 | test.describe("A11Y-04 nove tarefas só com teclado", () => {
+        at tabAte (D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:58:9)
+        at D:\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\navegacao\teclado-9-tarefas.spec.ts:177:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R6\BP-01\e2e-results\e2e-navegacao-teclado-9-ta-8c60a-icar-e-despublicar-um-texto-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário 
+    [chromium-390] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto 
+    [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:70:7 › A11Y-04 nove tarefas só com teclado › 2. ir ao capítulo pelo sumário 
+    [chromium-1440] › tests\e2e\navegacao\teclado-9-tarefas.spec.ts:174:7 › A11Y-04 nove tarefas só com teclado › 7. publicar e despublicar um texto 
+  6 skipped
+  58 passed (4.7m)

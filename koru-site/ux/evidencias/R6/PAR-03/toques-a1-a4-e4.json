@@ -1,0 +1,71 @@
+{
+  "data": "2026-11-24T18:07:09.338Z",
+  "rodada": "R6 rodada 1 (E4)",
+  "limite": 4,
+  "tarefas": {
+    "A1 (plano) @390": {
+      "toques": 4,
+      "passos": [
+        "abrir a etapa 1 · Bíblia do Mundo",
+        "abrir o texto",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "ok": true,
+      "estadoFinal": "Estado: No ar",
+      "passoSubstackVisivel": true
+    },
+    "A1 (proximo-passo) @390": {
+      "toques": 3,
+      "passos": [
+        "Abrir para publicar (próximo passo)",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "ok": true,
+      "estadoFinal": "Estado: No ar",
+      "passoSubstackVisivel": true
+    },
+    "A4 @390": {
+      "toques": 3,
+      "passos": [
+        "Site (menu)",
+        "Trocar imagem: Abertura da home",
+        "escolher o arquivo"
+      ],
+      "ok": true
+    },
+    "A1 (plano) @1440": {
+      "toques": 4,
+      "passos": [
+        "abrir a etapa 1 · Bíblia do Mundo",
+        "abrir o texto",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "ok": true,
+      "estadoFinal": "Estado: No ar",
+      "passoSubstackVisivel": true
+    },
+    "A1 (proximo-passo) @1440": {
+      "toques": 3,
+      "passos": [
+        "Abrir para publicar (próximo passo)",
+        "Publicar",
+        "Publicar agora"
+      ],
+      "ok": true,
+      "estadoFinal": "Estado: No ar",
+      "passoSubstackVisivel": true
+    },
+    "A4 @1440": {
+      "toques": 3,
+      "passos": [
+        "Site (menu)",
+        "Trocar imagem: Abertura da home",
+        "escolher o arquivo"
+      ],
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+components/perguntas/pergunte.tsx:183:        <div aria-live="polite" className="flex flex-col gap-4 rounded-md border border-mist-200 bg-mist-50 px-4 py-4 sm:px-5">
+components/admin/banners.tsx:145:      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-md border border-ink bg-mist-100">
+components/chat/chat-leitura.tsx:455:              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-lg border border-ink bg-paper text-ink shadow-sheet",
+components/busca/busca-campo.tsx:286:            "mt-3 overflow-hidden rounded-md border border-ink bg-paper text-ink",
+components/lore/glossario-sheet.tsx:99:      className="z-50 flex origin-(--radix-popover-content-transform-origin) w-[min(400px,calc(100vw-36px))] flex-col gap-2 rounded-md border border-mist-200 bg-mist-100 px-5 pb-2 pt-4 text-ink shadow-float"
+components/social/gerar-post.tsx:284:            "relative h-[220px] overflow-hidden rounded-sm border border-ink bg-mist-100 md:h-[200px]",
+app/dev/primitivos/primitivos.tsx:165:                <div className="relative aspect-square overflow-hidden rounded-sm bg-mist-100">
+components/audio/mini-player.tsx:110:            <span className="relative size-10 shrink-0 overflow-hidden rounded-sm">
+components/lore/ficha.tsx:94:          className="relative max-h-[55svh] min-h-[34svh] flex-1 overflow-hidden md:sticky md:top-[calc(var(--header-h)+env(safe-area-inset-top)+21px)] md:col-span-5 md:row-span-2 md:aspect-[2/3] md:max-h-[calc(100svh-var(--header-h)-42px)] md:flex-none md:self-start md:rounded-sm md:border md:border-ink"
+components/lore/ficha.tsx:135:                        className="press-grande group -mx-2 flex min-h-11 flex-wrap items-center gap-x-2.5 gap-y-0.5 rounded-sm px-2 py-2 hover:bg-mist-50"
+components/home/hero-carrossel.tsx:277:    <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper lg:min-h-[485px] lg:flex-row">
+app/entrar/entrar-form.tsx:133:          <p id="entrar-erro" role="alert" className="rounded-md border border-ink bg-mist-50 p-3 text-ui font-medium">
+components/admin/lista-conversas.tsx:77:              <p className="mt-2 rounded-md border border-mist-200 bg-mist-50 p-3 font-serif text-read">{c.resposta}</p>
+components/admin/linha-saude.tsx:30:      className="flex flex-col gap-3 rounded-md border border-ink bg-mist-50 p-3 sm:flex-row sm:items-center"
+components/leitura/painel-leitura.tsx:141:            <div className="flex flex-col items-start rounded-md border border-mist-200 bg-paper p-1">
+components/admin/area-audio.tsx:330:        <div role="alert" className="mt-3 rounded-md border border-ink bg-mist-50 p-3 text-ui">
+components/admin/area-audio.tsx:351:            "mt-3 flex flex-col items-start gap-3 rounded-md border border-dashed border-ink p-4 sm:flex-row sm:items-center",
+components/admin/area-audio.tsx:398:      <div className="flex items-center gap-3 rounded-md border border-mist-200 bg-mist-100 p-3">
+components/admin/area-audio.tsx:479:        <div className="rounded-md border border-mist-200 bg-mist-50 p-3">
+components/admin/area-audio.tsx:503:        <div data-slot="previa-destaque" className="rounded-md border border-mist-200 p-3">
+app/(viewer)/perguntas-ao-mundo/(lista)/page.tsx:59:        <Skeleton key={i} className="mt-px h-[52px] w-full rounded-sm" />
+components/admin/docs-editor/editor-de-texto.tsx:973:        <div className="mx-auto mb-6 flex w-full max-w-[56rem] flex-wrap items-center gap-3 rounded-lg border border-ink bg-mist-100 px-4 py-3 text-ui text-ink">
+components/admin/docs-editor/editor-de-texto.tsx:989:            className="fixed inset-y-3 left-3 z-[75] w-72 max-w-[85vw] overflow-y-auto rounded-lg border border-ink bg-paper p-3 shadow-sheet min-[1400px]:absolute min-[1400px]:inset-y-0 min-[1400px]:left-auto min-[1400px]:right-full min-[1400px]:z-auto min-[1400px]:mr-8 min-[1400px]:w-52 min-[1400px]:overflow-visible min-[1400px]:border-0 min-[1400px]:bg-transparent min-[1400px]:p-0 min-[1400px]:shadow-none"
+components/admin/docs-editor/editor-de-texto.tsx:1112:        <aside ref={historicoRef} tabIndex={-1} aria-label="Histórico de versões" className="fixed inset-y-3 right-3 z-[80] flex w-80 max-w-[calc(100vw-1.5rem)] flex-col overflow-hidden rounded-lg border border-ink bg-paper shadow-sheet focus-visible:outline-2 focus-visible:outline-ink">
+components/admin/docs-editor/editor-de-texto.tsx:1127:                <li key={v.id} className="rounded-md border border-mist-200 p-3">
+components/admin/docs-editor/editor-de-texto.tsx:1146:        <div role="dialog" aria-label="Link" className="fixed left-1/2 top-28 z-[80] w-[min(92vw,420px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-3 shadow-sheet">
+components/admin/docs-editor/editor-de-texto.tsx:1163:        <div role="dialog" aria-label="Contagem de palavras" className="fixed left-1/2 top-28 z-[80] w-[min(92vw,360px)] -translate-x-1/2 rounded-lg border border-ink bg-paper p-4 shadow-sheet">
+components/admin/lista-textos.tsx:57:        className="group flex min-h-14 min-w-0 flex-1 items-center gap-3 rounded-md px-2 py-3 transition-[background-color] duration-150 ease-suave hover:bg-mist-50"
+components/admin/menu-opcoes.tsx:60:            "z-[60] max-h-[var(--radix-dropdown-menu-content-available-height)] min-w-56 max-w-[calc(100vw-24px)] overflow-y-auto rounded-lg border border-ink bg-paper p-1.5 text-ink shadow-float"
+components/admin/documento.tsx:205:          className="-mx-4 h-auto w-[calc(100%+2rem)] rounded-lg border-transparent bg-transparent px-4 py-2 font-serif text-title font-medium placeholder:text-ink-soft hover:border-mist-200 focus-visible:border-ink lg:text-title-lg"
+components/admin/editor-ao-vivo.tsx:165:          : "rounded-lg border border-ink",
+components/admin/editor-ao-vivo.tsx:170:      <div ref={conteudo} inert className="select-none overflow-hidden rounded-[inherit]">
+components/admin/editor-ao-vivo.tsx:277:        className="pointer-events-none absolute inset-0 rounded-[inherit] outline-2 -outline-offset-2 outline-transparent outline-dashed transition-[outline-color] duration-150 ease-[var(--ease-suave)] group-hover:outline-ink/50 group-has-[:focus-visible]:outline-ink motion-reduce:transition-none"
+components/admin/editor-ao-vivo.tsx:312:          className="pointer-events-auto absolute left-1/2 top-full mt-2 flex w-[min(22rem,calc(100vw-2rem))] -translate-x-1/2 flex-col gap-3 rounded-lg border border-ink bg-paper p-4 shadow-md transition-[translate] duration-200 ease-[var(--ease-out)] starting:-translate-y-1 motion-reduce:transition-none"

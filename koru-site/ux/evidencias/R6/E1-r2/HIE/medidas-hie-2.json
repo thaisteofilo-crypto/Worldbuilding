@@ -1,0 +1,779 @@
+{
+ "data": "2026-11-24T19:56:16.631Z",
+ "rodada": "R6-2 (E1)",
+ "base": "http://localhost:3000",
+ "telas": {
+  "mundo-390": {
+   "rota": "/mundo",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Bíblia do Mundo",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Bíblia do Mundo",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Bíblia do Mundo",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    21,
+    18,
+    15
+   ],
+   "nTextosMain": 10,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 321,
+     "nGrupos": 3,
+     "minEntre": 96,
+     "maxDentro": 48,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Bíblia do Mundo · Korú",
+   "alturaPagina": 8986,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tComece por aqui",
+    "131\t40\tc\tBíblia do Mundo",
+    "197\t20\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "792\t15\tMF\tSumário",
+    "321\t18\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "427\t21b\tM\tFundamentos",
+    "466\t15\tM\tComeçar: Manifesto",
+    "526\t18\tM\tIntrodução · A Língua de Korú",
+    "574\t18\tM\tFísica · A Natureza do Akwu",
+    "666\t21b\tM\tO mundo e quem o habita",
+    "705\t18\tM\tGeografia · Ikwe e seus Lugares",
+    "753\t18\tM\tEcossistema · O Ciclo da Memória",
+    "801\t18\tM\tCriaturas · Os Seres de Korú"
+   ]
+  },
+  "biblia_parte-00-390": {
+   "rota": "/biblia/parte-00",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 3379,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tIntrodução · A Língua de Korú",
+    "792\t15\tMF\tSumário",
+    "271\t18\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "489\t18\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "509\t18b\tM\tAkwu",
+    "701\t28\tM\tO que Korú não é",
+    "788\t18b\tM\tNão é",
+    "788\t18b\tM\tPorque",
+    "788\t18b\tM\tPós-apocalíptico",
+    "815\t18\tM\tAs ruínas (Jobi-Koro) são consequência de uma ruptura interna do ciclo"
+   ]
+  },
+  "biblia_glossario-de-lugares-390": {
+   "rota": "/biblia/glossario-de-lugares",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Glossário de Lugares",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Lugares",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Lugares",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 50,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 13,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Lugares · Korú",
+   "alturaPagina": 30199,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tGlossário de Lugares",
+    "792\t15\tMF\tSumário",
+    "223\t18b\tM\tReferência rápida · Memorização · Cross-links",
+    "266\t18\tM\tComo usar: cada entrada tem (1) definição em uma linha para memorizaçã",
+    "268\t18b\tM\tComo usar:",
+    "478\t28\tM\tÍndice rápido",
+    "566\t18b\tM\tNome",
+    "566\t18b\tM\tTipo",
+    "566\t18b\tM\tLinha de memorização",
+    "566\t18b\tM\tAkwu",
+    "610\t18\tM\tCosmológico",
+    "684\t18b\tM\tA câmara que contém Korú, sem fora, sem exterior",
+    "761\t18b\tM\tBase de Orike",
+    "805\t18\tM\tPonto único"
+   ]
+  },
+  "biblia_parte-02-390": {
+   "rota": "/biblia/parte-02",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Geografia · Ikwe e seus Lugares",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "18px/b",
+    "18px",
+    "15px"
+   ],
+   "tamanhos": [
+    18,
+    15
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Geografia · Ikwe e seus Lugares · Korú",
+   "alturaPagina": 11602,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tGeografia · Ikwe e seus Lugares",
+    "792\t15\tMF\tSumário",
+    "273\t18b\tM\tTopologia geral",
+    "316\t18\tM\tKorú não tem horizonte externo, o Akwu é a câmara que contém tudo. Den",
+    "307\t18\tM\tAkwu",
+    "365\t18\tM\tIkwe",
+    "508\t15\tM\tAKWU (câmara fechada, teto luminoso) │ │ ← luz bruta: Oru (dourado) / "
+   ]
+  },
+  "biblia_parte-03-390": {
+   "rota": "/biblia/parte-03",
+   "largura": 390,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 390,
+   "VH": 844,
+   "h1": {
+    "txt": "Ecossistema · O Ciclo da Memória",
+    "fs": 40.0006,
+    "top": 131,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Ecossistema · O Ciclo da Memória",
+     "fs": 40.0006,
+     "top": 131,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Ecossistema · O Ciclo da Memória",
+    "fs": 40,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 131,
+    "left": 12,
+    "w": 366,
+    "h": 100,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "28px",
+    "18px",
+    "18px/b",
+    "15px"
+   ],
+   "tamanhos": [
+    28,
+    18,
+    15
+   ],
+   "nTextosMain": 19,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Ecossistema · O Ciclo da Memória · Korú",
+   "alturaPagina": 14466,
+   "textos": [
+    "12\t21\tcF\tKorú · início",
+    "94\t18\tc\tBíblia do Mundo",
+    "131\t40\tc\tEcossistema · O Ciclo da Memória",
+    "792\t15\tMF\tSumário",
+    "272\t28\tM\tOs Asas, os ciclos do Akwu",
+    "324\t18\tM\tAsa (Yoruba: o jeito que o mundo tem de ser), ciclos do teto interno d",
+    "326\t18b\tM\tAsa",
+    "343\t18\tM\tAkwu",
+    "401\t18\tM\tNgurui",
+    "401\t18\tM\tZoeji",
+    "498\t18b\tM\testados afetivos do mundo",
+    "570\t18\tM\tA física dos tipos de luz (Oru, Temu, Limiar) está documentada na Part",
+    "561\t18\tM\tOru",
+    "561\t18\tM\tTemu",
+    "737\t18b\tM\tAsa",
+    "737\t18b\tM\tEstado do teto",
+    "737\t18b\tM\tLuz dominante",
+    "737\t18b\tM\tNgurui",
+    "737\t18b\tM\tMwanga (Swahili: claridade)",
+    "739\t18b\tM\tMwanga",
+    "764\t18\tM\tDourado intenso",
+    "814\t18\tM\tOru pleno"
+   ]
+  },
+  "mundo-1440": {
+   "rota": "/mundo",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Bíblia do Mundo",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Bíblia do Mundo",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Bíblia do Mundo",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "24px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    24,
+    21,
+    16
+   ],
+   "nTextosMain": 9,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [
+    {
+     "cont": "div.leitura-module__YvI6LW__coluna.leitura-module__YvI6LW__corpo",
+     "top": 407,
+     "nGrupos": 3,
+     "minEntre": 128,
+     "maxDentro": 64,
+     "razao": 2,
+     "semRotulo": 0
+    }
+   ],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Bíblia do Mundo · Korú",
+   "alturaPagina": 8665,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tComece por aqui",
+    "171\t64\tc\tBíblia do Mundo",
+    "275\t24\tc\tComo Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e",
+    "847\t16\tMF\tSumário",
+    "407\t21\tM\tA Bíblia explica como Korú funciona. Leia na ordem: cada parte termina",
+    "538\t24b\tM\tFundamentos",
+    "585\t16\tM\tComeçar: Manifesto",
+    "645\t21\tM\tIntrodução · A Língua de Korú",
+    "693\t21\tM\tFísica · A Natureza do Akwu",
+    "801\t24b\tM\tO mundo e quem o habita",
+    "848\t21\tM\tGeografia · Ikwe e seus Lugares",
+    "896\t21\tM\tEcossistema · O Ciclo da Memória"
+   ]
+  },
+  "biblia_parte-00-1440": {
+   "rota": "/biblia/parte-00",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Introdução · A Língua de Korú",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Introdução · A Língua de Korú",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 7,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Introdução · A Língua de Korú · Korú",
+   "alturaPagina": 3069,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tIntrodução · A Língua de Korú",
+    "847\t16\tMF\tSumário",
+    "395\t21\tM\tKorú é um mundo cuja física é baseada em memória. Memória tem peso, fr",
+    "550\t21\tM\tNão é um planeta com ecologia. É uma câmara fechada, o Akwu, que suste",
+    "541\t21b\tM\tAkwu",
+    "780\t40\tM\tO que Korú não é",
+    "887\t21b\tM\tNão é",
+    "887\t21b\tM\tPorque"
+   ]
+  },
+  "biblia_glossario-de-lugares-1440": {
+   "rota": "/biblia/glossario-de-lugares",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Glossário de Lugares",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Glossário de Lugares",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Glossário de Lugares",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 80,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 14,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Glossário de Lugares · Korú",
+   "alturaPagina": 25818,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tGlossário de Lugares",
+    "847\t16\tMF\tSumário",
+    "318\t21b\tM\tReferência rápida · Memorização · Cross-links",
+    "369\t21\tM\tComo usar: cada entrada tem (1) definição em uma linha para memorizaçã",
+    "372\t21b\tM\tComo usar:",
+    "599\t40\tM\tÍndice rápido",
+    "706\t21b\tM\tNome",
+    "706\t21b\tM\tTipo",
+    "706\t21b\tM\tLinha de memorização",
+    "765\t21\tM\tAkwu",
+    "752\t21\tM\tCosmológico",
+    "767\t21b\tM\tA câmara que contém Korú, sem fora, sem exterior",
+    "853\t21\tM\tBase de Orike",
+    "841\t21\tM\tPonto único",
+    "855\t21b\tM\tO arquivo mais profundo que existe, pressão sem palavras"
+   ]
+  },
+  "biblia_parte-02-1440": {
+   "rota": "/biblia/parte-02",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Geografia · Ikwe e seus Lugares",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Geografia · Ikwe e seus Lugares",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "21px/b",
+    "21px",
+    "16px"
+   ],
+   "tamanhos": [
+    21,
+    16
+   ],
+   "nTextosMain": 6,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Geografia · Ikwe e seus Lugares · Korú",
+   "alturaPagina": 11301,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tGeografia · Ikwe e seus Lugares",
+    "847\t16\tMF\tSumário",
+    "398\t21b\tM\tTopologia geral",
+    "449\t21\tM\tKorú não tem horizonte externo, o Akwu é a câmara que contém tudo. Den",
+    "440\t21\tM\tAkwu",
+    "474\t21\tM\tIkwe",
+    "615\t16\tM\tAKWU (câmara fechada, teto luminoso) │ │ ← luz bruta: Oru (dourado) / "
+   ]
+  },
+  "biblia_parte-03-1440": {
+   "rota": "/biblia/parte-03",
+   "largura": 1440,
+   "status": 200,
+   "consoleErros": [],
+   "VW": 1440,
+   "VH": 900,
+   "h1": {
+    "txt": "Ecossistema · O Ciclo da Memória",
+    "fs": 64,
+    "top": 171,
+    "visivel": true
+   },
+   "h1s": [
+    {
+     "txt": "Ecossistema · O Ciclo da Memória",
+     "fs": 64,
+     "top": 171,
+     "visivel": true
+    }
+   ],
+   "focal": {
+    "tag": "h1",
+    "txt": "Ecossistema · O Ciclo da Memória",
+    "fs": 64,
+    "fw": 300,
+    "ff": "interTight",
+    "caps": false,
+    "cor": "rgb(42, 36, 32)",
+    "top": 171,
+    "left": 374,
+    "w": 693,
+    "h": 160,
+    "emMain": false,
+    "noCromo": true,
+    "fixo": false
+   },
+   "niveis": [
+    "40px",
+    "21px",
+    "21px/b",
+    "16px"
+   ],
+   "tamanhos": [
+    40,
+    21,
+    16
+   ],
+   "nTextosMain": 18,
+   "acimaDoH1": [],
+   "inversoes": [],
+   "nInversoes": 0,
+   "tabPos": 0,
+   "grupos": [],
+   "listas": [],
+   "genericos": [],
+   "titulo": "Ecossistema · O Ciclo da Memória · Korú",
+   "alturaPagina": 12916,
+   "textos": [
+    "12\t24\tcF\tKorú · início",
+    "26\t16\tcF\tEntrar",
+    "126\t21\tc\tBíblia do Mundo",
+    "171\t64\tc\tEcossistema · O Ciclo da Memória",
+    "847\t16\tMF\tSumário",
+    "396\t40\tM\tOs Asas, os ciclos do Akwu",
+    "471\t21\tM\tAsa (Yoruba: o jeito que o mundo tem de ser), ciclos do teto interno d",
+    "474\t21b\tM\tAsa",
+    "496\t21\tM\tAkwu",
+    "530\t21\tM\tNgurui",
+    "530\t21\tM\tZoeji",
+    "609\t21b\tM\testados afetivos do mundo",
+    "659\t21\tM\tA física dos tipos de luz (Oru, Temu, Limiar) está documentada na Part",
+    "650\t21\tM\tOru",
+    "650\t21\tM\tTemu",
+    "816\t21b\tM\tAsa",
+    "816\t21b\tM\tEstado do teto",
+    "816\t21b\tM\tLuz dominante",
+    "816\t21b\tM\tNgurui",
+    "816\t21b\tM\tBomi Veh",
+    "816\t21b\tM\tAzuri",
+    "816\t21b\tM\tNkosi-ha"
+   ]
+  }
+ }
+}

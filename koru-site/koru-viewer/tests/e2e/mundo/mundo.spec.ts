@@ -206,6 +206,7 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     const r = await resposta
     test.skip(r.status() !== 200, `o chat respondeu ${r.status()} neste servidor (sem IA nem modo offline)`)
     const { id } = (await r.json().catch(() => ({}))) as { id?: string }
+    test.skip(Boolean(id?.startsWith("offline-")), "modo offline: a pergunta é guardada, mas o mundo não responde (estado de silêncio)")
     await expect(page.getByText("só aparece nesta página depois que a autora aprovar")).toBeVisible()
 
     // Antes da aprovação: nem na lista, nem pela URL direta.
@@ -242,7 +243,7 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     expect(lista).not.toMatch(/Moderação/)
   })
 
-  test("sem resposta em 20 s, a espera vira erro com Tentar de novo", async ({ page }) => {
+  test("sem resposta em 15 s, a espera vira erro com Tentar de novo", async ({ page }) => {
     test.setTimeout(60_000)
     await page.clock.install()
     await page.route("**/api/koru-chat", () => {
@@ -252,9 +253,10 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     await page.waitForLoadState("networkidle")
     await page.getByLabel("Pergunte ao mundo").fill("De onde vem a luz?")
     await page.getByRole("button", { name: "Enviar" }).click()
-    await expect(page.getByText("O mundo está respondendo…")).toBeVisible()
-    await page.clock.runFor(20_500)
-    await expect(page.getByText("O mundo demorou demais para responder. Tente de novo.")).toBeVisible()
+    // Texto e tempo de components/perguntas/pergunte.tsx (TEMPO_LIMITE_MS = 15 s).
+    await expect(page.getByText("Procurando a resposta").first()).toBeVisible()
+    await page.clock.runFor(15_500)
+    await expect(page.getByText("A resposta demorou demais. Sua pergunta continua no campo.")).toBeVisible()
     await expect(page.getByRole("button", { name: "Tentar de novo" })).toBeVisible()
   })
 

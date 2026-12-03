@@ -1,0 +1,846 @@
+{
+ "data": "2026-11-24T19:05:03.792Z",
+ "rodada": "R6 revisor R4",
+ "reduce": [
+  {
+   "vp": 390,
+   "rota": "/",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": "sem trilho"
+  },
+  {
+   "vp": 390,
+   "rota": "/",
+   "acao": "Menu",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/",
+   "acao": "Conversar com a história",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "acao": "Sumário",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "acao": "Tamanho da letra e outras ações",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "acao": "termo",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/personagens/temiku",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/mundo",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/admin",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/leitoras",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/texto/livro/01",
+   "acao": "Opções",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": "sem trilho"
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "acao": "Menu",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [
+    {
+     "nome": "gatilho não visível"
+    }
+   ],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "acao": "Conversar com a história",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "acao": "Sumário",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "acao": "Tamanho da letra e outras ações",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "acao": "termo",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/personagens/temiku",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/mundo",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/leitoras",
+   "acao": null,
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/texto/livro/01",
+   "acao": "Opções",
+   "scrollBehavior": "auto",
+   "carga": [],
+   "abrir": [],
+   "carrossel": null
+  }
+ ],
+ "zoom": [
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/livro/01",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/contos/amara",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/biblia/parte-06",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/mundo",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/personagens/temiku",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/perguntas-ao-mundo",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/entrar",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.12
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/admin",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.12
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/admin/leitoras",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.12
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/admin/conexoes",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.12
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/admin/arquivo",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.12
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1440x900@200%",
+   "rota": "/admin/texto/livro/01",
+   "rolagemH": false,
+   "sw": 720,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 78,
+    "fracao": 0.3
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/livro/01",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/contos/amara",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/biblia/parte-06",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/mundo",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Sumário:visível",
+    "Tamanho da letra e outras ações:visível",
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/personagens/temiku",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/perguntas-ao-mundo",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 0,
+    "base": 0,
+    "fracao": 0
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/entrar",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.14
+   },
+   "ctrls": [
+    "Menu:visível"
+   ]
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/admin",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.14
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/admin/leitoras",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.14
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/admin/conexoes",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.14
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/admin/arquivo",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 0,
+    "fracao": 0.14
+   },
+   "ctrls": []
+  },
+  {
+   "zoom": "1280x800@200%",
+   "rota": "/admin/texto/livro/01",
+   "rolagemH": false,
+   "sw": 640,
+   "nFora": 0,
+   "fora": [],
+   "nCortado": 0,
+   "cortado": [],
+   "sobreFluxo": [],
+   "fixos": {
+    "topo": 56,
+    "base": 59,
+    "fracao": 0.29
+   },
+   "ctrls": []
+  }
+ ],
+ "cor": [
+  {
+   "vp": 390,
+   "rota": "/",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/livro/01",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/biblia/parte-08",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/biblia/glossario-de-lugares",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/mundo",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/admin",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/leitoras",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/conexoes",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 390,
+   "rota": "/admin/arquivo",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/livro/01",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/biblia/parte-08",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/biblia/glossario-de-lugares",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/mundo",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/leitoras",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/conexoes",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  },
+  {
+   "vp": 1440,
+   "rota": "/admin/arquivo",
+   "linksSoCor": [],
+   "nLinksSoCor": 0,
+   "estados": []
+  }
+ ]
+}
