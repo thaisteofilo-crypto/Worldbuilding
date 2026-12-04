@@ -41,7 +41,7 @@ export function Abas({
                 href={i.href}
                 aria-current={ativa ? "page" : undefined}
                 className={cn(
-                  "press inline-flex min-h-12 items-center gap-2 rounded-full text-ui",
+                  "press centro-otico inline-flex min-h-12 items-center gap-2 rounded-full text-ui",
                   encaixar ? "w-full justify-center px-2 sm:w-auto sm:px-4" : "px-4",
                   ativa ? "bg-mist-200 font-bold" : "hover:bg-mist-50"
                 )}
@@ -55,7 +55,7 @@ export function Abas({
                   i.titulo
                 )}
                 {i.contador ? (
-                  <span className="inline-flex min-w-6 items-center justify-center rounded-full border border-ink bg-paper px-1.5 text-ui font-bold">
+                  <span className="centro-otico inline-flex min-w-6 items-center justify-center rounded-full border border-ink bg-paper px-1.5 text-ui font-bold">
                     {i.contador}
                     <span className="sr-only"> esperando</span>
                   </span>

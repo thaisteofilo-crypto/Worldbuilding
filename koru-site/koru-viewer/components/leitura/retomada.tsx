@@ -278,7 +278,7 @@ export function Retomada({ slug }: { slug: string }) {
       data-saindo={aviso === "saindo" ? "" : undefined}
       className={cn(
         styles.aviso,
-        "pointer-events-none fixed left-1/2 top-[calc(var(--header-h)+env(safe-area-inset-top)+12px)] z-30 -translate-x-1/2 rounded-full bg-ink-soft px-4 py-2 font-sans text-ui text-paper shadow-pill"
+        "pointer-events-none fixed left-1/2 top-[calc(var(--header-h)+env(safe-area-inset-top)+12px)] z-30 -translate-x-1/2 rounded-full bg-ink-soft px-4 py-2 centro-otico font-sans text-ui text-paper shadow-pill"
       )}
     >
       Você parou aqui

@@ -344,7 +344,7 @@ function SlotBotao({
       )}
       <span aria-live="polite" className="contents">
         {estado.fase === "erro" && (
-          <span className="pointer-events-auto max-w-[32ch] rounded-full bg-paper px-3 py-1 text-center text-ui text-ink">
+          <span className="pointer-events-auto max-w-[32ch] text-balance rounded-lg bg-paper px-4 py-1.5 text-center text-ui text-ink">
             Não deu para enviar agora. A imagem de antes continua.
           </span>
         )}

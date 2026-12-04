@@ -35,7 +35,7 @@ const optionInputVariants = cva(
 )
 
 const optionBadgeVariants = cva(
-  "flex shrink-0 items-center justify-center rounded-full text-center font-sans text-caption font-semibold leading-none transition-[background-color,color] duration-150 ease-suave",
+  "centro-otico flex shrink-0 items-center justify-center rounded-full text-center font-sans text-caption font-semibold leading-none transition-[background-color,color] duration-150 ease-suave",
   {
     variants: {
       size: {
@@ -101,7 +101,7 @@ function OptionInput({
       >
         {option}
       </span>
-      <span data-slot="option-input-label" className="font-sans text-ui font-medium leading-[1.4]">
+      <span data-slot="option-input-label" className="centro-otico font-sans text-ui font-medium leading-[1.4]">
         {children}
       </span>
     </button>

@@ -36,7 +36,7 @@ import { cn } from "@/lib/utils"
 const buttonVariants = cva(
   [
     "press relative inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap",
-    "font-sans text-ui font-medium leading-none",
+    "centro-otico font-sans text-ui font-medium leading-none",
     "disabled:cursor-not-allowed aria-disabled:cursor-not-allowed aria-busy:cursor-progress",
     // asChild desabilitado (link): sem `:disabled`, o estado vem de data-disabled.
     "data-disabled:pointer-events-none",

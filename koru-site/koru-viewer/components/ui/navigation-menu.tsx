@@ -59,7 +59,7 @@ function NavigationMenuItem({ className, ...props }: React.ComponentProps<typeof
 /** Estilo do gatilho, reaproveitável em links de nível superior. */
 const navigationMenuTriggerStyle = cva(
   [
-    "press group inline-flex min-h-11 w-max items-center justify-center rounded-full bg-paper px-4 font-sans text-ui font-medium text-ink",
+    "press centro-otico group inline-flex min-h-11 w-max items-center justify-center rounded-full bg-paper px-4 font-sans text-ui font-medium text-ink",
     "hover:bg-mist-100 focus:bg-mist-100 data-[state=open]:bg-mist-200 data-[active=true]:bg-mist-200",
     "disabled:pointer-events-none disabled:border disabled:border-dashed disabled:border-ink-muted disabled:text-ink-muted",
   ].join(" ")
@@ -125,7 +125,7 @@ function NavigationMenuLink({ className, ...props }: React.ComponentProps<typeof
     <NavigationMenuPrimitive.Link
       data-slot="navigation-menu-link"
       className={cn(
-        "flex min-h-11 flex-col gap-1 rounded-full px-4 py-2 font-sans text-ui text-ink transition-colors",
+        "flex min-h-11 flex-col justify-center gap-1 rounded-full px-4 py-2 font-sans text-ui text-ink transition-colors",
         "hover:bg-mist-50 focus:bg-mist-50 data-[active=true]:bg-mist-100 data-[active=true]:hover:bg-mist-50",
         "[&_svg:not([class*='text-'])]:text-ink-muted [&_svg:not([class*='size-'])]:size-5",
         className

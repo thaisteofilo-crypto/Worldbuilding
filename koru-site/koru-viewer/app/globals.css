@@ -816,8 +816,6 @@
 /* ─── Legado em uso pelas telas da onda 1 (a P8 remove o que sobrar) ─── */
 .koru-table-scroll {
   overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-ink) transparent;
 }
 .koru-table-scroll table {
   min-width: 720px;
@@ -867,5 +865,36 @@
     [data-slot="skeleton-container"] {
       display: none !important;
     }
+  }
+}
+
+/* ─── Centro óptico do rótulo em pílula (QA 2026-12-04) ───
+   A Hanken Grotesk centraliza pela altura das maiúsculas (ascendente 1000,
+   descendente 303, cap 697: o meio da caixa cai no meio do cap, o mesmo que
+   `text-box: trim-both cap alphabetic` daria). O corpo das minúsculas
+   (x 493) fica 0,05em abaixo do centro, e o rótulo parece baixo. A conta
+   leva o rótulo ao meio entre o centro do cap e o do x: sobe 0,025em
+   (padding-bottom de 0,05em numa caixa de altura fixa com itens centrados).
+   Ícones (svg) voltam 0,025em para baixo e ficam no centro geométrico.
+   Uso: só em pílula de altura fixa com rótulo de uma linha. */
+@utility centro-otico {
+  padding-bottom: 0.05em;
+
+  & > svg {
+    translate: 0 0.025em;
+  }
+}
+
+/* ─── Sem barra de rolagem dentro da página (pedido da autora, 2026-12-04) ───
+   Listas, menus, painéis, tabelas e trilhos continuam rolando (roda, toque,
+   teclado e arraste), só sem a barra nativa do sistema. A rolagem da página
+   (html/body) fica como está. Em @layer base para um componente poder
+   pedir a barra de volta com uma classe, se um dia precisar. */
+@layer base {
+  body * {
+    scrollbar-width: none;
+  }
+  body *::-webkit-scrollbar {
+    display: none;
   }
 }

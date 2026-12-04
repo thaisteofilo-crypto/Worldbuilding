@@ -79,13 +79,13 @@ export function Toaster() {
           unstyled: true,
           classNames: {
             toast:
-              "flex w-full items-center gap-3 rounded-full bg-ink-soft px-5 py-3 font-sans text-ui text-paper shadow-sheet",
+              "flex w-full items-center gap-3 rounded-lg bg-ink-soft px-5 py-3 font-sans text-ui text-paper shadow-sheet",
             title: "font-medium text-pretty",
             description: "text-paper",
             actionButton:
-              "press ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
+              "press centro-otico ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
             cancelButton:
-              "press inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline hover:bg-paper hover:text-ink focus-visible:outline-paper",
+              "press centro-otico inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline hover:bg-paper hover:text-ink focus-visible:outline-paper",
             closeButton:
               "press inline-flex size-11 items-center justify-center rounded-full text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
           },

@@ -27,7 +27,7 @@ export function SiteFooter() {
             href={INSTAGRAM}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center rounded-full border border-paper px-4 text-ui"
+            className="centro-otico inline-flex min-h-11 items-center rounded-full border border-paper px-4 text-ui"
           >
             Instagram
             <span className="sr-only"> (abre em nova aba)</span>

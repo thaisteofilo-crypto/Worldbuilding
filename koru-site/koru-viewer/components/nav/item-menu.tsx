@@ -27,7 +27,7 @@ export function ItemMenu({
       href={href}
       aria-current={ativo ? "page" : undefined}
       className={cn(
-        "group relative isolate inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-nav",
+        "centro-otico group relative isolate inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-nav",
         ativo &&
           "font-bold before:absolute before:inset-x-[-8px] before:inset-y-[6px] before:-z-10 before:rounded-full before:border before:border-ink before:bg-mist-100",
         className

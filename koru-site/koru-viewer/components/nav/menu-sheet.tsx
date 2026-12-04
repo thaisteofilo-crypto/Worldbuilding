@@ -143,7 +143,7 @@ export function MenuSheet({ trigger, abertoInicial = false, portas = PORTAS_PADR
                           aria-current={ativo ? "page" : undefined}
                           onClick={() => mudar(false)}
                           className={cn(
-                            "press inline-flex min-h-11 items-center rounded-full pl-8 pr-3 text-nav-sheet",
+                            "press centro-otico inline-flex min-h-11 items-center rounded-full pl-8 pr-3 text-nav-sheet",
                             ativo && "font-bold"
                           )}
                         >

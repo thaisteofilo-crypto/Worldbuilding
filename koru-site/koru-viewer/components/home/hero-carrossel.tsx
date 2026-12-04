@@ -285,12 +285,12 @@ function Slide({
   montarImagem: boolean
 }) {
   return (
-    <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper lg:min-h-[485px] lg:flex-row">
-      <div className="flex flex-col items-start justify-center p-6 md:p-10 lg:w-1/2 lg:p-12 [@media(max-height:600px)]:p-5">
+    <div className="relative flex flex-col overflow-hidden rounded-md border border-mist-200 bg-paper @[59.5rem]:min-h-[485px] @[59.5rem]:flex-row">
+      <div className="flex flex-col items-start justify-center p-6 @[45.5rem]:p-10 @[59.5rem]:w-1/2 @[59.5rem]:p-12 [@media(max-height:600px)]:p-5">
         <p className="font-sans text-caption">{slide.rotulo}</p>
         <h2 className="mt-3 text-balance break-words font-display text-leitura-titulo font-light hyphens-auto [@media(max-height:600px)]:mt-1">{slide.titulo}</h2>
         <p className="mt-4 max-w-[34ch] text-pretty font-serif text-obra [@media(max-height:600px)]:mt-2">{slide.descricao}</p>
-        <div className="mt-6 flex flex-wrap items-center justify-start gap-3 md:mt-7 [@media(max-height:600px)]:mt-4">
+        <div className="mt-6 flex flex-wrap items-center justify-start gap-3 @[45.5rem]:mt-7 [@media(max-height:600px)]:mt-4">
           {slide.continuar ? (
             <Continuar padrao={slide.continuar} secundario={!daVez} />
           ) : (
@@ -313,7 +313,7 @@ function Slide({
         data-slot="ilustracao"
         data-nome={prioridade ? "inicio" : undefined}
         aria-hidden={slide.ilustracaoDescrita ? undefined : true}
-        className="relative aspect-[1.8] w-full bg-mist-100 lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-1/2"
+        className="relative aspect-[1.8] w-full bg-mist-100 @[59.5rem]:absolute @[59.5rem]:inset-y-0 @[59.5rem]:right-0 @[59.5rem]:aspect-auto @[59.5rem]:w-1/2"
       >
         {montarImagem && slide.ilustracao}
       </div>
