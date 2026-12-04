@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import { CheckCircleIcon, InfoIcon, WarningCircleIcon, WarningIcon } from "@phosphor-icons/react"
 import { Spinner } from "@/components/ui/spinner"
 import { Toaster as Sonner, toast as sonnerToast, type ExternalToast } from "sonner"
 
@@ -20,6 +21,10 @@ import { Toaster as Sonner, toast as sonnerToast, type ExternalToast } from "son
  * Estrutura do Toaster do @overlens/legacy-components (ícone de
  * "carregando" próprio, no lugar do giro do Sonner): o Spinner do Korú, que
  * respeita reduced-motion. Mudo (aria-hidden): o aviso já é o live region.
+ * Ícone por tipo (Phosphor, 20px, cor papel, mudos): sucesso CheckCircle,
+ * erro WarningCircle, aviso (neutro, como "Desfeito.") Info; Warning fica
+ * para o tipo warning do Sonner. A cor não muda por tipo:
+ * destaque sobre ink-soft não teria contraste, então o ícone é que diferencia.
  *
  * Hover dos botões inverte (papel com tinta): ink-soft e ink têm o mesmo
  * valor, então escurecer não daria retorno.
@@ -63,13 +68,19 @@ export function Toaster() {
         offset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
         mobileOffset={{ bottom: "calc(18px + env(safe-area-inset-bottom) + var(--player-h))" }}
         containerAriaLabel="Avisos"
-        icons={{ loading: <Spinner role={undefined} aria-label={undefined} aria-hidden="true" /> }}
+        icons={{
+          loading: <Spinner role={undefined} aria-label={undefined} aria-hidden="true" />,
+          success: <CheckCircleIcon aria-hidden="true" className="size-5 shrink-0" />,
+          error: <WarningCircleIcon aria-hidden="true" className="size-5 shrink-0" />,
+          warning: <WarningIcon aria-hidden="true" className="size-5 shrink-0" />,
+          info: <InfoIcon aria-hidden="true" className="size-5 shrink-0" />,
+        }}
         toastOptions={{
           unstyled: true,
           classNames: {
             toast:
               "flex w-full items-center gap-3 rounded-full bg-ink-soft px-5 py-3 font-sans text-ui text-paper shadow-sheet",
-            title: "font-medium",
+            title: "font-medium text-pretty",
             description: "text-paper",
             actionButton:
               "press ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
@@ -91,9 +102,12 @@ type OpcoesToast = Omit<ExternalToast, "action"> & {
   tentarDeNovo?: () => void
 }
 
-function mostrar(mensagem: string, { desfazer, tentarDeNovo, ...opcoes }: OpcoesToast = {}) {
+type Tipo = "success" | "error" | "info"
+
+function mostrar(tipo: Tipo, mensagem: string, { desfazer, tentarDeNovo, ...opcoes }: OpcoesToast = {}) {
+  const emitir = sonnerToast[tipo]
   const acao = desfazer ?? tentarDeNovo
-  if (!acao) return sonnerToast(mensagem, opcoes)
+  if (!acao) return emitir(mensagem, opcoes)
 
   const id = String(opcoes.id ?? `a${++proximoId}`)
   const completas: ExternalToast = {
@@ -111,17 +125,17 @@ function mostrar(mensagem: string, { desfazer, tentarDeNovo, ...opcoes }: Opcoes
     },
   }
   comAcao.set(id, { mensagem, opcoes: completas })
-  return sonnerToast(mensagem, completas)
+  return emitir(mensagem, completas)
 }
 
 /** API de avisos em português. Mensagens curtas, sem código de erro. */
 export const toast = {
   /** Confirmação curta ("Publicado."). */
-  sucesso: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
+  sucesso: (mensagem: string, opcoes?: OpcoesToast) => mostrar("success", mensagem, opcoes),
   /** Erro com 1 ação de correção na própria frase ("Não deu para salvar. Tente de novo."). */
-  erro: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
+  erro: (mensagem: string, opcoes?: OpcoesToast) => mostrar("error", mensagem, opcoes),
   /** Aviso neutro. */
-  aviso: (mensagem: string, opcoes?: OpcoesToast) => mostrar(mensagem, opcoes),
+  aviso: (mensagem: string, opcoes?: OpcoesToast) => mostrar("info", mensagem, opcoes),
   /** Acompanha uma Promise: "carregando" na hora, depois sucesso ou erro. */
   promessa: <T,>(
     promessa: Promise<T>,

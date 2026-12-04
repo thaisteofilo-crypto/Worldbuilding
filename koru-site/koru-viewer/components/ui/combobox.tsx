@@ -479,7 +479,7 @@ function ComboboxChip({
           tabIndex={-1}
           onMouseDown={(e) => e.preventDefault()}
           onClick={() => toggle(value)}
-          className="relative inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-full hover:bg-mist-200 disabled:cursor-not-allowed before:absolute before:left-1/2 before:top-1/2 before:size-11 before:-translate-x-1/2 before:-translate-y-1/2 before:content-['']"
+          className="relative inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors duration-fast ease-suave hover:bg-mist-200 disabled:cursor-not-allowed before:absolute before:left-1/2 before:top-1/2 before:size-11 before:-translate-x-1/2 before:-translate-y-1/2 before:content-['']"
         >
           <XIcon aria-hidden="true" weight="bold" className="pointer-events-none size-3.5" />
         </button>

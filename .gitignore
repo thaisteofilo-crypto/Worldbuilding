@@ -35,3 +35,6 @@ npm-debug.log*
 *.docx
 koru-completo-extracted.txt
 .claude/worktrees/
+
+# traces do Playwright (mídia pesada, fora do git)
+trace.zip

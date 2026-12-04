@@ -3,6 +3,7 @@
 import * as React from "react"
 import { Drawer as DrawerPrimitive } from "vaul"
 
+import { useInertBackground } from "@/components/ui/use-inert-background"
 import { cn } from "@/lib/utils"
 
 /*
@@ -17,8 +18,8 @@ import { cn } from "@/lib/utils"
  * é pelo transition do Vaul, sem animate-in/out. Vaul exige DrawerTitle
  * (pode ser sr-only). Itens de menu têm 44px de altura e são pílula
  * (A11Y-01); item desabilitado usa fio tracejado, sem opacity (IDV-03).
- * Limite: não usa useInertBackground; o Vaul/Radix já esconde o fundo com
- * aria-hidden, e o `inert` do Sheet/Dialog fica só neles.
+ * Fundo `inert` enquanto aberta (useInertBackground, A11Y-05), como Dialog
+ * e Sheet: além do aria-hidden do Vaul, fecha clique e busca no fundo.
  */
 
 function Drawer(props: React.ComponentProps<typeof DrawerPrimitive.Root>) {
@@ -48,10 +49,12 @@ function DrawerOverlay({ className, ...props }: React.ComponentProps<typeof Draw
 }
 
 function DrawerContent({ className, children, ...props }: React.ComponentProps<typeof DrawerPrimitive.Content>) {
+  const ref = useInertBackground<HTMLDivElement>()
   return (
     <DrawerPortal>
       <DrawerOverlay />
       <DrawerPrimitive.Content
+        ref={ref}
         data-slot="drawer-content"
         className={cn(
           "group/drawer-content fixed z-50 flex h-auto flex-col bg-paper text-ink shadow-sheet",
