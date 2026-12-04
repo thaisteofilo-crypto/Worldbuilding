@@ -62,7 +62,7 @@ export function BotaoPlay({ grande = false, className }: { grande?: boolean; cla
       ) : tocando ? (
         <PauseIcon aria-hidden="true" className="size-5" />
       ) : (
-        <PlayIcon aria-hidden="true" className="ml-0.5 size-5" />
+        <PlayIcon aria-hidden="true" className="size-5" />
       )}
     </Button>
   )
