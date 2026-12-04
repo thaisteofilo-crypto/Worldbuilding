@@ -17,15 +17,16 @@
  * vazia mostra até 3 sugestões em pílulas; `persistir` guarda a conversa no
  * sessionStorage para ela seguir a leitora entre as páginas da aba.
  *
- * R6 (UI-02, TIP-01): botões são o Button de components/ui (secundaria
- * compacto para Mover, Voltar ao canto e as sugestões; segmentado em
- * círculo para enviar), o campo é o Input, e os títulos usam o token de
- * rótulo (text-leitura-rotulo), como os outros sheets.
+ * R6 (UI-02, TIP-01): sugestões são o Button secundaria compacto; enviar é
+ * o primaria em círculo; Mover e Voltar ao canto são ícones de 44px ao lado
+ * do fechar. O campo é o Input, e os títulos usam o token de rótulo
+ * (text-leitura-rotulo), como os outros sheets. A pergunta vai em balão à
+ * direita; a conversa assenta junto do campo.
  */
 
 import * as React from "react"
 import { Dialog as DialogPrimitive } from "radix-ui"
-import { ArrowsOutCardinalIcon, ChatCircleTextIcon, PaperPlaneRightIcon, XIcon } from "@phosphor-icons/react"
+import { ArrowLineDownRightIcon, ArrowsOutCardinalIcon, ChatCircleTextIcon, PaperPlaneRightIcon, XIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { FloatingButton } from "@/components/ui/floating-button"
@@ -203,6 +204,7 @@ export function ChatLeitura({
   const [aviso, setAviso] = React.useState<string | null>(null)
   const trecho = React.useRef("")
   const fim = React.useRef<HTMLDivElement>(null)
+  const campo = React.useRef<HTMLInputElement>(null)
 
   function aoMudar(v: boolean) {
     if (v && !global) trecho.current = capturarTrecho()
@@ -296,7 +298,7 @@ export function ChatLeitura({
   const titulos = global ? (
     <>
       <SheetTitle className="text-leitura-rotulo">{TITULO_GLOBAL}</SheetTitle>
-      <SheetDescription>{descricao}</SheetDescription>
+      <SheetDescription className="text-balance">{descricao}</SheetDescription>
     </>
   ) : (
     <>
@@ -305,34 +307,40 @@ export function ChatLeitura({
     </>
   )
 
-  // Mover e Voltar ao canto: a alternativa de teclado ao arrasto.
-  const ferramentas = (janelaLarga || voltarAoCanto) && (
-    <div className="flex flex-wrap gap-2 pt-2" data-nao-arrasta="">
-      {janelaLarga && (
-        <Button variant="segmentado" size="compacto" aria-pressed={movendo} onClick={() => setMovendo((v) => !v)}>
-          <ArrowsOutCardinalIcon aria-hidden="true" className="size-4" />
-          Mover
-        </Button>
-      )}
-      {voltarAoCanto && (
-        <Button
-          variant="secundaria"
-          size="compacto"
-          onClick={() => {
-            janela.resetar()
-            aoVoltarAoCanto?.()
-            setMovendo(false)
-          }}
-        >
-          Voltar ao canto
-        </Button>
-      )}
-      {movendo && (
-        <p className="basis-full font-sans text-ui" aria-live="polite">
-          Use as setas para mover. Enter ou Esc termina.
-        </p>
-      )}
-    </div>
+  // Mover e Voltar ao canto: ícones discretos ao lado do fechar (alternativa de teclado ao arrasto).
+  const iconeCabecalho =
+    "press inline-flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full text-ink hover:bg-mist-100 aria-pressed:bg-mist-200"
+  const botaoMover = janelaLarga && (
+    <button
+      type="button"
+      aria-pressed={movendo}
+      aria-label="Mover a janela"
+      title="Mover a janela"
+      onClick={() => setMovendo((v) => !v)}
+      className={iconeCabecalho}
+    >
+      <ArrowsOutCardinalIcon aria-hidden="true" className="size-5" />
+    </button>
+  )
+  const botaoVoltar = voltarAoCanto && (
+    <button
+      type="button"
+      aria-label="Voltar ao canto"
+      title="Voltar ao canto"
+      onClick={() => {
+        janela.resetar()
+        aoVoltarAoCanto?.()
+        setMovendo(false)
+      }}
+      className={iconeCabecalho}
+    >
+      <ArrowLineDownRightIcon aria-hidden="true" className="size-5" />
+    </button>
+  )
+  const avisoMover = janelaLarga && (
+    <p aria-live="polite" className={movendo ? "px-[18px] pt-2 font-sans text-ui" : "sr-only"}>
+      {movendo ? "Use as setas para mover. Enter ou Esc termina." : ""}
+    </p>
   )
 
   const conteudo = (
@@ -341,8 +349,10 @@ export function ChatLeitura({
             role="log"
             aria-live="polite"
             aria-label="Conversa"
-            className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-[18px] py-3"
+            className="flex min-h-0 flex-1 flex-col overflow-y-auto px-[18px] py-4"
           >
+            {/* mt-auto: a conversa assenta junto do campo, como num chat; a rolagem segue normal. */}
+            <div className="mt-auto flex flex-col gap-4">
             {conversa.length === 0 && !global && (
               <p className="font-serif text-read">
                 Pergunte sobre o que está lendo. Se você selecionar um trecho antes de abrir, a conversa parte dele.
@@ -367,7 +377,11 @@ export function ChatLeitura({
             )}
             {conversa.map((m, i) =>
               m.role === "user" ? (
-                <p key={i} className="font-serif text-obra font-medium">
+                <p
+                  key={i}
+                  data-slot="pergunta-chat"
+                  className="max-w-[85%] self-end whitespace-pre-wrap break-words rounded-lg bg-mist-100 px-4 py-2.5 font-sans text-ui"
+                >
                   {m.content}
                 </p>
               ) : (
@@ -393,6 +407,7 @@ export function ChatLeitura({
                 <Reticencias />
               </p>
             )}
+            </div>
             <div ref={fim} />
           </div>
           <form
@@ -400,7 +415,7 @@ export function ChatLeitura({
               e.preventDefault()
               void enviar(texto)
             }}
-            className="flex flex-col gap-2 border-t border-mist-200 px-[18px] pb-1 pt-3">
+            className="flex flex-col gap-2 border-t border-mist-200 px-[18px] pb-3 pt-3">
             {aviso && (
               <p role="alert" className="font-sans text-ui">
                 {aviso}
@@ -408,6 +423,7 @@ export function ChatLeitura({
             )}
             <div className="flex gap-2">
               <Input
+                ref={campo}
                 value={texto}
                 onChange={(e) => setTexto(e.target.value)}
                 aria-label="Sua pergunta"
@@ -420,11 +436,11 @@ export function ChatLeitura({
               />
               <Button
                 type="submit"
-                variant="segmentado"
+                variant="primaria"
                 size="icone"
                 disabled={enviando || !texto.trim()}
                 aria-label="Enviar pergunta"
-                className="size-12"
+                className="size-12 disabled:border-solid disabled:border-mist-200 disabled:text-ink/40"
               >
                 <PaperPlaneRightIcon aria-hidden="true" className="size-5" />
               </Button>
@@ -465,15 +481,20 @@ export function ChatLeitura({
             style={janela.estilo}
             onKeyDown={teclasDeMover}
             onCloseAutoFocus={devolverFoco}
+            onOpenAutoFocus={(e) => {
+              // Abre pronto para digitar (antes o foco caía em "Mover").
+              e.preventDefault()
+              campo.current?.focus()
+            }}
             onEscapeKeyDown={(e) => {
               if (!movendo) return
               e.preventDefault()
               setMovendo(false)
             }}
             className={cn(
-              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-lg border border-ink bg-paper text-ink shadow-sheet",
+              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-lg border border-ink bg-paper text-ink shadow-sheet focus-visible:outline-none",
               "right-[max(18px,env(safe-area-inset-right))] bottom-[calc(18px+env(safe-area-inset-bottom)+var(--player-h))]",
-              "h-[min(36rem,calc(100dvh-36px-env(safe-area-inset-top)-env(safe-area-inset-bottom)-var(--player-h)))] w-[min(26rem,calc(100vw-36px))]"
+              "h-[min(32rem,calc(100dvh-36px-env(safe-area-inset-top)-env(safe-area-inset-bottom)-var(--player-h)))] w-[min(26rem,calc(100vw-36px))]"
             )}
           >
             <div
@@ -481,20 +502,21 @@ export function ChatLeitura({
               {...janela.alca}
               onClickCapture={janela.onClickCapture}
               className={cn(
-                "relative flex touch-none select-none flex-col gap-1 px-[18px] pb-3 pr-16 pt-5",
+                "flex touch-none select-none items-start gap-1 border-b border-mist-200 py-2.5 pl-[18px] pr-2",
                 janela.arrastando ? "cursor-grabbing" : "cursor-grab"
               )}
             >
-              {titulos}
-              {ferramentas}
-              <DialogPrimitive.Close
-                data-nao-arrasta=""
-                className="press absolute right-2.5 top-2.5 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink hover:bg-mist-100"
-              >
-                <XIcon aria-hidden="true" className="size-5" />
-                <span className="sr-only">Fechar a conversa</span>
-              </DialogPrimitive.Close>
+              <div className="flex min-w-0 flex-1 flex-col gap-1 pt-2.5 pb-1">{titulos}</div>
+              <div className="flex shrink-0 items-center" data-nao-arrasta="">
+                {botaoMover}
+                {botaoVoltar}
+                <DialogPrimitive.Close className={iconeCabecalho}>
+                  <XIcon aria-hidden="true" className="size-5" />
+                  <span className="sr-only">Fechar a conversa</span>
+                </DialogPrimitive.Close>
+              </div>
             </div>
+            {avisoMover}
             {conteudo}
           </DialogPrimitive.Content>
         </DialogPrimitive.Portal>
@@ -502,13 +524,14 @@ export function ChatLeitura({
         <SheetContent
           side="bottom"
           rotuloFechar="Fechar a conversa"
-          className="h-[80dvh] gap-0 p-0"
+          className="h-[min(80dvh,36rem)] gap-0 p-0"
           onCloseAutoFocus={devolverFoco}
         >
-          <SheetHeader className="pb-3">
+          <SheetHeader className={cn("border-b border-mist-200 pb-3", botaoVoltar && "pr-28")}>
             {titulos}
-            {ferramentas}
           </SheetHeader>
+          {/* Ao lado do fechar do sheet (right-2.5 top-2.5). */}
+          {botaoVoltar && <div className="absolute right-14 top-2.5">{botaoVoltar}</div>}
           {conteudo}
         </SheetContent>
       )}
