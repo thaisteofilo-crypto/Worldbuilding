@@ -7,6 +7,7 @@ import { createClient } from "@/lib/supabase/server"
 import { getImagem } from "@/lib/data/images"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { Imagem } from "@/components/ui/imagem"
+import { cn } from "@/lib/utils"
 import { EntrarForm } from "./entrar-form"
 import { ContaPainel } from "./conta-painel"
 
@@ -83,28 +84,32 @@ export default async function EntrarPage({
       >
         Pular para o conteúdo
       </a>
-      {/* Fundo: a mesma imagem, ampliada e desfocada (decorativa). */}
+      {/* Fundo: o grafismo, sempre (decorativo). A ilustração da autora
+          entra só no cartão. Desfoque leve e colunas mais finas: o gerador
+          faz 4 a 7 colunas por desenho, então o fundo repete o desenho lado a
+          lado (espelhado a cada cópia) em vez de mexer no gerador, que serve
+          o site inteiro (pedido da autora, 2026-12-04). */}
       <div
         aria-hidden
         className="fixed inset-0 -z-10 overflow-hidden bg-mist-100"
       >
-        <div className="absolute -inset-16 blur-2xl">
-          {imagem ? (
-            <Imagem
-              src={imagem.url}
-              alt=""
-              fill
-              sizes="100vw"
-              className="object-cover"
-              priority
-            />
-          ) : (
-            <GrafismoDoppler
-              chave={GRAFISMO}
-              ajuste="cobrir"
-              proporcao={{ base: 0.5, lg: 1.8 }}
-            />
-          )}
+        <div className="absolute -inset-6 flex blur-md">
+          {[0, 1, 2, 3].map((i) => (
+            <div
+              key={i}
+              className={cn(
+                "relative h-full flex-1",
+                i % 2 === 1 && "-scale-x-100",
+                i > 1 && "max-lg:hidden",
+              )}
+            >
+              <GrafismoDoppler
+                chave={GRAFISMO}
+                ajuste="cobrir"
+                proporcao={0.5}
+              />
+            </div>
+          ))}
         </div>
       </div>
 
