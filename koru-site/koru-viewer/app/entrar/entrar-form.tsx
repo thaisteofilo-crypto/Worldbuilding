@@ -36,6 +36,13 @@ function validarSenha(criar: boolean) {
   }
 }
 
+/*
+ * Campos no desenho da referência de /entrar (2026-12-04): preenchidos em
+ * areia, sem fio, cantos de 12px. O rótulo segue no leitor de tela (sr-only)
+ * e aparece como placeholder; erro e foco seguem os estados do Input.
+ */
+const CAMPO = "rounded-md border-transparent bg-mist-100"
+
 export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
   const [erro, setErro] = React.useState<string | null>(erroInicial)
   const [enviando, setEnviando] = React.useState(false)
@@ -91,15 +98,15 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
 
   return (
     <div className="mt-8 flex flex-col">
-      <form noValidate onSubmit={enviar} className="flex flex-col gap-5">
+      <form noValidate onSubmit={enviar} className="flex flex-col gap-3">
         {criar && (
-          <div className="flex flex-col gap-2">
-            <Label htmlFor="nome">Como podemos te chamar</Label>
-            <Input id="nome" name="nome" type="text" autoComplete="name" />
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="nome" className="sr-only">Como podemos te chamar</Label>
+            <Input id="nome" name="nome" type="text" autoComplete="name" placeholder="Como podemos te chamar" className={CAMPO} />
           </div>
         )}
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="email">E-mail</Label>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="email" className="sr-only">E-mail</Label>
           <Input
             id="email"
             name="email"
@@ -108,19 +115,23 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
             autoComplete="email"
             autoCapitalize="none"
             spellCheck={false}
+            placeholder="E-mail"
+            className={CAMPO}
             required
             erro={errosCampo.email}
             validar={validarEmail}
             onChange={() => errosCampo.email && setErrosCampo((s) => ({ ...s, email: null }))}
           />
         </div>
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="senha">Senha</Label>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="senha" className="sr-only">Senha</Label>
           <Input
             id="senha"
             name="senha"
             type="password"
             autoComplete={criar ? "new-password" : "current-password"}
+            placeholder="Senha"
+            className={CAMPO}
             required
             minLength={criar ? 8 : undefined}
             erro={errosCampo.senha}
@@ -135,7 +146,7 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
           </p>
         )}
 
-        <Button type="submit" className="w-full" carregando={enviando}>
+        <Button type="submit" className="mt-2 w-full" carregando={enviando}>
           {criar ? "Criar conta" : "Entrar"}
         </Button>
       </form>
@@ -144,15 +155,21 @@ export function EntrarForm({ criar, destino, erroInicial }: EntrarFormProps) {
         <a href={`/api/auth/google${sufixoSimples}`}>Continuar com Google</a>
       </Button>
 
-      <p className="mt-6 text-ui">
+      <p className="mt-5 flex flex-wrap items-center gap-x-1.5 text-ui">
         {criar ? (
-          <Link href={`/entrar${sufixoSimples}`} className="inline-flex min-h-11 items-center underline underline-offset-4">
-            Já tenho conta
-          </Link>
+          <>
+            Já tem conta?
+            <Link href={`/entrar${sufixoSimples}`} className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
+              Entrar
+            </Link>
+          </>
         ) : (
-          <Link href={`/entrar?criar=1${sufixo}`} className="inline-flex min-h-11 items-center underline underline-offset-4">
-            Criar conta
-          </Link>
+          <>
+            Ainda não tem conta?
+            <Link href={`/entrar?criar=1${sufixo}`} className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
+              Criar conta
+            </Link>
+          </>
         )}
       </p>
     </div>
