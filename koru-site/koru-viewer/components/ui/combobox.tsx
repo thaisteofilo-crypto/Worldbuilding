@@ -464,7 +464,7 @@ function ComboboxChip({
     <span
       data-slot="combobox-chip"
       className={cn(
-        "centro-otico inline-flex h-8 items-center gap-1 whitespace-nowrap rounded-full border border-ink bg-mist-100 pl-3 pr-1 font-sans text-caption font-medium text-ink",
+        "inline-flex h-8 items-center gap-1 whitespace-nowrap rounded-full border border-ink bg-mist-100 pl-3 pr-1 font-sans text-caption font-medium text-ink",
         className
       )}
       {...props}

@@ -155,7 +155,7 @@ function UploadSummary({
       className={cn("flex flex-col gap-2", className)}
       {...props}
     >
-      <CollapsiblePrimitive.Trigger className="press centro-otico inline-flex min-h-11 w-fit cursor-pointer items-center gap-2 rounded-full px-3 font-sans text-ui font-medium text-ink-muted transition-colors duration-fast ease-suave hover:bg-mist-50 hover:text-ink">
+      <CollapsiblePrimitive.Trigger className="press inline-flex min-h-11 w-fit cursor-pointer items-center gap-2 rounded-full px-3 font-sans text-ui font-medium text-ink-muted transition-colors duration-fast ease-suave hover:bg-mist-50 hover:text-ink">
         <FolderOpenIcon aria-hidden="true" className="size-5 shrink-0" />
         <span>Ver todos (+{count})</span>
       </CollapsiblePrimitive.Trigger>

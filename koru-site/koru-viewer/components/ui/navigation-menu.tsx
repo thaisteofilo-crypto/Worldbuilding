@@ -59,7 +59,7 @@ function NavigationMenuItem({ className, ...props }: React.ComponentProps<typeof
 /** Estilo do gatilho, reaproveitável em links de nível superior. */
 const navigationMenuTriggerStyle = cva(
   [
-    "press centro-otico group inline-flex min-h-11 w-max items-center justify-center rounded-full bg-paper px-4 font-sans text-ui font-medium text-ink",
+    "press group inline-flex min-h-11 w-max items-center justify-center rounded-full bg-paper px-4 font-sans text-ui font-medium text-ink",
     "hover:bg-mist-100 focus:bg-mist-100 data-[state=open]:bg-mist-200 data-[active=true]:bg-mist-200",
     "disabled:pointer-events-none disabled:border disabled:border-dashed disabled:border-ink-muted disabled:text-ink-muted",
   ].join(" ")

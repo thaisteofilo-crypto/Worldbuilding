@@ -147,7 +147,7 @@ export function MenuSheet({ trigger, abertoInicial = false, portas = PORTAS_PADR
                             ativo && "font-bold"
                           )}
                         >
-                          {rotulo}
+                          <span>{rotulo}</span>
                         </Link>
                       </li>
                     )

@@ -52,11 +52,11 @@ export function Abas({
                     <span className="hidden sm:inline">{i.titulo}</span>
                   </>
                 ) : (
-                  i.titulo
+                  <span>{i.titulo}</span>
                 )}
                 {i.contador ? (
                   <span className="centro-otico inline-flex min-w-6 items-center justify-center rounded-full border border-ink bg-paper px-1.5 text-ui font-bold">
-                    {i.contador}
+                    <span>{i.contador}</span>
                     <span className="sr-only"> esperando</span>
                   </span>
                 ) : null}

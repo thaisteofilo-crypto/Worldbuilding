@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils"
 const badgeVariants = cva(
   [
     "inline-flex h-6 w-fit shrink-0 items-center justify-center gap-1.5 overflow-hidden whitespace-nowrap",
-    "centro-otico rounded-full border border-ink px-2.5 font-sans text-caption font-medium",
+    "rounded-full border border-ink px-2.5 font-sans text-caption font-medium",
     "aria-invalid:shadow-marcado",
     "[a&]:transition-colors [a&]:hover:bg-mist-200",
     "[&>svg]:pointer-events-none [&>svg]:shrink-0 [&>svg]:size-3",

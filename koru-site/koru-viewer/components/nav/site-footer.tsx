@@ -29,7 +29,7 @@ export function SiteFooter() {
             rel="noopener noreferrer"
             className="centro-otico inline-flex min-h-11 items-center rounded-full border border-paper px-4 text-ui"
           >
-            Instagram
+            <span>Instagram</span>
             <span className="sr-only"> (abre em nova aba)</span>
           </a>
         ) : (

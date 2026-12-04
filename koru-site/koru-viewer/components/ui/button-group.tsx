@@ -64,7 +64,7 @@ function ButtonGroupText({
     <Comp
       data-slot="button-group-text"
       className={cn(
-        "centro-otico flex min-h-11 items-center gap-2 rounded-full border border-ink bg-mist-100 px-4 font-sans text-ui font-medium text-ink",
+        "flex min-h-11 items-center gap-2 rounded-full border border-ink bg-mist-100 px-4 font-sans text-ui font-medium text-ink",
         "[&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4",
         className
       )}

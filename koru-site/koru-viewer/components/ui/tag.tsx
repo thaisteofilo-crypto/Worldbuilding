@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils"
 const tagVariants = cva(
   [
     "inline-flex w-fit shrink-0 items-center justify-center gap-1.5 whitespace-nowrap",
-    "centro-otico rounded-full border border-ink bg-mist-100 font-sans font-medium text-ink",
+    "rounded-full border border-ink bg-mist-100 font-sans font-medium text-ink",
     "[a&]:transition-colors [a&]:hover:bg-mist-200 [button&]:transition-colors [button&]:hover:bg-mist-200",
     "data-disabled:cursor-not-allowed data-disabled:border-dashed data-disabled:hover:bg-mist-100",
   ].join(" "),

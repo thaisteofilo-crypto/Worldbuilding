@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils"
  */
 const selectTriggerVariants = cva(
   [
-    "press centro-otico flex cursor-pointer select-none items-center justify-between gap-2 whitespace-nowrap rounded-full border border-ink bg-paper font-sans font-medium text-ink",
+    "press flex cursor-pointer select-none items-center justify-between gap-2 whitespace-nowrap rounded-full border border-ink bg-paper font-sans font-medium text-ink",
     "transition-[background-color,box-shadow,border-color] duration-fast ease-suave",
     "hover:bg-mist-50 data-[state=open]:bg-mist-100",
     "data-[placeholder]:text-ink-muted",

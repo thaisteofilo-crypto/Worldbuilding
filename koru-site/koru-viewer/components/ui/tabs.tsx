@@ -55,7 +55,7 @@ function TabsTrigger({ className, ...props }: React.ComponentProps<typeof TabsPr
     <TabsPrimitive.Trigger
       data-slot="tabs-trigger"
       className={cn(
-        "press centro-otico relative inline-flex h-11 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-mist-100 px-4 font-sans text-ui font-medium text-ink",
+        "press relative inline-flex h-11 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-mist-100 px-4 font-sans text-ui font-medium text-ink",
         "transition-[background-color,box-shadow,border-color] duration-fast ease-suave",
         "hover:bg-mist-200 data-[state=active]:bg-mist-200 data-[state=active]:shadow-marcado",
         "group-data-[orientation=vertical]/tabs:w-full group-data-[orientation=vertical]/tabs:justify-start",

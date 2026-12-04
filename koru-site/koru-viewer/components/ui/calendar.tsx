@@ -133,7 +133,7 @@ function Calendar({
         caption_label: cn(
           "relative z-10 select-none font-display text-obra font-light",
           captionLayout !== "label" &&
-            "centro-otico flex h-11 items-center gap-1 rounded-full border border-ink bg-mist-100 pl-3 pr-2 font-sans text-ui font-medium [&>svg]:size-4 [&>svg]:text-ink-muted",
+            "flex h-11 items-center gap-1 rounded-full border border-ink bg-mist-100 pl-3 pr-2 font-sans text-ui font-medium [&>svg]:size-4 [&>svg]:text-ink-muted",
           defaultClassNames.caption_label
         ),
         month_grid: "w-full border-collapse",

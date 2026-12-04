@@ -868,20 +868,23 @@
   }
 }
 
-/* ─── Centro óptico do rótulo em pílula (QA 2026-12-04) ───
-   A Hanken Grotesk centraliza pela altura das maiúsculas (ascendente 1000,
-   descendente 303, cap 697: o meio da caixa cai no meio do cap, o mesmo que
-   `text-box: trim-both cap alphabetic` daria). O corpo das minúsculas
-   (x 493) fica 0,05em abaixo do centro, e o rótulo parece baixo. A conta
-   leva o rótulo ao meio entre o centro do cap e o do x: sobe 0,025em
-   (padding-bottom de 0,05em numa caixa de altura fixa com itens centrados).
-   Ícones (svg) voltam 0,025em para baixo e ficam no centro geométrico.
+/* ─── Centro óptico do rótulo em pílula (QA 2026-12-04, revisto) ───
+   Regra: a faixa maiúscula→linha de base fica no centro da caixa.
+   A Hanken Grotesk já é equilibrada (ascendente 1000, descendente 303,
+   cap 697: o meio da área de conteúdo é o meio do cap), então a caixa não
+   leva deslocamento nenhum (o antigo padding-bottom de 0,05em subia o
+   rótulo ~1px, reclamação da autora). O que sobra é o arredondamento do
+   Chrome (ascendente/descendente inteiros), até ~1px para cima em alguns
+   tamanhos fluidos. O span filho direto (item flex, já bloco) apara a
+   própria caixa na altura do cap e na base (`text-box`), e o centro da
+   flexbox cai exatamente na faixa do cap. Sem suporte a `text-box`
+   (Firefox), o span fica com a caixa inteira, que pela métrica acima
+   também centra o cap. O Button embrulha texto solto nesse span.
+   Ícones (svg) ficam no centro geométrico, sem ajuste.
    Uso: só em pílula de altura fixa com rótulo de uma linha. */
 @utility centro-otico {
-  padding-bottom: 0.05em;
-
-  & > svg {
-    translate: 0 0.025em;
+  & > span {
+    text-box: trim-both cap alphabetic;
   }
 }
 

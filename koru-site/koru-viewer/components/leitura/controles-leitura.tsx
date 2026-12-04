@@ -122,11 +122,13 @@ function ControleOuvir({ oferta }: { oferta: OfertaAudio | null }) {
           else tocarPagina(pagina)
         }}
       >
-        <Icone aria-hidden="true" className={cn(styles.icone, "size-5")} />
+        {/* Ícone dentro de cada rótulo: o conjunto ícone + palavra centra na
+            célula (a mais larga), em vez de o ícone ficar na ponta do botão. */}
         <span aria-hidden="true" className={styles.rotulos}>
           {ROTULOS_OUVIR.map((r) => (
             <span key={r} data-ativo={r === rotulo ? "" : undefined}>
-              {r}
+              <Icone aria-hidden="true" className={cn(styles.icone, "size-5", Icone === HeadphonesIcon && "translate-y-[0.94px]")} />
+              <span>{r}</span>
             </span>
           ))}
         </span>

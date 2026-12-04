@@ -83,9 +83,9 @@ export function Toaster() {
             title: "font-medium text-pretty",
             description: "text-paper",
             actionButton:
-              "press centro-otico ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
+              "press ml-auto inline-flex h-11 shrink-0 items-center rounded-full border border-paper px-4 font-medium text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
             cancelButton:
-              "press centro-otico inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline hover:bg-paper hover:text-ink focus-visible:outline-paper",
+              "press inline-flex h-11 shrink-0 items-center rounded-full px-4 text-paper underline hover:bg-paper hover:text-ink focus-visible:outline-paper",
             closeButton:
               "press inline-flex size-11 items-center justify-center rounded-full text-paper hover:bg-paper hover:text-ink focus-visible:outline-paper",
           },

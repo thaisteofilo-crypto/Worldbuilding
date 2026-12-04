@@ -93,7 +93,7 @@ export default async function EntrarPage({
         aria-hidden
         className="fixed inset-0 -z-10 overflow-hidden bg-mist-100"
       >
-        <div className="absolute -inset-6 flex blur-md">
+        <div className="absolute -inset-3 flex blur-xs">
           {[0, 1, 2, 3].map((i) => (
             <div
               key={i}
@@ -146,7 +146,7 @@ export default async function EntrarPage({
               className="-ml-1 inline-flex min-h-11 centro-otico items-center gap-1.5 self-start px-1 text-ui font-medium"
             >
               <ArrowLeftIcon size={16} aria-hidden />
-              Voltar
+              <span>Voltar</span>
             </Link>
 
             {/* Altura fixa (pedido da autora): o bloco centra no espaço livre e,

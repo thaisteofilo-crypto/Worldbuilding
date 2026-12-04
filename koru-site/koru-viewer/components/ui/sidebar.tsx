@@ -369,7 +369,7 @@ function SidebarSearch({
       data-slot="sidebar-search"
       data-sidebar="search"
       className={cn(
-        "press centro-otico flex h-12 w-full items-center gap-2 rounded-full border border-ink bg-mist-100 px-3 font-sans text-ui text-ink-muted hover:bg-mist-200 hover:text-ink [&>svg]:size-5 [&>svg]:shrink-0",
+        "press flex h-12 w-full items-center gap-2 rounded-full border border-ink bg-mist-100 px-3 font-sans text-ui text-ink-muted hover:bg-mist-200 hover:text-ink [&>svg]:size-5 [&>svg]:shrink-0",
         "group-data-[collapsible=icon]:mx-auto group-data-[collapsible=icon]:size-12 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:px-0",
         className
       )}
@@ -576,7 +576,7 @@ function SidebarMenuItem({ className, ...props }: React.ComponentProps<"li">) {
 
 const sidebarMenuButtonVariants = cva(
   [
-    "press centro-otico peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-full border border-transparent px-3 text-left font-sans text-ui font-normal text-ink-muted",
+    "press peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-full border border-transparent px-3 text-left font-sans text-ui font-normal text-ink-muted",
     "hover:bg-mist-50 hover:text-ink active:bg-mist-50 active:text-ink",
     "data-[active=true]:bg-mist-100 data-[active=true]:font-medium data-[active=true]:text-ink",
     "data-[state=open]:hover:bg-mist-50 data-[state=open]:hover:text-ink",
@@ -797,7 +797,7 @@ function SidebarMenuSubButton({
       data-size={size}
       data-active={isActive}
       className={cn(
-        "press centro-otico flex h-11 w-full min-w-0 cursor-pointer items-center gap-2 rounded-full border border-transparent px-3 text-left font-sans text-ink-muted",
+        "press flex h-11 w-full min-w-0 cursor-pointer items-center gap-2 rounded-full border border-transparent px-3 text-left font-sans text-ink-muted",
         "hover:bg-mist-50 hover:text-ink active:bg-mist-50 active:text-ink",
         "data-[active=true]:bg-mist-100 data-[active=true]:font-medium data-[active=true]:text-ink",
         "disabled:pointer-events-none disabled:cursor-not-allowed disabled:border-dashed disabled:border-ink",

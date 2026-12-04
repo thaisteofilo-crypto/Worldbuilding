@@ -112,6 +112,51 @@ function useFilhoResolvido(filho: React.ReactNode): React.ReactNode {
   return filho
 }
 
+/*
+ * Centro óptico (`centro-otico`, app/globals.css): o texto solto do rótulo
+ * vai para um <span> filho direto, que apara a caixa no cap e na base
+ * (text-box) e fica centrado pela flexbox. Textos e números seguidos viram
+ * um span só; espaço em branco sozinho fica como está (a flexbox o ignora).
+ */
+function achatar(filhos: React.ReactNode): React.ReactNode[] {
+  return React.Children.toArray(filhos).flatMap((f) =>
+    React.isValidElement<{ children?: React.ReactNode }>(f) && f.type === React.Fragment
+      ? achatar(f.props.children)
+      : [f]
+  )
+}
+
+function envolverRotulo(filhos: React.ReactNode): React.ReactNode {
+  const lista = achatar(filhos)
+  if (!lista.some((f) => typeof f === "string" || typeof f === "number")) return filhos
+  const saida: React.ReactNode[] = []
+  let texto: (string | number)[] = []
+  const fechar = () => {
+    if (texto.length === 0) return
+    const junto = texto.join("")
+    saida.push(
+      junto.trim() ? (
+        <span key={`rotulo-${saida.length}`} data-slot="button-label">
+          {junto}
+        </span>
+      ) : (
+        junto
+      )
+    )
+    texto = []
+  }
+  for (const f of lista) {
+    if (typeof f === "string" || typeof f === "number") texto.push(f)
+    else {
+      fechar()
+      // Chaves de fragmentos achatados podem repetir: a posição vira a chave.
+      saida.push(React.isValidElement(f) ? React.cloneElement(f, { key: `filho-${saida.length}` }) : f)
+    }
+  }
+  fechar()
+  return saida
+}
+
 function Button({
   className,
   variant,
@@ -161,7 +206,9 @@ function Button({
         onClick={handleClick as unknown as React.MouseEventHandler<HTMLElement>}
         {...(props as React.ComponentProps<"span">)}
       >
-        {filho}
+        {React.isValidElement<{ children?: React.ReactNode }>(filho)
+          ? React.cloneElement(filho, undefined, envolverRotulo(filho.props.children))
+          : filho}
       </Slot.Root>
     )
   }
@@ -182,7 +229,7 @@ function Button({
       {ocupado && <Ocupado />}
       {/* Só ícone e ocupado: os pontos tomam o círculo de 44px; o filho
           continua no DOM (nome acessível em sr-only, se houver). */}
-      {ocupado && tamanhoFinal === "icone" ? <span className="sr-only">{children}</span> : children}
+      {ocupado && tamanhoFinal === "icone" ? <span className="sr-only">{children}</span> : envolverRotulo(children)}
     </button>
   )
 }

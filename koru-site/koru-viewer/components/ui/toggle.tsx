@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils"
  */
 const toggleVariants = cva(
   [
-    "press centro-otico inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-transparent bg-transparent font-sans text-ui font-medium text-ink",
+    "press inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-transparent bg-transparent font-sans text-ui font-medium text-ink",
     "transition-[background-color,box-shadow,border-color] duration-fast ease-suave",
     "hover:bg-mist-50 data-[state=on]:bg-mist-200 data-[state=on]:shadow-marcado",
     "aria-invalid:border-destaque aria-invalid:shadow-erro",
