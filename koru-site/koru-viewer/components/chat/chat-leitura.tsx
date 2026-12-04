@@ -26,15 +26,14 @@
 
 import * as React from "react"
 import { Dialog as DialogPrimitive } from "radix-ui"
-import { ArrowLineDownRightIcon, ArrowsOutCardinalIcon, ChatCircleTextIcon, PaperPlaneRightIcon, XIcon } from "@phosphor-icons/react"
+import { ArrowLineDownRightIcon, ArrowsOutCardinalIcon, ArrowUpIcon, ChatCircleTextIcon, XIcon } from "@phosphor-icons/react"
 
 import { Button } from "@/components/ui/button"
 import { FloatingButton } from "@/components/ui/floating-button"
-import { Input } from "@/components/ui/input"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { useInertBackground } from "@/components/ui/use-inert-background"
 import { useArrastar } from "@/components/chat/use-arrastar"
-import { Reticencias } from "@/components/leitura/reticencias"
+import { EsperaChat } from "@/components/chat/espera-chat"
 import { cn } from "@/lib/utils"
 
 interface Mensagem {
@@ -349,7 +348,7 @@ export function ChatLeitura({
             role="log"
             aria-live="polite"
             aria-label="Conversa"
-            className="flex min-h-0 flex-1 flex-col overflow-y-auto px-[18px] py-4"
+            className="flex min-h-0 flex-1 flex-col overflow-y-auto px-5 py-4"
           >
             {/* mt-auto: a conversa assenta junto do campo, como num chat; a rolagem segue normal. */}
             <div className="mt-auto flex flex-col gap-4">
@@ -380,12 +379,12 @@ export function ChatLeitura({
                 <p
                   key={i}
                   data-slot="pergunta-chat"
-                  className="max-w-[85%] self-end whitespace-pre-wrap break-words rounded-lg bg-mist-100 px-4 py-2.5 font-sans text-ui"
+                  className="max-w-[85%] self-end whitespace-pre-wrap break-words rounded-[18px] bg-mist-100 px-4 py-2.5 font-sans text-ui"
                 >
                   {m.content}
                 </p>
               ) : (
-                <div key={i} className="flex flex-col gap-3 font-serif text-read">
+                <div key={i} className="flex flex-col gap-3 text-pretty font-sans text-ui leading-relaxed">
                   {m.content ? (
                     m.content
                       .split(/\n{2,}/)
@@ -393,8 +392,7 @@ export function ChatLeitura({
                       .map((p, j) => <p key={j}>{p.replace(/\*\*([^*]+)\*\*/g, "$1")}</p>)
                   ) : (
                     <p className="font-sans text-ui">
-                      {espera}
-                      <Reticencias />
+                      <EsperaChat global={global} rotulo={espera} />
                     </p>
                   )}
                 </div>
@@ -403,8 +401,7 @@ export function ChatLeitura({
             {/* HEU-02, IDV-03: antes do 1º pedaço, a espera dita em palavras; só as reticências ondulam. */}
             {enviando && conversa[conversa.length - 1]?.role === "user" && (
               <p role="status" className="font-sans text-ui">
-                {espera}
-                <Reticencias />
+                <EsperaChat global={global} rotulo={espera} />
               </p>
             )}
             </div>
@@ -415,14 +412,15 @@ export function ChatLeitura({
               e.preventDefault()
               void enviar(texto)
             }}
-            className="flex flex-col gap-2 border-t border-mist-200 px-[18px] pb-3 pt-3">
+            className="flex flex-col gap-2 px-2 pb-2">
             {aviso && (
-              <p role="alert" className="font-sans text-ui">
+              <p role="alert" className="px-2.5 font-sans text-ui">
                 {aviso}
               </p>
             )}
-            <div className="flex gap-2">
-              <Input
+            {/* Campo em cartão (ref. da autora): sem fio, sombra suave, raio 20 = 28 da janela − 8 de recuo. */}
+            <div className="flex items-center gap-2 rounded-[20px] bg-paper py-2 pl-4 pr-2 shadow-campo focus-within:shadow-campo-foco">
+              <input
                 ref={campo}
                 value={texto}
                 onChange={(e) => setTexto(e.target.value)}
@@ -432,18 +430,16 @@ export function ChatLeitura({
                 enterKeyHint="send"
                 maxLength={500}
                 disabled={enviando}
-                className="min-w-0 flex-1"
+                className="min-w-0 flex-1 bg-transparent py-2 font-sans text-ui text-ink focus-visible:outline-none placeholder:text-ink-muted"
               />
-              <Button
+              <button
                 type="submit"
-                variant="primaria"
-                size="icone"
                 disabled={enviando || !texto.trim()}
                 aria-label="Enviar pergunta"
-                className="size-12 disabled:border-solid disabled:border-mist-200 disabled:text-ink/40"
+                className="press inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-ink text-paper transition-opacity disabled:cursor-default disabled:bg-mist-100 disabled:text-ink/40"
               >
-                <PaperPlaneRightIcon aria-hidden="true" className="size-5" />
-              </Button>
+                <ArrowUpIcon aria-hidden="true" weight="bold" className="size-4" />
+              </button>
             </div>
           </form>
     </>
@@ -492,7 +488,7 @@ export function ChatLeitura({
               setMovendo(false)
             }}
             className={cn(
-              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-lg border border-ink bg-paper text-ink shadow-sheet focus-visible:outline-none",
+              "fixed z-50 flex origin-bottom-right flex-col overflow-hidden rounded-[28px] bg-paper text-ink shadow-janela focus-visible:outline-none",
               "right-[max(18px,env(safe-area-inset-right))] bottom-[calc(18px+env(safe-area-inset-bottom)+var(--player-h))]",
               "h-[min(32rem,calc(100dvh-36px-env(safe-area-inset-top)-env(safe-area-inset-bottom)-var(--player-h)))] w-[min(26rem,calc(100vw-36px))]"
             )}
@@ -502,7 +498,7 @@ export function ChatLeitura({
               {...janela.alca}
               onClickCapture={janela.onClickCapture}
               className={cn(
-                "flex touch-none select-none items-start gap-1 border-b border-mist-200 py-2.5 pl-[18px] pr-2",
+                "flex touch-none select-none items-start gap-1 py-2.5 pl-5 pr-2",
                 janela.arrastando ? "cursor-grabbing" : "cursor-grab"
               )}
             >
@@ -524,10 +520,10 @@ export function ChatLeitura({
         <SheetContent
           side="bottom"
           rotuloFechar="Fechar a conversa"
-          className="h-[min(80dvh,36rem)] gap-0 p-0"
+          className="h-[min(80dvh,36rem)] gap-0 rounded-t-[28px] p-0 shadow-janela"
           onCloseAutoFocus={devolverFoco}
         >
-          <SheetHeader className={cn("border-b border-mist-200 pb-3", botaoVoltar && "pr-28")}>
+          <SheetHeader className={cn("pb-1", botaoVoltar && "pr-28")}>
             {titulos}
           </SheetHeader>
           {/* Ao lado do fechar do sheet (right-2.5 top-2.5). */}

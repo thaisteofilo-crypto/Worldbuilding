@@ -110,6 +110,10 @@
   --shadow-pill: 0 2px 6px 0 rgb(42 36 32 / 0.2);
   --shadow-float: 0 1px 3px 0 rgb(42 36 32 / 0.3);
   --shadow-sheet: 0 0 6px 0 rgb(42 36 32 / 0.4);
+  /* Chat: janela e campo flutuantes, sem fio (ref. da autora, dez/26). */
+  --shadow-janela: 0 16px 48px -12px rgb(42 36 32 / 0.3);
+  --shadow-campo: 0 6px 24px -6px rgb(42 36 32 / 0.22);
+  --shadow-campo-foco: 0 6px 24px -6px rgb(42 36 32 / 0.22), inset 0 0 0 1px var(--color-ink);
   /* Fio interno de 1px (IDV-01): marca o segmento escolhido e o campo
      inválido sem mudar o tamanho da caixa. */
   --shadow-marcado: inset 0 0 0 1px var(--color-ink);

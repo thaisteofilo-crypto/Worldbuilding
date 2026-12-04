@@ -1,0 +1,58 @@
+/* Orbe de espera: as luzes do mundo (Oru, Temu, azul-frio, Bomi) girando
+   num disco desfocado. Só transform/filter; parado com movimento reduzido. */
+.espera {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.orbe {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  overflow: hidden;
+  box-shadow: 0 0 10px 1px color-mix(in oklab, var(--color-temu) 55%, transparent);
+}
+
+.orbe::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    var(--color-oru),
+    var(--color-bomi),
+    var(--color-temu),
+    var(--color-azulfrio),
+    var(--color-amarelo),
+    var(--color-oru)
+  );
+  filter: blur(2px);
+  animation: orbe-gira 2.4s linear infinite;
+}
+
+.verbo {
+  display: inline-block;
+  animation: verbo-entra 420ms var(--ease-out, ease-out) both;
+}
+
+@keyframes orbe-gira {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes verbo-entra {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbe::before,
+  .verbo {
+    animation: none;
+  }
+}
