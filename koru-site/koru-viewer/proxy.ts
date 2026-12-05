@@ -86,13 +86,16 @@ function semCache(response: NextResponse): NextResponse {
 /*
  * Portão de senha (lib/acesso.ts): com KORU_SENHA_SITE definida, toda página
  * e toda API pedem o cookie de acesso; sem ele, página vai para /acesso e API
- * recebe 401. Roda antes de tudo, inclusive do modo offline.
+ * recebe 401. Roda antes de tudo, inclusive do modo offline. Exceção:
+ * /api/revalidate, que o banco chama e que confere o próprio segredo.
  */
 async function portaoDeSenha(request: NextRequest): Promise<NextResponse | null> {
   const senha = senhaDoSite()
   if (!senha) return null
   const { pathname, search } = request.nextUrl
   if (pathname === ROTA_ACESSO) return null
+  // O banco (pg_net) chama /api/revalidate com o próprio segredo; a rota confere.
+  if (pathname === "/api/revalidate") return null
   if (request.cookies.get(COOKIE_ACESSO)?.value === (await hashDaSenha(senha))) return null
   if (pathname.startsWith("/api/")) {
     return semCache(NextResponse.json({ error: "Acesso fechado." }, { status: 401 }))
