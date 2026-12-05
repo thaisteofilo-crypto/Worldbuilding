@@ -48,7 +48,7 @@ Fontes: v0/conteudo/biblia (parte-01, 05, 06, 08, glossário, _spoilers/kairo.md
 - Cronologia provisória: não há datas, durações nem ordem absoluta. Os "ciclos" e "gerações" não têm duração definida. Quanto dura uma Era? Como se conta o tempo se ele é espiral?
 - Mitos de origem: quem conta a Era I, se não havia criaturas conscientes? Qual o relato interno da origem do Akwu? As Ariku (memória da Era I) são fonte, mas não falam.
 - Versões contraditórias: não há. Quem discorda da história da Era IV? Os ancestrais "presos no cinza" têm versão própria? Beku lê a Era IV como erro, tradição ou projeto?
-- Revisão dos acordos: por que 7 e por que 13? Quem formulou? Como o ebook deve ser lido se tratar os 7 como o conjunto "público" e as outras 6 como físicas (R11, R12 e R13 são descritas como declaração de física)? Isso é pergunta para a autora, não resposta.
+- Revisão dos acordos: por que 7 e por que 13? Quem formulou? O próprio v0 descreve a R11 como "declaração de física, não de lei"; falta dizer quais das 13 são acordo e quais são física.
 - Ética e filosofia: o que Korú pensa sobre o esquecimento, a eleição, o exílio (Oruku) e a exclusão (híbridos)? Opacidade como pecado central tem fonte histórica?
 - Oralidade e ancestrais: quem são os ancestrais (todas as criaturas mortas, ou só Onkweri)? Como se diferencia memória, ancestral e Bomi Veh? Azuri cessado "arquivado" é o mesmo que ancestral?
 - Eventos esquecidos: o que aconteceu entre as Eras III e IV, quem eram os Onkweri da ruptura, o que foi perdido nas Jobi-Koro?
