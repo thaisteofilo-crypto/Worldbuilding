@@ -125,6 +125,10 @@ const nextConfig = {
   // rastreio automático fica desligado ali e o conteúdo entra por aqui.
   outputFileTracingIncludes: {
     "/**": ["./content/**/*.md", "./public/og-fonts/**/*"],
+    // Estúdio: os .md de criacao/ (raiz do repo). content/criacao é a cópia do
+    // prebuild (scripts/copiar-criacao.mjs); ../../criacao vale quando o
+    // rastreio alcança a raiz do repositório.
+    "/estudio/**": ["./content/criacao/**/*.md", "../../criacao/**/*.md"],
   },
   productionBrowserSourceMaps: false,
   images: {

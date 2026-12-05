@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr"
 import { NextResponse, type NextRequest } from "next/server"
+import { COOKIE_ACESSO, ROTA_ACESSO, hashDaSenha, senhaDoSite } from "@/lib/acesso"
 import { isOffline } from "@/lib/offline"
 import type { Database } from "@/lib/supabase/database.types"
 
@@ -82,7 +83,31 @@ function semCache(response: NextResponse): NextResponse {
   return response
 }
 
+/*
+ * Portão de senha (lib/acesso.ts): com KORU_SENHA_SITE definida, toda página
+ * e toda API pedem o cookie de acesso; sem ele, página vai para /acesso e API
+ * recebe 401. Roda antes de tudo, inclusive do modo offline.
+ */
+async function portaoDeSenha(request: NextRequest): Promise<NextResponse | null> {
+  const senha = senhaDoSite()
+  if (!senha) return null
+  const { pathname, search } = request.nextUrl
+  if (pathname === ROTA_ACESSO) return null
+  if (request.cookies.get(COOKIE_ACESSO)?.value === (await hashDaSenha(senha))) return null
+  if (pathname.startsWith("/api/")) {
+    return semCache(NextResponse.json({ error: "Acesso fechado." }, { status: 401 }))
+  }
+  const destino = new URL(ROTA_ACESSO, request.url)
+  if (pathname !== "/") destino.searchParams.set("next", pathname + search)
+  const resposta = semCache(NextResponse.redirect(destino))
+  resposta.headers.set("X-Robots-Tag", "noindex, nofollow")
+  return resposta
+}
+
 export async function proxy(request: NextRequest) {
+  const barrado = await portaoDeSenha(request)
+  if (barrado) return barrado
+
   // KORU_OFFLINE=1 (só em dev, nunca em produção): sem Supabase, libera
   // leitor e admin para verificar o conteúdo local. Ver lib/offline.ts.
   if (isOffline()) return NextResponse.next()

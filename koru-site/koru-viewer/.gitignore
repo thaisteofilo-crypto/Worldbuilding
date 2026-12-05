@@ -54,3 +54,6 @@ next-env.d.ts
 # storybook
 /storybook-static
 *storybook.log
+
+# estúdio: cópia de ../../criacao feita no prebuild (scripts/copiar-criacao.mjs)
+/content/criacao/

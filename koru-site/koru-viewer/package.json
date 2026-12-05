@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "prebuild": "node scripts/gerar-cores.mjs --check",
+    "prebuild": "node scripts/gerar-cores.mjs --check && node scripts/copiar-criacao.mjs",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
