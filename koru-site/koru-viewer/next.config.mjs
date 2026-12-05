@@ -128,7 +128,7 @@ const nextConfig = {
     // Estúdio: os .md de criacao/ (raiz do repo). content/criacao é a cópia do
     // prebuild (scripts/copiar-criacao.mjs); ../../criacao vale quando o
     // rastreio alcança a raiz do repositório.
-    "/estudio/**": ["./content/criacao/**/*.md", "../../criacao/**/*.md"],
+    "/estudio/**": ["./content/criacao/**/*.md", "./content/criacao/datas.json", "../../criacao/**/*.md"],
   },
   productionBrowserSourceMaps: false,
   images: {

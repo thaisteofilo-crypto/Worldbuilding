@@ -24,6 +24,24 @@ function resolverCriacao() {
 
 export const CRIACAO_DIR = resolverCriacao()
 
+/*
+ * Data de modificação de um .md. Na Vercel a data do disco vem padronizada
+ * (2018); o prebuild grava a data real (git) em content/criacao/datas.json.
+ */
+let datas: Record<string, string> | null = null
+function dataDe(full: string): string {
+  if (datas === null) {
+    try {
+      datas = JSON.parse(fs.readFileSync(path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "criacao", "datas.json"), "utf8"))
+    } catch {
+      datas = {}
+    }
+  }
+  const disco = fs.statSync(full).mtime
+  const rel = path.relative(CRIACAO_DIR, full).split(path.sep).join("/")
+  return disco.getFullYear() >= 2020 || !datas![rel] ? disco.toISOString() : datas![rel]
+}
+
 /** Prefixo das rotas do estúdio dentro do site. */
 export const BASE = "/estudio"
 
@@ -196,7 +214,7 @@ export function listArquivos(slug: string, { incluirFichas = false } = {}): Arqu
         segmentos,
         nome: rel,
         titulo: firstH1(matter(raw).content) ?? humanize(segmentos[segmentos.length - 1]),
-        mtime: fs.statSync(full).mtime.toISOString(),
+        mtime: dataDe(full),
         href: hrefArquivo(slug, segmentos),
       }
     })
@@ -245,7 +263,7 @@ export function readMarkdown(...partes: string[]): { content: string; data: Reco
   const full = path.resolve(CRIACAO_DIR, ...partes)
   if (!full.startsWith(CRIACAO_DIR + path.sep) || !full.toLowerCase().endsWith(".md") || !exists(full)) return null
   const { content, data } = matter(fs.readFileSync(full, "utf8"))
-  return { content, data, mtime: fs.statSync(full).mtime.toISOString() }
+  return { content, data, mtime: dataDe(full) }
 }
 
 export function readArquivo(slug: string, segmentos: string[]) {
@@ -300,7 +318,7 @@ export function listAcervo(): AcervoGrupo[] {
         slug: f.replace(/\.md$/i, ""),
         titulo: h1 ? h1.charAt(0).toUpperCase() + h1.slice(1) : humanize(f.replace(/\.md$/i, "")),
         entradas: contarEntradas(content),
-        mtime: fs.statSync(full).mtime.toISOString(),
+        mtime: dataDe(full),
       }
     })
 }
@@ -514,7 +532,7 @@ export function listPesquisas(): Pesquisa[] {
     out.push({
       titulo: firstH1(content) ?? humanize(segs[segs.length - 1]),
       resumo: resumoMd(content),
-      mtime: fs.statSync(full).mtime.toISOString(),
+      mtime: dataDe(full),
       href: `${BASE}/pesquisas/${segs.map(encodeURIComponent).join("/")}`,
       tipo,
       tema: tipo === "nota" ? (rel.split("/").length > 4 ? rel.split("/")[3] : "") : "",

@@ -6,6 +6,7 @@
  * Sem a pasta de origem (ex.: build só do koru-viewer), avisa e segue: o
  * estúdio lê o que já estiver em content/criacao ou mostra as listas vazias.
  */
+import { execFileSync } from "node:child_process"
 import fs from "node:fs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
@@ -19,6 +20,36 @@ if (!fs.existsSync(origem)) {
   process.exit(0)
 }
 
+/*
+ * Datas de modificação: na Vercel o checkout chega com a data padronizada
+ * (2018), então a data vem do último commit de cada arquivo no git. Data do
+ * disco a partir de 2020 (dev local, com edições ainda sem commit) vale mais.
+ * Fica em content/criacao/datas.json, que o estúdio lê (lib/estudio/koru.ts).
+ */
+function datasDoGit() {
+  const git = (...args) => execFileSync("git", args, { cwd: origem, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] })
+  const datas = new Map()
+  try {
+    const topo = git("rev-parse", "--show-toplevel").trim()
+    if (git("rev-parse", "--is-shallow-repository").trim() === "true") {
+      try { git("fetch", "--unshallow", "--filter=blob:none", "--quiet") } catch { console.warn("[copiar-criacao] histórico raso; datas antigas podem faltar.") }
+    }
+    let atual = null
+    for (const linha of git("log", "--format=@%cI", "--name-only", "--", ".").split(/\r?\n/)) {
+      if (linha.startsWith("@")) atual = linha.slice(1)
+      else if (linha && atual) {
+        const rel = path.relative(origem, path.join(topo, linha)).split(path.sep).join("/")
+        if (!datas.has(rel)) datas.set(rel, atual)
+      }
+    }
+  } catch {
+    console.warn("[copiar-criacao] git indisponível; datas do disco.")
+  }
+  return datas
+}
+const doGit = datasDoGit()
+const indice = {}
+
 fs.rmSync(destino, { recursive: true, force: true })
 let total = 0
 function copiar(dir) {
@@ -31,11 +62,16 @@ function copiar(dir) {
       fs.mkdirSync(path.dirname(para), { recursive: true })
       fs.copyFileSync(de, para)
       // Mantém a data de modificação (o estúdio mostra "Modificado em").
-      const { atime, mtime } = fs.statSync(de)
-      fs.utimesSync(para, atime, mtime)
+      const { mtime } = fs.statSync(de)
+      const rel = path.relative(origem, de).split(path.sep).join("/")
+      const git = doGit.get(rel)
+      const data = mtime.getFullYear() >= 2020 || !git ? mtime : new Date(git)
+      fs.utimesSync(para, data, data)
+      indice[rel] = data.toISOString()
       total++
     }
   }
 }
 copiar(origem)
+fs.writeFileSync(path.join(destino, "datas.json"), JSON.stringify(indice))
 console.log(`[copiar-criacao] ${total} arquivos .md copiados para content/criacao`)
