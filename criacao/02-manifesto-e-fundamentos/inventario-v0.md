@@ -38,7 +38,7 @@ Fontes: v0/conteudo/ (caminhos abaixo relativos a essa pasta) e ebook do Drive "
 | Antagonismo | Beku como antagonista (koru-bible-core.md); "Mundo sem vilões" | Beku apresentado como Orime que "constrói um projeto para que o luto nunca mais volte"; sem rótulo de antagonista |
 | Etimologia Temiku | "Swahili Temi + ku" (glossario-de-koru.md) | "Suaíli e Koru: temi, meu; ku, estado permanente"; Temi listado como iorubá ("aquilo que é meu") |
 | Língua de Temu | Glossário v0: egípcio antigo | "deus egípcio do crepúsculo" (coincide); o ebook lista Temu também como nome de Asa e de luz |
-| Contagem de estados do Bomi Veh | CLAUDE.md do projeto e núcleo antigo: 5 estados; parte-03-ecossistema.md e koru-bible-core.md: 6 | Sem contagem; menciona lilás, cinza permanente e azul-frio |
+| Contagem de estados do Bomi Veh | CLAUDE.md da raiz do projeto: 5 estados; parte-03-ecossistema.md e koru-bible-core.md: 6 | Sem contagem; menciona lilás, cinza permanente e azul-frio |
 
 ## Lacunas
 
