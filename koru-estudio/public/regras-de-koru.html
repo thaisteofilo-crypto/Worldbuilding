@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regras do mundo de Korú</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: coluna técnica de leitura; cada seção é uma camada do sistema, da raiz (Akwu) até a decisão. Cores vindas do tema Korú: papel, tinta, lilás do Bomi Veh, dourado Oru, azul Temu. */
+:root{
+  --bg:#eadfd0; --paper:#f6f0e4; --ink:#2a2420; --muted:#58443e; --line:#d2c2ab;
+  --accent:#5d4a85; --accent-soft:#e3dbec;
+  --oru:#9a6512; --temu:#3f5f86; --limiar:#6d6a7a;
+  --ok:#2f6b47; --warn:#8a5a00; --bad:#9b3434;
+  --sw-vivo:#b3a0c8; --sw-solid:#4a3f52; --sw-preto:#1c1a1d; --sw-sat:#8f86a0; --sw-cinza:#9a9893; --sw-azul:#8cc6e8;
+  --sw-oru:#e0b25a; --sw-temu:#cdbfdd; --sw-lim:#e9e6ef;
+  --display:"Inter Tight",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --sans:"Hanken Grotesk",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#14100e; --paper:#221d1a; --ink:#f0e8da; --muted:#c4b39c; --line:#3a322c;
+  --accent:#c2b1dc; --accent-soft:#2c2538; --oru:#e8b862; --temu:#9fbbe0; --limiar:#bdb9c9;
+  --ok:#7cc79a; --warn:#e5b45a; --bad:#ec8a8a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14100e; --paper:#221d1a; --ink:#f0e8da; --muted:#c4b39c; --line:#3a322c;
+  --accent:#c2b1dc; --accent-soft:#2c2538; --oru:#e8b862; --temu:#9fbbe0; --limiar:#bdb9c9;
+  --ok:#7cc79a; --warn:#e5b45a; --bad:#ec8a8a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.wrap{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:64px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;font-weight:600;letter-spacing:-.015em}
+h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.04}
+h2{font-size:1.6rem;line-height:1.15}
+h3{font-size:1.05rem}
+p{margin:0;text-wrap:pretty;max-width:68ch}
+.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ref{font-family:var(--mono);font-size:.74rem;color:var(--muted);white-space:nowrap}
+header{display:flex;flex-direction:column;gap:16px;border-bottom:1px solid var(--line);padding-bottom:32px}
+header p{color:var(--muted);font-size:1.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px}
+section{display:flex;flex-direction:column;gap:20px}
+.sec-head{display:flex;flex-direction:column;gap:8px}
+.sec-head p{color:var(--muted)}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px;min-width:0}
+.scroll{overflow-x:auto}
+pre.mermaid{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{font-family:var(--mono);color:var(--accent);font-weight:500;white-space:nowrap}
+td b{font-weight:600}
+.pill{display:inline-block;font-family:var(--mono);font-size:.7rem;padding:2px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.ok{color:var(--ok)} .warn{color:var(--warn)} .bad{color:var(--bad)} .acc{color:var(--accent)}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid var(--line);vertical-align:-2px;margin-right:8px}
+/* luzes */
+.lights{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.light{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.light .bar{height:10px;border-radius:2px}
+.light dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.9rem}
+.light dt{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:3px}
+.light dd{margin:0}
+/* estados */
+.states{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.states ol{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:.93rem}
+.states li{display:flex;gap:4px;align-items:flex-start}
+.states li .sw{flex:none;margin-top:4px}
+.states .diff{background:var(--accent-soft);border-radius:4px;padding:2px 6px;margin:-2px -6px}
+/* grade de problemas */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.grid2 ul{margin:10px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:7px;font-size:.92rem}
+.grid2 h3{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+/* anatomia da ficha */
+.anat{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.anat div{background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0;font-size:.9rem}
+.anat .k{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.anat .todo{color:var(--warn);font-style:italic}
+/* fases */
+.phases{display:flex;flex-direction:column;gap:12px}
+.phase{display:grid;grid-template-columns:160px 1fr;gap:20px;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px}
+.phase .when{display:flex;flex-direction:column;gap:6px}
+.phase .num{font-family:var(--display);font-weight:600;font-size:2.2rem;line-height:1;color:var(--accent)}
+.phase .body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.phase ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.phase .done{font-size:.9rem;border-top:1px dashed var(--line);padding-top:10px;color:var(--muted)}
+.phase .done b{color:var(--ink);font-weight:600}
+.phase.now{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.note{background:var(--accent-soft);border-radius:6px;padding:16px 20px;font-size:.95rem}
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:.85rem;display:flex;flex-direction:column;gap:6px}
+/* centralização dos textos de abertura, notas e rodapé */
+header,.sec-head{align-items:center;text-align:center}
+header p,.sec-head p{margin-inline:auto;text-wrap:balance}
+.meta{justify-content:center}
+section>.ref,section>.note,footer{text-align:center}
+section>.note{max-width:68ch;margin-inline:auto}
+footer{align-items:center}
+@media (max-width:680px){.phase{grid-template-columns:1fr;gap:12px}.states{grid-template-columns:1fr}}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="label">Sistema de regras · 05/12/2026 · diagnóstico e proposta, nada decidido</span>
+  <h1>Regras do mundo de Korú</h1>
+  <p>Como a física da memória, a luz, o Bomi Veh e os 13 acordos estavam montados na v0, onde o sistema se contradiz e como cada regra passa a funcionar no sistema de fichas.</p>
+  <div class="meta">
+    <span class="label">Fonte: v0/conteudo/biblia, partes 00 a 08</span>
+    <span class="label">Diagnóstico: divergências, pontas soltas, inventários</span>
+    <span class="label">Plano: criacao/PASSO-A-PASSO.md</span>
+  </div>
+</header>
+
+<!-- 1 -->
+<section>
+  <div class="sec-head">
+    <span class="label">1 · A raiz</span>
+    <h2>Uma câmara fechada onde a memória tem peso</h2>
+    <p>Korú é um mundo cuja física é baseada em memória. Tudo acontece dentro do Akwu, uma câmara que sustenta o próprio ciclo de energia sem fonte externa. O que é esquecido muda de estado, e as criaturas são memória solidificada.</p>
+  </div>
+<pre class="mermaid">
+flowchart TB
+  AK[Akwu<br/>câmara fechada, sem fonte externa]
+  AK --> NG[Ngurui<br/>pulso-gravidade]
+  AK --> LZ[Sistema de luz<br/>teto interno + Ariku]
+  AK --> ZO[Zoeji<br/>tempo espiral]
+  AK --> CI[Ciclo de energia<br/>memória]
+  LZ --> ORU[Luz Oru<br/>teto dourado]
+  LZ --> TEMU[Luz Temu<br/>teto lilás-frio]
+  AZ[Azuri] --> LIM[Luz Limiar<br/>altera frequência]
+  CI --> M((morte))
+  M --> BV[Bomi Veh<br/>processa a memória]
+  BV --> UC[Ubomi-chi<br/>rede fúngica, registra]
+  UC --> AR[Ariku<br/>arquivo vivo]
+  AR --> ON[Onkweri<br/>memória solidificada]
+  AR --> AZ
+  ON --> M
+  AZ --> M
+</pre>
+  <p class="ref">parte-00-manifesto.md:8-10 · parte-01-fisica-cosmologia.md:10-15 · parte-03-ecossistema.md:38-57</p>
+</section>
+
+<!-- 2 -->
+<section>
+  <div class="sec-head">
+    <span class="label">2 · Luz</span>
+    <h2>A luz é traduzida, nunca nasce do chão</h2>
+    <p>O teto recebe, as Ariku filtram e redistribuem de lado. Duas luzes vêm do teto e mudam com o Asa. A terceira sai dos Azuri e não ilumina nada.</p>
+  </div>
+  <div class="lights">
+    <div class="light">
+      <div class="bar" style="background:var(--sw-oru)"></div>
+      <h3 style="color:var(--oru)">Oru</h3>
+      <dl><dt>Origem</dt><dd>Teto em estado Oru</dd><dt>Cor</dt><dd>Âmbar-dourado, quente</dd><dt>Ariku</dt><dd>Amplificam e suavizam</dd><dt>Bomi Veh</dt><dd>Lilás aquecido</dd><dt>Ciclo</dt><dd>Asa Mwanga</dd></dl>
+    </div>
+    <div class="light">
+      <div class="bar" style="background:var(--sw-temu)"></div>
+      <h3 style="color:var(--temu)">Temu</h3>
+      <dl><dt>Origem</dt><dd>Teto em estado Temu</dd><dt>Cor</dt><dd>Lilás frio, cinza-azulado</dd><dt>Ariku</dt><dd>Filtragem reduzida, sombras duras</dd><dt>Bomi Veh</dt><dd>Fosforescência azul-fria</dd><dt>Ciclo</dt><dd>Asa Temu</dd></dl>
+    </div>
+    <div class="light">
+      <div class="bar" style="background:var(--sw-lim);border:1px dashed var(--limiar)"></div>
+      <h3 style="color:var(--limiar)">Limiar</h3>
+      <dl><dt>Origem</dt><dd>Emitida pelos Azuri</dd><dt>Cor</dt><dd>Nenhuma. Não ilumina nem aquece</dd><dt>Efeito</dt><dd>Deixa o entorno mais nítido e muda a qualidade do silêncio</dd><dt>Risco</dt><dd>Não pode ser desenhada como brilho</dd></dl>
+    </div>
+  </div>
+  <p class="ref">parte-01-fisica-cosmologia.md:25-60 · Asa: Mwanga → Rimbi → Temu → Nkosi (parte-03:11-24)</p>
+</section>
+
+<!-- 3 -->
+<section>
+  <div class="sec-head">
+    <span class="label">3 · Bomi Veh</span>
+    <h2>Cinco ou seis estados, a primeira decisão aberta</h2>
+    <p>A bíblia lista seis estados. O CLAUDE.md do projeto lista cinco e deixa de fora o Saturado sem rota. Outras duas fontes chamam o Saturado de "6º estado", embora na bíblia ele seja o 4º. Essa é a divergência D-09.</p>
+  </div>
+  <div class="states">
+    <div class="box">
+      <span class="label">Bíblia · parte-03:67-76</span>
+      <ol>
+        <li><span class="sw" style="background:var(--sw-vivo)"></span><span><b>1 Vivo</b>, lilás, processando</span></li>
+        <li><span class="sw" style="background:var(--sw-solid)"></span><span><b>2 Solidificado</b>, os Onkweri são este estado</span></li>
+        <li><span class="sw" style="background:var(--sw-preto)"></span><span><b>3 Preto</b>, Ubomi-chi mortos</span></li>
+        <li class="diff"><span class="sw" style="background:var(--sw-sat)"></span><span><b>4 Saturado sem rota</b>, reversível</span></li>
+        <li><span class="sw" style="background:var(--sw-cinza)"></span><span><b>5 Cinza permanente</b>, Jobi-Koro, caso extremo do 4</span></li>
+        <li><span class="sw" style="background:var(--sw-azul)"></span><span><b>6 Azul-frio</b>, só a dissolução de Amara</span></li>
+      </ol>
+    </div>
+    <div class="box">
+      <span class="label">CLAUDE.md · 71-76</span>
+      <ol>
+        <li><span class="sw" style="background:var(--sw-vivo)"></span><span><b>1 Vivo</b></span></li>
+        <li><span class="sw" style="background:var(--sw-solid)"></span><span><b>2 Solidificado</b></span></li>
+        <li><span class="sw" style="background:var(--sw-preto)"></span><span><b>3 Preto</b>, irreversível sem intervenção</span></li>
+        <li class="diff"><span class="sw" style="background:transparent;border-style:dashed"></span><span><b>Ausente</b></span></li>
+        <li><span class="sw" style="background:var(--sw-cinza)"></span><span><b>4 Cinza permanente</b></span></li>
+        <li><span class="sw" style="background:var(--sw-azul)"></span><span><b>5 Azul-frio</b></span></li>
+      </ol>
+    </div>
+  </div>
+  <p class="note">Ligada a esta: a N-08 mostra que o Saturado sem rota só seria "reconhecido após a Era V", mas o conto de Obaru já usa o termo antes. E o "cinza neutro" de Kairo aparece como algo que não é categoria nenhuma.</p>
+</section>
+
+<!-- 4 -->
+<section>
+  <div class="sec-head">
+    <span class="label">4 · Os 13 acordos</span>
+    <h2>Regras que o mundo responde, sem autoridade que pune</h2>
+    <p>As 13 estão em parte-06-regras.md. Cada uma tem fundamento e consequência de quebra. A última coluna mostra o que o diagnóstico encontrou em cada uma.</p>
+  </div>
+  <div class="box scroll">
+  <table>
+    <thead><tr><th>Nº</th><th>Acordo</th><th>Fundamento</th><th>Se quebrar</th><th>Diagnóstico</th></tr></thead>
+    <tbody>
+      <tr><td class="n">01</td><td><b>Declarar intenção</b></td><td>O mundo lê intenção como frequência</td><td>O ambiente responde à frequência registrada</td><td><span class="pill warn">consequência vaga</span></td></tr>
+      <tr><td class="n">02</td><td><b>Não interromper Ariku jovem</b> (menos de 50 ciclos)</td><td>Ela está abrindo canais de Ubomi-chi</td><td>Cresce na direção contrária</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">03</td><td><b>Não adulterar o Bomi Veh</b></td><td>É o sistema digestivo do mundo</td><td>Cinza permanente no ponto, sem volta</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">04</td><td><b>Acordo é irrevogável para quem o iniciou</b></td><td>No Zoeji, acordo tem peso físico</td><td>O Bomi Veh local recusa as memórias da criatura</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">05</td><td><b>Morte de Ubomi-chi exige testemunhas</b></td><td>A testemunha é função, não ritual</td><td>Buraco de memória na rede regional</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">06</td><td><b>Jobi-Koro só com Isilo-Ori</b>; no Temu, só com missão declarada ao Oa-Chi</td><td>Limiar permanente, mais poroso no Temu</td><td>Sobrescrição de memória, irreversível</td><td><span class="pill bad">citada errado</span> <span class="pill warn">cortada no ebook</span></td></tr>
+      <tr><td class="n">07</td><td><b>Silêncio nos 3 primeiros dias do Temu</b></td><td>Azuri concentrados nos limiares</td><td>Contato não intencional dissolve</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">08</td><td><b>Azuri e Onkweri: no máximo 3 respirações</b>, sem eleição</td><td>A dissolução começa gradual</td><td>Dissolução irreversível</td><td><span class="pill warn">sobreposta à 10</span></td></tr>
+      <tr><td class="n">09</td><td><b>Onkweri não invocam ancestrais diretamente</b></td><td>A frequência original é forte demais</td><td>Sobrescrição parcial ou total</td><td><span class="pill acc">é a violação do ciclo</span></td></tr>
+      <tr><td class="n">10</td><td><b>Toque de eleição exige declaração mútua</b></td><td>A declaração é parte do mecanismo físico</td><td>Uma declaração: parcial. Nenhuma: completa</td><td><span class="pill warn">sobreposta à 08</span></td></tr>
+      <tr><td class="n">11</td><td><b>Isilo-Ori não pode ser deseleito</b></td><td>Mudança constitutiva</td><td>Nenhuma. A bíblia diz que é física, não lei</td><td><span class="pill bad">sem consequência</span></td></tr>
+      <tr><td class="n">12</td><td><b>Azuri que para de traduzir é dado como morto</b></td><td>Azuri são definidos pela função</td><td>A frequência vira só memória arquivada</td><td><span class="pill ok">completa</span></td></tr>
+      <tr><td class="n">13</td><td><b>Não invocar nem mapear Azuri exilado</b></td><td>O exilado persiste sem receptor</td><td>Ubomi-chi desorientados por dias</td><td><span class="pill ok">completa</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Citada errado: parte-01:92 e parte-08:46 mandam ler a regra 06 para entender a violação do ciclo, mas essa mecânica está na 09. A 06 trata só da entrada nas Jobi-Koro.</p>
+</section>
+
+<!-- 5 -->
+<section>
+  <div class="sec-head">
+    <span class="label">5 · Cadeias de causa</span>
+    <h2>Como cada falha muda a cor do mundo</h2>
+    <p>As consequências que a bíblia descreve como sequência física. É daqui que saem os estados do Bomi Veh, as ruínas e a própria Temiku.</p>
+  </div>
+<pre class="mermaid">
+flowchart LR
+  A1[Mwanga-ji] --> A2[Ubomi-chi mortos] --> A3[Ariku sem rede] --> A4[Bomi Veh congestionado] --> A5[Preto]
+  B1[Memória em excesso<br/>sem rota] --> B2[Saturado]
+  C1[Acesso direto<br/>aos ancestrais] --> C2[Cinza permanente] --> C3[Jobi-Koro<br/>Era IV]
+  D1[Azuri em exílio] --> D2[Memória sem tradutor] --> D3[Limiar gera um<br/>Azuri compensatório]
+  E1[Dissolução de Amara] --> E3[Bomi Veh azul-frio]
+  E2[Luz Limiar de Oruku] --> E3
+  E3 --> E4[Temiku] --> E5[Restauração] --> E6[Fratura do teto<br/>Era VI] --> E7[Kairo]
+</pre>
+  <p class="ref">parte-03-ecossistema.md:60-63, 122 · parte-01:19 · parte-08:41-45</p>
+</section>
+
+<!-- 6 -->
+<section>
+  <div class="sec-head">
+    <span class="label">6 · Diagnóstico</span>
+    <h2>Onde o sistema da v0 range</h2>
+    <p>Nada aqui está errado por si. São pontos em que duas fontes discordam, em que falta um dado ou em que o texto aponta para o lugar errado.</p>
+  </div>
+  <div class="grid2">
+    <div class="box"><h3>Divergências abertas <span class="pill bad">só você decide</span></h3><ul>
+      <li><b>D-09</b>, Bomi Veh com 5 ou 6 estados.</li>
+      <li><b>N-08</b>, o Saturado aparece antes de ser reconhecido.</li>
+      <li><b>N-01</b>, os textos dizem "Asa Oru" 20 vezes, mas os Asa são Mwanga, Rimbi, Temu e Nkosi.</li>
+      <li><b>D-18</b>, a convocação acontece no Rimbi ou no Temu. Isso pesa na regra 06.</li>
+      <li><b>N-02</b>, Oruku tem três saídas e aparece em cena, contra a regra de só deixar rastro.</li>
+      <li><b>N-07</b>, Kairo chega na Era V ou na VI.</li></ul></div>
+    <div class="box"><h3>Física com lacunas <span class="pill warn">falta dado</span></h3><ul>
+      <li>Forma e tamanho do Akwu e origem do teto.</li>
+      <li>Período e amplitude do Ngurui. A v0 diz que varia por Asa e o ebook diz que é constante.</li>
+      <li>Unidade do Zoeji. A seção "manifestações cotidianas" está vazia.</li>
+      <li>As Ariku filtram a luz, mas o interior vermelho delas é chamado de fonte de luz.</li>
+      <li>"O teto responde ao chão" mistura a direção da luz.</li>
+      <li>Se a luz Oru traz calor de verdade.</li></ul></div>
+    <div class="box"><h3>Regras incompletas <span class="pill warn">ajuste</span></h3><ul>
+      <li>A 11 não tem consequência, porque é física e não acordo.</li>
+      <li>A 01 tem consequência vaga.</li>
+      <li>A 08 e a 10 fixam as mesmas 3 respirações sem dizer qual manda.</li>
+      <li>A 06 é citada no lugar da 09.</li>
+      <li>O ebook resume as 13 em 7 e corta a ressalva do Temu.</li></ul></div>
+    <div class="box"><h3>Organização <span class="pill warn">ajuste</span></h3><ul>
+      <li>IDs repetidos: COS-002 é "luz do chão" no registro e "etimologia de Akwu" no inventário.</li>
+      <li>O manifesto não tem status de cânone por elemento, só "complete".</li>
+      <li>A premissa existe em duas versões: "esquecemos" e "carregamos e lembramos".</li>
+      <li>Nenhuma regra registra o que muda na ecologia, na sociedade, no visual e na narrativa.</li></ul></div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section>
+  <div class="sec-head">
+    <span class="label">7 · O sistema novo</span>
+    <h2>Cada regra vira uma ficha com cascata</h2>
+    <p>A regra deixa de ser um parágrafo da bíblia e passa a ser uma ficha COS com status. Ela só vira cânone depois da revisão de coerência e da sua aprovação.</p>
+  </div>
+<pre class="mermaid">
+flowchart LR
+  V0[Regra da v0<br/>fonte-existente] --> F[Ficha COS<br/>exploracao]
+  F --> CA[Cascata em 5 níveis<br/>física, ecologia, sociedade,<br/>visual, narrativa]
+  CA --> D[em-desenvolvimento]
+  D --> R{Revisão de coerência<br/>6 itens}
+  R -->|conflito| DEC[Abre uma DEC-<br/>para você decidir]
+  DEC --> F
+  R -->|ok| AP[Sua aprovação]
+  AP --> CN[canone-aprovado<br/>+ registro de cânone]
+  AP -.descarta.-> AQ[arquivada<br/>nunca apagada]
+  CN --> PUB{publicar?}
+  PUB -->|sim| SITE[Site público]
+  PUB -->|não| PRIV[Cânone privado]
+</pre>
+  <div class="sec-head" style="margin-top:12px">
+    <h3>Anatomia da ficha de regra, com o acordo 03 como exemplo</h3>
+    <p>O que a v0 já responde aparece preenchido. O que está em itálico é o que falta escrever.</p>
+  </div>
+  <div class="anat">
+    <div><span class="k">Regra</span>Não adulterar o Bomi Veh.</div>
+    <div><span class="k">Origem</span>O Bomi Veh é o sistema digestivo do mundo e processa a memória dos mortos.</div>
+    <div><span class="k">Quebra</span>Cinza permanente no ponto, sem recuperação.</div>
+    <div><span class="k">Física</span>Liga-se ao estado 5 (ou 4) do Bomi Veh.</div>
+    <div><span class="k">Ecologia</span><span class="todo">O que acontece com Ubomi-chi e Ariku em volta de um ponto cinza?</span></div>
+    <div><span class="k">Sociedade</span><span class="todo">Quem vigia, quem testemunha, que ofício nasce disso?</span></div>
+    <div><span class="k">Visual</span><span class="todo">Como o cinza se lê sob luz Oru e sob luz Temu?</span></div>
+    <div><span class="k">Narrativa</span><span class="todo">Que cena só existe por causa desta regra?</span></div>
+  </div>
+  <p class="ref">Modelos: ficha de regra do mundo (pixar-disney-imagineering.md) · níveis de autoridade de cânone (marvel-dc-lucasfilm-weta-avatar.md) · bíblia de estilo por luz (dreamworks-riot-arcane-sony.md)</p>
+</section>
+
+<!-- 8 -->
+<section>
+  <div class="sec-head">
+    <span class="label">8 · Plano</span>
+    <h2>Três fases até as regras ficarem firmes</h2>
+    <p>São as fases 0, 1 e 2 do passo a passo. Elas vêm antes de geografia, povos e cultura porque tudo depois depende da física.</p>
+  </div>
+  <div class="phases">
+    <div class="phase now">
+      <div class="when"><span class="num">0</span><span class="label">Preparação<br/>primeira semana</span></div>
+      <div class="body"><h3>Arrumar a casa</h3>
+        <ul><li>Uma ficha DEC para cada divergência aberta: D-04, D-09, D-16, D-18, D-19, Kairo e N-01 a N-09</li><li>Regra única de numeração de IDs, para acabar com o COS-002 duplo</li><li>Decidir se as fichas ganham um campo de autoridade de cânone</li><li>Abrir a decisão ética sobre a camada ancestral, sem decidir ainda</li></ul>
+        <p class="done"><b>Pronto quando:</b> toda contradição conhecida tem uma ficha e nenhum ID se repete.</p></div>
+    </div>
+    <div class="phase">
+      <div class="when"><span class="num">1</span><span class="label">Pilares</span></div>
+      <div class="body"><h3>Premissa e pilares</h3>
+        <ul><li>Premissa em uma frase, escolhida entre as duas versões</li><li>De 3 a 5 pilares, com o modelo de documento de pilares dos jogos</li><li>Dez consequências da premissa, uma por pasta</li><li>Toda ficha nova passa a dizer a que pilar serve</li></ul>
+        <p class="done"><b>Pronto quando:</b> qualquer regra pode ser testada contra os pilares.</p></div>
+    </div>
+    <div class="phase">
+      <div class="when"><span class="num">2</span><span class="label">Regras e luz</span></div>
+      <div class="body"><h3>Física da memória</h3>
+        <ul><li>Reescrever cada regra como ficha COS: regra, origem, quebra e cascata, nesta ordem: Akwu, luz, Bomi Veh, Ngurui e Zoeji</li><li>Separar o que é acordo do que é física, começando pela 11</li><li>Ficha do regime de luz por Asa</li><li>Preencher as lacunas: forma do Akwu, período do Ngurui e unidade do Zoeji</li><li>Fichas VIS de Oru, Temu e Limiar, com a Limiar sem brilho</li><li>Teste Monsters, Inc.: que ofício ou economia nasce de cada propriedade</li></ul>
+        <p class="done"><b>Pronto quando:</b> cada regra tem cascata nos 5 níveis, nenhuma fere as invioláveis e a D-09 está decidida ou adiada com as hipóteses lado a lado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section>
+  <div class="sec-head">
+    <span class="label">9 · Só você decide</span>
+    <h2>Perguntas que travam as regras</h2>
+  </div>
+  <div class="box scroll">
+  <table>
+    <thead><tr><th>Pergunta</th><th>Opções na mesa</th><th>Trava</th></tr></thead>
+    <tbody>
+      <tr><td><b>Quantos estados tem o Bomi Veh?</b></td><td>6, como na bíblia, ou 5, com o Saturado como condição e não estado</td><td>Fases 2, 3 e 6</td></tr>
+      <tr><td><b>Quais regras são acordo e quais são física?</b></td><td>Manter as 13 como acordos ou separar a 11 e outras como lei física</td><td>Fase 2</td></tr>
+      <tr><td><b>Qual é a premissa?</b></td><td>"Esquecemos" ou "carregamos e lembramos"</td><td>Fase 1</td></tr>
+      <tr><td><b>O Ngurui varia?</b></td><td>Varia por Asa, como na v0, ou é constante, como no ebook</td><td>Fase 2</td></tr>
+      <tr><td><b>O Bomi Veh tem som?</b></td><td>Só visual ou com som próprio</td><td>Fases 2 e 6</td></tr>
+      <tr><td><b>Como numerar as fichas?</b></td><td>Manter os IDs do inventário ou os do registro de cânone</td><td>Fase 0</td></tr>
+      <tr><td><b>Autoridade de cânone por ficha?</b></td><td>Adotar níveis como os do Holocron da Lucasfilm ou ficar só com os status</td><td>Fase 0</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<footer>
+  <span>Linhas citadas a partir de v0/conteudo/biblia/ e criacao/. Nada nesta página muda o cânone: é o retrato da v0 e a proposta de método.</span>
+  <span>Fontes do diagnóstico: divergencias-para-decidir.md, pontas-soltas.md, inventario-v0.md das pastas 02 e 03, PASSO-A-PASSO.md.</span>
+</footer>
+
+</div>
+
+<script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs";const dark=matchMedia("(prefers-color-scheme: dark)").matches;mermaid.initialize({startOnLoad:true,theme:dark?"dark":"neutral",fontFamily:"Hanken Grotesk, sans-serif"});</script>
+</html>
