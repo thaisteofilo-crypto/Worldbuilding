@@ -41,3 +41,5 @@ Mudança em cosmologia → testar geografia, clima, ecologia, tecnologia, lingua
 # Histórico de decisões
 
 29/11/2026 — criação da estrutura de documentação, sem alterações de lore. Próximas entradas: preencher quando houver uma decisão real.
+
+05/12/2026 — decisão da autora: a v0 (bíblia do repositório, em `v0/conteudo/`) é a base da nova versão. O ebook do Drive passa a ser fonte secundária, tratada como versão simplificada para leitores. As divergências estão em `divergencias-para-decidir.md`: onde a v0 tem resposta única, ela prevalece. Onde a própria v0 se contradiz (D-04 Temiku, D-09 estados do Bomi Veh, D-16 Kemi, D-18 convocação, D-19 conto de Amara), a decisão continua pendente.

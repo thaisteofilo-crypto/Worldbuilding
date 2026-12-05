@@ -1,6 +1,6 @@
 # Divergências para decidir
 
-Consolidação dos inventários v0 (05/12/2026). Cada linha aguarda decisão da autora. Nada foi alterado no cânone. O detalhe e as citações estão no `inventario-v0.md` da pasta indicada.
+Consolidação dos inventários v0 (05/12/2026). Decisão de 05/12: a v0 é a base, e onde ela tem resposta única, ela prevalece sobre o ebook. Continuam pendentes as contradições internas da v0: D-04, D-09, D-16, D-18 e D-19. Nada foi alterado no cânone. O detalhe e as citações estão no `inventario-v0.md` da pasta indicada.
 
 ## Estruturais (mudam a base do mundo)
 
