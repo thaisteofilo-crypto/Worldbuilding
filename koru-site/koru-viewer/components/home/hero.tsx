@@ -12,9 +12,10 @@
  * misturava a ordem) e o atalho "Ir direto ao Livro" (pulava a Bíblia).
  *
  * A apresentação mora em hero-vista.tsx (com story); aqui fica só a busca de dados.
- * Server Component: resolve a faixa de áudio, a imagem de "Abertura da home"
- * (slot-inicio, IDV-06), o banner do topo (slot-banner-home; sem imagem,
- * a capa gerada) e o estado do livro no catálogo.
+ * Server Component: resolve a faixa de áudio, o fundo da 1ª dobra
+ * (slot-banner-home; sem imagem enviada, a pintura da floresta em
+ * public/imagens/home) e o estado do livro no catálogo. O card da Bíblia
+ * leva sempre o grafismo Doppler.
  * Assinatura mantida para o editor ao vivo do admin (primeira, contos, mundo,
  * frase, editor); `livro` é opcional (sem ele, conta o catálogo estático).
  */
@@ -76,9 +77,8 @@ function passoDoLivro(livro: readonly ObraPublicavel[] | undefined, primeira: Ob
 
 export async function Hero({ primeira, contos, mundo, livro, frase = "Um mundo cuja física é feita de memória.", editor = false }: HeroProps) {
   const manifesto = CATALOGO.biblia.find((o) => o.slug === "biblia/manifesto")
-  const [oferta, imagemInicio, imagemBanner] = await Promise.all([
+  const [oferta, imagemBanner] = await Promise.all([
     ofertaDe(manifesto),
-    getImagem("slot-inicio", "home"),
     getImagem("slot-banner-home", "home"),
   ])
   const conto = contos[0] ?? null
@@ -89,11 +89,14 @@ export async function Hero({ primeira, contos, mundo, livro, frase = "Um mundo c
       frase={frase}
       editor={editor}
       banner={
-        imagemBanner ? (
-          <Imagem src={imagemBanner.url} alt={imagemBanner.alt} fill sizes="(min-width: 1280px) 1240px, 100vw" className="object-cover" priority />
-        ) : (
-          <GrafismoDoppler chave="mundo" ajuste="cobrir" proporcao={{ base: 0.75, lg: 2 }} prioridade />
-        )
+        <Imagem
+          src={imagemBanner?.url ?? "/imagens/home/hero-floresta.webp"}
+          alt={imagemBanner?.alt ?? ""}
+          fill
+          sizes="100vw"
+          className="object-cover"
+          priority
+        />
       }
       comece={{
         bibliaHref,
@@ -101,19 +104,7 @@ export async function Hero({ primeira, contos, mundo, livro, frase = "Um mundo c
         totalContos: contos.length,
         livro: passoDoLivro(livro, primeira),
         oferta,
-        ilustracaoDescrita: Boolean(imagemInicio?.alt),
-        ilustracao: imagemInicio ? (
-          <Imagem
-            src={imagemInicio.url}
-            alt={imagemInicio.alt}
-            fill
-            sizes="(min-width: 1024px) 33vw, 100vw"
-            className="object-cover"
-            priority
-          />
-        ) : (
-          <GrafismoDoppler chave="mundo" ajuste="cobrir" proporcao={{ base: 2.4, lg: 1 }} prioridade />
-        ),
+        ilustracao: <GrafismoDoppler chave="mundo" ajuste="cobrir" proporcao={{ base: 2.4, lg: 1 }} prioridade />,
       }}
     />
   )

@@ -3,13 +3,57 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import {
+  BookBookmarkIcon,
   BookOpenIcon,
   BooksIcon,
+  BuildingsIcon,
+  CloudSunIcon,
+  CrownIcon,
+  FilmSlateIcon,
   GavelIcon,
   GearSixIcon,
+  GlobeHemisphereWestIcon,
   HouseIcon,
+  LeafIcon,
+  MagnifyingGlassIcon,
+  MapTrifoldIcon,
+  MaskHappyIcon,
+  NotebookIcon,
+  PaletteIcon,
+  PawPrintIcon,
+  PencilLineIcon,
+  ScrollIcon,
   SealCheckIcon,
+  SparkleIcon,
+  TranslateIcon,
+  TreeIcon,
+  UserIcon,
+  UsersThreeIcon,
 } from "@phosphor-icons/react"
+
+const ICONES_PASTA: Record<string, React.ElementType> = {
+  "00": NotebookIcon,
+  "01": MagnifyingGlassIcon,
+  "02": ScrollIcon,
+  "03": SparkleIcon,
+  "04": MapTrifoldIcon,
+  "05": CloudSunIcon,
+  "06": TreeIcon,
+  "07": LeafIcon,
+  "08": PawPrintIcon,
+  "09": UsersThreeIcon,
+  "10": TranslateIcon,
+  "11": CrownIcon,
+  "12": GlobeHemisphereWestIcon,
+  "13": PaletteIcon,
+  "14": BuildingsIcon,
+  "15": UserIcon,
+  "16": MaskHappyIcon,
+  "17": PencilLineIcon,
+  "18": FilmSlateIcon,
+  "19": BookBookmarkIcon,
+  "20": SealCheckIcon,
+}
 
 import {
   SidebarContent,
@@ -46,7 +90,7 @@ function Item({
 }) {
   return (
     <SidebarMenuItem>
-      <SidebarMenuButton asChild isActive={active} tooltip={label} closeOnSelect>
+      <SidebarMenuButton asChild size="sm" className="h-8 group-data-[collapsible=icon]:size-8!" isActive={active} tooltip={prefix ? `${prefix} ${label}` : label} closeOnSelect>
         <Link href={href} aria-current={active ? "page" : undefined}>
           {Icon ? <Icon aria-hidden="true" /> : <span aria-hidden="true" className="w-5 shrink-0 text-caption tabular-nums text-muted-foreground">{prefix}</span>}
           <span>{label}</span>
@@ -71,7 +115,7 @@ export function NavView({ pastas, acervo }: NavData) {
         <SidebarGroup>
           <SidebarGroupLabel>Visão geral</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-0.5">
               <Item href="/" label="Painel" icon={HouseIcon} active={pathname === "/"} />
             </SidebarMenu>
           </SidebarGroupContent>
@@ -79,9 +123,9 @@ export function NavView({ pastas, acervo }: NavData) {
         <SidebarGroup>
           <SidebarGroupLabel>Processo</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-0.5">
               {pastas.map((p) => (
-                <Item key={p.slug} href={`/pasta/${p.slug}`} label={p.nome} prefix={p.numero} badge={p.arquivos} active={is(`/pasta/${p.slug}`)} />
+                <Item key={p.slug} href={`/pasta/${p.slug}`} label={p.nome} prefix={p.numero} icon={ICONES_PASTA[p.numero] ?? NotebookIcon} badge={p.arquivos} active={is(`/pasta/${p.slug}`)} />
               ))}
             </SidebarMenu>
           </SidebarGroupContent>
@@ -89,7 +133,7 @@ export function NavView({ pastas, acervo }: NavData) {
         <SidebarGroup>
           <SidebarGroupLabel>Acervo</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-0.5">
               {acervo.map((g) => (
                 <Item key={g.slug} href={`/acervo/${g.slug}`} label={g.titulo} icon={BooksIcon} active={is(`/acervo/${g.slug}`)} />
               ))}
@@ -99,7 +143,7 @@ export function NavView({ pastas, acervo }: NavData) {
         <SidebarGroup>
           <SidebarGroupLabel>Decisões</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-0.5">
               <Item href="/decisoes" label="Divergências" icon={GavelIcon} active={is("/decisoes")} />
               <Item href="/canone" label="Cânone" icon={SealCheckIcon} active={is("/canone")} />
             </SidebarMenu>
@@ -108,7 +152,7 @@ export function NavView({ pastas, acervo }: NavData) {
         <SidebarGroup>
           <SidebarGroupLabel>Sistema</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-0.5">
               <Item href="/sistema/sistema-de-desenvolvimento" label="Sistema de desenvolvimento" icon={GearSixIcon} active={is("/sistema/sistema-de-desenvolvimento")} />
               <Item href="/sistema/guia-mestre" label="Guia mestre" icon={BookOpenIcon} active={is("/sistema/guia-mestre")} />
             </SidebarMenu>
