@@ -1,0 +1,239 @@
+/*
+ * muundo · tokens de componente (nível 3) da família actions-forms.
+ * Variáveis --<componente>-<propriedade>, apontando para tokens semânticos
+ * sempre que possível. Valores padrão reproduzem o visual do tema de referência.
+ * Ver README.md nesta pasta.
+ */
+
+@layer theme {
+  :root,
+  :host {
+    /* Alvo de toque mínimo de todo controle (botão, caixa, alça). */
+    --touch-target: 2.75rem;
+    /* Camada local: só põe um controle acima dos vizinhos (item ativo, foco).
+       Para sobreposição de painéis use os z-* do contrato. */
+    --control-z-raised: 1;
+    /* Contorno que identifica o controle (switch desligado, radio): >= 3:1 sobre
+       fundo e superfície. Separado de --color-border para não engrossar as divisórias. */
+    --control-border: var(--color-border);
+
+    /* Botão */
+    --button-height-lg: 3.5rem;
+    --button-height-md: 3rem;
+    --button-height-sm: 2.75rem;
+    --button-size-icon: 2.75rem;
+    --button-size-icon-sm: 2.25rem;
+    --button-padding-x-lg: 1.5rem;
+    --button-padding-x-md: 1.1875rem;
+    --button-padding-x-sm: 1rem;
+    /* Desabilitado: some pela opacidade (e, nos cheios, fundo neutro), sem tracejado. */
+    --button-disabled-opacity: 0.5;
+    /* Secondary: separa-se por preenchimento e, se o tema define
+       --color-border-control, por um fio de 1px. Sobre superfície o fundo
+       sobe um degrau (regra de contexto abaixo). */
+    --button-secondary-bg: var(--color-secondary);
+    --button-secondary-bg-hover: var(--color-secondary-hover);
+    --button-secondary-border: var(--color-border-control);
+
+    /* Caixa de marcar: desenhada pelo sistema (não a nativa) para o contorno
+       ser o mesmo do radio e do switch (--control-border, >= 3:1). */
+    --checkbox-size: 1.5rem;
+    --checkbox-radius: 0.25rem;
+    --checkbox-border-width: 1px;
+    --checkbox-glyph-size: 1rem;
+    /* Máscaras do traço (só a forma conta; a cor vem de --color-primary-foreground). */
+    --checkbox-mask-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    --checkbox-mask-mixed: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8h9' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+
+    /* Campos de texto (input, textarea, select, select nativo, grupo, data,
+       combobox, casa de OTP). O campo se separa por fundo próprio e por um
+       fio interno de 1px na cor --color-border-control (transparente por
+       padrão; o tema decide se há contorno). O fundo
+       inverte conforme o que está atrás (ver regra de contexto abaixo):
+       sobre o fundo da página o campo é superfície; sobre uma superfície
+       (cartão), é fundo. Foco: contorno de 2px na cor de foco, com recuo.
+       Erro: fundo danger-subtle + anel interno danger de 2px. */
+    --field-bg: var(--color-surface);
+    --field-bg-hover: var(--color-surface-active);
+    --field-bg-invalid: var(--color-danger-subtle);
+    --field-disabled-mix: 50%; /* desabilitado: o fundo do campo pela metade, sem sombra */
+    --field-shadow: inset 0 0 0 1px var(--color-border-control); /* fio do campo; some no desabilitado */
+    --field-error-fg: var(--color-danger); /* texto de erro; escurece sobre superfície para manter 4.5:1 */
+    --field-shadow-invalid: inset 0 0 0 2px var(--color-danger);
+    --field-shadow-active: inset 0 0 0 2px var(--color-ring); /* casa de OTP em edição */
+    --field-height-md: 3rem;
+    --field-height-sm: 2.75rem;
+    --field-font-size: 1rem; /* 16px: abaixo disso o iOS dá zoom ao focar */
+    --field-radius: var(--radius-control);
+    --field-textarea-min-height: 7rem;
+    --otp-slot-size: 3rem;
+    --otp-slot-size-compact: 2.5rem; /* celular estreito: 6 casas cabem em 320px */
+
+    /* Select */
+    --select-trigger-height-lg: 4rem;
+
+    /* Barra de progresso: trilho só por fundo (sem fio). */
+    --progress-track: var(--color-surface-active);
+    --progress-fill: var(--color-foreground);
+
+    /* Interruptor (trilho + alça + curso da alça) */
+    --switch-width-md: 3rem;
+    --switch-height-md: 1.75rem;
+    --switch-thumb-md: 1.25rem;
+    --switch-travel-md: 1.375rem;
+    --switch-width-sm: 2.25rem;
+    --switch-height-sm: 1.25rem;
+    --switch-thumb-sm: 0.875rem;
+    --switch-travel-sm: 1rem;
+    --switch-thumb-offset: 0.125rem;
+
+    /* Grupo de alternância: cápsula com recuo; raio interno = externo − recuo
+       (pílulas dos dois lados, então os cantos ficam concêntricos). */
+    --toggle-group-padding: 0.25rem;
+
+    /* Calendário */
+    --calendar-cell-size: var(--touch-target);
+
+    /* Cartão de escolha */
+    --choice-marker-size: 2rem;
+
+    /* Campo de comentário */
+    --comment-input-width: 26.25rem;
+    --comment-input-leading: 1.6;
+    --comment-input-file-max: 12.5rem;
+    --comment-input-max-height: 10rem;
+
+    /* Formulários longos (stepper, campos especiais, questionário) */
+    --stepper-marker-size: 1.75rem;
+    --scale-point-size: var(--touch-target);
+    --scale-track-height: 2px;
+    --swatch-height: 3.5rem;
+    --sample-art-height: 9rem;
+    --sample-art-height-compact: 5.5rem; /* celular: grade de 2 colunas */
+    --question-gap: 1.25rem;
+    --questionnaire-nav-width: 17rem;
+    --questionnaire-bar-height: 4.5rem;
+
+    /* Cartão de entrada (template auth): estreito no celular, duas metades no lg. */
+    --auth-card-width: 26.25rem;
+    --auth-card-width-wide: 67.5rem;
+    --auth-card-height: 42.5rem;
+    --auth-card-max-height: min(50rem, calc(100dvh - 3rem));
+  }
+}
+
+/* Contorno de foco para um contêiner cujo campo (input/textarea) recebeu foco
+   por teclado: o contorno desenha o contêiner inteiro, não o campo. Botões de
+   dentro têm o próprio foco. */
+@utility field-focus-ring {
+  &:has(:is(input, textarea):focus-visible) {
+    outline: var(--focus-ring-width) solid var(--color-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+}
+
+/* Fundo do campo conforme o que está atrás: dentro de uma superfície o campo
+   vira fundo; dentro de fundo, superfície. :where() não pesa na
+   especificidade, então className do campo sempre vence. */
+:where(.bg-surface, [data-field-context="surface"]) {
+  --field-error-fg: color-mix(in oklab, var(--color-danger) 85%, var(--color-foreground));
+  --field-bg: var(--color-background);
+  --field-bg-hover: var(--color-surface-hover);
+  --button-secondary-bg: var(--color-surface-active);
+  --button-secondary-bg-hover: color-mix(in oklab, var(--color-surface-active) 88%, var(--color-foreground));
+}
+:where(.bg-background, [data-field-context="background"]) {
+  --field-bg: var(--color-surface);
+  --field-bg-hover: var(--color-surface-active);
+}
+/* Sobre uma faixa ativa (barra de seleção, linha marcada) o secondary vira
+   fundo da página, para continuar destacado pelo preenchimento. */
+:where(.bg-surface-active) {
+  --button-secondary-bg: var(--color-background);
+  --button-secondary-bg-hover: var(--color-surface-hover);
+}
+/* No escuro, sem fio de controle (o campo se separa pelo fundo). */
+:where(.dark) {
+  --field-shadow: none;
+  --button-secondary-border: transparent;
+}
+
+/* Pele de todo campo de texto: fundo + fio interno (--field-shadow). Funciona no
+   próprio controle (input, textarea, gatilho) e num contêiner que embrulha o
+   controle (grupo, combobox): erro e desabilitado também são lidos por :has.
+   Quem aplica põe o próprio contorno de foco (focus-ring ou
+   field-focus-ring). */
+@utility field-surface {
+  border-width: 0;
+  background-color: var(--field-bg);
+  box-shadow: var(--field-shadow);
+  transition-property: background-color, box-shadow;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-soft);
+  &:hover:not(:disabled, [data-disabled], :has(:disabled), :focus-visible) {
+    background-color: var(--field-bg-hover);
+  }
+  &:is([aria-invalid="true"], :has([aria-invalid="true"])) {
+    background-color: var(--field-bg-invalid);
+    box-shadow: var(--field-shadow-invalid);
+  }
+  &:is(:disabled, [data-disabled], :has(> :disabled)) {
+    cursor: not-allowed;
+    background-color: color-mix(in oklab, var(--field-bg) var(--field-disabled-mix), transparent);
+    box-shadow: none;
+  }
+}
+
+/* Caixa de marcar. Desmarcada: fundo da página + contorno do controle.
+   Marcada ou mista: preenchida na cor primária com o traço por máscara no
+   ::after (o ::before é o alvo de toque de 44px). Foco: focus-ring de quem
+   aplica. Erro: contorno danger. Desabilitada: contorno e fundo apagados. */
+@utility checkbox-box {
+  appearance: none;
+  display: inline-grid;
+  place-content: center;
+  margin: 0;
+  width: var(--checkbox-size);
+  height: var(--checkbox-size);
+  border: var(--checkbox-border-width) solid var(--control-border);
+  border-radius: var(--checkbox-radius);
+  background-color: var(--color-background);
+  transition-property: background-color, border-color;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-soft);
+  &::after {
+    content: "";
+    width: var(--checkbox-glyph-size);
+    height: var(--checkbox-glyph-size);
+    background-color: var(--color-primary-foreground);
+    mask: var(--checkbox-mask-check) center / contain no-repeat;
+    opacity: 0;
+  }
+  &:hover:not(:disabled, :checked, :indeterminate) {
+    background-color: var(--color-surface-hover);
+  }
+  &:is(:checked, :indeterminate) {
+    border-color: var(--color-primary);
+    background-color: var(--color-primary);
+  }
+  &:is(:checked, :indeterminate)::after {
+    opacity: 1;
+  }
+  &:indeterminate::after {
+    mask-image: var(--checkbox-mask-mixed);
+  }
+  &[aria-invalid="true"] {
+    border-color: var(--color-danger);
+  }
+  &:disabled {
+    border-color: color-mix(in oklab, var(--control-border) 40%, transparent);
+    background-color: color-mix(in oklab, var(--color-surface) 50%, transparent);
+  }
+  &:disabled:is(:checked, :indeterminate) {
+    border-color: var(--color-surface-active);
+    background-color: var(--color-surface-active);
+  }
+  &:disabled::after {
+    background-color: var(--color-muted-foreground);
+  }
+}

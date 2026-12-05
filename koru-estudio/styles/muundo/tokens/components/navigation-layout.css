@@ -1,0 +1,96 @@
+/*
+ * muundo · tokens de componente (nível 3) da família navigation-layout.
+ * Variáveis --<componente>-<propriedade>, apontando para tokens semânticos
+ * sempre que possível. Valores padrão reproduzem o visual do tema Korú.
+ * Ver README.md nesta pasta.
+ */
+
+@layer theme {
+  :root,
+  :host {
+    /* ─── Sidebar ─── */
+    --sidebar-width: 16rem; /* aberta */
+    --sidebar-width-icon: 3.5rem; /* recolhida em ícones */
+    --sidebar-gap-collapsed: var(--sidebar-width-icon); /* faixa reservada quando recolhida (offcanvas) */
+    --sidebar-item-height-sm: 2.75rem;
+    --sidebar-item-height-md: 3rem;
+    --sidebar-item-height-lg: 3.5rem;
+    --sidebar-search-height: 3rem;
+    --sidebar-trigger-left: 0.75rem; /* posição do gatilho fixo (offcanvas e celular) */
+    --sidebar-trigger-top: 0.375rem;
+    --sidebar-drawer-max-height: 80dvh; /* gaveta do celular */
+    --sidebar-label-tracking: 0.14em; /* rótulo de grupo em caixa alta */
+    /* Painel sem fios: flutua com recuo da tela, separado por fundo e sombra.
+       Cantos concêntricos: raio do item = raio do painel − recuo interno. */
+    --sidebar-offset: 0.75rem; /* recuo do painel até a borda da tela */
+    --sidebar-radius: 1.75rem; /* 28px */
+    --sidebar-padding: 0.5rem; /* recuo interno dos itens */
+    --sidebar-item-radius: calc(var(--sidebar-radius) - var(--sidebar-padding)); /* 20px */
+    --sidebar-group-gap: 0.75rem; /* espaço que substitui o separador */
+    --sidebar-shadow: var(--shadow-floating);
+    --sidebar-bg: var(--color-background); /* painel no papel (muted mantém ≥ 4.5:1) */
+    --sidebar-item-active-bg: var(--color-surface); /* ativo marcado por fundo */
+    --sidebar-field-bg: var(--color-surface); /* busca: campo em cartão */
+
+    /* ─── Accordion ─── */
+    --accordion-content-max: 664px; /* medida do texto aberto */
+    --accordion-trigger-pt: 0.75rem; /* 12 em cima, 15 embaixo: centro óptico da pergunta */
+    --accordion-trigger-pb: 0.9375rem;
+
+    /* ─── Navigation menu ─── */
+    --navigation-menu-arrow-top: 60%; /* ponta do indicador sobre o painel */
+
+    /* ─── Floating button ─── */
+    --floating-button-size: 3rem;
+
+    /* ─── Tabs: contador na aba ─── */
+    --tabs-count-size: 1.125rem; /* 18px: círculo com 1 dígito */
+    --tabs-count-padding-x: 0.3125rem; /* com 2+ dígitos o círculo vira pílula */
+    --tabs-count-font-size: 0.6875rem; /* 11px, abaixo do text-caption */
+  }
+
+  /* Sidebar inset: a barra se funde ao fundo tonal; o ativo volta ao papel. */
+  [data-slot="sidebar"][data-variant="inset"] {
+    --sidebar-bg: var(--color-surface);
+    --sidebar-item-active-bg: var(--color-background);
+    --sidebar-field-bg: var(--color-background);
+  }
+}
+
+/*
+ * Acordeão: transição de altura até `auto` (interpolate-size), não keyframes.
+ * Interrompido no meio, volta do ponto onde está, sem salto. Abre em
+ * duration-base com ease-emphasized e fecha em duration-fast com
+ * ease-standard. O Radix zera a duração inline para medir; o !important
+ * segura a duração (só depois do 1º quadro, `data-ready`, para o item que já
+ * nasce aberto não crescer no carregamento). `exit-hold` segura a desmontagem
+ * até o fim da saída. Sem interpolate-size (Safari, Firefox) a altura troca
+ * direto e só a opacidade anima. Com movimento reduzido, a regra global de
+ * base.css já limita a transição a opacidade em 150ms.
+ */
+@layer utilities {
+  [data-slot="accordion-content"] {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+  }
+  [data-slot="accordion-content"][data-ready] {
+    transition-property: height, opacity;
+    transition-duration: var(--duration-base) !important;
+    transition-timing-function: var(--ease-emphasized), var(--ease-standard);
+  }
+  [data-slot="accordion-content"][data-state="closed"] {
+    height: 0;
+    opacity: 0;
+    animation: exit-hold var(--duration-fast) both;
+  }
+  [data-slot="accordion-content"][data-ready][data-state="closed"] {
+    transition-duration: var(--duration-fast) !important;
+    transition-timing-function: var(--ease-standard);
+  }
+  @starting-style {
+    [data-slot="accordion-content"][data-ready][data-state="open"] {
+      height: 0;
+      opacity: 0;
+    }
+  }
+}

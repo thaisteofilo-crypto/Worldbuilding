@@ -1,0 +1,450 @@
+/*
+ * muundo · tema Korú
+ *
+ * Papel claro com tinta quase preta, paleta de calendário (um tom por mês),
+ * Inter Tight 300 nos títulos e Hanken Grotesk no texto e na interface.
+ * Superfícies escuras dentro do claro (menu, rodapé, toast) usam
+ * `bg-surface-inverse` com `data-surface="inverse"`.
+ *
+ * Ativação: `data-theme="koru"` no <html> (ou numa sub-árvore). Importado
+ * sozinho, também vale como padrão em :root sem data-theme. Modo escuro:
+ * classe .dark no mesmo elemento do data-theme ou num ancestral dentro dele
+ * (bloco no fim do arquivo).
+ *
+ * Estrutura:
+ *   1. Fontes: ficam em koru-fonts.css (@font-face com os .woff2 embutidos,
+ *      gerado por scripts/build-registry.mjs). Importe os dois arquivos.
+ *   2. Primitivos --ref-* (paleta por papel de tom + 12 meses + noite).
+ *   3. Mapeamento semântico (o contrato de tokens/base.css).
+ *   4. Modo escuro (só remapeia; primitivos ficam no bloco principal).
+ *
+ * Fica FORA do sistema (domínio do site Korú, declarar no próprio projeto):
+ * nomes semânticos das luzes do mundo (--color-oru etc.; os primitivos
+ * --ref-oru, --ref-temu, --ref-bomi, --ref-solido e --ref-azulfrio ficam aqui
+ * e alimentam os tons gold, sky e lime e o gráfico), nomes de
+ * ilustração legados (coral, pinho...), ritmo vertical da leitura
+ * (--leitura-*), alturas de app (--player-h, --publicar-h), fonte de
+ * diagrama, os pares de cor por obra do grafismo e o gerador de cores para
+ * next/og. O par principal do grafismo (--graphic-*) fica aqui. Receita no fim deste
+ * arquivo.
+ */
+
+:root:not([data-theme]),
+[data-theme="koru"] {
+  /* ─── Primitivos: paleta por papel de tom ─── */
+  --ref-neutral-0: #f6f0e4; /* papel */
+  --ref-cream: #fcf9f3; /* creme: cartões e campos, um passo mais claro que o papel */
+  --ref-neutral-50: #f0e8da; /* papel → areia */
+  --ref-neutral-100: #eadfd0; /* areia */
+  --ref-neutral-200: #dccdb9; /* areia escurecida */
+  --ref-neutral-400: #a8977f;
+  --ref-neutral-700: #7d6058; /* texto auxiliar, 5:1 sobre papel */
+  --ref-neutral-750: #765a52; /* terra queimada */
+  --ref-neutral-780: #58443e; /* texto secundário: 8.0:1 sobre papel, ≥ 4.5:1 sobre toda superfície */
+  --ref-neutral-900: #2a2420; /* tinta */
+  --ref-red-600: #b5373a;
+  --ref-orange-500: #e0563b;
+  --ref-ochre-500: #c27f2e;
+  --ref-yellow-300: #dcd77f;
+  --ref-yellow-500: #c9a227; /* mostarda: decorativo, 2.1:1, nunca texto */
+  --ref-yellow-800: #7a560a; /* mostarda queimada, 5.85:1 sobre papel */
+  --ref-green-600: #1e8b45;
+  --ref-green-700: #17703a; /* 5.4:1 sobre papel */
+  --ref-teal-200: #9ec4ba;
+  --ref-blue-600: #0b86bf;
+  --ref-blue-900: #1f3d5c; /* azul escuro queimado, 9.8:1 sobre papel */
+  --ref-lilac-300: #b3a0c8;
+  --ref-rose-300: #d99c97;
+  --ref-shadow-rgb: 42 36 32; /* tinta, para sombras com alfa */
+
+  /* ─── Primitivos: estado (usabilidade) ───
+     Derivados dos meses, com a luminosidade espaçada para os quatro estados
+     se separarem também em deuteranopia e protanopia (ΔE2000 ≥ 12 entre
+     pares, docs/qa/cores/usabilidade.md). */
+  --ref-sea-700: color-mix(in oklab, var(--ref-green-600) 50%, var(--ref-blue-900)); /* maio com azul queimado: sucesso */
+  --ref-ochre-700: color-mix(in oklab, var(--ref-ochre-500) 56%, var(--ref-neutral-900)); /* Oru queimado: aviso (56%: mantém 4,5:1 sobre o fundo suave de 16%) */
+  --ref-red-800: color-mix(in oklab, var(--ref-red-600) 50%, var(--ref-neutral-900)); /* fevereiro vinho: erro */
+
+  /* ─── Primitivos: noite (modo escuro) ───
+     O escuro parte da tinta, que já é a superfície escura do site (menu,
+     rodapé, toast): terra à noite, nunca preto puro. Os tons claros são os
+     meses clareados com papel, para leitura sobre a tinta. */
+  --ref-neutral-1000: #14100e; /* sombra da noite */
+  --ref-neutral-850: #2f2924; /* tinta → terra (hover) */
+  --ref-neutral-800: #3a322c; /* terra (cartões) */
+  --ref-neutral-750-dark: #4a4038; /* terra escurecida (ativo, linha fina) */
+  --ref-neutral-300: #c4b39c; /* areia na sombra: texto auxiliar */
+  --ref-red-300: #ec8d87; /* fevereiro clareado */
+  --ref-ochre-300: #e3ac62; /* setembro clareado: luz Oru, dourado */
+  --ref-ochre-800: #6b4719; /* setembro na sombra: seleção */
+  --ref-green-300: #7fcf98; /* maio clareado */
+  --ref-blue-300: #8cc6e8; /* agosto clareado */
+  --ref-lilac-200: #cdbfdd; /* abril clareado: luz Temu */
+  --ref-sea-300: color-mix(in oklab, var(--ref-green-300) 50%, var(--ref-blue-300)); /* maio com agosto: sucesso no escuro */
+
+  /* ─── Primitivos: calendário (um tom por mês, jan → dez) ───
+     Março, maio e agosto não chegam ao contraste mínimo de leitura: só em
+     faixas finas, nunca atrás de texto. */
+  --ref-cal-01: var(--ref-teal-200);
+  --ref-cal-02: var(--ref-red-600);
+  --ref-cal-03: var(--ref-orange-500);
+  --ref-cal-04: var(--ref-lilac-300);
+  --ref-cal-05: var(--ref-green-600);
+  --ref-cal-06: var(--ref-neutral-100);
+  --ref-cal-07: var(--ref-neutral-400);
+  --ref-cal-08: var(--ref-blue-600);
+  --ref-cal-09: var(--ref-ochre-500);
+  --ref-cal-10: var(--ref-yellow-300);
+  --ref-cal-11: var(--ref-neutral-700);
+  --ref-cal-12: var(--ref-rose-300);
+  /* Tons extras para séries com mais de 12 itens (não são meses). */
+  --ref-cal-13: var(--ref-yellow-500);
+  --ref-cal-14: var(--ref-blue-900);
+
+  /* ─── Primitivos: identidade do mundo (nomes do site) ───
+     Luzes e estados do Bomi Veh e a névoa de areia, como apelidos dos meses.
+     Alimentam os tons gold, sky e lime e o gráfico. */
+  --ref-oru: var(--ref-cal-09); /* luz Oru, teto dourado */
+  --ref-temu: var(--ref-cal-04); /* luz Temu, lilás-frio */
+  --ref-bomi: var(--ref-cal-12); /* Bomi Veh vivo */
+  --ref-solido: var(--ref-cal-11); /* Bomi Veh solidificado, Onkweri */
+  --ref-azulfrio: var(--ref-cal-01); /* azul-frio: Amara, Temiku, rastro de Oruku */
+  --ref-mist-50: var(--ref-neutral-50);
+  --ref-mist-100: var(--ref-neutral-100);
+  --ref-mist-200: var(--ref-neutral-200);
+
+  /* Séries de gráfico com a paleta do calendário. As quatro primeiras
+     (janeiro, fevereiro, agosto e a mostarda) são as mais distantes entre si
+     também em deuteranopia e protanopia; Oru e Temu entram em seguida. */
+  --chart-1: var(--ref-azulfrio);
+  --chart-2: var(--ref-cal-02);
+  --chart-3: var(--ref-cal-08);
+  --chart-4: var(--ref-cal-13);
+  --chart-5: var(--ref-temu);
+  --chart-6: var(--ref-bomi);
+  --chart-7: var(--ref-oru);
+  --chart-8: var(--ref-solido);
+
+  /* Grafismo (série Faixas): o par principal da marca, bomi (A, topo) e
+     azul-frio (B), sobre papel e areia. Decorativo, nunca texto. */
+  --graphic-a: var(--ref-rose-300);
+  --graphic-b: var(--ref-teal-200);
+  --graphic-paper: var(--ref-neutral-0);
+  --graphic-bg: var(--ref-neutral-100);
+
+  /* ─── Superfície e texto ─── */
+  --color-background: var(--ref-neutral-0);
+  --color-foreground: var(--ref-neutral-900);
+  --color-surface: var(--ref-cream);
+  --color-surface-hover: var(--ref-neutral-50);
+  --color-surface-active: var(--ref-neutral-200);
+  --color-surface-inverse: var(--ref-neutral-900);
+  --color-on-surface-inverse: var(--ref-neutral-0);
+  --color-muted-foreground: var(--ref-neutral-780);
+  --color-border: var(--ref-neutral-900);
+  --color-border-subtle: var(--ref-neutral-200);
+  --color-ring: var(--ref-neutral-900);
+  --color-selection: var(--ref-yellow-300);
+  --color-overlay: rgb(234 223 208 / 0.8); /* areia a 80% */
+
+  /* ─── Ação ─── */
+  --color-primary: var(--ref-neutral-900);
+  --color-primary-foreground: var(--ref-neutral-0);
+  --color-primary-hover: var(--ref-red-600);
+  --color-secondary: var(--ref-cream);
+  --color-secondary-foreground: var(--ref-neutral-900);
+  --color-secondary-hover: var(--ref-neutral-100);
+  --color-destructive: var(--ref-red-600);
+  --color-destructive-foreground: var(--ref-neutral-0);
+
+  /* ─── Estado (usabilidade) ───
+     Cores de produto tiradas dos meses, todas ≥5:1 sobre papel: azul
+     queimado (info), maio com azul queimado (sucesso), Oru queimado (aviso)
+     e fevereiro vinho (erro). Com verde, mostarda e o vermelho de fevereiro
+     puros, aviso, erro e sucesso se confundiam em deuteranopia e protanopia
+     (ΔE 7–8): agora a luminosidade e o matiz se afastam (ΔE ≥ 12). O
+     vermelho de fevereiro segue no botão destrutivo. Texto sobre a cor cheia
+     é o papel. O fundo suave é 16% da cor no papel. */
+  --color-info: var(--ref-blue-900);
+  --color-info-foreground: var(--ref-neutral-0);
+  --color-info-subtle: color-mix(in oklab, var(--color-info) 16%, var(--ref-neutral-0));
+  --color-success: var(--ref-sea-700);
+  --color-success-foreground: var(--ref-neutral-0);
+  --color-success-subtle: color-mix(in oklab, var(--color-success) 16%, var(--ref-neutral-0));
+  --color-warning: var(--ref-ochre-700);
+  --color-warning-foreground: var(--ref-neutral-0);
+  --color-warning-subtle: color-mix(in oklab, var(--color-warning) 16%, var(--ref-neutral-0));
+  --color-danger: var(--ref-red-800);
+  --color-danger-foreground: var(--ref-neutral-0);
+  --color-danger-subtle: color-mix(in oklab, var(--color-danger) 16%, var(--ref-neutral-0));
+
+  /* ─── Tons decorativos (tags, categorias, legendas) ───
+     Sem significado de estado. Cada tom sai da paleta do calendário: o fundo
+     é o tom misturado ao papel, o texto é o tom escurecido com tinta até
+     passar de 4.7:1 sobre o próprio fundo. Pares conferidos na story
+     Foundations/Colors. */
+  --color-tone-neutral-subtle: color-mix(in oklab, var(--ref-neutral-400) 30%, var(--ref-neutral-0));
+  --color-tone-neutral: color-mix(in oklab, var(--ref-neutral-400) 45%, var(--ref-neutral-900));
+  --color-tone-red-subtle: color-mix(in oklab, var(--ref-red-600) 16%, var(--ref-neutral-0));
+  --color-tone-red: color-mix(in oklab, var(--ref-red-600) 85%, var(--ref-neutral-900));
+  --color-tone-orange-subtle: color-mix(in oklab, var(--ref-orange-500) 20%, var(--ref-neutral-0));
+  --color-tone-orange: color-mix(in oklab, var(--ref-orange-500) 60%, var(--ref-neutral-900));
+  --color-tone-yellow-subtle: color-mix(in oklab, var(--ref-yellow-500) 28%, var(--ref-neutral-0));
+  --color-tone-yellow: color-mix(in oklab, var(--ref-yellow-500) 45%, var(--ref-neutral-900));
+  --color-tone-green-subtle: color-mix(in oklab, var(--ref-green-600) 16%, var(--ref-neutral-0));
+  --color-tone-green: color-mix(in oklab, var(--ref-green-600) 70%, var(--ref-neutral-900));
+  --color-tone-teal-subtle: color-mix(in oklab, var(--ref-teal-200) 40%, var(--ref-neutral-0));
+  --color-tone-teal: color-mix(in oklab, var(--ref-teal-200) 40%, var(--ref-neutral-900));
+  --color-tone-blue-subtle: color-mix(in oklab, var(--ref-blue-900) 14%, var(--ref-neutral-0));
+  --color-tone-blue: var(--ref-blue-900);
+  /* Lilás e rosa escurecem para um fundo do próprio matiz (azul e vermelho
+     com tinta): com tinta pura ficariam marrons, iguais ao tom brown. */
+  --color-tone-purple-subtle: color-mix(in oklab, var(--ref-lilac-300) 35%, var(--ref-neutral-0));
+  --color-tone-purple: color-mix(in oklab, var(--ref-lilac-300) 35%, color-mix(in oklab, var(--ref-blue-900) 50%, var(--ref-neutral-900)));
+  --color-tone-pink-subtle: color-mix(in oklab, var(--ref-rose-300) 35%, var(--ref-neutral-0));
+  --color-tone-pink: color-mix(in oklab, var(--ref-rose-300) 20%, color-mix(in oklab, var(--ref-red-600) 50%, var(--ref-neutral-900)));
+  --color-tone-brown-subtle: color-mix(in oklab, var(--ref-neutral-700) 20%, var(--ref-neutral-0));
+  --color-tone-brown: color-mix(in oklab, var(--ref-neutral-700) 80%, var(--ref-neutral-900));
+  /* Tons de identidade: Oru (gold), agosto (sky) e outubro (lime). A névoa
+     de areia já é o tom neutral e a superfície. */
+  --color-tone-gold-subtle: color-mix(in oklab, var(--ref-oru) 20%, var(--ref-neutral-0));
+  --color-tone-gold: color-mix(in oklab, var(--ref-oru) 50%, var(--ref-neutral-900));
+  --color-tone-sky-subtle: color-mix(in oklab, var(--ref-cal-08) 20%, var(--ref-neutral-0));
+  --color-tone-sky: color-mix(in oklab, var(--ref-cal-08) 55%, var(--ref-neutral-900));
+  --color-tone-lime-subtle: color-mix(in oklab, var(--ref-cal-10) 45%, var(--ref-neutral-0));
+  --color-tone-lime: color-mix(in oklab, var(--ref-cal-10) 30%, var(--ref-neutral-900));
+
+  /* ─── Raio: 6 (botão, capa, foco), 12 (painel), 24 (sheet), pílula ─── */
+  --radius-control: 6px;
+  --radius-panel: 12px;
+  --radius-sheet: 24px;
+  --radius-pill: 9999px;
+
+  /* ─── Sombra ─── */
+  --elevation-raised: 0 2px 6px 0 rgb(var(--ref-shadow-rgb) / 0.2);
+  --elevation-floating: 0 1px 3px 0 rgb(var(--ref-shadow-rgb) / 0.3);
+  --elevation-overlay: 0 0 6px 0 rgb(var(--ref-shadow-rgb) / 0.4);
+  --elevation-inset-selected: inset 0 0 0 1px var(--color-foreground);
+  --elevation-inset-error: inset 0 0 0 1px var(--color-danger);
+
+  /* ─── Tipo ───
+     Texto: Hanken Grotesk, entreletra 0.01em, entrelinha 1.4.
+     Títulos: Inter Tight 300, entreletra -0.03em. Mono aponta para Hanken
+     (fidelidade ao site atual, que não tem fonte mono própria). */
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+  --font-display: "Inter Tight", system-ui, sans-serif;
+  --font-mono: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 300;
+  --leading-body: 1.4;
+  --tracking-body: 0.01em;
+
+  /* Escala fluida 390 → 1440 (exata nas duas pontas). */
+  --text-caption: clamp(0.75rem, 0.7268rem + 0.0952vw, 0.8125rem); /* 12 → 13 */
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.01em;
+  --text-body-sm: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem); /* 15 → 16 */
+  --text-body-sm--line-height: 1.45;
+  --text-body-sm--letter-spacing: 0.01em;
+  --text-ui: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem); /* 15 → 16 */
+  --text-ui--line-height: 1.4;
+  --text-ui--letter-spacing: 0.01em;
+  --text-body: clamp(1.125rem, 1.0554rem + 0.2857vw, 1.3125rem); /* 18 → 21 */
+  --text-body--line-height: 1.4;
+  --text-body--letter-spacing: 0.01em;
+  --text-lead: clamp(1.25rem, 1.1571rem + 0.381vw, 1.5rem); /* 20 → 24 */
+  --text-lead--line-height: 1.386;
+  --text-lead--letter-spacing: 0.01em;
+  --text-heading-sm: clamp(1.3125rem, 1.2429rem + 0.2857vw, 1.5rem); /* 21 → 24 */
+  --text-heading-sm--line-height: 1.25;
+  --text-heading-sm--letter-spacing: -0.01em;
+  --text-heading: clamp(1.75rem, 1.4714rem + 1.1429vw, 2.5rem); /* 28 → 40 */
+  --text-heading--line-height: 1.2;
+  --text-heading--letter-spacing: -0.03em;
+  --text-display: clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem); /* 40 → 64 */
+  --text-display--line-height: 1.12;
+  --text-display--letter-spacing: -0.03em;
+  --text-hero: clamp(5.5rem, 26vw, 10rem); /* 160 × 0.9 no desktop */
+  --text-hero--line-height: 0.86;
+  --text-hero--letter-spacing: -0.03em;
+
+  /* ─── Movimento (igual aos padrões do sistema, explícito para o tema) ─── */
+  --ease-standard: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-emphasized: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-soft: ease;
+  --ease-pulse: cubic-bezier(0.45, 0, 0.55, 1);
+  --duration-micro: 120ms;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --press-scale: 0.97;
+  --press-scale-lg: 0.98;
+  --enter-scale: 0.97;
+  --enter-scale-dialog: 0.96;
+  --enter-offset: 4px;
+  --hover-lift: -3px;
+  --stagger: 40ms;
+  /* Pulso do esqueleto: 2s na curva emphasized (o Tailwind usa 2s cubic). */
+  --animate-pulse: pulse 2s var(--ease-emphasized) infinite;
+
+  /* ─── Layout ─── */
+  /* Medida da leitura: 33 vezes a letra do corpo (61–73 caracteres por linha). */
+  --measure: calc(var(--text-body) * 33);
+  --measure-narrow: 56ch;
+  --topbar-h: 56px;
+  --floating-offset: 18px;
+  --floating-stack: 0px;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+}
+
+/* ─── Contorno dos controles (só no claro) ───
+   Fio de 1px em campos e botões secondary, na terra do sólido: 5.0:1 sobre
+   papel, ≥ 3:1 sobre toda superfície (WCAG 1.4.11). Fora do bloco principal
+   para não vazar para o .dark do mesmo elemento; o escuro fica sem fio. */
+:root:not([data-theme]):not(.dark),
+[data-theme="koru"]:not(.dark) {
+  --color-border-control: var(--ref-neutral-700);
+}
+
+/* ─── Modo escuro ───
+   Noite no Akwu: fundo de tinta, cartões de terra, texto de papel. A ação
+   principal inverte (papel com tinta) e acende em dourado Oru no hover.
+   Estados e tons usam os meses clareados; o fundo suave é o tom misturado à
+   tinta. Pares conferidos em docs/qa/dark/contraste.md. */
+:root:not([data-theme]).dark,
+[data-theme="koru"].dark,
+[data-theme="koru"] .dark {
+  --ref-shadow-rgb: 20 16 14;
+
+  /* ─── Superfície e texto ─── */
+  --color-background: var(--ref-neutral-900);
+  --color-foreground: var(--ref-neutral-0);
+  --color-surface: var(--ref-neutral-800);
+  --color-surface-hover: var(--ref-neutral-850);
+  --color-surface-active: var(--ref-neutral-750-dark);
+  --color-surface-inverse: var(--ref-neutral-0);
+  --color-on-surface-inverse: var(--ref-neutral-900);
+  --color-muted-foreground: var(--ref-neutral-300);
+  --color-border: var(--ref-neutral-0);
+  --color-border-subtle: var(--ref-neutral-750-dark);
+  --color-ring: var(--ref-neutral-0);
+  --color-selection: var(--ref-ochre-800);
+  --color-overlay: rgb(var(--ref-shadow-rgb) / 0.8);
+
+  /* ─── Ação ─── */
+  --color-primary: var(--ref-neutral-0);
+  --color-primary-foreground: var(--ref-neutral-900);
+  --color-primary-hover: var(--ref-ochre-300);
+  --color-secondary: var(--ref-neutral-800);
+  --color-secondary-foreground: var(--ref-neutral-0);
+  --color-secondary-hover: var(--ref-neutral-750-dark);
+  --color-destructive: var(--ref-red-300);
+  --color-destructive-foreground: var(--ref-neutral-900);
+
+  /* ─── Estado ───
+     Aviso no amarelo de outubro (o mais claro) e sucesso em maio com agosto:
+     com o verde e o dourado puros, sucesso e erro se confundiam em
+     deuteranopia (ΔE 4). */
+  --color-info: var(--ref-blue-300);
+  --color-info-foreground: var(--ref-neutral-900);
+  --color-info-subtle: color-mix(in oklab, var(--ref-blue-300) 16%, var(--ref-neutral-900));
+  --color-success: var(--ref-sea-300);
+  --color-success-foreground: var(--ref-neutral-900);
+  --color-success-subtle: color-mix(in oklab, var(--ref-sea-300) 16%, var(--ref-neutral-900));
+  --color-warning: var(--ref-yellow-300);
+  --color-warning-foreground: var(--ref-neutral-900);
+  --color-warning-subtle: color-mix(in oklab, var(--ref-yellow-300) 16%, var(--ref-neutral-900));
+  --color-danger: var(--ref-red-300);
+  --color-danger-foreground: var(--ref-neutral-900);
+  --color-danger-subtle: color-mix(in oklab, var(--ref-red-300) 16%, var(--ref-neutral-900));
+
+  /* ─── Tons decorativos ───
+     Fundo: o tom do calendário misturado à tinta. Texto: o tom clareado com
+     papel. */
+  --color-tone-neutral-subtle: color-mix(in oklab, var(--ref-neutral-400) 22%, var(--ref-neutral-900));
+  --color-tone-neutral: color-mix(in oklab, var(--ref-neutral-400) 45%, var(--ref-neutral-0));
+  --color-tone-red-subtle: color-mix(in oklab, var(--ref-red-600) 35%, var(--ref-neutral-900));
+  --color-tone-red: color-mix(in oklab, var(--ref-red-600) 35%, var(--ref-neutral-0));
+  --color-tone-orange-subtle: color-mix(in oklab, var(--ref-orange-500) 30%, var(--ref-neutral-900));
+  --color-tone-orange: color-mix(in oklab, var(--ref-orange-500) 45%, var(--ref-neutral-0));
+  --color-tone-yellow-subtle: color-mix(in oklab, var(--ref-yellow-500) 25%, var(--ref-neutral-900));
+  --color-tone-yellow: color-mix(in oklab, var(--ref-yellow-500) 60%, var(--ref-neutral-0));
+  --color-tone-green-subtle: color-mix(in oklab, var(--ref-green-600) 30%, var(--ref-neutral-900));
+  --color-tone-green: color-mix(in oklab, var(--ref-green-600) 45%, var(--ref-neutral-0));
+  --color-tone-teal-subtle: color-mix(in oklab, var(--ref-teal-200) 22%, var(--ref-neutral-900));
+  --color-tone-teal: color-mix(in oklab, var(--ref-teal-200) 70%, var(--ref-neutral-0));
+  --color-tone-blue-subtle: color-mix(in oklab, var(--ref-blue-600) 30%, var(--ref-neutral-900));
+  --color-tone-blue: color-mix(in oklab, var(--ref-blue-600) 45%, var(--ref-neutral-0));
+  --color-tone-purple-subtle: color-mix(in oklab, var(--ref-lilac-300) 25%, var(--ref-neutral-900));
+  --color-tone-purple: var(--ref-lilac-200);
+  --color-tone-pink-subtle: color-mix(in oklab, var(--ref-rose-300) 25%, var(--ref-neutral-900));
+  --color-tone-pink: color-mix(in oklab, var(--ref-rose-300) 60%, var(--ref-neutral-0));
+  --color-tone-brown-subtle: color-mix(in oklab, var(--ref-neutral-700) 40%, var(--ref-neutral-900));
+  --color-tone-brown: color-mix(in oklab, var(--ref-neutral-700) 35%, var(--ref-neutral-0));
+  --color-tone-gold-subtle: color-mix(in oklab, var(--ref-oru) 25%, var(--ref-neutral-900));
+  --color-tone-gold: var(--ref-ochre-300);
+  --color-tone-sky-subtle: color-mix(in oklab, var(--ref-blue-300) 20%, var(--ref-neutral-900));
+  --color-tone-sky: var(--ref-blue-300);
+  --color-tone-lime-subtle: color-mix(in oklab, var(--ref-cal-10) 22%, var(--ref-neutral-900));
+  --color-tone-lime: var(--ref-cal-10);
+
+  /* ─── Sombra: mais densa, a tinta já é escura ─── */
+  --elevation-raised: 0 2px 6px 0 rgb(var(--ref-shadow-rgb) / 0.5);
+  --elevation-floating: 0 1px 3px 0 rgb(var(--ref-shadow-rgb) / 0.6);
+  --elevation-overlay: 0 0 12px 0 rgb(var(--ref-shadow-rgb) / 0.7);
+
+  /* ─── Gráfico: tons que somem na tinta trocam pelo mês clareado ─── */
+  --chart-1: var(--ref-azulfrio);
+  --chart-2: var(--ref-red-300);
+  --chart-3: var(--ref-blue-300);
+  --chart-4: var(--ref-cal-13);
+  --chart-5: var(--ref-temu);
+  --chart-6: var(--ref-bomi);
+  --chart-7: var(--ref-ochre-300);
+  --chart-8: var(--ref-neutral-300);
+
+  /* ─── Grafismo: o fundo continua claro no escuro (regra da identidade);
+     mesmos primitivos do claro, repetidos para não herdar remapeamento. ─── */
+  --graphic-a: var(--ref-rose-300);
+  --graphic-b: var(--ref-teal-200);
+  --graphic-paper: var(--ref-neutral-0);
+  --graphic-bg: var(--ref-neutral-100);
+
+  color-scheme: dark;
+}
+
+/* ─── Decisões de identidade (só neste tema) ─── */
+@layer base {
+  /* Sem itálico em lugar algum: ênfase vira peso. */
+  :is(:root:not([data-theme]), [data-theme="koru"]) :is(em, i, cite, address, dfn, var) {
+    font-style: normal;
+  }
+  :is(:root:not([data-theme]), [data-theme="koru"]) :is(em, i) {
+    font-weight: 600;
+  }
+  /* Sem barra de rolagem dentro da página (a da página fica). Listas,
+     menus e trilhos continuam rolando por roda, toque e teclado. */
+  :is(:root:not([data-theme]), [data-theme="koru"]) :where(body *) {
+    scrollbar-width: none;
+  }
+  :is(:root:not([data-theme]), [data-theme="koru"]) :where(body *)::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/*
+ * Receita para o site Korú (fora do sistema, no globals.css do projeto):
+ *
+ *   @theme inline {
+ *     --color-oru: var(--ref-oru);          luz Oru, teto dourado
+ *     --color-temu: var(--ref-temu);        luz Temu, lilás-frio
+ *     --color-bomi: var(--ref-bomi);        Bomi Veh vivo
+ *     --color-solido: var(--ref-solido);    Bomi Veh solidificado
+ *     --color-azulfrio: var(--ref-azulfrio); azul-frio
+ *     --color-jan ... --color-dez: var(--ref-cal-01..12);
+ *   }
+ *   :root { --leitura-*: ...; --player-h: 0px; --publicar-h: 0px; }
+ *
+ * Breakpoints do Korú (36/48/62/75/90rem): já são padrão em tokens/base.css.
+ */

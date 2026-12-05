@@ -1,0 +1,101 @@
+/*
+ * muundo · tokens de componente (nível 3) da família feedback.
+ * Variáveis --<componente>-<propriedade>, apontando para tokens semânticos
+ * sempre que possível. Valores padrão reproduzem o visual do tema Korú.
+ * Ver README.md nesta pasta.
+ */
+
+@layer theme {
+  :root,
+  :host {
+    /* Alert */
+    --alert-radius: var(--radius-panel);
+    --alert-icon-size: 1.25rem;
+    --alert-close-size: 2.75rem; /* alvo de toque de 44px */
+
+    /* Toast: o offset soma a margem flutuante, a área segura do aparelho e a
+       altura de barras fixas (player), medida em runtime em --floating-stack. */
+    --toast-radius: var(--radius-sheet);
+    --toast-offset-bottom: calc(var(--floating-offset) + env(safe-area-inset-bottom) + var(--floating-stack));
+    --toast-icon-size: 1.25rem;
+    --toast-control-size: 2.75rem;
+    --toast-enter-duration: var(--duration-slow); /* sobe da base */
+    --toast-exit-duration: var(--duration-base);
+
+    /* Spinner */
+    --spinner-size-md: 1rem;
+    --spinner-size-lg: 2rem;
+    --spinner-thickness: 2px;
+
+    /* Notification center e card */
+    --notification-radius: var(--radius-panel);
+    --notification-cover-radius: var(--radius-control);
+    --notification-cover-height: 6rem;
+    --notification-icon-size: 1.25rem;
+    --notification-control-size: 2.75rem;
+    --notification-panel-width: 20rem;
+    --notification-panel-max-width: calc(100vw - 1rem);
+    --notification-panel-height: min(32rem, calc(100dvh - 4rem));
+
+    /* Deferred content: bloco do esqueleto, na altura de 6 linhas de texto */
+    --deferred-fallback-height: 6lh;
+    --deferred-fallback-radius: var(--radius-control);
+    --deferred-enter-duration: var(--duration-base);
+  }
+}
+
+/* ─── Toast (Sonner) ───
+   O Sonner traz 400ms ease em transform, opacidade e altura, e 400ms nos
+   botões. Aqui só opacidade e transformação (a altura não anima): sobe em
+   --toast-enter-duration e sai em --toast-exit-duration; botões em 150ms.
+   O CSS do Sonner é injetado em runtime, fora de camada e depois do nosso:
+   por isso o `!important`. Com movimento reduzido, a regra de base.css
+   (@layer base, !important) já deixa só o fade de 150ms. */
+[data-sonner-toaster] [data-sonner-toast] {
+  /* Sobre superfície escura o contorno de foco vira a cor do texto */
+  --color-ring: var(--color-on-surface-inverse);
+  transition-property: opacity, transform, translate, scale !important;
+  transition-duration: var(--toast-enter-duration) !important;
+  transition-timing-function: var(--ease-standard) !important;
+}
+[data-sonner-toaster] [data-sonner-toast][data-removed="true"] {
+  transition-duration: var(--toast-exit-duration) !important;
+}
+[data-sonner-toaster] [data-sonner-toast][data-swiping="true"] {
+  transition: none !important;
+}
+[data-sonner-toaster] [data-sonner-toast] > * {
+  transition: opacity var(--toast-exit-duration) var(--ease-standard);
+}
+[data-sonner-toaster] [data-sonner-toast] button {
+  transition-property: opacity, scale, background-color, color, border-color !important;
+  transition-duration: var(--duration-fast) !important;
+  transition-timing-function:
+    var(--ease-soft), var(--ease-standard), var(--ease-soft), var(--ease-soft), var(--ease-soft) !important;
+}
+
+/* ─── Deferred content ───
+   O invólucro é `display: contents` (não mexe no grid do pai); quem anima são
+   os filhos: opacidade de 0.01 (o LCP não descarta o bloco) a 1. O fill
+   `backwards` não segura opacidade depois de terminar. */
+@keyframes deferred-content-in {
+  from {
+    opacity: 0.01;
+  }
+  to {
+    opacity: 1;
+  }
+}
+[data-slot="deferred-content"] {
+  display: contents;
+}
+[data-slot="deferred-content"] > * {
+  animation: deferred-content-in var(--deferred-enter-duration) var(--ease-standard) backwards;
+}
+/* Sem JS o Suspense não revela o conteúdo transmitido: esconde só o esqueleto
+   (o texto aparece pelo fallback de scripting do navegador). */
+@media (scripting: none) {
+  [data-slot="deferred-content-fallback"] {
+    display: none !important;
+  }
+}

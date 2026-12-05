@@ -1,0 +1,766 @@
+/*
+ * muundo · tokens/base.css
+ *
+ * Contrato semântico do sistema (nível 2), utilitários e base. Os valores aqui
+ * são padrões neutros: cada tema (themes/<marca>.css) redefine as mesmas
+ * variáveis. Componentes só usam as classes geradas daqui.
+ *
+ * Uso no projeto consumidor (globals.css):
+ *   @import "tailwindcss";
+ *   @import "./muundo/tokens/base.css";
+ *   @import "./muundo/themes/<tema>.css";
+ *
+ * Decisão: as escalas padrão do Tailwind (cores, raios, sombras, curvas) NÃO
+ * são zeradas com `initial`. Exceção: largura de página e breakpoints seguem
+ * o padrão do site Korú em todo projeto (ver "Largura de página" abaixo). Zerar quebraria projetos que já usam
+ * `bg-white`, `rounded-lg`, `shadow-md` ou componentes de terceiros. O
+ * contrato só acrescenta nomes; a regra "componente só usa token" é garantida
+ * por revisão e pelas convenções (docs/CONVENTIONS.md), não pelo CSS.
+ *
+ * Camadas: tudo aqui fica dentro de @layer (theme, base, utilities). O tema é
+ * declarado fora de camada e por isso vence os padrões sem `!important`.
+ */
+
+@import "./components/actions-forms.css";
+@import "./components/overlays.css";
+@import "./components/navigation-layout.css";
+@import "./components/data-display.css";
+@import "./components/feedback.css";
+@import "./components/graphics.css";
+
+/* ─── Largura de página: padrão de todo projeto (origem: site Korú) ───
+   Breakpoints 576/768/992/1200/1440. Media queries não leem var(), então
+   ficam aqui, na compilação, e não mudam com o tema. */
+@theme {
+  --breakpoint-sm: 36rem; /* 576 */
+  --breakpoint-md: 48rem; /* 768 */
+  --breakpoint-lg: 62rem; /* 992 */
+  --breakpoint-xl: 75rem; /* 1200 */
+  --breakpoint-2xl: 90rem; /* 1440 */
+}
+
+/* Escuro opcional por classe (.dark no <html> ou num ancestral). Não reage ao
+   sistema operacional sozinho: o tema decide se tem modo escuro. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Hover só com mouse de verdade: no toque o hover não gruda depois do toque. */
+@custom-variant hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @slot;
+    }
+  }
+}
+
+/* ─── Contrato semântico (gera as classes do Tailwind) ───
+   `static`: as variáveis existem mesmo sem classe que as use, para leitura
+   por var() em style={} e pelas stories de Foundations. */
+@theme static {
+  /* Superfície e texto */
+  --color-background: #ffffff;
+  --color-foreground: #18181b;
+  --color-surface: #f4f4f5;
+  --color-surface-hover: #fafafa;
+  --color-surface-active: #e4e4e7;
+  --color-surface-inverse: #18181b;
+  --color-on-surface-inverse: #ffffff;
+  --color-muted-foreground: #52525b;
+  --color-border: #18181b;
+  --color-border-subtle: #e4e4e7;
+  /* Fio dos controles (campo, botão secondary). Transparente por padrão: o
+     tema que quiser contorno define uma cor com >= 3:1 sobre fundo e superfície. */
+  --color-border-control: transparent;
+  --color-ring: #18181b;
+  --color-selection: #bfdbfe;
+  --color-overlay: rgb(24 24 27 / 0.4);
+
+  /* Ação */
+  --color-primary: #18181b;
+  --color-primary-foreground: #ffffff;
+  --color-primary-hover: #3f3f46;
+  --color-secondary: #f4f4f5;
+  --color-secondary-foreground: #18181b;
+  --color-secondary-hover: #e4e4e7;
+  --color-destructive: #b91c1c;
+  --color-destructive-foreground: #ffffff;
+
+  /* Estado: cor forte (ícone, borda), texto sobre ela e fundo suave */
+  --color-info: #1d4ed8;
+  --color-info-foreground: #ffffff;
+  --color-info-subtle: #eff6ff;
+  --color-success: #0f766e;
+  --color-success-foreground: #ffffff;
+  --color-success-subtle: #f0fdfa;
+  --color-warning: #a16207;
+  --color-warning-foreground: #ffffff;
+  --color-warning-subtle: #fefce8;
+  --color-danger: #991b1b;
+  --color-danger-foreground: #ffffff;
+  --color-danger-subtle: #fef2f2;
+
+  /* Tons decorativos (tags, categorias): texto/ícone e fundo suave, sem
+     significado de estado. Gera bg-tone-red-subtle, text-tone-red etc. */
+  --color-tone-neutral: #3f3f46;
+  --color-tone-neutral-subtle: #f4f4f5;
+  --color-tone-red: #991b1b;
+  --color-tone-red-subtle: #fee2e2;
+  --color-tone-orange: #9a3412;
+  --color-tone-orange-subtle: #ffedd5;
+  --color-tone-yellow: #854d0e;
+  --color-tone-yellow-subtle: #fef9c3;
+  --color-tone-green: #166534;
+  --color-tone-green-subtle: #dcfce7;
+  --color-tone-teal: #115e59;
+  --color-tone-teal-subtle: #ccfbf1;
+  --color-tone-blue: #1e40af;
+  --color-tone-blue-subtle: #dbeafe;
+  --color-tone-purple: #6b21a8;
+  --color-tone-purple-subtle: #f3e8ff;
+  --color-tone-pink: #9d174d;
+  --color-tone-pink-subtle: #fce7f3;
+  --color-tone-brown: #6b4a32;
+  --color-tone-brown-subtle: #f3e9e0;
+  --color-tone-gold: #92400e;
+  --color-tone-gold-subtle: #fef3c7;
+  --color-tone-sky: #075985;
+  --color-tone-sky-subtle: #e0f2fe;
+  --color-tone-lime: #3f6212;
+  --color-tone-lime-subtle: #ecfccb;
+
+  /* Raio */
+  --radius-control: 6px;
+  --radius-panel: 12px;
+  --radius-sheet: 24px;
+  --radius-pill: 9999px;
+
+
+  /* Tipo: famílias */
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-display: ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Tipo: escala semântica (9 degraus). Cada degrau traz entrelinha e
+     entreletra; o peso fica com o componente (ver weight-display). */
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.01em;
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.45;
+  --text-body-sm--letter-spacing: 0;
+  --text-ui: 0.9375rem;
+  --text-ui--line-height: 1.4;
+  --text-ui--letter-spacing: 0;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: 0;
+  --text-lead: 1.25rem;
+  --text-lead--line-height: 1.4;
+  --text-lead--letter-spacing: 0;
+  --text-heading-sm: 1.375rem;
+  --text-heading-sm--line-height: 1.25;
+  --text-heading-sm--letter-spacing: -0.01em;
+  --text-heading: clamp(1.75rem, 1.4714rem + 1.1429vw, 2.5rem);
+  --text-heading--line-height: 1.18;
+  --text-heading--letter-spacing: -0.02em;
+  --text-display: clamp(2.5rem, 1.9429rem + 2.2857vw, 4rem);
+  --text-display--line-height: 1.08;
+  --text-display--letter-spacing: -0.02em;
+  --text-hero: clamp(4rem, 18vw, 8rem);
+  --text-hero--line-height: 0.9;
+  --text-hero--letter-spacing: -0.03em;
+
+  /* Ritmo do texto sem token de tamanho (aplicado no body) */
+  --leading-body: 1.5;
+  --tracking-body: normal;
+
+  /* Movimento: curvas. `ease-standard` é um ease-out forte: arranca rápido e
+     pousa devagar, então a resposta parece imediata (entrada, saída, press).
+     `emphasized` atravessa a tela; `drawer` é a gaveta; `soft` só para hover e
+     cor; `pulse` para repetição contínua. Não existe ease-in: começa devagar e
+     parece travado. */
+  --ease-standard: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-emphasized: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-soft: ease;
+  --ease-pulse: cubic-bezier(0.45, 0, 0.55, 1);
+
+  /* `transition-*` sem duração/curva explícita cai aqui: hover e cor em
+     120ms, sem atraso. */
+  --default-transition-timing-function: var(--ease-soft);
+  --default-transition-duration: var(--duration-micro);
+
+  /* Entrada e saída por keyframe (conteúdo que aparece sem Radix: listas,
+     cartões, avisos). Sobe --enter-offset, cresce de --enter-scale e acende;
+     a saída é mais curta. Escalonar: `stagger` + `--stagger-index` no filho.
+     Para o que abre e fecha (menu, diálogo), prefira data-motion, que
+     reverte do meio sem salto. */
+  --animate-enter: enter var(--duration-base) var(--ease-standard) both;
+  --animate-exit: exit var(--duration-fast) var(--ease-standard) both;
+  --animate-fade-in: fade-in var(--duration-base) var(--ease-standard) both;
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      translate: 0 var(--enter-offset);
+      scale: var(--enter-scale);
+    }
+  }
+  @keyframes exit {
+    to {
+      opacity: 0;
+      translate: 0 calc(var(--enter-offset) / 2);
+      scale: var(--enter-scale);
+    }
+  }
+
+  /* Camadas: nenhum z-index numérico nos componentes. Popover e tooltip
+     ficam acima do modal porque nascem dentro de diálogos. */
+  --z-index-base: 0;
+  --z-index-dropdown: 10;
+  --z-index-sticky: 20;
+  --z-index-overlay: 40;
+  --z-index-modal: 50;
+  --z-index-popover: 60;
+  --z-index-toast: 70;
+  --z-index-tooltip: 80;
+}
+
+/* Aliases que leem variáveis de :root (inline: a classe aponta direto para a
+   variável, então um tema aplicado numa sub-árvore também funciona). */
+@theme inline {
+  --transition-duration-micro: var(--duration-micro);
+  --transition-duration-fast: var(--duration-fast);
+  --transition-duration-base: var(--duration-base);
+  --transition-duration-slow: var(--duration-slow);
+  --spacing-gutter: var(--gutter);
+  --spacing-topbar: var(--topbar-h);
+  --container-content: var(--container-max);
+  --container-measure: var(--measure);
+  --container-measure-narrow: var(--measure-narrow);
+  /* Sombra: o Tailwind copia o valor do @theme dentro da classe (para trocar
+     a cor da sombra), então um tema que reescrevesse --shadow-* não mudaria
+     nada. A classe aponta para --elevation-*, que o tema define. */
+  --shadow-raised: var(--elevation-raised);
+  --shadow-floating: var(--elevation-floating);
+  --shadow-overlay: var(--elevation-overlay);
+  --shadow-inset-selected: var(--elevation-inset-selected);
+  --shadow-inset-error: var(--elevation-inset-error);
+}
+
+/* ─── Variáveis sem classe própria (movimento, layout, foco) ───
+   Em @layer theme: o tema (fora de camada) sobrescreve sem esforço. Ficam fora
+   do @theme para não gerar classes que colidam com as do Tailwind
+   (`--container-max` viraria `max-w-max`). Uso: `max-w-(--container-max)`,
+   `h-(--topbar-h)`, `scale-(--press-scale)`. */
+@layer theme {
+  :root,
+  :host {
+    /* Durações: micro para resposta ao toque e ao hover; as outras três para
+       entrar e sair. Saída sempre mais curta que a entrada. */
+    /* Sombra (classes shadow-raised etc.). Os fios internos marcam seleção e
+       erro sem mudar a caixa. */
+    --elevation-raised: 0 2px 6px 0 rgb(0 0 0 / 0.15);
+    --elevation-floating: 0 1px 3px 0 rgb(0 0 0 / 0.25);
+    --elevation-overlay: 0 0 6px 0 rgb(0 0 0 / 0.3);
+    --elevation-inset-selected: inset 0 0 0 1px var(--color-border);
+    --elevation-inset-error: inset 0 0 0 1px var(--color-danger);
+
+    --duration-micro: 120ms; /* hover, cor, press: resposta sem atraso */
+    --duration-fast: 150ms; /* saída de menu e diálogo, dica */
+    --duration-base: 200ms; /* entrada de menu, popover, diálogo; saída de sheet */
+    --duration-slow: 300ms; /* entrada de sheet */
+    --press-scale: 0.97; /* :active de controle */
+    --press-scale-lg: 0.98; /* :active de card e linha inteira */
+    --enter-scale: 0.97; /* menu, popover e conteúdo nascem daqui, nunca de 0 */
+    --enter-scale-dialog: 0.96; /* diálogo: peça maior, um pouco mais de escala */
+    --enter-offset: 4px; /* deslocamento curto da entrada, na direção do gatilho */
+    --hover-lift: -3px; /* subida do botão principal no hover */
+    --stagger: 40ms; /* escalonamento de grade e lista */
+
+    /* Layout: largura do site Korú, padrão de todo projeto.
+       Margem lateral 18px no celular, 20px a partir de 576px; conteúdo até
+       1440px, centralizado; grid de 24 colunas com 10px de vão. */
+    --gutter: 18px;
+    --gutter-wide: 20px;
+    --container-max: 1440px;
+    --grid-columns: 24;
+    --grid-gap: 10px;
+    --measure: 60ch; /* texto longo */
+    --measure-narrow: 56ch;
+    --topbar-h: 56px;
+    --floating-offset: 18px; /* distância de botão flutuante e toast até a borda */
+    --floating-stack: 0px; /* altura extra embaixo (player, barra fixa), medida em runtime */
+
+    /* Foco */
+    --focus-ring-width: 2px;
+    --focus-ring-offset: 2px;
+
+    /* Peso dos títulos em font-display (ver utilitário weight-display) */
+    --display-weight: 400;
+  }
+}
+
+/* ─── Base ─── */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--topbar-h) + env(safe-area-inset-top));
+    scroll-padding-bottom: calc(var(--floating-stack) + env(safe-area-inset-bottom));
+  }
+
+  body {
+    min-height: 100svh;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    letter-spacing: var(--tracking-body);
+    line-height: var(--leading-body);
+    /* Sem viúvas nem órfãs, sempre: texto corrido evita palavra solta na
+       última linha (herdado por tudo); títulos quebram em linhas equilibradas. */
+    text-wrap: pretty;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  [data-slot$="title"],
+  .text-hero,
+  .text-display,
+  .text-heading,
+  .text-heading-sm,
+  li,
+  dt,
+  dd,
+  label,
+  legend,
+  button,
+  a,
+  th,
+  td,
+  figcaption,
+  [data-slot$="description"],
+  [data-slot$="label"] {
+    text-wrap: balance;
+  }
+
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-border);
+  }
+
+  /* Rede de segurança: todo componente focável aplica `focus-ring` por conta
+     própria; isto só cobre HTML solto do projeto consumidor. */
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  :focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+  /* Link e região rolável sem raio próprio: o contorno de foco desenha o canto
+     do controle, nunca um retângulo. Quem tem rounded-* mantém o seu. */
+  a:focus-visible,
+  [tabindex]:focus-visible {
+    border-radius: var(--radius-control);
+  }
+  input[type="checkbox"] {
+    border-radius: 4px;
+    accent-color: var(--color-primary);
+  }
+  input[type="radio"] {
+    border-radius: 9999px;
+    accent-color: var(--color-primary);
+  }
+
+  /* Superfície invertida (menu escuro, rodapé, toast): o anel de foco troca
+     de cor sozinho, porque o token é redefinido na sub-árvore. */
+  [data-surface="inverse"] {
+    --color-ring: var(--color-on-surface-inverse);
+  }
+
+  summary {
+    border-radius: var(--radius-control);
+    transition-property: color, background-color, text-decoration-color;
+    transition-duration: var(--duration-fast);
+    transition-timing-function: var(--ease-soft);
+  }
+
+  ::selection {
+    background-color: var(--color-selection);
+    color: var(--color-foreground);
+  }
+}
+
+/* ─── Utilitários do sistema ─── */
+
+/* Contorno de foco visível. Todo elemento focável aplica. */
+@utility focus-ring {
+  &:focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+}
+
+/* Retorno ao toque: encolhe no pointer-down (não no clique) e troca fundo,
+   cor e borda sem salto. Usa `scale`/`translate` (não `transform`) para
+   somar com translate-* do Tailwind. Movimento em ease-standard; cor, sombra
+   e opacidade em ease-soft. */
+@utility press {
+  transition-property: scale, translate, transform, background-color, color, border-color, box-shadow, opacity;
+  transition-duration: var(--duration-micro);
+  transition-timing-function:
+    var(--ease-standard), var(--ease-standard), var(--ease-standard), var(--ease-soft), var(--ease-soft),
+    var(--ease-soft), var(--ease-soft), var(--ease-soft);
+  &:active:not(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    scale: var(--press-scale);
+  }
+}
+
+/* A mesma coisa com a escala de card e linha inteira. */
+@utility press-lg {
+  transition-property: scale, translate, transform, background-color, color, border-color, box-shadow, opacity;
+  transition-duration: var(--duration-micro);
+  transition-timing-function:
+    var(--ease-standard), var(--ease-standard), var(--ease-standard), var(--ease-soft), var(--ease-soft),
+    var(--ease-soft), var(--ease-soft), var(--ease-soft);
+  &:active:not(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    scale: var(--press-scale-lg);
+  }
+}
+
+/* Centro óptico do rótulo em pílula de altura fixa e uma linha: o span filho
+   direto apara a própria caixa na altura da maiúscula e na linha de base
+   (`text-box`), e o centro do flex cai no meio da maiúscula. Sem suporte
+   (Firefox), fica a caixa inteira. Ícones (svg) ficam no centro geométrico. */
+@utility optical-center {
+  & > span {
+    text-box: trim-both cap alphabetic;
+  }
+}
+
+/* O peso acende no hover (400 → 700, fonte variável). Para não empurrar os
+   vizinhos, envolva o texto com `hover-weight-reserve` e data-text igual ao
+   texto: um pseudo invisível em 700 reserva a largura. */
+@utility hover-weight {
+  font-variation-settings: "wght" 400;
+  transition: font-variation-settings var(--duration-base) var(--ease-soft);
+  @media (hover: hover) and (pointer: fine) {
+    &:hover,
+    :where(.group):hover & {
+      font-variation-settings: "wght" 700;
+    }
+  }
+}
+
+@utility hover-weight-reserve {
+  display: inline-grid;
+  & > * {
+    grid-area: 1 / 1;
+  }
+  &::after {
+    content: attr(data-text);
+    grid-area: 1 / 1;
+    font-variation-settings: "wght" 700;
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+}
+
+/* Peso dos títulos em font-display, definido pelo tema. */
+@utility weight-display {
+  font-weight: var(--display-weight);
+}
+
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Contêiner de página: até --container-max, centralizado, margem lateral
+   --gutter no celular e --gutter-wide a partir do sm. */
+@utility page-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  @media (width >= 36rem) {
+    padding-inline: var(--gutter-wide);
+  }
+}
+
+/* Grid de página: o mesmo contêiner com 24 colunas a partir do sm
+   (abaixo disso, uma coluna). Filhos usam col-span-*. */
+@utility page-grid {
+  padding-inline: var(--gutter);
+  @media (width >= 36rem) {
+    display: grid;
+    grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter-wide);
+  }
+}
+
+/* ─── Movimento compartilhado: data-motion="overlay|dialog|sheet|menu" ───
+   Transições com @starting-style, não keyframes: fechar no meio da abertura
+   reverte do ponto atual em vez de recomeçar. O Radix (Presence) só espera o
+   fim de uma *animação* para desmontar; por isso o estado fechado roda
+   `exit-hold`, uma animação muda com a duração da saída, enquanto a
+   transição faz o movimento.
+   Sheet: entra em 300ms, sai em 200ms, pelo mesmo lado. Diálogo: 200/150ms,
+   nasce e volta em --enter-scale. Menu e popover: crescem do gatilho.
+   Em @layer utilities: vence as classes do componente pela especificidade
+   (atributos) e continua sobrescrevível pelo projeto. */
+/* Fades puros: animate-fade-in e a versão reduzida de animate-enter/exit.
+   Fora do @theme para existirem mesmo sem a classe no projeto. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes exit-hold {
+  from {
+    --exit-hold: 0;
+  }
+  to {
+    --exit-hold: 1;
+  }
+}
+
+@layer utilities {
+  [data-motion="overlay"],
+  [data-motion="dialog"],
+  [data-motion="sheet"] {
+    transition-property: opacity, translate, scale;
+    transition-timing-function: var(--ease-standard);
+    transition-duration: var(--duration-slow);
+  }
+  [data-motion="overlay"][data-state="closed"],
+  [data-motion="dialog"][data-state="closed"],
+  [data-motion="sheet"][data-state="closed"] {
+    animation: exit-hold var(--duration-base) both;
+    pointer-events: none;
+  }
+
+  /* Véu */
+  [data-motion="overlay"][data-state="closed"] {
+    opacity: 0;
+    transition-duration: var(--duration-base);
+  }
+  @starting-style {
+    [data-motion="overlay"][data-state="open"] {
+      opacity: 0;
+    }
+  }
+
+  /* Sheet: curva de gaveta na entrada, ease-standard mais curto na saída. */
+  [data-motion="sheet"][data-state="open"] {
+    transition-timing-function: var(--ease-drawer);
+  }
+  [data-motion="sheet"][data-state="closed"] {
+    transition-duration: var(--duration-base);
+  }
+  [data-motion="sheet"][data-side="bottom"][data-state="closed"] {
+    translate: 0 100%;
+  }
+  [data-motion="sheet"][data-side="top"][data-state="closed"] {
+    translate: 0 -100%;
+  }
+  [data-motion="sheet"][data-side="right"][data-state="closed"] {
+    translate: 100% 0;
+  }
+  [data-motion="sheet"][data-side="left"][data-state="closed"] {
+    translate: -100% 0;
+  }
+  @starting-style {
+    [data-motion="sheet"][data-side="bottom"][data-state="open"] {
+      translate: 0 100%;
+    }
+    [data-motion="sheet"][data-side="top"][data-state="open"] {
+      translate: 0 -100%;
+    }
+    [data-motion="sheet"][data-side="right"][data-state="open"] {
+      translate: 100% 0;
+    }
+    [data-motion="sheet"][data-side="left"][data-state="open"] {
+      translate: -100% 0;
+    }
+  }
+
+  /* Diálogo: usa `scale`, que soma com o translate que o centraliza. */
+  [data-slot="dialog-overlay"],
+  [data-motion="dialog"] {
+    transition-duration: var(--duration-base);
+  }
+  [data-slot="dialog-overlay"][data-state="closed"],
+  [data-motion="dialog"][data-state="closed"] {
+    transition-duration: var(--duration-fast);
+    animation-duration: var(--duration-fast);
+  }
+  [data-motion="dialog"][data-state="closed"] {
+    opacity: 0;
+    scale: var(--enter-scale-dialog);
+  }
+  @starting-style {
+    [data-motion="dialog"][data-state="open"] {
+      opacity: 0;
+      scale: var(--enter-scale-dialog);
+    }
+  }
+
+  /* Menu, popover, dica e select: crescem do gatilho (o Radix informa a
+     origem) e chegam --enter-offset vindo do lado do gatilho. Entrada 200ms,
+     saída 150ms, as duas em ease-out forte. A dica usa data-state
+     "delayed-open"/"instant-open", por isso o :not(closed). */
+  [data-motion="menu"] {
+    --menu-from-x: 0px;
+    --menu-from-y: 0px;
+    transform-origin: var(
+      --radix-dropdown-menu-content-transform-origin,
+      var(
+        --radix-popover-content-transform-origin,
+        var(
+          --radix-context-menu-content-transform-origin,
+          var(
+            --radix-menubar-content-transform-origin,
+            var(
+              --radix-hover-card-content-transform-origin,
+              var(
+                --radix-select-content-transform-origin,
+                var(--radix-tooltip-content-transform-origin, top right)
+              )
+            )
+          )
+        )
+      )
+    );
+    transition-property: opacity, scale, translate;
+    transition-duration: var(--duration-base);
+    transition-timing-function: var(--ease-standard);
+  }
+  [data-motion="menu"][data-side="bottom"] {
+    --menu-from-y: calc(var(--enter-offset) * -1);
+  }
+  [data-motion="menu"][data-side="top"] {
+    --menu-from-y: var(--enter-offset);
+  }
+  [data-motion="menu"][data-side="right"] {
+    --menu-from-x: calc(var(--enter-offset) * -1);
+  }
+  [data-motion="menu"][data-side="left"] {
+    --menu-from-x: var(--enter-offset);
+  }
+  [data-motion="menu"][data-state="closed"] {
+    opacity: 0;
+    scale: var(--enter-scale);
+    translate: var(--menu-from-x) var(--menu-from-y);
+    transition-duration: var(--duration-fast);
+    animation: exit-hold var(--duration-fast) both;
+    pointer-events: none;
+  }
+  @starting-style {
+    [data-motion="menu"]:not([data-state="closed"]) {
+      opacity: 0;
+      scale: var(--enter-scale);
+      translate: var(--menu-from-x) var(--menu-from-y);
+    }
+  }
+
+  /* Conteúdo escalonado: cada filho com `stagger` espera
+     --stagger-index × --stagger (máximo de 8 passos, para a lista não
+     demorar). Use com animate-enter. */
+  .stagger {
+    animation-delay: calc(min(var(--stagger-index, 0), 8) * var(--stagger));
+  }
+}
+
+/* ─── Movimento reduzido: menos e mais suave, não zero ───
+   Nada se desloca, escala ou gira; opacidade e cor continuam, em 150ms. As
+   animações rodam em 150ms (os fades seguem visíveis); giro e pulso param.
+   Aqui o `!important` é necessário: precisa vencer qualquer classe de
+   transição dos componentes. Em @layer base, onde um !important pesa mais. */
+@layer base {
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+    *,
+    ::before,
+    ::after {
+      animation-duration: var(--duration-fast) !important;
+      animation-iteration-count: 1 !important;
+      transition-property: opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke !important;
+      transition-duration: var(--duration-fast) !important;
+      transition-timing-function: var(--ease-soft) !important;
+      scroll-behavior: auto !important;
+    }
+    .press,
+    .press-lg,
+    [data-slot="button"],
+    [data-slot="floating-button"] {
+      scale: none !important;
+      translate: none !important;
+    }
+    [data-motion="sheet"] {
+      translate: none !important;
+    }
+    [data-motion="dialog"],
+    [data-motion="menu"] {
+      scale: none !important;
+    }
+    [data-motion="menu"] {
+      translate: none !important;
+    }
+    /* animate-enter/exit viram só fade: sem deslocamento nem escala. */
+    .animate-enter {
+      animation-name: fade-in !important;
+    }
+    .animate-exit {
+      animation-name: fade-out !important;
+    }
+    [data-motion="sheet"][data-state="closed"] {
+      opacity: 0;
+    }
+    @starting-style {
+      [data-motion="sheet"][data-state="open"] {
+        opacity: 0;
+      }
+    }
+    [data-motion="overlay"][data-state="closed"],
+    [data-motion="dialog"][data-state="closed"],
+    [data-motion="sheet"][data-state="closed"] {
+      animation-duration: var(--duration-fast) !important;
+    }
+    .animate-spin,
+    .animate-pulse {
+      animation-name: none !important;
+    }
+  }
+}

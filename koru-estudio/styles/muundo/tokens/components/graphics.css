@@ -1,0 +1,38 @@
+/*
+ * muundo · tokens e moldura do Graphic (grafismo de identidade, série Faixas).
+ * O desenho sai de ui/graphic.tsx; aqui ficam só as quatro cores e a moldura.
+ *
+ * Cor: só o par A (clara, topo, onde bate a luz do teto) e B, mais o papel
+ * como terceira parada. Fundo sempre claro, inclusive no modo escuro: o tema
+ * define estes tokens com primitivos claros e não os remapeia no escuro.
+ * A precisa de contraste mínimo de 1,25:1 sobre o fundo para as formas lerem.
+ * Padrão sem tema: o primário clareado e o primário puro sobre papel.
+ */
+
+@layer theme {
+  :root,
+  :host {
+    --graphic-a: color-mix(in srgb, var(--color-primary) 55%, var(--color-background));
+    --graphic-b: var(--color-primary);
+    --graphic-paper: var(--color-background);
+    --graphic-bg: var(--color-surface);
+  }
+}
+
+@layer components {
+  [data-slot="graphic"] {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--graphic-bg);
+    pointer-events: none;
+    user-select: none;
+  }
+  [data-slot="graphic"] > svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}

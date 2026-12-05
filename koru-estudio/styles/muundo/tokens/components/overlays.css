@@ -1,0 +1,48 @@
+/*
+ * muundo · tokens de componente (nível 3) da família overlays.
+ * Variáveis --<componente>-<propriedade>, apontando para tokens semânticos
+ * sempre que possível. Valores padrão reproduzem o visual do tema Korú.
+ * Ver README.md nesta pasta.
+ */
+@layer theme {
+  :root,
+  :host {
+    /* Véu atrás de diálogo, alerta, sheet e gaveta */
+    --overlay-blur: 2px;
+
+    /* Diálogo e alerta: largura deixa uma margem de gutter dos dois lados */
+    --dialog-width: calc(100% - var(--gutter) * 2);
+    --dialog-max-width: 32rem;
+    --dialog-max-width-sm: 24rem;
+    --dialog-max-height: 85dvh;
+    --dialog-title-tracking: -0.03em;
+
+    /* Sheet e gaveta: painel de borda, com área segura do aparelho */
+    --sheet-max-height: 85dvh;
+    --sheet-side-width: min(85vw, 24rem);
+    --sheet-safe-top: max(var(--gutter), env(safe-area-inset-top));
+    --sheet-safe-bottom: max(var(--gutter), env(safe-area-inset-bottom));
+    --sheet-safe-left: env(safe-area-inset-left);
+    --sheet-safe-right: env(safe-area-inset-right);
+    --sheet-title-tracking: 0.14em;
+    --drawer-handle-width: 100px;
+    --drawer-label-tracking: 0.2em;
+
+    /* Menus (dropdown, contexto, barra de menus) */
+    --menu-min-width: 8rem;
+    --menu-label-tracking: 0.08em;
+
+    /* Popover, cartão de hover e dica */
+    --popover-width: 18rem;
+    --popover-title-tracking: -0.02em;
+    --hover-card-width: 16rem;
+    --tooltip-arrow-size: 0.625rem;
+    --tooltip-arrow-radius: 2px;
+    --tooltip-arrow-shift: calc(-50% - 2px);
+
+    /* Paleta de comandos */
+    --command-input-height: 3rem;
+    --command-input-font-size: 1rem; /* 16px mínimo: abaixo disso o iOS dá zoom ao focar */
+    --command-list-max-height: 18rem;
+  }
+}

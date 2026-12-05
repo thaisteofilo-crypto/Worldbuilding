@@ -1,0 +1,131 @@
+/*
+ * muundo · tokens de componente (nível 3) da família data-display.
+ * Variáveis --<componente>-<propriedade>, apontando para tokens semânticos
+ * sempre que possível. Valores padrão reproduzem o visual do tema Korú.
+ * Ver README.md nesta pasta.
+ */
+
+@layer theme {
+  :root,
+  :host {
+    /* ─── Camadas locais (acima da mídia, abaixo de qualquer overlay do sistema) ─── */
+    --media-z-content: calc(var(--z-index-base) + 1); /* texto sobre imagem e véu */
+    --media-z-overlay: var(--z-index-dropdown); /* véu de hover, selo, setas */
+    --media-z-check: var(--z-index-sticky); /* marca de seleção sobre o véu */
+
+    /* ─── Mídia de fundo (imagem, vídeo, cor) ─── */
+    --media-fade-duration: 500ms; /* entrada do vídeo depois do 1º quadro */
+
+    /* ─── Card ─── */
+    --card-radius: var(--radius-panel);
+
+    /* ─── Hero banner ─── */
+    --hero-banner-radius: var(--radius-sheet);
+    --hero-banner-max-width: 1920px;
+    --hero-banner-height-sm: 280px;
+    --hero-banner-height-md: 400px;
+    --hero-banner-height-lg: 500px;
+    --hero-banner-mobile-image-height: 12rem;
+    --hero-banner-description-max-width: 25.5rem; /* sm+ */
+    --hero-banner-description-max-width-md: 23rem; /* md+ */
+
+    /* ─── Tilt card ─── */
+    --tilt-card-radius: var(--radius-sheet);
+    --tilt-card-max-angle: 6deg; /* inclinação máxima, só com mouse */
+    --tilt-card-perspective: 600px;
+
+    /* ─── Media card ─── */
+    --media-card-radius: var(--radius-sheet); /* vertical */
+    --media-card-radius-horizontal: var(--radius-panel);
+    --media-card-compact-max-width: 180px;
+    --media-card-compact-min-width: 120px;
+    --media-card-image-width: 140px; /* horizontal */
+    --media-card-image-width-sm: 160px; /* horizontal, sm+ */
+    --media-card-grid-min: 280px; /* largura mínima de coluna da grade */
+    --media-card-separator-size: 0.5em; /* ponto entre metadados */
+    --media-card-title-leading: 1.2;
+    --media-card-description-leading: 1.4;
+    --media-card-check-size: 1.25rem; /* círculo visível (o alvo tem 44px) */
+
+    /* ─── Avatar ─── */
+    --avatar-size-sm: 1.5rem;
+    --avatar-size-md: 2rem;
+    --avatar-size-lg: 2.5rem;
+
+    /* ─── Badge e tag ─── */
+    --badge-height: 1.5rem;
+    --tag-height-md: 1.75rem;
+    --tag-height-sm: 1.5rem;
+    --tag-dismiss-size: 1.25rem; /* botão visível */
+    --tag-dismiss-hit: 0.75rem; /* quanto o alvo de toque ultrapassa o botão */
+
+    /* ─── Table ─── */
+    --table-head-height: 2.75rem;
+
+    /* ─── Data table (painel sem fios, linhas separadas por fundo) ─── */
+    --data-table-radius: var(--radius-sheet); /* painel */
+    --data-table-row-radius: var(--radius-control); /* faixa da linha e cartão */
+    --data-table-padding: 0.5rem; /* respiro do painel até as linhas */
+    --data-table-gap: 0.5rem; /* entre barra, tabela e paginação */
+    --data-table-row-gap: 0.25rem; /* vão entre linhas (mostra o painel) */
+    --data-table-min-width: 40rem; /* abaixo disso a tabela rola na horizontal */
+    --data-table-max-height: none; /* com maxHeight, o cabeçalho fica fixo */
+    --data-table-select-width: 3rem;
+    --data-table-search-min: 12rem;
+    --data-table-filter-min: 10rem;
+    --data-table-page-size-width: 5.5rem;
+    --data-table-card-skeleton-height: 7rem;
+
+    /* ─── Dashboard (template) ─── */
+    --dashboard-section-gap: 1rem;
+    --dashboard-chart-height: 16rem;
+    --dashboard-kpi-radius: var(--radius-sheet);
+
+    /* ─── Progress ─── */
+    --progress-height: 0.75rem;
+
+    /* ─── Skeleton ─── */
+    --skeleton-radius: var(--radius-control);
+    --skeleton-line-inset: 0.2lh; /* a barra visível é o miolo da linha de texto */
+
+    /* ─── Carousel ─── */
+    --carousel-gap: 0.5rem;
+    --carousel-focus-bleed: 3px; /* folga do viewport para não cortar foco e sombra */
+    --carousel-arrow-offset: 0.5rem;
+    --carousel-dot-size: 0.5rem;
+    --carousel-dot-hit: 2.75rem;
+
+    /* ─── Chart ─── */
+    --chart-tooltip-min-width: 8rem;
+    /* Séries (8): padrão genérico com estados e tons. Cada tema redefine
+       --chart-1..8 com a própria paleta. */
+    --chart-1: var(--color-info);
+    --chart-2: var(--color-success);
+    --chart-3: var(--color-warning);
+    --chart-4: var(--color-danger);
+    --chart-5: var(--color-tone-purple);
+    --chart-6: var(--color-tone-teal);
+    --chart-7: var(--color-tone-orange);
+    --chart-8: var(--color-tone-blue);
+  }
+}
+
+/* ─── Linhas de esqueleto ───
+   Cada <i> mede 1lh da tipografia de quem o contém: o bloco recebe as mesmas
+   classes de tamanho do texto real, então N linhas ocupam a altura exata de
+   N linhas e nada salta quando o conteúdo chega. Na camada `components`:
+   utilitários de quem usa (ex.: `lg:[&>i:nth-child(5)]:hidden`) vencem. */
+@layer components {
+  [data-slot="skeleton-lines"] > i {
+    display: block;
+    position: relative;
+    height: 1lh;
+  }
+  [data-slot="skeleton-lines"] > i::before {
+    content: "";
+    position: absolute;
+    inset: var(--skeleton-line-inset) 0;
+    border-radius: var(--skeleton-radius);
+    background: var(--color-surface);
+  }
+}
