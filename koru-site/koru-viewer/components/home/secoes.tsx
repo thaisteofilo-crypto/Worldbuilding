@@ -166,6 +166,20 @@ export async function SecoesDaHome({
           rotulo={get(conteudo, "section.personagens.label")}
           titulo={get(conteudo, "section.personagens.titulo")}
           descricao={get(conteudo, "section.personagens.description")}
+          banner={
+            <div className="site-container mb-8">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-mist-100 sm:aspect-[16/9] lg:aspect-[2.4]">
+                <Image
+                  src="/imagens/home/seres.webp"
+                  alt=""
+                  fill
+                  sizes="(min-width: 1440px) 1400px, 100vw"
+                  unoptimized
+                  className="object-cover object-[62%_30%] lg:object-[50%_12%]"
+                />
+              </div>
+            </div>
+          }
         />
       )}
       {tem("livro") && <Secao id="livro" cards={cLivro} conteudo={conteudo} slotBanner="slot-livro" editor={editor} />}

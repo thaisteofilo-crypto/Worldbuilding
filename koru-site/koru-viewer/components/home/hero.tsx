@@ -75,7 +75,7 @@ function passoDoLivro(livro: readonly ObraPublicavel[] | undefined, primeira: Ob
   }
 }
 
-export async function Hero({ primeira, contos, mundo, livro, frase = "Aqui, a memória tem peso. O que é esquecido se dissolve.", editor = false }: HeroProps) {
+export async function Hero({ primeira, contos, mundo, livro, frase = "Um mundo cuja física é feita de memória.", editor = false }: HeroProps) {
   const manifesto = CATALOGO.biblia.find((o) => o.slug === "biblia/manifesto")
   const [oferta, imagemBanner] = await Promise.all([
     ofertaDe(manifesto),
@@ -94,7 +94,7 @@ export async function Hero({ primeira, contos, mundo, livro, frase = "Aqui, a me
           alt={imagemBanner?.alt ?? ""}
           fill
           sizes="100vw"
-          className={imagemBanner ? "object-cover" : "object-cover object-[60%_78%]"}
+          className={imagemBanner ? "object-cover" : "object-cover object-[22%_78%] lg:object-[60%_78%]"}
           unoptimized={!imagemBanner}
           priority
         />

@@ -30,19 +30,18 @@ export interface HeroVistaProps {
 export function HeroVista({ frase, editor = false, banner, comece }: HeroVistaProps) {
   return (
     <section data-home-hero="" aria-labelledby="hero-titulo" className="group/home text-left">
-      {/* Banner em bloco, recortado no contêiner, com "Korú" e a frase por cima; o "Continuar" abaixo dele. */}
+      {/* Banner em bloco, recortado no contêiner, com "Korú" por cima; o "Continuar" abaixo dele. */}
       <div className="site-container flex w-full flex-col items-start pt-6 md:pt-8">
         <div
             data-slot-banner="slot-banner-home"
             className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-mist-100 sm:aspect-[16/9] lg:aspect-[2.4]"
           >
             {banner}
-            {/* "Korú" e a frase por cima do banner, na área escura dos troncos à esquerda. */}
+            {/* "Korú" por cima do banner, na área escura dos troncos à esquerda (a frase não aparece na home). */}
             <div className="absolute inset-0 flex flex-col items-start justify-center p-6 text-[#fff] [text-shadow:0_1px_24px_rgb(0_0_0/0.3)] md:p-10 lg:pl-[7%]">
               <h1 id="hero-titulo" className="font-display text-hero font-light [@media(max-height:600px)]:text-leitura-titulo">
                 Korú
               </h1>
-              <p className="mt-2 max-w-[26ch] text-balance font-serif text-obra md:mt-3">{frase}</p>
             </div>
           </div>
         {!editor && <Retomar padrao={MUNDO} className="mt-6" />}

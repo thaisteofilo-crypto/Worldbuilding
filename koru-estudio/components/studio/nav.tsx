@@ -162,6 +162,7 @@ export function NavView({ pastas, acervo }: NavData) {
           <SidebarGroupLabel>Sistema</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu className="gap-0.5">
+              <Item href="/sistema/passo-a-passo" label="Passo a passo" icon={MapTrifoldIcon} active={is("/sistema/passo-a-passo")} />
               <Item href="/sistema/sistema-de-desenvolvimento" label="Sistema de desenvolvimento" icon={GearSixIcon} active={is("/sistema/sistema-de-desenvolvimento")} />
               <Item href="/sistema/guia-mestre" label="Guia mestre" icon={BookOpenIcon} active={is("/sistema/guia-mestre")} />
             </SidebarMenu>

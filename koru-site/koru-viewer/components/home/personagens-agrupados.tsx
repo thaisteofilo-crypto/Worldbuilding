@@ -1,9 +1,8 @@
 /*
  * Personagens da home em carrossel (mesmo trilho das seções Bíblia, Contos e
- * Livro: components/home/carrossel.tsx). As 9 fichas seguem a ordem de
- * leitura dos contos, grupo a grupo (Contos de origem → Contos de contexto →
- * Conto especial); o grupo de cada ficha aparece como rótulo abaixo do nome,
- * no lugar dos subtítulos da antiga grade.
+ * Livro: components/home/carrossel.tsx). As 9 fichas seguem a ordem em que
+ * cada personagem aparece pela primeira vez no livro (ORDEM_DE_APARICAO); o
+ * grupo do conto de cada ficha aparece como rótulo abaixo do nome.
  * Os dados (imagens, nomes) chegam prontos de secoes.tsx (servidor).
  */
 
@@ -29,6 +28,13 @@ export const GRUPOS_PERSONAGEM = [
   { chave: "especial", rotulo: "Conto especial", casa: /especial/i },
 ] as const
 
+/** Ordem da 1ª aparição no livro: Temiku, Amara e Oruku (cap. 1), Kemdi (3), Beku e Obaru (4), Orike (6), Kairo (12), Temi (epílogo). */
+const ORDEM_DE_APARICAO = ["temiku", "amara", "oruku", "kemdi", "beku", "obaru", "orike", "kairo", "temi"]
+const posicao = (chave: string) => {
+  const i = ORDEM_DE_APARICAO.indexOf(chave.replace("personagens/", ""))
+  return i === -1 ? ORDEM_DE_APARICAO.length : i
+}
+
 export interface GrupoPersonagens {
   chave: string
   rotulo: string
@@ -40,17 +46,22 @@ export function PersonagensAgrupados({
   rotulo,
   titulo,
   descricao,
+  banner,
 }: {
   grupos: readonly GrupoPersonagens[]
   rotulo: string
   titulo: string
   descricao?: string
+  /** Banner em bloco acima do título da seção. */
+  banner?: React.ReactNode
 }) {
-  const cards = grupos.flatMap((g) => g.cards.map((c) => ({ ...c, grupo: g.rotulo })))
+  const cards = grupos
+    .flatMap((g) => g.cards.map((c) => ({ ...c, grupo: g.rotulo })))
+    .sort((a, b) => posicao(a.chave) - posicao(b.chave))
   if (cards.length === 0) return null
   return (
-    <div id="personagens" className="mt-16 md:mt-24">
-      <Carrossel idTitulo="secao-personagens" rotulo={rotulo} titulo={titulo} descricao={descricao}>
+    <div id="personagens">
+      <Carrossel idTitulo="secao-personagens" rotulo={rotulo} titulo={titulo} descricao={descricao} banner={banner}>
         {cards.map((c) => (
           <li
             key={c.chave}

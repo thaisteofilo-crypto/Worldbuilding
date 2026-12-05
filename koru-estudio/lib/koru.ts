@@ -554,6 +554,6 @@ export function listCanone(): Ficha[] {
 }
 
 export function readSistema(doc: string) {
-  const nome = doc === "guia-mestre" ? "GUIA-MESTRE.md" : doc === "sistema-de-desenvolvimento" ? "SISTEMA-DE-DESENVOLVIMENTO.md" : null
+  const nome = doc === "guia-mestre" ? "GUIA-MESTRE.md" : doc === "sistema-de-desenvolvimento" ? "SISTEMA-DE-DESENVOLVIMENTO.md" : doc === "passo-a-passo" ? "PASSO-A-PASSO.md" : null
   return nome ? readMarkdown(nome) : null
 }
