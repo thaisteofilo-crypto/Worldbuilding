@@ -14,6 +14,19 @@ export function senhaDoSite(): string | null {
   return s && s.length > 0 ? s : null
 }
 
+/**
+ * Senha única (pedido da autora, 2026-12-05: "a chave todas iguais por
+ * enquanto"): sem Supabase configurado e com a senha do site definida, a
+ * mesma senha libera site, estúdio e admin. Quando o Supabase voltar, o
+ * admin volta a exigir a conta de admin.
+ */
+export function senhaUnica(): boolean {
+  return (
+    senhaDoSite() !== null &&
+    !(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
+  )
+}
+
 export async function hashDaSenha(senha: string): Promise<string> {
   const dados = new TextEncoder().encode(`koru:${senha}`)
   const hash = await crypto.subtle.digest("SHA-256", dados)

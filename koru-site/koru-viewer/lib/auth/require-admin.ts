@@ -10,6 +10,8 @@ import "server-only"
 
 import { cache } from "react"
 import { connection } from "next/server"
+import { cookies } from "next/headers"
+import { COOKIE_ACESSO, hashDaSenha, senhaDoSite, senhaUnica } from "@/lib/acesso"
 import { isOffline } from "@/lib/offline"
 import { createClient } from "@/lib/supabase/server"
 
@@ -34,6 +36,12 @@ const verificar = cache(async (): Promise<SessaoAdmin> => {
   if (isOffline()) return { userId: "offline", email: null }
   // Sempre por requisição: nunca decidir acesso no pré-render do build.
   await connection()
+  // Senha única: sem Supabase, a senha do site (cookie conferido de novo aqui) libera o admin.
+  if (senhaUnica()) {
+    const cookie = (await cookies()).get(COOKIE_ACESSO)?.value
+    if (cookie && cookie === (await hashDaSenha(senhaDoSite()!))) return { userId: "senha-do-site", email: null }
+    throw new AcessoNegado("Digite a senha para continuar.", 401)
+  }
   if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
     throw new AcessoNegado()
   }

@@ -1,9 +1,11 @@
 import type { Metadata } from "next"
 
 import Link from "next/link"
+import { redirect } from "next/navigation"
 import { ArrowLeftIcon } from "@phosphor-icons/react/dist/ssr/ArrowLeft"
 
 import { createClient } from "@/lib/supabase/server"
+import { senhaUnica } from "@/lib/acesso"
 import { getImagem } from "@/lib/data/images"
 import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { Imagem } from "@/components/ui/imagem"
@@ -65,6 +67,8 @@ export default async function EntrarPage({
   const destino = destinoSeguro(primeiro(params.next))
   const criar = primeiro(params.criar) === "1"
   const erroInicial = ERROS[primeiro(params.error) ?? ""] ?? null
+  // Senha única (sem Supabase): a senha do site já vale para o admin, não há conta para entrar.
+  if (senhaUnica()) redirect(destino === "/" ? "/admin" : destino)
 
   const imagem = await getImagem("slot-entrar", "home")
   let email: string | null = null

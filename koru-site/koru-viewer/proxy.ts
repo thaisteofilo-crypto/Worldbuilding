@@ -1,6 +1,6 @@
 import { createServerClient } from "@supabase/ssr"
 import { NextResponse, type NextRequest } from "next/server"
-import { COOKIE_ACESSO, ROTA_ACESSO, hashDaSenha, senhaDoSite } from "@/lib/acesso"
+import { COOKIE_ACESSO, ROTA_ACESSO, hashDaSenha, senhaDoSite, senhaUnica } from "@/lib/acesso"
 import { isOffline } from "@/lib/offline"
 import type { Database } from "@/lib/supabase/database.types"
 
@@ -126,6 +126,8 @@ export async function proxy(request: NextRequest) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL
   const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
   if (!url || !anon) {
+    // Senha única: o portão acima já conferiu a senha, que vale também para o admin.
+    if (senhaUnica()) return NextResponse.next()
     // Sem Supabase configurado: leitura segue; admin e escrita ficam fechados.
     if (apiAdmin) return negarApi(401)
     return ehAdmin ? NextResponse.redirect(new URL("/entrar", request.url)) : NextResponse.next()
