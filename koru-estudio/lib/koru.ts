@@ -270,7 +270,7 @@ export function listAcervo(): AcervoGrupo[] {
   if (!exists(dir)) return []
   return fs
     .readdirSync(dir)
-    .filter((f) => f.toLowerCase().endsWith(".md") && f !== "_brief.md")
+    .filter((f) => f.toLowerCase().endsWith(".md") && f !== "_brief.md" && f.toLowerCase() !== "readme.md")
     .sort()
     .map((f) => {
       const full = path.join(dir, f)
@@ -288,6 +288,238 @@ export function listAcervo(): AcervoGrupo[] {
 export function readAcervo(slug: string) {
   if (!/^[\w-]+$/.test(slug) || slug === "_brief") return null
   return readMarkdown(ACERVO, `${slug}.md`)
+}
+
+export type AcessoTipo = "gratuito" | "pago" | "fisico" | "restrito" | "nd"
+
+export interface AcervoItem {
+  titulo: string
+  autor: string
+  ano: string
+  url: string
+  ondeTexto: string
+  acesso: string
+  acessoTipo: AcessoTipo
+  direitos: string
+  ensina: string
+  pastas: string[]
+  secao: string
+  nv: boolean
+  grupo: string
+}
+
+export interface AcervoGrupoCompleto {
+  slug: string
+  titulo: string
+  itens: AcervoItem[]
+  porOndeComecar: string
+  lacunas: string
+}
+
+function splitCelulas(line: string): string[] {
+  const t = line.trim().replace(/^\|/, "").replace(/\|$/, "")
+  return t.split(/(?<!\\)\|/).map((c) => c.replace(/\\\|/g, "|").trim())
+}
+
+function limpar(s: string) {
+  return s
+    .replace(/\[NV[^\]]*\]/g, "")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/[*`]/g, "")
+    .replace(/\s+/g, " ")
+    .replace(/\(\s*\)/g, "")
+    .trim()
+}
+
+function primeiraUrl(cell: string): string {
+  const md = cell.match(/\]\((https?:\/\/[^)\s]+)\)/)
+  if (md) return md[1]
+  const solta = cell.match(/https?:\/\/[^\s)\]>,;]+/)
+  if (solta) return solta[0].replace(/[.]+$/, "")
+  const dominio = cell.match(/(?:^|[\s(])((?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s)\]>,;]*)?)/i)
+  return dominio ? `https://${dominio[1].replace(/[.]+$/, "")}` : ""
+}
+
+function tipoAcesso(a: string): AcessoTipo {
+  const t = a.toLowerCase()
+  if (/^gratuito/.test(t)) return "gratuito"
+  if (/restrito/.test(t)) return "restrito"
+  if (/pago|misto/.test(t)) return "pago"
+  if (/^f[ií]sico/.test(t)) return "fisico"
+  return "nd"
+}
+
+const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim()
+
+/** Lê as tabelas de acervo (cabeçalho "Título | ...") de um texto markdown. */
+export function parseAcervoItens(content: string, grupoPadrao = ""): AcervoItem[] {
+  const out: AcervoItem[] = []
+  let secao = ""
+  let cols: string[] | null = null
+  for (const raw of content.split(/\r?\n/)) {
+    const line = raw.trim()
+    const h = line.match(/^##\s+(.+)/)
+    if (h) {
+      secao = h[1].replace(/^\d+\.\s*/, "").trim()
+      cols = null
+      continue
+    }
+    if (!line.startsWith("|")) {
+      cols = null
+      continue
+    }
+    const cel = splitCelulas(line)
+    if (norm(cel[0]) === "titulo") {
+      cols = cel.map(norm)
+      continue
+    }
+    if (!cols || /^[-: ]+$/.test(cel[0])) continue
+    const head = cols
+    const get = (...nomes: string[]) => {
+      const i = head.findIndex((c) => nomes.some((n) => c.startsWith(n)))
+      return i >= 0 ? cel[i] ?? "" : ""
+    }
+    const onde = get("onde acessar")
+    const acesso = limpar(get("acesso"))
+    out.push({
+      titulo: limpar(get("titulo")),
+      autor: limpar(get("producao")),
+      ano: limpar(get("ano")),
+      url: primeiraUrl(onde),
+      ondeTexto: limpar(onde),
+      acesso,
+      acessoTipo: tipoAcesso(acesso),
+      direitos: limpar(get("direitos")),
+      ensina: limpar(get("o que ensina")),
+      pastas: (get("pastas").match(/\b\d{2}\b/g) ?? []).filter((v, i, a) => a.indexOf(v) === i),
+      secao,
+      nv: /\[NV/.test(line),
+      grupo: get("grupo").match(/([\w-]+)\.md\)/)?.[1] ?? grupoPadrao,
+    })
+  }
+  return out
+}
+
+function secaoMd(content: string, titulo: RegExp): string {
+  const partes = content.split(/^(?=##\s)/m)
+  const p = partes.find((x) => titulo.test(x.split(/\r?\n/)[0]))
+  return p ? p.replace(/^##\s+.+\r?\n/, "").trim() : ""
+}
+
+export function readAcervoCompleto(slug: string): AcervoGrupoCompleto | null {
+  const doc = readAcervo(slug)
+  if (!doc) return null
+  const h1 = firstH1(doc.content)?.replace(/^Acervo:\s*/i, "") ?? humanize(slug)
+  return {
+    slug,
+    titulo: h1.charAt(0).toUpperCase() + h1.slice(1),
+    itens: parseAcervoItens(doc.content, slug),
+    porOndeComecar: secaoMd(doc.content, /^##\s+Por onde come/i),
+    lacunas: secaoMd(doc.content, /^##\s+Lacunas/i),
+  }
+}
+
+export function resumoAcervo() {
+  return listAcervo().map((g) => {
+    const doc = readAcervo(g.slug)
+    const itens = doc ? parseAcervoItens(doc.content, g.slug) : []
+    return {
+      ...g,
+      entradas: itens.length,
+      gratuitas: itens.filter((i) => i.acessoTipo === "gratuito").length,
+      semLink: itens.filter((i) => !i.url).length,
+    }
+  })
+}
+
+/** Itens da seção "Referências do acervo" de uma pasta (referencias.md). */
+export function readReferenciasPasta(slug: string): AcervoItem[] {
+  const doc = readMarkdown(slug, "referencias.md")
+  if (!doc) return []
+  const num = slug.slice(0, 2)
+  return parseAcervoItens(doc.content).map((i) => ({ ...i, pastas: i.pastas.length ? i.pastas : [num] }))
+}
+
+/* ---------- Pesquisas ---------- */
+
+export interface Pesquisa {
+  titulo: string
+  resumo: string
+  mtime: string
+  href: string
+  tipo: "metodologia" | "relatorio" | "nota" | "narrativa"
+  tema: string
+  rel: string
+}
+
+function resumoMd(content: string): string {
+  const bloco: string[] = []
+  let cerca = false
+  for (const raw of content.split(/\r?\n/)) {
+    const l = raw.trim()
+    if (l.startsWith("```")) {
+      cerca = !cerca
+      continue
+    }
+    if (cerca) continue
+    if (!l) {
+      if (bloco.length) break
+      continue
+    }
+    if (/^(#|\||>|[-*+]\s|\d+\.\s|<!--|---|===|\*{0,2}legenda)/i.test(l)) {
+      if (bloco.length) break
+      continue
+    }
+    bloco.push(l)
+  }
+  return limpar(bloco.join(" ")).replace(/\*|_{2}/g, "")
+}
+
+const PESQUISA_FIXOS = ["17-historias-e-roteiros/pesquisa-narrativa.md", "17-historias-e-roteiros/pontas-soltas.md"]
+
+export function listPesquisas(): Pesquisa[] {
+  const base = "01-pesquisa-e-referencias"
+  const rels: { rel: string; tipo: Pesquisa["tipo"] }[] = [
+    ...walkMd(path.join(CRIACAO_DIR, base, "metodologias")).filter((f) => !f.split("/").pop()!.startsWith("_")).map((f) => ({ rel: `${base}/metodologias/${f}`, tipo: "metodologia" as const })),
+    ...walkMd(path.join(CRIACAO_DIR, base, "reports")).map((f) => ({ rel: `${base}/reports/${f}`, tipo: "relatorio" as const })),
+    ...walkMd(path.join(CRIACAO_DIR, base, "research_notes")).map((f) => ({ rel: `${base}/research_notes/${f}`, tipo: "nota" as const })),
+    ...PESQUISA_FIXOS.map((rel) => ({ rel, tipo: "narrativa" as const })),
+  ]
+  const out: Pesquisa[] = []
+  for (const { rel, tipo } of rels) {
+    const full = path.join(CRIACAO_DIR, rel)
+    if (!exists(full)) continue
+    const { content } = matter(fs.readFileSync(full, "utf8"))
+    const segs = rel.replace(/\.md$/i, "").split("/")
+    out.push({
+      titulo: firstH1(content) ?? humanize(segs[segs.length - 1]),
+      resumo: resumoMd(content),
+      mtime: fs.statSync(full).mtime.toISOString(),
+      href: `/pesquisas/${segs.map(encodeURIComponent).join("/")}`,
+      tipo,
+      tema: tipo === "nota" ? (rel.split("/").length > 4 ? rel.split("/")[3] : "") : "",
+      rel,
+    })
+  }
+  return out.sort((a, b) => a.rel.localeCompare(b.rel))
+}
+
+/** Só devolve documentos que a lista de pesquisas conhece (nunca sai de criacao/). */
+export function readPesquisa(segmentos: string[]) {
+  const rel =
+    segmentos
+      .map((s) => {
+        try {
+          return decodeURIComponent(s)
+        } catch {
+          return s
+        }
+      })
+      .join("/") + ".md"
+  const p = listPesquisas().find((x) => x.rel === rel)
+  if (!p) return null
+  const doc = readMarkdown(...rel.split("/"))
+  return doc ? { ...doc, pesquisa: p } : null
 }
 
 /* ---------- Decisões ---------- */

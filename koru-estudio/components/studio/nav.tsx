@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation"
 import {
   BookBookmarkIcon,
   BookOpenIcon,
+  FlaskIcon,
   BooksIcon,
   BuildingsIcon,
   CloudSunIcon,
@@ -132,9 +133,19 @@ export function NavView({ pastas, acervo }: NavData) {
           <SidebarGroupLabel>Acervo</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu className="gap-0.5">
+              <Item href="/acervo" label="Todos os acervos" icon={BooksIcon} active={pathname === "/acervo"} />
               {acervo.map((g) => (
                 <Item key={g.slug} href={`/acervo/${g.slug}`} label={g.titulo} icon={BooksIcon} active={is(`/acervo/${g.slug}`)} />
               ))}
+            </SidebarMenu>
+          </SidebarGroupContent>
+        </SidebarGroup>
+        <SidebarGroup>
+          <SidebarGroupLabel>Pesquisas</SidebarGroupLabel>
+          <SidebarGroupContent>
+            <SidebarMenu className="gap-0.5">
+              <Item href="/pesquisas#metodologia" label="Métodos dos estúdios" icon={FilmSlateIcon} active={pathname.startsWith("/pesquisas/01-pesquisa-e-referencias/metodologias")} />
+              <Item href="/pesquisas" label="Relatórios e notas" icon={FlaskIcon} active={pathname === "/pesquisas"} />
             </SidebarMenu>
           </SidebarGroupContent>
         </SidebarGroup>

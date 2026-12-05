@@ -94,7 +94,8 @@ export async function Hero({ primeira, contos, mundo, livro, frase = "Um mundo c
           alt={imagemBanner?.alt ?? ""}
           fill
           sizes="100vw"
-          className="object-cover"
+          className={imagemBanner ? "object-cover" : "object-cover object-[60%_78%]"}
+          unoptimized={!imagemBanner}
           priority
         />
       }

@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation"
 
+import { AcervoCard, gradeCards } from "@/components/studio/acervo-cards"
 import { FichasVazio } from "@/components/studio/fichas-vazio"
 import { Markdown } from "@/components/studio/markdown"
 import { Shell } from "@/components/studio/shell"
 import { ArquivosTable, FichasTable } from "@/components/studio/tables"
-import { getPasta, listArquivos, listFichas, readArquivo } from "@/lib/koru"
+import { PASTA_NOMES, getPasta, listArquivos, listFichas, readArquivo, readReferenciasPasta } from "@/lib/koru"
 
 export const dynamic = "force-dynamic"
 
@@ -14,6 +15,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!pasta) notFound()
   const fichas = listFichas(slug)
   const arquivos = listArquivos(slug).filter((a) => a.nome !== "README.md")
+  const refs = readReferenciasPasta(slug)
   const readme = readArquivo(slug, ["README"])
   const row = (a: (typeof arquivos)[number]) => ({ href: a.href, titulo: a.titulo, nome: a.nome, pasta: a.pastaNome, mtime: a.mtime })
   return (
@@ -33,6 +35,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <FichasVazio />
         )}
       </section>
+      {refs.length > 0 && (
+        <section className="flex flex-col gap-4" aria-labelledby="refs">
+          <h2 id="refs" className="text-ui font-bold">Referências do acervo</h2>
+          <div className={gradeCards}>
+            {refs.map((i, k) => (
+              <AcervoCard key={`${i.titulo}-${k}`} item={i} pastaNomes={PASTA_NOMES} />
+            ))}
+          </div>
+        </section>
+      )}
       <section className="flex flex-col gap-4" aria-labelledby="arquivos">
         <h2 id="arquivos" className="text-ui font-bold">Arquivos</h2>
         <ArquivosTable rows={arquivos.map(row)} caption={`Arquivos da pasta ${pasta.numero}`} />

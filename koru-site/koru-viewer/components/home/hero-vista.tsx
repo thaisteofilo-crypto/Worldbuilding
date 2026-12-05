@@ -30,22 +30,22 @@ export interface HeroVistaProps {
 export function HeroVista({ frase, editor = false, banner, comece }: HeroVistaProps) {
   return (
     <section data-home-hero="" aria-labelledby="hero-titulo" className="group/home text-left">
-      {/* Banner de ponta a ponta na 1ª dobra; "Korú", a frase e o "Continuar" por cima. */}
-      <div className="relative isolate flex min-h-[62svh] flex-col justify-end overflow-hidden bg-mist-100 md:min-h-[72svh] [@media(max-height:600px)]:min-h-[85svh]">
-        {banner && (
-          <div data-slot-banner="slot-banner-home" className="absolute inset-0 -z-10">
+      {/* Banner em bloco, recortado no contêiner, acima de "Korú"; a frase e o "Continuar" abaixo dele. */}
+      <div className="site-container flex w-full flex-col items-start pt-6 md:pt-8">
+        <div
+            data-slot-banner="slot-banner-home"
+            className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-mist-100 sm:aspect-[16/9] lg:aspect-[2.4]"
+          >
             {banner}
+            {/* "Korú" e a frase por cima do banner, na área escura dos troncos à esquerda. */}
+            <div className="absolute inset-0 flex flex-col items-start justify-center p-6 text-[#fff] [text-shadow:0_1px_24px_rgb(0_0_0/0.3)] md:p-10 lg:pl-[7%]">
+              <h1 id="hero-titulo" className="font-display text-hero font-light [@media(max-height:600px)]:text-leitura-titulo">
+                Korú
+              </h1>
+              <p className="mt-2 max-w-[22ch] text-balance font-serif text-obra md:mt-3">{frase}</p>
+            </div>
           </div>
-        )}
-        {/* Véu claro de baixo para cima: o texto em tinta lê sobre qualquer imagem. */}
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-paper via-paper/60 to-transparent" />
-        <div className="site-container flex w-full flex-col items-start pt-24 pb-10 md:pb-14">
-          <h1 id="hero-titulo" className="font-display text-hero font-light [@media(max-height:600px)]:text-leitura-titulo">
-            Korú
-          </h1>
-          <p className="mt-2 max-w-[34ch] text-balance font-serif text-obra md:mt-3">{frase}</p>
-          {!editor && <Retomar padrao={MUNDO} className="mt-6" />}
-        </div>
+        {!editor && <Retomar padrao={MUNDO} className="mt-6" />
       </div>
 
       <div className="site-container pb-12 md:pb-16">
