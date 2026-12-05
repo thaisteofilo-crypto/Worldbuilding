@@ -30,7 +30,7 @@ export interface HeroVistaProps {
 export function HeroVista({ frase, editor = false, banner, comece }: HeroVistaProps) {
   return (
     <section data-home-hero="" aria-labelledby="hero-titulo" className="group/home text-left">
-      {/* Banner em bloco, recortado no contêiner, acima de "Korú"; a frase e o "Continuar" abaixo dele. */}
+      {/* Banner em bloco, recortado no contêiner, com "Korú" e a frase por cima; o "Continuar" abaixo dele. */}
       <div className="site-container flex w-full flex-col items-start pt-6 md:pt-8">
         <div
             data-slot-banner="slot-banner-home"
@@ -42,10 +42,10 @@ export function HeroVista({ frase, editor = false, banner, comece }: HeroVistaPr
               <h1 id="hero-titulo" className="font-display text-hero font-light [@media(max-height:600px)]:text-leitura-titulo">
                 Korú
               </h1>
-              <p className="mt-2 max-w-[22ch] text-balance font-serif text-obra md:mt-3">{frase}</p>
+              <p className="mt-2 max-w-[26ch] text-balance font-serif text-obra md:mt-3">{frase}</p>
             </div>
           </div>
-        {!editor && <Retomar padrao={MUNDO} className="mt-6" />
+        {!editor && <Retomar padrao={MUNDO} className="mt-6" />}
       </div>
 
       <div className="site-container pb-12 md:pb-16">
