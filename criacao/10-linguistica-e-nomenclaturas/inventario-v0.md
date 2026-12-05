@@ -76,7 +76,7 @@ Línguas-base declaradas: v0 (parte-00, index, glossário "Korú (linguagem)") l
 | LING-047 | Kemdi | Igbo, "o meu que existe" | Igbo, "o meu que existe" | fonte existente |
 | LING-048 | Orike | Yoruba *Ori* + Igbo *Kwe*, "O destino que abre caminho" | Iorubá *ori*, destino; igbo *kwe*, que abre. **SENS** (ori) | fonte existente |
 | LING-049 | Beku | Edo, "aquele que separa" | Edo, "aquele que separa". **VER** | fonte existente |
-| LING-050 | Kemi | Nome da filha de Beku (parte-05, parte-08), sem glosa; parece apelido ou nome compartilhado com Kemdi | "Kemi" (cap. 9), sem glosa. **VER** (semelhança com Kemdi) | fonte existente |
+| LING-050 | Kemi | Nome da filha de Beku (parte-05, parte-08), sem glosa | "Kemi" (cap. 9), sem glosa. **VER** (semelhança com Kemdi) | fonte existente |
 | LING-051 | Kairo | "nome registrado como ocorrência, não composição de raízes Korú"; "Etimologia: [a definir]" (_spoilers/kairo.md) | Ausente | fonte existente |
 
 ### Línguas sem nenhum termo atribuído
