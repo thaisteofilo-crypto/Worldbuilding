@@ -25,8 +25,9 @@ function resolverCriacao() {
 export const CRIACAO_DIR = resolverCriacao()
 
 /*
- * Data de modificação de um .md. Na Vercel a data do disco vem padronizada
- * (2018); o prebuild grava a data real (git) em content/criacao/datas.json.
+ * Data de modificação de um .md. Na Vercel a data do disco é a do checkout;
+ * o prebuild grava a data real (git) em content/criacao/datas.json e lá ela
+ * vale. No dev local, o disco (edições aparecem na hora).
  */
 let datas: Record<string, string> | null = null
 function dataDe(full: string): string {
@@ -39,7 +40,7 @@ function dataDe(full: string): string {
   }
   const disco = fs.statSync(full).mtime
   const rel = path.relative(CRIACAO_DIR, full).split(path.sep).join("/")
-  return disco.getFullYear() >= 2020 || !datas![rel] ? disco.toISOString() : datas![rel]
+  return process.env.VERCEL && datas![rel] ? datas![rel] : disco.toISOString()
 }
 
 /** Prefixo das rotas do estúdio dentro do site. */

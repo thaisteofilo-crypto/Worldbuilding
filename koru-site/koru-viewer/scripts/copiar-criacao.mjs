@@ -21,16 +21,21 @@ if (!fs.existsSync(origem)) {
 }
 
 /*
- * Datas de modificação: na Vercel o checkout chega com a data padronizada
- * (2018), então a data vem do último commit de cada arquivo no git. Data do
- * disco a partir de 2020 (dev local, com edições ainda sem commit) vale mais.
+ * Datas de modificação: na Vercel o disco tem a data do checkout, não a da
+ * edição, então a data vem do último commit de cada arquivo no git (o build
+ * clona o histórico inteiro: VERCEL_DEEP_CLONE=true). Arquivo com edição ainda
+ * sem commit (dev local) usa a data do disco.
  * Fica em content/criacao/datas.json, que o estúdio lê (lib/estudio/koru.ts).
  */
+const sujos = new Set()
 function datasDoGit() {
   const git = (...args) => execFileSync("git", args, { cwd: origem, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] })
   const datas = new Map()
   try {
     const topo = git("rev-parse", "--show-toplevel").trim()
+    for (const linha of git("status", "--porcelain", "--untracked-files=all", "--", ".").split(/\r?\n/)) {
+      if (linha.length > 3) sujos.add(path.relative(origem, path.join(topo, linha.slice(3).replace(/^"|"$/g, ""))).split(path.sep).join("/"))
+    }
     if (git("rev-parse", "--is-shallow-repository").trim() === "true") {
       try { git("fetch", "--unshallow", "--filter=blob:none", "--quiet") } catch { console.warn("[copiar-criacao] histórico raso; datas antigas podem faltar.") }
     }
@@ -65,7 +70,7 @@ function copiar(dir) {
       const { mtime } = fs.statSync(de)
       const rel = path.relative(origem, de).split(path.sep).join("/")
       const git = doGit.get(rel)
-      const data = mtime.getFullYear() >= 2020 || !git ? mtime : new Date(git)
+      const data = git && !sujos.has(rel) ? new Date(git) : mtime
       fs.utimesSync(para, data, data)
       indice[rel] = data.toISOString()
       total++
