@@ -2,3 +2,13 @@
 @import "../styles/muundo/tokens/base.css";
 @import "../styles/muundo/themes/koru-fonts.css";
 @import "../styles/muundo/themes/koru.css";
+
+/* Estúdio: mais contraste que o tema padrão (pedido da autora, 05/12/2026).
+   Fundo em areia, cartões em papel, texto secundário quase tinta, fios visíveis. */
+:root:not([data-theme]):not(.dark),
+[data-theme="koru"]:not(.dark) {
+  --color-background: var(--ref-neutral-100);
+  --color-muted-foreground: #3d302b;
+  --color-border-subtle: var(--ref-neutral-400);
+  --color-surface-hover: var(--ref-neutral-200);
+}

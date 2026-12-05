@@ -63,7 +63,6 @@ import {
   SidebarGroupLabel,
   SidebarHeader,
   SidebarMenu,
-  SidebarMenuBadge,
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
@@ -96,7 +95,6 @@ function Item({
           <span>{label}</span>
         </Link>
       </SidebarMenuButton>
-      {badge !== undefined && <SidebarMenuBadge>{badge}</SidebarMenuBadge>}
     </SidebarMenuItem>
   )
 }
@@ -125,7 +123,7 @@ export function NavView({ pastas, acervo }: NavData) {
           <SidebarGroupContent>
             <SidebarMenu className="gap-0.5">
               {pastas.map((p) => (
-                <Item key={p.slug} href={`/pasta/${p.slug}`} label={p.nome} prefix={p.numero} icon={ICONES_PASTA[p.numero] ?? NotebookIcon} badge={p.arquivos} active={is(`/pasta/${p.slug}`)} />
+                <Item key={p.slug} href={`/pasta/${p.slug}`} label={p.nome} prefix={p.numero} icon={ICONES_PASTA[p.numero] ?? NotebookIcon} active={is(`/pasta/${p.slug}`)} />
               ))}
             </SidebarMenu>
           </SidebarGroupContent>
