@@ -2,6 +2,8 @@
 
 import * as React from "react"
 
+import { semViuva } from "@/lib/sem-viuva"
+
 import { Card } from "@/components/ui/card"
 import { cn } from "@/lib/utils"
 
@@ -56,11 +58,6 @@ function rotuloDetalhe(campos: CampoRegra[]): string {
   const frase =
     nomes.length === 1 ? nomes[0] : `${nomes.slice(0, -1).join(", ")} e ${nomes[nomes.length - 1]}`
   return frase.charAt(0).toUpperCase() + frase.slice(1)
-}
-
-/** Sem viúva: as 2 últimas palavras ficam juntas (espaço inseparável). */
-export function semViuva(texto: string): string {
-  return texto.replace(/\s+(\S+)\s*$/, " $1")
 }
 
 function idRegra(numero: string): string {

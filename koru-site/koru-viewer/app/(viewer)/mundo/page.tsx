@@ -21,7 +21,8 @@ import { EstadoVazio } from "@/components/ui/estado-vazio"
 import { getImagem } from "@/lib/data/images"
 import { MarcarMundoVisto } from "@/components/mundo/marcar-mundo-visto"
 import { BibliaCards, type GrupoBiblia } from "@/components/mundo/biblia-cards"
-import { RegrasCards, semViuva, type RegraCard } from "@/components/mundo/regras-cards"
+import { RegrasCards, type RegraCard } from "@/components/mundo/regras-cards"
+import { semViuva } from "@/lib/sem-viuva"
 import { lerLinksCanais } from "@/lib/social/canais"
 
 /*
