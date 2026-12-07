@@ -1,0 +1,5 @@
+320 {"total":9944,"telas":11.8,"hscroll":false,"yBiblia":349,"yPers":1613,"yRegras":2096,"hBiblia":1168,"hPers":387,"hRegras":7251,"focaveisMain":28}
+390 {"total":8928,"telas":10.6,"hscroll":false,"yBiblia":321,"yPers":1556,"yRegras":2039,"hBiblia":1139,"hPers":387,"hRegras":6312,"focaveisMain":28}
+768 {"total":7464,"telas":8.3,"hscroll":false,"yBiblia":310,"yPers":1555,"yRegras":1935,"hBiblia":1150,"hPers":283,"hRegras":5003,"focaveisMain":28}
+1024 {"total":8314,"telas":9.2,"hscroll":false,"yBiblia":389,"yPers":1774,"yRegras":2223,"hBiblia":1257,"hPers":321,"hRegras":5482,"focaveisMain":28}
+1440 {"total":8564,"telas":9.5,"hscroll":false,"yBiblia":407,"yPers":1804,"yRegras":2262,"hBiblia":1269,"hPers":330,"hRegras":5688,"focaveisMain":28}

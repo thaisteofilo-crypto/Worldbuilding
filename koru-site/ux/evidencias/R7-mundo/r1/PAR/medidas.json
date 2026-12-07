@@ -1,0 +1,202 @@
+{
+ "320": {
+  "innerHeight": 844,
+  "total": 1089,
+  "telas": 1.29,
+  "hscroll": false,
+  "yBiblia": null,
+  "yRegras": null,
+  "regrasTelas": null,
+  "yPers": null,
+  "manifesto": null,
+  "focaveisMain": 1,
+  "focLista": [
+   "BUTTON:Tentar de novo"
+  ],
+  "nPartes": 0,
+  "partesInfo": [],
+  "nRegras": 0,
+  "regrasInfo": [],
+  "dup": {},
+  "botoesCards": 0,
+  "comecarBtn": [],
+  "secs": [
+   null
+  ],
+  "grupos": [],
+  "gapGrupos": [],
+  "gapCards": null,
+  "lisGrid": [],
+  "orient": 0,
+  "outras": false,
+  "buscaY": [],
+  "nBusca": 0,
+  "buscarExtra": 0,
+  "h1": {
+   "txt": "Esta página não abriu agora.",
+   "top": 102,
+   "bottom": 202,
+   "h": 100,
+   "w": 284,
+   "left": 18
+  },
+  "lede": "Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco.",
+  "regrasCols": "none",
+  "erros": [
+   "%o\n\n%s Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can ",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ]
+ },
+ "390": {
+  "innerHeight": 844,
+  "total": 1068,
+  "telas": 1.27,
+  "hscroll": false,
+  "yBiblia": null,
+  "yRegras": null,
+  "regrasTelas": null,
+  "yPers": null,
+  "manifesto": null,
+  "focaveisMain": 1,
+  "focLista": [
+   "BUTTON:Tentar de novo"
+  ],
+  "nPartes": 0,
+  "partesInfo": [],
+  "nRegras": 0,
+  "regrasInfo": [],
+  "dup": {},
+  "botoesCards": 0,
+  "comecarBtn": [],
+  "secs": [
+   null
+  ],
+  "grupos": [],
+  "gapGrupos": [],
+  "gapCards": null,
+  "lisGrid": [],
+  "orient": 0,
+  "outras": false,
+  "buscaY": [],
+  "nBusca": 0,
+  "buscarExtra": 0,
+  "h1": {
+   "txt": "Esta página não abriu agora.",
+   "top": 102,
+   "bottom": 202,
+   "h": 100,
+   "w": 354,
+   "left": 18
+  },
+  "lede": "Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco.",
+  "regrasCols": "none",
+  "erros": [
+   "%o\n\n%s Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can ",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ]
+ },
+ "768": {
+  "innerHeight": 900,
+  "total": 1072,
+  "telas": 1.19,
+  "hscroll": false,
+  "yBiblia": null,
+  "yRegras": null,
+  "regrasTelas": null,
+  "yPers": null,
+  "manifesto": null,
+  "focaveisMain": 1,
+  "focLista": [
+   "BUTTON:Tentar de novo"
+  ],
+  "nPartes": 0,
+  "partesInfo": [],
+  "nRegras": 0,
+  "regrasInfo": [],
+  "dup": {},
+  "botoesCards": 0,
+  "comecarBtn": [],
+  "secs": [
+   null
+  ],
+  "grupos": [],
+  "gapGrupos": [],
+  "gapCards": null,
+  "lisGrid": [],
+  "orient": 0,
+  "outras": false,
+  "buscaY": [],
+  "nBusca": 0,
+  "buscarExtra": 0,
+  "h1": {
+   "txt": "Esta página não abriu agora.",
+   "top": 126,
+   "bottom": 248,
+   "h": 122,
+   "w": 369,
+   "left": 20
+  },
+  "lede": "Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco.",
+  "regrasCols": "none",
+  "erros": [
+   "%o\n\n%s Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can ",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ]
+ },
+ "1440": {
+  "innerHeight": 900,
+  "total": 1075,
+  "telas": 1.19,
+  "hscroll": false,
+  "yBiblia": null,
+  "yRegras": null,
+  "regrasTelas": null,
+  "yPers": null,
+  "manifesto": null,
+  "focaveisMain": 1,
+  "focLista": [
+   "BUTTON:Tentar de novo"
+  ],
+  "nPartes": 0,
+  "partesInfo": [],
+  "nRegras": 0,
+  "regrasInfo": [],
+  "dup": {},
+  "botoesCards": 0,
+  "comecarBtn": [],
+  "secs": [
+   null
+  ],
+  "grupos": [],
+  "gapGrupos": [],
+  "gapCards": null,
+  "lisGrid": [],
+  "orient": 0,
+  "outras": false,
+  "buscaY": [],
+  "nBusca": 0,
+  "buscarExtra": 0,
+  "h1": {
+   "txt": "Esta página não abriu agora.",
+   "top": 126,
+   "bottom": 206,
+   "h": 80,
+   "w": 738,
+   "left": 20
+  },
+  "lede": "Pode ser a conexão. Tente de novo; se continuar, volte daqui a pouco.",
+  "regrasCols": "none",
+  "erros": [
+   "%o\n\n%s Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can ",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Error: Attempted to call semViuva() from the server but semViuva is on the client. It's not possible to invoke a client function from the server, it can only be",
+   "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ]
+ }
+}

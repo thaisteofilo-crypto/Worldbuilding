@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 
 import { countTaps } from "../_helpers/count-taps"
-import { contarFocaveis, excessoHorizontal } from "../_helpers/measure"
+import { excessoHorizontal } from "../_helpers/measure"
 import { esperarSemViolacoes } from "../_helpers/axe"
 import { ehMobile } from "../_helpers/viewports"
 
@@ -44,19 +44,23 @@ async function conferirDialogo(page: Page, gatilho: ReturnType<Page["locator"]>)
 }
 
 test.describe("MUN-03 · /mundo", () => {
-  test("índice único, ≤ 32 focáveis, sem rolagem lateral", async ({ page }) => {
+  test("índice único, ≤ 36 focáveis no corpo, sem rolagem lateral", async ({ page }) => {
     await page.goto("/mundo")
-    await expect(page.getByRole("heading", { level: 1, name: "Mundo" })).toBeVisible()
-    for (const nome of ["Personagens", "Bíblia"]) {
-      await expect(page.getByRole("heading", { name: nome, exact: true })).toBeVisible()
-    }
+    await expect(page.getByRole("heading", { level: 1, name: "Bíblia do Mundo" })).toBeVisible()
+    // R7 (M7-HIE-01): Bíblia → Regras → Personagens, cada bloco com h2 visível.
+    const h2 = await page.locator("[data-slot=leitura-corpo] section > h2").allTextContents()
+    expect(h2.map((t) => t.trim())).toEqual(["Partes da Bíblia", "As 13 regras", "Personagens"])
     // Galeria removida por decisão da autora (MUN-04 N/A).
     await expect(page.getByRole("heading", { name: /Galeria/ })).toHaveCount(0)
-    expect(await contarFocaveis(page)).toBeLessThanOrEqual(32)
-    // As partes da bíblia seguem em ordem, atrás de 1 controle.
-    await page.getByText("Ver as partes da Bíblia, em ordem").click()
+    // M7-PAR-05: 1 parada por card de parte e por regra, mais busca e pílulas.
+    const focaveisNoCorpo = await page
+      .locator("[data-slot=leitura-corpo]")
+      .locator("a[href], button:not([disabled]), input, summary, [tabindex]:not([tabindex='-1'])")
+      .evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().width > 0).length)
+    expect(focaveisNoCorpo).toBeLessThanOrEqual(36)
+    // As partes da bíblia seguem em ordem, à vista (cards, sem controle extra).
     const partes = await page
-      .locator('[data-slot=leitura-corpo] details a[href^="/biblia/"]')
+      .locator('[data-slot=biblia-cards] a[href^="/biblia/"]')
       .evaluateAll((as) => as.map((a) => a.getAttribute("href")))
     expect(partes).toEqual(PARTES.map((p) => `/biblia/${p}`))
     expect(await excessoHorizontal(page)).toBe(0)
