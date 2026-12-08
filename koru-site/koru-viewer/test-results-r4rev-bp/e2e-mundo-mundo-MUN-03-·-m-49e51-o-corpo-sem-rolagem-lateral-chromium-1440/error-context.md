@@ -1,0 +1,436 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: e2e\mundo\mundo.spec.ts >> MUN-03 · /mundo >> índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+- Location: tests\e2e\mundo\mundo.spec.ts:47:7
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Pular para o texto" [ref=e2] [cursor=pointer]:
+    - /url: "#conteudo"
+  - banner [ref=e16]:
+    - generic [ref=e17]:
+      - button "Menu" [ref=e19]
+      - link "Korú · início" [ref=e21] [cursor=pointer]:
+        - /url: /
+        - text: Korú
+        - generic [ref=e22]: · início
+      - link "Entrar" [ref=e24] [cursor=pointer]:
+        - /url: /entrar
+  - main [ref=e26]:
+    - article [ref=e28]:
+      - generic [ref=e30]:
+        - paragraph [ref=e31]:
+          - generic [ref=e34]: O mundo de Korú
+        - heading "Bíblia do Mundo" [level=1] [ref=e35]
+        - paragraph [ref=e36]: "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo."
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - region [ref=e40]:
+            - generic [ref=e42]:
+              - heading "Partes da Bíblia" [level=2] [ref=e43]
+              - generic [ref=e44]:
+                - generic [ref=e46]:
+                  - generic [ref=e47]: Buscar no Mundo
+                  - combobox "Buscar no Mundo" [ref=e49]
+                  - status [ref=e50]
+                - generic [aria-hidden] [ref=e51]:
+                  - button [disabled] [ref=e52]:
+                    - generic [ref=e53]: Anteriores
+                  - button [ref=e54]:
+                    - generic [ref=e55]: Próximos
+            - list [ref=e56]:
+              - listitem [ref=e57]:
+                - link "Manifesto Comece aqui" [ref=e58] [cursor=pointer]:
+                  - /url: /biblia/manifesto
+                  - heading "Manifesto" [level=3] [ref=e61]
+                  - paragraph [ref=e64]:
+                    - generic [ref=e67]: Comece aqui
+              - listitem [ref=e68]:
+                - link "Introdução · A Língua de Korú Parte 00" [ref=e69] [cursor=pointer]:
+                  - /url: /biblia/parte-00
+                  - heading "Introdução · A Língua de Korú" [level=3] [ref=e72]
+                  - paragraph [ref=e75]:
+                    - generic [ref=e78]: Parte 00
+              - listitem [ref=e79]:
+                - link "Física · A Natureza do Akwu Parte 01" [ref=e80] [cursor=pointer]:
+                  - /url: /biblia/parte-01
+                  - heading "Física · A Natureza do Akwu" [level=3] [ref=e83]
+                  - paragraph [ref=e86]:
+                    - generic [ref=e89]: Parte 01
+              - listitem [ref=e90]:
+                - link "Geografia · Ikwe e seus Lugares Parte 02" [ref=e91] [cursor=pointer]:
+                  - /url: /biblia/parte-02
+                  - heading "Geografia · Ikwe e seus Lugares" [level=3] [ref=e94]
+                  - paragraph [ref=e97]:
+                    - generic [ref=e100]: Parte 02
+              - listitem [ref=e101]:
+                - link "Ecossistema · O Ciclo da Memória Parte 03" [ref=e102] [cursor=pointer]:
+                  - /url: /biblia/parte-03
+                  - heading "Ecossistema · O Ciclo da Memória" [level=3] [ref=e105]
+                  - paragraph [ref=e108]:
+                    - generic [ref=e111]: Parte 03
+              - listitem [ref=e112]:
+                - link "Criaturas · Os Seres de Korú Parte 04" [ref=e113] [cursor=pointer]:
+                  - /url: /biblia/parte-04
+                  - heading "Criaturas · Os Seres de Korú" [level=3] [ref=e116]
+                  - paragraph [ref=e119]:
+                    - generic [ref=e122]: Parte 04
+              - listitem [ref=e123]:
+                - link "Personagens · Quem Habita Parte 05" [ref=e124] [cursor=pointer]:
+                  - /url: /biblia/parte-05
+                  - heading "Personagens · Quem Habita" [level=3] [ref=e127]
+                  - paragraph [ref=e130]:
+                    - generic [ref=e133]: Parte 05
+              - listitem [ref=e134]:
+                - link "Regras · Os Acordos Parte 06" [ref=e135] [cursor=pointer]:
+                  - /url: /biblia/parte-06
+                  - heading "Regras · Os Acordos" [level=3] [ref=e138]
+                  - paragraph [ref=e141]:
+                    - generic [ref=e144]: Parte 06
+              - listitem [ref=e145]:
+                - link "Cultura · Como se Vive Parte 07" [ref=e146] [cursor=pointer]:
+                  - /url: /biblia/parte-07
+                  - heading "Cultura · Como se Vive" [level=3] [ref=e149]
+                  - paragraph [ref=e152]:
+                    - generic [ref=e155]: Parte 07
+              - listitem [ref=e156]:
+                - link "Linha do Tempo · As Seis Eras Parte 08" [ref=e157] [cursor=pointer]:
+                  - /url: /biblia/parte-08
+                  - heading "Linha do Tempo · As Seis Eras" [level=3] [ref=e160]
+                  - paragraph [ref=e163]:
+                    - generic [ref=e166]: Parte 08
+              - listitem [ref=e167]:
+                - link "Glossário de Korú Glossário" [ref=e168] [cursor=pointer]:
+                  - /url: /biblia/glossario-de-koru
+                  - heading "Glossário de Korú" [level=3] [ref=e171]
+                  - paragraph [ref=e174]:
+                    - generic [ref=e177]: Glossário
+              - listitem [ref=e178]:
+                - link "Glossário de Lugares Glossário" [ref=e179] [cursor=pointer]:
+                  - /url: /biblia/glossario-de-lugares
+                  - heading "Glossário de Lugares" [level=3] [ref=e182]
+                  - paragraph [ref=e185]:
+                    - generic [ref=e188]: Glossário
+          - region [ref=e191]:
+            - generic [ref=e193]:
+              - heading "Personagens" [level=2] [ref=e194]
+              - generic [aria-hidden] [ref=e196]:
+                - button [disabled] [ref=e197]:
+                  - generic [ref=e198]: Anteriores
+                - button [ref=e199]:
+                  - generic [ref=e200]: Próximos
+            - list [ref=e201]:
+              - listitem [ref=e202]:
+                - link "Temiku Contos de origem" [ref=e203] [cursor=pointer]:
+                  - /url: /personagens/temiku
+                  - heading "Temiku" [level=3] [ref=e206]
+                  - paragraph [ref=e209]:
+                    - generic [ref=e212]: Contos de origem
+              - listitem [ref=e213]:
+                - link "Amara Contos de origem" [ref=e214] [cursor=pointer]:
+                  - /url: /personagens/amara
+                  - heading "Amara" [level=3] [ref=e217]
+                  - paragraph [ref=e220]:
+                    - generic [ref=e223]: Contos de origem
+              - listitem [ref=e224]:
+                - link "Oruku Contos de origem" [ref=e225] [cursor=pointer]:
+                  - /url: /personagens/oruku
+                  - heading "Oruku" [level=3] [ref=e228]
+                  - paragraph [ref=e231]:
+                    - generic [ref=e234]: Contos de origem
+              - listitem [ref=e235]:
+                - link "Kemdi Contos de contexto" [ref=e236] [cursor=pointer]:
+                  - /url: /personagens/kemdi
+                  - heading "Kemdi" [level=3] [ref=e239]
+                  - paragraph [ref=e242]:
+                    - generic [ref=e245]: Contos de contexto
+              - listitem [ref=e246]:
+                - link "Beku Contos de contexto" [ref=e247] [cursor=pointer]:
+                  - /url: /personagens/beku
+                  - heading "Beku" [level=3] [ref=e250]
+                  - paragraph [ref=e253]:
+                    - generic [ref=e256]: Contos de contexto
+              - listitem [ref=e257]:
+                - link "Obaru Contos de contexto" [ref=e258] [cursor=pointer]:
+                  - /url: /personagens/obaru
+                  - heading "Obaru" [level=3] [ref=e261]
+                  - paragraph [ref=e264]:
+                    - generic [ref=e267]: Contos de contexto
+              - listitem [ref=e268]:
+                - link "Orike Conto especial" [ref=e269] [cursor=pointer]:
+                  - /url: /personagens/orike
+                  - heading "Orike" [level=3] [ref=e272]
+                  - paragraph [ref=e275]:
+                    - generic [ref=e278]: Conto especial
+              - listitem [ref=e279]:
+                - link "Kairo Contos de origem" [ref=e280] [cursor=pointer]:
+                  - /url: /personagens/kairo
+                  - heading "Kairo" [level=3] [ref=e283]
+                  - paragraph [ref=e286]:
+                    - generic [ref=e289]: Contos de origem
+              - listitem [ref=e290]:
+                - link "Temi Contos de contexto" [ref=e291] [cursor=pointer]:
+                  - /url: /personagens/temi
+                  - heading "Temi" [level=3] [ref=e294]
+                  - paragraph [ref=e297]:
+                    - generic [ref=e300]: Contos de contexto
+          - region [ref=e302]:
+            - generic [ref=e304]:
+              - heading "Livro" [level=2] [ref=e305]
+              - generic [aria-hidden] [ref=e307]:
+                - button [disabled] [ref=e308]:
+                  - generic [ref=e309]: Anteriores
+                - button [ref=e310]:
+                  - generic [ref=e311]: Próximos
+            - list [ref=e312]:
+              - listitem [ref=e313]:
+                - link "O que ela é Capítulo 01" [ref=e314] [cursor=pointer]:
+                  - /url: /livro/01
+                  - heading "O que ela é" [level=3] [ref=e317]
+                  - paragraph [ref=e320]:
+                    - generic [ref=e323]: Capítulo 01
+              - listitem [ref=e324]:
+                - link "Manhãs Capítulo 02" [ref=e325] [cursor=pointer]:
+                  - /url: /livro/02
+                  - heading "Manhãs" [level=3] [ref=e328]
+                  - paragraph [ref=e331]:
+                    - generic [ref=e334]: Capítulo 02
+              - listitem [ref=e335]:
+                - link "A cidade Capítulo 03" [ref=e336] [cursor=pointer]:
+                  - /url: /livro/03
+                  - heading "A cidade" [level=3] [ref=e339]
+                  - paragraph [ref=e342]:
+                    - generic [ref=e345]: Capítulo 03
+              - listitem [ref=e346]:
+                - link "A mentira silenciosa Capítulo 04" [ref=e347] [cursor=pointer]:
+                  - /url: /livro/04
+                  - heading "A mentira silenciosa" [level=3] [ref=e350]
+                  - paragraph [ref=e353]:
+                    - generic [ref=e356]: Capítulo 04
+              - listitem [ref=e357]:
+                - link "Entre o lilás e o cinza Capítulo 05" [ref=e358] [cursor=pointer]:
+                  - /url: /livro/05
+                  - heading "Entre o lilás e o cinza" [level=3] [ref=e361]
+                  - paragraph [ref=e364]:
+                    - generic [ref=e367]: Capítulo 05
+              - listitem [ref=e368]:
+                - link "O que a floresta guarda Capítulo 06" [ref=e369] [cursor=pointer]:
+                  - /url: /livro/06
+                  - heading "O que a floresta guarda" [level=3] [ref=e372]
+                  - paragraph [ref=e375]:
+                    - generic [ref=e378]: Capítulo 06
+              - listitem [ref=e379]:
+                - link "O projeto do fim do luto Capítulo 07" [ref=e380] [cursor=pointer]:
+                  - /url: /livro/07
+                  - heading "O projeto do fim do luto" [level=3] [ref=e383]
+                  - paragraph [ref=e386]:
+                    - generic [ref=e389]: Capítulo 07
+              - listitem [ref=e390]:
+                - link "A chuva Capítulo 08" [ref=e391] [cursor=pointer]:
+                  - /url: /livro/08
+                  - heading "A chuva" [level=3] [ref=e394]
+                  - paragraph [ref=e397]:
+                    - generic [ref=e400]: Capítulo 08
+              - listitem [ref=e401]:
+                - link "O limiar como morada Capítulo 09" [ref=e402] [cursor=pointer]:
+                  - /url: /livro/09
+                  - heading "O limiar como morada" [level=3] [ref=e405]
+                  - paragraph [ref=e408]:
+                    - generic [ref=e411]: Capítulo 09
+              - listitem [ref=e412]:
+                - link "A noite antes Capítulo 10" [ref=e413] [cursor=pointer]:
+                  - /url: /livro/10
+                  - heading "A noite antes" [level=3] [ref=e416]
+                  - paragraph [ref=e419]:
+                    - generic [ref=e422]: Capítulo 10
+              - listitem [ref=e423]:
+                - link "O que ela paga Capítulo 11" [ref=e424] [cursor=pointer]:
+                  - /url: /livro/11
+                  - heading "O que ela paga" [level=3] [ref=e427]
+                  - paragraph [ref=e430]:
+                    - generic [ref=e433]: Capítulo 11
+              - listitem [ref=e434]:
+                - link "O retorno Capítulo 12" [ref=e435] [cursor=pointer]:
+                  - /url: /livro/12
+                  - heading "O retorno" [level=3] [ref=e438]
+                  - paragraph [ref=e441]:
+                    - generic [ref=e444]: Capítulo 12
+              - listitem [ref=e445]:
+                - link "Epílogo Fim do livro" [ref=e446] [cursor=pointer]:
+                  - /url: /livro/epilogo
+                  - heading "Epílogo" [level=3] [ref=e449]
+                  - paragraph [ref=e452]:
+                    - generic [ref=e455]: Fim do livro
+        - generic [ref=e456]:
+          - group "Controles da leitura":
+            - button "Tamanho da letra e outras ações"
+            - button "Sumário"
+        - region [ref=e459]:
+          - heading "As 13 regras" [level=2] [ref=e461]
+          - paragraph [ref=e462]: Em Korú, as regras não são proibições, são acordos com o mundo. Quebrar um acordo resulta em resposta do ambiente, não em punição por autoridade.
+          - list [ref=e463]:
+            - listitem [ref=e464]:
+              - generic [ref=e465]:
+                - generic [ref=e466]:
+                  - generic [aria-hidden] [ref=e467]: "01"
+                  - heading "Regra 1, Declare sua intenção antes de agir" [level=3] [ref=e468]:
+                    - generic [ref=e469]: Regra 1,
+                    - text: Declare sua intenção antes de agir
+                - group:
+                  - generic "Fundamento e consequência" [ref=e470] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e471]: +
+            - listitem [ref=e473]:
+              - generic [ref=e474]:
+                - generic [ref=e475]:
+                  - generic [aria-hidden] [ref=e476]: "02"
+                  - heading "Regra 2, Não interrompa uma Ariku em crescimento" [level=3] [ref=e477]:
+                    - generic [ref=e478]: Regra 2,
+                    - text: Não interrompa uma Ariku em crescimento
+                - group:
+                  - generic "Fundamento e consequência" [ref=e479] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e480]: +
+            - listitem [ref=e482]:
+              - generic [ref=e483]:
+                - generic [ref=e484]:
+                  - generic [aria-hidden] [ref=e485]: "03"
+                  - heading "Regra 3, O Bomi Veh não pode ser adulterado artificialmente" [level=3] [ref=e486]:
+                    - generic [ref=e487]: Regra 3,
+                    - text: O Bomi Veh não pode ser adulterado artificialmente
+                - group:
+                  - generic "Fundamento e consequência" [ref=e488] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e489]: +
+            - listitem [ref=e491]:
+              - generic [ref=e492]:
+                - generic [ref=e493]:
+                  - generic [aria-hidden] [ref=e494]: "04"
+                  - heading "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou" [level=3] [ref=e495]:
+                    - generic [ref=e496]: Regra 4,
+                    - text: Acordos com criaturas são irrevogáveis pela parte que os iniciou
+                - group:
+                  - generic "Fundamento e consequência" [ref=e497] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e498]: +
+            - listitem [ref=e500]:
+              - generic [ref=e501]:
+                - generic [ref=e502]:
+                  - generic [aria-hidden] [ref=e503]: "05"
+                  - heading "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor" [level=3] [ref=e504]:
+                    - generic [ref=e505]: Regra 5,
+                    - text: A morte de um Ubomi-chi requer testemunhas da comunidade ao redor
+                - group:
+                  - generic "Fundamento e consequência" [ref=e506] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e507]: +
+            - listitem [ref=e509]:
+              - generic [ref=e510]:
+                - generic [ref=e511]:
+                  - generic [aria-hidden] [ref=e512]: "06"
+                  - heading "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori" [level=3] [ref=e513]:
+                    - generic [ref=e514]: Regra 6,
+                    - text: Ninguém entra em Jobi-Koro sem um Isilo-Ori
+                  - paragraph [ref=e515]: Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.
+                - group:
+                  - generic "Fundamento e consequência" [ref=e516] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e517]: +
+            - listitem [ref=e519]:
+              - generic [ref=e520]:
+                - generic [ref=e521]:
+                  - generic [aria-hidden] [ref=e522]: "07"
+                  - heading "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu" [level=3] [ref=e523]:
+                    - generic [ref=e524]: Regra 7,
+                    - text: Silêncio coletivo nos três primeiros dias do Asa Temu
+                - group:
+                  - generic "Fundamento e consequência" [ref=e525] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e526]: +
+            - listitem [ref=e528]:
+              - generic [ref=e529]:
+                - generic [ref=e530]:
+                  - generic [aria-hidden] [ref=e531]: "08"
+                  - heading "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declarada de eleição" [level=3] [ref=e532]:
+                    - generic [ref=e533]: Regra 8,
+                    - text: Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declarada de eleição
+                - group:
+                  - generic "Fundamento e consequência" [ref=e534] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e535]: +
+            - listitem [ref=e537]:
+              - generic [ref=e538]:
+                - generic [ref=e539]:
+                  - generic [aria-hidden] [ref=e540]: "09"
+                  - heading "Regra 9, Onkweri não invocam ancestrais diretamente" [level=3] [ref=e541]:
+                    - generic [ref=e542]: Regra 9,
+                    - text: Onkweri não invocam ancestrais diretamente
+                  - paragraph [ref=e543]: Recebem o que os Azuri traduzem, nunca o original.
+                - group:
+                  - generic "Fundamento e consequência" [ref=e544] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e545]: +
+            - listitem [ref=e547]:
+              - generic [ref=e548]:
+                - generic [ref=e549]:
+                  - generic [aria-hidden] [ref=e550]: "10"
+                  - heading "Regra 10, O toque de eleição exige declaração mútua" [level=3] [ref=e551]:
+                    - generic [ref=e552]: Regra 10,
+                    - text: O toque de eleição exige declaração mútua
+                  - paragraph [ref=e553]: Sem as duas declarações, o toque dissolve em vez de eleger.
+                - group:
+                  - generic "Fundamento e consequência" [ref=e554] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e555]: +
+            - listitem [ref=e557]:
+              - generic [ref=e558]:
+                - generic [ref=e559]:
+                  - generic [aria-hidden] [ref=e560]: "11"
+                  - heading "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"" [level=3] [ref=e561]:
+                    - generic [ref=e562]: Regra 11,
+                    - text: Um Isilo-Ori eleito não pode ser "deseleito"
+                  - paragraph [ref=e563]: A transformação é irreversível.
+                - group:
+                  - generic "Fundamento e consequência" [ref=e564] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e565]: +
+            - listitem [ref=e567]:
+              - generic [ref=e568]:
+                - generic [ref=e569]:
+                  - generic [aria-hidden] [ref=e570]: "12"
+                  - heading "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador" [level=3] [ref=e571]:
+                    - generic [ref=e572]: Regra 12,
+                    - text: Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador
+                - group:
+                  - generic "Cobertura, fundamento e consequência" [ref=e573] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e574]: +
+            - listitem [ref=e576]:
+              - generic [ref=e577]:
+                - generic [ref=e578]:
+                  - generic [aria-hidden] [ref=e579]: "13"
+                  - heading "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada" [level=3] [ref=e580]:
+                    - generic [ref=e581]: Regra 13,
+                    - text: A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada
+                  - paragraph [ref=e582]: Ela existe fora do ciclo.
+                - group:
+                  - generic "Cobertura, fundamento e consequência" [ref=e583] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=e584]: +
+        - region [ref=e586]:
+          - generic [ref=e592]:
+            - paragraph [ref=e593]: Agora, a Bíblia, parte a parte.
+            - 'link "Próximo: Manifesto" [ref=e594] [cursor=pointer]':
+              - /url: /biblia/manifesto
+            - link "Voltar ao início" [ref=e596] [cursor=pointer]:
+              - /url: /
+  - contentinfo [ref=e597]:
+    - generic [ref=e598]:
+      - paragraph [ref=e599]: Korú
+      - paragraph [ref=e600]: Um mundo cuja física é baseada em memória.
+  - button "Open Next.js Dev Tools" [ref=e606] [cursor=pointer]
+  - alert [ref=e610]
+  - generic:
+    - region "Avisos alt+T"
+```
