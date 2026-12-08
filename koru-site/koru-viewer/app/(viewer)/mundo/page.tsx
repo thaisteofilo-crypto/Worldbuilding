@@ -144,9 +144,9 @@ export default async function MundoPage() {
   // Sumário na ordem da tela (M8-HIE-01); 1 entrada por bloco.
   const sumario: ItemSumario[] = [
     ...(biblia.length ? [{ id: "partes-da-biblia", titulo: "Partes da Bíblia" }] : []),
+    ...(regras.length ? [{ id: "as-13-regras", titulo: "As 13 regras" }] : []),
     ...(temPersonagens ? [{ id: "personagens", titulo: "Personagens" }] : []),
     ...(livro.length ? [{ id: "livro", titulo: "Livro" }] : []),
-    ...(regras.length ? [{ id: "as-13-regras", titulo: "As 13 regras" }] : []),
   ]
 
   const blocos = vazio ? null : (
@@ -173,6 +173,14 @@ export default async function MundoPage() {
           </Carrossel>
         </div>
       )}
+      {/* As 13 regras ficam dentro da Bíblia: logo depois das Partes, na margem esquerda do site. */}
+      {regras.length > 0 && (
+        <section id="regras" aria-labelledby="as-13-regras" className={`${BLOCO} ${ENTRE_BLOCOS} site-container`}>
+          <SectionHeader id="as-13-regras" titulo="As 13 regras" className="scroll-mt-[calc(var(--header-h)+21px)]" />
+          {abertura && <p className="mt-4 mb-0 max-w-[42rem] text-read text-pretty">{semViuva(abertura)}</p>}
+          <RegrasCards regras={regras} className="mt-6!" />
+        </section>
+      )}
       {temPersonagens && (
         <div className={`${BLOCO} ${ENTRE_BLOCOS}`}>
           <PersonagensAgrupados id="bloco-personagens" idTitulo="personagens" grupos={gruposPersonagem} titulo="Personagens" passo="pagina" />
@@ -197,6 +205,7 @@ export default async function MundoPage() {
       lede={LEDE_PADRAO}
       sumario={sumario}
       largo={blocos}
+      cabecalhoAEsquerda
       fim={vazio ? undefined : <FimDeTexto obra={MUNDO} publicados={publicados} substack={substack} />}
     >
       <MarcarMundoVisto />
@@ -212,15 +221,7 @@ export default async function MundoPage() {
             </Link>
           }
         />
-      ) : (
-        regras.length > 0 && (
-          <section id="regras" aria-labelledby="as-13-regras" className="mt-16! md:mt-24! scroll-mt-[calc(var(--header-h)+21px)]">
-            <SectionHeader id="as-13-regras" titulo="As 13 regras" className="scroll-mt-[calc(var(--header-h)+21px)]" />
-            {abertura && <p className="mt-4">{semViuva(abertura)}</p>}
-            <RegrasCards regras={regras} />
-          </section>
-        )
-      )}
+      ) : null}
     </LeituraShell>
   )
 }

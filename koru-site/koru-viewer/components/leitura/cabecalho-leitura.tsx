@@ -19,10 +19,27 @@ import styles from "@/components/leitura/leitura.module.css"
  */
 export const GRADE_LEITURA = `site-container ${styles.grade}`
 
-export function CabecalhoLeitura({ obra, titulo, lede }: { obra: Obra; titulo: string; lede?: string | null }) {
+/**
+ * `aEsquerda` (/mundo): o cabeçalho sai da coluna centrada e fica na margem
+ * esquerda do site, no mesmo eixo dos carrosséis largos.
+ */
+export function CabecalhoLeitura({
+  obra,
+  titulo,
+  lede,
+  aEsquerda = false,
+}: {
+  obra: Obra
+  titulo: string
+  lede?: string | null
+  aEsquerda?: boolean
+}) {
   return (
-    <div className={GRADE_LEITURA}>
-      <header data-slot="leitura-cabecalho" className={`${styles.coluna} ${styles.cabecalho}`}>
+    <div className={aEsquerda ? "site-container" : GRADE_LEITURA}>
+      <header
+        data-slot="leitura-cabecalho"
+        className={`${styles.coluna} ${styles.cabecalho}${aEsquerda ? " ms-0!" : ""}`}
+      >
         <RotuloObra obra={obra} />
         <h1 className={styles.titulo}>{titulo}</h1>
         {lede && (

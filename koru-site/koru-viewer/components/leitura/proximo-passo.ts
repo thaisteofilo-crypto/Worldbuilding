@@ -44,9 +44,9 @@ export function proximoPasso(obra: Obra, publicados?: ReadonlySet<string>): Pass
     case "biblia": {
       const i = CATALOGO.biblia.findIndex((o) => o.slug === obra.slug)
       const proxima = CATALOGO.biblia.slice(i + 1).find(disponivel)
-      if (proxima) return { tipo: "obra", obra: proxima, frase: "Fim desta parte." }
+      if (proxima) return { tipo: "obra", obra: proxima, frase: "" }
       const faltam = CATALOGO.biblia.slice(i + 1).length > 0
-      if (faltam) return { tipo: "em-breve", frase: "Fim desta parte.", aviso: "A próxima parte da Bíblia ainda não foi publicada." }
+      if (faltam) return { tipo: "em-breve", frase: "", aviso: "A próxima parte da Bíblia ainda não foi publicada." }
       if (primeiroConto) return { tipo: "obra", obra: primeiroConto, frase: "Fim da Bíblia. Agora, os contos." }
       if (livroNoAr) return { tipo: "obra", obra: livro, frase: "Fim da Bíblia. Agora, o livro." }
       return { tipo: "em-breve", frase: "Fim da Bíblia.", aviso: AVISO_CONTOS }

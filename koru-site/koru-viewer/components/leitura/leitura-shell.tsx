@@ -52,6 +52,8 @@ interface LeituraShellProps {
    * na coluna).
    */
   largo?: React.ReactNode
+  /** Cabeçalho na margem esquerda do site, e não na coluna centrada (/mundo). */
+  cabecalhoAEsquerda?: boolean
   /** Bloco final (normalmente <FimDeTexto/>). */
   fim?: React.ReactNode
   children: React.ReactNode
@@ -78,6 +80,7 @@ export async function LeituraShell({
   sumario,
   extras,
   largo,
+  cabecalhoAEsquerda = false,
   fim,
   children,
 }: LeituraShellProps) {
@@ -119,7 +122,7 @@ export async function LeituraShell({
     >
       {/* DIAG-01: cabeçalho e corpo na mesma grade (GRADE_LEITURA) e na mesma
           coluna (.coluna): rótulo, h1, subtítulo e texto no mesmo eixo esquerdo. */}
-      <CabecalhoLeitura obra={obra} titulo={titulo} lede={lede} />
+      <CabecalhoLeitura obra={obra} titulo={titulo} lede={lede} aEsquerda={cabecalhoAEsquerda} />
 
       {/* PERF-02: corpo e flutuantes num boundary próprio; o título vai no HTML inicial. */}
       <CorpoAdiado>

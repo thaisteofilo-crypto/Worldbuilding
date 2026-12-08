@@ -51,34 +51,60 @@ export function FimDeTexto({
 }: FimDeTextoProps) {
   const passo = proximoPasso(obra, publicados)
   const href = linkSubstack(substack)
+  const texto = frase ?? passo.frase
+  const lado = obra.tipo === "biblia"
+  const proximo =
+    passo.tipo === "obra" ? <ProximoLink origem={obra.slug} href={passo.obra.href} titulo={passo.obra.titulo} /> : null
+  const linkVoltar = (
+    <Link
+      href={voltar.href}
+      className={
+        lado
+          ? "inline-flex min-h-12 w-full items-center justify-center rounded-full border border-ink px-6 py-3 centro-otico text-center font-sans text-ui font-medium text-ink press hover:translate-y-(--hover-lift) sm:w-auto"
+          : "inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4"
+      }
+    >
+      {voltar.rotulo}
+    </Link>
+  )
   return (
-    <section aria-labelledby="fim-frase" data-slot="fim-de-texto" className={styles.fim}>
+    <section
+      aria-labelledby={texto ? "fim-frase" : undefined}
+      aria-label={texto ? undefined : "Fim do texto"}
+      data-slot="fim-de-texto"
+      className={styles.fim}
+    >
       {/* O fio e o bloco seguem a coluna do texto (mesma grade, mesmo eixo). */}
       <div className={GRADE_LEITURA}>
         <div className={styles.coluna}>
           <div aria-hidden="true" className="mb-12 h-1.5 w-14 rounded-full bg-ink lg:w-[90px]" />
         </div>
       </div>
-      <div className="border-t border-mist-200 bg-mist-100 py-12 lg:py-16">
+      <div className="py-12 lg:py-16">
         <div className={GRADE_LEITURA}>
           <div className={`${styles.coluna} ${styles.fimBloco}`}>
-            <p id="fim-frase" data-slot="fim-frase" className={styles.fimFrase}>
-              {frase ?? passo.frase}
-            </p>
-            {passo.tipo === "obra" && <ProximoLink origem={obra.slug} href={passo.obra.href} titulo={passo.obra.titulo} />}
+            {texto && (
+              <p id="fim-frase" data-slot="fim-frase" className={styles.fimFrase}>
+                {texto}
+              </p>
+            )}
             {passo.tipo === "em-breve" && <p className="max-w-[48ch] font-sans text-ui">{passo.aviso}</p>}
+            {lado ? (
+              // Partes da Bíblia: "Ver todas as partes" à esquerda, "Próximo" à direita.
+              <div className="flex w-full flex-wrap items-center justify-between gap-4">
+                {linkVoltar}
+                {proximo}
+              </div>
+            ) : (
+              proximo
+            )}
             <ConviteSubstack
               href={href}
               forma="linha"
               texto={TEXTO_SUBSTACK[obra.tipo]}
               acao="Acompanhar no Substack"
             />
-            <Link
-              href={voltar.href}
-              className="inline-flex min-h-11 items-center px-2 font-sans text-ui underline underline-offset-4"
-            >
-              {voltar.rotulo}
-            </Link>
+            {!lado && linkVoltar}
           </div>
         </div>
       </div>
