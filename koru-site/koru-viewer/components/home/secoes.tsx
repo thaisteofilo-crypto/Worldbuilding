@@ -14,18 +14,15 @@
  */
 
 import { Imagem as Image } from "@/components/ui/imagem"
-import Link from "next/link"
 
 import type { Obra } from "@/lib/contracts"
-import { CharacterDot } from "@/components/koru/character-dot"
-import { GrafismoDoppler } from "@/components/koru/grafismo-doppler"
 import { CORES_PERSONAGEM, isCharacterSlug } from "@/lib/characters"
 import { getImagem } from "@/lib/data/images"
 import { CATALOGO, PERSONAGENS_ITEMS } from "@/lib/navigation"
 import { get } from "@/lib/site-content"
 
 import { Carrossel } from "./carrossel"
-import { GRUPOS_PERSONAGEM, PersonagensAgrupados, type CardPersonagem } from "./personagens-agrupados"
+import { CardCarrossel, GRUPOS_PERSONAGEM, PersonagensAgrupados, type CardPersonagem, type GrupoPersonagens } from "./personagens-agrupados"
 import { corDaBolinha, tituloCurto } from "./rotulos"
 
 interface Card {
@@ -71,36 +68,15 @@ async function Secao({ id, cards, conteudo, slotBanner, editor = false }: SecaoP
         }
       >
         {cards.map((c) => (
-          <li
-            key={c.chave}
-            className="shrink-0 snap-start basis-[78%] sm:basis-[calc((100%-10px)/2)] md:basis-[calc((100%-20px)/3)] lg:basis-[calc((100%-30px)/4)]"
-          >
-            <Link href={c.href} className="group block rounded-sm text-ink">
-              <div className="relative aspect-square overflow-hidden rounded-sm bg-mist-100">
-                {c.imagem ? (
-                  <Image src={c.imagem.url} alt={c.imagem.alt} fill sizes="(min-width: 992px) 25vw, 78vw" className="object-cover" />
-                ) : (
-                  <GrafismoDoppler chave={c.chave} />
-                )}
-              </div>
-              <h3 className="mt-2 font-serif text-obra">
-                <span className="wght-reserve" data-text={c.titulo}>
-                  <span className="wght-hover">{c.titulo}</span>
-                </span>
-              </h3>
-              <p className="mt-1 flex items-center gap-1.5 text-leitura-rotulo font-bold uppercase">
-                <CharacterDot label={c.rotuloCor} cor={c.cor} decorativa />
-                <span>{c.rotuloCor}</span>
-              </p>
-            </Link>
-          </li>
+          <CardCarrossel key={c.chave} chave={c.chave} href={c.href} titulo={c.titulo} rotulo={c.rotuloCor} cor={c.cor} rotuloBolinha={c.rotuloCor} imagem={c.imagem} />
         ))}
       </Carrossel>
     </div>
   )
 }
 
-async function dasObras(obras: readonly Obra[], rotulo: (o: Obra) => string): Promise<Card[]> {
+/** Cards de obras (Bíblia, contos, livro): também usado pela /mundo (R8). */
+export async function dasObras(obras: readonly Obra[], rotulo: (o: Obra) => string): Promise<Card[]> {
   return Promise.all(
     obras.map(async (o) => ({
       chave: o.slug,
@@ -113,21 +89,11 @@ async function dasObras(obras: readonly Obra[], rotulo: (o: Obra) => string): Pr
   )
 }
 
-export async function SecoesDaHome({
-  biblia,
-  contos,
-  livro,
-  conteudo,
-  editor = false,
-  secoes = ["biblia", "contos", "personagens", "livro"],
-}: {
-  secoes?: readonly ("biblia" | "contos" | "personagens" | "livro")[]
-  biblia: readonly Obra[]
-  contos: readonly Obra[]
-  livro: readonly Obra[]
-  conteudo: Record<string, string>
-  editor?: boolean
-}) {
+/**
+ * Personagens em grupos pelo tipo do conto (origem, contexto, especial), na
+ * ordem de leitura dos contos (CATALOGO.contos). Home e /mundo (R8).
+ */
+export async function gruposDePersonagens(): Promise<GrupoPersonagens[]> {
   // Ordem de leitura dos contos (CATALOGO.contos) e o tipo de cada um (origem, contexto, especial).
   const ordemPersonagens = CATALOGO.contos
     .map((c) => ({ slug: c.personagem, tipo: c.titulo.split(" · ")[1] ?? "" }))
@@ -150,6 +116,25 @@ export async function SecoesDaHome({
     rotulo: g.rotulo,
     cards: cardsPersonagem.filter((c) => g.casa.test(c.tipo)).map((c) => c.card),
   }))
+  return gruposPersonagem
+}
+
+export async function SecoesDaHome({
+  biblia,
+  contos,
+  livro,
+  conteudo,
+  editor = false,
+  secoes = ["biblia", "contos", "personagens", "livro"],
+}: {
+  secoes?: readonly ("biblia" | "contos" | "personagens" | "livro")[]
+  biblia: readonly Obra[]
+  contos: readonly Obra[]
+  livro: readonly Obra[]
+  conteudo: Record<string, string>
+  editor?: boolean
+}) {
+  const gruposPersonagem = await gruposDePersonagens()
   const [cBiblia, cContos, cLivro] = await Promise.all([
     dasObras(biblia, () => "Bíblia"),
     dasObras(contos, (o) => (o.titulo.split(" · ")[1] ?? "Conto").replace(/^./, (c) => c.toUpperCase()).toLowerCase().replace(/^./, (c) => c.toUpperCase())),

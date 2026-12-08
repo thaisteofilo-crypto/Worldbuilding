@@ -1,0 +1,244 @@
+- main:
+  - article:
+    - paragraph: O mundo de Korú
+    - heading "Bíblia do Mundo" [level=1]
+    - paragraph: "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo."
+    - region "Partes da Bíblia":
+      - heading "Partes da Bíblia" [level=2]
+      - text: Buscar no Mundo
+      - combobox "Buscar no Mundo"
+      - status
+      - list:
+        - listitem:
+          - link "Manifesto Comece aqui":
+            - /url: /biblia/manifesto
+            - heading "Manifesto" [level=3]
+            - paragraph: Comece aqui
+        - listitem:
+          - link "Introdução · A Língua de Korú Parte 00":
+            - /url: /biblia/parte-00
+            - heading "Introdução · A Língua de Korú" [level=3]
+            - paragraph: Parte 00
+        - listitem:
+          - link "Física · A Natureza do Akwu Parte 01":
+            - /url: /biblia/parte-01
+            - heading "Física · A Natureza do Akwu" [level=3]
+            - paragraph: Parte 01
+        - listitem:
+          - link "Geografia · Ikwe e seus Lugares Parte 02":
+            - /url: /biblia/parte-02
+            - heading "Geografia · Ikwe e seus Lugares" [level=3]
+            - paragraph: Parte 02
+        - listitem:
+          - link "Ecossistema · O Ciclo da Memória Parte 03":
+            - /url: /biblia/parte-03
+            - heading "Ecossistema · O Ciclo da Memória" [level=3]
+            - paragraph: Parte 03
+        - listitem:
+          - link "Criaturas · Os Seres de Korú Parte 04":
+            - /url: /biblia/parte-04
+            - heading "Criaturas · Os Seres de Korú" [level=3]
+            - paragraph: Parte 04
+        - listitem:
+          - link "Personagens · Quem Habita Parte 05":
+            - /url: /biblia/parte-05
+            - heading "Personagens · Quem Habita" [level=3]
+            - paragraph: Parte 05
+        - listitem:
+          - link "Regras · Os Acordos Parte 06":
+            - /url: /biblia/parte-06
+            - heading "Regras · Os Acordos" [level=3]
+            - paragraph: Parte 06
+        - listitem:
+          - link "Cultura · Como se Vive Parte 07":
+            - /url: /biblia/parte-07
+            - heading "Cultura · Como se Vive" [level=3]
+            - paragraph: Parte 07
+        - listitem:
+          - link "Linha do Tempo · As Seis Eras Parte 08":
+            - /url: /biblia/parte-08
+            - heading "Linha do Tempo · As Seis Eras" [level=3]
+            - paragraph: Parte 08
+        - listitem:
+          - link "Glossário de Korú Glossário":
+            - /url: /biblia/glossario-de-koru
+            - heading "Glossário de Korú" [level=3]
+            - paragraph: Glossário
+        - listitem:
+          - link "Glossário de Lugares Glossário":
+            - /url: /biblia/glossario-de-lugares
+            - heading "Glossário de Lugares" [level=3]
+            - paragraph: Glossário
+    - region "Personagens":
+      - heading "Personagens" [level=2]
+      - list:
+        - listitem:
+          - link "Temiku Contos de origem":
+            - /url: /personagens/temiku
+            - heading "Temiku" [level=3]
+            - paragraph: Contos de origem
+        - listitem:
+          - link "Amara Contos de origem":
+            - /url: /personagens/amara
+            - heading "Amara" [level=3]
+            - paragraph: Contos de origem
+        - listitem:
+          - link "Oruku Contos de origem":
+            - /url: /personagens/oruku
+            - heading "Oruku" [level=3]
+            - paragraph: Contos de origem
+        - listitem:
+          - link "Kemdi Contos de contexto":
+            - /url: /personagens/kemdi
+            - heading "Kemdi" [level=3]
+            - paragraph: Contos de contexto
+        - listitem:
+          - link "Beku Contos de contexto":
+            - /url: /personagens/beku
+            - heading "Beku" [level=3]
+            - paragraph: Contos de contexto
+        - listitem:
+          - link "Obaru Contos de contexto":
+            - /url: /personagens/obaru
+            - heading "Obaru" [level=3]
+            - paragraph: Contos de contexto
+        - listitem:
+          - link "Orike Conto especial":
+            - /url: /personagens/orike
+            - heading "Orike" [level=3]
+            - paragraph: Conto especial
+        - listitem:
+          - link "Kairo Contos de origem":
+            - /url: /personagens/kairo
+            - heading "Kairo" [level=3]
+            - paragraph: Contos de origem
+        - listitem:
+          - link "Temi Contos de contexto":
+            - /url: /personagens/temi
+            - heading "Temi" [level=3]
+            - paragraph: Contos de contexto
+    - region "Livro":
+      - heading "Livro" [level=2]
+      - list:
+        - listitem:
+          - link "O que ela é Capítulo 01":
+            - /url: /livro/01
+            - heading "O que ela é" [level=3]
+            - paragraph: Capítulo 01
+        - listitem:
+          - link "Manhãs Capítulo 02":
+            - /url: /livro/02
+            - heading "Manhãs" [level=3]
+            - paragraph: Capítulo 02
+        - listitem:
+          - link "A cidade Capítulo 03":
+            - /url: /livro/03
+            - heading "A cidade" [level=3]
+            - paragraph: Capítulo 03
+        - listitem:
+          - link "A mentira silenciosa Capítulo 04":
+            - /url: /livro/04
+            - heading "A mentira silenciosa" [level=3]
+            - paragraph: Capítulo 04
+        - listitem:
+          - link "Entre o lilás e o cinza Capítulo 05":
+            - /url: /livro/05
+            - heading "Entre o lilás e o cinza" [level=3]
+            - paragraph: Capítulo 05
+        - listitem:
+          - link "O que a floresta guarda Capítulo 06":
+            - /url: /livro/06
+            - heading "O que a floresta guarda" [level=3]
+            - paragraph: Capítulo 06
+        - listitem:
+          - link "O projeto do fim do luto Capítulo 07":
+            - /url: /livro/07
+            - heading "O projeto do fim do luto" [level=3]
+            - paragraph: Capítulo 07
+        - listitem:
+          - link "A chuva Capítulo 08":
+            - /url: /livro/08
+            - heading "A chuva" [level=3]
+            - paragraph: Capítulo 08
+        - listitem:
+          - link "O limiar como morada Capítulo 09":
+            - /url: /livro/09
+            - heading "O limiar como morada" [level=3]
+            - paragraph: Capítulo 09
+        - listitem:
+          - link "A noite antes Capítulo 10":
+            - /url: /livro/10
+            - heading "A noite antes" [level=3]
+            - paragraph: Capítulo 10
+        - listitem:
+          - link "O que ela paga Capítulo 11":
+            - /url: /livro/11
+            - heading "O que ela paga" [level=3]
+            - paragraph: Capítulo 11
+        - listitem:
+          - link "O retorno Capítulo 12":
+            - /url: /livro/12
+            - heading "O retorno" [level=3]
+            - paragraph: Capítulo 12
+        - listitem:
+          - link "Epílogo Epílogo":
+            - /url: /livro/epilogo
+            - heading "Epílogo" [level=3]
+            - paragraph: Epílogo
+    - group "Controles da leitura":
+      - button "Tamanho da letra e outras ações"
+      - button "Sumário"
+    - region "As 13 regras":
+      - heading "As 13 regras" [level=2]
+      - paragraph: Em Korú, as regras não são proibições, são acordos com o mundo. Quebrar um acordo resulta em resposta do ambiente, não em punição por autoridade.
+      - list:
+        - listitem:
+          - heading "Regra 1, Declare sua intenção antes de agir" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 2, Não interrompa uma Ariku em crescimento" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 3, O Bomi Veh não pode ser adulterado artificialmente" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori" [level=3]
+          - paragraph: Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declarada de eleição" [level=3]
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 9, Onkweri não invocam ancestrais diretamente" [level=3]
+          - paragraph: Recebem o que os Azuri traduzem, nunca o original.
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 10, O toque de eleição exige declaração mútua" [level=3]
+          - paragraph: Sem as duas declarações, o toque dissolve em vez de eleger.
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"" [level=3]
+          - paragraph: A transformação é irreversível.
+          - group: Fundamento e consequência
+        - listitem:
+          - heading "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador" [level=3]
+          - group: Cobertura, fundamento e consequência
+        - listitem:
+          - heading "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada" [level=3]
+          - paragraph: Ela existe fora do ciclo.
+          - group: Cobertura, fundamento e consequência
+    - region "Agora, a Bíblia, parte a parte.":
+      - paragraph: Agora, a Bíblia, parte a parte.
+      - 'link "Próximo: Manifesto"':
+        - /url: /biblia/manifesto
+      - link "Voltar ao início":
+        - /url: /

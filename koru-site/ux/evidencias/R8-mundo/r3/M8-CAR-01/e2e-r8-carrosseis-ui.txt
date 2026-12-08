@@ -1,0 +1,22 @@
+
+Running 16 tests using 2 workers
+
+  ✓   2 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (19.6s)
+  ✓   1 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (25.7s)
+  -   4 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:82:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques
+  ✓   5 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (9.9s)
+  ✓   3 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (19.7s)
+  ✓   6 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (13.4s)
+  -   8 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:202:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  ✓   7 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:168:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (15.7s)
+  ✓   9 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (12.1s)
+  ✓  10 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (30.7s)
+  ✓  11 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (35.1s)
+  ✓  12 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:82:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques (19.2s)
+  ✓  13 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (13.0s)
+  ✓  14 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (16.1s)
+  ✓  15 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:168:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (15.7s)
+  ✓  16 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:202:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista (9.1s)
+
+  2 skipped
+  14 passed (2.2m)

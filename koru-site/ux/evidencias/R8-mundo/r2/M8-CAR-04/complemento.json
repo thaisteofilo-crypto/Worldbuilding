@@ -1,0 +1,543 @@
+{
+  "390": {
+    "homePersonagens": [
+      {
+        "href": "/personagens/temiku",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(158, 196, 186)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-petrol"
+      },
+      {
+        "href": "/personagens/amara",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(168, 151, 127)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-azul)\""
+      },
+      {
+        "href": "/personagens/oruku",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(234, 223, 208)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-rosa-p"
+      },
+      {
+        "href": "/personagens/kemdi",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(179, 160, 200)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-temu)\""
+      },
+      {
+        "href": "/personagens/beku",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(194, 127, 46)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-oru)\">"
+      },
+      {
+        "href": "/personagens/obaru",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(125, 96, 88)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-solido"
+      },
+      {
+        "href": "/personagens/orike",
+        "rot": "CONTO ESPECIAL",
+        "cor": "rgb(217, 156, 151)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-bomi)\""
+      },
+      {
+        "href": "/personagens/kairo",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(181, 55, 58)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-coral)"
+      },
+      {
+        "href": "/personagens/temi",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(220, 215, 127)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-amarel"
+      }
+    ],
+    "mundo": {
+      "partes-da-biblia": [
+        {
+          "href": "/biblia/manifesto",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-00",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-01",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-02",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-03",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-04",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-05",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-06",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-07",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-08",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/glossario-de-koru",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/glossario-de-lugares",
+          "cor": "rgb(125, 96, 88)"
+        }
+      ],
+      "personagens": [
+        {
+          "href": "/personagens/temiku",
+          "cor": "rgb(158, 196, 186)"
+        },
+        {
+          "href": "/personagens/amara",
+          "cor": "rgb(168, 151, 127)"
+        },
+        {
+          "href": "/personagens/oruku",
+          "cor": "rgb(234, 223, 208)"
+        },
+        {
+          "href": "/personagens/kemdi",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/personagens/beku",
+          "cor": "rgb(194, 127, 46)"
+        },
+        {
+          "href": "/personagens/obaru",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/personagens/orike",
+          "cor": "rgb(217, 156, 151)"
+        },
+        {
+          "href": "/personagens/kairo",
+          "cor": "rgb(181, 55, 58)"
+        },
+        {
+          "href": "/personagens/temi",
+          "cor": "rgb(220, 215, 127)"
+        }
+      ],
+      "livro": [
+        {
+          "href": "/livro/01",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/02",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/03",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/04",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/05",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/06",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/07",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/08",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/09",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/10",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/11",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/12",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/epilogo",
+          "cor": "rgb(179, 160, 200)"
+        }
+      ]
+    },
+    "vp": {
+      "primeiroLi": {
+        "x": 18,
+        "y": 425.1875,
+        "width": 241.796875,
+        "height": 326.03125,
+        "top": 425.1875,
+        "right": 259.796875,
+        "bottom": 751.21875,
+        "left": 18
+      },
+      "primeiroH3": {
+        "x": 18,
+        "y": 674.984375,
+        "width": 241.796875,
+        "height": 27.71875,
+        "top": 674.984375,
+        "right": 259.796875,
+        "bottom": 702.703125,
+        "left": 18
+      },
+      "primeiroRot": {
+        "x": 18,
+        "y": 706.703125,
+        "width": 241.796875,
+        "height": 16.796875,
+        "top": 706.703125,
+        "right": 259.796875,
+        "bottom": 723.5,
+        "left": 18
+      },
+      "flutuantes": [
+        {
+          "tag": "DIV",
+          "txt": "Sumário",
+          "r": {
+            "x": 96.6015625,
+            "y": 772,
+            "width": 196.796875,
+            "height": 54,
+            "top": 772,
+            "right": 293.3984375,
+            "bottom": 826,
+            "left": 96.6015625
+          }
+        }
+      ],
+      "sobreposicoes": [],
+      "innerHeight": 844
+    },
+    "sumario": [
+      "Contos /#contos",
+      "Partes da Bíblia #partes-da-biblia",
+      "Personagens #personagens",
+      "Livro #livro",
+      "As 13 regras #as-13-regras"
+    ]
+  },
+  "1440": {
+    "homePersonagens": [
+      {
+        "href": "/personagens/temiku",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(158, 196, 186)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-petrol"
+      },
+      {
+        "href": "/personagens/amara",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(168, 151, 127)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-azul)\""
+      },
+      {
+        "href": "/personagens/oruku",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(234, 223, 208)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-rosa-p"
+      },
+      {
+        "href": "/personagens/kemdi",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(179, 160, 200)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-temu)\""
+      },
+      {
+        "href": "/personagens/beku",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(194, 127, 46)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-oru)\">"
+      },
+      {
+        "href": "/personagens/obaru",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(125, 96, 88)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-solido"
+      },
+      {
+        "href": "/personagens/orike",
+        "rot": "CONTO ESPECIAL",
+        "cor": "rgb(217, 156, 151)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-bomi)\""
+      },
+      {
+        "href": "/personagens/kairo",
+        "rot": "CONTOS DE ORIGEM",
+        "cor": "rgb(181, 55, 58)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-coral)"
+      },
+      {
+        "href": "/personagens/temi",
+        "rot": "CONTOS DE CONTEXTO",
+        "cor": "rgb(220, 215, 127)",
+        "dotHTML": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" style=\"background-color:var(--color-amarel"
+      }
+    ],
+    "mundo": {
+      "partes-da-biblia": [
+        {
+          "href": "/biblia/manifesto",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-00",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-01",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-02",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-03",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-04",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-05",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-06",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-07",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/parte-08",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/glossario-de-koru",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/biblia/glossario-de-lugares",
+          "cor": "rgb(125, 96, 88)"
+        }
+      ],
+      "personagens": [
+        {
+          "href": "/personagens/temiku",
+          "cor": "rgb(158, 196, 186)"
+        },
+        {
+          "href": "/personagens/amara",
+          "cor": "rgb(168, 151, 127)"
+        },
+        {
+          "href": "/personagens/oruku",
+          "cor": "rgb(234, 223, 208)"
+        },
+        {
+          "href": "/personagens/kemdi",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/personagens/beku",
+          "cor": "rgb(194, 127, 46)"
+        },
+        {
+          "href": "/personagens/obaru",
+          "cor": "rgb(125, 96, 88)"
+        },
+        {
+          "href": "/personagens/orike",
+          "cor": "rgb(217, 156, 151)"
+        },
+        {
+          "href": "/personagens/kairo",
+          "cor": "rgb(181, 55, 58)"
+        },
+        {
+          "href": "/personagens/temi",
+          "cor": "rgb(220, 215, 127)"
+        }
+      ],
+      "livro": [
+        {
+          "href": "/livro/01",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/02",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/03",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/04",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/05",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/06",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/07",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/08",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/09",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/10",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/11",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/12",
+          "cor": "rgb(179, 160, 200)"
+        },
+        {
+          "href": "/livro/epilogo",
+          "cor": "rgb(179, 160, 200)"
+        }
+      ]
+    },
+    "vp": {
+      "primeiroLi": {
+        "x": 20,
+        "y": 452.578125,
+        "width": 342.5,
+        "height": 439.1875,
+        "top": 452.578125,
+        "right": 362.5,
+        "bottom": 891.765625,
+        "left": 20
+      },
+      "primeiroH3": {
+        "x": 20,
+        "y": 803.078125,
+        "width": 342.5,
+        "height": 33.25,
+        "top": 803.078125,
+        "right": 362.5,
+        "bottom": 836.328125,
+        "left": 20
+      },
+      "primeiroRot": {
+        "x": 20,
+        "y": 840.328125,
+        "width": 342.5,
+        "height": 18.1875,
+        "top": 840.328125,
+        "right": 362.5,
+        "bottom": 858.515625,
+        "left": 20
+      },
+      "flutuantes": [
+        {
+          "tag": "DIV",
+          "txt": "Sumário",
+          "r": {
+            "x": 619.7265625,
+            "y": 828,
+            "width": 200.546875,
+            "height": 54,
+            "top": 828,
+            "right": 820.2734375,
+            "bottom": 882,
+            "left": 619.7265625
+          }
+        }
+      ],
+      "sobreposicoes": [
+        {
+          "flut": "Sumário",
+          "card": "Introdução · A Língua de Korú",
+          "el": "h3"
+        },
+        {
+          "flut": "Sumário",
+          "card": "Introdução · A Língua de Korú",
+          "el": "rot"
+        },
+        {
+          "flut": "Sumário",
+          "card": "Física · A Natureza do Akwu",
+          "el": "h3"
+        },
+        {
+          "flut": "Sumário",
+          "card": "Física · A Natureza do Akwu",
+          "el": "rot"
+        }
+      ],
+      "innerHeight": 900
+    },
+    "sumario": [
+      "Contos /#contos",
+      "Partes da Bíblia #partes-da-biblia",
+      "Personagens #personagens",
+      "Livro #livro",
+      "As 13 regras #as-13-regras"
+    ]
+  },
+  "data": "2026-12-07T15:28:15.465Z",
+  "rodada": "R8-revisao-r2"
+}

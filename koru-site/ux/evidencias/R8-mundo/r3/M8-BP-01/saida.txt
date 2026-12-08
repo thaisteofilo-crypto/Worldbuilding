@@ -1,0 +1,172 @@
+{
+ "console": [
+  {
+   "vp": "390x844",
+   "passos": 8,
+   "n": 0,
+   "msgs": []
+  },
+  {
+   "vp": "1440x900",
+   "passos": 8,
+   "n": 0,
+   "msgs": []
+  }
+ ],
+ "cls": [
+  {
+   "vp": "390x844",
+   "carga": 0,
+   "total": 0,
+   "shifts": [],
+   "imgs": 36,
+   "semSizes": 0,
+   "semAspect": 0,
+   "foraSemLazy": 0,
+   "prioridade": 3
+  },
+  {
+   "vp": "1440x900",
+   "carga": 0,
+   "total": 0,
+   "shifts": [],
+   "imgs": 36,
+   "semSizes": 0,
+   "semAspect": 0,
+   "foraSemLazy": 0,
+   "prioridade": 3
+  }
+ ],
+ "texto": [
+  {
+   "vp": "320x640",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ]
+  },
+  {
+   "vp": "390x844",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ]
+  },
+  {
+   "vp": "768x1024",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ]
+  },
+  {
+   "vp": "1024x768",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ]
+  },
+  {
+   "vp": "1440x900",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "constitutiva. Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "data": "2026-12-07T14:16:28.372Z",
+  "partes": [
+    "/biblia/manifesto",
+    "/biblia/parte-00",
+    "/biblia/parte-01",
+    "/biblia/parte-02",
+    "/biblia/parte-03",
+    "/biblia/parte-04",
+    "/biblia/parte-05",
+    "/biblia/parte-06",
+    "/biblia/parte-07",
+    "/biblia/parte-08",
+    "/biblia/glossario-de-koru",
+    "/biblia/glossario-de-lugares"
+  ],
+  "nPartes": 12,
+  "personagens": [
+    "/personagens/amara",
+    "/personagens/beku",
+    "/personagens/obaru",
+    "/personagens/kemdi",
+    "/personagens/temi",
+    "/personagens/temiku",
+    "/personagens/oruku",
+    "/personagens/orike",
+    "/personagens/kairo"
+  ],
+  "nPersonagens": 9,
+  "statusLivro": {
+    "10": 200,
+    "11": 200,
+    "12": 200,
+    "01": 200,
+    "02": 200,
+    "03": 200,
+    "04": 200,
+    "05": 200,
+    "06": 200,
+    "07": 200,
+    "08": 200,
+    "09": 200,
+    "epilogo": 200
+  },
+  "heroLivro": [
+    "/livro/01 | Ler o capítulo 1"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "pixdiff": {
+  "390": {
+   "base": [
+    390,
+    2604
+   ],
+   "atual": [
+    390,
+    2604
+   ],
+   "pct": 0,
+   "faixaY": null
+  },
+  "1440": {
+   "base": [
+    1440,
+    2915
+   ],
+   "atual": [
+    1440,
+    2915
+   ],
+   "pct": 0,
+   "faixaY": null
+  }
+ },
+ "cardDiffs": {
+  "390": [],
+  "576": [],
+  "768": [],
+  "992": [],
+  "1200": [],
+  "1440": []
+ },
+ "admin": {
+  "status": 200,
+  "urlFinal": "http://localhost:3210/admin/arquivo/ao-vivo"
+ }
+}

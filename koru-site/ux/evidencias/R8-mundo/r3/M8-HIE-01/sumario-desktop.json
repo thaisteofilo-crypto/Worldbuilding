@@ -1,0 +1,70 @@
+{
+ "data": "2026-12-07T16:49:36.531Z",
+ "rodada": "R8-revisao-r3",
+ "r": {
+  "1200": {
+   "topo": {
+    "botoes": [
+     {
+      "t": "Sumário",
+      "vis": true
+     }
+    ],
+    "links": [
+     {
+      "t": "Pular para o texto",
+      "href": "#conteudo",
+      "vis": true
+     }
+    ]
+   },
+   "rolado": {
+    "botoes": [
+     {
+      "t": "Sumário",
+      "vis": true
+     }
+    ],
+    "links": [
+     {
+      "t": "Pular para o texto",
+      "href": "#conteudo",
+      "vis": true
+     }
+    ]
+   }
+  },
+  "1440": {
+   "topo": {
+    "botoes": [
+     {
+      "t": "Sumário",
+      "vis": true
+     }
+    ],
+    "links": [
+     {
+      "t": "Pular para o texto",
+      "href": "#conteudo",
+      "vis": true
+     }
+    ]
+   },
+   "rolado": {
+    "botoes": [
+     {
+      "t": "Sumário",
+      "vis": true
+     }
+    ],
+    "links": [
+     {
+      "t": "Pular para o texto",
+      "href": "#conteudo",
+      "vis": true
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,93 @@
+
+Running 18 tests using 2 workers
+
+  ✓   1 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (7.4s)
+  ✓   3 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (17.2s)
+  ✓   4 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (13.6s)
+  -   5 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques
+  ✓   6 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:134:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (4.9s)
+  ✓   7 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:144:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (14.0s)
+  ✓   8 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (12.0s)
+  -   9 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:201:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  ✘   2 [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha (2.0m)
+  ✓  11 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (6.2s)
+  ✓  12 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (16.9s)
+  ✓  13 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (13.0s)
+  ✓  14 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques (13.1s)
+  ✓  15 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:134:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (15.1s)
+  ✘  10 [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha (2.0m)
+  ✓  16 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:144:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (25.7s)
+  ✓  17 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (26.6s)
+  ✓  18 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:201:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista (13.4s)
+
+
+  1) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.scrollIntoViewIfNeeded: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for getByRole('dialog').locator('[data-slot="neste-conto"]').getByRole('link').first()
+
+
+      62 |       const painel = ehMobile(page) ? page.getByRole("dialog") : page.locator("aside").first()
+      63 |       const link = painel.locator('[data-slot="neste-conto"]').getByRole("link").first()
+    > 64 |       await link.scrollIntoViewIfNeeded()
+         |                  ^
+      65 |       const ficha = await link.getAttribute("href")
+      66 |       // Ponto de saída: onde o texto está no instante do toque (alcançar o
+      67 |       // link no painel lateral pode rolar a página no desktop).
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:64:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.scrollIntoViewIfNeeded: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for locator('aside').first().locator('[data-slot="neste-conto"]').getByRole('link').first()
+
+
+      62 |       const painel = ehMobile(page) ? page.getByRole("dialog") : page.locator("aside").first()
+      63 |       const link = painel.locator('[data-slot="neste-conto"]').getByRole("link").first()
+    > 64 |       await link.scrollIntoViewIfNeeded()
+         |                  ^
+      65 |       const ficha = await link.getAttribute("href")
+      66 |       // Ponto de saída: onde o texto está no instante do toque (alcançar o
+      67 |       // link no painel lateral pode rolar a página no desktop).
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:64:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-r2rev2\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+  2 skipped
+  14 passed (3.8m)
+exit=1

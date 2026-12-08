@@ -1,0 +1,21 @@
+== data: 2026-12-07T13:50:50-03:00 · rodada R8-revisao-r3
+== cores literais adicionadas fora do globals.css:
+0
+== text-[..px] adicionados:
+0
+== dark: / prefers-color-scheme adicionados:
+0
+== shadow/gradient adicionados (fora globals):
+0
+== imagens novas (fora ux/evidencias):
+?? koru-site/koru-viewer/test-results-r2rev/e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev/e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev/e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-1440/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev/e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-390/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev/e2e-mundo-mun02-fichas-MUN-d2265--proibidos-Oruku-sem-imagem-chromium-390/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev2/e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440/test-failed-1.png
+?? koru-site/koru-viewer/test-results-r2rev2/e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390/test-failed-1.png
+== biblia-cards.tsx no disco:
+components/mundo/biblia-cards.tsx
+== imports de BibliaCards na /mundo:
+0

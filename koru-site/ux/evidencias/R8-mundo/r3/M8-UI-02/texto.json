@@ -1,0 +1,6586 @@
+{
+ "data": "2026-12-07T17:44:17.096Z",
+ "rodada": "r3",
+ "resultados": [
+  {
+   "viewport": "320x640",
+   "total": 161,
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ],
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "itens": [
+    {
+     "tipo": "h1",
+     "texto": "Bíblia do Mundo",
+     "nLinhas": 1,
+     "ultima": "Bíblia do Mundo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Partes da Bíblia",
+     "nLinhas": 1,
+     "ultima": "Partes da Bíblia",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Personagens",
+     "nLinhas": 1,
+     "ultima": "Personagens",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Livro",
+     "nLinhas": 1,
+     "ultima": "Livro",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "As 13 regras",
+     "nLinhas": 1,
+     "ultima": "As 13 regras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manifesto",
+     "nLinhas": 1,
+     "ultima": "Manifesto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "Língua de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "Natureza do Akwu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Geografia · Ikwe e seus Lugares",
+     "nLinhas": 2,
+     "ultima": "seus Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Ecossistema · O Ciclo da Memória",
+     "nLinhas": 2,
+     "ultima": "Ciclo da Memória",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "Seres de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Personagens · Quem Habita",
+     "nLinhas": 2,
+     "ultima": "Quem Habita",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Regras · Os Acordos",
+     "nLinhas": 1,
+     "ultima": "Regras · Os Acordos",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 2,
+     "ultima": "Como se Vive",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "As Seis Eras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Korú",
+     "nLinhas": 1,
+     "ultima": "Glossário de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Lugares",
+     "nLinhas": 2,
+     "ultima": "de Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temiku",
+     "nLinhas": 1,
+     "ultima": "Temiku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Amara",
+     "nLinhas": 1,
+     "ultima": "Amara",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Oruku",
+     "nLinhas": 1,
+     "ultima": "Oruku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kemdi",
+     "nLinhas": 1,
+     "ultima": "Kemdi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Beku",
+     "nLinhas": 1,
+     "ultima": "Beku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Obaru",
+     "nLinhas": 1,
+     "ultima": "Obaru",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Orike",
+     "nLinhas": 1,
+     "ultima": "Orike",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kairo",
+     "nLinhas": 1,
+     "ultima": "Kairo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temi",
+     "nLinhas": 1,
+     "ultima": "Temi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela é",
+     "nLinhas": 1,
+     "ultima": "O que ela é",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manhãs",
+     "nLinhas": 1,
+     "ultima": "Manhãs",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A cidade",
+     "nLinhas": 1,
+     "ultima": "A cidade",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A mentira silenciosa",
+     "nLinhas": 1,
+     "ultima": "A mentira silenciosa",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 2,
+     "ultima": "lilás e o cinza",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que a floresta guarda",
+     "nLinhas": 2,
+     "ultima": "floresta guarda",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "fim do luto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A chuva",
+     "nLinhas": 1,
+     "ultima": "A chuva",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O limiar como morada",
+     "nLinhas": 2,
+     "ultima": "como morada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A noite antes",
+     "nLinhas": 1,
+     "ultima": "A noite antes",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela paga",
+     "nLinhas": 1,
+     "ultima": "O que ela paga",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O retorno",
+     "nLinhas": 1,
+     "ultima": "O retorno",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Comece aqui",
+     "nLinhas": 1,
+     "ultima": "Comece aqui",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 00",
+     "nLinhas": 1,
+     "ultima": "Parte 00",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 01",
+     "nLinhas": 1,
+     "ultima": "Parte 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 02",
+     "nLinhas": 1,
+     "ultima": "Parte 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 03",
+     "nLinhas": 1,
+     "ultima": "Parte 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 04",
+     "nLinhas": 1,
+     "ultima": "Parte 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 05",
+     "nLinhas": 1,
+     "ultima": "Parte 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 06",
+     "nLinhas": 1,
+     "ultima": "Parte 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 07",
+     "nLinhas": 1,
+     "ultima": "Parte 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 08",
+     "nLinhas": 1,
+     "ultima": "Parte 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Conto especial",
+     "nLinhas": 1,
+     "ultima": "Conto especial",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 01",
+     "nLinhas": 1,
+     "ultima": "Capítulo 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 02",
+     "nLinhas": 1,
+     "ultima": "Capítulo 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 03",
+     "nLinhas": 1,
+     "ultima": "Capítulo 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 04",
+     "nLinhas": 1,
+     "ultima": "Capítulo 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 05",
+     "nLinhas": 1,
+     "ultima": "Capítulo 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 06",
+     "nLinhas": 1,
+     "ultima": "Capítulo 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 07",
+     "nLinhas": 1,
+     "ultima": "Capítulo 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 08",
+     "nLinhas": 1,
+     "ultima": "Capítulo 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 09",
+     "nLinhas": 1,
+     "ultima": "Capítulo 09",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 10",
+     "nLinhas": 1,
+     "ultima": "Capítulo 10",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 11",
+     "nLinhas": 1,
+     "ultima": "Capítulo 11",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 12",
+     "nLinhas": 1,
+     "ultima": "Capítulo 12",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "lede",
+     "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo.",
+     "nLinhas": 4,
+     "ultima": "acordos com o mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 1, Declare sua intenção antes de agir",
+     "nLinhas": 2,
+     "ultima": "intenção antes de agir",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o mundo lê intenção como frequência. Agir sem declarar é emitir frequência sem linguagem, o ambiente responde ao que reg",
+     "nLinhas": 4,
+     "ultima": "que registra, não ao que se pretendia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebrar",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebrar",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o ambiente responde à frequência registrada (não à intenção não-declarada). Resultado pode ser indesejado sem punição, a",
+     "nLinhas": 7,
+     "ultima": "resposta que não esperava.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 2, Não interrompa uma Ariku em crescimento",
+     "nLinhas": 2,
+     "ultima": "Ariku em crescimento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Ariku jovem (menos de 50 ciclos) ainda está estabelecendo canais de Ubomi-chi. Interrupção (física, sonora, de frequênci",
+     "nLinhas": 5,
+     "ultima": "formas irreversíveis.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a Ariku cresce em direção contrária à origem da interrupção, desviando da rota de memória que seguia.",
+     "nLinhas": 3,
+     "ultima": "rota de memória que seguia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 3, O Bomi Veh não pode ser adulterado artificialmente",
+     "nLinhas": 2,
+     "ultima": "adulterado artificialmente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o Bomi Veh é o sistema digestivo do mundo. Frequências artificiais contaminam a memória que entra depois.",
+     "nLinhas": 4,
+     "ultima": "que entra depois.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 3,
+     "ultima": "Sem recuperação.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou",
+     "nLinhas": 3,
+     "ultima": "parte que os iniciou",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "no Zoeji, acordos têm peso físico, registrados no Bomi Veh ao redor de onde foram feitos.",
+     "nLinhas": 3,
+     "ultima": "onde foram feitos.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentar desfazer um acordo como parte iniciadora cria frequência incoerente no local. O Bomi Veh ao redor recusa-se a pro",
+     "nLinhas": 6,
+     "ultima": "que ela morra.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor",
+     "nLinhas": 3,
+     "ultima": "da comunidade ao redor",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a morte de uma colônia representa perda de registro coletivo. A testemunha não é ritual, é função. Quem testemunha carre",
+     "nLinhas": 4,
+     "ultima": "carrega a frequência do que foi perdido.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "morte sem testemunhas cria lacuna no arquivo das Ariku próximas, buraco de memória que afeta toda a rede regional.",
+     "nLinhas": 3,
+     "ultima": "memória que afeta toda a rede regional.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori",
+     "nLinhas": 2,
+     "ultima": "Jobi-Koro sem um Isilo-Ori",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.",
+     "nLinhas": 4,
+     "ultima": "ao Oa-Chi.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "as Jobi-Koro têm limiar de transição permanente. Sem Isilo-Ori como filtro, a memória coletiva das ruínas entra diretame",
+     "nLinhas": 7,
+     "ultima": "declaração formal.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu",
+     "nLinhas": 3,
+     "ultima": "dias do Asa Temu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "função dupla, ritual e proteção física. Durante o Temu, os Azuri aparecem em maior número e se concentram nos limiares (",
+     "nLinhas": 7,
+     "ultima": "risco físico real.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 6,
+     "ultima": "Azuri durante o Temu.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declara",
+     "nLinhas": 7,
+     "ultima": "de eleição",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "intenção de parar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "além de três respirações sem declaração, dissolução irreversível. A memória perdida não volta.",
+     "nLinhas": 3,
+     "ultima": "memória perdida não volta.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 9, Onkweri não invocam ancestrais diretamente",
+     "nLinhas": 2,
+     "ultima": "ancestrais diretamente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Recebem o que os Azuri traduzem, nunca o original.",
+     "nLinhas": 2,
+     "ultima": "traduzem, nunca o original.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o \"original\" de um ancestral é frequência que o sistema nervoso de um Onkweri não está equipado para receber sem filtro.",
+     "nLinhas": 5,
+     "ultima": "resultado de tentativa de acesso direto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 4,
+     "ultima": "extensão do dano.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 10, O toque de eleição exige declaração mútua",
+     "nLinhas": 2,
+     "ultima": "exige declaração mútua",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Sem as duas declarações, o toque dissolve em vez de eleger.",
+     "nLinhas": 3,
+     "ultima": "vez de eleger.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a filtragem que torna o toque de eleição seguro requer que ambas as partes estejam em frequência consciente e declarada.",
+     "nLinhas": 9,
+     "ultima": "que as frontes se tocam.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebra",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebra",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Toque com uma declaração apenas: dissolução parcial do Onkweri. Memória recente perdida. Sem marca. Toque sem nenhuma de",
+     "nLinhas": 10,
+     "ultima": "contato comum.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"",
+     "nLinhas": 2,
+     "ultima": "pode ser \"deseleito\"",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "A transformação é irreversível.",
+     "nLinhas": 2,
+     "ultima": "é irreversível.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a eleição altera a estrutura de frequência do Onkweri em nível constitutivo. Não é camada adicionada, é mudança na subst",
+     "nLinhas": 4,
+     "ultima": "é mudança na substância base.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "declaração de física, não de lei.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador",
+     "nLinhas": 4,
+     "ultima": "pelo acordo fundador",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri cessado, aquele que deixou de traduzir por escolha própria ou por fim natural da função, mas permanece coerente co",
+     "nLinhas": 6,
+     "ultima": "ao Bomi Veh).",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o acordo fundador define os Azuri por função, não por existência biológica. Cessar de traduzir é equivalente, no sistema",
+     "nLinhas": 6,
+     "ultima": "registrada pelo mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a frequência do Azuri cessado é arquivada. Ubomi-chi de Ariku podem acessá-la como memória, nunca como presença. Não há ",
+     "nLinhas": 5,
+     "ultima": "ativa a invocar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada",
+     "nLinhas": 4,
+     "ultima": "invocada nem mapeada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Ela existe fora do ciclo.",
+     "nLinhas": 1,
+     "ultima": "Ela existe fora do ciclo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri exilado (\"passagem presa\"), aquele expulso do limiar por ter escolhido um lado sem completar tradução nem ter memó",
+     "nLinhas": 7,
+     "ultima": "estudo: Oruku.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o exilado não foi cessado nem arquivado. A frequência persiste viva, porém sem receptor. Invocar um exilado é pedir ende",
+     "nLinhas": 5,
+     "ultima": "rejeitou registrar aquele ponto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentativas de localizar ou invocar um Azuri exilado criam frequência incoerente nas Ariku próximas. Os Ubomi-chi daquela",
+     "nLinhas": 9,
+     "ultima": "arquivada, porque nunca foi arquivado.",
+     "viuva": false,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "viewport": "390x844",
+   "total": 161,
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ],
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "itens": [
+    {
+     "tipo": "h1",
+     "texto": "Bíblia do Mundo",
+     "nLinhas": 1,
+     "ultima": "Bíblia do Mundo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Partes da Bíblia",
+     "nLinhas": 1,
+     "ultima": "Partes da Bíblia",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Personagens",
+     "nLinhas": 1,
+     "ultima": "Personagens",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Livro",
+     "nLinhas": 1,
+     "ultima": "Livro",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "As 13 regras",
+     "nLinhas": 1,
+     "ultima": "As 13 regras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manifesto",
+     "nLinhas": 1,
+     "ultima": "Manifesto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "Língua de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "Natureza do Akwu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Geografia · Ikwe e seus Lugares",
+     "nLinhas": 2,
+     "ultima": "seus Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Ecossistema · O Ciclo da Memória",
+     "nLinhas": 2,
+     "ultima": "da Memória",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "Seres de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Personagens · Quem Habita",
+     "nLinhas": 2,
+     "ultima": "Quem Habita",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Regras · Os Acordos",
+     "nLinhas": 1,
+     "ultima": "Regras · Os Acordos",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 1,
+     "ultima": "Cultura · Como se Vive",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "As Seis Eras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Korú",
+     "nLinhas": 1,
+     "ultima": "Glossário de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Lugares",
+     "nLinhas": 1,
+     "ultima": "Glossário de Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temiku",
+     "nLinhas": 1,
+     "ultima": "Temiku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Amara",
+     "nLinhas": 1,
+     "ultima": "Amara",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Oruku",
+     "nLinhas": 1,
+     "ultima": "Oruku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kemdi",
+     "nLinhas": 1,
+     "ultima": "Kemdi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Beku",
+     "nLinhas": 1,
+     "ultima": "Beku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Obaru",
+     "nLinhas": 1,
+     "ultima": "Obaru",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Orike",
+     "nLinhas": 1,
+     "ultima": "Orike",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kairo",
+     "nLinhas": 1,
+     "ultima": "Kairo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temi",
+     "nLinhas": 1,
+     "ultima": "Temi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela é",
+     "nLinhas": 1,
+     "ultima": "O que ela é",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manhãs",
+     "nLinhas": 1,
+     "ultima": "Manhãs",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A cidade",
+     "nLinhas": 1,
+     "ultima": "A cidade",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A mentira silenciosa",
+     "nLinhas": 1,
+     "ultima": "A mentira silenciosa",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 1,
+     "ultima": "Entre o lilás e o cinza",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que a floresta guarda",
+     "nLinhas": 1,
+     "ultima": "O que a floresta guarda",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 1,
+     "ultima": "O projeto do fim do luto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A chuva",
+     "nLinhas": 1,
+     "ultima": "A chuva",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O limiar como morada",
+     "nLinhas": 1,
+     "ultima": "O limiar como morada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A noite antes",
+     "nLinhas": 1,
+     "ultima": "A noite antes",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela paga",
+     "nLinhas": 1,
+     "ultima": "O que ela paga",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O retorno",
+     "nLinhas": 1,
+     "ultima": "O retorno",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Comece aqui",
+     "nLinhas": 1,
+     "ultima": "Comece aqui",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 00",
+     "nLinhas": 1,
+     "ultima": "Parte 00",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 01",
+     "nLinhas": 1,
+     "ultima": "Parte 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 02",
+     "nLinhas": 1,
+     "ultima": "Parte 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 03",
+     "nLinhas": 1,
+     "ultima": "Parte 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 04",
+     "nLinhas": 1,
+     "ultima": "Parte 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 05",
+     "nLinhas": 1,
+     "ultima": "Parte 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 06",
+     "nLinhas": 1,
+     "ultima": "Parte 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 07",
+     "nLinhas": 1,
+     "ultima": "Parte 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 08",
+     "nLinhas": 1,
+     "ultima": "Parte 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Conto especial",
+     "nLinhas": 1,
+     "ultima": "Conto especial",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 01",
+     "nLinhas": 1,
+     "ultima": "Capítulo 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 02",
+     "nLinhas": 1,
+     "ultima": "Capítulo 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 03",
+     "nLinhas": 1,
+     "ultima": "Capítulo 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 04",
+     "nLinhas": 1,
+     "ultima": "Capítulo 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 05",
+     "nLinhas": 1,
+     "ultima": "Capítulo 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 06",
+     "nLinhas": 1,
+     "ultima": "Capítulo 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 07",
+     "nLinhas": 1,
+     "ultima": "Capítulo 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 08",
+     "nLinhas": 1,
+     "ultima": "Capítulo 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 09",
+     "nLinhas": 1,
+     "ultima": "Capítulo 09",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 10",
+     "nLinhas": 1,
+     "ultima": "Capítulo 10",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 11",
+     "nLinhas": 1,
+     "ultima": "Capítulo 11",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 12",
+     "nLinhas": 1,
+     "ultima": "Capítulo 12",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "lede",
+     "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo.",
+     "nLinhas": 3,
+     "ultima": "Akwu e os acordos com o mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 1, Declare sua intenção antes de agir",
+     "nLinhas": 2,
+     "ultima": "intenção antes de agir",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o mundo lê intenção como frequência. Agir sem declarar é emitir frequência sem linguagem, o ambiente responde ao que reg",
+     "nLinhas": 4,
+     "ultima": "que se pretendia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebrar",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebrar",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o ambiente responde à frequência registrada (não à intenção não-declarada). Resultado pode ser indesejado sem punição, a",
+     "nLinhas": 6,
+     "ultima": "que não esperava.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 2, Não interrompa uma Ariku em crescimento",
+     "nLinhas": 2,
+     "ultima": "Ariku em crescimento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Ariku jovem (menos de 50 ciclos) ainda está estabelecendo canais de Ubomi-chi. Interrupção (física, sonora, de frequênci",
+     "nLinhas": 4,
+     "ultima": "de formas irreversíveis.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a Ariku cresce em direção contrária à origem da interrupção, desviando da rota de memória que seguia.",
+     "nLinhas": 3,
+     "ultima": "memória que seguia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 3, O Bomi Veh não pode ser adulterado artificialmente",
+     "nLinhas": 2,
+     "ultima": "ser adulterado artificialmente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o Bomi Veh é o sistema digestivo do mundo. Frequências artificiais contaminam a memória que entra depois.",
+     "nLinhas": 3,
+     "ultima": "que entra depois.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 2,
+     "ultima": "ponto afetado. Sem recuperação.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou",
+     "nLinhas": 3,
+     "ultima": "parte que os iniciou",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "no Zoeji, acordos têm peso físico, registrados no Bomi Veh ao redor de onde foram feitos.",
+     "nLinhas": 2,
+     "ultima": "Bomi Veh ao redor de onde foram feitos.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentar desfazer um acordo como parte iniciadora cria frequência incoerente no local. O Bomi Veh ao redor recusa-se a pro",
+     "nLinhas": 5,
+     "ultima": "que ela morra.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor",
+     "nLinhas": 3,
+     "ultima": "da comunidade ao redor",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a morte de uma colônia representa perda de registro coletivo. A testemunha não é ritual, é função. Quem testemunha carre",
+     "nLinhas": 4,
+     "ultima": "que foi perdido.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "morte sem testemunhas cria lacuna no arquivo das Ariku próximas, buraco de memória que afeta toda a rede regional.",
+     "nLinhas": 3,
+     "ultima": "a rede regional.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori",
+     "nLinhas": 2,
+     "ultima": "Jobi-Koro sem um Isilo-Ori",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.",
+     "nLinhas": 3,
+     "ultima": "declarada ao Oa-Chi.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "as Jobi-Koro têm limiar de transição permanente. Sem Isilo-Ori como filtro, a memória coletiva das ruínas entra diretame",
+     "nLinhas": 5,
+     "ultima": "proteção suficiente sem declaração formal.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu",
+     "nLinhas": 2,
+     "ultima": "primeiros dias do Asa Temu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "função dupla, ritual e proteção física. Durante o Temu, os Azuri aparecem em maior número e se concentram nos limiares (",
+     "nLinhas": 5,
+     "ultima": "espaço de um período de risco físico real.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 5,
+     "ultima": "Azuri durante o Temu.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declara",
+     "nLinhas": 5,
+     "ultima": "declarada de eleição",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 4,
+     "ultima": "intenção de parar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "além de três respirações sem declaração, dissolução irreversível. A memória perdida não volta.",
+     "nLinhas": 3,
+     "ultima": "perdida não volta.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 9, Onkweri não invocam ancestrais diretamente",
+     "nLinhas": 2,
+     "ultima": "ancestrais diretamente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Recebem o que os Azuri traduzem, nunca o original.",
+     "nLinhas": 2,
+     "ultima": "nunca o original.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o \"original\" de um ancestral é frequência que o sistema nervoso de um Onkweri não está equipado para receber sem filtro.",
+     "nLinhas": 4,
+     "ultima": "resultado de tentativa de acesso direto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 3,
+     "ultima": "determina a extensão do dano.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 10, O toque de eleição exige declaração mútua",
+     "nLinhas": 2,
+     "ultima": "exige declaração mútua",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Sem as duas declarações, o toque dissolve em vez de eleger.",
+     "nLinhas": 2,
+     "ultima": "dissolve em vez de eleger.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a filtragem que torna o toque de eleição seguro requer que ambas as partes estejam em frequência consciente e declarada.",
+     "nLinhas": 7,
+     "ultima": "momento em que as frontes se tocam.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebra",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebra",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Toque com uma declaração apenas: dissolução parcial do Onkweri. Memória recente perdida. Sem marca. Toque sem nenhuma de",
+     "nLinhas": 8,
+     "ultima": "como contato comum.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"",
+     "nLinhas": 2,
+     "ultima": "pode ser \"deseleito\"",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "A transformação é irreversível.",
+     "nLinhas": 1,
+     "ultima": "A transformação é irreversível.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a eleição altera a estrutura de frequência do Onkweri em nível constitutivo. Não é camada adicionada, é mudança na subst",
+     "nLinhas": 3,
+     "ultima": "adicionada, é mudança na substância base.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "física, não de lei.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador",
+     "nLinhas": 3,
+     "ultima": "morto pelo acordo fundador",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri cessado, aquele que deixou de traduzir por escolha própria ou por fim natural da função, mas permanece coerente co",
+     "nLinhas": 4,
+     "ultima": "padrão, memória devolvida ao Bomi Veh).",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o acordo fundador define os Azuri por função, não por existência biológica. Cessar de traduzir é equivalente, no sistema",
+     "nLinhas": 5,
+     "ultima": "registrada pelo mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a frequência do Azuri cessado é arquivada. Ubomi-chi de Ariku podem acessá-la como memória, nunca como presença. Não há ",
+     "nLinhas": 4,
+     "ultima": "ativa a invocar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada",
+     "nLinhas": 3,
+     "ultima": "ser invocada nem mapeada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Ela existe fora do ciclo.",
+     "nLinhas": 1,
+     "ultima": "Ela existe fora do ciclo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri exilado (\"passagem presa\"), aquele expulso do limiar por ter escolhido um lado sem completar tradução nem ter memó",
+     "nLinhas": 5,
+     "ultima": "endereço no sistema. Caso de estudo: Oruku.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o exilado não foi cessado nem arquivado. A frequência persiste viva, porém sem receptor. Invocar um exilado é pedir ende",
+     "nLinhas": 4,
+     "ultima": "que rejeitou registrar aquele ponto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentativas de localizar ou invocar um Azuri exilado criam frequência incoerente nas Ariku próximas. Os Ubomi-chi daquela",
+     "nLinhas": 7,
+     "ultima": "porque nunca foi arquivado.",
+     "viuva": false,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "viewport": "768x1024",
+   "total": 161,
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ],
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "itens": [
+    {
+     "tipo": "h1",
+     "texto": "Bíblia do Mundo",
+     "nLinhas": 1,
+     "ultima": "Bíblia do Mundo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Partes da Bíblia",
+     "nLinhas": 1,
+     "ultima": "Partes da Bíblia",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Personagens",
+     "nLinhas": 1,
+     "ultima": "Personagens",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Livro",
+     "nLinhas": 1,
+     "ultima": "Livro",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "As 13 regras",
+     "nLinhas": 1,
+     "ultima": "As 13 regras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manifesto",
+     "nLinhas": 1,
+     "ultima": "Manifesto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "Língua de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "Natureza do Akwu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Geografia · Ikwe e seus Lugares",
+     "nLinhas": 2,
+     "ultima": "seus Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Ecossistema · O Ciclo da Memória",
+     "nLinhas": 2,
+     "ultima": "da Memória",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "Seres de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Personagens · Quem Habita",
+     "nLinhas": 2,
+     "ultima": "Quem Habita",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Regras · Os Acordos",
+     "nLinhas": 1,
+     "ultima": "Regras · Os Acordos",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 2,
+     "ultima": "Como se Vive",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "As Seis Eras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Korú",
+     "nLinhas": 1,
+     "ultima": "Glossário de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Lugares",
+     "nLinhas": 1,
+     "ultima": "Glossário de Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temiku",
+     "nLinhas": 1,
+     "ultima": "Temiku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Amara",
+     "nLinhas": 1,
+     "ultima": "Amara",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Oruku",
+     "nLinhas": 1,
+     "ultima": "Oruku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kemdi",
+     "nLinhas": 1,
+     "ultima": "Kemdi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Beku",
+     "nLinhas": 1,
+     "ultima": "Beku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Obaru",
+     "nLinhas": 1,
+     "ultima": "Obaru",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Orike",
+     "nLinhas": 1,
+     "ultima": "Orike",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kairo",
+     "nLinhas": 1,
+     "ultima": "Kairo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temi",
+     "nLinhas": 1,
+     "ultima": "Temi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela é",
+     "nLinhas": 1,
+     "ultima": "O que ela é",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manhãs",
+     "nLinhas": 1,
+     "ultima": "Manhãs",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A cidade",
+     "nLinhas": 1,
+     "ultima": "A cidade",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A mentira silenciosa",
+     "nLinhas": 1,
+     "ultima": "A mentira silenciosa",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 1,
+     "ultima": "Entre o lilás e o cinza",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que a floresta guarda",
+     "nLinhas": 2,
+     "ultima": "floresta guarda",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "fim do luto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A chuva",
+     "nLinhas": 1,
+     "ultima": "A chuva",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O limiar como morada",
+     "nLinhas": 1,
+     "ultima": "O limiar como morada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A noite antes",
+     "nLinhas": 1,
+     "ultima": "A noite antes",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela paga",
+     "nLinhas": 1,
+     "ultima": "O que ela paga",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O retorno",
+     "nLinhas": 1,
+     "ultima": "O retorno",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Comece aqui",
+     "nLinhas": 1,
+     "ultima": "Comece aqui",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 00",
+     "nLinhas": 1,
+     "ultima": "Parte 00",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 01",
+     "nLinhas": 1,
+     "ultima": "Parte 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 02",
+     "nLinhas": 1,
+     "ultima": "Parte 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 03",
+     "nLinhas": 1,
+     "ultima": "Parte 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 04",
+     "nLinhas": 1,
+     "ultima": "Parte 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 05",
+     "nLinhas": 1,
+     "ultima": "Parte 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 06",
+     "nLinhas": 1,
+     "ultima": "Parte 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 07",
+     "nLinhas": 1,
+     "ultima": "Parte 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 08",
+     "nLinhas": 1,
+     "ultima": "Parte 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Conto especial",
+     "nLinhas": 1,
+     "ultima": "Conto especial",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 01",
+     "nLinhas": 1,
+     "ultima": "Capítulo 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 02",
+     "nLinhas": 1,
+     "ultima": "Capítulo 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 03",
+     "nLinhas": 1,
+     "ultima": "Capítulo 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 04",
+     "nLinhas": 1,
+     "ultima": "Capítulo 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 05",
+     "nLinhas": 1,
+     "ultima": "Capítulo 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 06",
+     "nLinhas": 1,
+     "ultima": "Capítulo 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 07",
+     "nLinhas": 1,
+     "ultima": "Capítulo 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 08",
+     "nLinhas": 1,
+     "ultima": "Capítulo 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 09",
+     "nLinhas": 1,
+     "ultima": "Capítulo 09",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 10",
+     "nLinhas": 1,
+     "ultima": "Capítulo 10",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 11",
+     "nLinhas": 1,
+     "ultima": "Capítulo 11",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 12",
+     "nLinhas": 1,
+     "ultima": "Capítulo 12",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "lede",
+     "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo.",
+     "nLinhas": 2,
+     "ultima": "quem habita o Akwu e os acordos com o mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 1, Declare sua intenção antes de agir",
+     "nLinhas": 2,
+     "ultima": "intenção antes de agir",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o mundo lê intenção como frequência. Agir sem declarar é emitir frequência sem linguagem, o ambiente responde ao que reg",
+     "nLinhas": 4,
+     "ultima": "que registra, não ao que se pretendia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebrar",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebrar",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o ambiente responde à frequência registrada (não à intenção não-declarada). Resultado pode ser indesejado sem punição, a",
+     "nLinhas": 7,
+     "ultima": "estimular resposta que não esperava.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 2, Não interrompa uma Ariku em crescimento",
+     "nLinhas": 2,
+     "ultima": "Ariku em crescimento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Ariku jovem (menos de 50 ciclos) ainda está estabelecendo canais de Ubomi-chi. Interrupção (física, sonora, de frequênci",
+     "nLinhas": 5,
+     "ultima": "formas irreversíveis.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a Ariku cresce em direção contrária à origem da interrupção, desviando da rota de memória que seguia.",
+     "nLinhas": 3,
+     "ultima": "rota de memória que seguia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 3, O Bomi Veh não pode ser adulterado artificialmente",
+     "nLinhas": 2,
+     "ultima": "adulterado artificialmente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o Bomi Veh é o sistema digestivo do mundo. Frequências artificiais contaminam a memória que entra depois.",
+     "nLinhas": 4,
+     "ultima": "que entra depois.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 3,
+     "ultima": "Sem recuperação.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou",
+     "nLinhas": 3,
+     "ultima": "parte que os iniciou",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "no Zoeji, acordos têm peso físico, registrados no Bomi Veh ao redor de onde foram feitos.",
+     "nLinhas": 3,
+     "ultima": "onde foram feitos.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentar desfazer um acordo como parte iniciadora cria frequência incoerente no local. O Bomi Veh ao redor recusa-se a pro",
+     "nLinhas": 6,
+     "ultima": "que ela morra.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor",
+     "nLinhas": 3,
+     "ultima": "da comunidade ao redor",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a morte de uma colônia representa perda de registro coletivo. A testemunha não é ritual, é função. Quem testemunha carre",
+     "nLinhas": 5,
+     "ultima": "do que foi perdido.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "morte sem testemunhas cria lacuna no arquivo das Ariku próximas, buraco de memória que afeta toda a rede regional.",
+     "nLinhas": 3,
+     "ultima": "memória que afeta toda a rede regional.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori",
+     "nLinhas": 2,
+     "ultima": "Jobi-Koro sem um Isilo-Ori",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.",
+     "nLinhas": 4,
+     "ultima": "ao Oa-Chi.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "as Jobi-Koro têm limiar de transição permanente. Sem Isilo-Ori como filtro, a memória coletiva das ruínas entra diretame",
+     "nLinhas": 7,
+     "ultima": "declaração formal.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu",
+     "nLinhas": 3,
+     "ultima": "dias do Asa Temu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "função dupla, ritual e proteção física. Durante o Temu, os Azuri aparecem em maior número e se concentram nos limiares (",
+     "nLinhas": 7,
+     "ultima": "risco físico real.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 6,
+     "ultima": "Azuri durante o Temu.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declara",
+     "nLinhas": 7,
+     "ultima": "de eleição",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "intenção de parar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "além de três respirações sem declaração, dissolução irreversível. A memória perdida não volta.",
+     "nLinhas": 3,
+     "ultima": "memória perdida não volta.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 9, Onkweri não invocam ancestrais diretamente",
+     "nLinhas": 2,
+     "ultima": "ancestrais diretamente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Recebem o que os Azuri traduzem, nunca o original.",
+     "nLinhas": 2,
+     "ultima": "traduzem, nunca o original.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o \"original\" de um ancestral é frequência que o sistema nervoso de um Onkweri não está equipado para receber sem filtro.",
+     "nLinhas": 6,
+     "ultima": "acesso direto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 4,
+     "ultima": "extensão do dano.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 10, O toque de eleição exige declaração mútua",
+     "nLinhas": 2,
+     "ultima": "exige declaração mútua",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Sem as duas declarações, o toque dissolve em vez de eleger.",
+     "nLinhas": 3,
+     "ultima": "vez de eleger.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a filtragem que torna o toque de eleição seguro requer que ambas as partes estejam em frequência consciente e declarada.",
+     "nLinhas": 9,
+     "ultima": "que as frontes se tocam.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebra",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebra",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Toque com uma declaração apenas: dissolução parcial do Onkweri. Memória recente perdida. Sem marca. Toque sem nenhuma de",
+     "nLinhas": 10,
+     "ultima": "contato comum.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"",
+     "nLinhas": 2,
+     "ultima": "pode ser \"deseleito\"",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "A transformação é irreversível.",
+     "nLinhas": 2,
+     "ultima": "é irreversível.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a eleição altera a estrutura de frequência do Onkweri em nível constitutivo. Não é camada adicionada, é mudança na subst",
+     "nLinhas": 4,
+     "ultima": "é mudança na substância base.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "declaração de física, não de lei.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador",
+     "nLinhas": 4,
+     "ultima": "pelo acordo fundador",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri cessado, aquele que deixou de traduzir por escolha própria ou por fim natural da função, mas permanece coerente co",
+     "nLinhas": 6,
+     "ultima": "ao Bomi Veh).",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o acordo fundador define os Azuri por função, não por existência biológica. Cessar de traduzir é equivalente, no sistema",
+     "nLinhas": 6,
+     "ultima": "registrada pelo mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a frequência do Azuri cessado é arquivada. Ubomi-chi de Ariku podem acessá-la como memória, nunca como presença. Não há ",
+     "nLinhas": 5,
+     "ultima": "ativa a invocar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada",
+     "nLinhas": 4,
+     "ultima": "invocada nem mapeada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Ela existe fora do ciclo.",
+     "nLinhas": 1,
+     "ultima": "Ela existe fora do ciclo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri exilado (\"passagem presa\"), aquele expulso do limiar por ter escolhido um lado sem completar tradução nem ter memó",
+     "nLinhas": 7,
+     "ultima": "estudo: Oruku.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o exilado não foi cessado nem arquivado. A frequência persiste viva, porém sem receptor. Invocar um exilado é pedir ende",
+     "nLinhas": 5,
+     "ultima": "rejeitou registrar aquele ponto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentativas de localizar ou invocar um Azuri exilado criam frequência incoerente nas Ariku próximas. Os Ubomi-chi daquela",
+     "nLinhas": 9,
+     "ultima": "arquivada, porque nunca foi arquivado.",
+     "viuva": false,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "viewport": "1024x768",
+   "total": 161,
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ],
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "itens": [
+    {
+     "tipo": "h1",
+     "texto": "Bíblia do Mundo",
+     "nLinhas": 1,
+     "ultima": "Bíblia do Mundo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Partes da Bíblia",
+     "nLinhas": 1,
+     "ultima": "Partes da Bíblia",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Personagens",
+     "nLinhas": 1,
+     "ultima": "Personagens",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Livro",
+     "nLinhas": 1,
+     "ultima": "Livro",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "As 13 regras",
+     "nLinhas": 1,
+     "ultima": "As 13 regras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manifesto",
+     "nLinhas": 1,
+     "ultima": "Manifesto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "Língua de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "Natureza do Akwu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Geografia · Ikwe e seus Lugares",
+     "nLinhas": 2,
+     "ultima": "seus Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Ecossistema · O Ciclo da Memória",
+     "nLinhas": 2,
+     "ultima": "da Memória",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "Seres de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Personagens · Quem Habita",
+     "nLinhas": 2,
+     "ultima": "Quem Habita",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Regras · Os Acordos",
+     "nLinhas": 1,
+     "ultima": "Regras · Os Acordos",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 1,
+     "ultima": "Cultura · Como se Vive",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "As Seis Eras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Korú",
+     "nLinhas": 1,
+     "ultima": "Glossário de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Lugares",
+     "nLinhas": 1,
+     "ultima": "Glossário de Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temiku",
+     "nLinhas": 1,
+     "ultima": "Temiku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Amara",
+     "nLinhas": 1,
+     "ultima": "Amara",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Oruku",
+     "nLinhas": 1,
+     "ultima": "Oruku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kemdi",
+     "nLinhas": 1,
+     "ultima": "Kemdi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Beku",
+     "nLinhas": 1,
+     "ultima": "Beku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Obaru",
+     "nLinhas": 1,
+     "ultima": "Obaru",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Orike",
+     "nLinhas": 1,
+     "ultima": "Orike",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kairo",
+     "nLinhas": 1,
+     "ultima": "Kairo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temi",
+     "nLinhas": 1,
+     "ultima": "Temi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela é",
+     "nLinhas": 1,
+     "ultima": "O que ela é",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manhãs",
+     "nLinhas": 1,
+     "ultima": "Manhãs",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A cidade",
+     "nLinhas": 1,
+     "ultima": "A cidade",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A mentira silenciosa",
+     "nLinhas": 1,
+     "ultima": "A mentira silenciosa",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 1,
+     "ultima": "Entre o lilás e o cinza",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que a floresta guarda",
+     "nLinhas": 2,
+     "ultima": "floresta guarda",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "fim do luto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A chuva",
+     "nLinhas": 1,
+     "ultima": "A chuva",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O limiar como morada",
+     "nLinhas": 1,
+     "ultima": "O limiar como morada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A noite antes",
+     "nLinhas": 1,
+     "ultima": "A noite antes",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela paga",
+     "nLinhas": 1,
+     "ultima": "O que ela paga",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O retorno",
+     "nLinhas": 1,
+     "ultima": "O retorno",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Comece aqui",
+     "nLinhas": 1,
+     "ultima": "Comece aqui",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 00",
+     "nLinhas": 1,
+     "ultima": "Parte 00",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 01",
+     "nLinhas": 1,
+     "ultima": "Parte 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 02",
+     "nLinhas": 1,
+     "ultima": "Parte 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 03",
+     "nLinhas": 1,
+     "ultima": "Parte 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 04",
+     "nLinhas": 1,
+     "ultima": "Parte 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 05",
+     "nLinhas": 1,
+     "ultima": "Parte 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 06",
+     "nLinhas": 1,
+     "ultima": "Parte 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 07",
+     "nLinhas": 1,
+     "ultima": "Parte 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 08",
+     "nLinhas": 1,
+     "ultima": "Parte 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Conto especial",
+     "nLinhas": 1,
+     "ultima": "Conto especial",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 01",
+     "nLinhas": 1,
+     "ultima": "Capítulo 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 02",
+     "nLinhas": 1,
+     "ultima": "Capítulo 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 03",
+     "nLinhas": 1,
+     "ultima": "Capítulo 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 04",
+     "nLinhas": 1,
+     "ultima": "Capítulo 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 05",
+     "nLinhas": 1,
+     "ultima": "Capítulo 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 06",
+     "nLinhas": 1,
+     "ultima": "Capítulo 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 07",
+     "nLinhas": 1,
+     "ultima": "Capítulo 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 08",
+     "nLinhas": 1,
+     "ultima": "Capítulo 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 09",
+     "nLinhas": 1,
+     "ultima": "Capítulo 09",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 10",
+     "nLinhas": 1,
+     "ultima": "Capítulo 10",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 11",
+     "nLinhas": 1,
+     "ultima": "Capítulo 11",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 12",
+     "nLinhas": 1,
+     "ultima": "Capítulo 12",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "lede",
+     "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo.",
+     "nLinhas": 2,
+     "ultima": "quem habita o Akwu e os acordos com o mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 1, Declare sua intenção antes de agir",
+     "nLinhas": 2,
+     "ultima": "intenção antes de agir",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o mundo lê intenção como frequência. Agir sem declarar é emitir frequência sem linguagem, o ambiente responde ao que reg",
+     "nLinhas": 4,
+     "ultima": "que registra, não ao que se pretendia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebrar",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebrar",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o ambiente responde à frequência registrada (não à intenção não-declarada). Resultado pode ser indesejado sem punição, a",
+     "nLinhas": 7,
+     "ultima": "resposta que não esperava.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 2, Não interrompa uma Ariku em crescimento",
+     "nLinhas": 2,
+     "ultima": "Ariku em crescimento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Ariku jovem (menos de 50 ciclos) ainda está estabelecendo canais de Ubomi-chi. Interrupção (física, sonora, de frequênci",
+     "nLinhas": 5,
+     "ultima": "formas irreversíveis.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a Ariku cresce em direção contrária à origem da interrupção, desviando da rota de memória que seguia.",
+     "nLinhas": 3,
+     "ultima": "rota de memória que seguia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 3, O Bomi Veh não pode ser adulterado artificialmente",
+     "nLinhas": 2,
+     "ultima": "adulterado artificialmente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o Bomi Veh é o sistema digestivo do mundo. Frequências artificiais contaminam a memória que entra depois.",
+     "nLinhas": 4,
+     "ultima": "que entra depois.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 3,
+     "ultima": "Sem recuperação.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou",
+     "nLinhas": 3,
+     "ultima": "parte que os iniciou",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "no Zoeji, acordos têm peso físico, registrados no Bomi Veh ao redor de onde foram feitos.",
+     "nLinhas": 3,
+     "ultima": "onde foram feitos.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentar desfazer um acordo como parte iniciadora cria frequência incoerente no local. O Bomi Veh ao redor recusa-se a pro",
+     "nLinhas": 6,
+     "ultima": "que ela morra.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor",
+     "nLinhas": 3,
+     "ultima": "da comunidade ao redor",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a morte de uma colônia representa perda de registro coletivo. A testemunha não é ritual, é função. Quem testemunha carre",
+     "nLinhas": 4,
+     "ultima": "carrega a frequência do que foi perdido.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "morte sem testemunhas cria lacuna no arquivo das Ariku próximas, buraco de memória que afeta toda a rede regional.",
+     "nLinhas": 3,
+     "ultima": "memória que afeta toda a rede regional.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori",
+     "nLinhas": 2,
+     "ultima": "Jobi-Koro sem um Isilo-Ori",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.",
+     "nLinhas": 4,
+     "ultima": "ao Oa-Chi.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "as Jobi-Koro têm limiar de transição permanente. Sem Isilo-Ori como filtro, a memória coletiva das ruínas entra diretame",
+     "nLinhas": 7,
+     "ultima": "declaração formal.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 5,
+     "ultima": "(Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu",
+     "nLinhas": 3,
+     "ultima": "dias do Asa Temu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "função dupla, ritual e proteção física. Durante o Temu, os Azuri aparecem em maior número e se concentram nos limiares (",
+     "nLinhas": 7,
+     "ultima": "risco físico real.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 6,
+     "ultima": "durante o Temu.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declara",
+     "nLinhas": 7,
+     "ultima": "de eleição",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "intenção de parar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "além de três respirações sem declaração, dissolução irreversível. A memória perdida não volta.",
+     "nLinhas": 3,
+     "ultima": "memória perdida não volta.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 9, Onkweri não invocam ancestrais diretamente",
+     "nLinhas": 2,
+     "ultima": "ancestrais diretamente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Recebem o que os Azuri traduzem, nunca o original.",
+     "nLinhas": 2,
+     "ultima": "traduzem, nunca o original.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o \"original\" de um ancestral é frequência que o sistema nervoso de um Onkweri não está equipado para receber sem filtro.",
+     "nLinhas": 5,
+     "ultima": "resultado de tentativa de acesso direto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 4,
+     "ultima": "extensão do dano.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 10, O toque de eleição exige declaração mútua",
+     "nLinhas": 2,
+     "ultima": "exige declaração mútua",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Sem as duas declarações, o toque dissolve em vez de eleger.",
+     "nLinhas": 3,
+     "ultima": "vez de eleger.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a filtragem que torna o toque de eleição seguro requer que ambas as partes estejam em frequência consciente e declarada.",
+     "nLinhas": 9,
+     "ultima": "que as frontes se tocam.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebra",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebra",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Toque com uma declaração apenas: dissolução parcial do Onkweri. Memória recente perdida. Sem marca. Toque sem nenhuma de",
+     "nLinhas": 9,
+     "ultima": "contato responde como contato comum.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"",
+     "nLinhas": 2,
+     "ultima": "pode ser \"deseleito\"",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "A transformação é irreversível.",
+     "nLinhas": 1,
+     "ultima": "A transformação é irreversível.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a eleição altera a estrutura de frequência do Onkweri em nível constitutivo. Não é camada adicionada, é mudança na subst",
+     "nLinhas": 4,
+     "ultima": "substância base.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "declaração de física, não de lei.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador",
+     "nLinhas": 4,
+     "ultima": "pelo acordo fundador",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri cessado, aquele que deixou de traduzir por escolha própria ou por fim natural da função, mas permanece coerente co",
+     "nLinhas": 5,
+     "ultima": "memória devolvida ao Bomi Veh).",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o acordo fundador define os Azuri por função, não por existência biológica. Cessar de traduzir é equivalente, no sistema",
+     "nLinhas": 6,
+     "ultima": "registrada pelo mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a frequência do Azuri cessado é arquivada. Ubomi-chi de Ariku podem acessá-la como memória, nunca como presença. Não há ",
+     "nLinhas": 5,
+     "ultima": "ativa a invocar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada",
+     "nLinhas": 4,
+     "ultima": "invocada nem mapeada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Ela existe fora do ciclo.",
+     "nLinhas": 1,
+     "ultima": "Ela existe fora do ciclo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri exilado (\"passagem presa\"), aquele expulso do limiar por ter escolhido um lado sem completar tradução nem ter memó",
+     "nLinhas": 7,
+     "ultima": "estudo: Oruku.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o exilado não foi cessado nem arquivado. A frequência persiste viva, porém sem receptor. Invocar um exilado é pedir ende",
+     "nLinhas": 5,
+     "ultima": "rejeitou registrar aquele ponto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentativas de localizar ou invocar um Azuri exilado criam frequência incoerente nas Ariku próximas. Os Ubomi-chi daquela",
+     "nLinhas": 9,
+     "ultima": "arquivada, porque nunca foi arquivado.",
+     "viuva": false,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "viewport": "1440x900",
+   "total": 161,
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "constitutiva. Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    }
+   ],
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "itens": [
+    {
+     "tipo": "h1",
+     "texto": "Bíblia do Mundo",
+     "nLinhas": 1,
+     "ultima": "Bíblia do Mundo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Partes da Bíblia",
+     "nLinhas": 1,
+     "ultima": "Partes da Bíblia",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Personagens",
+     "nLinhas": 1,
+     "ultima": "Personagens",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "Livro",
+     "nLinhas": 1,
+     "ultima": "Livro",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "h2",
+     "texto": "As 13 regras",
+     "nLinhas": 1,
+     "ultima": "As 13 regras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manifesto",
+     "nLinhas": 1,
+     "ultima": "Manifesto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 1,
+     "ultima": "Introdução · A Língua de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 1,
+     "ultima": "Física · A Natureza do Akwu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Geografia · Ikwe e seus Lugares",
+     "nLinhas": 2,
+     "ultima": "seus Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Ecossistema · O Ciclo da Memória",
+     "nLinhas": 2,
+     "ultima": "da Memória",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 1,
+     "ultima": "Criaturas · Os Seres de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Personagens · Quem Habita",
+     "nLinhas": 1,
+     "ultima": "Personagens · Quem Habita",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Regras · Os Acordos",
+     "nLinhas": 1,
+     "ultima": "Regras · Os Acordos",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 1,
+     "ultima": "Cultura · Como se Vive",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 1,
+     "ultima": "Linha do Tempo · As Seis Eras",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Korú",
+     "nLinhas": 1,
+     "ultima": "Glossário de Korú",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Glossário de Lugares",
+     "nLinhas": 1,
+     "ultima": "Glossário de Lugares",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temiku",
+     "nLinhas": 1,
+     "ultima": "Temiku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Amara",
+     "nLinhas": 1,
+     "ultima": "Amara",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Oruku",
+     "nLinhas": 1,
+     "ultima": "Oruku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kemdi",
+     "nLinhas": 1,
+     "ultima": "Kemdi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Beku",
+     "nLinhas": 1,
+     "ultima": "Beku",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Obaru",
+     "nLinhas": 1,
+     "ultima": "Obaru",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Orike",
+     "nLinhas": 1,
+     "ultima": "Orike",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Kairo",
+     "nLinhas": 1,
+     "ultima": "Kairo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Temi",
+     "nLinhas": 1,
+     "ultima": "Temi",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela é",
+     "nLinhas": 1,
+     "ultima": "O que ela é",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Manhãs",
+     "nLinhas": 1,
+     "ultima": "Manhãs",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A cidade",
+     "nLinhas": 1,
+     "ultima": "A cidade",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A mentira silenciosa",
+     "nLinhas": 1,
+     "ultima": "A mentira silenciosa",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 1,
+     "ultima": "Entre o lilás e o cinza",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que a floresta guarda",
+     "nLinhas": 1,
+     "ultima": "O que a floresta guarda",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 1,
+     "ultima": "O projeto do fim do luto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A chuva",
+     "nLinhas": 1,
+     "ultima": "A chuva",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O limiar como morada",
+     "nLinhas": 1,
+     "ultima": "O limiar como morada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "A noite antes",
+     "nLinhas": 1,
+     "ultima": "A noite antes",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O que ela paga",
+     "nLinhas": 1,
+     "ultima": "O que ela paga",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O retorno",
+     "nLinhas": 1,
+     "ultima": "O retorno",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Comece aqui",
+     "nLinhas": 1,
+     "ultima": "Comece aqui",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 00",
+     "nLinhas": 1,
+     "ultima": "Parte 00",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 01",
+     "nLinhas": 1,
+     "ultima": "Parte 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 02",
+     "nLinhas": 1,
+     "ultima": "Parte 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 03",
+     "nLinhas": 1,
+     "ultima": "Parte 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 04",
+     "nLinhas": 1,
+     "ultima": "Parte 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 05",
+     "nLinhas": 1,
+     "ultima": "Parte 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 06",
+     "nLinhas": 1,
+     "ultima": "Parte 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 07",
+     "nLinhas": 1,
+     "ultima": "Parte 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Parte 08",
+     "nLinhas": 1,
+     "ultima": "Parte 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Glossário",
+     "nLinhas": 1,
+     "ultima": "Glossário",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Conto especial",
+     "nLinhas": 1,
+     "ultima": "Conto especial",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de origem",
+     "nLinhas": 1,
+     "ultima": "Contos de origem",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Contos de contexto",
+     "nLinhas": 1,
+     "ultima": "Contos de contexto",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 01",
+     "nLinhas": 1,
+     "ultima": "Capítulo 01",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 02",
+     "nLinhas": 1,
+     "ultima": "Capítulo 02",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 03",
+     "nLinhas": 1,
+     "ultima": "Capítulo 03",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 04",
+     "nLinhas": 1,
+     "ultima": "Capítulo 04",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 05",
+     "nLinhas": 1,
+     "ultima": "Capítulo 05",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 06",
+     "nLinhas": 1,
+     "ultima": "Capítulo 06",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 07",
+     "nLinhas": 1,
+     "ultima": "Capítulo 07",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 08",
+     "nLinhas": 1,
+     "ultima": "Capítulo 08",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 09",
+     "nLinhas": 1,
+     "ultima": "Capítulo 09",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 10",
+     "nLinhas": 1,
+     "ultima": "Capítulo 10",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 11",
+     "nLinhas": 1,
+     "ultima": "Capítulo 11",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Capítulo 12",
+     "nLinhas": 1,
+     "ultima": "Capítulo 12",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "card-rotulo",
+     "texto": "Epílogo",
+     "nLinhas": 1,
+     "ultima": "Epílogo",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "lede",
+     "texto": "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo.",
+     "nLinhas": 2,
+     "ultima": "quem habita o Akwu e os acordos com o mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 1, Declare sua intenção antes de agir",
+     "nLinhas": 2,
+     "ultima": "intenção antes de agir",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o mundo lê intenção como frequência. Agir sem declarar é emitir frequência sem linguagem, o ambiente responde ao que reg",
+     "nLinhas": 4,
+     "ultima": "registra, não ao que se pretendia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebrar",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebrar",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o ambiente responde à frequência registrada (não à intenção não-declarada). Resultado pode ser indesejado sem punição, a",
+     "nLinhas": 7,
+     "ultima": "que não esperava.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 2, Não interrompa uma Ariku em crescimento",
+     "nLinhas": 2,
+     "ultima": "Ariku em crescimento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Ariku jovem (menos de 50 ciclos) ainda está estabelecendo canais de Ubomi-chi. Interrupção (física, sonora, de frequênci",
+     "nLinhas": 5,
+     "ultima": "formas irreversíveis.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a Ariku cresce em direção contrária à origem da interrupção, desviando da rota de memória que seguia.",
+     "nLinhas": 3,
+     "ultima": "de memória que seguia.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 3, O Bomi Veh não pode ser adulterado artificialmente",
+     "nLinhas": 2,
+     "ultima": "adulterado artificialmente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o Bomi Veh é o sistema digestivo do mundo. Frequências artificiais contaminam a memória que entra depois.",
+     "nLinhas": 3,
+     "ultima": "a memória que entra depois.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 3,
+     "ultima": "Sem recuperação.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 4, Acordos com criaturas são irrevogáveis pela parte que os iniciou",
+     "nLinhas": 3,
+     "ultima": "parte que os iniciou",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "no Zoeji, acordos têm peso físico, registrados no Bomi Veh ao redor de onde foram feitos.",
+     "nLinhas": 3,
+     "ultima": "onde foram feitos.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentar desfazer um acordo como parte iniciadora cria frequência incoerente no local. O Bomi Veh ao redor recusa-se a pro",
+     "nLinhas": 6,
+     "ultima": "que ela morra.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 5, A morte de um Ubomi-chi requer testemunhas da comunidade ao redor",
+     "nLinhas": 3,
+     "ultima": "da comunidade ao redor",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a morte de uma colônia representa perda de registro coletivo. A testemunha não é ritual, é função. Quem testemunha carre",
+     "nLinhas": 4,
+     "ultima": "a frequência do que foi perdido.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "morte sem testemunhas cria lacuna no arquivo das Ariku próximas, buraco de memória que afeta toda a rede regional.",
+     "nLinhas": 3,
+     "ultima": "memória que afeta toda a rede regional.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 6, Ninguém entra em Jobi-Koro sem um Isilo-Ori",
+     "nLinhas": 2,
+     "ultima": "Jobi-Koro sem um Isilo-Ori",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Durante o Asa Temu, ninguém entra, Isilo-Ori incluídos, exceto em missão declarada ao Oa-Chi.",
+     "nLinhas": 3,
+     "ultima": "em missão declarada ao Oa-Chi.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "as Jobi-Koro têm limiar de transição permanente. Sem Isilo-Ori como filtro, a memória coletiva das ruínas entra diretame",
+     "nLinhas": 7,
+     "ultima": "declaração formal.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "entrada sem mediação = recebimento direto da memória coletiva de gerações. Sobrescrição parcial ou total da memória cons",
+     "nLinhas": 4,
+     "ultima": "constitutiva. Irreversível. (Ver: Kemi, Era V.)",
+     "viuva": false,
+     "pont": "descrição sem ponto final"
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 7, Silêncio coletivo nos três primeiros dias do Asa Temu",
+     "nLinhas": 3,
+     "ultima": "dias do Asa Temu",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "função dupla, ritual e proteção física. Durante o Temu, os Azuri aparecem em maior número e se concentram nos limiares (",
+     "nLinhas": 7,
+     "ultima": "risco físico real.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 6,
+     "ultima": "durante o Temu.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 8, Um Azuri não pode permanecer em contato físico com um Onkweri por mais de três respirações sem intenção declara",
+     "nLinhas": 6,
+     "ultima": "declarada de eleição",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 4,
+     "ultima": "mesmo com intenção de parar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "além de três respirações sem declaração, dissolução irreversível. A memória perdida não volta.",
+     "nLinhas": 3,
+     "ultima": "perdida não volta.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 9, Onkweri não invocam ancestrais diretamente",
+     "nLinhas": 2,
+     "ultima": "ancestrais diretamente",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Recebem o que os Azuri traduzem, nunca o original.",
+     "nLinhas": 2,
+     "ultima": "traduzem, nunca o original.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o \"original\" de um ancestral é frequência que o sistema nervoso de um Onkweri não está equipado para receber sem filtro.",
+     "nLinhas": 5,
+     "ultima": "tentativa de acesso direto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 4,
+     "ultima": "extensão do dano.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 10, O toque de eleição exige declaração mútua",
+     "nLinhas": 2,
+     "ultima": "exige declaração mútua",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Sem as duas declarações, o toque dissolve em vez de eleger.",
+     "nLinhas": 2,
+     "ultima": "toque dissolve em vez de eleger.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a filtragem que torna o toque de eleição seguro requer que ambas as partes estejam em frequência consciente e declarada.",
+     "nLinhas": 8,
+     "ultima": "momento em que as frontes se tocam.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência de quebra",
+     "nLinhas": 1,
+     "ultima": "Consequência de quebra",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Toque com uma declaração apenas: dissolução parcial do Onkweri. Memória recente perdida. Sem marca. Toque sem nenhuma de",
+     "nLinhas": 9,
+     "ultima": "responde como contato comum.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 11, Um Isilo-Ori eleito não pode ser \"deseleito\"",
+     "nLinhas": 2,
+     "ultima": "pode ser \"deseleito\"",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "A transformação é irreversível.",
+     "nLinhas": 1,
+     "ultima": "A transformação é irreversível.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a eleição altera a estrutura de frequência do Onkweri em nível constitutivo. Não é camada adicionada, é mudança na subst",
+     "nLinhas": 4,
+     "ultima": "substância base.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "física, não de lei.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 12, Um Azuri que cessa de traduzir é considerado morto pelo acordo fundador",
+     "nLinhas": 4,
+     "ultima": "pelo acordo fundador",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri cessado, aquele que deixou de traduzir por escolha própria ou por fim natural da função, mas permanece coerente co",
+     "nLinhas": 5,
+     "ultima": "memória devolvida ao Bomi Veh).",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o acordo fundador define os Azuri por função, não por existência biológica. Cessar de traduzir é equivalente, no sistema",
+     "nLinhas": 5,
+     "ultima": "tradução é a morte registrada pelo mundo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a frequência do Azuri cessado é arquivada. Ubomi-chi de Ariku podem acessá-la como memória, nunca como presença. Não há ",
+     "nLinhas": 5,
+     "ultima": "ativa a invocar.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-h3",
+     "texto": "Regra 13, A frequência de um Azuri em estado de exílio não pode ser invocada nem mapeada",
+     "nLinhas": 4,
+     "ultima": "invocada nem mapeada",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-p",
+     "texto": "Ela existe fora do ciclo.",
+     "nLinhas": 1,
+     "ultima": "Ela existe fora do ciclo.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-summary",
+     "texto": "Cobertura, fundamento e consequência",
+     "nLinhas": 1,
+     "ultima": "Cobertura, fundamento e consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Cobertura",
+     "nLinhas": 1,
+     "ultima": "Cobertura",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Azuri exilado (\"passagem presa\"), aquele expulso do limiar por ter escolhido um lado sem completar tradução nem ter memó",
+     "nLinhas": 7,
+     "ultima": "estudo: Oruku.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Fundamento",
+     "nLinhas": 1,
+     "ultima": "Fundamento",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "o exilado não foi cessado nem arquivado. A frequência persiste viva, porém sem receptor. Invocar um exilado é pedir ende",
+     "nLinhas": 5,
+     "ultima": "registrar aquele ponto.",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dt",
+     "texto": "Consequência",
+     "nLinhas": 1,
+     "ultima": "Consequência",
+     "viuva": false,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "tentativas de localizar ou invocar um Azuri exilado criam frequência incoerente nas Ariku próximas. Os Ubomi-chi daquela",
+     "nLinhas": 9,
+     "ultima": "nunca foi arquivado.",
+     "viuva": false,
+     "pont": null
+    }
+   ]
+  }
+ ]
+}

@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Reticencias } from "@/components/leitura/reticencias"
+import { lerStream } from "@/lib/chat/conversa-api"
 
 interface Mensagem {
   role: "user" | "assistant"
@@ -34,42 +35,6 @@ const SILENCIO =
 const LENTO_MS = 6_000
 /** Sem resposta completa em 15 s, a espera vira erro com "Tentar de novo". */
 const TEMPO_LIMITE_MS = 15_000
-
-/** Lê o corpo SSE (`data: {"delta": "…"}`) e chama `aoReceber` a cada pedaço. */
-async function lerStream(res: Response, aoReceber: (texto: string) => void): Promise<boolean> {
-  const leitor = res.body?.getReader()
-  if (!leitor) return false
-  const decod = new TextDecoder()
-  let buffer = ""
-  let recebeu = false
-  for (;;) {
-    const { done, value } = await leitor.read()
-    if (done) break
-    buffer += decod.decode(value, { stream: true })
-    let fim: number
-    while ((fim = buffer.indexOf("\n\n")) !== -1) {
-      const bloco = buffer.slice(0, fim)
-      buffer = buffer.slice(fim + 2)
-      for (const linha of bloco.split("\n")) {
-        const t = linha.trim()
-        if (!t.startsWith("data:")) continue
-        const carga = t.slice(5).trim()
-        if (!carga || carga === "[DONE]") continue
-        try {
-          const evento = JSON.parse(carga) as { delta?: string; error?: string }
-          if (evento.error) return recebeu
-          if (evento.delta) {
-            recebeu = true
-            aoReceber(evento.delta)
-          }
-        } catch {
-          /* pedaço incompleto: ignora */
-        }
-      }
-    }
-  }
-  return recebeu
-}
 
 export function Pergunte() {
   const [texto, setTexto] = React.useState("")

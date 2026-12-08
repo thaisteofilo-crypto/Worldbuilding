@@ -19,7 +19,16 @@ type Campo = typeof BuscaCampoTipo
 let promessa: Promise<Campo> | null = null
 const carregar = () => (promessa ??= import("@/components/busca/busca-campo").then((m) => m.BuscaCampo))
 
-export function BuscaTardia({ rotulo, icone }: { rotulo: string; icone: React.ReactNode }) {
+export function BuscaTardia({
+  rotulo,
+  icone,
+  compacto = false,
+}: {
+  rotulo: string
+  icone: React.ReactNode
+  /** Rótulo só para leitor de tela e placeholder; ver BuscaCampo. */
+  compacto?: boolean
+}) {
   const [Campo, setCampo] = React.useState<{ c: Campo; valor: string; foco: boolean } | null>(null)
   const campoRef = React.useRef<HTMLInputElement>(null)
   const pedido = React.useRef(false)
@@ -43,12 +52,12 @@ export function BuscaTardia({ rotulo, icone }: { rotulo: string; icone: React.Re
     return () => window.clearTimeout(t)
   }, [ligar])
 
-  if (Campo) return <Campo.c rotulo={rotulo} inicial={Campo.valor} autoFocus={Campo.foco} />
+  if (Campo) return <Campo.c rotulo={rotulo} inicial={Campo.valor} autoFocus={Campo.foco} compacto={compacto} />
 
   // Mesma marcação e classes do BuscaCampo em repouso (sem resultados).
   return (
-    <div data-slot="busca-campo" className="w-full scroll-mt-[calc(var(--header-h)+12px)]">
-      <label htmlFor={`${base}-campo`} className="mb-2 block text-leitura-rotulo font-bold uppercase">
+    <div data-slot="busca-campo" className={`w-full scroll-mt-[calc(var(--header-h)+12px)]${compacto ? " relative" : ""}`}>
+      <label htmlFor={`${base}-campo`} className={compacto ? "sr-only" : "mb-2 block text-leitura-rotulo font-bold uppercase"}>
         {rotulo}
       </label>
       <div className="relative" onPointerEnter={ligar} onTouchStart={ligar}>
@@ -68,6 +77,7 @@ export function BuscaTardia({ rotulo, icone }: { rotulo: string; icone: React.Re
           autoCapitalize="none"
           spellCheck={false}
           enterKeyHint="search"
+          placeholder={compacto ? rotulo : undefined}
           onFocus={ligar}
           className="rounded-full pl-11 pr-12 [&::-webkit-search-cancel-button]:appearance-none"
         />

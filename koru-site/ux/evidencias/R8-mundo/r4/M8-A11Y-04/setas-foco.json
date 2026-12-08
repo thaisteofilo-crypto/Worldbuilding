@@ -1,0 +1,241 @@
+{
+  "390": [
+    {
+      "id": "partes-da-biblia",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "personagens",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "livro",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    }
+  ],
+  "992": [
+    {
+      "id": "partes-da-biblia",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "personagens",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "livro",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    }
+  ],
+  "1440": [
+    {
+      "id": "partes-da-biblia",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "personagens",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    },
+    {
+      "id": "livro",
+      "rola": true,
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": true,
+          "dentroMain": true
+        },
+        {
+          "nome": "Próximos",
+          "w": 44,
+          "h": 44,
+          "vis": true,
+          "disabled": false,
+          "dentroMain": true
+        }
+      ]
+    }
+  ],
+  "data": "2026-12-07T19:26:58.090Z",
+  "rodada": 4,
+  "390_foco": {
+    "outlineOffset": "2px",
+    "outlineWidth": "2px",
+    "ulOverflowX": "auto",
+    "ulOverflowY": "auto",
+    "ulPad": "4px 62px 8px 18px",
+    "folgaEsq": 14,
+    "folgaTopo": 0,
+    "folgaBase": 31.71875,
+    "folgaDir": 126.203125
+  },
+  "992_foco": {
+    "outlineOffset": "2px",
+    "outlineWidth": "2px",
+    "ulOverflowX": "auto",
+    "ulOverflowY": "auto",
+    "ulPad": "4px 20px 8px 20px",
+    "folgaEsq": 16,
+    "folgaTopo": 0,
+    "folgaBase": 34.890625,
+    "folgaDir": 737.5
+  },
+  "1440_foco": {
+    "outlineOffset": "2px",
+    "outlineWidth": "2px",
+    "ulOverflowX": "auto",
+    "ulOverflowY": "auto",
+    "ulPad": "4px 20px 8px 20px",
+    "folgaEsq": 16,
+    "folgaTopo": 0,
+    "folgaBase": 37.25,
+    "folgaDir": 1073.5
+  }
+}

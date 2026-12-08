@@ -1,14 +1,14 @@
 {
   "id": "MUN-05",
   "projeto": "chromium-1440",
-  "base": "http://localhost:3340",
-  "em": "2026-10-29T01:31:41.088Z",
+  "base": "http://localhost:3000",
+  "em": "2026-12-08T13:57:21.601Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "conversar": {
     "status": 308,
-    "location": "http://localhost:3340/perguntas-ao-mundo"
+    "location": "http://localhost:3000/perguntas-ao-mundo"
   },
-  "itensNaLista": 0,
+  "itensNaLista": 3,
   "digitosNaLista": [],
   "contadores": [],
   "chatsFlutuantes": 0,

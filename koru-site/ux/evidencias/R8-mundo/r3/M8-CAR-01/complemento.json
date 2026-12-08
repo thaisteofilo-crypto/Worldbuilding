@@ -1,0 +1,711 @@
+{
+  "390": {
+    "home": {
+      "secoes": {
+        "hero-titulo": {
+          "h2": "Korú",
+          "cards": []
+        },
+        "comece-titulo": {
+          "h2": "Comece por aqui: a ordem de leitura",
+          "cards": []
+        },
+        "secao-personagens": {
+          "h2": "Os seres de Korú",
+          "cards": [
+            {
+              "href": "/personagens/temiku",
+              "nome": "Temiku",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(158, 196, 186)"
+            },
+            {
+              "href": "/personagens/amara",
+              "nome": "Amara",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(168, 151, 127)"
+            },
+            {
+              "href": "/personagens/oruku",
+              "nome": "Oruku",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(234, 223, 208)"
+            },
+            {
+              "href": "/personagens/kemdi",
+              "nome": "Kemdi",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(179, 160, 200)"
+            },
+            {
+              "href": "/personagens/beku",
+              "nome": "Beku",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(194, 127, 46)"
+            },
+            {
+              "href": "/personagens/obaru",
+              "nome": "Obaru",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(125, 96, 88)"
+            },
+            {
+              "href": "/personagens/orike",
+              "nome": "Orike",
+              "rotulo": "CONTO ESPECIAL",
+              "cor": "rgb(217, 156, 151)"
+            },
+            {
+              "href": "/personagens/kairo",
+              "nome": "Kairo",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(181, 55, 58)"
+            },
+            {
+              "href": "/personagens/temi",
+              "nome": "Temi",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(220, 215, 127)"
+            }
+          ]
+        }
+      },
+      "setasVisiveis": 2,
+      "setasTotal": 2
+    },
+    "mundo": {
+      "cards": {
+        "partes-da-biblia": [
+          {
+            "href": "/biblia/manifesto",
+            "nome": "Manifesto",
+            "rotulo": "COMECE AQUI",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-00",
+            "nome": "Introdução · A Língua de Korú",
+            "rotulo": "PARTE 00",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-01",
+            "nome": "Física · A Natureza do Akwu",
+            "rotulo": "PARTE 01",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-02",
+            "nome": "Geografia · Ikwe e seus Lugares",
+            "rotulo": "PARTE 02",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-03",
+            "nome": "Ecossistema · O Ciclo da Memória",
+            "rotulo": "PARTE 03",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-04",
+            "nome": "Criaturas · Os Seres de Korú",
+            "rotulo": "PARTE 04",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-05",
+            "nome": "Personagens · Quem Habita",
+            "rotulo": "PARTE 05",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-06",
+            "nome": "Regras · Os Acordos",
+            "rotulo": "PARTE 06",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-07",
+            "nome": "Cultura · Como se Vive",
+            "rotulo": "PARTE 07",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-08",
+            "nome": "Linha do Tempo · As Seis Eras",
+            "rotulo": "PARTE 08",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/glossario-de-koru",
+            "nome": "Glossário de Korú",
+            "rotulo": "GLOSSÁRIO",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/glossario-de-lugares",
+            "nome": "Glossário de Lugares",
+            "rotulo": "GLOSSÁRIO",
+            "cor": "rgb(125, 96, 88)"
+          }
+        ],
+        "personagens": [
+          {
+            "href": "/personagens/temiku",
+            "nome": "Temiku",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(158, 196, 186)"
+          },
+          {
+            "href": "/personagens/amara",
+            "nome": "Amara",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(168, 151, 127)"
+          },
+          {
+            "href": "/personagens/oruku",
+            "nome": "Oruku",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(234, 223, 208)"
+          },
+          {
+            "href": "/personagens/kemdi",
+            "nome": "Kemdi",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/personagens/beku",
+            "nome": "Beku",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(194, 127, 46)"
+          },
+          {
+            "href": "/personagens/obaru",
+            "nome": "Obaru",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/personagens/orike",
+            "nome": "Orike",
+            "rotulo": "CONTO ESPECIAL",
+            "cor": "rgb(217, 156, 151)"
+          },
+          {
+            "href": "/personagens/kairo",
+            "nome": "Kairo",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(181, 55, 58)"
+          },
+          {
+            "href": "/personagens/temi",
+            "nome": "Temi",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(220, 215, 127)"
+          }
+        ],
+        "livro": [
+          {
+            "href": "/livro/01",
+            "nome": "O que ela é",
+            "rotulo": "CAPÍTULO 01",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/02",
+            "nome": "Manhãs",
+            "rotulo": "CAPÍTULO 02",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/03",
+            "nome": "A cidade",
+            "rotulo": "CAPÍTULO 03",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/04",
+            "nome": "A mentira silenciosa",
+            "rotulo": "CAPÍTULO 04",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/05",
+            "nome": "Entre o lilás e o cinza",
+            "rotulo": "CAPÍTULO 05",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/06",
+            "nome": "O que a floresta guarda",
+            "rotulo": "CAPÍTULO 06",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/07",
+            "nome": "O projeto do fim do luto",
+            "rotulo": "CAPÍTULO 07",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/08",
+            "nome": "A chuva",
+            "rotulo": "CAPÍTULO 08",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/09",
+            "nome": "O limiar como morada",
+            "rotulo": "CAPÍTULO 09",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/10",
+            "nome": "A noite antes",
+            "rotulo": "CAPÍTULO 10",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/11",
+            "nome": "O que ela paga",
+            "rotulo": "CAPÍTULO 11",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/12",
+            "nome": "O retorno",
+            "rotulo": "CAPÍTULO 12",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/epilogo",
+            "nome": "Epílogo",
+            "rotulo": "EPÍLOGO",
+            "cor": "rgb(179, 160, 200)"
+          }
+        ]
+      },
+      "pontuacaoProibida": [
+        {
+          "tag": "P",
+          "t": "s, exceto em missão declarada ao Oa-Chi."
+        },
+        {
+          "tag": "P",
+          "t": "que os Azuri traduzem, nunca o original."
+        },
+        {
+          "tag": "P",
+          "t": "ções, o toque dissolve em vez de eleger."
+        },
+        {
+          "tag": "P",
+          "t": "A transformação é irreversível."
+        },
+        {
+          "tag": "P",
+          "t": "Ela existe fora do ciclo."
+        }
+      ],
+      "ledes": [
+        {
+          "t": "ares, quem habita o Akwu e os acordos com o mundo.",
+          "ponto": true
+        },
+        {
+          "t": "sposta do ambiente, não em punição por autoridade.",
+          "ponto": true
+        },
+        {
+          "t": "Agora, a Bíblia, parte a parte.",
+          "ponto": true
+        }
+      ],
+      "alinhamento": {
+        "h1Left": 12,
+        "h2BibliaLeft": 18
+      },
+      "sumarioDom": [],
+      "nHeadings": 52
+    },
+    "sumarioAberto": [
+      {
+        "t": "Partes da Bíblia",
+        "href": "#partes-da-biblia"
+      },
+      {
+        "t": "Personagens",
+        "href": "#personagens"
+      },
+      {
+        "t": "Livro",
+        "href": "#livro"
+      },
+      {
+        "t": "As 13 regras",
+        "href": "#as-13-regras"
+      }
+    ],
+    "hover": {
+      "antes": {
+        "t": "none",
+        "sh": "none",
+        "imgT": "none"
+      },
+      "depois": {
+        "t": "none",
+        "sh": "none",
+        "imgT": "none",
+        "h3wght": "\"wght\" 400"
+      }
+    }
+  },
+  "1440": {
+    "home": {
+      "secoes": {
+        "hero-titulo": {
+          "h2": "Korú",
+          "cards": []
+        },
+        "comece-titulo": {
+          "h2": "Comece por aqui: a ordem de leitura",
+          "cards": []
+        },
+        "secao-personagens": {
+          "h2": "Os seres de Korú",
+          "cards": [
+            {
+              "href": "/personagens/temiku",
+              "nome": "Temiku",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(158, 196, 186)"
+            },
+            {
+              "href": "/personagens/amara",
+              "nome": "Amara",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(168, 151, 127)"
+            },
+            {
+              "href": "/personagens/oruku",
+              "nome": "Oruku",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(234, 223, 208)"
+            },
+            {
+              "href": "/personagens/kemdi",
+              "nome": "Kemdi",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(179, 160, 200)"
+            },
+            {
+              "href": "/personagens/beku",
+              "nome": "Beku",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(194, 127, 46)"
+            },
+            {
+              "href": "/personagens/obaru",
+              "nome": "Obaru",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(125, 96, 88)"
+            },
+            {
+              "href": "/personagens/orike",
+              "nome": "Orike",
+              "rotulo": "CONTO ESPECIAL",
+              "cor": "rgb(217, 156, 151)"
+            },
+            {
+              "href": "/personagens/kairo",
+              "nome": "Kairo",
+              "rotulo": "CONTOS DE ORIGEM",
+              "cor": "rgb(181, 55, 58)"
+            },
+            {
+              "href": "/personagens/temi",
+              "nome": "Temi",
+              "rotulo": "CONTOS DE CONTEXTO",
+              "cor": "rgb(220, 215, 127)"
+            }
+          ]
+        }
+      },
+      "setasVisiveis": 2,
+      "setasTotal": 2
+    },
+    "mundo": {
+      "cards": {
+        "partes-da-biblia": [
+          {
+            "href": "/biblia/manifesto",
+            "nome": "Manifesto",
+            "rotulo": "COMECE AQUI",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-00",
+            "nome": "Introdução · A Língua de Korú",
+            "rotulo": "PARTE 00",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-01",
+            "nome": "Física · A Natureza do Akwu",
+            "rotulo": "PARTE 01",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-02",
+            "nome": "Geografia · Ikwe e seus Lugares",
+            "rotulo": "PARTE 02",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-03",
+            "nome": "Ecossistema · O Ciclo da Memória",
+            "rotulo": "PARTE 03",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-04",
+            "nome": "Criaturas · Os Seres de Korú",
+            "rotulo": "PARTE 04",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-05",
+            "nome": "Personagens · Quem Habita",
+            "rotulo": "PARTE 05",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-06",
+            "nome": "Regras · Os Acordos",
+            "rotulo": "PARTE 06",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-07",
+            "nome": "Cultura · Como se Vive",
+            "rotulo": "PARTE 07",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/parte-08",
+            "nome": "Linha do Tempo · As Seis Eras",
+            "rotulo": "PARTE 08",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/glossario-de-koru",
+            "nome": "Glossário de Korú",
+            "rotulo": "GLOSSÁRIO",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/biblia/glossario-de-lugares",
+            "nome": "Glossário de Lugares",
+            "rotulo": "GLOSSÁRIO",
+            "cor": "rgb(125, 96, 88)"
+          }
+        ],
+        "personagens": [
+          {
+            "href": "/personagens/temiku",
+            "nome": "Temiku",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(158, 196, 186)"
+          },
+          {
+            "href": "/personagens/amara",
+            "nome": "Amara",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(168, 151, 127)"
+          },
+          {
+            "href": "/personagens/oruku",
+            "nome": "Oruku",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(234, 223, 208)"
+          },
+          {
+            "href": "/personagens/kemdi",
+            "nome": "Kemdi",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/personagens/beku",
+            "nome": "Beku",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(194, 127, 46)"
+          },
+          {
+            "href": "/personagens/obaru",
+            "nome": "Obaru",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(125, 96, 88)"
+          },
+          {
+            "href": "/personagens/orike",
+            "nome": "Orike",
+            "rotulo": "CONTO ESPECIAL",
+            "cor": "rgb(217, 156, 151)"
+          },
+          {
+            "href": "/personagens/kairo",
+            "nome": "Kairo",
+            "rotulo": "CONTOS DE ORIGEM",
+            "cor": "rgb(181, 55, 58)"
+          },
+          {
+            "href": "/personagens/temi",
+            "nome": "Temi",
+            "rotulo": "CONTOS DE CONTEXTO",
+            "cor": "rgb(220, 215, 127)"
+          }
+        ],
+        "livro": [
+          {
+            "href": "/livro/01",
+            "nome": "O que ela é",
+            "rotulo": "CAPÍTULO 01",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/02",
+            "nome": "Manhãs",
+            "rotulo": "CAPÍTULO 02",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/03",
+            "nome": "A cidade",
+            "rotulo": "CAPÍTULO 03",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/04",
+            "nome": "A mentira silenciosa",
+            "rotulo": "CAPÍTULO 04",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/05",
+            "nome": "Entre o lilás e o cinza",
+            "rotulo": "CAPÍTULO 05",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/06",
+            "nome": "O que a floresta guarda",
+            "rotulo": "CAPÍTULO 06",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/07",
+            "nome": "O projeto do fim do luto",
+            "rotulo": "CAPÍTULO 07",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/08",
+            "nome": "A chuva",
+            "rotulo": "CAPÍTULO 08",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/09",
+            "nome": "O limiar como morada",
+            "rotulo": "CAPÍTULO 09",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/10",
+            "nome": "A noite antes",
+            "rotulo": "CAPÍTULO 10",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/11",
+            "nome": "O que ela paga",
+            "rotulo": "CAPÍTULO 11",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/12",
+            "nome": "O retorno",
+            "rotulo": "CAPÍTULO 12",
+            "cor": "rgb(179, 160, 200)"
+          },
+          {
+            "href": "/livro/epilogo",
+            "nome": "Epílogo",
+            "rotulo": "EPÍLOGO",
+            "cor": "rgb(179, 160, 200)"
+          }
+        ]
+      },
+      "pontuacaoProibida": [
+        {
+          "tag": "P",
+          "t": "s, exceto em missão declarada ao Oa-Chi."
+        },
+        {
+          "tag": "P",
+          "t": "que os Azuri traduzem, nunca o original."
+        },
+        {
+          "tag": "P",
+          "t": "ções, o toque dissolve em vez de eleger."
+        },
+        {
+          "tag": "P",
+          "t": "A transformação é irreversível."
+        },
+        {
+          "tag": "P",
+          "t": "Ela existe fora do ciclo."
+        }
+      ],
+      "ledes": [
+        {
+          "t": "ares, quem habita o Akwu e os acordos com o mundo.",
+          "ponto": true
+        },
+        {
+          "t": "sposta do ambiente, não em punição por autoridade.",
+          "ponto": true
+        },
+        {
+          "t": "Agora, a Bíblia, parte a parte.",
+          "ponto": true
+        }
+      ],
+      "alinhamento": {
+        "h1Left": 373.5,
+        "h2BibliaLeft": 20
+      },
+      "sumarioDom": [],
+      "nHeadings": 52
+    },
+    "sumarioAberto": [],
+    "hover": {
+      "antes": {
+        "t": "none",
+        "sh": "none",
+        "imgT": "none"
+      },
+      "depois": {
+        "t": "none",
+        "sh": "none",
+        "imgT": "none",
+        "h3wght": "\"wght\" 700"
+      }
+    }
+  },
+  "data": "2026-12-07T18:38:33.822Z",
+  "rodada": "R8-revisao-r3"
+}

@@ -22,6 +22,7 @@ export interface Conversa {
 type Mensagem = {
   role: "user" | "assistant"
   content: string
+  ts?: string
 }
 
 // messages é jsonb: valida cada item em vez de forçar o tipo.
@@ -104,4 +105,92 @@ export async function definirOculta(id: string, oculta: boolean): Promise<boolea
     .update({ is_hidden: oculta, hidden_at: oculta ? new Date().toISOString() : null })
     .eq("id", id)
   return !error
+}
+
+/*
+ * "Todas as perguntas": cada mensagem da leitora (role "user") de cada
+ * conversa, não só a primeira. O chat grava uma linha por conversa e vai
+ * acrescentando as trocas em messages, então uma conversa vira várias perguntas.
+ * A resposta é a primeira mensagem do mundo depois da pergunta.
+ */
+export interface Pergunta {
+  /** conversa + posição, único na lista. */
+  chave: string
+  conversaId: string
+  /** 1 = primeira pergunta da conversa. */
+  posicao: number
+  totalNaConversa: number
+  pergunta: string
+  resposta: string
+  em: string
+  oculta: boolean
+}
+
+/** Conversas lidas por vez e teto total (o Supabase devolve no máximo 1000 linhas por consulta). */
+const LOTE = 500
+const TETO_CONVERSAS = 2000
+
+export interface ListaPerguntas {
+  perguntas: Pergunta[]
+  conversas: number
+  /** true quando há conversas mais antigas além do teto lido. */
+  cortada: boolean
+}
+
+export async function listarPerguntas(): Promise<ListaPerguntas> {
+  if (isOffline()) {
+    const todas = await listarConversas()
+    const perguntas = todas.map((c) => ({
+      chave: `${c.id}:1`,
+      conversaId: c.id,
+      posicao: 1,
+      totalNaConversa: 1,
+      pergunta: c.pergunta,
+      resposta: c.resposta,
+      em: c.em,
+      oculta: c.oculta,
+    }))
+    return { perguntas, conversas: todas.length, cortada: false }
+  }
+  try {
+    const db = createAdminDb()
+    const linhas: { id: unknown; messages: Json; created_at: unknown; is_hidden: boolean | null }[] = []
+    let cortada = false
+    for (let de = 0; de < TETO_CONVERSAS; de += LOTE) {
+      const { data } = await db
+        .from("koru_chat_conversations")
+        .select("id, messages, created_at, is_hidden")
+        .order("created_at", { ascending: false })
+        .range(de, de + LOTE - 1)
+      const lote = data ?? []
+      linhas.push(...lote)
+      if (lote.length < LOTE) break
+      if (de + LOTE >= TETO_CONVERSAS) cortada = true
+    }
+    const perguntas: Pergunta[] = []
+    for (const row of linhas) {
+      const msgs = (Array.isArray(row.messages) ? row.messages : []).filter(ehMensagem)
+      const feitas = msgs.filter((m) => m.role === "user").length
+      let n = 0
+      msgs.forEach((m, i) => {
+        if (m.role !== "user") return
+        n += 1
+        const resposta = msgs.slice(i + 1).find((x) => x.role === "assistant" || x.role === "user")
+        perguntas.push({
+          chave: `${row.id}:${n}`,
+          conversaId: String(row.id),
+          posicao: n,
+          totalNaConversa: feitas,
+          pergunta: m.content,
+          resposta: resposta?.role === "assistant" ? resposta.content : "",
+          em: m.ts && !Number.isNaN(Date.parse(m.ts)) ? m.ts : String(row.created_at),
+          oculta: row.is_hidden !== false,
+        })
+      })
+    }
+    perguntas.sort((a, b) => Date.parse(b.em) - Date.parse(a.em))
+    return { perguntas, conversas: linhas.length, cortada }
+  } catch {
+    return { perguntas: [], conversas: 0, cortada: false }
+  }
 }

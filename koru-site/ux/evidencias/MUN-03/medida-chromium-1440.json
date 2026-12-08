@@ -1,13 +1,13 @@
 {
   "id": "MUN-03",
   "projeto": "chromium-1440",
-  "base": "http://localhost:3340",
-  "em": "2026-10-29T01:31:40.223Z",
+  "base": "http://localhost:3000",
+  "em": "2026-12-08T13:59:25.538Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "limite": "≤ 32 focáveis, 100% tabelas rotuladas, th[scope], 0px rolagem lateral",
   "aprovado": true,
   "mundo": {
-    "focaveis": 31,
+    "focaveis": 25,
     "excessoHorizontalPx": 0
   },
   "partes": [
@@ -48,7 +48,7 @@
       "excessoHorizontalPx": 0,
       "tabelas": 5,
       "rotuladas": 5,
-      "largas": 1,
+      "largas": 0,
       "thSemScope": 0
     },
     {
@@ -96,7 +96,7 @@
       "excessoHorizontalPx": 0,
       "tabelas": 4,
       "rotuladas": 4,
-      "largas": 2,
+      "largas": 0,
       "thSemScope": 0
     },
     {

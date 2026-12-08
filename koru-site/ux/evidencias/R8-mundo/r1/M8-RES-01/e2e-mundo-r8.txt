@@ -1,0 +1,8 @@
+  -  1 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:112:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  ✓  5 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:269:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) (7.5s)
+  ✓  6 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:269:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) (7.4s)
+  ✓  2 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:112:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista (11.1s)
+  ✓  3 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (11.1s)
+  ✓  4 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (11.6s)
+  1 skipped
+  5 passed (13.3s)

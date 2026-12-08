@@ -59,17 +59,17 @@ async function primariosNaDobra(page: Page) {
 
 test.describe("HOME-01 · primeira dobra", () => {
   for (const nome of ["pequeno", "mobile", "desktop", "largo"] as const) {
-    test(`1 ação primária visível sem rolar em ${VIEWPORTS[nome].width}×${VIEWPORTS[nome].height}`, async ({ page }) => {
+    test(`1ª dobra é só o banner com "Korú" (nenhuma pílula primária) em ${VIEWPORTS[nome].width}×${VIEWPORTS[nome].height}`, async ({ page }) => {
       await page.setViewportSize(VIEWPORTS[nome])
       await abrirHome(page)
-      const { achados, altura } = await primariosNaDobra(page)
-      expect(achados).toHaveLength(1)
-      expect(achados[0].texto).toBe("Começar pela Bíblia")
-      expect(achados[0].bottom).toBeLessThan(altura)
-      await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
-      // Figma 55:150 empilha o grafismo abaixo do texto no celular: a 320×568 ele
-      // começa logo abaixo da dobra (ação, título e frase continuam visíveis).
-      if (VIEWPORTS[nome].height >= 800) await expect(page.locator("main [data-slot='ilustracao']").first()).toBeInViewport({ ratio: 0.01 })
+      // dez/26 (pedido da autora): o banner ocupa sozinho a 1ª dobra; a chamada
+      // "Converse com Korú" e o "Começar pela Bíblia" ficam logo abaixo.
+      const { achados } = await primariosNaDobra(page)
+      expect(achados).toHaveLength(0)
+      await expect(page.getByRole("heading", { level: 1, name: "Korú" })).toBeInViewport()
+      await expect(page.getByRole("heading", { level: 2, name: "Converse com Korú" })).toHaveCount(1)
+      const primario = page.locator("main [data-passo='biblia'] a", { hasText: "Começar pela Bíblia" })
+      await expect(primario).toHaveCount(1)
     })
   }
 
@@ -94,9 +94,10 @@ test.describe("HOME-01 · primeira dobra", () => {
     const acao = page.locator(PRIMARIO)
     await expect(acao).toHaveCount(1)
     await expect(acao).toHaveText("Continuar: Amara")
-    expect((await primariosNaDobra(page)).achados.map((a) => a.texto)).toEqual(["Continuar: Amara"])
     await expect(acao).toHaveAttribute("href", "/contos/amara#p-40")
-    expect((await acao.boundingBox())!.y + (await acao.boundingBox())!.height).toBeLessThan(page.viewportSize()!.height)
+    // dez/26: o "Continuar" fica abaixo do banner e da chamada de conversa; não está mais na 1ª dobra.
+    await acao.scrollIntoViewIfNeeded()
+    await expect(acao).toBeInViewport()
   })
 
   test("abaixo de 3% abre no topo", async ({ page }) => {

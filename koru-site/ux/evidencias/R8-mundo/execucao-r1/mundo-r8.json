@@ -1,0 +1,1258 @@
+{
+ "320": {
+  "scrollW": 320,
+  "clientW": 320,
+  "scrollH": 4154,
+  "biblia": {
+   "h2": {
+    "x": 18,
+    "y": 357.19,
+    "w": 107.95,
+    "h": 21,
+    "bottom": 378.19
+   },
+   "n": 12,
+   "card": {
+    "x": 18,
+    "y": 453.19,
+    "w": 187.19,
+    "h": 271.42,
+    "bottom": 724.61
+   },
+   "img": {
+    "x": 18,
+    "y": 453.19,
+    "w": 187.19,
+    "h": 187.19,
+    "bottom": 640.38
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 18,
+    "y": 827.61,
+    "w": 87.59,
+    "h": 21,
+    "bottom": 848.61
+   },
+   "n": 9,
+   "card": {
+    "x": 18,
+    "y": 867.61,
+    "w": 187.19,
+    "h": 243.7,
+    "bottom": 1111.31
+   },
+   "img": {
+    "x": 18,
+    "y": 867.61,
+    "w": 187.19,
+    "h": 187.19,
+    "bottom": 1054.8
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 18,
+    "y": 1214.31,
+    "w": 34.59,
+    "h": 21,
+    "bottom": 1235.31
+   },
+   "n": 13,
+   "card": {
+    "x": 18,
+    "y": 1254.31,
+    "w": 187.19,
+    "h": 271.42,
+    "bottom": 1525.73
+   },
+   "img": {
+    "x": 18,
+    "y": 1254.31,
+    "w": 187.19,
+    "h": 187.19,
+    "bottom": 1441.5
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 12,
+   "y": 1541.73,
+   "w": 83.45,
+   "h": 21,
+   "bottom": 1562.73
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "390": {
+  "scrollW": 390,
+  "clientW": 390,
+  "scrollH": 4052,
+  "biblia": {
+   "h2": {
+    "x": 18,
+    "y": 329.19,
+    "w": 107.95,
+    "h": 21,
+    "bottom": 350.19
+   },
+   "n": 12,
+   "card": {
+    "x": 18,
+    "y": 425.19,
+    "w": 241.8,
+    "h": 326.03,
+    "bottom": 751.22
+   },
+   "img": {
+    "x": 18,
+    "y": 425.19,
+    "w": 241.8,
+    "h": 241.8,
+    "bottom": 666.98
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 18,
+    "y": 854.22,
+    "w": 87.59,
+    "h": 21,
+    "bottom": 875.22
+   },
+   "n": 9,
+   "card": {
+    "x": 18,
+    "y": 894.22,
+    "w": 241.8,
+    "h": 298.31,
+    "bottom": 1192.53
+   },
+   "img": {
+    "x": 18,
+    "y": 894.22,
+    "w": 241.8,
+    "h": 241.8,
+    "bottom": 1136.02
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 18,
+    "y": 1295.53,
+    "w": 34.59,
+    "h": 21,
+    "bottom": 1316.53
+   },
+   "n": 13,
+   "card": {
+    "x": 18,
+    "y": 1335.53,
+    "w": 241.8,
+    "h": 298.31,
+    "bottom": 1633.84
+   },
+   "img": {
+    "x": 18,
+    "y": 1335.53,
+    "w": 241.8,
+    "h": 241.8,
+    "bottom": 1577.33
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 12,
+   "y": 1649.84,
+   "w": 83.45,
+   "h": 21,
+   "bottom": 1670.84
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "576": {
+  "scrollW": 576,
+  "clientW": 576,
+  "scrollH": 3625,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 309.22,
+    "w": 109.19,
+    "h": 21.23,
+    "bottom": 330.45
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 408.45,
+    "w": 242,
+    "h": 328.41,
+    "bottom": 736.86
+   },
+   "img": {
+    "x": 20,
+    "y": 408.45,
+    "w": 242,
+    "h": 242,
+    "bottom": 650.45
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20.7082px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 839.63,
+    "w": 88.59,
+    "h": 21.23,
+    "bottom": 860.86
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 882.86,
+    "w": 242,
+    "h": 299.72,
+    "bottom": 1182.58
+   },
+   "img": {
+    "x": 20,
+    "y": 882.86,
+    "w": 242,
+    "h": 242,
+    "bottom": 1124.86
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20.7082px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1285.34,
+    "w": 34.98,
+    "h": 21.23,
+    "bottom": 1306.58
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1328.58,
+    "w": 242,
+    "h": 299.72,
+    "bottom": 1628.3
+   },
+   "img": {
+    "x": 20,
+    "y": 1328.58,
+    "w": 242,
+    "h": 242,
+    "bottom": 1570.58
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "20.7082px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 20,
+   "y": 1644.3,
+   "w": 84.33,
+   "h": 21.23,
+   "bottom": 1665.53
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "768": {
+  "scrollW": 768,
+  "clientW": 768,
+  "scrollH": 3487,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 344,
+    "w": 110.48,
+    "h": 21.5,
+    "bottom": 365.5
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 387.5,
+    "w": 221.98,
+    "h": 310.69,
+    "bottom": 698.19
+   },
+   "img": {
+    "x": 20,
+    "y": 387.5,
+    "w": 221.98,
+    "h": 221.98,
+    "bottom": 609.48
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "21.4397px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 832.69,
+    "w": 89.64,
+    "h": 21.5,
+    "bottom": 854.19
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 876.19,
+    "w": 221.98,
+    "h": 280.98,
+    "bottom": 1157.17
+   },
+   "img": {
+    "x": 20,
+    "y": 876.19,
+    "w": 221.98,
+    "h": 221.98,
+    "bottom": 1098.17
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "21.4397px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1291.67,
+    "w": 35.41,
+    "h": 21.5,
+    "bottom": 1313.17
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1335.17,
+    "w": 221.98,
+    "h": 310.69,
+    "bottom": 1645.86
+   },
+   "img": {
+    "x": 20,
+    "y": 1335.17,
+    "w": 221.98,
+    "h": 221.98,
+    "bottom": 1557.16
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "21.4397px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 69.17,
+   "y": 1661.86,
+   "w": 89.08,
+   "h": 21.5,
+   "bottom": 1683.36
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "992": {
+  "scrollW": 992,
+  "clientW": 992,
+  "scrollH": 3678,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 389.41,
+    "w": 112.06,
+    "h": 21.8,
+    "bottom": 411.2
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 433.2,
+    "w": 230.5,
+    "h": 321.89,
+    "bottom": 755.09
+   },
+   "img": {
+    "x": 20,
+    "y": 433.2,
+    "w": 230.5,
+    "h": 230.5,
+    "bottom": 663.7
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.2931px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 889.3,
+    "w": 90.92,
+    "h": 21.8,
+    "bottom": 911.09
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 933.09,
+    "w": 230.5,
+    "h": 291,
+    "bottom": 1224.09
+   },
+   "img": {
+    "x": 20,
+    "y": 933.09,
+    "w": 230.5,
+    "h": 230.5,
+    "bottom": 1163.59
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.2931px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1358.3,
+    "w": 35.91,
+    "h": 21.8,
+    "bottom": 1380.09
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1402.09,
+    "w": 230.5,
+    "h": 321.89,
+    "bottom": 1723.98
+   },
+   "img": {
+    "x": 20,
+    "y": 1402.09,
+    "w": 230.5,
+    "h": 230.5,
+    "bottom": 1632.59
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.2931px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 170.61,
+   "y": 1739.98,
+   "w": 90.36,
+   "h": 21.8,
+   "bottom": 1761.78
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "1024": {
+  "scrollW": 1024,
+  "clientW": 1024,
+  "scrollH": 3709,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 390.77,
+    "w": 112.28,
+    "h": 21.84,
+    "bottom": 412.61
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 434.61,
+    "w": 238.5,
+    "h": 330.27,
+    "bottom": 764.88
+   },
+   "img": {
+    "x": 20,
+    "y": 434.61,
+    "w": 238.5,
+    "h": 238.5,
+    "bottom": 673.11
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.415px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 899.03,
+    "w": 91.09,
+    "h": 21.84,
+    "bottom": 920.88
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 942.88,
+    "w": 238.5,
+    "h": 299.2,
+    "bottom": 1242.08
+   },
+   "img": {
+    "x": 20,
+    "y": 942.88,
+    "w": 238.5,
+    "h": 238.5,
+    "bottom": 1181.38
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.415px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1376.23,
+    "w": 35.98,
+    "h": 21.84,
+    "bottom": 1398.08
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1420.08,
+    "w": 238.5,
+    "h": 330.27,
+    "bottom": 1750.34
+   },
+   "img": {
+    "x": 20,
+    "y": 1420.08,
+    "w": 238.5,
+    "h": 238.5,
+    "bottom": 1658.58
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "22.415px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 185.11,
+   "y": 1766.34,
+   "w": 90.53,
+   "h": 21.84,
+   "bottom": 1788.19
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "1200": {
+  "scrollW": 1200,
+  "clientW": 1200,
+  "scrollH": 3845,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 398.11,
+    "w": 113.5,
+    "h": 22.06,
+    "bottom": 420.17
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 442.17,
+    "w": 282.5,
+    "h": 376.33,
+    "bottom": 818.5
+   },
+   "img": {
+    "x": 20,
+    "y": 442.17,
+    "w": 282.5,
+    "h": 282.5,
+    "bottom": 724.67
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "23.0856px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 952.44,
+    "w": 92.09,
+    "h": 22.06,
+    "bottom": 974.5
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 996.5,
+    "w": 282.5,
+    "h": 344.34,
+    "bottom": 1340.84
+   },
+   "img": {
+    "x": 20,
+    "y": 996.5,
+    "w": 282.5,
+    "h": 282.5,
+    "bottom": 1279
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "23.0856px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1474.78,
+    "w": 36.38,
+    "h": 22.06,
+    "bottom": 1496.84
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1518.84,
+    "w": 282.5,
+    "h": 344.34,
+    "bottom": 1863.19
+   },
+   "img": {
+    "x": 20,
+    "y": 1518.84,
+    "w": 282.5,
+    "h": 282.5,
+    "bottom": 1801.34
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "23.0856px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 264.81,
+   "y": 1879.19,
+   "w": 91.52,
+   "h": 22.06,
+   "bottom": 1901.25
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ },
+ "1440": {
+  "scrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 3998,
+  "biblia": {
+   "h2": {
+    "x": 20,
+    "y": 408.19,
+    "w": 115.08,
+    "h": 22.39,
+    "bottom": 430.58
+   },
+   "n": 12,
+   "card": {
+    "x": 20,
+    "y": 452.58,
+    "w": 342.5,
+    "h": 439.19,
+    "bottom": 891.77
+   },
+   "img": {
+    "x": 20,
+    "y": 452.58,
+    "w": 342.5,
+    "h": 342.5,
+    "bottom": 795.08
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "24px",
+   "rotulos": [
+    "Comece aqui",
+    "Parte 00",
+    "Parte 01"
+   ],
+   "titulos": [
+    "Manifesto",
+    "Introdução · A Língua de Korú",
+    "Física · A Natureza do Akwu",
+    "Geografia · Ikwe e seus Lugares",
+    "Ecossistema · O Ciclo da Memória",
+    "Criaturas · Os Seres de Korú",
+    "Personagens · Quem Habita",
+    "Regras · Os 13 Acordos",
+    "Cultura · Como se Vive",
+    "Linha do Tempo · As Seis Eras",
+    "Glossário de Korú",
+    "Glossário de Lugares"
+   ]
+  },
+  "personagens": {
+   "h2": {
+    "x": 20,
+    "y": 1025.38,
+    "w": 93.38,
+    "h": 22.39,
+    "bottom": 1047.77
+   },
+   "n": 9,
+   "card": {
+    "x": 20,
+    "y": 1069.77,
+    "w": 342.5,
+    "h": 405.94,
+    "bottom": 1475.7
+   },
+   "img": {
+    "x": 20,
+    "y": 1069.77,
+    "w": 342.5,
+    "h": 342.5,
+    "bottom": 1412.27
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "24px",
+   "rotulos": [
+    "Contos de origem",
+    "Contos de origem",
+    "Contos de origem"
+   ],
+   "titulos": [
+    "Temiku",
+    "Amara",
+    "Oruku",
+    "Kemdi",
+    "Beku",
+    "Obaru",
+    "Orike",
+    "Kairo",
+    "Temi"
+   ]
+  },
+  "livro": {
+   "h2": {
+    "x": 20,
+    "y": 1609.31,
+    "w": 36.88,
+    "h": 22.39,
+    "bottom": 1631.7
+   },
+   "n": 13,
+   "card": {
+    "x": 20,
+    "y": 1653.7,
+    "w": 342.5,
+    "h": 405.94,
+    "bottom": 2059.64
+   },
+   "img": {
+    "x": 20,
+    "y": 1653.7,
+    "w": 342.5,
+    "h": 342.5,
+    "bottom": 1996.2
+   },
+   "gapImgH3": 8,
+   "gapH3P": 4,
+   "h3fs": "24px",
+   "rotulos": [
+    "Capítulo 01",
+    "Capítulo 02",
+    "Capítulo 03"
+   ],
+   "titulos": [
+    "O que ela é",
+    "Manhãs",
+    "A cidade",
+    "A mentira silenciosa",
+    "Entre o lilás e o cinza",
+    "O que a floresta guarda",
+    "O projeto do fim do luto",
+    "A chuva",
+    "O limiar como morada",
+    "A noite antes",
+    "O que ela paga",
+    "O retorno",
+    "Epílogo"
+   ]
+  },
+  "regras": {
+   "x": 373.5,
+   "y": 2075.64,
+   "w": 92.8,
+   "h": 22.39,
+   "bottom": 2098.03
+  },
+  "dup": [],
+  "tab": 9,
+  "h2s": [
+   "Partes da Bíblia",
+   "Personagens",
+   "Livro",
+   "As 13 regras"
+  ],
+  "erros": []
+ }
+}

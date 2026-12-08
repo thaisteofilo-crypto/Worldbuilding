@@ -1,0 +1,150 @@
+{
+  "390": {
+    "tipos": {
+      "h1": {
+        "size": "40.0006px",
+        "weight": "300",
+        "family": "interTight",
+        "left": 12,
+        "tt": "none"
+      },
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "size": "15.0001px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 18,
+          "tt": "none"
+        },
+        {
+          "t": "Personagens",
+          "size": "15.0001px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 18,
+          "tt": "none"
+        },
+        {
+          "t": "Livro",
+          "size": "15.0001px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 18,
+          "tt": "none"
+        },
+        {
+          "t": "As 13 regras",
+          "size": "15.0001px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 12,
+          "tt": "none"
+        }
+      ],
+      "h3card": {
+        "size": "20px",
+        "weight": "400",
+        "family": "hanken",
+        "left": 18,
+        "tt": "none"
+      },
+      "rotulo": {
+        "size": "12.0001px",
+        "weight": "700",
+        "family": "hanken",
+        "left": 18,
+        "tt": "uppercase"
+      }
+    },
+    "nCards": 34,
+    "hrefsDuplicados": [],
+    "digitosOuExcesso": [],
+    "lineClamp": [],
+    "botoesEmCards": 0
+  },
+  "1440": {
+    "tipos": {
+      "h1": {
+        "size": "64px",
+        "weight": "300",
+        "family": "interTight",
+        "left": 374,
+        "tt": "none"
+      },
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "size": "15.9997px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 20,
+          "tt": "none"
+        },
+        {
+          "t": "Personagens",
+          "size": "15.9997px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 20,
+          "tt": "none"
+        },
+        {
+          "t": "Livro",
+          "size": "15.9997px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 20,
+          "tt": "none"
+        },
+        {
+          "t": "As 13 regras",
+          "size": "15.9997px",
+          "weight": "700",
+          "family": "hanken",
+          "left": 374,
+          "tt": "none"
+        }
+      ],
+      "h3card": {
+        "size": "24px",
+        "weight": "400",
+        "family": "hanken",
+        "left": 20,
+        "tt": "none"
+      },
+      "rotulo": {
+        "size": "12.9997px",
+        "weight": "700",
+        "family": "hanken",
+        "left": 20,
+        "tt": "uppercase"
+      }
+    },
+    "nCards": 34,
+    "hrefsDuplicados": [],
+    "digitosOuExcesso": [],
+    "lineClamp": [],
+    "botoesEmCards": 0
+  },
+  "data": "2026-12-07T19:01:21.601Z",
+  "rodada": "R8-revisao-r4",
+  "sumario1440": [
+    {
+      "t": "Partes da Bíblia",
+      "href": "#partes-da-biblia"
+    },
+    {
+      "t": "Personagens",
+      "href": "#personagens"
+    },
+    {
+      "t": "Livro",
+      "href": "#livro"
+    },
+    {
+      "t": "As 13 regras",
+      "href": "#as-13-regras"
+    }
+  ]
+}

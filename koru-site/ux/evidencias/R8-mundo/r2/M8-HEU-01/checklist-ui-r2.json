@@ -1,0 +1,13 @@
+{"data":"2026-12-07","rodada":"R8-revisao-r2","revisor":"lente UI",
+"heuristicas":{
+"H1 visibilidade do estado":{"ok":false,"evidencia":"M8-HIE-01/sumario-390.png e sumario-1440.png: com a página no topo, o sumário marca 'As 13 regras' como atual"},
+"H2 correspondência com o mundo":{"ok":true,"evidencia":"rótulos PARTE NN, GLOSSÁRIO, CAPÍTULO NN, grupos de conto"},
+"H3 controle e liberdade":{"ok":true,"evidencia":"setas desabilitam nas pontas, Home/End, voltar do navegador"},
+"H4 consistência":{"ok":false,"evidencia":"card idêntico ao da home (coleta.json), mas o epílogo tem rótulo 'FIM DO LIVRO' na /mundo e 'EPÍLOGO' na home"},
+"H5 prevenção de erro":{"ok":true,"evidencia":"0 card de capítulo não publicado, 34/34 hrefs 200"},
+"H6 reconhecer em vez de lembrar":{"ok":true,"evidencia":"nome e rótulo sempre visíveis, sem line-clamp"},
+"H7 flexibilidade":{"ok":true,"evidencia":"busca no topo, sumário, teclado End"},
+"H8 estética minimalista":{"ok":false,"evidencia":"M8-HIE-01/viewport1-1440.png: barra flutuante Aa/Sumário cobre nome e rótulo dos cards 2 e 3 no 1º viewport (complemento.json: sobreposicoes)"},
+"H9 recuperação de erro":{"ok":null,"evidencia":"busca 'Nada encontrado' via BUS-01 e2e (passou); heu02-vazio e manutencao pulados: exigem servidor com KORU_MOCK_MUNDO_VAZIO/manutenção"},
+"H10 ajuda":{"ok":true,"evidencia":"lede de 1 frase e 'Comece aqui'"}},
+"aprovadas":"7 de 10 (1 sem verificação)"}

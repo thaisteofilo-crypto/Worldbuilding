@@ -1,7 +1,7 @@
 "use client"
 
 /*
- * "Conversar com a história": o chat em todas as telas do leitor.
+ * "Conversar com a história": o círculo flutuante das páginas de leitura.
  * Montado uma vez em app/(viewer)/layout.tsx, ao lado do AudioTardio, para
  * a conversa sobreviver à navegação (e ao recarregar, via sessionStorage).
  *
@@ -9,9 +9,11 @@
  * O ChatLeitura (Sheet do Radix + streaming) baixa na intenção (apontar,
  * focar, tocar) e o clique abre o painel assim que ele chega.
  *
- * Na leitura (/livro, /contos, /biblia e /mundo) a caixa de controles já tem
- * "Conversar sobre este texto" (R6, CTL-01): o flutuante some. Exatamente um
- * ponto de entrada em cada tela pública.
+ * Só aparece nas páginas de leitura (/biblia, /contos, /livro, /mundo e
+ * /personagens). Dez/26, pedido da autora: "o flutuante é pra ela ter
+ * quando tiver lendo a bíblia, os contos, para conversar sem sair do texto".
+ * Na home (o campo da hero leva a /conversar), em /conversar e no resto do
+ * site ele não aparece.
  *
  * O círculo se arrasta para qualquer ponto da tela (use-arrastar.ts); um
  * toque que anda menos de 6px continua abrindo. "Voltar ao canto", dentro
@@ -40,8 +42,8 @@ type Chat = typeof ChatLeituraTipo
 
 const ROTULO = "Conversar com a história"
 const CHAVE = "koru-chat-global"
-// R6 (CTL-01): /mundo também é leitura, com a mesma caixa de controles (conversa no "Aa").
-const ROTA_DE_LEITURA = /^\/(livro\/|contos\/|biblia\/|mundo(\/|$))/
+// Páginas de leitura: as únicas onde o círculo aparece.
+const ROTA_DE_LEITURA = /^\/(biblia|contos|livro|mundo|personagens)(\/|$)/
 
 /* O que o círculo não pode cobrir (o conjunto da medição de sobreposição, mais o <summary> das fichas). */
 const CONTEUDO =
@@ -70,13 +72,16 @@ export function ChatGlobal() {
   const pathname = usePathname()
   const [Chat, setChat] = React.useState<Chat | null>(null)
   const [pedido, setPedido] = React.useState(false)
+  // O painel em si (o Sheet do ChatLeitura) está aberto? Fechar não desmonta o Chat.
+  const [painelAberto, setPainelAberto] = React.useState(false)
   const { ref: refPilha, ...arrasto } = useArrastar<HTMLDivElement>("gatilho")
   const preparar = React.useCallback(() => {
     void carregar().then((c) => setChat(() => c))
   }, [])
 
-  const oculto = !!pathname?.startsWith("/admin") || ROTA_DE_LEITURA.test(pathname ?? "")
-  const aberto = Boolean(Chat && pedido)
+  const oculto = !ROTA_DE_LEITURA.test(pathname ?? "")
+  const montado = Boolean(Chat && pedido)
+  const aberto = montado && painelAberto
   const arrastado = Boolean(arrasto.pos)
 
   // RESP-01, UI-01: sai de cena enquanto cobriria o conteúdo da página.
@@ -111,7 +116,7 @@ export function ChatGlobal() {
     }
   }, [oculto, aberto, arrastado, pathname, refPilha])
 
-  // Ao sumir (entrou na leitura), volta ao gatilho leve: na volta o painel
+  // Ao sumir (saiu da leitura), volta ao gatilho leve: na volta o painel
   // não reabre sozinho. A conversa fica no sessionStorage.
   if (oculto && pedido) setPedido(false)
   if (oculto) return null
@@ -128,7 +133,7 @@ export function ChatGlobal() {
       // Sobe acima da pilha "Sumário"/"Ouvir" onde ela existe (/mundo, < 1024px).
       className={cn(styles.pilha, arrasto.arrastando && "cursor-grabbing select-none")}
     >
-      {aberto && Chat ? (
+      {montado && Chat ? (
         <Chat
           gatilho="flutuante"
           sugestoes={sugestoesPara(pathname)}
@@ -136,6 +141,7 @@ export function ChatGlobal() {
           gatilhoMovido={!!arrasto.pos}
           aoVoltarAoCanto={arrasto.resetar}
           abertoInicial
+          aoMudarAberto={setPainelAberto}
         />
       ) : (
         <FloatingButton
@@ -150,6 +156,7 @@ export function ChatGlobal() {
           onClick={() => {
             preparar()
             setPedido(true)
+            setPainelAberto(true)
           }}
         >
           <ChatCircleTextIcon aria-hidden="true" />

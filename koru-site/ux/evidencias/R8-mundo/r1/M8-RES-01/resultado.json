@@ -1,0 +1,222 @@
+{
+  "data": "2026-12-07T14:40:30.516Z",
+  "rodada": 1,
+  "ok": true,
+  "larguras": {
+    "320": {
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "bodyScrollWidth": 320,
+      "scrollXDepois": 0,
+      "trilhos": [
+        {
+          "sel": "#biblia",
+          "n": 12,
+          "ulScrollWidth": 2436,
+          "ulClientWidth": 320,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-personagens",
+          "n": 9,
+          "ulScrollWidth": 1845,
+          "ulClientWidth": 320,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-livro",
+          "n": 13,
+          "ulScrollWidth": 2633,
+          "ulClientWidth": 320,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        }
+      ],
+      "foraDaBorda": [],
+      "foraDaBordaN": 0
+    },
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "scrollXDepois": 0,
+      "trilhos": [
+        {
+          "sel": "#biblia",
+          "n": 12,
+          "ulScrollWidth": 3092,
+          "ulClientWidth": 390,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-personagens",
+          "n": 9,
+          "ulScrollWidth": 2336,
+          "ulClientWidth": 390,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-livro",
+          "n": 13,
+          "ulScrollWidth": 3343,
+          "ulClientWidth": 390,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        }
+      ],
+      "foraDaBorda": [],
+      "foraDaBordaN": 0
+    },
+    "768": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "bodyScrollWidth": 768,
+      "scrollXDepois": 0,
+      "trilhos": [
+        {
+          "sel": "#biblia",
+          "n": 12,
+          "ulScrollWidth": 2856,
+          "ulClientWidth": 768,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-personagens",
+          "n": 9,
+          "ulScrollWidth": 2160,
+          "ulClientWidth": 768,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-livro",
+          "n": 13,
+          "ulScrollWidth": 3088,
+          "ulClientWidth": 768,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        }
+      ],
+      "foraDaBorda": [],
+      "foraDaBordaN": 0
+    },
+    "1024": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "scrollXDepois": 0,
+      "trilhos": [
+        {
+          "sel": "#biblia",
+          "n": 12,
+          "ulScrollWidth": 3012,
+          "ulClientWidth": 1024,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-personagens",
+          "n": 9,
+          "ulScrollWidth": 2267,
+          "ulClientWidth": 1024,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-livro",
+          "n": 13,
+          "ulScrollWidth": 3261,
+          "ulClientWidth": 1024,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        }
+      ],
+      "foraDaBorda": [],
+      "foraDaBordaN": 0
+    },
+    "1440": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "scrollXDepois": 0,
+      "trilhos": [
+        {
+          "sel": "#biblia",
+          "n": 12,
+          "ulScrollWidth": 4260,
+          "ulClientWidth": 1440,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-personagens",
+          "n": 9,
+          "ulScrollWidth": 3203,
+          "ulClientWidth": 1440,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        },
+        {
+          "sel": "#bloco-livro",
+          "n": 13,
+          "ulScrollWidth": 4613,
+          "ulClientWidth": 1440,
+          "overflowX": "auto",
+          "sobreposCards": [],
+          "sobreposCab": [],
+          "cabSobreUl": [],
+          "cortados": []
+        }
+      ],
+      "foraDaBorda": [],
+      "foraDaBordaN": 0
+    }
+  }
+}

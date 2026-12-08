@@ -1,0 +1,44 @@
+[
+  {
+    "texto": "/contos/amara",
+    "tCorpo": 2273,
+    "tClique": 3387,
+    "hidratadoNoClique": false,
+    "tHidratado": 11450,
+    "antes": {
+      "oculto": false,
+      "caixaOculta": false
+    },
+    "abriu": false,
+    "dialogos": 0,
+    "tFim": 11450
+  },
+  {
+    "texto": "/contos/temi",
+    "tCorpo": 1697,
+    "tClique": 2808,
+    "hidratadoNoClique": true,
+    "tHidratado": 2964,
+    "antes": {
+      "oculto": false,
+      "caixaOculta": false
+    },
+    "abriu": true,
+    "dialogos": 1,
+    "tFim": 2964
+  },
+  {
+    "texto": "/livro/01",
+    "tCorpo": 1971,
+    "tClique": 2992,
+    "hidratadoNoClique": true,
+    "tHidratado": 3130,
+    "antes": {
+      "oculto": false,
+      "caixaOculta": false
+    },
+    "abriu": true,
+    "dialogos": 1,
+    "tFim": 3130
+  }
+]

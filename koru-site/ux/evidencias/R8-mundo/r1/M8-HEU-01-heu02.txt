@@ -1,0 +1,16 @@
+
+Running 12 tests using 8 workers
+
+[1/12] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+[2/12] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+[3/12] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+[4/12] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+[5/12] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[6/12] [chromium-390] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+[7/12] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+[8/12] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+[9/12] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+[10/12] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+[11/12] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[12/12] [chromium-1440] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+  12 skipped

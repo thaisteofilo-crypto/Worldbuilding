@@ -1,0 +1,42 @@
+    [chromium-1440] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:142:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:72:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:73:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:25:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:47:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra 
+    [chromium-390] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+    [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:114:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:142:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:72:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 

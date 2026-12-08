@@ -319,14 +319,15 @@ test.describe("Leitora", () => {
     // Sem simulação: no dev offline o mundo guarda a pergunta e oferece
     // "Tentar de novo"; com a IA ligada, a resposta chega e o aviso de
     // moderação aparece. Os dois fecham a tarefa em 2 toques.
-    await page.goto("/perguntas-ao-mundo", { timeout: NAVEGACAO_DEV_MS })
+    await page.goto("/conversar", { timeout: NAVEGACAO_DEV_MS })
     await medir(page, 13, "perguntar ao mundo", { mobile: 2, desktop: 2 }, async (t) => {
-      const campo = page.getByLabel("Pergunte ao mundo")
+      const campo = page.getByLabel("Sua pergunta sobre Korú")
       await t.tocar(campo)
       await campo.fill("O que é o Bomi Veh?")
-      await t.tocar(page.getByRole("button", { name: "Enviar" }))
+      await t.tocar(page.getByRole("button", { name: "Enviar pergunta" }))
     })
-    await expect(page.getByText(/sua pergunta fic(a|ou) guardada/i)).toBeVisible({ timeout: 20_000 })
+    // /conversar: com IA, a resposta aparece; offline, vem o aviso de silêncio com "Tentar de novo".
+    await expect(page.getByText(/sua pergunta continua no campo/i).or(page.getByRole("paragraph").filter({ hasText: /Bomi Veh (é|se|sustenta)/ })).first()).toBeVisible({ timeout: 30_000 })
   })
 
   test("14 · galeria (N/A: removida por decisão da autora)", async ({ request }) => {

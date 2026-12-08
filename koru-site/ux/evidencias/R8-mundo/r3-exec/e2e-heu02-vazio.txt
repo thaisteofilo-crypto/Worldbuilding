@@ -1,0 +1,6 @@
+
+Running 2 tests using 2 workers
+
+[1/2] [chromium-1440] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+[2/2] [chromium-390] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+  2 passed (27.3s)

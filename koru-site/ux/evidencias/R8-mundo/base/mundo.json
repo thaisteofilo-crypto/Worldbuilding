@@ -1,0 +1,1460 @@
+{
+  "data": "2026-12-07T14:07:16.185Z",
+  "larguras": {
+    "320": {
+      "scrollHeight": 5300,
+      "telas": 6.28,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": "biblia",
+          "label": "partes-da-biblia",
+          "y": 349,
+          "h": 1743
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 2188,
+          "h": 2031
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 4315,
+          "h": 387
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 4798,
+          "h": 319
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 349,
+          "telas": 0.41
+        },
+        {
+          "t": "As 13 regras",
+          "y": 2188,
+          "telas": 2.59
+        },
+        {
+          "t": "Personagens",
+          "y": 4315,
+          "telas": 5.11
+        }
+      ],
+      "paradasTab": 40,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Introdução · A Língua de Korú",
+          "href": "/biblia/parte-00"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Física · A Natureza do Akwu",
+          "href": "/biblia/parte-01"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Geografia · Ikwe e seus Lugares",
+          "href": "/biblia/parte-02"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Ecossistema · O Ciclo da Memória",
+          "href": "/biblia/parte-03"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Criaturas · Os Seres de Korú",
+          "href": "/biblia/parte-04"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Personagens · Quem Habita",
+          "href": "/biblia/parte-05"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Regras · Os 13 Acordos",
+          "href": "/biblia/parte-06"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Cultura · Como se Vive",
+          "href": "/biblia/parte-07"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Linha do Tempo · As Seis Eras",
+          "href": "/biblia/parte-08"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Korú",
+          "href": "/biblia/glossario-de-koru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Lugares",
+          "href": "/biblia/glossario-de-lugares"
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Amara",
+          "href": "/personagens/amara"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Beku",
+          "href": "/personagens/beku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Obaru",
+          "href": "/personagens/obaru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kemdi",
+          "href": "/personagens/kemdi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temi",
+          "href": "/personagens/temi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temiku",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Oruku",
+          "href": "/personagens/oruku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Orike",
+          "href": "/personagens/orike"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kairo",
+          "href": "/personagens/kairo"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "390": {
+      "scrollHeight": 5062,
+      "telas": 6,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": "biblia",
+          "label": "partes-da-biblia",
+          "y": 321,
+          "h": 1743
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 2160,
+          "h": 1842
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 4098,
+          "h": 387
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 4581,
+          "h": 319
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 321,
+          "telas": 0.38
+        },
+        {
+          "t": "As 13 regras",
+          "y": 2160,
+          "telas": 2.56
+        },
+        {
+          "t": "Personagens",
+          "y": 4098,
+          "telas": 4.86
+        }
+      ],
+      "paradasTab": 40,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Introdução · A Língua de Korú",
+          "href": "/biblia/parte-00"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Física · A Natureza do Akwu",
+          "href": "/biblia/parte-01"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Geografia · Ikwe e seus Lugares",
+          "href": "/biblia/parte-02"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Ecossistema · O Ciclo da Memória",
+          "href": "/biblia/parte-03"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Criaturas · Os Seres de Korú",
+          "href": "/biblia/parte-04"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Personagens · Quem Habita",
+          "href": "/biblia/parte-05"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Regras · Os 13 Acordos",
+          "href": "/biblia/parte-06"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Cultura · Como se Vive",
+          "href": "/biblia/parte-07"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Linha do Tempo · As Seis Eras",
+          "href": "/biblia/parte-08"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Korú",
+          "href": "/biblia/glossario-de-koru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Lugares",
+          "href": "/biblia/glossario-de-lugares"
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Amara",
+          "href": "/personagens/amara"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Beku",
+          "href": "/personagens/beku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Obaru",
+          "href": "/personagens/obaru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kemdi",
+          "href": "/personagens/kemdi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temi",
+          "href": "/personagens/temi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temiku",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Oruku",
+          "href": "/personagens/oruku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Orike",
+          "href": "/personagens/orike"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kairo",
+          "href": "/personagens/kairo"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "768": {
+      "scrollHeight": 3831,
+      "telas": 4.26,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": "biblia",
+          "label": "partes-da-biblia",
+          "y": 310,
+          "h": 1202
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1608,
+          "h": 1316
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 3020,
+          "h": 283
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3400,
+          "h": 321
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 310,
+          "telas": 0.34
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1608,
+          "telas": 1.79
+        },
+        {
+          "t": "Personagens",
+          "y": 3020,
+          "telas": 3.36
+        }
+      ],
+      "paradasTab": 40,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Introdução · A Língua de Korú",
+          "href": "/biblia/parte-00"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Física · A Natureza do Akwu",
+          "href": "/biblia/parte-01"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Geografia · Ikwe e seus Lugares",
+          "href": "/biblia/parte-02"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Ecossistema · O Ciclo da Memória",
+          "href": "/biblia/parte-03"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Criaturas · Os Seres de Korú",
+          "href": "/biblia/parte-04"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Personagens · Quem Habita",
+          "href": "/biblia/parte-05"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Regras · Os 13 Acordos",
+          "href": "/biblia/parte-06"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Cultura · Como se Vive",
+          "href": "/biblia/parte-07"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Linha do Tempo · As Seis Eras",
+          "href": "/biblia/parte-08"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Korú",
+          "href": "/biblia/glossario-de-koru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Lugares",
+          "href": "/biblia/glossario-de-lugares"
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Amara",
+          "href": "/personagens/amara"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Beku",
+          "href": "/personagens/beku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Obaru",
+          "href": "/personagens/obaru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kemdi",
+          "href": "/personagens/kemdi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temi",
+          "href": "/personagens/temi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temiku",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Oruku",
+          "href": "/personagens/oruku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Orike",
+          "href": "/personagens/orike"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kairo",
+          "href": "/personagens/kairo"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "1024": {
+      "scrollHeight": 4152,
+      "telas": 4.61,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": "biblia",
+          "label": "partes-da-biblia",
+          "y": 389,
+          "h": 1213
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1730,
+          "h": 1363
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 3221,
+          "h": 321
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3670,
+          "h": 370
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 389,
+          "telas": 0.43
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1730,
+          "telas": 1.92
+        },
+        {
+          "t": "Personagens",
+          "y": 3221,
+          "telas": 3.58
+        }
+      ],
+      "paradasTab": 40,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Introdução · A Língua de Korú",
+          "href": "/biblia/parte-00"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Física · A Natureza do Akwu",
+          "href": "/biblia/parte-01"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Geografia · Ikwe e seus Lugares",
+          "href": "/biblia/parte-02"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Ecossistema · O Ciclo da Memória",
+          "href": "/biblia/parte-03"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Criaturas · Os Seres de Korú",
+          "href": "/biblia/parte-04"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Personagens · Quem Habita",
+          "href": "/biblia/parte-05"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Regras · Os 13 Acordos",
+          "href": "/biblia/parte-06"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Cultura · Como se Vive",
+          "href": "/biblia/parte-07"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Linha do Tempo · As Seis Eras",
+          "href": "/biblia/parte-08"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Korú",
+          "href": "/biblia/glossario-de-koru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Lugares",
+          "href": "/biblia/glossario-de-lugares"
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Amara",
+          "href": "/personagens/amara"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Beku",
+          "href": "/personagens/beku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Obaru",
+          "href": "/personagens/obaru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kemdi",
+          "href": "/personagens/kemdi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temi",
+          "href": "/personagens/temi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temiku",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Oruku",
+          "href": "/personagens/oruku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Orike",
+          "href": "/personagens/orike"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kairo",
+          "href": "/personagens/kairo"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "1440": {
+      "scrollHeight": 4197,
+      "telas": 4.66,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": "biblia",
+          "label": "partes-da-biblia",
+          "y": 407,
+          "h": 1245
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1780,
+          "h": 1345
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 3253,
+          "h": 330
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3711,
+          "h": 373
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 407,
+          "telas": 0.45
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1780,
+          "telas": 1.98
+        },
+        {
+          "t": "Personagens",
+          "y": 3253,
+          "telas": 3.61
+        }
+      ],
+      "paradasTab": 40,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Introdução · A Língua de Korú",
+          "href": "/biblia/parte-00"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Física · A Natureza do Akwu",
+          "href": "/biblia/parte-01"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Geografia · Ikwe e seus Lugares",
+          "href": "/biblia/parte-02"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Ecossistema · O Ciclo da Memória",
+          "href": "/biblia/parte-03"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Criaturas · Os Seres de Korú",
+          "href": "/biblia/parte-04"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Personagens · Quem Habita",
+          "href": "/biblia/parte-05"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Regras · Os 13 Acordos",
+          "href": "/biblia/parte-06"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Cultura · Como se Vive",
+          "href": "/biblia/parte-07"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Linha do Tempo · As Seis Eras",
+          "href": "/biblia/parte-08"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Korú",
+          "href": "/biblia/glossario-de-koru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Glossário de Lugares",
+          "href": "/biblia/glossario-de-lugares"
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Amara",
+          "href": "/personagens/amara"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Beku",
+          "href": "/personagens/beku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Obaru",
+          "href": "/personagens/obaru"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kemdi",
+          "href": "/personagens/kemdi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temi",
+          "href": "/personagens/temi"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Temiku",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Oruku",
+          "href": "/personagens/oruku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Orike",
+          "href": "/personagens/orike"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Kairo",
+          "href": "/personagens/kairo"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    }
+  }
+}

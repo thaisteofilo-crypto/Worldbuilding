@@ -1,0 +1,9 @@
+[chromium-1440] › tests\e2e\home\home.spec.ts › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px
+[chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS
+[chromium-1440] › tests\e2e\mundo\mun02-fichas.spec.ts › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem
+[chromium-1440] › tests\e2e\mundo\mundo.spec.ts › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede
+[chromium-1440] › tests\e2e\mundo\mundo.spec.ts › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+[chromium-1440] › tests\e2e\mundo\mundo.spec.ts › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela
+[chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque
+[chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária
+[chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária

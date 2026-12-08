@@ -1,0 +1,94 @@
+
+Running 22 tests using 1 worker
+
+  ✓   1 [chromium-390] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px (44.1s)
+  ✓   2 [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:268:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS (33.2s)
+  ✘   3 [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem (7.9s)
+  ✓   4 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (12.0s)
+  ✘   5 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:114:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede (9.2s)
+  ✓   6 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:131:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque (10.9s)
+  ✓   7 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:168:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela (17.6s)
+  ✓   8 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (12.8s)
+  ✓   9 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (28.0s)
+  ✓  10 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (32.4s)
+  ✓  11 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (15.9s)
+  ✓  12 [chromium-1440] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px (59.7s)
+  ✓  13 [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:268:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS (18.7s)
+  ✓  14 [chromium-1440] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem (41.1s)
+  ✓  15 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (12.2s)
+  ✓  16 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:114:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede (47.8s)
+  ✓  17 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:131:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque (9.4s)
+  ✓  18 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:168:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela (19.9s)
+  ✓  19 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (11.6s)
+  ✓  20 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (22.0s)
+  ✓  21 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (27.9s)
+  ✓  22 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (9.7s)
+
+
+  1) [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+
+    Error: temiku
+
+    expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 4
+    Received:    7
+
+       95 |     if (slug === "oruku") expect(m.imgs, slug).toBe(0)
+       96 |     if (mobile) {
+    >  97 |       expect(m.blocos_primeira_dobra, slug).toBeLessThanOrEqual(4)
+          |                                             ^
+       98 |       if (m.topo_primeiro_details !== null) expect(m.topo_primeiro_details, slug).toBeGreaterThanOrEqual(m.altura_tela)
+       99 |     }
+      100 |   }
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mun02-fichas.spec.ts:97:45
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-r4rev-bp2\e2e-mundo-mun02-fichas-MUN-d2265--proibidos-Oruku-sem-imagem-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-r4rev-bp2\e2e-mundo-mun02-fichas-MUN-d2265--proibidos-Oruku-sem-imagem-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-r4rev-bp2\e2e-mundo-mun02-fichas-MUN-d2265--proibidos-Oruku-sem-imagem-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-r4rev-bp2\e2e-mundo-mun02-fichas-MUN-d2265--proibidos-Oruku-sem-imagem-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:114:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 844
+    Received:    758.515625
+
+      124 |       if (ehMobile(page)) {
+      125 |         const topoDetalhes = await ficha.locator("details").first().evaluate((d) => d.getBoundingClientRect().top)
+    > 126 |         expect(topoDetalhes).toBeGreaterThanOrEqual(await page.evaluate(() => innerHeight))
+          |                              ^
+      127 |       }
+      128 |     }
+      129 |   })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:126:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-r4rev-bp2\e2e-mundo-mundo-MUN-02-·-f-77152-ados-vocabulário-quadrúpede-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-r4rev-bp2\e2e-mundo-mundo-MUN-02-·-f-77152-ados-vocabulário-quadrúpede-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-r4rev-bp2\e2e-mundo-mundo-MUN-02-·-f-77152-ados-vocabulário-quadrúpede-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-r4rev-bp2\e2e-mundo-mundo-MUN-02-·-f-77152-ados-vocabulário-quadrúpede-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:114:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+  20 passed (8.5m)
+exit 1

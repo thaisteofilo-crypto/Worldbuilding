@@ -1,0 +1,1039 @@
+{
+  "390": {
+    "dup": [],
+    "heads": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "pulos": 0,
+    "trilhos": [
+      {
+        "id": "partes-da-biblia",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Partes da Bíblia",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 12,
+        "liNaoLi": 0,
+        "h3": 12,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "personagens",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Personagens",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 9,
+        "liNaoLi": 0,
+        "h3": 9,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "livro",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Livro",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 13,
+        "liNaoLi": 0,
+        "h3": 13,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "listasAX": [
+      {
+        "n": 12
+      },
+      {
+        "n": 9
+      },
+      {
+        "n": 13
+      },
+      {
+        "n": 13
+      }
+    ],
+    "listaCont": [
+      {
+        "id": "partes-da-biblia",
+        "listaRole": true,
+        "listitems": 12,
+        "li": 12
+      },
+      {
+        "id": "personagens",
+        "listaRole": true,
+        "listitems": 9,
+        "li": 9
+      },
+      {
+        "id": "livro",
+        "listaRole": true,
+        "listitems": 13,
+        "li": 13
+      }
+    ],
+    "links": [
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Manifesto",
+        "nome": "Manifesto Comece aqui",
+        "len": 21,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Introdução · A Língua de Korú",
+        "nome": "Introdução · A Língua de Korú Parte 00",
+        "len": 38,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Física · A Natureza do Akwu",
+        "nome": "Física · A Natureza do Akwu Parte 01",
+        "len": 36,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Geografia · Ikwe e seus Lugares",
+        "nome": "Geografia · Ikwe e seus Lugares Parte 02",
+        "len": 40,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Ecossistema · O Ciclo da Memória",
+        "nome": "Ecossistema · O Ciclo da Memória Parte 03",
+        "len": 41,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Criaturas · Os Seres de Korú",
+        "nome": "Criaturas · Os Seres de Korú Parte 04",
+        "len": 37,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Personagens · Quem Habita",
+        "nome": "Personagens · Quem Habita Parte 05",
+        "len": 34,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Regras · Os Acordos",
+        "nome": "Regras · Os Acordos Parte 06",
+        "len": 28,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Cultura · Como se Vive",
+        "nome": "Cultura · Como se Vive Parte 07",
+        "len": 31,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Linha do Tempo · As Seis Eras",
+        "nome": "Linha do Tempo · As Seis Eras Parte 08",
+        "len": 38,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Glossário de Korú",
+        "nome": "Glossário de Korú Glossário",
+        "len": 27,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Glossário de Lugares",
+        "nome": "Glossário de Lugares Glossário",
+        "len": 30,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Temiku",
+        "nome": "Temiku Contos de origem",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Amara",
+        "nome": "Amara Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Oruku",
+        "nome": "Oruku Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Kemdi",
+        "nome": "Kemdi Contos de contexto",
+        "len": 24,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Beku",
+        "nome": "Beku Contos de contexto",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Obaru",
+        "nome": "Obaru Contos de contexto",
+        "len": 24,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Orike",
+        "nome": "Orike Conto especial",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Kairo",
+        "nome": "Kairo Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Temi",
+        "nome": "Temi Contos de contexto",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que ela é",
+        "nome": "O que ela é Capítulo 01",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Manhãs",
+        "nome": "Manhãs Capítulo 02",
+        "len": 18,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A cidade",
+        "nome": "A cidade Capítulo 03",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A mentira silenciosa",
+        "nome": "A mentira silenciosa Capítulo 04",
+        "len": 32,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Entre o lilás e o cinza",
+        "nome": "Entre o lilás e o cinza Capítulo 05",
+        "len": 35,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que a floresta guarda",
+        "nome": "O que a floresta guarda Capítulo 06",
+        "len": 35,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O projeto do fim do luto",
+        "nome": "O projeto do fim do luto Capítulo 07",
+        "len": 36,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A chuva",
+        "nome": "A chuva Capítulo 08",
+        "len": 19,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O limiar como morada",
+        "nome": "O limiar como morada Capítulo 09",
+        "len": 32,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A noite antes",
+        "nome": "A noite antes Capítulo 10",
+        "len": 25,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que ela paga",
+        "nome": "O que ela paga Capítulo 11",
+        "len": 26,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O retorno",
+        "nome": "O retorno Capítulo 12",
+        "len": 21,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Epílogo",
+        "nome": "Epílogo Fim do livro",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      }
+    ],
+    "linksFalhos": []
+  },
+  "1440": {
+    "dup": [],
+    "heads": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "pulos": 0,
+    "trilhos": [
+      {
+        "id": "partes-da-biblia",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Partes da Bíblia",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 12,
+        "liNaoLi": 0,
+        "h3": 12,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "personagens",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Personagens",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 9,
+        "liNaoLi": 0,
+        "h3": 9,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "livro",
+        "tag": "SECTION",
+        "alvoTag": "H2",
+        "alvoTexto": "Livro",
+        "alvoDentro": true,
+        "ulRoleAttr": null,
+        "listStyle": "none",
+        "li": 13,
+        "liNaoLi": 0,
+        "h3": 13,
+        "setas": [
+          {
+            "nome": "Anteriores",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          },
+          {
+            "nome": "Próximos",
+            "ocultaLeitor": true,
+            "tabindex": "-1"
+          }
+        ],
+        "imgs": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "listasAX": [
+      {
+        "n": 12
+      },
+      {
+        "n": 9
+      },
+      {
+        "n": 13
+      },
+      {
+        "n": 13
+      }
+    ],
+    "listaCont": [
+      {
+        "id": "partes-da-biblia",
+        "listaRole": true,
+        "listitems": 12,
+        "li": 12
+      },
+      {
+        "id": "personagens",
+        "listaRole": true,
+        "listitems": 9,
+        "li": 9
+      },
+      {
+        "id": "livro",
+        "listaRole": true,
+        "listitems": 13,
+        "li": 13
+      }
+    ],
+    "links": [
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Manifesto",
+        "nome": "Manifesto Comece aqui",
+        "len": 21,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Introdução · A Língua de Korú",
+        "nome": "Introdução · A Língua de Korú Parte 00",
+        "len": 38,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Física · A Natureza do Akwu",
+        "nome": "Física · A Natureza do Akwu Parte 01",
+        "len": 36,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Geografia · Ikwe e seus Lugares",
+        "nome": "Geografia · Ikwe e seus Lugares Parte 02",
+        "len": 40,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Ecossistema · O Ciclo da Memória",
+        "nome": "Ecossistema · O Ciclo da Memória Parte 03",
+        "len": 41,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Criaturas · Os Seres de Korú",
+        "nome": "Criaturas · Os Seres de Korú Parte 04",
+        "len": 37,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Personagens · Quem Habita",
+        "nome": "Personagens · Quem Habita Parte 05",
+        "len": 34,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Regras · Os Acordos",
+        "nome": "Regras · Os Acordos Parte 06",
+        "len": 28,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Cultura · Como se Vive",
+        "nome": "Cultura · Como se Vive Parte 07",
+        "len": 31,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Linha do Tempo · As Seis Eras",
+        "nome": "Linha do Tempo · As Seis Eras Parte 08",
+        "len": 38,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Glossário de Korú",
+        "nome": "Glossário de Korú Glossário",
+        "len": 27,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "partes-da-biblia",
+        "h3": "Glossário de Lugares",
+        "nome": "Glossário de Lugares Glossário",
+        "len": 30,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Temiku",
+        "nome": "Temiku Contos de origem",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Amara",
+        "nome": "Amara Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Oruku",
+        "nome": "Oruku Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Kemdi",
+        "nome": "Kemdi Contos de contexto",
+        "len": 24,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Beku",
+        "nome": "Beku Contos de contexto",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Obaru",
+        "nome": "Obaru Contos de contexto",
+        "len": 24,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Orike",
+        "nome": "Orike Conto especial",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Kairo",
+        "nome": "Kairo Contos de origem",
+        "len": 22,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "personagens",
+        "h3": "Temi",
+        "nome": "Temi Contos de contexto",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que ela é",
+        "nome": "O que ela é Capítulo 01",
+        "len": 23,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Manhãs",
+        "nome": "Manhãs Capítulo 02",
+        "len": 18,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A cidade",
+        "nome": "A cidade Capítulo 03",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A mentira silenciosa",
+        "nome": "A mentira silenciosa Capítulo 04",
+        "len": 32,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Entre o lilás e o cinza",
+        "nome": "Entre o lilás e o cinza Capítulo 05",
+        "len": 35,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que a floresta guarda",
+        "nome": "O que a floresta guarda Capítulo 06",
+        "len": 35,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O projeto do fim do luto",
+        "nome": "O projeto do fim do luto Capítulo 07",
+        "len": 36,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A chuva",
+        "nome": "A chuva Capítulo 08",
+        "len": 19,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O limiar como morada",
+        "nome": "O limiar como morada Capítulo 09",
+        "len": 32,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "A noite antes",
+        "nome": "A noite antes Capítulo 10",
+        "len": 25,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O que ela paga",
+        "nome": "O que ela paga Capítulo 11",
+        "len": 26,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "O retorno",
+        "nome": "O retorno Capítulo 12",
+        "len": 21,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      },
+      {
+        "trilho": "livro",
+        "h3": "Epílogo",
+        "nome": "Epílogo Fim do livro",
+        "len": 20,
+        "comeca": true,
+        "repete": false,
+        "ok": true
+      }
+    ],
+    "linksFalhos": []
+  },
+  "data": "2026-12-07T15:37:32.633Z",
+  "rodada": 2,
+  "revisor": "a11y_responsivo"
+}

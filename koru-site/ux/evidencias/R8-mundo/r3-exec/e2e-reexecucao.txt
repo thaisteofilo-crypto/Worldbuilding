@@ -1,0 +1,174 @@
+
+Running 36 tests using 2 workers
+
+[1/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha
+[2/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:108:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia
+[3/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:141:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista
+[4/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:167:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe
+[5/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor
+  1) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      257 |     const aprovado = proibidas.every((p) => p.status === 404 || p.status === 308) && italicos === 0 && comCurrent === rotas.length
+      258 |     gravar("NAV-01", { proibidas, ariaCurrent: { rotas: rotas.length, comCurrent, italicos, detalhes: correntes }, aprovado })
+    > 259 |     expect(aprovado).toBe(true)
+          |                      ^
+      260 |   })
+      261 | })
+      262 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:259:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[6/36] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:264:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS
+[7/36] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+[8/36] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+[9/36] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+[10/36] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:73:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra
+[11/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque
+[12/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra
+  2) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: page.waitForURL: Test timeout of 240000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      77 |       await link.click()
+      78 |       toques++
+    > 79 |       await page.waitForURL(/\/personagens\//)
+         |                  ^
+      80 |       await page.goBack()
+      81 |       await page.waitForURL(new RegExp(texto.replace(/\//g, "\\/")))
+      82 |       await page.waitForTimeout(900)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:79:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária
+[14/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:82:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques
+[15/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards
+[16/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque
+[17/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:168:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home
+[18/36] [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:202:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+[19/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha
+[20/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:108:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia
+[21/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:141:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista
+[22/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:167:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe
+[23/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor
+  3) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      257 |     const aprovado = proibidas.every((p) => p.status === 404 || p.status === 308) && italicos === 0 && comCurrent === rotas.length
+      258 |     gravar("NAV-01", { proibidas, ariaCurrent: { rotas: rotas.length, comCurrent, italicos, detalhes: correntes }, aprovado })
+    > 259 |     expect(aprovado).toBe(true)
+          |                      ^
+      260 |   })
+      261 | })
+      262 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:259:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-evidencias-mundo-9fc29-rent-em-cada-rota-do-leitor-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[24/36] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:264:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS
+[25/36] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+[26/36] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+[27/36] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+[28/36] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:73:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra
+[29/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque
+[30/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:52:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra
+[31/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:67:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária
+[32/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:82:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques
+[33/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:135:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards
+[34/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque
+[35/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:168:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home
+[36/36] [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:202:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  4) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.scrollIntoViewIfNeeded: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for locator('aside').first().locator('[data-slot="neste-conto"]').getByRole('link').first()
+
+
+      70 |       const painel = ehMobile(page) ? page.getByRole("dialog") : page.locator("aside").first()
+      71 |       const link = painel.locator('[data-slot="neste-conto"]').getByRole("link").first()
+    > 72 |       await link.scrollIntoViewIfNeeded()
+         |                  ^
+      73 |       const ficha = await link.getAttribute("href")
+      74 |       // Ponto de saída: onde o texto está no instante do toque (alcançar o
+      75 |       // link no painel lateral pode rolar a página no desktop).
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\evidencias-mundo.spec.ts:72:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-evidencias-mundo-3e67e-e-depois-de-voltar-da-ficha-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  4 failed
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:225:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+  2 skipped
+  30 passed (8.9m)

@@ -37,10 +37,19 @@ export function SkeletonLinhas({
 }
 
 /** Cabeçalho da leitura (CabecalhoLeitura): rótulo, h1 e subtítulo, na coluna e na grade do texto. */
-function CabecalhoLeituraEsqueleto({ subtitulo, className }: { subtitulo: readonly string[]; className?: string }) {
+function CabecalhoLeituraEsqueleto({
+  subtitulo,
+  className,
+  aEsquerda = false,
+}: {
+  subtitulo: readonly string[]
+  className?: string
+  /** /mundo: cabeçalho na margem esquerda do site, como o CabecalhoLeitura com `aEsquerda`. */
+  aEsquerda?: boolean
+}) {
   return (
-    <div className={GRADE_LEITURA}>
-      <div className={`${leitura.coluna} ${leitura.cabecalho}`}>
+    <div className={aEsquerda ? "site-container" : GRADE_LEITURA}>
+      <div className={`${leitura.coluna} ${leitura.cabecalho}${aEsquerda ? " ms-0!" : ""}`}>
         <SkeletonLinhas className={CLASSE_ROTULO} larguras={["5rem"]} />
         <SkeletonLinhas className={leitura.titulo} larguras={["min(6em, 80%)"]} />
         <SkeletonLinhas className={cn(leitura.subtitulo, className)} larguras={subtitulo} />
@@ -123,6 +132,7 @@ export function SkeletonMundo() {
   return (
     <SkeletonContainer aria-label="Carregando o Mundo" className="pb-24">
       <CabecalhoLeituraEsqueleto
+        aEsquerda
         subtitulo={["100%", "100%", "100%", "100%", "70%"]}
         className="lg:[&>i:nth-child(4)]:w-[60%] lg:[&>i:nth-child(5)]:hidden"
       />

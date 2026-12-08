@@ -55,12 +55,15 @@ export function GrafismoDoppler({
   ajuste = "conter",
   proporcao = 1,
   prioridade = false,
+  sizes,
   className,
 }: {
   chave: string
   ajuste?: "conter" | "cobrir"
   proporcao?: number | { base: number; lg: number }
   prioridade?: boolean
+  /** Largura exibida (atributo sizes), a mesma do Image do card (M8-PERF-01). */
+  sizes?: string
   className?: string
 }) {
   const base = typeof proporcao === "number" ? proporcao : proporcao.base
@@ -72,6 +75,7 @@ export function GrafismoDoppler({
         alt=""
         width={400}
         height={Math.round(400 / base)}
+        sizes={sizes}
         loading={prioridade ? "eager" : "lazy"}
         fetchPriority={prioridade && primeira ? "high" : undefined}
         decoding={prioridade && primeira ? undefined : "async"}

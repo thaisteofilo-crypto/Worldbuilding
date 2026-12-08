@@ -33,6 +33,12 @@ interface BuscaCampoProps {
   aoEscolher?: (href: string) => void
   /** Texto já digitado antes do campo montar (BuscaTardia). */
   inicial?: string
+  /**
+   * Compacto (R8, /mundo): o campo cabe no cabeçalho do bloco. O rótulo fica
+   * só para o leitor de tela e aparece como placeholder; os resultados abrem
+   * sobre a página, sem empurrar o cabeçalho.
+   */
+  compacto?: boolean
 }
 
 const MINIMO = 2
@@ -79,7 +85,7 @@ function gravarSessao(valor: string) {
 
 type Estado = "ocioso" | "buscando" | "pronto" | "erro"
 
-export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEscolher, inicial = "" }: BuscaCampoProps) {
+export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEscolher, inicial = "", compacto = false }: BuscaCampoProps) {
   const router = useRouter()
   const base = React.useId().replace(/:/g, "")
   const idCampo = `${base}-campo`
@@ -230,8 +236,8 @@ export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEs
           : ""
 
   return (
-    <div data-slot="busca-campo" className="w-full scroll-mt-[calc(var(--header-h)+12px)]">
-      <label htmlFor={idCampo} className="mb-2 block text-leitura-rotulo font-bold uppercase">
+    <div data-slot="busca-campo" className={cn("w-full scroll-mt-[calc(var(--header-h)+12px)]", compacto && "relative")}>
+      <label htmlFor={idCampo} className={compacto ? "sr-only" : "mb-2 block text-leitura-rotulo font-bold uppercase"}>
         {rotulo}
       </label>
       <div className="relative">
@@ -250,6 +256,7 @@ export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEs
           autoCapitalize="none"
           spellCheck={false}
           enterKeyHint="search"
+          placeholder={compacto ? rotulo : undefined}
           autoFocus={autoFocus}
           value={consulta}
           onChange={(e) => {
@@ -287,6 +294,7 @@ export function BuscaCampo({ rotulo = "Buscar no Korú", autoFocus = false, aoEs
         <div
           className={cn(
             "mt-3 overflow-hidden rounded-md border border-ink bg-paper text-ink",
+            compacto && "absolute top-full right-0 z-20 max-h-[60vh] w-full overflow-y-auto sm:w-96",
             !aberto && estado !== "buscando" && "hidden"
           )}
         >

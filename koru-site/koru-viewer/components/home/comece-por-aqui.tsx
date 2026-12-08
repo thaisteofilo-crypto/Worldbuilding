@@ -93,8 +93,9 @@ export function ComecePorAqui({
   oferta = null,
   ilustracao,
   ilustracaoDescrita = false,
+  abaixoDaBiblia,
   className,
-}: ComecePorAquiProps) {
+}: ComecePorAquiProps & { abaixoDaBiblia?: React.ReactNode }) {
   const livroAndamento = livro.noAr < livro.total
   return (
     <section aria-labelledby="comece-titulo" className={cn("w-full", className)}>
@@ -131,6 +132,13 @@ export function ComecePorAqui({
             {ilustracao}
           </div>
         </li>
+
+        {/* "Sua leitura" (Retomar) logo abaixo da Bíblia; some quando não há leitura salva (a faixa fica [hidden]). */}
+        {abaixoDaBiblia && (
+          <li data-slot="abaixo-da-biblia" className="list-none has-[>[data-slot=retomar][hidden]]:hidden lg:col-span-2 lg:row-start-3">
+            {abaixoDaBiblia}
+          </li>
+        )}
 
         {/* 2 · Contos: o passo seguinte */}
         <li

@@ -1,16 +1,16 @@
 {
   "id": "HEU-02",
   "projeto": "chromium-1440",
-  "base": "http://localhost:3340",
-  "em": "2026-10-29T01:31:46.925Z",
+  "base": "http://localhost:3210",
+  "em": "2026-12-07T19:25:50.613Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "tela": "/mundo",
   "estado": "carregando",
   "rscSegurado": "3000 ms",
   "spinners": 0,
   "skeletonMundoVisivel": false,
-  "conteudoJaVisivel": true,
-  "clsNaTroca": 0,
+  "conteudoJaVisivel": false,
+  "clsNaTroca": 0.012,
   "captura": "mundo-carregando-chromium-1440.png",
   "aprovado": true
 }

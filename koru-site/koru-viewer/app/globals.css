@@ -73,6 +73,7 @@
   --color-paper: #f6f0e4;     /* fundo do site */
   --color-ink: #2a2420;       /* tinta (texto) */
   --color-ink-soft: #2a2420;  /* superfícies escuras: menu, rodapé, toast */
+  --color-sobre-imagem: #fff;  /* texto sobre foto escura ("Korú" no banner da home) */
   --color-mist-50: #f0e8da;   /* hover de linha, FAQ aberto (papel → areia) */
   --color-mist-100: #eadfd0;  /* areia (jun): cartões, imagens, botão secundário, skeleton */
   --color-mist-200: #dccdb9;  /* fio suave, hover do secundário (areia escurecida) */
@@ -96,6 +97,9 @@
   --color-bomi: #d99c97;      /* dez: Bomi Veh vivo */
   --color-solido: #7d6058;    /* nov: Bomi Veh solidificado / Onkweri */
   --color-azulfrio: #9ec4ba;  /* jan: azul-frio (Amara, Temiku, rastro de Oruku) */
+  /* Conversa (campo da hero e painel do chat, dez/26): cartão claro sobre o
+     degradê lilás/azul-frio. Papel clareado, sem hex novo. Tinta sobre ele: 14:1. */
+  --color-cartao: color-mix(in oklab, var(--color-sobre-imagem) 72%, var(--color-paper));
 
   /* Série Doppler: os tokens dp-* saíram (emenda 2026-10-28 do 07). O
      grafismo usa só a forma do Doppler; a cor é o par da marca acima em
@@ -114,6 +118,11 @@
   --shadow-janela: 0 16px 48px -12px rgb(42 36 32 / 0.3);
   --shadow-campo: 0 6px 24px -6px rgb(42 36 32 / 0.22);
   --shadow-campo-foco: 0 6px 24px -6px rgb(42 36 32 / 0.22), inset 0 0 0 1px var(--color-ink);
+  /* Conversa: cartão de resposta e pílula de sugestão (leves), campo da hero
+     (elevado sobre a foto) e o brilho lilás/azul-frio do botão de enviar. */
+  --shadow-cartao: 0 1px 2px 0 rgb(42 36 32 / 0.06), 0 4px 14px -6px rgb(42 36 32 / 0.14);
+  --shadow-campo-hero: 0 2px 4px 0 rgb(42 36 32 / 0.08), 0 24px 48px -16px rgb(42 36 32 / 0.45);
+  --shadow-enviar: 0 4px 14px -4px color-mix(in oklab, var(--color-temu) 85%, transparent), 0 2px 8px -2px color-mix(in oklab, var(--color-azulfrio) 80%, transparent);
   /* Fio interno de 1px (IDV-01): marca o segmento escolhido e o campo
      inválido sem mudar o tamanho da caixa. */
   --shadow-marcado: inset 0 0 0 1px var(--color-ink);
@@ -892,6 +901,21 @@
   }
 }
 
+/* Texto claro sobre foto escura ("Korú" no banner da home, IDV-01). */
+/* Fundo do painel de conversa: degradê radial suave, lilás (Temu, Bomi Veh
+   vivo) no alto à esquerda e azul-frio (Temiku, rastro de Oruku) embaixo à
+   direita, sobre o papel. Os cartões claros por cima levam o texto (AA). */
+@utility fundo-conversa {
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(120% 65% at 8% 0%, color-mix(in oklab, var(--color-temu) 58%, transparent), transparent 72%),
+    radial-gradient(110% 70% at 100% 100%, color-mix(in oklab, var(--color-azulfrio) 68%, transparent), transparent 70%);
+}
+
+@utility sombra-sobre-imagem {
+  text-shadow: 0 1px 24px rgb(0 0 0 / 0.3);
+}
+
 /* ─── Sem barra de rolagem dentro da página (pedido da autora, 2026-12-04) ───
    Listas, menus, painéis, tabelas e trilhos continuam rolando (roda, toque,
    teclado e arraste), só sem a barra nativa do sistema. A rolagem da página
@@ -903,5 +927,88 @@
   }
   body *::-webkit-scrollbar {
     display: none;
+  }
+}
+
+/* Contorno em degradê que percorre o campo de conversa da hero (dez/26).
+   As luzes de Korú (Temu, azul-frio, Bomi Veh, Oru) girando em volta da
+   borda; o fundo do cartão fica por cima (padding-box). Com foco, a borda
+   engrossa e o giro acelera. Sem movimento para quem pede menos movimento. */
+@property --contorno-angulo {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.contorno-vivo {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--color-cartao), var(--color-cartao)) padding-box,
+    conic-gradient(
+      from var(--contorno-angulo),
+      var(--color-temu),
+      var(--color-azulfrio),
+      var(--color-bomi),
+      var(--color-oru),
+      var(--color-temu)
+    ) border-box;
+  animation: contorno-giro 6s linear infinite;
+  position: relative;
+}
+/* Glow: o mesmo degradê, desfocado e fraco, atrás do cartão. Fica atrás
+   (z-index -1); quem usa precisa de um pai com `isolate` para o glow não
+   sumir sob o fundo da seção. */
+.contorno-vivo::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  z-index: -1;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--contorno-angulo),
+    var(--color-temu),
+    var(--color-azulfrio),
+    var(--color-bomi),
+    var(--color-oru),
+    var(--color-temu)
+  );
+  --contorno-angulo: inherit;
+  filter: blur(14px);
+  opacity: 0.35;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.contorno-vivo:has(textarea:focus-visible) {
+  border-width: 3px;
+  animation-duration: 3s;
+}
+.contorno-vivo:has(textarea:focus-visible)::before {
+  opacity: 0.5;
+}
+@keyframes contorno-giro {
+  to {
+    --contorno-angulo: 360deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contorno-vivo {
+    animation: none;
+  }
+}
+
+/* Mascote de Korú (components/home/mascote-koru.tsx): balança devagar,
+   como quem respira. */
+.mascote-respira {
+  transform-origin: 50% 95%;
+  transform-box: fill-box;
+  animation: mascote-respira 4.5s ease-in-out infinite;
+}
+@keyframes mascote-respira {
+  50% {
+    transform: translateY(-4px) scale(1.015, 0.99);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascote-respira {
+    animation: none;
   }
 }

@@ -47,20 +47,22 @@ test.describe("MUN-03 · /mundo", () => {
   test("índice único, ≤ 36 focáveis no corpo, sem rolagem lateral", async ({ page }) => {
     await page.goto("/mundo")
     await expect(page.getByRole("heading", { level: 1, name: "Bíblia do Mundo" })).toBeVisible()
-    // R7 (M7-HIE-01): Bíblia → Regras → Personagens, cada bloco com h2 visível.
-    const h2 = await page.locator("[data-slot=leitura-corpo] section > h2").allTextContents()
-    expect(h2.map((t) => t.trim())).toEqual(["Partes da Bíblia", "As 13 regras", "Personagens"])
+    // R8 (M8-HIE-01): Partes da Bíblia → As 13 regras (dentro da Bíblia) → Personagens → Livro, cada bloco com h2 visível.
+    const h2 = await page.locator("main h2").allTextContents()
+    expect(h2.map((t) => t.trim())).toEqual(["Partes da Bíblia", "As 13 regras", "Personagens", "Livro"])
     // Galeria removida por decisão da autora (MUN-04 N/A).
     await expect(page.getByRole("heading", { name: /Galeria/ })).toHaveCount(0)
-    // M7-PAR-05: 1 parada por card de parte e por regra, mais busca e pílulas.
+    // M8-PAR-03: busca, 1 parada por trilho (tabindex itinerante) e 1 por regra.
     const focaveisNoCorpo = await page
-      .locator("[data-slot=leitura-corpo]")
-      .locator("a[href], button:not([disabled]), input, summary, [tabindex]:not([tabindex='-1'])")
-      .evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().width > 0).length)
+      .locator("main")
+      .locator("a[href], button:not([disabled]), input, summary, [tabindex]")
+      .evaluateAll((els) =>
+        els.filter((e) => (e as HTMLElement).tabIndex >= 0 && e.getBoundingClientRect().width > 0).length,
+      )
     expect(focaveisNoCorpo).toBeLessThanOrEqual(36)
-    // As partes da bíblia seguem em ordem, à vista (cards, sem controle extra).
+    // As partes da bíblia seguem em ordem no trilho (cards, sem controle extra).
     const partes = await page
-      .locator('[data-slot=biblia-cards] a[href^="/biblia/"]')
+      .locator('#biblia li a[href^="/biblia/"]')
       .evaluateAll((as) => as.map((a) => a.getAttribute("href")))
     expect(partes).toEqual(PARTES.map((p) => `/biblia/${p}`))
     expect(await excessoHorizontal(page)).toBe(0)
@@ -101,7 +103,7 @@ test.describe("MUN-03 · bíblia no esqueleto de leitura", () => {
       )
       expect(marcas.length).toBe(new Set(marcas).size)
       // LEI-03: Próximo de N para N+1, a última para Mundo
-      const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      const proximo = page.locator('[data-slot="fim-de-texto"] [data-slot="proximo"]')
       const i = PARTES.indexOf(parte)
       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
     })
@@ -173,50 +175,42 @@ test.describe("MUN-04 · galeria (N/A: removida por decisão da autora)", () => 
 })
 
 test.describe("MUN-05 · perguntas ao mundo", () => {
-  test("/conversar responde 308", async ({ request }) => {
-    const r = await request.get("/conversar", { maxRedirects: 0 })
-    expect(r.status()).toBe(308)
-    expect(r.headers()["location"]).toMatch(/\/perguntas-ao-mundo$/)
+  // Dez/26: /conversar deixou de ser 308 e virou a página própria de conversa.
+  test("/conversar é a página de conversa, sem o círculo flutuante", async ({ page }) => {
+    const r = await page.goto("/conversar")
+    expect(r?.status()).toBe(200)
+    await expect(page.getByLabel("Sua pergunta sobre Korú")).toBeVisible()
+    await expect(page.locator('[data-slot="chat-global"]')).toHaveCount(0)
   })
 
-  test("campo no topo, acordeão sem contadores e sem chat flutuante", async ({ page }) => {
+  // Dez/26: "Perguntas" do menu abre a conversa; a lista (acordeão) deixou de ser alcançável por /perguntas-ao-mundo.
+  test("/perguntas-ao-mundo redireciona para /conversar (307) e o campo aparece", async ({ page, request }) => {
+    const r = await request.get("/perguntas-ao-mundo", { maxRedirects: 0, failOnStatusCode: false })
+    expect(r.status()).toBe(307)
+    expect(new URL(r.headers().location, "http://x").pathname).toBe("/conversar")
     await page.goto("/perguntas-ao-mundo")
-    const campo = page.getByLabel("Pergunte ao mundo")
-    await expect(campo).toBeVisible()
-    await expect(page.getByRole("button", { name: "Enviar" })).toBeVisible()
-    const lista = page.locator("[data-slot=accordion]")
-    test.skip((await lista.count()) === 0, "nenhuma pergunta aprovada neste servidor (sem banco)")
-    const texto = (await lista.textContent()) ?? ""
-    expect(texto).not.toMatch(/\d+\s*(mensage|pergunta|resposta)/i)
-    expect(await page.locator("[data-slot=koru-chat], [aria-label*='chat' i]").count()).toBe(0)
-    const gatilho = page.locator("[data-slot=accordion-trigger]").first()
-    await gatilho.focus()
-    await page.keyboard.press("Enter")
-    await expect(gatilho).toHaveAttribute("aria-expanded", "true")
-    await esperarSemViolacoes(page)
+    await expect(page).toHaveURL(/\/conversar$/)
+    await expect(page.getByLabel("Sua pergunta sobre Korú")).toBeVisible()
   })
 
-  test("conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece", async ({ page }, info) => {
+  test("conversa nova: guardada oculta, fora do público (página da pergunta) até aprovar; aprovada, aparece", async ({ page }, info) => {
     test.setTimeout(90_000)
     // Pergunta única pela UI: se a moderação falhasse, ela apareceria no acordeão.
     // Marca só com letras: mesmo se vazasse, não traria dígitos à lista pública.
     const marca = Date.now().toString(36).replace(/\d/g, (d) => "abcdefghij"[Number(d)])
     const pergunta = `Moderação ${info.project.name.replace(/\d/g, "")} ${marca}: o que guarda o Bomi Veh?`
-    await page.goto("/perguntas-ao-mundo")
+    await page.goto("/conversar")
     await page.waitForLoadState("networkidle")
-    await page.getByLabel("Pergunte ao mundo").fill(pergunta)
+    await page.getByLabel("Sua pergunta sobre Korú").fill(pergunta)
     const resposta = page.waitForResponse((r) => r.url().includes("/api/koru-chat") && r.request().method() === "POST")
-    await page.getByRole("button", { name: "Enviar" }).click()
+    await page.getByRole("button", { name: "Enviar pergunta" }).click()
     const r = await resposta
     test.skip(r.status() !== 200, `o chat respondeu ${r.status()} neste servidor (sem IA nem modo offline)`)
     const { id } = (await r.json().catch(() => ({}))) as { id?: string }
     test.skip(Boolean(id?.startsWith("offline-")), "modo offline: a pergunta é guardada, mas o mundo não responde (estado de silêncio)")
-    await expect(page.getByText("só aparece nesta página depois que a autora aprovar")).toBeVisible()
 
-    // Antes da aprovação: nem na lista, nem pela URL direta.
-    await page.goto("/perguntas-ao-mundo")
-    await expect(page.getByLabel("Pergunte ao mundo")).toBeVisible()
-    await expect(page.getByText(pergunta)).toHaveCount(0)
+    // Antes da aprovação: a página pública da pergunta não a mostra.
+    // (A lista em /perguntas-ao-mundo não é mais alcançável: a rota redireciona para /conversar.)
     if (id) {
       await page.goto(`/perguntas-ao-mundo/${id}`)
       await expect(page.getByText(pergunta)).toHaveCount(0)
@@ -229,8 +223,6 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
     await expect(page.getByText("Aprovada. Já aparece no site.")).toBeVisible()
 
     try {
-      await page.goto("/perguntas-ao-mundo")
-      await expect(page.getByText(pergunta).first()).toBeVisible()
       if (id) {
         await page.goto(`/perguntas-ao-mundo/${id}`)
         await expect(page.getByText(pergunta).first()).toBeVisible()
@@ -241,36 +233,32 @@ test.describe("MUN-05 · perguntas ao mundo", () => {
       await page.getByRole("button", { name: `Ocultar: ${pergunta}` }).click()
       await expect(page.getByText("Ocultada.")).toBeVisible()
     }
-    await page.goto("/perguntas-ao-mundo")
-    await expect(page.getByText(pergunta)).toHaveCount(0)
-    const lista = (await page.locator("main").textContent()) ?? ""
-    expect(lista).not.toMatch(/Moderação/)
+    if (id) {
+      await page.goto(`/perguntas-ao-mundo/${id}`)
+      await expect(page.getByText(pergunta)).toHaveCount(0)
+    }
   })
 
-  test("sem resposta em 15 s, a espera vira erro com Tentar de novo", async ({ page }) => {
+  test("sem resposta em 30 s, a espera vira erro com Tentar de novo", async ({ page }) => {
     test.setTimeout(60_000)
     await page.clock.install()
     await page.route("**/api/koru-chat", () => {
       /* nunca responde */
     })
-    await page.goto("/perguntas-ao-mundo")
+    await page.goto("/conversar")
     await page.waitForLoadState("networkidle")
-    await page.getByLabel("Pergunte ao mundo").fill("De onde vem a luz?")
-    await page.getByRole("button", { name: "Enviar" }).click()
-    // Texto e tempo de components/perguntas/pergunte.tsx (TEMPO_LIMITE_MS = 15 s).
+    await page.getByLabel("Sua pergunta sobre Korú").fill("De onde vem a luz?")
+    await page.getByRole("button", { name: "Enviar pergunta" }).click()
+    // Texto e tempo de lib/chat/conversa-api.ts (AVISOS_CONVERSA.demorou, 30 s) em /conversar.
     await expect(page.getByText("Procurando a resposta").first()).toBeVisible()
-    await page.clock.runFor(15_500)
+    await page.clock.runFor(30_500)
     await expect(page.getByText("A resposta demorou demais. Sua pergunta continua no campo.")).toBeVisible()
     await expect(page.getByRole("button", { name: "Tentar de novo" })).toBeVisible()
   })
 
-  test("acordeão aberto sem violações axe (A11Y-04/05)", async ({ page }) => {
-    await page.goto("/perguntas-ao-mundo")
-    const gatilho = page.locator("[data-slot=accordion-trigger]").first()
-    test.skip((await gatilho.count()) === 0, "nenhuma pergunta aprovada neste servidor (sem banco)")
-    await gatilho.click()
-    await expect(gatilho).toHaveAttribute("aria-expanded", "true")
-    await expect(page.locator("[data-slot=accordion-content]").first()).toBeVisible()
+  test("/conversar sem violações axe", async ({ page }) => {
+    await page.goto("/conversar")
+    await expect(page.getByLabel("Sua pergunta sobre Korú")).toBeVisible()
     await esperarSemViolacoes(page)
   })
 })

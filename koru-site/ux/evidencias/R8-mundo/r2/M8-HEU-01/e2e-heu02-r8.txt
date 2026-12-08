@@ -1,0 +1,315 @@
+
+Running 28 tests using 8 workers
+
+  -   1 [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+  -   2 [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+  -   3 [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+  -   4 [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+  -   5 [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+  -   6 [chromium-390] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+  -  13 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques
+  -  15 [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+  -  16 [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+  -  17 [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+  -  18 [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+  -  19 [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+  -  20 [chromium-1440] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+  -  11 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:201:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  ✓   8 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:134:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (45.9s)
+  ✘   7 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (59.2s)
+  ✘   9 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (1.0m)
+  ✘  14 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (1.0m)
+  ✘  22 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (1.0m)
+  ✓  10 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:144:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (1.6m)
+  ✘  23 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (1.1m)
+  ✓  25 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:134:7 › R8 · carrosséis da /mundo › PAR-04: 0 controle de áudio na /mundo e 0 dígito no nome dos cards (54.0s)
+  ✘  24 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques (1.0m)
+  ✓  26 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:144:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (1.1m)
+  ✓  28 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:201:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista (37.0s)
+  ✘  27 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (1.0m)
+  ✘  21 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (2.1m)
+  ✘  12 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (2.2m)
+
+
+  1) [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/biblia\/manifesto$/
+    Received string:  "http://localhost:3210/mundo"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        19 × locator resolved to <html lang="pt-BR" class="intertight_29717d65-module__oRDg6W__variable hanken_5230375e-module__Wz1TfG__variable leitura-module__YvI6LW__cromo controles-leitura-module__ErRbBq__semPainel">…</html>
+           - unexpected value "http://localhost:3210/mundo"
+
+
+      45 |       await t.tocar(primeiro)
+      46 |     })
+    > 47 |     await expect(page).toHaveURL(/\/biblia\/manifesto$/)
+         |                        ^
+      48 |     expect(toques).toBe(1)
+      49 |   })
+      50 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:47:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra 
+
+    Test timeout of 120000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/livro\/01$/
+    Received string:  "http://localhost:3210/mundo"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        20 × locator resolved to <html lang="pt-BR" class="intertight_29717d65-module__oRDg6W__variable hanken_5230375e-module__Wz1TfG__variable leitura-module__YvI6LW__cromo controles-leitura-module__ErRbBq__semPainel">…</html>
+           - unexpected value "http://localhost:3210/mundo"
+
+
+      69 |       await t.tocar(trilho(page, "livro").locator("li a").first())
+      70 |     })
+    > 71 |     await expect(page).toHaveURL(/\/livro\/01$/)
+         |                        ^
+      72 |     expect(toques).toBe(1)
+      73 |
+      74 |     await page.goto("/mundo", { waitUntil: "networkidle" })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:71:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3210/mundo", waiting until "load"
+
+
+      186 |     await page.goto("/")
+      187 |     const home = await medir("#personagens ul li")
+    > 188 |     await page.goto("/mundo")
+          |                ^
+      189 |     for (const nome of ["biblia", "personagens", "livro"] as const) {
+      190 |       const card = await medir(`${TRILHOS[nome]} ul li`)
+      191 |       expect(Math.abs(card.w - home.w), nome).toBeLessThanOrEqual(1)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:188:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3210/mundo", waiting until "load"
+
+
+      26 | test.describe("R8 · carrosséis da /mundo", () => {
+      27 |   test("PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque", async ({ page }) => {
+    > 28 |     await page.goto("/mundo")
+         |                ^
+      29 |     const primeiro = trilho(page, "biblia").locator("li a").first()
+      30 |     await expect(primeiro).toHaveAttribute("href", "/biblia/manifesto")
+      31 |     await expect(primeiro).toContainText(/Comece aqui/i)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:28:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-e6aea-à-vista-sem-rolar-a-1-toque-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra 
+
+    Test timeout of 120000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-cde68-no-epílogo-um-card-por-obra-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3210/mundo", waiting until "load"
+
+
+      65 |
+      66 |   test("PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária", async ({ page }) => {
+    > 67 |     await page.goto("/mundo")
+         |                ^
+      68 |     const { toques } = await countTaps(page, async (t) => {
+      69 |       await t.tocar(trilho(page, "livro").locator("li a").first())
+      70 |     })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:67:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-06fa7-ue-sem-página-intermediária-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3210/mundo", waiting until "networkidle"
+
+
+      81 |   test("CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques", async ({ page }) => {
+      82 |     test.skip(ehMobile(page), "M8-CAR-06 mede o alcance por seta em 1440; em 390 vale o snap e o End")
+    > 83 |     await page.goto("/mundo", { waitUntil: "networkidle" })
+         |                ^
+      84 |     for (const nome of ["biblia", "personagens", "livro"] as const) {
+      85 |       const bloco = page.locator(TRILHOS[nome]).first()
+      86 |       const ul = trilho(page, nome)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:83:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-2e82a-e-cada-trilho-a-≤-3-cliques-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-2e82a-e-cada-trilho-a-≤-3-cliques-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-2e82a-e-cada-trilho-a-≤-3-cliques-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-2e82a-e-cada-trilho-a-≤-3-cliques-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://localhost:3210/mundo", waiting until "load"
+
+
+      186 |     await page.goto("/")
+      187 |     const home = await medir("#personagens ul li")
+    > 188 |     await page.goto("/mundo")
+          |                ^
+      189 |     for (const nome of ["biblia", "personagens", "livro"] as const) {
+      190 |       const card = await medir(`${TRILHOS[nome]} ul li`)
+      191 |       expect(Math.abs(card.w - home.w), nome).toBeLessThanOrEqual(1)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\r8-carrosseis.spec.ts:188:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-r8-carrosseis-R8-aa6c4-a-geometria-do-card-da-home-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9 failed
+    [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque 
+    [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra 
+    [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária 
+    [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:27:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:51:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:66:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:81:7 › R8 · carrosséis da /mundo › CAR-06: cada clique na seta avança uma página; o fim de cada trilho a ≤ 3 cliques 
+    [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:167:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home 
+  14 skipped
+  5 passed (2.3m)

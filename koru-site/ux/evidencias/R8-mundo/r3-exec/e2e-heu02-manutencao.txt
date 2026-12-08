@@ -1,0 +1,235 @@
+
+Running 10 tests using 2 workers
+
+[1/10] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+[2/10] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+  1) [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+
+
+      40 |     const h1 = page.getByRole("heading", { level: 1 })
+      41 |     await expect(h1).toContainText("manutenção")
+    > 42 |     await expect(page.getByRole("heading", { level: 2, name: "Estes textos continuam abertos" })).toBeVisible()
+         |                                                                                                   ^
+      43 |     const links = page.locator("main ul a")
+      44 |     expect(await links.count()).toBeGreaterThan(3)
+      45 |     await expect(links.first()).toBeVisible()
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:42:99
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2) [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+
+
+      40 |     const h1 = page.getByRole("heading", { level: 1 })
+      41 |     await expect(h1).toContainText("manutenção")
+    > 42 |     await expect(page.getByRole("heading", { level: 2, name: "Estes textos continuam abertos" })).toBeVisible()
+         |                                                                                                   ^
+      43 |     const links = page.locator("main ul a")
+      44 |     expect(await links.count()).toBeGreaterThan(3)
+      45 |     await expect(links.first()).toBeVisible()
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:42:99
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/10] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+[4/10] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+[5/10] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[6/10] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+  3) [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^\/(livro|contos)\//
+    Received string:  "/biblia/manifesto"
+
+      74 |   const primeiro = page.locator("main ul a").first()
+      75 |   const destino = await primeiro.getAttribute("href")
+    > 76 |   expect(destino).toMatch(/^\/(livro|contos)\//)
+         |                   ^
+      77 |   await primeiro.click()
+      78 |   await expect(page).toHaveURL(new RegExp(`${destino}$`))
+      79 |   await expect(page).not.toHaveURL(/\/manutencao$/)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:76:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[7/10] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+  4) [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+
+
+      40 |     const h1 = page.getByRole("heading", { level: 1 })
+      41 |     await expect(h1).toContainText("manutenção")
+    > 42 |     await expect(page.getByRole("heading", { level: 2, name: "Estes textos continuam abertos" })).toBeVisible()
+         |                                                                                                   ^
+      43 |     const links = page.locator("main ul a")
+      44 |     expect(await links.count()).toBeGreaterThan(3)
+      45 |     await expect(links.first()).toBeVisible()
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:42:99
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-91385-a-cai-em-manutencao-legível-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[8/10] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+  5) [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Estes textos continuam abertos', level: 2 })
+
+
+      40 |     const h1 = page.getByRole("heading", { level: 1 })
+      41 |     await expect(h1).toContainText("manutenção")
+    > 42 |     await expect(page.getByRole("heading", { level: 2, name: "Estes textos continuam abertos" })).toBeVisible()
+         |                                                                                                   ^
+      43 |     const links = page.locator("main ul a")
+      44 |     expect(await links.count()).toBeGreaterThan(3)
+      45 |     await expect(links.first()).toBeVisible()
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:42:99
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-1314e-o-cai-em-manutencao-legível-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/10] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[10/10] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+  6) [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^\/(livro|contos)\//
+    Received string:  "/biblia/manifesto"
+
+      74 |   const primeiro = page.locator("main ul a").first()
+      75 |   const destino = await primeiro.getAttribute("href")
+    > 76 |   expect(destino).toMatch(/^\/(livro|contos)\//)
+         |                   ^
+      77 |   await primeiro.click()
+      78 |   await expect(page).toHaveURL(new RegExp(`${destino}$`))
+      79 |   await expect(page).not.toHaveURL(/\/manutencao$/)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\heu02-manutencao.spec.ts:76:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-heu02-manutencao-f6efc-rimeiro-texto-da-lista-abre-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  6 failed
+    [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível 
+    [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível 
+    [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre 
+    [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível 
+    [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível 
+    [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre 
+  4 passed (41.4s)

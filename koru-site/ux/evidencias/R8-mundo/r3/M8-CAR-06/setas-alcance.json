@@ -1,0 +1,181 @@
+{
+  "390": {
+    "partes-da-biblia": {
+      "end": {
+        "ultimo": true,
+        "left": 85.765625,
+        "right": 327.5625,
+        "innerWidth": 390
+      },
+      "snapDepoisDe90px": {
+        "scrollLeft": 252,
+        "offsets": [
+          0,
+          252,
+          504
+        ]
+      },
+      "antes": 0
+    },
+    "personagens": {
+      "end": {
+        "ultimo": true,
+        "left": 86.375,
+        "right": 328.171875,
+        "innerWidth": 390
+      },
+      "snapDepoisDe90px": {
+        "scrollLeft": 252,
+        "offsets": [
+          0,
+          252,
+          504
+        ]
+      },
+      "antes": 0
+    },
+    "livro": {
+      "end": {
+        "ultimo": true,
+        "left": 86.5625,
+        "right": 328.359375,
+        "innerWidth": 390
+      },
+      "snapDepoisDe90px": {
+        "scrollLeft": 252,
+        "offsets": [
+          0,
+          252,
+          504
+        ]
+      },
+      "antes": 0
+    }
+  },
+  "1024": {
+    "partes-da-biblia": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 960,
+          "y": 269.609375,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 2,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    },
+    "personagens": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 960,
+          "y": 180.875,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 2,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    },
+    "livro": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 960,
+          "y": 274.078125,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 3,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    }
+  },
+  "1440": {
+    "partes-da-biblia": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 1376,
+          "y": 292.578125,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 2,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    },
+    "personagens": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 1376,
+          "y": 192.765625,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 2,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    },
+    "livro": {
+      "rolavel": true,
+      "autorrotacao": false,
+      "estado0": {
+        "antDis": true,
+        "proxDis": false,
+        "proxBox": {
+          "x": 1376,
+          "y": 329.703125,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cliquesAteFim": 3,
+      "chegouAoFim": true,
+      "estadoFim": {
+        "antDis": false,
+        "proxDis": true
+      }
+    }
+  },
+  "data": "2026-12-07T17:49:26.796Z",
+  "rodada": "R8-revisao-r3"
+}

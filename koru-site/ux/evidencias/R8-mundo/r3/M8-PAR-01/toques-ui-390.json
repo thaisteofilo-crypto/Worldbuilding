@@ -1,0 +1,339 @@
+{
+  "data": "2026-12-07T18:29:25.762Z",
+  "rodada": "R8-revisao-r3",
+  "largura": 390,
+  "primeiroBiblia": {
+    "href": "/biblia/manifesto",
+    "liTop": 425.1875,
+    "liBottom": 751.21875,
+    "aTop": 425.1875,
+    "aBottom": 723.5,
+    "imgTop": 425.1875,
+    "innerHeight": 844,
+    "scrollY": 0,
+    "limite075": 633
+  },
+  "primeiroLivro": [
+    "/livro/01",
+    "/livro/02",
+    "/livro/03",
+    "/livro/04",
+    "/livro/05",
+    "/livro/06",
+    "/livro/07",
+    "/livro/08",
+    "/livro/09",
+    "/livro/10",
+    "/livro/11",
+    "/livro/12",
+    "/livro/epilogo"
+  ],
+  "cliques": [
+    {
+      "trilho": "partes-da-biblia",
+      "i": 0,
+      "href": "/biblia/manifesto",
+      "final": "/biblia/manifesto",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 1,
+      "href": "/biblia/parte-00",
+      "final": "/biblia/parte-00",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 2,
+      "href": "/biblia/parte-01",
+      "final": "/biblia/parte-01",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 3,
+      "href": "/biblia/parte-02",
+      "final": "/biblia/parte-02",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 4,
+      "href": "/biblia/parte-03",
+      "final": "/biblia/parte-03",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 5,
+      "href": "/biblia/parte-04",
+      "final": "/biblia/parte-04",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 6,
+      "href": "/biblia/parte-05",
+      "final": "/biblia/parte-05",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 7,
+      "href": "/biblia/parte-06",
+      "final": "/biblia/parte-06",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 8,
+      "href": "/biblia/parte-07",
+      "final": "/biblia/parte-07",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 9,
+      "href": "/biblia/parte-08",
+      "final": "/biblia/parte-08",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 10,
+      "erro": "Error: apiRequestContext.get: read ECONNRESET\nCall log:\n\u001b[2m  - → GET http://localhost:3210/biblia/glossario-de-koru\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/53"
+    },
+    {
+      "trilho": "partes-da-biblia",
+      "i": 11,
+      "href": "/biblia/glossario-de-lugares",
+      "final": "/biblia/glossario-de-lugares",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 0,
+      "href": "/personagens/temiku",
+      "final": "/personagens/temiku",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 1,
+      "href": "/personagens/amara",
+      "final": "/personagens/amara",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 2,
+      "href": "/personagens/oruku",
+      "final": "/personagens/oruku",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 3,
+      "href": "/personagens/kemdi",
+      "final": "/personagens/kemdi",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 4,
+      "href": "/personagens/beku",
+      "final": "/personagens/beku",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 5,
+      "href": "/personagens/obaru",
+      "final": "/personagens/obaru",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 6,
+      "href": "/personagens/orike",
+      "final": "/personagens/orike",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 7,
+      "href": "/personagens/kairo",
+      "final": "/personagens/kairo",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "personagens",
+      "i": 8,
+      "href": "/personagens/temi",
+      "final": "/personagens/temi",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 0,
+      "href": "/livro/01",
+      "final": "/livro/01",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 1,
+      "href": "/livro/02",
+      "final": "/livro/02",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 2,
+      "href": "/livro/03",
+      "final": "/livro/03",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 3,
+      "href": "/livro/04",
+      "final": "/livro/04",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 4,
+      "href": "/livro/05",
+      "final": "/livro/05",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 5,
+      "href": "/livro/06",
+      "final": "/livro/06",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 6,
+      "href": "/livro/07",
+      "final": "/livro/07",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 7,
+      "href": "/livro/08",
+      "final": "/livro/08",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 8,
+      "href": "/livro/09",
+      "final": "/livro/09",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 9,
+      "href": "/livro/10",
+      "final": "/livro/10",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 10,
+      "href": "/livro/11",
+      "final": "/livro/11",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 11,
+      "href": "/livro/12",
+      "final": "/livro/12",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    },
+    {
+      "trilho": "livro",
+      "i": 12,
+      "href": "/livro/epilogo",
+      "final": "/livro/epilogo",
+      "ok": true,
+      "status": 200,
+      "toques": 1
+    }
+  ],
+  "resumo": {
+    "total": 34,
+    "ok": 33
+  }
+}

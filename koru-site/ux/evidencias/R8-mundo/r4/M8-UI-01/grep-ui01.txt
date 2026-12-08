@@ -1,0 +1,26 @@
+R8 revisão r4 · M8-UI-01 · 2026-12-07T16:16:35-03:00
+## arquivos tocados (git diff --name-only app components lib)
+koru-site/koru-viewer/app/(viewer)/mundo/page.tsx
+koru-site/koru-viewer/app/acesso/acesso-form.tsx
+koru-site/koru-viewer/app/globals.css
+koru-site/koru-viewer/components/busca/busca-campo.tsx
+koru-site/koru-viewer/components/busca/busca-tardia.tsx
+koru-site/koru-viewer/components/home/carrossel.tsx
+koru-site/koru-viewer/components/home/hero-vista.tsx
+koru-site/koru-viewer/components/home/personagens-agrupados.tsx
+koru-site/koru-viewer/components/home/secoes.tsx
+koru-site/koru-viewer/components/koru/grafismo-doppler.tsx
+koru-site/koru-viewer/components/koru/section-header.tsx
+koru-site/koru-viewer/components/leitura/controles-leitura.tsx
+koru-site/koru-viewer/components/leitura/leitura-shell.tsx
+koru-site/koru-viewer/components/leitura/rotulo-capitulo.tsx
+koru-site/koru-viewer/components/mundo/regras-cards.tsx
+koru-site/koru-viewer/lib/reading/observador-paragrafos.ts
+koru-site/koru-viewer/lib/sem-viuva.ts
+## cores literais / valores arbitrários / sombra / gradiente nos arquivos tocados (exceto globals.css)
+(fim: vazio = 0 ocorrências)
+## arquivos novos não rastreados (fora de evidências)
+?? koru-site/koru-viewer/tests/e2e/mundo/r8-carrosseis.spec.ts
+?? koru-site/ux/CRITERIOS-MUNDO-R8.md
+## imagens novas
+(fim)

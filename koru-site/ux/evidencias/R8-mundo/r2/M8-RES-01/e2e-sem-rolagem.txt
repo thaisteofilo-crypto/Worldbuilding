@@ -1,0 +1,953 @@
+
+Running 26 tests using 8 workers
+
+[1/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04
+[2/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00
+[3/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto
+[4/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+[5/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02
+[6/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03
+[7/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05
+[8/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01
+  1) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 6
+    Received: 7
+
+       96 |       // landmark-unique: cada região de tabela com rótulo próprio.
+       97 |       const rotulos = await page.locator('article [role="region"]').evaluateAll((rs) => rs.map((r) => r.getAttribute("aria-label")))
+    >  98 |       expect(rotulos.length).toBe(new Set(rotulos).size)
+          |                              ^
+       99 |       expect(await page.locator("article th:not([scope])").count()).toBe(0)
+      100 |       // LEI-08: no máximo uma marcação por termo
+      101 |       const marcas = await page.locator("[data-glossario-termo]").evaluateAll((ms) =>
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:98:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07
+[10/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06
+  2) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-00"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  3) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-01"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  4) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-05"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08
+[12/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru
+[13/26] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares
+  5) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-02"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+  6) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-03"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[15/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto
+  7) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-06"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[16/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00
+  8) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-08"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  9) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-07"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[17/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01
+[18/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02
+  10) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/glossario-de-koru"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[19/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03
+[20/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04
+  11) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/glossario-de-lugares"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  12) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-00"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-aa79d-m-rolagem-lateral-manifesto-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[21/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05
+[22/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06
+  13) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-01"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-3b6f9-em-rolagem-lateral-parte-00-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  14) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/mundo"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-390\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[23/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07
+  15) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 6
+    Received: 7
+
+       96 |       // landmark-unique: cada região de tabela com rótulo próprio.
+       97 |       const rotulos = await page.locator('article [role="region"]').evaluateAll((rs) => rs.map((r) => r.getAttribute("aria-label")))
+    >  98 |       expect(rotulos.length).toBe(new Set(rotulos).size)
+          |                              ^
+       99 |       expect(await page.locator("article th:not([scope])").count()).toBe(0)
+      100 |       // LEI-08: no máximo uma marcação por termo
+      101 |       const marcas = await page.locator("[data-glossario-termo]").evaluateAll((ms) =>
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:98:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-ddf86-em-rolagem-lateral-parte-03-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[24/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08
+[25/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru
+  16) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-02"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-7f863-em-rolagem-lateral-parte-01-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  17) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-03"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-a3369-em-rolagem-lateral-parte-02-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[26/26] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares
+  18) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-05"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-c4063-em-rolagem-lateral-parte-04-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  19) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-07"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-235c5-em-rolagem-lateral-parte-06-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  20) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-06"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-ec736-em-rolagem-lateral-parte-05-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  21) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/parte-08"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-e80e0-em-rolagem-lateral-parte-07-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  22) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/glossario-de-koru"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-45290-em-rolagem-lateral-parte-08-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  23) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/biblia/glossario-de-lugares"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-9d9bd-m-lateral-glossario-de-koru-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  24) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('section[aria-label="Fim do texto"] a').first()
+    Expected: "/mundo"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('section[aria-label="Fim do texto"] a').first() with timeout 10000ms
+      - waiting for locator('section[aria-label="Fim do texto"] a').first()
+
+
+      106 |       const proximo = page.locator('section[aria-label="Fim do texto"] a').first()
+      107 |       const i = PARTES.indexOf(parte)
+    > 108 |       await expect(proximo).toHaveAttribute("href", i === PARTES.length - 1 ? "/mundo" : `/biblia/${PARTES[i + 1]}`)
+          |                             ^
+      109 |     })
+      110 |   }
+      111 | })
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\mundo\mundo.spec.ts:108:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-1440\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-mundo-mundo-MUN-03-·-b-5a27a-ateral-glossario-de-lugares-chromium-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  24 failed
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:86:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+  2 passed (1.4m)

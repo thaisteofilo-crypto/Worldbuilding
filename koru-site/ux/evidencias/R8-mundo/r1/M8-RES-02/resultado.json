@@ -1,0 +1,218 @@
+{
+  "data": "2026-12-07T14:41:49.587Z",
+  "rodada": 1,
+  "larguras": {
+    "390": {
+      "home": 241.8,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55,
+          "ulCW": 390
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55,
+          "ulCW": 390
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55,
+          "ulCW": 390
+        }
+      ],
+      "difMax": 0
+    },
+    "576": {
+      "home": 242,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29,
+          "ulCW": 576
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29,
+          "ulCW": 576
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29,
+          "ulCW": 576
+        }
+      ],
+      "difMax": 0
+    },
+    "768": {
+      "home": 221.98,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31,
+          "ulCW": 768
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31,
+          "ulCW": 768
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31,
+          "ulCW": 768
+        }
+      ],
+      "difMax": 0
+    },
+    "992": {
+      "home": 230.5,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12,
+          "ulCW": 992
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12,
+          "ulCW": 992
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12,
+          "ulCW": 992
+        }
+      ],
+      "difMax": 0
+    },
+    "1200": {
+      "home": 282.5,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1,
+          "ulCW": 1200
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1,
+          "ulCW": 1200
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1,
+          "ulCW": 1200
+        }
+      ],
+      "difMax": 0
+    },
+    "1440": {
+      "home": 342.5,
+      "mundo": [
+        {
+          "sel": "#biblia",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09,
+          "ulCW": 1440
+        },
+        {
+          "sel": "#bloco-personagens",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09,
+          "ulCW": 1440
+        },
+        {
+          "sel": "#bloco-livro",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09,
+          "ulCW": 1440
+        }
+      ],
+      "difMax": 0
+    }
+  },
+  "zoom200": {
+    "scrollWidth": 640,
+    "clientWidth": 640,
+    "trilhos": [
+      {
+        "sel": "#biblia",
+        "n": 12,
+        "links": 12,
+        "liW": 274
+      },
+      {
+        "sel": "#bloco-personagens",
+        "n": 9,
+        "links": 9,
+        "liW": 274
+      },
+      {
+        "sel": "#bloco-livro",
+        "n": 13,
+        "links": 13,
+        "liW": 274
+      }
+    ],
+    "busca": true,
+    "summaries": 13,
+    "endOk": true
+  },
+  "reducedMotion390": {
+    "htmlScrollBehavior": "auto",
+    "ulScrollBehavior": "auto",
+    "aTransition": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s",
+    "img": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s none",
+    "transformsNoHover": 0,
+    "focoScroll16ms": 2702,
+    "focoScrollFinal": 2702,
+    "focoSaltoImediato": true
+  },
+  "reducedMotion1440": {
+    "htmlScrollBehavior": "auto",
+    "ulScrollBehavior": "auto",
+    "aTransition": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s",
+    "img": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s none",
+    "transformsNoHover": 0,
+    "scrollLeft16ms": 353,
+    "scrollLeftFinal": 353,
+    "setaSaltoImediato": true,
+    "focoScroll16ms": 2820,
+    "focoScrollFinal": 2820,
+    "focoSaltoImediato": true
+  }
+}

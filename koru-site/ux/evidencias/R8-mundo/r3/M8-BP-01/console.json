@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-07T17:44:17.096Z",
+ "rodada": "r3",
+ "resultados": [
+  {
+   "viewport": "390x844",
+   "passos": [
+    "/mundo",
+    "/",
+    "/biblia/manifesto",
+    "/mundo (voltar)",
+    "/personagens/temiku",
+    "/mundo (voltar)",
+    "/livro/01",
+    "/mundo (voltar)"
+   ],
+   "mensagens": []
+  },
+  {
+   "viewport": "1440x900",
+   "passos": [
+    "/mundo",
+    "/",
+    "/biblia/manifesto",
+    "/mundo (voltar)",
+    "/personagens/temiku",
+    "/mundo (voltar)",
+    "/livro/01",
+    "/mundo (voltar)"
+   ],
+   "mensagens": []
+  }
+ ]
+}

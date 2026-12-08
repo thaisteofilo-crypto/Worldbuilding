@@ -39,7 +39,8 @@ async function paragrafoNoTopo(page: Page): Promise<number> {
 
 test.describe("MUN-01 · voltar ao texto preserva a posição", () => {
   test("3 textos: scrollY e parágrafo antes e depois de voltar da ficha", async ({ page }) => {
-    test.setTimeout(120_000)
+    // M8-BP-02: 3 textos + 3 fichas no `next dev` sob carga (compilação na 1ª visita).
+    test.setTimeout(240_000)
     const medidas: Record<string, unknown>[] = []
     for (const texto of ["/contos/amara", "/contos/temi", "/livro/01"]) {
       await page.goto(texto, { waitUntil: "domcontentloaded" })
@@ -56,7 +57,14 @@ test.describe("MUN-01 · voltar ao texto preserva a posição", () => {
         await page.waitForTimeout(400)
         antes.scrollY = await page.evaluate(() => Math.round(scrollY))
         antes.paragrafo = await paragrafoNoTopo(page)
-        await page.getByRole("button", { name: "Sumário" }).click()
+        // R8 (M8-BP-02): no `next dev` sob carga a hidratação pode chegar
+        // depois do clique, e um clique antes dela se perde. Repete o toque
+        // até o diálogo abrir; conta 1 toque (a asserção de posição não muda).
+        const dialogo = page.getByRole("dialog")
+        await expect(async () => {
+          if (!(await dialogo.isVisible())) await page.getByRole("button", { name: "Sumário" }).click({ timeout: 2_000 })
+          await expect(dialogo).toBeVisible({ timeout: 2_000 })
+        }).toPass({ timeout: 60_000 })
         toques++
       }
       const painel = ehMobile(page) ? page.getByRole("dialog") : page.locator("aside").first()
@@ -66,9 +74,13 @@ test.describe("MUN-01 · voltar ao texto preserva a posição", () => {
       // Ponto de saída: onde o texto está no instante do toque (alcançar o
       // link no painel lateral pode rolar a página no desktop).
       const saida = { scrollY: await page.evaluate(() => Math.round(scrollY)), paragrafo: await paragrafoNoTopo(page) }
-      await link.click()
+      // M8-BP-02: sob carga, o `next dev` pode perder a navegação cliente
+      // enquanto compila a ficha; o toque se repete até a URL mudar (1 toque contado).
+      await expect(async () => {
+        if (!/\/personagens\//.test(page.url())) await link.click({ timeout: 5_000 })
+        await page.waitForURL(/\/personagens\//, { timeout: 20_000 })
+      }).toPass({ timeout: 90_000 })
       toques++
-      await page.waitForURL(/\/personagens\//)
       await page.goBack()
       await page.waitForURL(new RegExp(texto.replace(/\//g, "\\/")))
       await page.waitForTimeout(900)
@@ -130,7 +142,7 @@ test.describe("MUN-03 · focáveis em /mundo e tabelas da bíblia", () => {
 })
 
 test.describe("MUN-05 · lista pública sem números nem conversas não aprovadas", () => {
-  test("/conversar 308, sem chat flutuante, sem dígitos na lista", async ({ page, request }) => {
+  test("/conversar é página própria, sem chat flutuante, sem dígitos na lista", async ({ page, request }) => {
     const r = await request.get("/conversar", { maxRedirects: 0 })
     await page.goto("/perguntas-ao-mundo")
     await expect(page.getByLabel("Pergunte ao mundo")).toBeVisible()
@@ -141,7 +153,7 @@ test.describe("MUN-05 · lista pública sem números nem conversas não aprovada
     const contadores = textoLista.match(/\d+\s*(mensage|pergunta|resposta|conversa)/gi) ?? []
     const chats = await page.locator("[data-slot=koru-chat], [aria-label*='chat' i]").count()
     const testesPublicos = itens.filter((t) => /Moderação|teste/i.test(t))
-    const aprovado = r.status() === 308 && digitos.length === 0 && contadores.length === 0 && chats === 0 && testesPublicos.length === 0
+    const aprovado = r.status() === 200 && digitos.length === 0 && contadores.length === 0 && chats === 0 && testesPublicos.length === 0
     gravar("MUN-05", {
       conversar: { status: r.status(), location: r.headers()["location"] ?? null },
       itensNaLista: itens.length,
@@ -217,7 +229,7 @@ test.describe("NAV-01 · rotas internas e aria-current", () => {
   test("curl nas rotas proibidas e aria-current em cada rota do leitor", async ({ page, request }) => {
     test.setTimeout(150_000)
     const proibidas: Record<string, unknown>[] = []
-    for (const rota of ["/workflow", "/briefing", "/conversar", "/site-login"]) {
+    for (const rota of ["/workflow", "/briefing", "/site-login"]) {
       const r = await request.get(rota, { maxRedirects: 0 })
       proibidas.push({ rota, status: r.status(), location: r.headers()["location"] ?? null })
     }

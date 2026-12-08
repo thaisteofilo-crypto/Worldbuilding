@@ -1,0 +1,6 @@
+const { chromium } = require('D:/Thaís/Worldbuilding - Korú/koru-site/koru-viewer/node_modules/playwright');
+const fs=require('fs'),path=require('path');
+(async()=>{const b=await chromium.launch();const p=await b.newPage();const res={};
+for(const w of [390,1440]){const A='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'../base/home-'+w+'.png')).toString('base64');const B='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'home/home-'+w+'.png')).toString('base64');
+res[w]=await p.evaluate(async([A,B])=>{const ld=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});const [x,y]=await Promise.all([ld(A),ld(B)]);const W=Math.min(x.width,y.width),H=Math.min(x.height,y.height);const c=n=>{const k=document.createElement('canvas');k.width=W;k.height=H;const g=k.getContext('2d');g.drawImage(n,0,0);return g.getImageData(0,0,W,H).data};const d1=c(x),d2=c(y);let diff=0;for(let i=0;i<d1.length;i+=4){if(Math.abs(d1[i]-d2[i])+Math.abs(d1[i+1]-d2[i+1])+Math.abs(d1[i+2]-d2[i+2])>30)diff++}return{base:[x.width,x.height],nova:[y.width,y.height],pct:+(100*diff/(W*H)).toFixed(3)}},[A,B]);}
+fs.writeFileSync(path.join(__dirname,'home/pixdiff.json'),JSON.stringify(res,null,1));console.log(JSON.stringify(res));await b.close();})();

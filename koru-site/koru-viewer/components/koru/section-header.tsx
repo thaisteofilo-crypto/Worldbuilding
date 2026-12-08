@@ -17,6 +17,8 @@ interface SectionHeaderProps extends Omit<React.ComponentProps<"header">, "title
   acoes?: React.ReactNode
   /** Mostra as ações também no mobile. */
   acoesMobile?: boolean
+  /** Classes extras da caixa de ações (ex.: largura total no celular). */
+  classeAcoes?: string
   id?: string
 }
 
@@ -26,6 +28,7 @@ export function SectionHeader({
   tamanho = "pequeno",
   acoes,
   acoesMobile,
+  classeAcoes,
   className,
   id,
   ...props
@@ -52,7 +55,7 @@ export function SectionHeader({
       >
         {titulo}
       </Titulo>
-      {acoes && <div className={cn("ml-auto gap-2.5", acoesMobile ? "flex" : "hidden md:flex")}>{acoes}</div>}
+      {acoes && <div className={cn("ml-auto gap-2.5", acoesMobile ? "flex" : "hidden md:flex", classeAcoes)}>{acoes}</div>}
     </header>
   )
 }

@@ -1,0 +1,975 @@
+{
+  "data": "2026-12-07T14:22:35.757Z",
+  "larguras": {
+    "320": {
+      "scrollHeight": 4154,
+      "telas": 4.92,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": null,
+          "label": "partes-da-biblia",
+          "y": 349,
+          "h": 383
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 797,
+          "h": 323
+        },
+        {
+          "id": null,
+          "label": "livro",
+          "y": 1183,
+          "h": 350
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1534,
+          "h": 2022
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3652,
+          "h": 319
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 357,
+          "telas": 0.42
+        },
+        {
+          "t": "Personagens",
+          "y": 828,
+          "telas": 0.98
+        },
+        {
+          "t": "Livro",
+          "y": 1214,
+          "telas": 1.44
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1542,
+          "telas": 1.83
+        }
+      ],
+      "paradasTab": 22,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "ManifestoComece aqui",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "TemikuContos de origem",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "O que ela éCapítulo 01",
+          "href": "/livro/01"
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "390": {
+      "scrollHeight": 4052,
+      "telas": 4.8,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": null,
+          "label": "partes-da-biblia",
+          "y": 321,
+          "h": 438
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 823,
+          "h": 377
+        },
+        {
+          "id": null,
+          "label": "livro",
+          "y": 1265,
+          "h": 377
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1642,
+          "h": 1833
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3571,
+          "h": 319
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 329,
+          "telas": 0.39
+        },
+        {
+          "t": "Personagens",
+          "y": 854,
+          "telas": 1.01
+        },
+        {
+          "t": "Livro",
+          "y": 1296,
+          "telas": 1.53
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1650,
+          "telas": 1.95
+        }
+      ],
+      "paradasTab": 22,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "ManifestoComece aqui",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "TemikuContos de origem",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "O que ela éCapítulo 01",
+          "href": "/livro/01"
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "768": {
+      "scrollHeight": 3487,
+      "telas": 3.87,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": null,
+          "label": "partes-da-biblia",
+          "y": 310,
+          "h": 397
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 802,
+          "h": 363
+        },
+        {
+          "id": null,
+          "label": "livro",
+          "y": 1261,
+          "h": 393
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1654,
+          "h": 1306
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3056,
+          "h": 321
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 344,
+          "telas": 0.38
+        },
+        {
+          "t": "Personagens",
+          "y": 833,
+          "telas": 0.93
+        },
+        {
+          "t": "Livro",
+          "y": 1292,
+          "telas": 1.44
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1662,
+          "telas": 1.85
+        }
+      ],
+      "paradasTab": 22,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "ManifestoComece aqui",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "TemikuContos de origem",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "O que ela éCapítulo 01",
+          "href": "/livro/01"
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "1024": {
+      "scrollHeight": 3709,
+      "telas": 4.12,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": null,
+          "label": "partes-da-biblia",
+          "y": 357,
+          "h": 416
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 869,
+          "h": 381
+        },
+        {
+          "id": null,
+          "label": "livro",
+          "y": 1346,
+          "h": 412
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 1758,
+          "h": 1341
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3228,
+          "h": 370
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 391,
+          "telas": 0.43
+        },
+        {
+          "t": "Personagens",
+          "y": 899,
+          "telas": 1
+        },
+        {
+          "t": "Livro",
+          "y": 1376,
+          "telas": 1.53
+        },
+        {
+          "t": "As 13 regras",
+          "y": 1766,
+          "telas": 1.96
+        }
+      ],
+      "paradasTab": 22,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "ManifestoComece aqui",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "TemikuContos de origem",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "O que ela éCapítulo 01",
+          "href": "/livro/01"
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    },
+    "1440": {
+      "scrollHeight": 3998,
+      "telas": 4.44,
+      "hscroll": 0,
+      "secoes": [
+        {
+          "id": null,
+          "label": "partes-da-biblia",
+          "y": 375,
+          "h": 525
+        },
+        {
+          "id": null,
+          "label": "personagens",
+          "y": 996,
+          "h": 488
+        },
+        {
+          "id": null,
+          "label": "livro",
+          "y": 1580,
+          "h": 488
+        },
+        {
+          "id": "regras",
+          "label": "as-13-regras",
+          "y": 2068,
+          "h": 1318
+        },
+        {
+          "id": null,
+          "label": "fim-frase",
+          "y": 3513,
+          "h": 373
+        }
+      ],
+      "h2": [
+        {
+          "t": "Partes da Bíblia",
+          "y": 408,
+          "telas": 0.45
+        },
+        {
+          "t": "Personagens",
+          "y": 1025,
+          "telas": 1.14
+        },
+        {
+          "t": "Livro",
+          "y": 1609,
+          "telas": 1.79
+        },
+        {
+          "t": "As 13 regras",
+          "y": 2076,
+          "telas": 2.31
+        }
+      ],
+      "paradasTab": 22,
+      "paradas": [
+        {
+          "emMain": true,
+          "tag": "INPUT",
+          "txt": "",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "ManifestoComece aqui",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "TemikuContos de origem",
+          "href": "/personagens/temiku"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "O que ela éCapítulo 01",
+          "href": "/livro/01"
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Áudio em breve: este texto ainda não tem narração",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Tamanho da letra e outras ações",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "BUTTON",
+          "txt": "Sumário",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "SUMMARY",
+          "txt": "Cobertura, fundamento e consequência",
+          "href": null
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Próximo: Manifesto",
+          "href": "/biblia/manifesto"
+        },
+        {
+          "emMain": true,
+          "tag": "A",
+          "txt": "Voltar ao início",
+          "href": "/"
+        }
+      ]
+    }
+  }
+}

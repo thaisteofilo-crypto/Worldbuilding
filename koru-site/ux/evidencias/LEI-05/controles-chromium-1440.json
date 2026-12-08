@@ -1,21 +1,13 @@
 {
-  "data": "2026-10-29T01:31:15.718Z",
-  "baseURL": "http://localhost:3340",
+  "data": "2026-12-08T13:55:42.806Z",
+  "baseURL": "http://localhost:3000",
   "controles": [
     "Menu",
     "Korú · início",
     "Entrar",
-    "I. A escuta",
-    "II. O que se acumula",
-    "III. A presença que não tinha forma",
-    "IV. O que chegou perto sem chegar",
-    "V. O dia em que o canal não se fechou",
-    "VI",
-    "A− diminuir o texto",
-    "A+ aumentar o texto",
-    "Topo",
-    "Conversar sobre este texto",
-    "Amara"
+    "Ouvir Amara · Conto de Origem",
+    "Tamanho da letra e outras ações",
+    "Sumário"
   ],
   "cabecalho": 3,
   "numeros": []

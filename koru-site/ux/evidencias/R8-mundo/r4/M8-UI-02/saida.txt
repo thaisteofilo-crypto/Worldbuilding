@@ -1,0 +1,62 @@
+[
+ {
+  "vp": "320x640",
+  "d": "fechados",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "320x640",
+  "d": "abertos",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "390x844",
+  "d": "fechados",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "390x844",
+  "d": "abertos",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "768x1024",
+  "d": "fechados",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "768x1024",
+  "d": "abertos",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "1024x768",
+  "d": "fechados",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "1024x768",
+  "d": "abertos",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "1440x900",
+  "d": "fechados",
+  "total": 167,
+  "viuvas": []
+ },
+ {
+  "vp": "1440x900",
+  "d": "abertos",
+  "total": 167,
+  "viuvas": []
+ }
+]

@@ -34,7 +34,7 @@ export default async function ViewerLayout({ children }: { children: React.React
       </main>
       <SiteFooter />
       <AudioTardio />
-      {/* Fora da leitura: "Conversar com a história" (some onde há texto aberto). */}
+      {/* Só nas páginas de leitura: "Conversar com a história" sem sair do texto. */}
       <ChatGlobal />
       <AnalyticsTardio />
     </>

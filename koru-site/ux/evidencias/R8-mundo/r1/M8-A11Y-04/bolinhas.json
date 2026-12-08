@@ -1,0 +1,313 @@
+{
+  "data": "2026-12-07T14:49:26.011Z",
+  "rodada": 1,
+  "papel": "rgb(246, 240, 228)",
+  "dots": [
+    {
+      "rotulo": "Comece aqui",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 00",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 01",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 02",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 03",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 04",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 05",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 06",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 07",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Parte 08",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Glossário",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Glossário",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de origem",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de origem",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de origem",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de contexto",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de contexto",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de contexto",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Conto especial",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de origem",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Contos de contexto",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 01",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 02",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 03",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 04",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 05",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 06",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 07",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 08",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 09",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 10",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 11",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Capítulo 12",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    },
+    {
+      "rotulo": "Epílogo",
+      "html": "<span data-slot=\"character-dot\" class=\"inline-flex items-center\"><span aria-hidden=\"true\" class=\"inline-block shrink-0 rounded-full border border-ink size-3\" st",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borda": "rgb(42, 36, 32) 0px",
+      "fill": "rgb(0, 0, 0)",
+      "crBg": null,
+      "crBorda": null
+    }
+  ]
+}

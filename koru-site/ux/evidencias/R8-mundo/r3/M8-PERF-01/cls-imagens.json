@@ -1,0 +1,598 @@
+{
+ "data": "2026-12-07T17:44:17.096Z",
+ "rodada": "r3",
+ "resultados": [
+  {
+   "viewport": "390x844",
+   "clsCarga": 0,
+   "clsTotal": 0,
+   "shifts": [],
+   "imgs": [
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.g0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": "high",
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.gn.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.gp.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-00.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-01.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-02.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-03.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-04.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-05.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-06.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-07.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-08.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/glossario-de-koru.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/glossario-de-lugares.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/temiku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/amara.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/oruku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/kemdi.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/beku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/obaru.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/orike.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/kairo.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/temi.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/01.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/02.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/03.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/04.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/05.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/06.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/07.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/08.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/09.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/10.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/11.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/12.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/epilogo.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    }
+   ]
+  },
+  {
+   "viewport": "1440x900",
+   "clsCarga": 0,
+   "clsTotal": 0,
+   "shifts": [],
+   "imgs": [
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.g0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": "high",
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.gn.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/manifesto.m0.gp.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "eager",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-00.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-01.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-02.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-03.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": true
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-04.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-05.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-06.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-07.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/parte-08.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/glossario-de-koru.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/biblia/glossario-de-lugares.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/temiku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/amara.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/oruku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/kemdi.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/beku.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/obaru.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/orike.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/kairo.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/personagens/temi.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/01.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/02.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/03.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/04.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/05.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/06.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/07.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/08.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/09.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/10.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/11.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/12.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    },
+    {
+     "src": "http://localhost:3210/grafismo/livro/epilogo.m0.svg?v=7",
+     "sizes": "(min-width: 992px) 25vw, 78vw",
+     "loading": "lazy",
+     "fetchpriority": null,
+     "aspectSquare": true,
+     "noPrimeiroViewport": false
+    }
+   ]
+  }
+ ]
+}

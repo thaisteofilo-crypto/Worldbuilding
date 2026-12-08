@@ -1,0 +1,160 @@
+{
+  "data": "2026-12-07T18:57:27.833Z",
+  "rodada": "R8-revisao-r4",
+  "vazio-390": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  },
+  "vazio-1440": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  },
+  "simulado-390": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  },
+  "simulado-1440": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  },
+  "bloqueado-390": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  },
+  "bloqueado-1440": {
+    "comeceAqui": [
+      {
+        "tag": "SPAN",
+        "t": "Comece aqui",
+        "dentroCard": true
+      }
+    ],
+    "continuar": [],
+    "livroOrdem": [
+      "/livro/01 | CAPÍTULO 01",
+      "/livro/02 | CAPÍTULO 02",
+      "/livro/03 | CAPÍTULO 03",
+      "/livro/04 | CAPÍTULO 04",
+      "/livro/05 | CAPÍTULO 05",
+      "/livro/06 | CAPÍTULO 06",
+      "/livro/07 | CAPÍTULO 07",
+      "/livro/08 | CAPÍTULO 08",
+      "/livro/09 | CAPÍTULO 09",
+      "/livro/10 | CAPÍTULO 10",
+      "/livro/11 | CAPÍTULO 11",
+      "/livro/12 | CAPÍTULO 12",
+      "/livro/epilogo | FIM DO LIVRO"
+    ],
+    "erros": []
+  }
+}

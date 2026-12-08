@@ -1,0 +1,384 @@
+{
+  "390": {
+    "total": 22,
+    "saiu": true,
+    "porTrilho": {
+      "partes-da-biblia": 1,
+      "personagens": 1,
+      "livro": 1
+    },
+    "duplicados": [
+      "/biblia/manifesto"
+    ],
+    "paradas": [
+      {
+        "emMain": true,
+        "tag": "INPUT",
+        "txt": "",
+        "href": null,
+        "trilho": "partes-da-biblia",
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "href": "/biblia/manifesto",
+        "trilho": "partes-da-biblia",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "href": "/personagens/temiku",
+        "trilho": "personagens",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "href": "/livro/01",
+        "trilho": "livro",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Áudio em breve: este texto ainda não tem narração",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "href": "/biblia/manifesto",
+        "trilho": "fim-frase",
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "href": "/",
+        "trilho": "fim-frase",
+        "emLi": false
+      }
+    ]
+  },
+  "1440": {
+    "total": 22,
+    "saiu": true,
+    "porTrilho": {
+      "partes-da-biblia": 1,
+      "personagens": 1,
+      "livro": 1
+    },
+    "duplicados": [
+      "/biblia/manifesto"
+    ],
+    "paradas": [
+      {
+        "emMain": true,
+        "tag": "INPUT",
+        "txt": "",
+        "href": null,
+        "trilho": "partes-da-biblia",
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "href": "/biblia/manifesto",
+        "trilho": "partes-da-biblia",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "href": "/personagens/temiku",
+        "trilho": "personagens",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "href": "/livro/01",
+        "trilho": "livro",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Áudio em breve: este texto ainda não tem narração",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "href": null,
+        "trilho": null,
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "href": null,
+        "trilho": "as-13-regras",
+        "emLi": true
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "href": "/biblia/manifesto",
+        "trilho": "fim-frase",
+        "emLi": false
+      },
+      {
+        "emMain": true,
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "href": "/",
+        "trilho": "fim-frase",
+        "emLi": false
+      }
+    ]
+  },
+  "data": "2026-12-07T14:47:19.341Z",
+  "rodada": "R8-revisao-r1"
+}

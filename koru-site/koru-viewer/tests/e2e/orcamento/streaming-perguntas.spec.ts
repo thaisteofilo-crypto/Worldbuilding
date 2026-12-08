@@ -9,10 +9,11 @@ import { expect, test } from "@playwright/test"
  * banco. Com o banco lento ou fora do ar, a página não fica em branco
  * (antes, o loading.tsx ocupava a tela inteira até o fetch falhar).
  */
-test("perguntas: título e campo pintam antes da lista", async ({ page }) => {
+test("perguntas: /perguntas-ao-mundo redireciona para /conversar e o campo pinta cedo", async ({ page }) => {
+  // Dez/26: a lista saiu do ar (redirect 307); só /conversar e /perguntas-ao-mundo/[id] respondem.
   const inicio = Date.now()
   await page.goto("/perguntas-ao-mundo", { waitUntil: "commit" })
-  await expect(page.getByRole("heading", { level: 1, name: "Perguntas ao mundo" })).toBeVisible({ timeout: 3000 })
-  await expect(page.getByRole("heading", { name: "Já perguntaram" })).toBeVisible({ timeout: 3000 })
+  await expect(page.getByLabel("Sua pergunta sobre Korú")).toBeVisible({ timeout: 3000 })
+  expect(new URL(page.url()).pathname).toBe("/conversar")
   expect(Date.now() - inicio).toBeLessThan(3000)
 })

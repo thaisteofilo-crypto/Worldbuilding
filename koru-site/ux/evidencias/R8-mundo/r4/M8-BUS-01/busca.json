@@ -1,0 +1,62 @@
+{
+  "390": {
+    "gatilhos": 1,
+    "campo": {
+      "box": {
+        "x": 18,
+        "y": 350.1875,
+        "width": 246,
+        "height": 48
+      },
+      "dentroViewport": true
+    },
+    "toquesAteCampo": 1,
+    "focoNoCampo": {
+      "tag": "INPUT",
+      "role": "combobox",
+      "ph": "Buscar no Mundo"
+    },
+    "comResultado": {
+      "combobox": true,
+      "listbox": true,
+      "opcoes": 11,
+      "dialog": false,
+      "texto": "MUNDO\nBomi Veh\nTERMO\nSolo-memória de Korú, em seis estados: vivo, solidificado, preto, saturado sem rota, cinza permanente e azul-frio.\nGlossário de Korú\nBÍBLIA\n… Temu) e redistribuem lateralmente. Ra"
+    },
+    "semResultado": {
+      "nadaEncontrado": true
+    },
+    "erros": []
+  },
+  "1440": {
+    "gatilhos": 1,
+    "campo": {
+      "box": {
+        "x": 992,
+        "y": 374.578125,
+        "width": 320,
+        "height": 48
+      },
+      "dentroViewport": true
+    },
+    "toquesAteCampo": 1,
+    "focoNoCampo": {
+      "tag": "INPUT",
+      "role": "combobox",
+      "ph": "Buscar no Mundo"
+    },
+    "comResultado": {
+      "combobox": true,
+      "listbox": true,
+      "opcoes": 11,
+      "dialog": false,
+      "texto": "MUNDO\nBomi Veh\nTERMO\nSolo-memória de Korú, em seis estados: vivo, solidificado, preto, saturado sem rota, cinza permanente e azul-frio.\nGlossário de Korú\nBÍBLIA\n… Temu) e redistribuem lateralmente. Ra"
+    },
+    "semResultado": {
+      "nadaEncontrado": true
+    },
+    "erros": []
+  },
+  "data": "2026-12-07T19:14:32.072Z",
+  "rodada": "R8-revisao-r4"
+}

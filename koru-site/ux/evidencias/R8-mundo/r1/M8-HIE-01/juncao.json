@@ -1,0 +1,14 @@
+{
+  "390": {
+    "bibliaParaPersonagens": 64,
+    "personagensParaLivro": 64,
+    "livroParaRegrasH2": 8
+  },
+  "1440": {
+    "bibliaParaPersonagens": 96,
+    "personagensParaLivro": 96,
+    "livroParaRegrasH2": 8
+  },
+  "data": "2026-12-07T14:58:28.968Z",
+  "rodada": "R8-revisao-r1"
+}

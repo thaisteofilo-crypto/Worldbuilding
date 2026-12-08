@@ -1,0 +1,2034 @@
+{
+  "data": "2026-12-07T17:47:03.447Z",
+  "rodada": "R8-revisao-r3",
+  "diffs": {
+    "390-partes-da-biblia": {
+      "liW": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "imgH": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20px",
+        "mundo": "20px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "27.72px",
+        "mundo": "27.72px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.2px",
+        "mundo": "0.2px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.0001px",
+        "mundo": "12.0001px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "16.8001px",
+        "mundo": "16.8001px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.68001px",
+        "mundo": "1.68001px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 390,
+        "innerWidth": 390,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "390-personagens": {
+      "liW": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "imgH": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20px",
+        "mundo": "20px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "27.72px",
+        "mundo": "27.72px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.2px",
+        "mundo": "0.2px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.0001px",
+        "mundo": "12.0001px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "16.8001px",
+        "mundo": "16.8001px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.68001px",
+        "mundo": "1.68001px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 390,
+        "innerWidth": 390,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "390-livro": {
+      "liW": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "imgH": {
+        "home": 241.8,
+        "mundo": 241.8,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 18,
+        "mundo": 18,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20px",
+        "mundo": "20px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "27.72px",
+        "mundo": "27.72px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.2px",
+        "mundo": "0.2px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.0001px",
+        "mundo": "12.0001px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "16.8001px",
+        "mundo": "16.8001px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.68001px",
+        "mundo": "1.68001px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 390,
+        "innerWidth": 390,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "576-partes-da-biblia": {
+      "liW": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20.7082px",
+        "mundo": "20.7082px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "28.7015px",
+        "mundo": "28.7015px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.207082px",
+        "mundo": "0.207082px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.1772px",
+        "mundo": "12.1772px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.048px",
+        "mundo": "17.048px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.7048px",
+        "mundo": "1.7048px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 576,
+        "innerWidth": 576,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "576-personagens": {
+      "liW": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20.7082px",
+        "mundo": "20.7082px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "28.7015px",
+        "mundo": "28.7015px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.207082px",
+        "mundo": "0.207082px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.1772px",
+        "mundo": "12.1772px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.048px",
+        "mundo": "17.048px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.7048px",
+        "mundo": "1.7048px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 576,
+        "innerWidth": 576,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "576-livro": {
+      "liW": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 242,
+        "mundo": 242,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "20.7082px",
+        "mundo": "20.7082px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "28.7015px",
+        "mundo": "28.7015px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.207082px",
+        "mundo": "0.207082px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.1772px",
+        "mundo": "12.1772px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.048px",
+        "mundo": "17.048px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.7048px",
+        "mundo": "1.7048px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 576,
+        "innerWidth": 576,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "768-partes-da-biblia": {
+      "liW": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "21.4397px",
+        "mundo": "21.4397px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "29.7154px",
+        "mundo": "29.7154px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.214397px",
+        "mundo": "0.214397px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.3599px",
+        "mundo": "12.3599px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.3039px",
+        "mundo": "17.3039px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.73039px",
+        "mundo": "1.73039px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 768,
+        "innerWidth": 768,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "768-personagens": {
+      "liW": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "21.4397px",
+        "mundo": "21.4397px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "29.7154px",
+        "mundo": "29.7154px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.214397px",
+        "mundo": "0.214397px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.3599px",
+        "mundo": "12.3599px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.3039px",
+        "mundo": "17.3039px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.73039px",
+        "mundo": "1.73039px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 768,
+        "innerWidth": 768,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "768-livro": {
+      "liW": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 221.98,
+        "mundo": 221.98,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "21.4397px",
+        "mundo": "21.4397px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "29.7154px",
+        "mundo": "29.7154px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.214397px",
+        "mundo": "0.214397px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.3599px",
+        "mundo": "12.3599px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.3039px",
+        "mundo": "17.3039px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.73039px",
+        "mundo": "1.73039px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "sangraDireita": {
+        "ulRight": 768,
+        "innerWidth": 768,
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "992-partes-da-biblia": {
+      "liW": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "22.2931px",
+        "mundo": "22.2931px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "30.8983px",
+        "mundo": "30.8983px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.222931px",
+        "mundo": "0.222931px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.5732px",
+        "mundo": "12.5732px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.6025px",
+        "mundo": "17.6025px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.76025px",
+        "mundo": "1.76025px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "992-personagens": {
+      "liW": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "22.2931px",
+        "mundo": "22.2931px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "30.8983px",
+        "mundo": "30.8983px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.222931px",
+        "mundo": "0.222931px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.5732px",
+        "mundo": "12.5732px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.6025px",
+        "mundo": "17.6025px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.76025px",
+        "mundo": "1.76025px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "992-livro": {
+      "liW": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 230.5,
+        "mundo": 230.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "22.2931px",
+        "mundo": "22.2931px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "30.8983px",
+        "mundo": "30.8983px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.222931px",
+        "mundo": "0.222931px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.5732px",
+        "mundo": "12.5732px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.6025px",
+        "mundo": "17.6025px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.76025px",
+        "mundo": "1.76025px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1200-partes-da-biblia": {
+      "liW": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "23.0856px",
+        "mundo": "23.0856px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "31.9966px",
+        "mundo": "31.9966px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.230856px",
+        "mundo": "0.230856px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.7712px",
+        "mundo": "12.7712px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.8797px",
+        "mundo": "17.8797px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.78797px",
+        "mundo": "1.78797px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1200-personagens": {
+      "liW": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "23.0856px",
+        "mundo": "23.0856px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "31.9966px",
+        "mundo": "31.9966px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.230856px",
+        "mundo": "0.230856px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.7712px",
+        "mundo": "12.7712px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.8797px",
+        "mundo": "17.8797px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.78797px",
+        "mundo": "1.78797px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1200-livro": {
+      "liW": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 282.5,
+        "mundo": 282.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "23.0856px",
+        "mundo": "23.0856px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "31.9966px",
+        "mundo": "31.9966px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.230856px",
+        "mundo": "0.230856px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.7712px",
+        "mundo": "12.7712px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "17.8797px",
+        "mundo": "17.8797px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.78797px",
+        "mundo": "1.78797px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1440-partes-da-biblia": {
+      "liW": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "24px",
+        "mundo": "24px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "33.264px",
+        "mundo": "33.264px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.24px",
+        "mundo": "0.24px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.9997px",
+        "mundo": "12.9997px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "18.1996px",
+        "mundo": "18.1996px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.81996px",
+        "mundo": "1.81996px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1440-personagens": {
+      "liW": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "24px",
+        "mundo": "24px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "33.264px",
+        "mundo": "33.264px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.24px",
+        "mundo": "0.24px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.9997px",
+        "mundo": "12.9997px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "18.1996px",
+        "mundo": "18.1996px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.81996px",
+        "mundo": "1.81996px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "1440-livro": {
+      "liW": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "imgH": {
+        "home": 342.5,
+        "mundo": 342.5,
+        "ok": true
+      },
+      "aspect": {
+        "home": 1,
+        "mundo": 1,
+        "ok": true
+      },
+      "gapImgH3": {
+        "home": 8,
+        "mundo": 8,
+        "ok": true
+      },
+      "gapH3Rot": {
+        "home": 4,
+        "mundo": 4,
+        "ok": true
+      },
+      "dotW": {
+        "home": 12,
+        "mundo": 12,
+        "ok": true
+      },
+      "h2x": {
+        "home": 20,
+        "mundo": 20,
+        "ok": true
+      },
+      "radius": {
+        "home": "6px",
+        "mundo": "6px",
+        "ok": true
+      },
+      "h3.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "h3.size": {
+        "home": "24px",
+        "mundo": "24px",
+        "ok": true
+      },
+      "h3.weight": {
+        "home": "400",
+        "mundo": "400",
+        "ok": true
+      },
+      "h3.lh": {
+        "home": "33.264px",
+        "mundo": "33.264px",
+        "ok": true
+      },
+      "h3.ls": {
+        "home": "0.24px",
+        "mundo": "0.24px",
+        "ok": true
+      },
+      "h3.tt": {
+        "home": "none",
+        "mundo": "none",
+        "ok": true
+      },
+      "rot.family": {
+        "home": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "mundo": "hanken, \"hanken Fallback\", system-ui, sans-serif",
+        "ok": true
+      },
+      "rot.size": {
+        "home": "12.9997px",
+        "mundo": "12.9997px",
+        "ok": true
+      },
+      "rot.weight": {
+        "home": "700",
+        "mundo": "700",
+        "ok": true
+      },
+      "rot.lh": {
+        "home": "18.1996px",
+        "mundo": "18.1996px",
+        "ok": true
+      },
+      "rot.ls": {
+        "home": "1.81996px",
+        "mundo": "1.81996px",
+        "ok": true
+      },
+      "rot.tt": {
+        "home": "uppercase",
+        "mundo": "uppercase",
+        "ok": true
+      },
+      "marcacao": "LI>A>DIV.aspect-square+H3+P"
+    },
+    "390-partes-da-biblia-alturasImg": {
+      "alturas": [
+        241.8
+      ],
+      "semImg": []
+    },
+    "390-personagens-alturasImg": {
+      "alturas": [
+        241.8
+      ],
+      "semImg": []
+    },
+    "390-livro-alturasImg": {
+      "alturas": [
+        241.8
+      ],
+      "semImg": []
+    },
+    "1440-partes-da-biblia-alturasImg": {
+      "alturas": [
+        342.5
+      ],
+      "semImg": []
+    },
+    "1440-personagens-alturasImg": {
+      "alturas": [
+        342.5
+      ],
+      "semImg": []
+    },
+    "1440-livro-alturasImg": {
+      "alturas": [
+        342.5
+      ],
+      "semImg": []
+    }
+  },
+  "falhas": [],
+  "total": 24,
+  "ok": true
+}

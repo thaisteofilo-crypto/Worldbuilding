@@ -1,0 +1,139 @@
+{
+  "data": "2026-12-07T19:11:30.110Z",
+  "rodada": 4,
+  "casos": [
+    {
+      "w": 390,
+      "id": "partes-da-biblia",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/biblia/manifesto",
+      "url": "/biblia/manifesto",
+      "ok": true,
+      "ms": 14634,
+      "statusDoc": null
+    },
+    {
+      "w": 390,
+      "id": "partes-da-biblia",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/biblia/glossario-de-lugares",
+      "url": "/biblia/glossario-de-lugares",
+      "ok": true,
+      "ms": 9075,
+      "statusDoc": null
+    },
+    {
+      "w": 390,
+      "id": "personagens",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/personagens/temiku",
+      "url": "/personagens/temiku",
+      "ok": true,
+      "ms": 18596,
+      "statusDoc": null
+    },
+    {
+      "w": 390,
+      "id": "personagens",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/personagens/temi",
+      "url": "/personagens/temi",
+      "ok": true,
+      "ms": 8803,
+      "statusDoc": null
+    },
+    {
+      "w": 390,
+      "id": "livro",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/livro/01",
+      "url": "/livro/01",
+      "ok": true,
+      "ms": 6808,
+      "statusDoc": null
+    },
+    {
+      "w": 390,
+      "id": "livro",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/livro/epilogo",
+      "url": "/livro/epilogo",
+      "ok": true,
+      "ms": 17639,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "partes-da-biblia",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/biblia/manifesto",
+      "url": "/biblia/manifesto",
+      "ok": true,
+      "ms": 11460,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "partes-da-biblia",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/biblia/glossario-de-lugares",
+      "url": "/biblia/glossario-de-lugares",
+      "ok": true,
+      "ms": 10805,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "personagens",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/personagens/temiku",
+      "url": "/personagens/temiku",
+      "ok": true,
+      "ms": 41554,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "personagens",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/personagens/temi",
+      "url": "/personagens/temi",
+      "ok": true,
+      "ms": 4309,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "livro",
+      "pos": "primeiro",
+      "alcancadoPorTab": true,
+      "href": "/livro/01",
+      "url": "/livro/01",
+      "ok": true,
+      "ms": 4776,
+      "statusDoc": null
+    },
+    {
+      "w": 1440,
+      "id": "livro",
+      "pos": "ultimo",
+      "alcancadoPorTab": true,
+      "href": "/livro/epilogo",
+      "url": "/livro/epilogo",
+      "ok": true,
+      "ms": 3113,
+      "statusDoc": null
+    }
+  ],
+  "ok": true
+}

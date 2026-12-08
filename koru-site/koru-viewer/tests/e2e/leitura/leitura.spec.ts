@@ -156,7 +156,8 @@ test.describe("LEI-05 · poucos controles e nenhum número", () => {
     expect(header, "cabeçalho compacto: marca, menu e conta").toBeLessThanOrEqual(3)
     expect(numeros).toEqual([])
     expect(await page.locator("[data-koru-chat], [data-slot=koru-chat], [data-slot=flutuante-chat]").count()).toBe(0)
-    // "Conversar sobre este texto" mora no painel do Sumário, não flutua.
+    // Dez/26 (pedido da autora): na leitura há um círculo flutuante "Conversar
+    // com a história"; "Conversar sobre este texto" segue no painel.
     const chatFlutuante = await page.locator('[data-slot="abrir-chat"]').evaluateAll((els) =>
       els.filter((el) => {
         if (el.closest('[role="dialog"], aside')) return false
@@ -164,7 +165,7 @@ test.describe("LEI-05 · poucos controles e nenhum número", () => {
         return false
       }).length
     )
-    expect(chatFlutuante).toBe(0)
+    expect(chatFlutuante).toBeLessThanOrEqual(1)
   })
 
   test("A−/A+ em 2 toques no mobile, guardado no aparelho", async ({ page }) => {

@@ -1,8 +1,8 @@
 {
   "id": "NAV-01",
   "projeto": "chromium-390",
-  "base": "http://localhost:3340",
-  "em": "2026-10-29T01:31:10.317Z",
+  "base": "http://localhost:3000",
+  "em": "2026-12-08T13:54:35.864Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "proibidas": [
     {
@@ -18,7 +18,7 @@
     {
       "rota": "/conversar",
       "status": 308,
-      "location": "http://localhost:3340/perguntas-ao-mundo"
+      "location": "http://localhost:3000/perguntas-ao-mundo"
     },
     {
       "rota": "/site-login",
@@ -28,7 +28,7 @@
   ],
   "ariaCurrent": {
     "rotas": 10,
-    "comCurrent": 10,
+    "comCurrent": 9,
     "italicos": 0,
     "detalhes": [
       {
@@ -53,7 +53,7 @@
       },
       {
         "rota": "/livro/01",
-        "onde": "header",
+        "onde": "menu",
         "atual": [
           {
             "texto": "Livro",
@@ -63,7 +63,7 @@
       },
       {
         "rota": "/livro/epilogo",
-        "onde": "header",
+        "onde": "menu",
         "atual": [
           {
             "texto": "Livro",
@@ -73,7 +73,7 @@
       },
       {
         "rota": "/contos/amara",
-        "onde": "header",
+        "onde": "menu",
         "atual": [
           {
             "texto": "Contos",
@@ -83,7 +83,7 @@
       },
       {
         "rota": "/contos/temi",
-        "onde": "header",
+        "onde": "menu",
         "atual": [
           {
             "texto": "Contos",
@@ -93,7 +93,7 @@
       },
       {
         "rota": "/biblia/parte-01",
-        "onde": "header",
+        "onde": "menu",
         "atual": [
           {
             "texto": "Bíblia",
@@ -106,7 +106,7 @@
         "onde": "menu",
         "atual": [
           {
-            "texto": "Bíblia",
+            "texto": "Personagens",
             "italico": false
           }
         ]
@@ -116,7 +116,7 @@
         "onde": "menu",
         "atual": [
           {
-            "texto": "Bíblia",
+            "texto": "Perguntas ao mundo",
             "italico": false
           }
         ]
@@ -124,14 +124,9 @@
       {
         "rota": "/entrar",
         "onde": "header",
-        "atual": [
-          {
-            "texto": "Entrar",
-            "italico": false
-          }
-        ]
+        "atual": []
       }
     ]
   },
-  "aprovado": true
+  "aprovado": false
 }

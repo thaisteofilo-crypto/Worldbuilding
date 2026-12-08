@@ -1,0 +1,969 @@
+{
+  "390": {
+    "alvosN": 58,
+    "alvosFalhos": [],
+    "alvos": [
+      {
+        "tag": "INPUT",
+        "txt": "Buscar no Mundo",
+        "w": 246,
+        "h": 48,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Introdução · A Língua de KorúParte 00",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Física · A Natureza do AkwuParte 01",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Geografia · Ikwe e seus LugaresParte 02",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Ecossistema · O Ciclo da MemóriaParte 03",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Criaturas · Os Seres de KorúParte 04",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Personagens · Quem HabitaParte 05",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Regras · Os AcordosParte 06",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Cultura · Como se ViveParte 07",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Linha do Tempo · As Seis ErasParte 08",
+        "w": 241.8,
+        "h": 326,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de KorúGlossário",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de LugaresGlossário",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "AmaraContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "OrukuContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "KemdiContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "BekuContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ObaruContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "OrikeConto especial",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "KairoContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "TemiContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ManhãsCapítulo 02",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A cidadeCapítulo 03",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A mentira silenciosaCapítulo 04",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Entre o lilás e o cinzaCapítulo 05",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que a floresta guardaCapítulo 06",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O projeto do fim do lutoCapítulo 07",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A chuvaCapítulo 08",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O limiar como moradaCapítulo 09",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A noite antesCapítulo 10",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela pagaCapítulo 11",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O retornoCapítulo 12",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "EpílogoFim do livro",
+        "w": 241.8,
+        "h": 298.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "w": 138.8,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 149.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 161.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 128.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 128.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 107.4,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 364,
+        "h": 132.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "w": 366,
+        "h": 48,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "w": 118.5,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      }
+    ],
+    "textosFalhos": [],
+    "textosMin": 13.49,
+    "textosN": 68,
+    "bolinhasSemTextoE3": [],
+    "bolinhasAbaixo3": 0,
+    "bolinhasN": 34,
+    "foco": {
+      "cor": "rgb(42, 36, 32)",
+      "w": "2px",
+      "estilo": "solid",
+      "contraste": 13.49
+    }
+  },
+  "1440": {
+    "alvosN": 58,
+    "alvosFalhos": [],
+    "alvos": [
+      {
+        "tag": "INPUT",
+        "txt": "Buscar no Mundo",
+        "w": 320,
+        "h": 48,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Introdução · A Língua de KorúParte 00",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Física · A Natureza do AkwuParte 01",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Geografia · Ikwe e seus LugaresParte 02",
+        "w": 342.5,
+        "h": 439.2,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Ecossistema · O Ciclo da MemóriaParte 03",
+        "w": 342.5,
+        "h": 439.2,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Criaturas · Os Seres de KorúParte 04",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Personagens · Quem HabitaParte 05",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Regras · Os AcordosParte 06",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Cultura · Como se ViveParte 07",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Linha do Tempo · As Seis ErasParte 08",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de KorúGlossário",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de LugaresGlossário",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "AmaraContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "OrukuContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "KemdiContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "BekuContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ObaruContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "OrikeConto especial",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "KairoContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "TemiContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "ManhãsCapítulo 02",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A cidadeCapítulo 03",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A mentira silenciosaCapítulo 04",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Entre o lilás e o cinzaCapítulo 05",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que a floresta guardaCapítulo 06",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O projeto do fim do lutoCapítulo 07",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A chuvaCapítulo 08",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O limiar como moradaCapítulo 09",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "A noite antesCapítulo 10",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela pagaCapítulo 11",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "O retornoCapítulo 12",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "EpílogoFim do livro",
+        "w": 342.5,
+        "h": 405.9,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "w": 44,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "w": 142.5,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 94.8,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 94.8,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 124.2,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 124.2,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 162,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 162,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 212.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 212.3,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 139.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 139.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 153.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 338.5,
+        "h": 153.6,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 338.5,
+        "h": 176,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "w": 188,
+        "h": 48,
+        "ok": true,
+        "inline": false
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "w": 125.2,
+        "h": 44,
+        "ok": true,
+        "inline": false
+      }
+    ],
+    "textosFalhos": [],
+    "textosMin": 13.49,
+    "textosN": 68,
+    "bolinhasSemTextoE3": [],
+    "bolinhasAbaixo3": 0,
+    "bolinhasN": 34,
+    "foco": {
+      "cor": "rgb(42, 36, 32)",
+      "w": "2px",
+      "estilo": "solid",
+      "contraste": 13.49
+    }
+  },
+  "data": "2026-12-07T15:37:00.253Z",
+  "rodada": 2,
+  "revisor": "a11y_responsivo"
+}

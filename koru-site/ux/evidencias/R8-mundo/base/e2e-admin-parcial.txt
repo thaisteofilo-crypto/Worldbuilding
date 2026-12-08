@@ -1,0 +1,1578 @@
+
+Running 238 tests using 3 workers
+
+[1/238] [chromium-390] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques
+[2/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:333:7 › ADM-05 · editor padrão Google Docs › 390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada
+[3/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26)
+  1) [chromium-390] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26) 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('navigation', { name: 'Admin' }).getByRole('link')
+    Timeout: 10000ms
+    - Expected  - 1
+    + Received  + 2
+
+      Array [
+        "Escrever",
+        "Leitoras",
+    -   "Arquivo",
+    +   "Conexões",
+    +   "Site",
+      ]
+
+    Call log:
+      - Expect "toHaveText" getByRole('navigation', { name: 'Admin' }).getByRole('link') with timeout 10000ms
+      - waiting for getByRole('navigation', { name: 'Admin' }).getByRole('link')
+        23 × locator resolved to 4 elements
+
+
+      94 |     await page.goto("/admin")
+      95 |     const itens = page.getByRole("navigation", { name: "Admin" }).getByRole("link")
+    > 96 |     await expect(itens).toHaveText(["Escrever", "Leitoras", "Arquivo"])
+         |                         ^
+      97 |     // A ação de entrada é "Novo texto": a única pílula preta da tela (IDV-04, ADMIN-UX).
+      98 |     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveCount(1)
+      99 |     await expect(page.locator("main").getByRole("link", { name: "Novo texto" })).toHaveClass(/bg-ink/)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:96:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-96ea3-isível-ao-entrar-tarefa-26--chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-96ea3-isível-ao-entrar-tarefa-26--chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-96ea3-isível-ao-entrar-tarefa-26--chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-96ea3-isível-ao-entrar-tarefa-26--chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-96ea3-isível-ao-entrar-tarefa-26--chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[chromium-390] › tests\e2e\admin\admin.spec.ts:333:7 › ADM-05 · editor padrão Google Docs › 390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada
+ADM-05 teclado 390: {"barraTopo":492,"barraBase":544,"cursorBase":384.25,"topoTeclado":544}
+
+[4/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:373:7 › ADM-06 · seu site em 3 passos e configurações › Seu site em 3 passos: 3 itens do estado real, sem atalhos repetidos, some quando os 3 estão feitos
+[5/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:105:7 › ADM-01 · 3 portas e entrada com 1 ação › nenhuma tela do admin rola na horizontal (320 e largura do projeto)
+  2) [chromium-390] › tests\e2e\admin\admin.spec.ts:105:7 › ADM-01 · 3 portas e entrada com 1 ação › nenhuma tela do admin rola na horizontal (320 e largura do projeto) 
+
+    Error: page.goto: net::ERR_ABORTED at http://localhost:3210/admin/arquivo/imagens
+    Call log:
+      - navigating to "http://localhost:3210/admin/arquivo/imagens", waiting until "load"
+
+
+      109 |       await page.setViewportSize({ width: largura, height: 844 })
+      110 |       for (const rota of ROTAS_ADMIN) {
+    > 111 |         await page.goto(rota)
+          |                    ^
+      112 |         medidas.push({ rota, largura, excessoPx: await excessoHorizontal(page) })
+      113 |       }
+      114 |     }
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:111:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-6faec-l-320-e-largura-do-projeto--chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-6faec-l-320-e-largura-do-projeto--chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-6faec-l-320-e-largura-do-projeto--chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-6faec-l-320-e-largura-do-projeto--chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-6faec-l-320-e-largura-do-projeto--chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[6/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:124:7 › ADM-01 · 3 portas e entrada com 1 ação › Arquivo tem ≤ 5 portas; telas irmãs ficam em abas
+  3) [chromium-390] › tests\e2e\admin\admin.spec.ts:373:7 › ADM-06 · seu site em 3 passos e configurações › Seu site em 3 passos: 3 itens do estado real, sem atalhos repetidos, some quando os 3 estão feitos 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('[data-slot=seu-site-3-passos]')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('[data-slot=seu-site-3-passos]') with timeout 10000ms
+      - waiting for locator('[data-slot=seu-site-3-passos]')
+
+
+      375 |     const bloco = page.locator("[data-slot=seu-site-3-passos]")
+      376 |     // Offline não há banco: o bloco aparece com o passo "banco" por fazer.
+    > 377 |     await expect(bloco).toBeVisible()
+          |                         ^
+      378 |     await expect(bloco.locator("li[data-passo]")).toHaveText([/Guardar o site na internet/, /Publicar o primeiro texto/, /Subir o primeiro áudio/])
+      379 |     await expect(bloco.locator("li[data-passo=banco]")).toHaveAttribute("data-feito", "false")
+      380 |     // Há textos no ar no catálogo: o passo 2 é calculado como feito.
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:377:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-f28de-me-quando-os-3-estão-feitos-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-06-·-s-f28de-me-quando-os-3-estão-feitos-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-06-·-s-f28de-me-quando-os-3-estão-feitos-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-f28de-me-quando-os-3-estão-feitos-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-06-·-s-f28de-me-quando-os-3-estão-feitos-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  4) [chromium-390] › tests\e2e\admin\admin.spec.ts:124:7 › ADM-01 · 3 portas e entrada com 1 ação › Arquivo tem ≤ 5 portas; telas irmãs ficam em abas 
+
+    Error: page.goto: net::ERR_ABORTED at http://localhost:3210/admin/arquivo/conversas
+    Call log:
+      - navigating to "http://localhost:3210/admin/arquivo/conversas", waiting until "load"
+
+
+      126 |     const portas = page.locator("main ul > li > a")
+      127 |     expect(await portas.count()).toBeLessThanOrEqual(5)
+    > 128 |     await page.goto("/admin/arquivo/conversas")
+          |                ^
+      129 |     await expect(page.getByRole("navigation", { name: "Perguntas e cadastros" }).getByRole("link")).toHaveCount(2)
+      130 |   })
+      131 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:128:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-4ccc9-s-telas-irmãs-ficam-em-abas-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-4ccc9-s-telas-irmãs-ficam-em-abas-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-4ccc9-s-telas-irmãs-ficam-em-abas-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-4ccc9-s-telas-irmãs-ficam-em-abas-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-4ccc9-s-telas-irmãs-ficam-em-abas-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[7/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:389:7 › ADM-06 · seu site em 3 passos e configurações › Configurações numa página: sanfona com 3 seções, cada controle com ajuda e salvamento automático
+[8/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:132:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs saíram
+[9/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:139:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs: tudo o que a navegação alcança abre, e toda tela do admin é alcançável
+[10/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:413:7 › ADM-06 · seu site em 3 passos e configurações › controles: interruptor com ajuda liga/desliga com Desfazer, upload da imagem do topo com Desfazer, senha da IA pede confirmação
+  5) [chromium-390] › tests\e2e\admin\admin.spec.ts:139:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs: tudo o que a navegação alcança abre, e toda tela do admin é alcançável 
+
+    Error: /admin/arquivo/imagens/capa não é alcançável pela navegação
+
+    expect(received).toContain(expected) // indexOf
+
+    Expected value: "/admin/arquivo/imagens/capa"
+    Received array: ["/admin", "/admin/leitoras", "/admin/conexoes", "/admin/arquivo", "/admin/texto/novo", "/admin/texto/biblia/manifesto", "/admin/texto/contos/amara", "/admin/texto/livro/01", "/admin/arquivo/imagens", "/admin/arquivo/configuracoes", …]
+
+      163 |     }
+      164 |     for (const rota of ROTAS_ADMIN.filter((r) => !r.includes("?") && !r.startsWith("/admin/texto/livro"))) {
+    > 165 |       expect([...vistas], `${rota} não é alcançável pela navegação`).toContain(rota)
+          |                                                                      ^
+      166 |     }
+      167 |   })
+      168 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:165:70
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-12a06--tela-do-admin-é-alcançável-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-12a06--tela-do-admin-é-alcançável-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-12a06--tela-do-admin-é-alcançável-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-12a06--tela-do-admin-é-alcançável-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-12a06--tela-do-admin-é-alcançável-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:169:7 › ADM-01 · 3 portas e entrada com 1 ação › lista com busca e filtro por tipo
+  6) [chromium-390] › tests\e2e\admin\admin.spec.ts:413:7 › ADM-06 · seu site em 3 passos e configurações › controles: interruptor com ajuda liga/desliga com Desfazer, upload da imagem do topo com Desfazer, senha da IA pede confirmação 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('#cfg-abertura li[data-banner=slot-inicio]')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('#cfg-abertura li[data-banner=slot-inicio]') with timeout 10000ms
+      - waiting for locator('#cfg-abertura li[data-banner=slot-inicio]')
+
+
+      465 |     await page.goto("/admin/arquivo/configuracoes?abrir=abertura")
+      466 |     const cartao = page.locator("#cfg-abertura li[data-banner=slot-inicio]")
+    > 467 |     await expect(cartao).toBeVisible()
+          |                          ^
+      468 |     const arquivo = cartao.locator("input[type=file]")
+      469 |     const ajudaUpload = await page.locator(`[id="${await arquivo.getAttribute("aria-describedby")}"]`).innerText()
+      470 |     expect(ajudaUpload.trim().length).toBeGreaterThan(20)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:467:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-6c588-enha-da-IA-pede-confirmação-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-06-·-s-6c588-enha-da-IA-pede-confirmação-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-06-·-s-6c588-enha-da-IA-pede-confirmação-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-6c588-enha-da-IA-pede-confirmação-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-06-·-s-6c588-enha-da-IA-pede-confirmação-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[12/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:483:7 › ADM-06 · seu site em 3 passos e configurações › 5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio)
+  7) [chromium-390] › tests\e2e\admin\admin.spec.ts:169:7 › ADM-01 · 3 portas e entrada com 1 ação › lista com busca e filtro por tipo 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Buscar texto pelo título')
+
+
+      169 |   test("lista com busca e filtro por tipo", async ({ page }) => {
+      170 |     await page.goto("/admin")
+    > 171 |     await page.getByLabel("Buscar texto pelo título").fill("amara")
+          |                                                       ^
+      172 |     const linhas = page.locator("[data-slot=lista-textos] li a")
+      173 |     await expect.poll(() => linhas.count()).toBeGreaterThan(0)
+      174 |     for (const t of await linhas.allInnerTexts()) expect(t.toLowerCase()).toContain("amara")
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:171:55
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-99fa4-com-busca-e-filtro-por-tipo-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-99fa4-com-busca-e-filtro-por-tipo-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-99fa4-com-busca-e-filtro-por-tipo-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-99fa4-com-busca-e-filtro-por-tipo-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-99fa4-com-busca-e-filtro-por-tipo-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:180:7 › ADM-01 · 3 portas e entrada com 1 ação › axe sem violações graves nas telas do admin
+  8) [chromium-390] › tests\e2e\admin\admin.spec.ts:180:7 › ADM-01 · 3 portas e entrada com 1 ação › axe sem violações graves nas telas do admin 
+
+    Error: Violações axe em http://localhost:3210/admin/texto/livro/01
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "color-contrast (serious): 7 nó(s) — Elements must meet minimum color contrast ratio thresholds",
+    + ]
+
+       at e2e\_helpers\axe.ts:32
+
+      30 |   const graves = violacoes.filter((v) => v.impact === "critical" || v.impact === "serious")
+      31 |   const resumo = graves.map((v) => `${v.id} (${v.impact}): ${v.nodes.length} nó(s) — ${v.help}`)
+    > 32 |   expect(resumo, `Violações axe em ${page.url()}`).toEqual([])
+         |                                                    ^
+      33 |   return violacoes
+      34 | }
+      35 |
+        at esperarSemViolacoes (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\axe.ts:32:52)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:184:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-7231b-s-graves-nas-telas-do-admin-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-7231b-s-graves-nas-telas-do-admin-chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-01-·-3-7231b-s-graves-nas-telas-do-admin-chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-01-·-3-7231b-s-graves-nas-telas-do-admin-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-01-·-3-7231b-s-graves-nas-telas-do-admin-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:190:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer em 1 (tarefas 16 e 18)
+  9) [chromium-390] › tests\e2e\admin\admin.spec.ts:190:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer em 1 (tarefas 16 e 18) 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Publicado.')
+    Expected: visible
+    Error: strict mode violation: getByText('Publicado.') resolved to 2 elements:
+        1) <div data-title="" class="font-medium text-pretty">Publicado.</div> aka getByText('Publicado.', { exact: true })
+        2) <h2 id="radix-_r_1_" data-slot="sheet-title" class="font-sans text-ui font-bold uppercase tracking-[0.14em]">Publicado. Agora, o Substack</h2> aka getByRole('heading', { name: 'Publicado. Agora, o Substack' })
+
+    Call log:
+      - Expect "toBeVisible" getByText('Publicado.') with timeout 10000ms
+      - waiting for getByText('Publicado.')
+
+
+      200 |     })
+      201 |     expect(toques).toBeLessThanOrEqual(3)
+    > 202 |     await expect(page.getByText("Publicado.")).toBeVisible()
+          |                                                ^
+      203 |     await expect(barra(page)).toContainText("No ar")
+      204 |     expect(await page.locator("[role=alertdialog]").count()).toBe(0)
+      205 |
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:202:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-02-·-p-05749-fazer-em-1-tarefas-16-e-18--chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e2e-admin-admin-ADM-02-·-p-05749-fazer-em-1-tarefas-16-e-18--chromium-390\error-context.md
+
+    Error Context: test-results\e2e-admin-admin-ADM-02-·-p-05749-fazer-em-1-tarefas-16-e-18--chromium-390\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-02-·-p-05749-fazer-em-1-tarefas-16-e-18--chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-02-·-p-05749-fazer-em-1-tarefas-16-e-18--chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[15/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:213:7 › ADM-02 · publicar, agendar e desfazer › publicar e tirar do ar direto na linha da lista: 1 toque cada, com Desfazer
+  10) [chromium-390] › tests\e2e\admin\admin.spec.ts:213:7 › ADM-02 · publicar, agendar e desfazer › publicar e tirar do ar direto na linha da lista: 1 toque cada, com Desfazer 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-11\traces\8b7c9a4f0502406f14eb-d6674028be5477a7d7c8-recording1.network' -> 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-11\traces\8b7c9a4f0502406f14eb-d6674028be5477a7d7c8-recording1-pwnetcopy-1.network'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, open 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-11\traces\resources\984df2a94a265a35f817bf2882473fc0.jsonl'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-11\traces\8b7c9a4f0502406f14eb-d6674028be5477a7d7c8.network' -> 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-11\traces\8b7c9a4f0502406f14eb-d6674028be5477a7d7c8-recording2.network'
+
+    Error: locator.tap: Test ended.
+    Call log:
+      - waiting for getByRole('button', { name: 'Publicar: Teste linha chromium-390 1796652598665' })
+
+
+       at e2e\_helpers\count-taps.ts:34
+
+      32 |     async tocar(alvo) {
+      33 |       toques++
+    > 34 |       if (toque) await alvo.tap()
+         |                             ^
+      35 |       else await alvo.click()
+      36 |     },
+      37 |     async tecla(p, tecla) {
+        at Object.tocar (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:34:29)
+        at tarefa (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:218:15)
+        at countTaps (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:61:9)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:217:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-02-·-p-0efe8-a-1-toque-cada-com-Desfazer-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-02-·-p-0efe8-a-1-toque-cada-com-Desfazer-chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-02-·-p-0efe8-a-1-toque-cada-com-Desfazer-chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[16/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:226:7 › ADM-02 · publicar, agendar e desfazer › rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s
+  11) [chromium-390] › tests\e2e\admin\admin.spec.ts:226:7 › ADM-02 · publicar, agendar e desfazer › rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[17/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:261:7 › ADM-02 · publicar, agendar e desfazer › leitor não carrega Tiptap
+[18/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:272:7 › ADM-02 · publicar, agendar e desfazer › agendar em até 5 toques (tarefa 17)
+[19/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:286:7 › ADM-02 · publicar, agendar e desfazer › autosave sem botão Salvar
+[20/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:295:7 › ADM-05 · editor padrão Google Docs › a barra de formatação aparece no documento (390 e desktop)
+[21/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:308:7 › ADM-05 · editor padrão Google Docs › ida e volta sem perda nos textos de content/
+[22/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21)
+  12) [chromium-390] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[23/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:762:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-01: a entrada tem só ação, saúde e textos; a grade de Arquivo não repete a navegação nem outro cartão
+[24/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:800:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-03 / IDV-06: imagem da home (Banners) em 3 toques a partir da entrada: Arquivo → Trocar → arquivo, com Desfazer
+[25/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:822:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-06: varredura de jargão técnico no texto visível de todas as telas do admin
+[26/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:839:7 › ANL-03 · Leitoras › axe e rolagem horizontal a 320 e 390 em Leitoras e nas telas novas do admin (evidência gravada)
+[27/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:860:7 › ANL-03 · Leitoras › 1 toque até a tela, ≤ 4 números na primeira dobra (tarefa 22)
+[28/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:873:7 › ANL-03 · Leitoras › quantas terminaram X e onde abandonam X em ≤ 2 toques (tarefas 23 e 24)
+[29/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:887:7 › ANL-03 · Leitoras › todo gráfico tem tabela equivalente; Hoje vazio tem estado desenhado
+[30/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:898:7 › Moderação e saúde › aprovar uma conversa em ≤ 3 toques (tarefa 25)
+[31/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:911:7 › Moderação e saúde › ADM-04: as 4 falhas (Supabase, IA, áudio, publicação agendada) aparecem em ≤ 60 s, com 1 ação e sem números
+[32/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:936:7 › Moderação e saúde › ADM-04: as falhas secundárias também têm 1 ação
+[33/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:945:7 › Moderação e saúde › ADM-04: as 4 falhas do critério (banco, keep-alive > 26 h, envio de áudio, CSP) em ≤ 60 s, 1 ação, 0 números (evidência gravada)
+[34/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:979:7 › Moderação e saúde › ADM-04: a saúde vem de rota só de servidor guardada por requireAdmin() e a linha não tem números
+[35/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:1002:7 › Moderação e saúde › rotas de escrita do admin recusam sem papel? (offline libera; produção nega via requireAdmin)
+[36/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:1017:5 › mobile: o admin inteiro funciona a 390px
+[37/238] [chromium-390] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual
+  13) [chromium-390] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[38/238] [chromium-390] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min
+  14) [chromium-390] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[39/238] [chromium-390] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s
+  15) [chromium-390] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[40/238] [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio
+  16) [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[41/238] [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio
+  17) [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[42/238] [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%'
+  18) [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%' 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[43/238] [chromium-390] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor
+  19) [chromium-390] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[44/238] [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador
+  20) [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[45/238] [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta
+  21) [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[46/238] [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral)
+  22) [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[47/238] [chromium-390] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual
+  23) [chromium-390] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[48/238] [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568
+  24) [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[49/238] [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844
+  25) [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[50/238] [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900
+  26) [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[51/238] [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080
+  27) [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[52/238] [chromium-390] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30%
+  28) [chromium-390] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30% 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[53/238] [chromium-390] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato
+  29) [chromium-390] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[54/238] [chromium-390] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo
+  30) [chromium-390] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[55/238] [chromium-390] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima
+  31) [chromium-390] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[56/238] [chromium-390] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis
+  32) [chromium-390] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[57/238] [chromium-390] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada
+  33) [chromium-390] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[58/238] [chromium-390] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho
+  34) [chromium-390] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[59/238] [chromium-390] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo
+  35) [chromium-390] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[60/238] [chromium-390] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main>
+  36) [chromium-390] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main> 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[61/238] [chromium-390] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px
+  37) [chromium-390] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[62/238] [chromium-390] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos
+  38) [chromium-390] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[63/238] [chromium-390] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque
+  39) [chromium-390] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[64/238] [chromium-390] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques
+  40) [chromium-390] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[65/238] [chromium-390] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável
+  41) [chromium-390] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[66/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha
+  42) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[67/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia
+  43) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[68/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista
+  44) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[69/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe
+  45) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[70/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor
+  46) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[71/238] [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS
+  47) [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[72/238] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+[73/238] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+[74/238] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+[75/238] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+[76/238] [chromium-390] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[77/238] [chromium-390] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+[78/238] [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem
+  48) [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[79/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+  49) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[80/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque
+  50) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[81/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto
+  51) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[82/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00
+  52) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[83/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01
+  53) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[84/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02
+  54) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[85/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03
+  55) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[86/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04
+  56) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[87/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05
+  57) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[88/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06
+  58) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[89/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07
+  59) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[90/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08
+  60) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[91/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru
+  61) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[92/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares
+  62) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[93/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede
+  63) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[94/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque
+  64) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[95/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco
+  65) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[96/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela
+  66) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[97/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308
+  67) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[98/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante
+  68) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[99/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece
+  69) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[100/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo
+  70) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[101/238] [chromium-390] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05)
+  71) [chromium-390] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[102/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque
+  72) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[103/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única
+  73) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[104/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro)
+  74) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[105/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos
+  75) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[106/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+  76) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[107/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+  77) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[108/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+  78) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[109/238] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra
+  79) [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[110/238] [chromium-1440] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques
+  80) [chromium-1440] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[111/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26)
+  81) [chromium-1440] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[112/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:105:7 › ADM-01 · 3 portas e entrada com 1 ação › nenhuma tela do admin rola na horizontal (320 e largura do projeto)
+[113/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:124:7 › ADM-01 · 3 portas e entrada com 1 ação › Arquivo tem ≤ 5 portas; telas irmãs ficam em abas
+[114/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:132:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs saíram
+[115/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:139:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs: tudo o que a navegação alcança abre, e toda tela do admin é alcançável
+[116/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:169:7 › ADM-01 · 3 portas e entrada com 1 ação › lista com busca e filtro por tipo
+[117/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:180:7 › ADM-01 · 3 portas e entrada com 1 ação › axe sem violações graves nas telas do admin
+[118/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:190:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer em 1 (tarefas 16 e 18)
+[119/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:213:7 › ADM-02 · publicar, agendar e desfazer › publicar e tirar do ar direto na linha da lista: 1 toque cada, com Desfazer
+[120/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:226:7 › ADM-02 · publicar, agendar e desfazer › rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s
+[121/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:261:7 › ADM-02 · publicar, agendar e desfazer › leitor não carrega Tiptap
+[122/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:272:7 › ADM-02 · publicar, agendar e desfazer › agendar em até 5 toques (tarefa 17)
+[123/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:286:7 › ADM-02 · publicar, agendar e desfazer › autosave sem botão Salvar
+[124/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:295:7 › ADM-05 · editor padrão Google Docs › a barra de formatação aparece no documento (390 e desktop)
+[125/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:308:7 › ADM-05 · editor padrão Google Docs › ida e volta sem perda nos textos de content/
+[126/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:333:7 › ADM-05 · editor padrão Google Docs › 390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada
+  82) [chromium-1440] › tests\e2e\admin\admin.spec.ts:333:7 › ADM-05 · editor padrão Google Docs › 390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[127/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:373:7 › ADM-06 · seu site em 3 passos e configurações › Seu site em 3 passos: 3 itens do estado real, sem atalhos repetidos, some quando os 3 estão feitos
+[128/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:389:7 › ADM-06 · seu site em 3 passos e configurações › Configurações numa página: sanfona com 3 seções, cada controle com ajuda e salvamento automático
+[129/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:413:7 › ADM-06 · seu site em 3 passos e configurações › controles: interruptor com ajuda liga/desliga com Desfazer, upload da imagem do topo com Desfazer, senha da IA pede confirmação
+[130/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:483:7 › ADM-06 · seu site em 3 passos e configurações › 5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio)
+[131/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:578:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia
+[132/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:597:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo
+[133/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:619:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve
+[134/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:619:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve
+[135/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:636:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao site
+[136/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:650:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar
+[137/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:672:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela interface
+[138/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:697:7 › AUD-04 · áudio em 3 ações › escolher → aguardar → publicar, com os estados em ordem (tarefa 19)
+[139/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:715:7 › AUD-04 · áudio em 3 ações › arquivo que não é áudio é recusado em português, com 1 ação
+[140/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › capa (tarefa 21)
+[141/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21)
+  83) [chromium-1440] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[142/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:762:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-01: a entrada tem só ação, saúde e textos; a grade de Arquivo não repete a navegação nem outro cartão
+[143/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:800:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-03 / IDV-06: imagem da home (Banners) em 3 toques a partir da entrada: Arquivo → Trocar → arquivo, com Desfazer
+[144/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:822:7 › Ciclo 1 · uma porta, sem atalhos repetidos e sem jargão › ADM-06: varredura de jargão técnico no texto visível de todas as telas do admin
+[145/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:839:7 › ANL-03 · Leitoras › axe e rolagem horizontal a 320 e 390 em Leitoras e nas telas novas do admin (evidência gravada)
+[146/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:860:7 › ANL-03 · Leitoras › 1 toque até a tela, ≤ 4 números na primeira dobra (tarefa 22)
+[147/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:873:7 › ANL-03 · Leitoras › quantas terminaram X e onde abandonam X em ≤ 2 toques (tarefas 23 e 24)
+[148/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:887:7 › ANL-03 · Leitoras › todo gráfico tem tabela equivalente; Hoje vazio tem estado desenhado
+[149/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:898:7 › Moderação e saúde › aprovar uma conversa em ≤ 3 toques (tarefa 25)
+[150/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:911:7 › Moderação e saúde › ADM-04: as 4 falhas (Supabase, IA, áudio, publicação agendada) aparecem em ≤ 60 s, com 1 ação e sem números
+[151/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:936:7 › Moderação e saúde › ADM-04: as falhas secundárias também têm 1 ação
+[152/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:945:7 › Moderação e saúde › ADM-04: as 4 falhas do critério (banco, keep-alive > 26 h, envio de áudio, CSP) em ≤ 60 s, 1 ação, 0 números (evidência gravada)
+[153/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:979:7 › Moderação e saúde › ADM-04: a saúde vem de rota só de servidor guardada por requireAdmin() e a linha não tem números
+[154/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:1002:7 › Moderação e saúde › rotas de escrita do admin recusam sem papel? (offline libera; produção nega via requireAdmin)
+[155/238] [chromium-1440] › tests\e2e\admin\admin.spec.ts:1017:5 › mobile: o admin inteiro funciona a 390px
+[156/238] [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual
+  84) [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[157/238] [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min
+  85) [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[158/238] [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s
+  86) [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[159/238] [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio
+  87) [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[160/238] [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio
+  88) [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[161/238] [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%'
+  89) [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%' 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[162/238] [chromium-1440] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor
+  90) [chromium-1440] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[163/238] [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador
+  91) [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[164/238] [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta
+  92) [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[165/238] [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral)
+  93) [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[166/238] [chromium-1440] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual
+  94) [chromium-1440] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[167/238] [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568
+  95) [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[168/238] [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844
+  96) [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[169/238] [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900
+  97) [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[170/238] [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080
+  98) [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[171/238] [chromium-1440] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30%
+  99) [chromium-1440] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30% 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[172/238] [chromium-1440] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato
+  100) [chromium-1440] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[173/238] [chromium-1440] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo
+  101) [chromium-1440] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[174/238] [chromium-1440] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima
+  102) [chromium-1440] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[175/238] [chromium-1440] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis
+  103) [chromium-1440] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[176/238] [chromium-1440] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada
+  104) [chromium-1440] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[177/238] [chromium-1440] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho
+  105) [chromium-1440] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[178/238] [chromium-1440] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo
+  106) [chromium-1440] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[179/238] [chromium-1440] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main>
+  107) [chromium-1440] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main> 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[180/238] [chromium-1440] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px
+  108) [chromium-1440] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[181/238] [chromium-1440] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos
+  109) [chromium-1440] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[182/238] [chromium-1440] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque
+  110) [chromium-1440] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[183/238] [chromium-1440] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques
+  111) [chromium-1440] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[184/238] [chromium-1440] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável
+  112) [chromium-1440] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[185/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha
+  113) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[186/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia
+  114) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[187/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista
+  115) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[188/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe
+  116) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[189/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor
+  117) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[190/238] [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS
+  118) [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[191/238] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: / cai em /manutencao legível
+[192/238] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:34:7 › HEU-02 · manutenção ligada: /mundo cai em /manutencao legível
+[193/238] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /contos/amara continua legível
+[194/238] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:64:7 › HEU-02 · manutenção ligada: /livro/01 continua legível
+[195/238] [chromium-1440] › tests\e2e\mundo\heu02-manutencao.spec.ts:72:5 › HEU-02 · manutenção ligada: o primeiro texto da lista abre
+[196/238] [chromium-1440] › tests\e2e\mundo\heu02-vazio.spec.ts:23:5 › HEU-02 · /mundo vazio: traço, 1 frase, 1 ação, sem tela em branco
+[197/238] [chromium-1440] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem
+  119) [chromium-1440] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[198/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral
+  120) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[199/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque
+  121) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[200/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto
+  122) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[201/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00
+  123) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[202/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01
+  124) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[203/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02
+  125) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[204/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03
+  126) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[205/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04
+  127) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[206/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05
+  128) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[207/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06
+  129) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[208/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07
+  130) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[209/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08
+  131) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[210/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru
+  132) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[211/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares
+  133) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[212/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede
+  134) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[213/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque
+  135) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[214/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco
+  136) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[215/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela
+  137) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[216/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308
+  138) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[217/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante
+  139) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[218/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece
+  140) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[219/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo
+  141) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[220/238] [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05)
+  142) [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[221/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque
+  143) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[222/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única
+  144) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[223/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro)
+  145) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro) 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[224/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos
+  146) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[225/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+  147) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[226/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+  148) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[227/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+  149) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[228/238] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra
+  150) [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+  151) [chromium-390] › tests\e2e\admin\admin.spec.ts:483:7 › ADM-06 · seu site em 3 passos e configurações › 5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio) 
+
+    Test timeout of 600000ms exceeded.
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, open 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\8b7c9a4f0502406f14eb-e5266b49bb17c745ec6f-recording2.trace'
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\8b7c9a4f0502406f14eb-e5266b49bb17c745ec6f-recording1.network' -> 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\8b7c9a4f0502406f14eb-e5266b49bb17c745ec6f-recording1-pwnetcopy-1.network'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, open 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\resources\9d8a8871a1525b82f743f4cf94b6ea3a.jsonl'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\8b7c9a4f0502406f14eb-e5266b49bb17c745ec6f.network' -> 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-8\traces\8b7c9a4f0502406f14eb-e5266b49bb17c745ec6f-recording3.network'
+
+    Error: locator.tap: Test ended.
+    Call log:
+      - waiting for getByRole('navigation', { name: 'Admin' }).getByRole('link', { name: 'Arquivo' })
+
+
+       at e2e\_helpers\count-taps.ts:34
+
+      32 |     async tocar(alvo) {
+      33 |       toques++
+    > 34 |       if (toque) await alvo.tap()
+         |                             ^
+      35 |       else await alvo.click()
+      36 |     },
+      37 |     async tecla(p, tecla) {
+        at Object.tocar (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:34:29)
+        at irParaConfig (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:488:15)
+        at tarefa (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:499:13)
+        at countTaps (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:61:9)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\admin.spec.ts:498:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-30aa5-rtura-imagem-da-home-áudio--chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e2e-admin-admin-ADM-06-·-s-30aa5-rtura-imagem-da-home-áudio--chromium-390\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e2e-admin-admin-ADM-06-·-s-30aa5-rtura-imagem-da-home-áudio--chromium-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[229/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:578:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia
+  152) [chromium-390] › tests\e2e\admin\admin.spec.ts:578:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+
+[230/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:597:7 › HEU-03 · arquivar com desfazer e exclusão nominal › título vazio é avisado ao sair do campo
+[231/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:619:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (capa): Arquivar e Desfazer devolve
+[232/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:619:9 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › imagem (personagem): Arquivar e Desfazer devolve
+[233/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:636:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › conversa: ocultar e Desfazer devolve ao site
+[234/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:650:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › áudio: tirar do ar e Desfazer volta a publicar
+[235/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:672:7 › HEU-03 · arquivar → aviso → Desfazer em cada tipo › nenhum DELETE físico alcançável pela interface
+[236/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:697:7 › AUD-04 · áudio em 3 ações › escolher → aguardar → publicar, com os estados em ordem (tarefa 19)
+[237/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:715:7 › AUD-04 · áudio em 3 ações › arquivo que não é áudio é recusado em português, com 1 ação
+[238/238] [chromium-390] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › capa (tarefa 21)
+  153) [chromium-390] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques 
+
+    Test timeout of 900000ms exceeded.
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-0\traces\46821e87311d1c4af732-f7bc2566199bf95ec25f-recording1.network' -> 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-0\traces\46821e87311d1c4af732-f7bc2566199bf95ec25f-recording1-pwnetcopy-1.network'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, open 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-0\traces\46821e87311d1c4af732-f7bc2566199bf95ec25f.trace'
+
+    Error: locator.tap: Test ended.
+    Call log:
+      - waiting for getByRole('navigation', { name: 'Admin' }).getByRole('link', { name: 'Arquivo' })
+
+
+       at e2e\_helpers\count-taps.ts:34
+
+      32 |     async tocar(alvo) {
+      33 |       toques++
+    > 34 |       if (toque) await alvo.tap()
+         |                             ^
+      35 |       else await alvo.click()
+      36 |     },
+      37 |     async tecla(p, tecla) {
+        at Object.tocar (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:34:29)
+        at tarefa (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\adm06-tarefas.spec.ts:41:15)
+        at countTaps (D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\_helpers\count-taps.ts:61:9)
+        at D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\tests\e2e\admin\adm06-tarefas.spec.ts:40:39
+
+    Error: ENOENT: no such file or directory, open 'D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\test-results\.playwright-artifacts-0\044d9a60978f06ca3d6f8f4126152e48.zip'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\e2e-admin-adm06-tarefas-AD-fc0a3-e-configuração-em-≤4-toques-chromium-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  Slow test file: [chromium-390] › tests\e2e\admin\adm06-tarefas.spec.ts (15.0m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  153 failed
+    [chromium-390] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26) 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:105:7 › ADM-01 · 3 portas e entrada com 1 ação › nenhuma tela do admin rola na horizontal (320 e largura do projeto) 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:124:7 › ADM-01 · 3 portas e entrada com 1 ação › Arquivo tem ≤ 5 portas; telas irmãs ficam em abas 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:139:7 › ADM-01 · 3 portas e entrada com 1 ação › rotas órfãs: tudo o que a navegação alcança abre, e toda tela do admin é alcançável 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:169:7 › ADM-01 · 3 portas e entrada com 1 ação › lista com busca e filtro por tipo 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:180:7 › ADM-01 · 3 portas e entrada com 1 ação › axe sem violações graves nas telas do admin 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:190:7 › ADM-02 · publicar, agendar e desfazer › texto novo nasce rascunho; publicar em 3 toques; desfazer em 1 (tarefas 16 e 18) 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:213:7 › ADM-02 · publicar, agendar e desfazer › publicar e tirar do ar direto na linha da lista: 1 toque cada, com Desfazer 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:226:7 › ADM-02 · publicar, agendar e desfazer › rascunho dá 404 para a leitora; publicado aparece no leitor em ≤ 10 s 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:373:7 › ADM-06 · seu site em 3 passos e configurações › Seu site em 3 passos: 3 itens do estado real, sem atalhos repetidos, some quando os 3 estão feitos 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:413:7 › ADM-06 · seu site em 3 passos e configurações › controles: interruptor com ajuda liga/desliga com Desfazer, upload da imagem do topo com Desfazer, senha da IA pede confirmação 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:483:7 › ADM-06 · seu site em 3 passos e configurações › 5 tarefas de configuração em ≤ 4 toques cada, com Desfazer (título, perguntas, abertura, imagem da home, áudio) 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:578:7 › HEU-03 · arquivar com desfazer e exclusão nominal › arquivar desfaz pelo aviso; excluir só de Arquivados com diálogo que nomeia 
+    [chromium-390] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) 
+    [chromium-390] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual 
+    [chromium-390] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min 
+    [chromium-390] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s 
+    [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio 
+    [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio 
+    [chromium-390] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%' 
+    [chromium-390] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor 
+    [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador 
+    [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta 
+    [chromium-390] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral) 
+    [chromium-390] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+    [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568 
+    [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844 
+    [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+    [chromium-390] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080 
+    [chromium-390] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30% 
+    [chromium-390] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato 
+    [chromium-390] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo 
+    [chromium-390] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima 
+    [chromium-390] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis 
+    [chromium-390] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada 
+    [chromium-390] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho 
+    [chromium-390] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo 
+    [chromium-390] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main> 
+    [chromium-390] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px 
+    [chromium-390] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos 
+    [chromium-390] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque 
+    [chromium-390] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques 
+    [chromium-390] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+    [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS 
+    [chromium-390] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo 
+    [chromium-390] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro) 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+    [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra 
+    [chromium-1440] › tests\e2e\admin\adm06-tarefas.spec.ts:33:5 › ADM-06: 5 tarefas de configuração em ≤4 toques 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:93:7 › ADM-01 · 3 portas e entrada com 1 ação › navegação com 3 itens, 1 botão primário e saúde visível ao entrar (tarefa 26) 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:333:7 › ADM-05 · editor padrão Google Docs › 390 com teclado aberto: a barra fica acima do teclado e não cobre a linha digitada 
+    [chromium-1440] › tests\e2e\admin\admin.spec.ts:733:9 › ADM-03 · trocar imagem em até 4 toques › personagem (tarefa 21) 
+    [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:28:7 › ADM-02 · agendamento e efeito no leitor (função pura) › horário de São Paulo vira UTC certo e volta igual 
+    [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:39:7 › ADM-02 · agendamento e efeito no leitor (função pura) › pg_cron */5 + aviso de revalidação: todo minuto do dia entra no ar em ≤ 11 min 
+    [chromium-1440] › tests\e2e\admin\agendamento.spec.ts:65:7 › ADM-02 · agendamento e efeito no leitor (função pura) › publicar invalida catalogo e doc:<slug> na hora; cache com tags simulado mostra o texto em ≤ 10 s 
+    [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · texto renomeado para .mp3: mensagem de formato, 1 ação, sem envio 
+    [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:26:7 › AUD-04 · WAV com cabeçalho e corpo ilegível: mensagem de formato, 1 ação, sem envio 
+    [chromium-1440] › tests\e2e\admin\audio-envio.spec.ts:67:5 › AUD-04 · WAV válido chega a 'Pronto para ouvir' em qualquer navegador, começando por 'Enviando N%' 
+    [chromium-1440] › tests\e2e\admin\idv08-admin-leitor.spec.ts:121:7 › IDV-08 · leitor × admin: mesmo componente, mesmo pixel › header, botões e campo do admin iguais aos do leitor 
+    [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:18:5 › 7 dias saudáveis lidos a cada 5 min: 0 falsos alarmes, mesmo com atraso de até 2 h do agendador 
+    [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:35:5 › janela de tolerância: 25h59 não alerta; 26h01 alerta; keep-alive ausente alerta 
+    [chromium-1440] › tests\e2e\admin\saude-regras.spec.ts:43:5 › cada falha real vira exatamente o seu problema (sem efeito colateral) 
+    [chromium-1440] › tests\e2e\home\evidencias-home.spec.ts:64:5 › HOME-01 / IDV-04 / HOME-02 · medição da home atual 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 320×568 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 390×844 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1440×900 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:62:9 › HOME-01 · primeira dobra › 1 ação primária visível sem rolar em 1920×1080 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:76:7 › HOME-01 · primeira dobra › sem modal, vídeo em autoplay ou sobreposição fixa > 30% 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:92:7 › HOME-01 · primeira dobra › com progresso no meio do texto vira 'Continuar' no parágrafo exato 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:102:7 › HOME-01 · primeira dobra › abaixo de 3% abre no topo 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:107:7 › HOME-01 · primeira dobra › acima de 95% a obra conta como lida e a retomada passa para a próxima 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:116:7 › HOME-02 · caminho de leitura e personagens › no máximo 25 focáveis 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:121:7 › HOME-02 · caminho de leitura e personagens › carrosséis sem clones, sem vazamento, sem autoplay e 1 parada de Tab cada 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:142:7 › HOME-02 · caminho de leitura e personagens › ← → / Home / End movem o foco entre os cards sem sair do trilho 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:156:7 › HOME-02 · caminho de leitura e personagens › Comece por aqui (FLX-01): Bíblia → contos → livro, 1 ação por passo 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:166:7 › HOME-02 · caminho de leitura e personagens › alvos de toque ≥ 44px dentro do <main> 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:178:7 › HOME-02 · caminho de leitura e personagens › sem rolagem horizontal de 320 a 1920px 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:188:7 › Tarefas da §4 › tarefa 1 · primeira leitura (Bíblia) em 1 toque, sem campos 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:200:7 › Tarefas da §4 › tarefa 2 · retomar em 1 toque 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:209:7 › Tarefas da §4 › tarefa 10 · ficha de personagem em até 2 toques 
+    [chromium-1440] › tests\e2e\home\home.spec.ts:220:7 › Tarefas da §4 › teclado · 'Pular para o texto' é o primeiro focável 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:41:7 › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:100:7 › MUN-03 · focáveis em /mundo e tabelas da bíblia › medida única: /mundo e as partes da bíblia 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:133:7 › MUN-05 · lista pública sem números nem conversas não aprovadas › /conversar 308, sem chat flutuante, sem dígitos na lista 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:159:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:217:7 › NAV-01 · rotas internas e aria-current › curl nas rotas proibidas e aria-current em cada rota do leitor 
+    [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:256:7 › HEU-02 · /mundo carregando: skeleton sem spinner e CLS na troca › navegação com o RSC segurado 3 s, captura e CLS 
+    [chromium-1440] › tests\e2e\mundo\mun02-fichas.spec.ts:36:5 › MUN-02 · as 9 fichas: dobra ≤ 4 blocos, details fechados, 0 proibidos, Oruku sem imagem 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:70:7 › MUN-03 · /mundo › tarefa 10: ficha a partir de /mundo em 1 toque 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: manifesto 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-00 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-01 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-02 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-03 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-04 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-05 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-06 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-07 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: parte-08 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-koru 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:84:9 › MUN-03 · bíblia no esqueleto de leitura › tabelas rotuladas e página sem rolagem lateral: glossario-de-lugares 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:112:7 › MUN-02 · fichas › primeira dobra enxuta, details fechados, vocabulário quadrúpede 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:129:7 › MUN-02 · fichas › tarefa 11: conto a partir da ficha em 1 toque 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:140:7 › LEI-08 · glossário › tarefa 8: 5 termos abrem sem navegar, sheet ≤ 40%, Esc devolve o foco 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:166:7 › MUN-04 · galeria (N/A: removida por decisão da autora) › /galeria responde 404 e nenhuma navegação aponta para ela 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:176:7 › MUN-05 · perguntas ao mundo › /conversar responde 308 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:182:7 › MUN-05 · perguntas ao mundo › campo no topo, acordeão sem contadores e sem chat flutuante 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:199:7 › MUN-05 · perguntas ao mundo › conversa nova: guardada oculta, fora do público até aprovar; aprovada, aparece 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:250:7 › MUN-05 · perguntas ao mundo › sem resposta em 15 s, a espera vira erro com Tentar de novo 
+    [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:267:7 › MUN-05 · perguntas ao mundo › acordeão aberto sem violações axe (A11Y-04/05) 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:19:7 › R7 · partes da Bíblia em cards › PAR-01/CBI-03: Manifesto é o único 'Comece aqui', inteiro na 1ª tela, a 1 toque 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:37:7 › R7 · partes da Bíblia em cards › CBI-01/02: 1 link por card, título sem ponto, descrição da fonte única 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:62:7 › R7 · partes da Bíblia em cards › CBI-02: o card inteiro é a área de clique (4 cantos e centro) 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:82:7 › R7 · partes da Bíblia em cards › HIE-02/BUS-01: grupos rotulados, orientação 1 vez, busca antes dos grupos 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:101:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:125:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:144:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+    [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:153:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra 
+  12 skipped
+  70 did not run
+  3 passed (15.0m)

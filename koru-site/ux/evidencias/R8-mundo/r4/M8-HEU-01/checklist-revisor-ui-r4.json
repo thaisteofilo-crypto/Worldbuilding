@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-07",
+  "rodada": "R8-revisao-r4",
+  "revisor": "revisor independente, lente UI (parcimônia, cliques, hierarquia, heurísticas, fidelidade à home)",
+  "capturas": ["../M8-HIE-01/viewport1-390.png", "../M8-HIE-01/viewport1-1440.png", "../M8-PAR-05/pagina-1440.png", "../M8-PAR-05/pagina-390.png", "../M8-CAR-01/mundo-livro-390.png", "../M8-CAR-01/home-personagens-390.png", "hover-card-1440.png", "../M8-BUS-01/resultado-1440.png", "../M8-BUS-01/nada-390.png"],
+  "heuristicas": {
+    "H1 visibilidade do estado": {"nota": 9, "ok": true, "obs": "Setas desabilitadas nas pontas (setas-alcance.json, 1024 e 1440), 'Comece aqui' no 1º card, busca com 'Nada encontrado'."},
+    "H2 correspondência com o mundo": {"nota": 8, "ok": true, "obs": "Rótulos PARTE NN, GLOSSÁRIO, CAPÍTULO NN, grupos dos contos. Ressalvas: o h1 'Bíblia do Mundo' e o lede não citam Personagens nem Livro, que agora estão na página; o card da parte 06 aparece como 'Regras · Os Acordos' (o título da Bíblia é 'Os 13 Acordos')."},
+    "H3 controle e liberdade": {"nota": 9, "ok": true, "obs": "0 rotação automática em 6s, Home/End, Esc fecha a busca."},
+    "H4 consistência": {"nota": 8, "ok": true, "obs": "Card idêntico ao da home campo a campo (diff-ui-r4.json, 0 falhas em 6 larguras). Ressalvas: duas bordas esquerdas (h1, lede e regras em x=12 no celular e x=374 em 1440; trilhos e h2 em x=18/20); rótulo do epílogo 'FIM DO LIVRO' na /mundo contra 'EPÍLOGO' na home."},
+    "H5 prevenção de erros": {"nota": 10, "ok": true, "obs": "34/34 cards levam ao destino com 200, só obras publicadas."},
+    "H6 reconhecer em vez de lembrar": {"nota": 10, "ok": true, "obs": "Nome e rótulo sempre visíveis, 0 line-clamp, 0 viúvas em 5 larguras."},
+    "H7 flexibilidade e eficiência": {"nota": 9, "ok": true, "obs": "21 paradas de Tab, 1 por trilho, End leva ao último card, sumário com os 4 blocos."},
+    "H8 estética minimalista": {"nota": 9, "ok": true, "obs": "Card com 3 elementos, 0 dígito fora do rótulo, 0 áudio, 0 botão em card. Ressalva: o FimDeTexto ('Próximo: Manifesto') repete o 1º card da página e a barra flutuante 'Aa' (tamanho da letra) aparece num hub sem texto longo."},
+    "H9 recuperação de erros": {"nota": 9, "ok": true, "obs": "'Nada encontrado' na busca; estado vazio e manutenção pelos e2e heu02 (saídas da execução r3, não reexecutadas: exigem servidor com mock)."},
+    "H10 ajuda": {"nota": 9, "ok": true, "obs": "Lede de 1 frase e 'Comece aqui' bastam como orientação."}
+  },
+  "aprovadas_ge_9": 7,
+  "aprovadas_ge_8": 10
+}

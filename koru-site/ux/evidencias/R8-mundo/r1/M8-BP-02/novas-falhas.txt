@@ -1,0 +1,5 @@
+[chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+[chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra
+[chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque
+[chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra
+[chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts › MUN-01 · voltar ao texto preserva a posição › 3 textos: scrollY e parágrafo antes e depois de voltar da ficha

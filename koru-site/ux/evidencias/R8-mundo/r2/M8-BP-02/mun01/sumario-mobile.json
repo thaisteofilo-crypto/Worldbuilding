@@ -1,0 +1,20 @@
+{
+ "data": "2026-12-07T15:39:47.097Z",
+ "rodada": "r2",
+ "out": [
+  {
+   "rota": "/contos/amara",
+   "dialogo": 1,
+   "nesteNoDialogo": 1,
+   "nesteNaPagina": 1,
+   "msgs": []
+  },
+  {
+   "rota": "/livro/01",
+   "dialogo": 1,
+   "nesteNoDialogo": 1,
+   "nesteNaPagina": 1,
+   "msgs": []
+  }
+ ]
+}

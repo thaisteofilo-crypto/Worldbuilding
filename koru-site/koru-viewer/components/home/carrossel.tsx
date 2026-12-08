@@ -29,6 +29,14 @@ interface CarrosselProps {
   descricao?: string
   /** Faixa de banner no topo da seção (opcional). */
   banner?: React.ReactNode
+  /** Controle extra no cabeçalho, antes das setas (ex.: a busca da /mundo, R8 M8-BUS-01). */
+  acoes?: React.ReactNode
+  /**
+   * "pagina": cada clique na seta avança a página visível inteira (os cards
+   * que cabem, alinhados ao snap), não 1 card. Usado na /mundo (M8-CAR-06,
+   * PAR-01/02: o fim de qualquer trilho a ≤ 3 cliques); a home segue em "card".
+   */
+  passo?: "card" | "pagina"
   children: React.ReactNode
 }
 
@@ -36,7 +44,7 @@ function reduzMovimento(): boolean {
   return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
 }
 
-export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, children }: CarrosselProps) {
+export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, acoes, passo: modo = "card", children }: CarrosselProps) {
   const trilho = React.useRef<HTMLUListElement>(null)
   const [pontas, setPontas] = React.useState({ inicio: true, fim: false })
 
@@ -65,9 +73,16 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
     const el = trilho.current
     if (!el) return
     const card = el.querySelector("li")
-    const largura = card ? card.getBoundingClientRect().width + 10 : el.clientWidth * 0.8
+    const umCard = card ? card.getBoundingClientRect().width + 10 : el.clientWidth * 0.8
+    let largura = umCard
+    if (modo === "pagina" && card) {
+      // Área visível do trilho (sem os recuos) → quantos cards inteiros cabem.
+      const estilo = getComputedStyle(el)
+      const visivel = el.clientWidth - parseFloat(estilo.paddingLeft) - parseFloat(estilo.paddingRight)
+      largura = Math.max(1, Math.floor((visivel + 10) / umCard)) * umCard
+    }
     el.scrollBy({ left: direcao * largura, behavior: reduzMovimento() ? "auto" : "smooth" })
-  }, [])
+  }, [modo])
 
   // ← → só agem com o foco dentro do carrossel (A11Y-04), nunca na página.
   function teclas(e: React.KeyboardEvent<HTMLUListElement>) {
@@ -93,6 +108,12 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
   }, [daVez, children])
 
   const rolavel = !(pontas.inicio && pontas.fim)
+  const setas = (
+    <div className={cn("flex gap-2.5", !rolavel && "invisible")} aria-hidden="true">
+      <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
+      <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
+    </div>
+  )
 
   return (
     <section aria-labelledby={idTitulo} className="overflow-x-clip">
@@ -104,19 +125,25 @@ export function Carrossel({ titulo, idTitulo, rotulo, descricao, banner, childre
           titulo={titulo}
           acoesMobile
           tamanho={rotulo ? "grande" : "pequeno"}
+          classeAcoes={acoes ? "w-full sm:w-auto" : undefined}
           acoes={
             // Sempre montadas no desktop (IDV-06, CLS = 0): o servidor não sabe
             // se o trilho rola; tirar as setas depois encolhia o cabeçalho 25px
             // e puxava a página. Sem rolagem elas só ficam invisíveis.
-            <div className={cn("flex gap-2.5", !rolavel && "invisible")} aria-hidden="true">
-              <Seta direcao={-1} desabilitada={pontas.inicio} onClick={() => passo(-1)} />
-              <Seta direcao={1} desabilitada={pontas.fim} onClick={() => passo(1)} />
-            </div>
+            acoes ? (
+              <>
+                {acoes}
+                {setas}
+              </>
+            ) : (
+              setas
+            )
           }
         />
         {descricao && <p className="mt-3 mb-4 max-w-[62ch] text-ui">{descricao}</p>}
       </div>
       <ul
+        role="list"
         ref={trilho}
         onKeyDown={teclas}
         // A11Y-03: o snap obrigatório pode devolver o card focado meio fora da

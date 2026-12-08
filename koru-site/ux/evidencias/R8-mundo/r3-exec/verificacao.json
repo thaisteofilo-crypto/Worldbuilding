@@ -1,0 +1,82 @@
+{
+  "390": {
+    "topo": {
+      "scrollY": 0,
+      "caixaVisivel": true,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "Partes da Bíblia"
+    },
+    "livro": {
+      "scrollY": 1163,
+      "caixaVisivel": true,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "Livro"
+    },
+    "regras": {
+      "scrollY": 1305,
+      "caixaVisivel": true,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "As 13 regras"
+    },
+    "rotuloUltimoLivro": "Epílogo",
+    "erros": []
+  },
+  "1440": {
+    "topo": {
+      "scrollY": 0,
+      "caixaVisivel": false,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "Partes da Bíblia"
+    },
+    "livro": {
+      "scrollY": 1476,
+      "caixaVisivel": true,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "Livro"
+    },
+    "regras": {
+      "scrollY": 1736,
+      "caixaVisivel": true,
+      "caixaCobreCard": false,
+      "h2": [
+        "partes-da-biblia",
+        "personagens",
+        "livro",
+        "as-13-regras"
+      ],
+      "sumarioAtivo": "As 13 regras"
+    },
+    "rotuloUltimoLivro": "Epílogo",
+    "erros": []
+  }
+}

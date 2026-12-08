@@ -1,8 +1,8 @@
 {
   "id": "MUN-06",
   "projeto": "chromium-1440",
-  "base": "http://localhost:3340",
-  "em": "2026-10-29T01:31:41.171Z",
+  "base": "http://localhost:3000",
+  "em": "2026-12-08T13:57:41.853Z",
   "spec": "tests/e2e/mundo/evidencias-mundo.spec.ts",
   "navegador": "chromium",
   "tecladoSimuladoPx": 0,
@@ -12,7 +12,7 @@
   },
   "campo": {
     "x": 425,
-    "y": 156,
+    "y": 155.1875,
     "width": 590,
     "height": 48
   },

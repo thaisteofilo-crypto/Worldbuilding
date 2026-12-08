@@ -76,9 +76,9 @@ test.describe("NAV-01 · cabeçalho, menu e rotas internas", () => {
     })
   }
 
-  test("/conversar redireciona com 308", async ({ request }) => {
+  test("/conversar é página própria (200)", async ({ request }) => {
     const r = await request.get("/conversar", { maxRedirects: 0 })
-    expect(r.status()).toBe(308)
+    expect(r.status()).toBe(200)
   })
 })
 

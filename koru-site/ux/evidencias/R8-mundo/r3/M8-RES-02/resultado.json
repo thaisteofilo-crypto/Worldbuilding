@@ -1,0 +1,230 @@
+{
+  "data": "2026-12-07T16:35:13.369Z",
+  "rodada": 3,
+  "revisor": "a11y_responsivo",
+  "larguras": {
+    "320": {
+      "home": 187.19,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 187.19,
+          "x": 18,
+          "porTela": 1.62
+        },
+        {
+          "id": "personagens",
+          "liW": 187.19,
+          "x": 18,
+          "porTela": 1.62
+        },
+        {
+          "id": "livro",
+          "liW": 187.19,
+          "x": 18,
+          "porTela": 1.62
+        }
+      ],
+      "difMax": 0
+    },
+    "390": {
+      "home": 241.8,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55
+        },
+        {
+          "id": "personagens",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55
+        },
+        {
+          "id": "livro",
+          "liW": 241.8,
+          "x": 18,
+          "porTela": 1.55
+        }
+      ],
+      "difMax": 0
+    },
+    "576": {
+      "home": 242,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29
+        },
+        {
+          "id": "personagens",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29
+        },
+        {
+          "id": "livro",
+          "liW": 242,
+          "x": 20,
+          "porTela": 2.29
+        }
+      ],
+      "difMax": 0
+    },
+    "768": {
+      "home": 221.98,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31
+        },
+        {
+          "id": "personagens",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31
+        },
+        {
+          "id": "livro",
+          "liW": 221.98,
+          "x": 20,
+          "porTela": 3.31
+        }
+      ],
+      "difMax": 0
+    },
+    "992": {
+      "home": 230.5,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12
+        },
+        {
+          "id": "personagens",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12
+        },
+        {
+          "id": "livro",
+          "liW": 230.5,
+          "x": 20,
+          "porTela": 4.12
+        }
+      ],
+      "difMax": 0
+    },
+    "1200": {
+      "home": 282.5,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1
+        },
+        {
+          "id": "personagens",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1
+        },
+        {
+          "id": "livro",
+          "liW": 282.5,
+          "x": 20,
+          "porTela": 4.1
+        }
+      ],
+      "difMax": 0
+    },
+    "1440": {
+      "home": 342.5,
+      "mundo": [
+        {
+          "id": "partes-da-biblia",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09
+        },
+        {
+          "id": "personagens",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09
+        },
+        {
+          "id": "livro",
+          "liW": 342.5,
+          "x": 20,
+          "porTela": 4.09
+        }
+      ],
+      "difMax": 0
+    }
+  },
+  "zoom200": {
+    "scrollWidth": 640,
+    "clientWidth": 640,
+    "trilhos": [
+      {
+        "id": "partes-da-biblia",
+        "n": 12,
+        "ulSW": 3480,
+        "ulCW": 640
+      },
+      {
+        "id": "personagens",
+        "n": 9,
+        "ulSW": 2628,
+        "ulCW": 640
+      },
+      {
+        "id": "livro",
+        "n": 13,
+        "ulSW": 3764,
+        "ulCW": 640
+      }
+    ],
+    "busca": true,
+    "summaries": 13,
+    "endPorTrilho": [
+      {
+        "ultimo": true,
+        "dentro": true
+      },
+      {
+        "ultimo": true,
+        "dentro": true
+      },
+      {
+        "ultimo": true,
+        "dentro": true
+      }
+    ]
+  },
+  "reducedMotion": {
+    "htmlScrollBehavior": "auto",
+    "ulScrollBehavior": "auto",
+    "aTransition": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s",
+    "imgTransition": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s",
+    "imgTransform": "none",
+    "wghtTransition": "opacity, color, background-color, border-color, box-shadow, outline-color, fill, stroke 0.15s",
+    "transformsNoHover": [],
+    "seta": {
+      "logo": 1410,
+      "depois800ms": 1410,
+      "instantaneo": true
+    }
+  },
+  "colunasOk": true
+}

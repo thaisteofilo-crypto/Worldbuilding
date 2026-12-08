@@ -1,0 +1,161 @@
+
+Running 12 tests using 8 workers
+
+[1/12] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+[2/12] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+[3/12] [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+[4/12] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+[5/12] [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+[6/12] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+[7/12] [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+[8/12] [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+  1) [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-390\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2) [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-390\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/12] [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+  3) [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-390\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[10/12] [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado
+  4) [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-1440\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-fcdb1-ulo-à-vista-detalhe-fechado-webkit-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/12] [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página
+  5) [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-1440\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-8f892-eclado-sem-trocar-de-página-webkit-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[12/12] [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header
+  6) [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-1440\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r4\M8-REG-01\test-results\e2e-mundo-r7-cards-R7-·-as-31148-o-e-o-topo-abaixo-do-header-webkit-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  6 failed
+    [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+    [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+    [webkit-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+    [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado 
+    [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página 
+    [webkit-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header 
+  6 passed (19.7s)

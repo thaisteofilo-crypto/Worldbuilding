@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-07T18:45:00Z",
+  "rodada": "R8-revisao-r3",
+  "revisor": "revisor independente, lente UI (parcimônia, cliques, hierarquia, heurísticas, fidelidade à home)",
+  "capturas": ["../M8-HIE-01/viewport1-390.png", "../M8-HIE-01/viewport1-1440.png", "../M8-HIE-01/rolado-1440.png", "../M8-HIE-01/sumario-aberto-1440-rolado.png", "../M8-CAR-01/mundo-partes-da-biblia-1440.png", "../M8-CAR-01/home-personagens-1440.png", "hover-card-1440.png"],
+  "heuristicas": {
+    "H1 visibilidade do estado": {"nota": 9, "ok": true, "obs": "Setas desabilitadas nas pontas (setas-alcance.json), 'Comece aqui' no 1º card, sumário com indicador."},
+    "H2 correspondência com o mundo": {"nota": 9, "ok": true, "obs": "Rótulos PARTE NN, GLOSSÁRIO, CAPÍTULO NN, EPÍLOGO, grupos dos contos. Nome 'Regras · Os Acordos' foi encurtado para tirar o dígito (o título real é 'Os 13 Acordos')."},
+    "H3 controle e liberdade": {"nota": 9, "ok": true, "obs": "Trilhos sem autoplay, Home/End, voltar do navegador."},
+    "H4 consistência": {"nota": 9, "ok": true, "obs": "Card idêntico ao da home campo a campo (diff-ui-r3.json, 0 falhas em 6 larguras). Ressalva: duas bordas esquerdas na mesma página (h1/lede/regras na coluna de leitura em x=12 no celular e x=374 em 1440; trilhos em x=18/20)."},
+    "H5 prevenção de erros": {"nota": 9, "ok": true, "obs": "34/34 hrefs com 200; só obras publicadas."},
+    "H6 reconhecer em vez de lembrar": {"nota": 10, "ok": true, "obs": "Nome e rótulo sempre visíveis, 0 line-clamp (extra-ui-r3.json)."},
+    "H7 flexibilidade e eficiência": {"nota": 9, "ok": true, "obs": "1 toque por obra, setas por página (≤3 cliques), End em 1 tecla, busca no topo."},
+    "H8 estética minimalista": {"nota": 9, "ok": true, "obs": "≤3 elementos por card, 0 áudio, 0 números fora do rótulo. Ressalva: h2 dos blocos (15–16px bold) menor que o h3 dos cards (20–24px), hierarquia visual fraca entre seção e item."},
+    "H9 recuperação de erros": {"nota": 9, "ok": true, "obs": "heu02-vazio passa (2/2, r3-exec). Manutenção precisa de servidor próprio com KORU_MANUTENCAO=1; já falhava na base E0 neste ambiente."},
+    "H10 ajuda": {"nota": 9, "ok": true, "obs": "Lede de 1 frase e 'Comece aqui'."}
+  },
+  "aprovadas": 10,
+  "teste5s": {
+    "390": {"ondeEstou": "sim: 'O mundo de Korú' + h1 'Bíblia do Mundo'", "oQueE": "sim: lede de 1 frase", "porOndeComecar": "sim: card Manifesto 'COMECE AQUI' com imagem a 425px (≤633)"},
+    "1440": {"ondeEstou": "sim", "oQueE": "sim", "porOndeComecar": "sim: card inteiro com bottom 891,8 ≤ 900"}
+  }
+}

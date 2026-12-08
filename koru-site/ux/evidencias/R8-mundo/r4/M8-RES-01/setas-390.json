@@ -1,0 +1,92 @@
+{
+  "data": "2026-12-07T19:27:50.996Z",
+  "rodada": 4,
+  "/mundo": [
+    {
+      "id": "partes-da-biblia",
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "x": 274,
+          "y": 350,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        },
+        {
+          "nome": "Próximos",
+          "x": 328,
+          "y": 350,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        }
+      ]
+    },
+    {
+      "id": "personagens",
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "x": 274,
+          "y": 823,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        },
+        {
+          "nome": "Próximos",
+          "x": 328,
+          "y": 823,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        }
+      ]
+    },
+    {
+      "id": "livro",
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "x": 274,
+          "y": 1265,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        },
+        {
+          "nome": "Próximos",
+          "x": 328,
+          "y": 1265,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        }
+      ]
+    }
+  ],
+  "/": [
+    {
+      "id": "secao-personagens",
+      "setas": [
+        {
+          "nome": "Anteriores",
+          "x": 274,
+          "y": 1803,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        },
+        {
+          "nome": "Próximos",
+          "x": 328,
+          "y": 1803,
+          "w": 44,
+          "h": 44,
+          "cadeia": "flex/visible < flex/visible < flex/visible < flex/visible"
+        }
+      ]
+    }
+  ]
+}

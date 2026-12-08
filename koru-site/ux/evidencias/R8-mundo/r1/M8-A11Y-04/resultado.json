@@ -1,0 +1,1922 @@
+{
+  "390": {
+    "alvos": [
+      {
+        "tag": "INPUT",
+        "txt": "Buscar no Mundo",
+        "w": 246,
+        "h": 48,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Introdução · A Língua de KorúParte 00",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Física · A Natureza do AkwuParte 01",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Geografia · Ikwe e seus LugaresParte 02",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Ecossistema · O Ciclo da MemóriaParte 03",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Criaturas · Os Seres de KorúParte 04",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Personagens · Quem HabitaParte 05",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Regras · Os 13 AcordosParte 06",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Cultura · Como se ViveParte 07",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Linha do Tempo · As Seis ErasParte 08",
+        "w": 241.8,
+        "h": 326,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de KorúGlossário",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de LugaresGlossário",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "AmaraContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "OrukuContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "KemdiContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "BekuContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ObaruContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "OrikeConto especial",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "KairoContos de origem",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "TemiContos de contexto",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ManhãsCapítulo 02",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A cidadeCapítulo 03",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A mentira silenciosaCapítulo 04",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Entre o lilás e o cinzaCapítulo 05",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que a floresta guardaCapítulo 06",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O projeto do fim do lutoCapítulo 07",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A chuvaCapítulo 08",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O limiar como moradaCapítulo 09",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A noite antesCapítulo 10",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela pagaCapítulo 11",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O retornoCapítulo 12",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "EpílogoEpílogo",
+        "w": 241.8,
+        "h": 298.3,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Áudio em breve: este texto ainda não tem narração",
+        "w": 169.6,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "w": 138.8,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 149.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 86.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 161.9,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 128.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 128.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 364,
+        "h": 107.4,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 364,
+        "h": 111.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 364,
+        "h": 132.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "w": 366,
+        "h": 48,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "w": 118.5,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      }
+    ],
+    "papel": "rgb(246, 240, 228)",
+    "cores": [
+      {
+        "titulo": "Manifesto",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Comece aqui",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Introdução · A Língua de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 00",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Física · A Natureza do Akwu",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 01",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Geografia · Ikwe e seus Lugares",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 02",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Ecossistema · O Ciclo da Memória",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 03",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Criaturas · Os Seres de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 04",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Personagens · Quem Habita",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 05",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Regras · Os 13 Acordos",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 06",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Cultura · Como se Vive",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 07",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Linha do Tempo · As Seis Eras",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 08",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Glossário de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Glossário",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Glossário de Lugares",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Glossário",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Temiku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Amara",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Oruku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Kemdi",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Beku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Obaru",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Orike",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Conto especial",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Kairo",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Temi",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que ela é",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 01",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Manhãs",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 02",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A cidade",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 03",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A mentira silenciosa",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 04",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Entre o lilás e o cinza",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 05",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que a floresta guarda",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 06",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O projeto do fim do luto",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 07",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A chuva",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 08",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O limiar como morada",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 09",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A noite antes",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 10",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que ela paga",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 11",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O retorno",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 12",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Epílogo",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Epílogo",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      }
+    ],
+    "alvosFalhos": [],
+    "textoAbaixo45": [],
+    "dotAbaixo3SemTexto": [],
+    "dotAbaixo3": []
+  },
+  "1440": {
+    "alvos": [
+      {
+        "tag": "INPUT",
+        "txt": "Buscar no Mundo",
+        "w": 320,
+        "h": 48,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Introdução · A Língua de KorúParte 00",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Física · A Natureza do AkwuParte 01",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Geografia · Ikwe e seus LugaresParte 02",
+        "w": 342.5,
+        "h": 439.2,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Ecossistema · O Ciclo da MemóriaParte 03",
+        "w": 342.5,
+        "h": 439.2,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Criaturas · Os Seres de KorúParte 04",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Personagens · Quem HabitaParte 05",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Regras · Os 13 AcordosParte 06",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Cultura · Como se ViveParte 07",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Linha do Tempo · As Seis ErasParte 08",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de KorúGlossário",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Glossário de LugaresGlossário",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "AmaraContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "OrukuContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "KemdiContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "BekuContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ObaruContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "OrikeConto especial",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "KairoContos de origem",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "TemiContos de contexto",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Anteriores",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Próximos",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "ManhãsCapítulo 02",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A cidadeCapítulo 03",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A mentira silenciosaCapítulo 04",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Entre o lilás e o cinzaCapítulo 05",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que a floresta guardaCapítulo 06",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O projeto do fim do lutoCapítulo 07",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A chuvaCapítulo 08",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O limiar como moradaCapítulo 09",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "A noite antesCapítulo 10",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela pagaCapítulo 11",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "O retornoCapítulo 12",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "EpílogoEpílogo",
+        "w": 342.5,
+        "h": 405.9,
+        "noTrilho": true,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Áudio em breve: este texto ainda não tem narração",
+        "w": 176.7,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "w": 44,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "w": 142.5,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 94.8,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 94.8,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 124.2,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 124.2,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 162,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 162,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 212.3,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 212.3,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 139.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 139.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "w": 338.5,
+        "h": 153.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 338.5,
+        "h": 153.6,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "w": 338.5,
+        "h": 176,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "w": 188,
+        "h": 48,
+        "noTrilho": false,
+        "ok": true
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "w": 125.2,
+        "h": 44,
+        "noTrilho": false,
+        "ok": true
+      }
+    ],
+    "papel": "rgb(246, 240, 228)",
+    "cores": [
+      {
+        "titulo": "Manifesto",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Comece aqui",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Introdução · A Língua de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 00",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Física · A Natureza do Akwu",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 01",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Geografia · Ikwe e seus Lugares",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 02",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Ecossistema · O Ciclo da Memória",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 03",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Criaturas · Os Seres de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 04",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Personagens · Quem Habita",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 05",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Regras · Os 13 Acordos",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 06",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Cultura · Como se Vive",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 07",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Linha do Tempo · As Seis Eras",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Parte 08",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Glossário de Korú",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Glossário",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Glossário de Lugares",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Glossário",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Temiku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Amara",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Oruku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Kemdi",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Beku",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Obaru",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Orike",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Conto especial",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Kairo",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de origem",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Temi",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Contos de contexto",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que ela é",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 01",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Manhãs",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 02",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A cidade",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 03",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A mentira silenciosa",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 04",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Entre o lilás e o cinza",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 05",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que a floresta guarda",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 06",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O projeto do fim do luto",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 07",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A chuva",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 08",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O limiar como morada",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 09",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "A noite antes",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 10",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O que ela paga",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 11",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "O retorno",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Capítulo 12",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      },
+      {
+        "titulo": "Epílogo",
+        "h3": "rgb(42, 36, 32)",
+        "h3bg": "rgb(246, 240, 228)",
+        "rot": "rgb(42, 36, 32)",
+        "rotbg": "rgb(246, 240, 228)",
+        "dot": "rgb(42, 36, 32)",
+        "dotBorda": "rgb(42, 36, 32) 0px",
+        "rotTexto": "Epílogo",
+        "crH3": 13.49,
+        "crRot": 13.49,
+        "crDot": 13.49,
+        "comTexto": true
+      }
+    ],
+    "alvosFalhos": [],
+    "textoAbaixo45": [],
+    "dotAbaixo3SemTexto": [],
+    "dotAbaixo3": []
+  },
+  "data": "2026-12-07T14:43:34.163Z",
+  "rodada": 1
+}

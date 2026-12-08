@@ -1,0 +1,26 @@
+
+Running 20 tests using 8 workers
+
+  ✓   8 [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:73:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra (8.1s)
+  ✓   4 [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header (10.4s)
+  -  10 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:112:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista
+  ✓   5 [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado (12.1s)
+  ✓   7 [chromium-390] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página (12.7s)
+  ✓   6 [chromium-390] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (13.1s)
+  ✓   1 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:25:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (16.9s)
+  ✓  14 [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:64:7 › R7 · as 13 regras em cards › CRE-03: /mundo#regra-07 chega com o detalhe aberto e o topo abaixo do header (10.4s)
+  ✓  15 [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:73:7 › R7 · as 13 regras em cards › PAR-04/UI-01: sem link repetido para a parte 06 e cards sem sombra (10.0s)
+  ✓  12 [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:21:7 › R7 · as 13 regras em cards › CRE-01/A11Y-02: 13 cards em lista ordenada, número e título à vista, detalhe fechado (14.2s)
+  ✓  11 [chromium-1440] › tests\e2e\mundo\mundo.spec.ts:47:7 › MUN-03 · /mundo › índice único, ≤ 36 focáveis no corpo, sem rolagem lateral (15.1s)
+  ✓  13 [chromium-1440] › tests\e2e\mundo\r7-cards.spec.ts:45:7 › R7 · as 13 regras em cards › CRE-02: detalhe abre com 1 toque e com o teclado, sem trocar de página (14.2s)
+  ✓   3 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:63:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (30.7s)
+  ✓   9 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:78:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (22.8s)
+  ✓  20 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:112:7 › R8 · carrosséis da /mundo › A11Y-02: cada trilho é 1 parada de Tab; ← → Home End movem e o card fica à vista (8.0s)
+  ✓  16 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:25:7 › R8 · carrosséis da /mundo › PAR-01: o 1º card da Bíblia é a 1ª parte, à vista sem rolar, a 1 toque (13.0s)
+  ✓  19 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:78:7 › R8 · carrosséis da /mundo › CAR-01: o 1º card de cada trilho tem a geometria do card da home (11.4s)
+  ✓  18 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:63:7 › R8 · carrosséis da /mundo › PAR-02: capítulo 01 e um personagem a 1 toque, sem página intermediária (16.8s)
+  ✓   2 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:47:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (1.3m)
+  ✓  17 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:47:7 › R8 · carrosséis da /mundo › PAR-02: Livro começa no capítulo 01 e termina no epílogo; um card por obra (58.2s)
+
+  1 skipped
+  19 passed (1.5m)

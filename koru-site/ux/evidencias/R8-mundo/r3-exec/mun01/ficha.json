@@ -1,0 +1,26 @@
+[
+  {
+    "texto": "/contos/amara",
+    "href": "/personagens/amara?de=%2Fcontos%2Famara",
+    "navegou": true,
+    "ms": 2357,
+    "url": "http://localhost:3210/personagens/amara?de=%2Fcontos%2Famara",
+    "logs": []
+  },
+  {
+    "texto": "/contos/temi",
+    "href": "/personagens/temi?de=%2Fcontos%2Ftemi",
+    "navegou": true,
+    "ms": 1456,
+    "url": "http://localhost:3210/personagens/temi?de=%2Fcontos%2Ftemi",
+    "logs": []
+  },
+  {
+    "texto": "/livro/01",
+    "href": "/personagens/temiku?de=%2Flivro%2F01",
+    "navegou": true,
+    "ms": 2427,
+    "url": "http://localhost:3210/personagens/temiku?de=%2Flivro%2F01",
+    "logs": []
+  }
+]

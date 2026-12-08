@@ -31,7 +31,7 @@ export function AcessoForm({ next }: { next: string }) {
       <button
         type="submit"
         disabled={enviando}
-        className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-ink px-6 text-ui font-medium text-paper disabled:opacity-60"
+        className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-ink px-6 text-ui font-medium text-paper disabled:cursor-progress"
       >
         {enviando ? "Entrando…" : "Entrar"}
       </button>

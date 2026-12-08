@@ -1,0 +1,40 @@
+{
+ "data": "2026-12-07T14:46:23.771Z",
+ "rodada": "r1",
+ "vp": {
+  "390": {
+   "status": 200,
+   "url": "/admin/arquivo/ao-vivo",
+   "h2": [
+    "As imagens no site",
+    "Comece por aqui: a ordem de leitura",
+    "Os seres de Korú"
+   ],
+   "cards": 9,
+   "trilhos": [
+    "ao-vivo-titulo",
+    "hero-titulo",
+    "comece-titulo",
+    "secao-personagens"
+   ],
+   "msgs": []
+  },
+  "1440": {
+   "status": 200,
+   "url": "/admin/arquivo/ao-vivo",
+   "h2": [
+    "As imagens no site",
+    "Comece por aqui: a ordem de leitura",
+    "Os seres de Korú"
+   ],
+   "cards": 9,
+   "trilhos": [
+    "ao-vivo-titulo",
+    "hero-titulo",
+    "comece-titulo",
+    "secao-personagens"
+   ],
+   "msgs": []
+  }
+ }
+}

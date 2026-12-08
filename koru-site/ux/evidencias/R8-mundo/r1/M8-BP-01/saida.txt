@@ -1,0 +1,356 @@
+{
+ "console": [
+  {
+   "vp": "390x844",
+   "passos": 8,
+   "n": 0,
+   "msgs": []
+  },
+  {
+   "vp": "1440x900",
+   "passos": 8,
+   "n": 0,
+   "msgs": []
+  }
+ ],
+ "cls": [
+  {
+   "vp": "390x844",
+   "carga": 0,
+   "total": 0,
+   "shifts": [],
+   "imgs": 34,
+   "semSizes": 34,
+   "semAspect": 0,
+   "foraSemLazy": 0,
+   "prioridade": 0
+  },
+  {
+   "vp": "1440x900",
+   "carga": 0,
+   "total": 0,
+   "shifts": [],
+   "imgs": 34,
+   "semSizes": 34,
+   "semAspect": 0,
+   "foraSemLazy": 0,
+   "prioridade": 0
+  }
+ ],
+ "texto": [
+  {
+   "vp": "320x640",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "do Akwu",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 2,
+     "ultima": "se Vive",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "Seis Eras",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Entre o lilás e o cinza",
+     "nLinhas": 2,
+     "ultima": "o cinza",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "do luto",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Bomi Veh adulterado fica cinza-permanente no ponto afetado. Sem recuperação.",
+     "nLinhas": 3,
+     "ultima": "recuperação.",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "de parar.",
+     "viuva": true,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "vp": "390x844",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "do Akwu",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "Seis Eras",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "Onkweri que circulam durante os três primeiros dias podem encontrar concentrações de Azuri nos limiares. Contato não-int",
+     "nLinhas": 5,
+     "ultima": "o Temu.",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "não há consequência de quebra, não pode ser quebrada. Esta regra é declaração de física, não de lei.",
+     "nLinhas": 3,
+     "ultima": "de lei.",
+     "viuva": true,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "vp": "768x1024",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "do Akwu",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Cultura · Como se Vive",
+     "nLinhas": 2,
+     "ultima": "se Vive",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "Seis Eras",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "do luto",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "de parar.",
+     "viuva": true,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "vp": "1024x768",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "card-nome",
+     "texto": "Introdução · A Língua de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Física · A Natureza do Akwu",
+     "nLinhas": 2,
+     "ultima": "do Akwu",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Criaturas · Os Seres de Korú",
+     "nLinhas": 2,
+     "ultima": "de Korú",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "Linha do Tempo · As Seis Eras",
+     "nLinhas": 2,
+     "ultima": "Seis Eras",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "card-nome",
+     "texto": "O projeto do fim do luto",
+     "nLinhas": 2,
+     "ultima": "do luto",
+     "viuva": true,
+     "pont": null
+    },
+    {
+     "tipo": "regra-dd",
+     "texto": "a dissolução começa gradualmente. Três respirações é o limite de segurança antes que o processo se torne irreversível me",
+     "nLinhas": 5,
+     "ultima": "de parar.",
+     "viuva": true,
+     "pont": null
+    }
+   ]
+  },
+  {
+   "vp": "1440x900",
+   "total": 161,
+   "porTipo": {
+    "h1": 1,
+    "h2": 4,
+    "card-nome": 34,
+    "card-rotulo": 34,
+    "lede": 1,
+    "regra-h3": 13,
+    "regra-summary": 13,
+    "regra-dt": 28,
+    "regra-dd": 28,
+    "regra-p": 5
+   },
+   "falhas": [
+    {
+     "tipo": "regra-dd",
+     "texto": "invocação direta = sobrescrição parcial ou total. A quantidade de memória recebida sem tradução determina a extensão do ",
+     "nLinhas": 4,
+     "ultima": "do dano.",
+     "viuva": true,
+     "pont": null
+    }
+   ]
+  }
+ ]
+}

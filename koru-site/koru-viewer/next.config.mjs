@@ -192,6 +192,8 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/biblia", destination: "/mundo#biblia", permanent: false },
+      // Perguntas ao mundo agora abre a conversa completa (dez/26). As páginas de cada pergunta (/perguntas-ao-mundo/[id]) seguem no ar.
+      { source: "/perguntas-ao-mundo", destination: "/conversar", permanent: false },
       { source: "/personagens", destination: "/mundo#personagens", permanent: false },
       // Links antigos "capitulo-01" levam ao capítulo numerado (SEG-03 testa essa rota).
       { source: "/livro/capitulo-:n(\\d+)", destination: "/livro/:n", permanent: true },

@@ -139,7 +139,7 @@ export function RegrasCards({ regras, className }: { regras: RegraCard[]; classN
                     {r.campos.map((c) => (
                       <div key={c.rotulo}>
                         <dt className="text-ui font-semibold text-ink">{c.rotulo}</dt>
-                        <dd className="m-0 text-ui text-pretty! text-ink">{c.texto}</dd>
+                        <dd className="m-0 text-ui text-pretty! text-ink">{semViuva(c.texto)}</dd>
                       </div>
                     ))}
                   </dl>

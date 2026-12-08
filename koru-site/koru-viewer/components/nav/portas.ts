@@ -41,10 +41,12 @@ export function portasDeLeitura(p: PortasEditoriais): Porta[] {
   return lista.filter((x): x is Porta => x !== null)
 }
 
+/* "Perguntas" abre a conversa completa em /conversar (dez/26, pedido da
+ * autora); /perguntas-ao-mundo redireciona para lá (next.config.mjs). */
 export const PORTA_PERGUNTAS: Porta = {
-  href: "/perguntas-ao-mundo",
+  href: "/conversar",
   rotulo: "Perguntas",
-  prefixos: ["/perguntas-ao-mundo"],
+  prefixos: ["/conversar", "/perguntas-ao-mundo"],
 }
 
 export function portaAtiva(pathname: string, prefixos: readonly string[]): boolean {

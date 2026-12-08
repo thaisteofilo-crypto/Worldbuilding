@@ -1,0 +1,88 @@
+{
+  "320": {
+    "textos": 121,
+    "viuvas": [],
+    "juncaoLivroRegras": 72,
+    "botoesAudioNoMain": 0,
+    "rotuloAcimaDoH1": "O mundo de Korú",
+    "rotulosDeEntrada": [
+      "Comece aqui"
+    ],
+    "nomesComDigito": [],
+    "epilogo": "Epílogo FIM DO LIVRO",
+    "cards": 34,
+    "imgs": 36,
+    "imgsComSizes": 36,
+    "imgsEager": 3,
+    "fetchHigh": 1
+  },
+  "390": {
+    "textos": 121,
+    "viuvas": [],
+    "juncaoLivroRegras": 72,
+    "botoesAudioNoMain": 0,
+    "rotuloAcimaDoH1": "O mundo de Korú",
+    "rotulosDeEntrada": [
+      "Comece aqui"
+    ],
+    "nomesComDigito": [],
+    "epilogo": "Epílogo FIM DO LIVRO",
+    "cards": 34,
+    "imgs": 36,
+    "imgsComSizes": 36,
+    "imgsEager": 3,
+    "fetchHigh": 1
+  },
+  "768": {
+    "textos": 121,
+    "viuvas": [],
+    "juncaoLivroRegras": 104,
+    "botoesAudioNoMain": 0,
+    "rotuloAcimaDoH1": "O mundo de Korú",
+    "rotulosDeEntrada": [
+      "Comece aqui"
+    ],
+    "nomesComDigito": [],
+    "epilogo": "Epílogo FIM DO LIVRO",
+    "cards": 34,
+    "imgs": 36,
+    "imgsComSizes": 36,
+    "imgsEager": 3,
+    "fetchHigh": 1
+  },
+  "1024": {
+    "textos": 121,
+    "viuvas": [],
+    "juncaoLivroRegras": 104,
+    "botoesAudioNoMain": 0,
+    "rotuloAcimaDoH1": "O mundo de Korú",
+    "rotulosDeEntrada": [
+      "Comece aqui"
+    ],
+    "nomesComDigito": [],
+    "epilogo": "Epílogo FIM DO LIVRO",
+    "cards": 34,
+    "imgs": 36,
+    "imgsComSizes": 36,
+    "imgsEager": 3,
+    "fetchHigh": 1
+  },
+  "1440": {
+    "textos": 121,
+    "viuvas": [],
+    "juncaoLivroRegras": 104,
+    "botoesAudioNoMain": 0,
+    "rotuloAcimaDoH1": "O mundo de Korú",
+    "rotulosDeEntrada": [
+      "Comece aqui"
+    ],
+    "nomesComDigito": [],
+    "epilogo": "Epílogo FIM DO LIVRO",
+    "cards": 34,
+    "imgs": 36,
+    "imgsComSizes": 36,
+    "imgsEager": 3,
+    "fetchHigh": 1
+  },
+  "data": "2026-12-07T15:15:07.881Z"
+}

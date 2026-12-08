@@ -1,0 +1,618 @@
+{
+  "data": "2026-12-07T19:29:48.176Z",
+  "rodada": "R8-revisao-r4",
+  "toques": {
+    "390": {
+      "primeiroBiblia": {
+        "href": "/biblia/manifesto",
+        "top": 425.1875,
+        "bottom": 723.5,
+        "left": 18,
+        "right": 259.796875,
+        "liBottom": 751.21875,
+        "imgTop": 425.1875,
+        "innerHeight": 844,
+        "innerWidth": 390,
+        "scrollY": 0
+      },
+      "cliques": [
+        {
+          "trilho": "partes-da-biblia",
+          "i": 0,
+          "href": "/biblia/manifesto",
+          "final": "/biblia/manifesto",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 1,
+          "href": "/biblia/parte-00",
+          "final": "/biblia/parte-00",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 2,
+          "href": "/biblia/parte-01",
+          "final": "/biblia/parte-01",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 3,
+          "href": "/biblia/parte-02",
+          "final": "/biblia/parte-02",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 4,
+          "href": "/biblia/parte-03",
+          "final": "/biblia/parte-03",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 5,
+          "href": "/biblia/parte-04",
+          "final": "/biblia/parte-04",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 6,
+          "href": "/biblia/parte-05",
+          "final": "/biblia/parte-05",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 7,
+          "href": "/biblia/parte-06",
+          "final": "/biblia/parte-06",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 8,
+          "href": "/biblia/parte-07",
+          "final": "/biblia/parte-07",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 9,
+          "href": "/biblia/parte-08",
+          "final": "/biblia/parte-08",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 10,
+          "href": "/biblia/glossario-de-koru",
+          "final": "/biblia/glossario-de-koru",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 11,
+          "href": "/biblia/glossario-de-lugares",
+          "final": "/biblia/glossario-de-lugares",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 0,
+          "href": "/personagens/temiku",
+          "final": "/personagens/temiku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 1,
+          "href": "/personagens/amara",
+          "final": "/personagens/amara",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 2,
+          "href": "/personagens/oruku",
+          "final": "/personagens/oruku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 3,
+          "href": "/personagens/kemdi",
+          "final": "/personagens/kemdi",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 4,
+          "href": "/personagens/beku",
+          "final": "/personagens/beku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 5,
+          "href": "/personagens/obaru",
+          "final": "/personagens/obaru",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 6,
+          "href": "/personagens/orike",
+          "final": "/personagens/orike",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 7,
+          "href": "/personagens/kairo",
+          "final": "/personagens/kairo",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 8,
+          "href": "/personagens/temi",
+          "final": "/personagens/temi",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 0,
+          "href": "/livro/01",
+          "final": "/livro/01",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 1,
+          "href": "/livro/02",
+          "final": "/livro/02",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 2,
+          "href": "/livro/03",
+          "final": "/livro/03",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 3,
+          "href": "/livro/04",
+          "final": "/livro/04",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 4,
+          "href": "/livro/05",
+          "final": "/livro/05",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 5,
+          "href": "/livro/06",
+          "final": "/livro/06",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 6,
+          "href": "/livro/07",
+          "final": "/livro/07",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 7,
+          "href": "/livro/08",
+          "final": "/livro/08",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 8,
+          "href": "/livro/09",
+          "final": "/livro/09",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 9,
+          "href": "/livro/10",
+          "final": "/livro/10",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 10,
+          "href": "/livro/11",
+          "final": "/livro/11",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 11,
+          "href": "/livro/12",
+          "final": "/livro/12",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 12,
+          "href": "/livro/epilogo",
+          "final": "/livro/epilogo",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "1440": {
+      "primeiroBiblia": {
+        "href": "/biblia/manifesto",
+        "top": 452.578125,
+        "bottom": 858.515625,
+        "left": 20,
+        "right": 362.5,
+        "liBottom": 891.765625,
+        "imgTop": 452.578125,
+        "innerHeight": 900,
+        "innerWidth": 1440,
+        "scrollY": 0
+      },
+      "cliques": [
+        {
+          "trilho": "partes-da-biblia",
+          "i": 0,
+          "href": "/biblia/manifesto",
+          "final": "/biblia/manifesto",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 1,
+          "href": "/biblia/parte-00",
+          "final": "/biblia/parte-00",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 2,
+          "href": "/biblia/parte-01",
+          "final": "/biblia/parte-01",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 3,
+          "href": "/biblia/parte-02",
+          "final": "/biblia/parte-02",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 4,
+          "href": "/biblia/parte-03",
+          "final": "/biblia/parte-03",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 5,
+          "href": "/biblia/parte-04",
+          "final": "/biblia/parte-04",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 6,
+          "href": "/biblia/parte-05",
+          "final": "/biblia/parte-05",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 7,
+          "href": "/biblia/parte-06",
+          "final": "/biblia/parte-06",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 8,
+          "href": "/biblia/parte-07",
+          "final": "/biblia/parte-07",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 9,
+          "href": "/biblia/parte-08",
+          "final": "/biblia/parte-08",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 10,
+          "href": "/biblia/glossario-de-koru",
+          "final": "/biblia/glossario-de-koru",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "partes-da-biblia",
+          "i": 11,
+          "href": "/biblia/glossario-de-lugares",
+          "final": "/biblia/glossario-de-lugares",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 0,
+          "href": "/personagens/temiku",
+          "final": "/personagens/temiku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 1,
+          "href": "/personagens/amara",
+          "final": "/personagens/amara",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 2,
+          "href": "/personagens/oruku",
+          "final": "/personagens/oruku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 3,
+          "href": "/personagens/kemdi",
+          "final": "/personagens/kemdi",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 4,
+          "href": "/personagens/beku",
+          "final": "/personagens/beku",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 5,
+          "href": "/personagens/obaru",
+          "final": "/personagens/obaru",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 6,
+          "href": "/personagens/orike",
+          "final": "/personagens/orike",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 7,
+          "href": "/personagens/kairo",
+          "final": "/personagens/kairo",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "personagens",
+          "i": 8,
+          "href": "/personagens/temi",
+          "final": "/personagens/temi",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 0,
+          "href": "/livro/01",
+          "final": "/livro/01",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 1,
+          "href": "/livro/02",
+          "final": "/livro/02",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 2,
+          "href": "/livro/03",
+          "final": "/livro/03",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 3,
+          "href": "/livro/04",
+          "final": "/livro/04",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 4,
+          "href": "/livro/05",
+          "final": "/livro/05",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 5,
+          "href": "/livro/06",
+          "final": "/livro/06",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 6,
+          "href": "/livro/07",
+          "final": "/livro/07",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 7,
+          "href": "/livro/08",
+          "final": "/livro/08",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 8,
+          "href": "/livro/09",
+          "final": "/livro/09",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 9,
+          "href": "/livro/10",
+          "final": "/livro/10",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 10,
+          "href": "/livro/11",
+          "final": "/livro/11",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 11,
+          "href": "/livro/12",
+          "final": "/livro/12",
+          "ok": true,
+          "status": 200
+        },
+        {
+          "trilho": "livro",
+          "i": 12,
+          "href": "/livro/epilogo",
+          "final": "/livro/epilogo",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    }
+  },
+  "statusHttp": {
+    "/biblia/manifesto": 200,
+    "/biblia/parte-00": 200,
+    "/biblia/parte-01": 200,
+    "/biblia/parte-02": 200,
+    "/biblia/parte-03": 200,
+    "/biblia/parte-04": 200,
+    "/biblia/parte-05": 200,
+    "/biblia/parte-06": 200,
+    "/biblia/parte-07": 200,
+    "/biblia/parte-08": 200,
+    "/biblia/glossario-de-koru": 200,
+    "/biblia/glossario-de-lugares": 200,
+    "/personagens/temiku": 200,
+    "/personagens/amara": 200,
+    "/personagens/oruku": 200,
+    "/personagens/kemdi": 200,
+    "/personagens/beku": 200,
+    "/personagens/obaru": 200,
+    "/personagens/orike": 200,
+    "/personagens/kairo": 200,
+    "/personagens/temi": 200,
+    "/livro/01": 200,
+    "/livro/02": 200,
+    "/livro/03": 200,
+    "/livro/04": 200,
+    "/livro/05": 200,
+    "/livro/06": 200,
+    "/livro/07": 200,
+    "/livro/08": 200,
+    "/livro/09": 200,
+    "/livro/10": 200,
+    "/livro/11": 200,
+    "/livro/12": 200,
+    "/livro/epilogo": 200
+  }
+}

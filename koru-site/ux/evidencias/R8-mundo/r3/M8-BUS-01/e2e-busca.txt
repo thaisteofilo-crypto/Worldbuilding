@@ -1,0 +1,107 @@
+
+Running 8 tests using 8 workers
+
+  ✘  3 [webkit-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (15ms)
+  ✘  4 [webkit-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (12ms)
+  ✘  5 [webkit-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe (10ms)
+  ✘  7 [webkit-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe (12ms)
+  ✓  1 [chromium-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (30.1s)
+  ✓  2 [chromium-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque (31.5s)
+  ✓  8 [chromium-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe (32.9s)
+  ✓  6 [chromium-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe (33.0s)
+
+
+  1) [webkit-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-390\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [webkit-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-390\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-390\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-390\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-1440\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-evidencias-mundo-c4184-o-visualViewport-e-roda-axe-webkit-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [webkit-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Thais Teofilo\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-1440\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-1440\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\ux\evidencias\R8-mundo\r3\M8-BUS-01\test-results\e2e-mundo-r8-carrosseis-R8-c7c50-itar-ver-e-abrir-em-1-toque-webkit-1440\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [webkit-390] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+    [webkit-390] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque 
+    [webkit-1440] › tests\e2e\mundo\evidencias-mundo.spec.ts:171:7 › MUN-06 · busca: campo visível com teclado e axe combobox/listbox › abre, digita, mede o campo contra o visualViewport e roda axe 
+    [webkit-1440] › tests\e2e\mundo\r8-carrosseis.spec.ts:145:7 › R8 · carrosséis da /mundo › BUS-01: 1 campo de busca, antes do trilho da Bíblia; digitar, ver e abrir em 1 toque 
+  4 passed (35.3s)

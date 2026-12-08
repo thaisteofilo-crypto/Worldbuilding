@@ -1,0 +1,11 @@
+
+D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\app\acesso\acesso-form.tsx
+  34:19  error  Sem opacidade em texto e ícone: hierarquia vem de tamanho, peso e caixa (IDV-03)  no-restricted-syntax
+
+D:\Thaís\Worldbuilding - Korú\koru-site\koru-viewer\components\home\hero-vista.tsx
+  30:29  warning  'frase' is defined but never used                                    @typescript-eslint/no-unused-vars
+  41:28  error    Cor literal em className: use os tokens de app/globals.css (IDV-01)  no-restricted-syntax
+
+✖ 3 problems (2 errors, 1 warning)
+
+exit 1

@@ -1,0 +1,1122 @@
+{
+  "390": {
+    "paradasMain": 21,
+    "paradas": [
+      {
+        "tag": "INPUT",
+        "txt": "",
+        "main": true,
+        "trilho": null,
+        "y": 350.1875,
+        "x": 18
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "main": true,
+        "trilho": "partes-da-biblia",
+        "y": 425.1875,
+        "x": 18
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "main": true,
+        "trilho": "personagens",
+        "y": 894.21875,
+        "x": 18
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "main": true,
+        "trilho": "livro",
+        "y": 1335.53125,
+        "x": 18
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "main": true,
+        "trilho": null,
+        "y": 1649,
+        "x": 101.6015625
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "main": true,
+        "trilho": null,
+        "y": 1649,
+        "x": 149.6015625
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 1882.03125,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 1982.40625,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2082.78125,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2183.15625,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2308.71875,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2434.28125,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2597.65625,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2698.03125,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2873.96875,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3016.34375,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3158.71875,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3280.09375,
+        "x": 13
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3405.65625,
+        "x": 13
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "main": true,
+        "trilho": null,
+        "y": 3790.21875,
+        "x": 12
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "main": true,
+        "trilho": null,
+        "y": 3862.21875,
+        "x": 12
+      }
+    ],
+    "porTrilho": {
+      "partes-da-biblia": 1,
+      "personagens": 1,
+      "livro": 1
+    },
+    "foraDeOrdem": [],
+    "trilhos": {
+      "partes-da-biblia": {
+        "n": 12,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 18,
+            "r": 259,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 11,
+            "dentro": true,
+            "l": 86,
+            "r": 328,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 11,
+            "dentro": true,
+            "l": 86,
+            "r": 328,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 131,
+            "bt": 457,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/biblia/manifesto",
+          "url": "/biblia/manifesto",
+          "ok": true
+        }
+      },
+      "personagens": {
+        "n": 9,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 18,
+            "r": 259,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 8,
+            "dentro": true,
+            "l": 86,
+            "r": 328,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 8,
+            "dentro": true,
+            "l": 86,
+            "r": 328,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 463,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/personagens/temiku",
+          "url": "/personagens/temiku",
+          "ok": true
+        }
+      },
+      "livro": {
+        "n": 13,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 18,
+            "r": 259,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 12,
+            "dentro": true,
+            "l": 87,
+            "r": 328,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 12,
+            "dentro": true,
+            "l": 87,
+            "r": 328,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 18,
+            "r": 260,
+            "t": 464,
+            "bt": 762,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/livro/01",
+          "url": "/livro/01",
+          "ok": true
+        }
+      }
+    },
+    "foco": {
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 13.49
+    }
+  },
+  "1440": {
+    "paradasMain": 21,
+    "paradas": [
+      {
+        "tag": "INPUT",
+        "txt": "",
+        "main": true,
+        "trilho": null,
+        "y": 374.578125,
+        "x": 992
+      },
+      {
+        "tag": "A",
+        "txt": "ManifestoComece aqui",
+        "main": true,
+        "trilho": "partes-da-biblia",
+        "y": 452.578125,
+        "x": 20
+      },
+      {
+        "tag": "A",
+        "txt": "TemikuContos de origem",
+        "main": true,
+        "trilho": "personagens",
+        "y": 1069.765625,
+        "x": 20
+      },
+      {
+        "tag": "A",
+        "txt": "O que ela éCapítulo 01",
+        "main": true,
+        "trilho": "livro",
+        "y": 1653.703125,
+        "x": 20
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Tamanho da letra e outras ações",
+        "main": true,
+        "trilho": null,
+        "y": 2165,
+        "x": 624.7265625
+      },
+      {
+        "tag": "BUTTON",
+        "txt": "Sumário",
+        "main": true,
+        "trilho": null,
+        "y": 2165,
+        "x": 672.7265625
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2333.8125,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2333.8125,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2442.59375,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2442.59375,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2580.765625,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2580.765625,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2756.71875,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2756.71875,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2983.0625,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 2983.0625,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3136.625,
+        "x": 374.5
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3136.625,
+        "x": 727
+      },
+      {
+        "tag": "SUMMARY",
+        "txt": "Cobertura, fundamento e consequência",
+        "main": true,
+        "trilho": null,
+        "y": 3304.1875,
+        "x": 374.5
+      },
+      {
+        "tag": "A",
+        "txt": "Próximo: Manifesto",
+        "main": true,
+        "trilho": null,
+        "y": 3793.734375,
+        "x": 373.5
+      },
+      {
+        "tag": "A",
+        "txt": "Voltar ao início",
+        "main": true,
+        "trilho": null,
+        "y": 3873.734375,
+        "x": 373.5
+      }
+    ],
+    "porTrilho": {
+      "partes-da-biblia": 1,
+      "personagens": 1,
+      "livro": 1
+    },
+    "foraDeOrdem": [],
+    "trilhos": {
+      "partes-da-biblia": {
+        "n": 12,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 338,
+            "r": 680,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 20,
+            "r": 362,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 11,
+            "dentro": true,
+            "l": 1078,
+            "r": 1420,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 11,
+            "dentro": true,
+            "l": 1078,
+            "r": 1420,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 673,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/biblia/manifesto",
+          "url": "/biblia/manifesto",
+          "ok": true
+        }
+      },
+      "personagens": {
+        "n": 9,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 20,
+            "r": 362,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 20,
+            "r": 362,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 8,
+            "dentro": true,
+            "l": 1077,
+            "r": 1420,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 8,
+            "dentro": true,
+            "l": 1077,
+            "r": 1420,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 234,
+            "bt": 640,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/personagens/temiku",
+          "url": "/personagens/temiku",
+          "ok": true
+        }
+      },
+      "livro": {
+        "n": 13,
+        "passos": [
+          {
+            "tecla": "Tab",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 1,
+            "dentro": true,
+            "l": 20,
+            "r": 362,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowRight",
+            "i": 2,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 1,
+            "dentro": true,
+            "l": 20,
+            "r": 362,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 12,
+            "dentro": true,
+            "l": 1077,
+            "r": 1420,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "ArrowLeft",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "End",
+            "i": 12,
+            "dentro": true,
+            "l": 1077,
+            "r": 1420,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          },
+          {
+            "tecla": "Home",
+            "i": 0,
+            "dentro": true,
+            "l": 20,
+            "r": 363,
+            "t": 412,
+            "bt": 818,
+            "outline": "solid 2px rgb(42, 36, 32)",
+            "fv": true,
+            "tabZero": 1
+          }
+        ],
+        "setasOk": true,
+        "endOk": true,
+        "homeOk": true,
+        "todosDentro": true,
+        "umTabZero": true,
+        "foraDoTrilhoNaoRola": true,
+        "enter": {
+          "href": "/livro/01",
+          "url": "/livro/01",
+          "ok": true
+        }
+      }
+    },
+    "foco": {
+      "outline": "solid 2px rgb(42, 36, 32)",
+      "fundo": "rgb(246, 240, 228)",
+      "contraste": 13.49
+    }
+  },
+  "data": "2026-12-07T16:35:13.369Z",
+  "rodada": 3,
+  "revisor": "a11y_responsivo",
+  "ok": true
+}

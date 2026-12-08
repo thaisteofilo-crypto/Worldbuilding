@@ -130,7 +130,14 @@ export function observarParagrafos(raiz: HTMLElement, slug: string): () => void 
   // (logo abaixo do cabeçalho). Independe de parágrafos, para que partes
   // feitas de tabelas também acendam o item certo. Antes do primeiro h2,
   // o primeiro item.
-  const titulos = Array.from(raiz.querySelectorAll<HTMLElement>("h2[id]"))
+  // M8-HIE-01: blocos `largo` da LeituraShell (carrosséis da /mundo) ficam
+  // fora da coluna, antes dela; os h2 deles também contam, na ordem do DOM.
+  const shell = raiz.closest<HTMLElement>('[data-slot="leitura-shell"]')
+  const titulos = shell
+    ? Array.from(shell.querySelectorAll<HTMLElement>("h2[id]")).filter(
+        (h) => raiz.contains(h) || (h.compareDocumentPosition(raiz) & Node.DOCUMENT_POSITION_FOLLOWING) !== 0
+      )
+    : Array.from(raiz.querySelectorAll<HTMLElement>("h2[id]"))
   const secaoAtual = (): string | null => {
     if (titulos.length === 0) return null
     // LEI-07: a seção acende quando o título chega à metade de cima da área

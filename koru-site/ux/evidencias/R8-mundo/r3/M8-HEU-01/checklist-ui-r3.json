@@ -1,0 +1,21 @@
+{
+ "data": "2026-12-07", "rodada": "R8-revisao-r3", "revisor": "lente UI (parcimonia, cliques, hierarquia, heuristicas, fidelidade a home)",
+ "fontes": ["coleta/coleta.json", "M8-CAR-01/complemento.json", "M8-CAR-06/setas-alcance.json", "M8-ENT-01/storage.json", "M8-HIE-01/*.png", "M8-HEU-01/hover-card-1440.png", "../r3-exec/e2e-heu02-vazio.txt", "../r3-exec/e2e-heu02-manutencao.txt"],
+ "heuristicas": [
+  {"n":1,"nome":"Visibilidade do estado","ok":true,"nota":9,"evidencia":"Setas desabilitadas nas pontas (antDis=true no inicio, proxDis=true no fim, 1024/1440, 3 trilhos); 'Comece aqui' no 1o card; hover engrossa o nome (wght 400->700)."},
+  {"n":2,"nome":"Correspondencia com o mundo","ok":true,"nota":9,"evidencia":"Rotulos PARTE 00..08, GLOSSARIO, CAPITULO NN, EPILOGO, CONTOS DE ORIGEM/CONTEXTO, CONTO ESPECIAL. Ressalva: card do epilogo diz 'Epilogo' no nome e 'EPILOGO' no rotulo (redundante)."},
+  {"n":3,"nome":"Controle e liberdade","ok":true,"nota":9,"evidencia":"Sem autorrotacao (6s, scrollLeft igual); setas e End/Home; nada prende o usuario."},
+  {"n":4,"nome":"Consistencia e padroes","ok":true,"nota":9,"evidencia":"Card identico ao da home campo a campo em 390/576/768/992/1200/1440 (coleta.json x base/card-home.json); mesma ordem e cores de personagens que a home. Ressalva: em >=1200 h1/lede/regras ficam na coluna (x=373,5) e os 3 trilhos em x=20, dois alinhamentos na mesma pagina."},
+  {"n":5,"nome":"Prevencao de erro","ok":true,"nota":9,"evidencia":"Todos os href de cards respondem 200 (M8-PAR-01/toques-*.json); so obras publicadas."},
+  {"n":6,"nome":"Reconhecer em vez de lembrar","ok":true,"nota":10,"evidencia":"Nome e rotulo sempre visiveis, line-clamp none em 34/34 cards; sumario lista os 4 blocos na ordem da tela."},
+  {"n":7,"nome":"Flexibilidade e eficiencia","ok":true,"nota":9,"evidencia":"Busca no topo do bloco da Biblia (1 campo); 1 parada de Tab por trilho; passo por pagina: fim de qualquer trilho em <=3 cliques."},
+  {"n":8,"nome":"Estetica minimalista","ok":true,"nota":9,"evidencia":"2 textos por card (nome + rotulo), 0 botao, 0 audio, 0 contagem. h2 de bloco pequeno (tamanho 'pequeno'), sem descricao extra."},
+  {"n":9,"nome":"Recuperacao de erros","ok":true,"nota":9,"evidencia":"Estado vazio: heu02-vazio 2/2 passando (r3-exec). Storage bloqueado: 0 console.error, pagina igual."},
+  {"n":10,"nome":"Ajuda e documentacao","ok":true,"nota":9,"evidencia":"Lede de 1 frase diz o que e a pagina; 'Comece aqui' orienta a porta de entrada."}
+ ],
+ "aprovadas": 10,
+ "pendencias": [
+  "Manutencao NAO verificada: r3-exec/e2e-heu02-manutencao.txt (6 falhas) foi rodado contra o servidor 3210, que nao tem KORU_MANUTENCAO=1 (o spec exige servidor proprio na 3471). Rodada invalida: nao prova nem regressao nem funcionamento.",
+  "Pilula flutuante 'Aa | Sumario' cobre o texto do 1o par de regras em 1440 ao rolar (M8-HIE-01/rolado-1440.png)."
+ ]
+}
