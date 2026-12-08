@@ -27,6 +27,7 @@ const NOME_COR: Record<TokenCor, string> = {
   paper: "papel",
   ink: "tinta",
   "ink-soft": "tinta",
+  "sobre-imagem": "branco",
   "ink-muted": "marrom",
   "mist-50": "areia-clara",
   "mist-100": "areia",

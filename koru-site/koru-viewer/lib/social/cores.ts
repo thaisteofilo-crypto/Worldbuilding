@@ -28,6 +28,7 @@ export const HEX = {
   paper: "#f6f0e4",
   ink: "#2a2420",
   "ink-soft": "#2a2420",
+  "sobre-imagem": "#fff",
   "mist-50": "#f0e8da",
   "mist-100": "#eadfd0",
   "mist-200": "#dccdb9",
