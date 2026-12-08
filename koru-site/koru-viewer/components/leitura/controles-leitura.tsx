@@ -265,6 +265,52 @@ const BotaoSumarioCaixa = React.forwardRef<HTMLButtonElement, React.ComponentPro
   }
 )
 
+/**
+ * M8-HIE-01: true enquanto a caixa (fixa na base) cobriria um card dos blocos
+ * largos da LeituraShell ([data-slot="leitura-largo"], os carrosséis da
+ * /mundo). Mede a posição de repouso da caixa (sem o translate de recolher).
+ * Sem blocos largos, nunca liga.
+ */
+function useSobreCardLargo(ref: React.RefObject<HTMLDivElement | null>): boolean {
+  const [sobre, setSobre] = React.useState(false)
+  React.useEffect(() => {
+    const caixa = ref.current
+    const largo = document.querySelector<HTMLElement>('[data-slot="leitura-largo"]')
+    if (!caixa || !largo) return
+    let quadro = 0
+    const medir = () => {
+      const r = caixa.getBoundingClientRect()
+      const base = window.innerHeight - (parseFloat(getComputedStyle(caixa).bottom) || 0)
+      const topo = base - caixa.offsetHeight - 8
+      let cobre = false
+      for (const a of largo.querySelectorAll<HTMLElement>("li > a")) {
+        const c = a.getBoundingClientRect()
+        if (c.bottom > topo && c.top < base && c.right > r.left && c.left < r.right) {
+          cobre = true
+          break
+        }
+      }
+      setSobre(cobre)
+    }
+    const agendar = () => {
+      cancelAnimationFrame(quadro)
+      quadro = requestAnimationFrame(medir)
+    }
+    medir()
+    window.addEventListener("scroll", agendar, { passive: true })
+    window.addEventListener("resize", agendar)
+    // Os trilhos rolam na horizontal: um card pode entrar sob a caixa sem scroll da página.
+    largo.addEventListener("scroll", agendar, { passive: true, capture: true })
+    return () => {
+      cancelAnimationFrame(quadro)
+      window.removeEventListener("scroll", agendar)
+      window.removeEventListener("resize", agendar)
+      largo.removeEventListener("scroll", agendar, { capture: true })
+    }
+  }, [ref])
+  return sobre
+}
+
 /* ─── A caixa ──────────────────────────────────────────────────────── */
 
 export function ControlesLeitura({ obra, itens, oferta, extras }: ControlesLeituraProps) {
@@ -274,6 +320,7 @@ export function ControlesLeitura({ obra, itens, oferta, extras }: ControlesLeitu
   // texto), ela não vira inert: o foco nunca cai no <body>.
   const [focoDentro, setFocoDentro] = React.useState(false)
   const noFim = fimDoTexto && !focoDentro
+  const sobreCard = useSobreCardLargo(ref)
 
   // CTL-02: a preferência de tamanho vale já na montagem (antes da pintura do cliente).
   useIsoLayoutEffect(() => {
@@ -313,7 +360,9 @@ export function ControlesLeitura({ obra, itens, oferta, extras }: ControlesLeitu
         role="group"
         aria-label="Controles da leitura"
         data-slot="controles-leitura"
-        data-oculto={noFim ? "" : undefined}
+        // M8-HIE-01: sobre um card dos carrosséis (/mundo) a caixa recolhe,
+        // mas continua no Tab (o foco de teclado a traz de volta).
+        data-oculto={noFim || sobreCard ? "" : undefined}
         // No fim do texto a caixa sai do caminho do "Próximo" e do Tab.
         inert={noFim}
         onFocus={() => setFocoDentro(true)}
@@ -327,7 +376,8 @@ export function ControlesLeitura({ obra, itens, oferta, extras }: ControlesLeitu
         }}
         className={cn(styles.caixa, "flex items-center gap-1 rounded-full border border-ink bg-paper p-1 shadow-float")}
       >
-        <ControleOuvir oferta={oferta} />
+        {/* M8-PAR-04: a /mundo é o hub, não um texto para ouvir: sem controle de áudio. */}
+        {obra.tipo !== "mundo" && <ControleOuvir oferta={oferta} />}
         <ControleTexto obra={obra} oferta={oferta} />
         <SumarioSheet obra={obra} itens={itens} extras={extras} gatilho={<BotaoSumarioCaixa />} />
       </div>

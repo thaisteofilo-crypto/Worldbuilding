@@ -79,8 +79,9 @@ export function rotuloDaObra(obra: Obra): string {
     case "biblia":
       return "Bíblia do Mundo"
     case "mundo":
-      // O h1 já é "Bíblia do Mundo" (o mesmo nome do menu, HEU-13): o rótulo diz o papel da página.
-      return "Comece por aqui"
+      // O h1 já é "Bíblia do Mundo" (HEU-13). M8-ENT-01: a entrada fica só no
+      // selo "Comece aqui" do 1º card da Bíblia; aqui o rótulo diz onde se está.
+      return "O mundo de Korú"
     default:
       return obra.titulo
   }

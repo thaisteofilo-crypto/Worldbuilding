@@ -46,6 +46,12 @@ interface LeituraShellProps {
   sumario: readonly ItemSumario[]
   /** Conteúdo extra do painel (ex.: <NesteConto/> da P3). */
   extras?: React.ReactNode
+  /**
+   * Blocos na largura do site, entre o cabeçalho e a coluna de leitura
+   * (R8, /mundo: os carrosséis sangram como na home; o texto corrido segue
+   * na coluna).
+   */
+  largo?: React.ReactNode
   /** Bloco final (normalmente <FimDeTexto/>). */
   fim?: React.ReactNode
   children: React.ReactNode
@@ -71,6 +77,7 @@ export async function LeituraShell({
   lede,
   sumario,
   extras,
+  largo,
   fim,
   children,
 }: LeituraShellProps) {
@@ -117,6 +124,9 @@ export async function LeituraShell({
       {/* PERF-02: corpo e flutuantes num boundary próprio; o título vai no HTML inicial. */}
       <CorpoAdiado>
         <ProvedorNavegacao valor={navegacao}>
+          {/* M8-HIE-01: o invólucro deixa a caixa de controles saber quando
+              cobre um card dos blocos largos (e recolher). */}
+          {largo && <div data-slot="leitura-largo">{largo}</div>}
           {/* MOV-02, HEU-02: o fade de entrada do corpo (`.chega`) vem do CorpoAdiado. */}
           <div className={GRADE_LEITURA}>
             <div
