@@ -47,9 +47,9 @@ test.describe("MUN-03 · /mundo", () => {
   test("índice único, ≤ 36 focáveis no corpo, sem rolagem lateral", async ({ page }) => {
     await page.goto("/mundo")
     await expect(page.getByRole("heading", { level: 1, name: "Bíblia do Mundo" })).toBeVisible()
-    // R8 (M8-HIE-01): Partes da Bíblia → As 13 regras (dentro da Bíblia) → Personagens → Livro, cada bloco com h2 visível.
+    // R8 (M8-HIE-01): Partes da Bíblia → Personagens → Livro (as 13 regras ficam no card da Parte 6), cada bloco com h2 visível.
     const h2 = await page.locator("main h2").allTextContents()
-    expect(h2.map((t) => t.trim())).toEqual(["Partes da Bíblia", "As 13 regras", "Personagens", "Livro"])
+    expect(h2.map((t) => t.trim())).toEqual(["Partes da Bíblia", "Personagens", "Livro"])
     // Galeria removida por decisão da autora (MUN-04 N/A).
     await expect(page.getByRole("heading", { name: /Galeria/ })).toHaveCount(0)
     // M8-PAR-03: busca, 1 parada por trilho (tabindex itinerante) e 1 por regra.

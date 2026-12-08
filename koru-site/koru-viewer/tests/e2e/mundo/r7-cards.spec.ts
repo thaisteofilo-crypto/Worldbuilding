@@ -14,6 +14,10 @@ import { excessoHorizontal } from "../_helpers/measure"
 
 const REGRA = "#regras li[id^=regra-]"
 
+// Dez/26 (pedido da autora): as 13 regras saíram do meio da /mundo e ficam só
+// no card "Regras · Os Acordos" (Parte 6). Sem a seção #regras, este arquivo fica parado.
+test.skip(true, "seção #regras removida da /mundo (dez/26)")
+
 // R8: os testes das partes da Bíblia em cards (BibliaCards) foram para
 // r8-carrosseis.spec.ts, com a /mundo em carrosséis iguais aos da home.
 

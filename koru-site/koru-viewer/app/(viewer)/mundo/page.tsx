@@ -7,9 +7,7 @@ import { CATALOGO, MUNDO } from "@/lib/navigation"
 import { getSiteContent } from "@/lib/site-content"
 import { getPublishConfig, isPublic } from "@/lib/document-publish"
 import { getCatalogo } from "@/lib/data/catalog"
-import { readMarkdownFresh } from "@/lib/content"
 import { BuscaTardia } from "@/components/busca/busca-tardia"
-import { SectionHeader } from "@/components/koru/section-header"
 import { FimDeTexto, LeituraShell, type ItemSumario } from "@/components/leitura"
 import { EstadoVazio } from "@/components/ui/estado-vazio"
 import { getImagem } from "@/lib/data/images"
@@ -17,7 +15,6 @@ import { MarcarMundoVisto } from "@/components/mundo/marcar-mundo-visto"
 import { Carrossel } from "@/components/home/carrossel"
 import { CardCarrossel, PersonagensAgrupados } from "@/components/home/personagens-agrupados"
 import { dasObras, gruposDePersonagens } from "@/components/home/secoes"
-import { RegrasCards, type RegraCard } from "@/components/mundo/regras-cards"
 import { semViuva } from "@/lib/sem-viuva"
 import { lerLinksCanais } from "@/lib/social/canais"
 
@@ -31,8 +28,8 @@ import { lerLinksCanais } from "@/lib/social/canais"
  *    "Comece aqui";
  * 2) Personagens (os publicados, na ordem de aparição, como na home);
  * 3) Livro: capítulos no ar e o epílogo (getCatalogo, a fonte da home).
- * Depois, na coluna de leitura, as 13 regras em cards (RegrasCards, lidas
- * de parte-06-regras.md). O fim leva à 1ª parte da Bíblia (proximoPasso).
+ * As 13 regras não têm bloco próprio: ficam no card "Regras · Os Acordos"
+ * do carrossel (abre a Parte 6). O fim leva à 1ª parte da Bíblia (proximoPasso).
  * components/mundo/biblia-cards.tsx (R7) ficou sem uso, por decisão da autora.
  */
 
@@ -41,41 +38,6 @@ export const metadata: Metadata = {
   description: "A Bíblia do Mundo de Korú: por onde começar, quem habita o Akwu e os 13 acordos com o mundo.",
 }
 
-
-/** Tira marcas de markdown (negrito, itálico, links) de um trecho. */
-function limpar(t: string): string {
-  return t
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-    .replace(/[*_]{1,3}/g, "")
-    .trim()
-}
-
-/** Lê a Parte 6 da bíblia: abertura e as 13 regras (fundamento, consequência, cobertura). */
-function lerRegras(md: string): { abertura: string; regras: RegraCard[] } {
-  const abertura = limpar(/^\*([^*\n]+)\*\s*$/m.exec(md)?.[1] ?? "")
-  const regras: RegraCard[] = []
-  for (const bloco of md.split(/^### REGRA /m).slice(1)) {
-    const linhas = bloco.split("\n")
-    const m = /^(\d{2}),\s*(.+)$/.exec(linhas[0].trim())
-    if (!m) continue
-    const campos: RegraCard["campos"] = []
-    let atual: RegraCard["campos"][number] | null = null
-    for (const bruta of linhas.slice(1)) {
-      const linha = bruta.trim()
-      const c = /^\*\*(Fundamento|Consequência[^:*]*|Cobertura):\*\*\s*(.*)$/.exec(linha)
-      if (c) {
-        atual = { rotulo: c[1], texto: limpar(c[2]) }
-        campos.push(atual)
-      } else if (/^- /.test(linha) && atual?.rotulo.startsWith("Consequência")) {
-        atual.texto += " " + limpar(linha.slice(2))
-      } else if (linha !== "") {
-        atual = null
-      }
-    }
-    regras.push({ numero: m[1], titulo: limpar(m[2]).replace(/\.$/, ""), campos })
-  }
-  return { abertura, regras }
-}
 
 const LINK = "underline underline-offset-4"
 const LEDE_PADRAO = "Como Korú funciona: a luz, a memória, os lugares, quem habita o Akwu e os acordos com o mundo."
@@ -120,11 +82,6 @@ export default async function MundoPage() {
   // M8-CAR-05: a mesma fonte da home (getCatalogo), só o que está no ar, na ordem 01 → N → epílogo.
   const livro = CATALOGO.livro.filter((o) => noAr.has(o.slug))
 
-  const temRegras = publicados.has("biblia/parte-06")
-  const { abertura, regras } = temRegras
-    ? lerRegras((await readMarkdownFresh("biblia/parte-06-regras.md")).content)
-    : { abertura: "", regras: [] }
-
   // Personagens: os grupos da home, só com as fichas publicadas.
   const gruposPersonagem = mockVazio()
     ? []
@@ -138,13 +95,12 @@ export default async function MundoPage() {
     dasObras(livro, (o) => (o.tipo === "epilogo" ? "Fim do livro" : `Capítulo ${o.slug.split("/")[1]}`)),
   ])
 
-  // HEU-02: nada publicado ainda (sem regras, personagens, bíblia nem livro).
-  const vazio = regras.length === 0 && !temPersonagens && biblia.length === 0 && livro.length === 0
+  // HEU-02: nada publicado ainda (sem personagens, bíblia nem livro).
+  const vazio = !temPersonagens && biblia.length === 0 && livro.length === 0
   const imagemVazio = vazio ? await getImagem("slot-vazio", "home") : null
   // Sumário na ordem da tela (M8-HIE-01); 1 entrada por bloco.
   const sumario: ItemSumario[] = [
     ...(biblia.length ? [{ id: "partes-da-biblia", titulo: "Partes da Bíblia" }] : []),
-    ...(regras.length ? [{ id: "as-13-regras", titulo: "As 13 regras" }] : []),
     ...(temPersonagens ? [{ id: "personagens", titulo: "Personagens" }] : []),
     ...(livro.length ? [{ id: "livro", titulo: "Livro" }] : []),
   ]
@@ -172,14 +128,6 @@ export default async function MundoPage() {
             ))}
           </Carrossel>
         </div>
-      )}
-      {/* As 13 regras ficam dentro da Bíblia: logo depois das Partes, na margem esquerda do site. */}
-      {regras.length > 0 && (
-        <section id="regras" aria-labelledby="as-13-regras" className={`${BLOCO} ${ENTRE_BLOCOS} site-container`}>
-          <SectionHeader id="as-13-regras" titulo="As 13 regras" className="scroll-mt-[calc(var(--header-h)+21px)]" />
-          {abertura && <p className="mt-4 mb-0 max-w-[42rem] text-read text-pretty">{semViuva(abertura)}</p>}
-          <RegrasCards regras={regras} className="mt-6!" />
-        </section>
       )}
       {temPersonagens && (
         <div className={`${BLOCO} ${ENTRE_BLOCOS}`}>
